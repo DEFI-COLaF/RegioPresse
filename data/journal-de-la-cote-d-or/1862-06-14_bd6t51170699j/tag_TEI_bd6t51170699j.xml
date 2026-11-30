@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170699j</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-06-14">1862</date>
+          <idno type="ARK">bd6t51170699j</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170699j</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.6"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_cat_0.6"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Samedi 14 Juin 1862.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ourna</p>
+        <figure/>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDS EI SbIS.</p>
+        <ab ana="#zabanshenas_frp_0.6"><lb/>Tout ce qui concern 'Adminisralion et a Rédeclon doi éir adrs franco ̀ MY. Charlos NOELA.</ab>
+        <p rend="styled"><lb/>AOXINISTRATION ET RÉDACTION, PLACE DU PALAIS, 2, A DUON.<lb/>Les Bureaux sont ouverts tous les jours de 8 à 5 heure</p>
+        <p><lb/>ane 1 fr. dé plos par unn<lb/>Hors du département, 1 fr. de plos par </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <p><lb/>. pour l'offaire de Sarnico, ont tous été</p>
+        <p ana="#zabanshenas_cat_0.6"><lb/>ies pot es a<lb/>sni lotercsptées par des bandes </p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>fotes les troupes ceipigeale i s n ra<lb/>ic: mais dans<lb/>du pars l'étal sanitaire esi par</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Tee édisoa supplémentaire de la Gaseite de<lb/>ordonnance impériale dou</p>
+        <p ana="#swadesh-fr_poit-1241_0.6"><lb/> poposte de la<lb/>pastique Louistanc, porti de Vera-Crux le 15 mai</p>
+        <p rend="labelled"><lb/>Reguse, 18. — Derrisch-Pacha éteit aras<lb/>ontenegrins.</p>
+        <p><lb/>oineipal ministre de Soulouque. Des arestations</p>
+        <p><lb/>Puebla; le Pays et le Moniteur de l'armée<lb/>avaient à leur tour démenti cette nouvelle;<lb/>et satisfaite, dans une note brève, embar-<lb/>subsister le doute. Cette noto dit qu'un<lb/>rien au résultat définitif de l'expédition.<lb/>blic demande d'une façon positive, c'est de<lb/>non. Les perplexités à ce sujet subsistent<lb/><lb/>jusqu'à ce jour, et avec raison; car la dé¬<lb/>eche qu'on a pu lire plus haut est peu</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>nements qui ont amené la rupture de la<lb/>triple alliance de la France avec l'Angle<lb/>terre et l'Espagne, s'est enfin engagée de-<lb/>vant la chambre des députés de Madrid. Le<lb/>minisire des affaires étrangères, M. Calde<lb/>vention de Londres parce qu'elle assurait<lb/>l'indépendance dú Mexique. Il a déclaré<lb/>rien dit sur la politique fature du cabinet,<lb/>mais il a ajouté que l'Espagne verrait avec</p>
+        <p><lb/>gnole au Mexique, il nous reste à savoir<lb/>impérial. La prochaine discussion du bud-<lb/>get au Corps Législatit fournira aux dépu-</p>
+        <p><lb/>Mississipi et Little-Rock dans l'Arkansas.<lb/>Le général Banks a repris l'offensive; il<lb/>s'est emparé de From-Royal, où il a fait<lb/>150 prisonniers. On s'attend toujours à un<lb/>engagement décisif. Les dépéches annon-<lb/>cent que l'armée des confédérés à Richmond<lb/>tes à Londres pour imposer aux parties<lb/>belligérantes la médiation de la France et<lb/>de l'Angleterre. Il est difficile de croire<lb/>tre que le Nord ne peut transiger avec les<lb/>principes aux noms desquels il fait la guerre<lb/>aux Etats séparatistes, on comprendra dif-<lb/>ficilement l'immixtion de puissances qui ont</p>
+        <p><lb/>faire valoir, nous dirions que nous sommes<lb/>engagés déjà suffisamment en Italie, an<lb/>Mexique, en Chine et en Cochinchine, sans<lb/>nous créer de nouveaux einbarras et de<lb/>nouvelles dépenses. Nous avons tant de<lb/><lb/>questions à résoudre qu'il serait sage de les<lb/>verminer avant d'en faire surgir d'autres,</p>
+        <p><lb/>colonel Nullo est à Belgirate auprès de Ga-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>sure que le cabinet des Toileries a fait à<lb/>pour le rachat de la Vénétie et que ce</p>
+        <p><lb/>D'après la lecture de la dépèche plus haut<lb/>bourg est en état de siége. Bientôt on aura<lb/>capitale que la télégraphic nous représente</p>
+        <p><lb/>grand-duc Constantin licutenant du royau-<lb/>me de Pologne (Mamiesnik); M. Wielopols-<lb/>ki, vice-président du conseil d'Etat, es</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>nistrative et exécutive, au moyen d'un chef</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>guerre. L'événement nous montrera s'il<lb/>s'agit d'une expédition rapide ou d'une ex¬<lb/>pédition coûteuse et prolongée. En atten-<lb/>dant, il n'est pas inutile de chercher à se<lb/>rendre compte du caractère de cette nou-</p>
+        <p><lb/>dix ans. Le but de ces guerres était simple,<lb/>l'objet en était déterminé, et si les opi-<lb/>nions, ainsi qu'il arrive en parcil cas, ont<lb/>pu différer sur l'opportunité de l'une ou l'au¬<lb/>tre de ces expéditions, au moins n'y a-t-il<lb/>point de doute sur l'intention qui les avait</p>
+        <p><lb/>toute politique. La Russie arait fait un pas<lb/>vers Constantinople; or, la France ne peut<lb/>dres. Le lieutenant général sera investi en</p>
+        <p><lb/>sentiments manifestement réactionnaires<lb/>du roi de Prusse, menace de prendre de<lb/>plus grandes proportions qu'on ne l'avait<lb/>à Francfort, les délégués du parti avancé<lb/>de la Prusse, du Wurtemberg, des duchés<lb/>de Bade, de Nassau, des deux Hesses, de la<lb/>Thuringe, du Mecklembourg, du Hanovre<lb/>et même des provinces allemandes de l'Au¬<lb/>triche. Une première ossemblée des délé.<lb/>gués a cu lieu aussitôt. Leur but est de<lb/>provoquer une assemblée générale de tous<lb/>les hommes connus par leur dévouement à<lb/>résolution péremptoire sur toutes les ques¬</p>
+        <p><lb/>c'est la glus grave de toutes les questions<lb/>qui, depuis quinze ans, aient été soumises<lb/>à son vote. Le parti démocratique se por¬<lb/>tera en masse au Palais Bicctoral où, de<lb/>nouvcau, la toute puissance du pouple va</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.6">
+        <ab><lb/>choix d'un époux que bien des familles lui-ci acceptaitcertains projets desa femme,<lb/>lage, dont les ras sot traltresemen sou-</ab>
+        <figure type="decoration"/>
+        <p><lb/>des du chómage et la somnolence du far<lb/><lb/>sévère pour les sujets vicieux, se montrait<lb/>traditionnellement reposer l'étoffe, l'aune</p>
+        <p><lb/>teur les faits et gestes de ses commis ou<lb/>qu'il allait prélever sur les fabriques les<lb/>produits les plus estimés, celle ci, ossise au<lb/>comptoir héréditaire, inscrivait au grand-<lb/>livre les doit et avoir du livre-journal en<lb/>tre un pot de roses du Bengale et une cage</p>
+        <p><lb/>diait l'éctat qui éblouit le public débonnaire;<lb/>il répudiait surtout la somptuosité de l'éta-</p>
+        <p><lb/>mode. M. Leharpeur restait convaincu,<lb/>de ses étoffes et la loyauté de ses transac-<lb/>tions achalandent mieux un commerçant<lb/>était le secret de la faveur accordée à la<lb/>moison Lecharpeur, tel était aussi celui de</p>
+        <p><lb/>avait régné sur la maison séculaire du Ga-<lb/>gne-Petit, et le dernier du nom partageait<lb/>des loisirs supportés avec la dignité dont<lb/>parle Horace entre sa famille, ses amis, ses<lb/>géraniums et ses rhododendrums. Il s'était<lb/>combattre un désccuvrement que ses habi¬</p>
+        <p><lb/>Leharpeur était parvenu à la cinquantaine.<lb/><lb/>Assuré de l'avenir de sa famille, il avait<lb/>cédé son magasin de la rue Grand-Pont<lb/>pour se fixer dans une maison entourée<lb/>d'un voste jardin qu'il s'était plu à faire<lb/>construire rue de Crosne, loin du commerce<lb/>tumultueux et affairé de la cité marchande.<lb/>Il n'était pas arrivé à cette phase décisive de<lb/>sa vie sans de mùres et pénibles réflexions.<lb/>On pouvait, en effet, exhaler quelques sou-<lb/>pirs de regrets en délaissant unc maison<lb/>rations de loyaux négocianis. On pouvait<lb/>avait défendu d'aussi longs jours contre<lb/>l'ennui et les mauvaises inspirations de</p>
+        <p><lb/>de taille, conservait encore la solidité et le</p>
+        <p><lb/>bureau; néanmoins, ses traits conservaient</p>
+        <p><lb/>de son mari. La tenuc de sa maison et<lb/>age où la santéchancelle sous le poids d'une léducation de sa Eille absorbaient unc semblent insurmontables. En voici ur<lb/>longue fatigue. Le besoin de repos se fai¬<lb/>ils ne poasédaient pas d'héritier. Ils avaient<lb/>quel ils cussent été bien beureux de faire<lb/>reposer leur succession, et il ne leur res-<lb/>toit qu'une fille trop jeune pour qu'il fût<lb/>donner le riche legs de la rue Grand-Pont.</p>
+        <p><lb/>grande partie de ses instants, sans qu'elle<lb/>obtint sous ce dernier rapport tous les ré-<lb/>sultats désirables, car Mademoiselle Eugé-<lb/>nie Leharpeur, pendant ses premières étu-<lb/>des dans un pensionnat de Paris, avait<lb/>contracté parmi certaines compagnes des<lb/>goûts de luxe et de frivolité que la faiblesse</p>
+        <p><lb/>trent sur leur unique entant, sur leur fille<lb/>surtout, une affection sans partage, Ma-<lb/>dame Leharpeur laissait s'évanouir toute<lb/>Le moindre vou de celle-ci devenait une<lb/>loi pour l'infraction de laquelle le courage<lb/>eût manqué. Gràce à cc système d'éduca-<lb/>tion coupable, Eugénie, douée cependant<lb/>d'un bon naturel, exerçait l'empire dans<lb/>ce foyer domestique; mais ce despotisme,<lb/>il faut le dire, n'éclatait jamais sous les<lb/>yeux de M. Leharpeur, aimé, craint et res-<lb/>pecté de sa fille. En maintes circonstances,<lb/>il blamait sévèrement ces défaillances ma¬<lb/>ternelles. Alors, avec la ruse inhérente au<lb/>cœeur de l'enfant gâté, Eugénie savait ren-<lb/>dre son père complice de ses desscins en<lb/>chargeant sa mère d'une initiative qu'elle<lb/>n'cût osé exprimer devant lui. Quand ce-<lb/>il secondait done fort innocemment les vo¬<lb/>lontés de sa fille. Le succès enhardissoit la<lb/>capricieuse enfant jusqu'au point d'exiger<lb/>de sa mère le triomphe de difficultés qui</p>
+      </div>
+    </body>
+  </text>
+</TEI>

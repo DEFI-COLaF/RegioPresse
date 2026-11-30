@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Bouil-abaïsso</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k5418325k</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Bouil-abaïsso : journaou populari en vers prouvençaous ["puis" journal en vers provençaux, languedociens et comtadins]</title>
+          <publisher>[s.n.] (Marseille)</publisher>
+          <date when="1842-04-08">1842</date>
+          <idno type="ARK">bpt6k5418325k</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k5418325k</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_hat_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Divendré 8 Avril</dateline>
+        <figure/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>Announci qu'ai changea moun bureou despui Pasquo,Courrespoundens, hommé d'intelligenço,<lb/>Resti plus vis-à-vis lou pichoun houstaou noou,<lb/>De vougué s'abouna se quaouqu'nn es fantasquo,<lb/>Sicou à Casteou-Redoun, numéro vingto-noou.,<lb/></ab>
+        <p rend="heading"><lb/>VENTO EN DÉTAL:</p>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Lou Bouil-Abaisso tout en vers</l>
+          <l><lb/>Jouyous, piquan et populari;</l>
+          <l><lb/>Dutertre, Chaix, Camouin, Masvert,</l>
+          <l><lb/>Lou vendran siei soou l'exemplari;</l>
+          <l><lb/>Eis dous Tiâtres per lou creidur</l>
+          <l><lb/>Lou soir tan ben nen faraï vendré,</l>
+          <l><lb/>Que lou temps siegué mouel vo dur?</l>
+          <l><lb/>Pareissira chasqué divendré.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>PRIS DEIS INSERTIENS.</p>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>Inserarai leis achats et leis vento</l>
+          <l><lb/>De tout trafic, mariagi, oubjet divers;</l>
+          <l><lb/>Metrai gratis ce que l'esprit invento,</l>
+          <l><lb/>Lou resto coustara cinq soou per chasque vers.</l>
+        </lg>
+        <figure/>
+        <p rend="heading" ana="#zabanshenas_frp_0.9"><lb/>LO<lb/>Qu lou voou pa lou laisso.</p>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>ADRESSO DoOU BUREOU.</p>
+        <p rend="heading"><lb/>JOURNAOU POPULARI EN VERS PROUVENCAOUS.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.9">
+        <ab><milestone unit="column" n="3"/><lb/>EIS COURRESPOUNDENS.</ab>
+        <ab type="head"><lb/>PRIS DE L'ABOUNNAMEN.<fw type="digitisation-artefact"><lb/><lb/>eqe nationa</fw></ab>
+        <p rend="dateline"><lb/>2m° anmado. — No 62.</p>
+        <lg>
+          <l><lb/>De moun journaou fixi lou pris</l>
+          <l><lb/>A quatré francs chasqué trimestré</l>
+          <l><lb/>La Prouvinço coumo Paris,</l>
+          <l><lb/>Poura l'avé chascun es mestré,</l>
+          <l><lb/>L'editour taxo per siei mes</l>
+          <l><lb/>L'abounamen sept francs cinquanto</l>
+          <l><lb/>Quatorzé l'an, et vou proumes</l>
+          <l><lb/>De peis à la saouço piquanto</l>
+        </lg>
+        <lg>
+          <l><lb/>Mi mandes ren que noun siegué alranchi,</l>
+          <l><lb/>Per lou courrié vo per la diligenço,</l>
+          <l><lb/>Car, messiés, seuso aquo pouriou gaïré trach</l>
+        </lg>
+        <figure/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.9">
+        <ab><lb/>Subran, lou chef Pepin abrivo sa musiquo:<lb/>Coumençoun d’intouna leis motifs huguenaou;<lb/>Doou grand Meyerbeer l’introductien magiquo<lb/>Ranimo en meme tems l'orchestro fantastiquo,<lb/>Doun l’archet mesuran li marquo lou signaou.<lb/>Nouestro beroino aqui jugavo Valentino,<lb/>Ben que per la Falcoun lou role es coumpousa,<lb/>Trioumpho de la noto et laissen la routino;<lb/>Leis ut eme leis si de sa voix argentino<lb/>N'en sourteroun entier senso leis transpousa.</ab>
+        <p rend="heading"><lb/>mARSIO.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>PREMIÈRO RÉPRÉSENTATIEN</p>
+        <p rend="heading"><lb/>De madamo NATHAN-TREILLET.</p>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Aquesteis jours darniers eis abords doou Grand-Thiatre,</l>
+          <l><lb/>L'avié de mouvament, ero cresi dimar,</l>
+          <l><lb/>Vesias cent équipagi eme seis groom mulatre,</l>
+          <l><lb/>Pui d'homine qu’en mountant leis escaliers per quattre</l>
+          <l><lb/>Bouleversavoun tout coumo un laid tems de mar.</l>
+          <l><lb/>Quand la masso de gens ero tant empressado,</l>
+          <l><lb/>Ce que voulien oousi misé NATHAN-TREILLET;</l>
+          <l><lb/>Leis raoubos de satin quasi tonteis froissado,</l>
+          <l><lb/>Esperavoun soun tour oou mitan deis poussado,</l>
+          <l><lb/>En cernan leis bureous ounté l'a de billet.</l>
+          <l><lb/>Enfin tout à n-un coou durberoun leis doues pouarto:</l>
+          <l><lb/>En s'esquichan lou pies la foulo intro à ressaou,</l>
+          <l><lb/>Coumo de parpailloun adaou chacun si pouarto;</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.8">
+          <l><lb/>Leis pourtiers soun força de demanda man fouarto,</l>
+          <l><lb/>La sallo de partout l'agantoun a l'assaou.</l>
+        </lg>
+        <lg>
+          <l><lb/>L'émoutien, su la scèno, es per fes un oubstacle</l>
+          <l><lb/>Quand la timidita ven si faire senti ;</l>
+          <l><lb/>N'importo prengue leou lou pas de l'espectacie,</l>
+          <l><lb/>Dien que din soun pays jamai sant fa miracle,</l>
+          <l><lb/>Eh ben ! aqucou proverbi, ello l'a fa menti.</l>
+          <l><lb/>Oui, madame Nathan, bellasso cantatriço,</l>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

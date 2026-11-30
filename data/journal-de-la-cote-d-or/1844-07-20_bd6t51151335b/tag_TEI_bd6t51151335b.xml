@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51151335b</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1844-07-20">1844</date>
+          <idno type="ARK">bd6t51151335b</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51151335b</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="5"/><lb/>FENILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE.</ab>
+        <p rend="heading"><lb/>Paraissant les Mardis, Jeudis et Samedis.</p>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>13 FRANCS PAR AN, 9 francs pour 6 mois, 5 francs pour 3 mois.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><milestone unit="column" n="2"/><lb/>On s'abonne à Dijon, au bureau, place d'Armes, 4. – Tout ce qui concerne la rédaction doit é̂tre adressé directement ou communique per¬<lb/>sonnellement au Rédacteur en chef, rue de la Liberté, 88; tout le reste doit être remis au Gérant. – Le Rédacteur en chef ainsi que le<lb/>Gérant ne recoivent que des lettres affranchies.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="4"/><lb/>NOTA. Le bureau d'abonnement est ouvert de 9 heures du matin à 5 heures du soir.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>vient de prendre des dispositions 'pour qu'un isetvice<lb/>commémoratif de la mort de S. A. R. Mgr. le duc<lb/>d’Orléans ait lieu à Dijon, le 4 août prochain, jour</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/>en discutant son budget, M. le ministre de la marine<lb/>a répondu à une insinuation détournée de M. Jules de<lb/>Lasteyrie, par ces paroles prononcées avec fermeté:<lb/>Si on a l'intention de rentrer dans la question de<lb/>Taïti, je suis prêt; si on nous attaque, je monterai à<lb/>la tribune; et l'émissaire du 1^er mars s’est tenu coi et<lb/>il s’est borné à prononcer le nom de Pritchard et du<lb/>consul français qu’on lui sacrifie, dit-on, parce que<lb/>là où il y a un commissaire du gouvernement,<lb/>on peut garder aussi un consul; étrange raisonne-<lb/>ment auquel le ministre a répondu que le contraire<lb/>était précisément la vérité, à moins qu’on ne veuille<lb/>faire double emploi pour le seul plaisir de gaspiller<lb/>l'argent du trésor, en multipliant les traitemens sans</p>
+        <p><lb/>de la marine. Il a jeté le gant à l’opposition, et M.<lb/>Billaut, lui-même, cet infatigable océanien, n'a pas<lb/>jugé à propos de le relever, et cependant, on s’en<lb/>souvient, il y a deux mois environ, des interpellations<lb/>furent adressées en récidive à M. le ministre des affai-<lb/>res étrangères, M. Ledru-Rollin et M. Billaut inter¬<lb/>vinrent pour demander plus ample production de piè¬<lb/>ces, et notamment des documens que le ministre pou¬<lb/>vait avoir reçus par le dernier vaisseau arrivé de</p>
+        <p><lb/>M. Gut pités pe. C piè u-<lb/>nière, et à la suite devait venir le commentaire de la<lb/>tribune, écrasant pour la politique du cabinet. Eh<lb/>bien ! qu'avons-nous vu après la production des pièces<lb/>si vivement sollicitées? Comment la gauche les a-t¬<lb/>elle exploitées contre le cabinet? Quel jour a-t-il fait<lb/>jouer sa baliste? L’opposition a déserté le terrain du<lb/>combat sans tambour ni trompette, elle a plié ses ten¬<lb/>tes, emporté ses bagages, et on n’a plus entendu par¬<lb/>ler d’un engagement où, selon le dire du Constitu¬<lb/>tionnel, le ministère ne pouvait manquer d’être blessé<lb/>à mort. Semblable à ces provocateurs en duel, qui<lb/>sont de redoutables Artabans tant que leur adversaire<lb/>paraît vouloir éviter une rencontre, mais qui sont les<lb/>premiers à offrir des explications ou des excuses<lb/>quand on les regarde en face et de près, la gauche a<lb/>fait semblant de ne pas entendre le ministre de la ma¬<lb/>rine, quand il a dit: Si l'on veut rentrer dans la ques-<lb/>relle, forcée en quelque sorte, de la réaction poursui¬<lb/>vie depuis quatorze ans contre la prédominance de la</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>signale? Est-ce que, par hasard, le gouvernement des<lb/>deux chambres serait le gouvernement d’une seule?<lb/>Est-ce que la chambre des pairs n’est pas, aux termes<lb/>de la constitution, libre d'avoir son avis comme la<lb/>chambre des députés est maitresse de persévérer dans<lb/>le sien ? La chambre des pairs n’a que trop habitué<lb/>le public à un système de concessions, compromet-<lb/>tant pour son indépendance. Toujours le budget est<lb/>envoyé au Luxembourg à la fin des sessions, les dé¬<lb/>putés s’en vont quandils l’ont voté et ils ne se préoc-<lb/>cupent même pas de la possibilité d’un amendement<lb/>que les pairs ont pourtant le droit d’introduire à leur<lb/>tour. Voudrait-on que ce qui se passe pour le budget<lb/>eût lieu pour les autres projets de loi, et qu’en toutes<lb/>choses la pairie se contentât d’enregistrer et de para¬<lb/>pher les votes de MM. les députés ? Cela n’est ni pos,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>tuante, une convention, qu’il le dise; alors nous lui<lb/><lb/>répondrons que l'immense majorité du pays ne par¬<lb/>tage pas son opinion. S’il veut deux chambres, il doit<lb/>demander avec nous qu'elles soient libres et indépen-<lb/>dantes dans l’exercice de leur prérogative respec-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>fectent de le dire les journaux de ce matin. La cham-<lb/>bre a pensé seulement que la proposition de M. Cré¬<lb/>mieux n'était pas à sa place dans une loi spéciale,<lb/><lb/>mais elle a évité de se prononcer pour conserver le</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/><lb/>commission.<lb/>reculé devant une aussi belle occasion? Occasion d’au¬<lb/>tant plus précieuse que M. Guizot n'était pas à la séance,<lb/>et que M. de Mackau se serait trouvé seul contre tous.<lb/>Est-ce parce que nous sommes à la fin de la session<lb/>Non, assurément. L'opposition ne recule pas pour si<lb/>peu quand elle a l'espoir de soulever quelque scandale;<lb/>demandez plutôt à M. Lherbette, quand il trouve l’oc¬<lb/>casion de dire quelques mots sur les dotations ou sur<lb/>les gardes nationales. Le véritable motif de la recula-<lb/>de, c’est que cette question de Taïti, qui était si<lb/>grosse, a repris ses proportions véritables ; c’est que,<lb/>jugeant de sang-froid, le pays a compris qu’ici, com¬<lb/>me pour le droit de visite, il n’y avait pas une raison<lb/>suffisante pour se mettre en guerre avec l’Angleterre<lb/>et compromettre le repos du monde; c’est qu'à tête<lb/>reposée on comprend que notre intérêt et notre di-<lb/>gnité sont sauvegardés, même alors qu’on n’approuve</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>profonde indifférence. Le même résultat s'est produit<lb/>après le traité du 15 juillet et le renvoi du 1er mars.<lb/>Quand on discutait sur le droit de visite, ne semblait-<lb/>il pas qu’il suffisait d’une mèche pour mettre le feu à<lb/>la poudrière et faire sauter en l'air douze ans de paix</p>
+        <p><lb/>traité du 15 juillet, le droit de visite est dans les ou-<lb/>bliettes, et, quant à l’amiral Dupetit-Thouars, le Na-<lb/>tional lui-même renonce à lui conférer une épée<lb/>d’'honneur. Le brâsier n’est plus qu'une cendre tiède<lb/>que le premier vent peut dissiper de manière à ce qu’il</p>
+        <p><lb/>ment où nous nous passionnons le plus que nous som¬<lb/>mes plus près de l'indifférence et de l'apathie. Com¬<lb/>bien donc n’est-il pas heureux que nous ayons un<lb/>gouvernement sage et calme qui ne cède pas à nos en¬<lb/>traînemens ? Qui ne déplorerait, par exemple, que,<lb/>cédant à l'enthousiasme du moment, Louis-Philippe<lb/>cût franchi la frontière du Rhin avec 900,000 hom¬<lb/>mes, commandés par M. Thiers? Qui ne bénit, au con¬<lb/>traire, la politique prudente qui a su nous préserver<lb/>d'un extrainement irréfléchi, si comprometant pour</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>qul aucait com pr'a is le cpheminte de fer de Bordeaux<lb/>elle a rejeté l'amendement Crémieux qu'elle avait<lb/><lb/>adopté dans un premier moment d’inattention et de</p>
+        <p><lb/>onté de la chambre des pairs qui prévaut désormais<lb/>sur celle de la chambre des députés ! Il y aurait peut-<lb/>être quelque frivolité à s'en montrer surpris. Ce<lb/>changement de position est la conséquence natu-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.9">
+        <p><lb/>Laoourneilt iurél,es délibérations de la commission touchant<lb/>les modifications introduites dans le projet de loi du chemin<lb/>de fer de Paris à Lyon par la chambre des pairs. La pre¬<lb/>mière de ces modifications porte sur l'art. 2 du projet de lo<lb/>vallée de la Seine. Appliquant la règle posée dans la loi du<lb/>11 juin 1842 à l'exécution de l'embranchement de Troyes,<lb/>la chambre des pairs a décidé qu'il serait concédé à une com¬<lb/>pagnie, sans subvention, pour quatre-vingt-dix ans, avec fa<lb/>culté de rachat après la quinzième année de jouissance. Dans<lb/>le cas où aucune compagnie n’accepterait pas la concession à<lb/>ces conditions, la chambre des pairs a décidé que l'Etat se-</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>pairs consiste dans la suppression de l'article 4, qui affectait<lb/>igne de Paris à Lyon, y compris l'embranchement de</p>
+        <p><lb/>c'est de réser</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <figure type="decoration"/>
+        <p><lb/>plesse d’estimer les anciens), cette autorité produisit l’effet</p>
+        <p rend="labelled"><lb/>ice d'Alceste. Vous auriez vu que les anciens admettaient,<lb/>sance, et qu'Alceste se dévouant pour son mari, dannant s</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>a revanche par une plaisanterie, et mit pour un moment</p>
+        <p><lb/>flottait sans mot dire son thème favori de la bataille de Ma-</p>
+        <p rend="labelled"><lb/>Voyanus do on arait que vous n'etes pas de m</p>
+        <p><lb/>t un nou veau tuut</p>
+        <p><lb/>comute de Keraudran! Cétait un aimable homme, et j'étais<lb/>fort lié avec lui.... avant la révolution. Nathaniel de Kerau¬<lb/>dran était bien fait de sa personne, d’un esprit peu commun<lb/>et d’une instruction rare; seulement, sa tête bretonne avait<lb/>été douée d'une imagination tellement vive, que parfois on<lb/>pouvait craindre qu’elle ne dominât sa raison. Les croyances<lb/>superstitieuses dont il avait été bercé, les vieilles légendes<lb/>dans son ame des traces ineffaçables. Un penchant secret<lb/>l'entraînait sans cesse vers ces idées vagues et mystiques de<lb/>rapports magnétiques, de puissances cachées et surnaturel¬<lb/>les, de pressentimens, de divinations spontanées, enfin, vers<lb/>toutes ces faiblesses du cœur et de l’ame qui prennent leur<lb/>source dans les passions exaltées d’une imagination poéti-<lb/>que et rêveuse. Malgré cela, et peut-être même à cause de<lb/>cela, Keraudran était un homme remarquable. Sa conver-<lb/>sensible, son amitié dévouée. Nous fûmes presque insépa-</p>
+        <p><lb/>Laray, chirl an te ernfadr gatéa id daixen uit an thiladm ait<lb/>comme un fou, et franchement Mathilde était faite pour<lb/>tourner la tête la mieux organisée. Vous me dispenserez de<lb/>vous décrire ses superbes cheveux noirs, ses grands yeux<lb/>bleus, son teint blanc et rose, et surtout l’inexprimable vi-<lb/>vacité de sa physionomie, qui semblait si bien d’accord avec<lb/>les mille petits caprices charmans qui faisaient à la fois le bon-<lb/>Si fait! dit l'oncle Antoine. Seulement, raie Alceste de heur et letourment de mon pauvre ami. Ilss'aimaient comme (ment ce devoirs</p>
+        <p><lb/>deux enfans, et devaient se marier dans quelques mois.<lb/>vacité habituelles. Elle devenait rêveuse, et fixait par inter-<lb/>valles sur Keraudran des regards pénétrans, dont l’expres<lb/>sion à la fois mélancolique et passionnée excitait ma sur<lb/>prise. Au reste, je l’expliquai facilement par le prochain dé<lb/>part du fiancé, qui devait aller à Rennes dans quelques jours</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>de, pus réveuse nor quede<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>elle avec expression. Oh!oui, il m'aime comme les hommes<lb/>m’aime pour le plaisir que je puis lui donner. Le cœur d’une<lb/>femme vaut mieux que cela, monsieur le marquis! L’amour<lb/>d'une femme, c'est le dévouement; l'amour d'un homme,</p>
+        <p rend="labelled"><lb/>i vous avez une exception à faire dans cette cop dam</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>jours ainsi l’un pour l'autre? Ce serait comique. Je serais<lb/>curieuse de savoir si vous feriez honneur à la lettre de chan-</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.9"><lb/>Elle it encor un moment, puis pti u Rennes,<lb/>Quelques jours après, Keraudran partit pour Rennes,e</p>
+        <p><lb/>aicres, éo it raia e sis, a<lb/>passablement de lui, et il convint, non sans quelque confu¬<lb/>sion, qu’il avait promis à Mathilde de remplir scrupuleuse-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>à ses abonnés pour leur procurer le plaisir delire le compte-<lb/>abonnés de tous les autres journaux. Les Débats, le Globe,<lb/>le Courrier français, le Siècle, le Constitutionnel, qui n'a¬<lb/>vaient point de convois spéciaux, ont publié ces comptes-<lb/>rendus en même temps que la Presse. Il est vrai que la<lb/>Presse les a donnés beaucoup moins détaillés et beaucoup<lb/>moins exacts. Il faut bien que le convoi spécial lui ait serv</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <p rend="labelled"><lb/>a . Ḿtno, a à te - auc à P vrle<lb/>premiers jours du mois d’avril, pour voir l'exposition. Ne<lb/>pouvant trouver à se loger dans un hôtel où il descendait<lb/>habituellement, rue de la Bourse, il alla occuper une cham-</p>
+        <p rend="labelled"><lb/>profit d'une personne étrangère à sa famille, un testament<lb/>par lequel il l'instituait sa légataire universelle. Cette mor<lb/>ayant paru extraordinaire à l’autorité, M. le procureur du<lb/>roi fit exhumer le cadavre, et M. le docteur Roger (de l'Or¬<lb/>ne) fut chargé de pratiquer l’autopsie. Cette opération a fait<lb/>constater des désordres graves dans l'estomac et dans les in-<lb/>testins, qui ont été recueillis pour être soumis à l'analyse</p>
+        <p rend="labelled"><lb/>rofesseur à l'éco<lb/>jugé législatif, une question de système qu'aucun intérêt ne</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>tel qu'il a été améndé par la chambre des paite</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>voix contre 4, le projet de loi sur les crédits extraotrdinaires<lb/>voix contre 6 le projet de loi portant demande de crédits ex-</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>ours a'unantité le projet de</p>
+        <p rend="labelled"><lb/>du commerce, dont la sollicitude pour les intérets<lb/>agricoles est bien connue, vient de prendre, pour fa¬<lb/>voriser la propagation des bonnes méthodes et leur<lb/>enseignement dans les campagnes, une mesure que<lb/>loueront, bien certainement, tous les amis de l’agri¬<lb/>culture. Les ouvrages les mieux écrits, au point de<lb/>vue pratique et local, sont distribués aux Sociétés<lb/>d’agriculture et aux établissemens agricoles qui se</p>
+        <p rend="labelled"><lb/>le 16 Lau baiqud s l'orandei e du s Lure, mgnifiquu lient<lb/>d'œil. Deux orchestres placés à chaque extrémité ont exécuté<lb/>des symphonies pendant toute la durée du festin, servi avec<lb/>autant d’ordre que de splendeur. LL. AA. RR. les ducs de<lb/>Nemours et de Montpensier avaient été invités à cette belle<lb/>réunion. Près d’eux figuraient les ministres de l'intérieur et<lb/>du commerce, les deux préfets de la Seine, les présidens,<lb/>vives occupaient les tables. La haute surveillance de la salle<lb/>avait été confiée à six surveillans du palais de l’industrie<lb/>ceux qui ont déployé le plus de zèle et d’intelligence dans<lb/>les galeries des châles, des cristaux, des impressions sur tis¬<lb/>su et des fers. Un toast au roi a été porté par M. Depouilly.<lb/>porté la santé de S. A. R.M. le duc de Nemours; le prince<lb/>a répondu par un discours élégant, aimable, qui a été cou¬<lb/>vert d’applaudissemens. Paris, depuis long-temps, n’avait<lb/>vu une fête aussi brillante, aussi bien ordonnée; l’élite des<lb/>industriels français avait voulu resserrer les liens de fraternité<lb/>qui doivent unir les travailleurs, et se donner rendez-vous<lb/>pour l'époque à laquelle ils reviendront dans la première<lb/>ville industrielle du monde, suivant l’expression de M. le<lb/>rminuistr e du cormerce, douner des preu ves nouvelles et glo-</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>dans ses boîtes, 114,200,000 lettres, sur lesquelles<lb/>3,200,000 sont restées aux rebuts, reste 111 millions<lb/>qui ont été remises aux destinataires. Ces 111 mil¬<lb/>lions de lettres ont produit 41,569,200 fr. La poste<lb/>a de plus distribué 60 millions d’imprimés qui ont<lb/>produit 2,400,000 fr. Total du produit brut: qua-<lb/>rante-trois millions neuf cent-soixante-neuf mille</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>cette journée à Dreux. Aonze heures et demie, il a été célébré<lb/>A. R. la duchesse d'Orléans, le rof, la rene, Mme. la prin<lb/>cesse Adélaïde, lareine des belges et d’autres membres de la<lb/>famille royale. On ne pouvait voir, sans la plus pénible émo<lb/>tion, dit le correspondant du Messager, l’auguste veuve du<lb/>prince royal, s'efforçant d'étouffer ses sanglots, prosternée<lb/>château. La reine et Mme. la duchesse d’Orléans sont res-<lb/>ees long-temps prosternées devant le tombeau du prince.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>à Lyon avec une grande pompe. La foule était si gran¬<lb/>laissé à Lyon d'ineffaçables souvenirs qui se sont tra-<lb/>duits en prières sur sa tombe. Au premier rang des<lb/>personnes qui priaient au pied des autels, on voyai<lb/>les jeunes enfans à qui le duc d’Orléans avait donné des<lb/>livrets de caisses d’épargne à l’occasion de son ma¬<lb/>riage. Deux archevêques présidaient à cette pieuse<lb/>cérémonie, l’archevêque de Lyon et l’archevèque de<lb/>Bordeaux, qui ont chanté l'absoute et répandu de l'eau</p>
+        <p rend="labelled"><lb/> Lépiscopat français vient de perdre un de see<lb/>Nancy, a succombé hier, à sept heures du soir, à uno<lb/>douloureuse maladie, contre laquelle il luttait depuis</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>seaux qui composent l'escadre, S. A. R. Mgr. le prince de<lb/>Joinville exerçait les troupes au débarquement, à la guerre<lb/>des tirailleurs, ainsi qu'au réembarquement. Ces exercice;<lb/>sont très-utiles. L’escadre a du partir le 6, au soir, pour Al¬<lb/>Un bateau à vapeur espagnol, l'Isabelle II, a relâché à Oran.<lb/>dans la nuit du 5 au 6, pour réparer une avarie.—Le géné-<lb/>ral Tempoure a fait une razzia sur la tribu des Ouled-el-<lb/>avis de Constantine sont du 4 juillet. On écrit à l'Algérie :</p>
+        <p><lb/>qu'il via atau r, ait évt paris<lb/>let; notre petite garnison paraît ne pas douter de la réalité<lb/>de cette attaque, et s’y prépare avec vigueur. Nous n’avons<lb/>aucune inquiétude sérieuse de ce côté. — Quatre soldats<lb/>turcs, qui avaient été emmenés par le kalifa d’Abd-el-Ka-<lb/>der, au moment de sa fuite de Biskara, se sont échappés e<lb/>Arselin, l'une des victimes de Biskara. C'est un homme fi<lb/>dèle, intelligent, et qui a fourni beaucoup de renseignemens.<lb/><lb/>Il a rapporté que nos prisonniers, les trois canonniers et la<lb/>miers se trouve, au reste, un homme d'une grande résolu-<lb/>et qui impose à ces barbares par son courage et son éner-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>nouvelles faorables. M. le maréchal Bugeaud, attaqué de<lb/>nouveau par les Marocains, les aurait encore refoulés de<lb/>nouveau, après la prise et l'abandon de Ouchda. On assure<lb/>que l’émir Abd-el-Kader commandait dans les rangs des<lb/>Marocains. La colonne du commandant Bose n’agissant plus<lb/>isolément, depuis qu’elle est fondue dans la division du gé-<lb/>néral de Lamoricière, ce chef de bataillon a pris, en l’ab¬<lb/>sence du colonel et du lieutenant-colonel, le commande-<lb/>ment du 13^e léger, auquel il appartient. — Le général Tem-<lb/>poure a pris à une de nos tribus insoumises 20,000 têtes de<lb/>bétail. Ce riche butin a été versé à l'administration militaire.<lb/>M. le prince de Joinville, qui s’était arrêté à Oran pour faire<lb/>évoluer sa flotte et simuler un débarquement à Mers-el-Ké<lb/>bir, a fait voile vers Tanger, où il porte à l’empereur l’ulti-<lb/>malum de notre cabinet. On demande à ce souverain, au<lb/>les frais de la guerre, et on lui impose, de plus, la condition<lb/>lui toutes communications, de quelque nature qu’elles<lb/>soient.– On parle de l’apparition d’une flotte hollandaise,</p>
+        <p><lb/>TiVosci uelqusituatni s auel intér'espis, publiés par <lb/>état industriel et militaire, sa géographie terrestre et ma-</p>
+        <p rend="labelled"><lb/>Santa-Crux qui serait encore preferabile, s'il n'était trop au snd e<lb/>s'il ne présentait trop de facilités pour lever l’étendard de la révolte<lb/>C'est pour cette raison que la cour l'a fait fermer depuis 90 ans<lb/>environ. Généralement parlant, l’Angleterre est pour moitié dans<lb/>se fait avec diverses nations. Maintenant, grâce au mauvais système<lb/>nombre des chrétiens dans le Maroc est très-petit; il est à peine<lb/>l'empereur est d’environ 6,000 hommes qui lui servent de gardes-<lb/>rocaine. L'empereur n'a point de flotte: les chantiers de Salli<lb/>sont en ruines. Dans le cas d’une invasion par la France ou toute<lb/>autre puissance, l’empire ne présenterait point de barrières na-<lb/>turelles insurmontables. Il est vrai que la côte sur l’Atlantique<lb/>France y trouverait un pays bien plus ouvert qu’en Algérie. La<lb/>partie montagneuse du pays même est couverte de routes pour la<lb/>les protéger contre les Arabes qui ne font aucun usage de l'artil¬<lb/>lerie. Mogador est la seule ville un peu fortifiée de la côte, encore<lb/>les murs sont-ils très-bas et incapables d'offrir quelque résistance<lb/>ront six jours de marche, et avant qu’on ait pu réunir des troupes<lb/>vera les stations de Méilouki, Tevrert, Alcassaba et Cistern. Elle<lb/>traversera une vallée qu'arrose le Mularir ou Mohalon, et là elle<lb/>ne trouvera aucun obstacle dans cette saison. De là elle arrivera<lb/>ports de Salli et de Rahat su r la côte de l'Ailantique où l'armée</p>
+        <p><lb/>traoer l'itinerairêde l'tmée fren vaise Le lca iiet de saibt<lb/>James, détrompé par l’insuccès de ses négociations auprès<lb/>de Mouley Abd-el-Rhaman, sentirait-il la nécessilé d’une<lb/>expédition prompte et décisive, pour mettre le souverain<lb/>du Maroc à la raison? Ce qu’il y a de certain, c’est que<lb/>dans l'intérêt de toutes les puissances européennes, il est<lb/>bon que la France agisse avec vigueur. Mais, au lieu de<lb/>suivre le long itinéraire du Times, il serait beaucoup plus<lb/>simple et beaucoup plus prompt de s'emparer immédiate</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p rend="labelled"><lb/>tifs aux cortés, dont les dépéches télégraphiques ont donné<lb/><lb/>déjà la nouvelle. Cet événement a produit un grand effet;<lb/>c’est une satisfaction donnée à l’opinion publique, et pour<lb/>peu que les élections se fassent sans corruption et avec loyau¬<lb/>Sistère n'a pas renoncé à ces mesures arbitraires, trop fré</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

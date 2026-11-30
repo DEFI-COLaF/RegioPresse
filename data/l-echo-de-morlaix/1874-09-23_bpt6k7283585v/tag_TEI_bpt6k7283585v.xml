@@ -1,0 +1,506 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283585v</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1874-09-23">1874</date>
+          <idno type="ARK">bpt6k7283585v</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283585v</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_bret-1244_0.2"><catDesc>Langue « bret-1244 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.9"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_bar_0.9"><catDesc>Langue « bar » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_bcl_0.8"><catDesc>Langue « bcl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_cat_0.6"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.1"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_na"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_ina_0.6"><catDesc>Langue « ina » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lat_0.1"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_lij_0.6"><catDesc>Langue « lij » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.9"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.7"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nci_0.6"><catDesc>Langue « nci » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nci_0.7"><catDesc>Langue « nci » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.4"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_ron_0.6"><catDesc>Langue « ron » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_ron_0.9"><catDesc>Langue « ron » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_som_0.6"><catDesc>Langue « som » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_srd_0.8"><catDesc>Langue « srd » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_tsn_0.6"><catDesc>Langue « tsn » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_uzb_0.6"><catDesc>Langue « uzb » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.4"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Le Journal paraît le Mercredi et le Samedi.</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>36o Année. — No 60.</fw>
+        <ab><milestone unit="column" n="3"/><lb/>Les Abonnements partent des 1" et 15 de chaque mois. — On reçoit les Annonces chea MM. Mavas, LarriTt, BonLrEn et Cr, Place de la Bourse, 8, à Paris.<lb/>Tont ce qui concerne lAdministration du Journa!</ab>
+        <ab><lb/>23 Septembre 1874</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>UN NUMÉRO: 10 CENTIMES</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>cho<lb/>de<lb/>KoPTaIA</p>
+        <p rend="heading"><lb/>JOURNAL POLITIQUE</p>
+        <ab><lb/>Annonces judiciaires. 20<lb/>Réclames ............ 30</ab>
+        <figure type="table"/>
+        <p rend="styled" ana="#zabanshenas_wln_0.7"><lb/>doit être adressé à M. MEASE.E, directeur-Gérant,</p>
+        <p rend="styled"><lb/>Tout ce qui concerne la Réisction du Journal<lb/>doitêtre adressé à M. L.NJEEM., Rédacteur en chef,</p>
+        <ab><lb/>rue Saint-Yves, No 14.</ab>
+        <p rend="styled"><lb/> ECLLE</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>Morlaix, 23 Septemb̀re 1874.</head>
+        <p><lb/>Nous approchons de l'époque du renou¬<lb/>vellement partiel des Conseils généraux, et<lb/>nos lecteurs savent déjà qu'un récent dé-<lb/>cret du président de la Republique con¬<lb/>voque les électeurs à procéder dans toute<lb/>da France à cette opération, ils savent aussi<lb/>que la date fixée est celle du 4 octobre.<lb/>Quinze jours à peine nous séparent dond<lb/>de l'époque où tous les départements vont<lb/>être appelés à manifester hautement leur<lb/>opinion, et à dire une fois de plus ce qu'ils<lb/>pensent du gouvernement de combat, et de<lb/>la politique inaugurée le 24 mai. Nous n'a¬<lb/>vons pas besoin de rappeler toute l'impor-<lb/>tance qui s'attache à cette nouvelte mani¬<lb/>lestation du suffrage universel. En effet,<lb/>quel qu'ait été l'insuecès des tentatives ana<lb/>dogues faites depuis 18 mois, pour éclairer<lb/>de gouvernement et lui montrer qu'il s'en-<lb/>gageait dans une voie peu conforme aux<lb/>intérets et aux aspirations du pays, nous<lb/>avons le droit d'espérer que, cette fois, il en<lb/>tiendra meilleur compte pour sa politique<lb/>a venir. Faut-il rappeler d'ailleurs qu'en<lb/>dehors de l'intéret général que l'opinion<lb/>publique attache toujours à de pareilles<lb/>épreuves, celle-ci par son caractère d'univer-<lb/>salité, et les circonstances dans lesquelles<lb/>elle se produit, présentera une importance<lb/>en quelque sorte exceptionnelle. En effet<lb/>c'est au tendemain des tentatives avortées<lb/>de la fusion, et au moment où le maréchal<lb/>de Mac-Mahon recueille dans toute la<lb/>France le témoignage irrécusable de l'at-<lb/>tachement des populations à la République,<lb/>que les électeurs vont être appeles à te¬<lb/>moigner, par la voie légale du scrutin, de<lb/>leur ferme volonté de voir maintenir et af¬<lb/>firmer, en leur donnant un caractère con-<lb/>stitutionnel, les mèmes institutions repu¬<lb/>blicaines. Ajoutons que l'épreuve du 4 oc¬<lb/>tobre doit servir également de pierre de<lb/>touche à la nouvelle loi électorale que<lb/>l'Assemblée a votée les derniers jours de<lb/>sa session et qu'il est du devoir de tout bon<lb/>citoyen de venir protester contre cette mu¬<lb/>tilation préméditée du suffrage universei.</p>
+        <p><lb/>Le département du Finistère qui depuis deux<lb/>ans n'a cessé par ses votes et ses déclara-<lb/>tions antérieures de manifester, de prouver<lb/>son attachement à la République et sa ré-<lb/>probation pour les mesures illibérales dont<lb/>nous avoas chaque jour le spectacle autour<lb/>de nous, sera, eette fois encore, à la hauteur</p>
+        <p><lb/>Qu'il signifie clairement ses espérance<lb/>ses sympathies, sa volouté, en envoyant<lb/>dans le conseil départemental des candi¬<lb/>dats républicains. Cette manifestation sera<lb/>irrésistible et nous ralliera dans l'assemblée<lb/>nationale le peu de voix qui nous man-<lb/>quent. — Et vous, Electeurs républicains des<lb/>cantons de Lanmeur. de Saint-Thégonnec,<lb/>de Plouescat et de Saint-Pol-de-Léon,<lb/>vous tous qui étes appelés le 4 octobre a<lb/>faire choix d'un nouveau mandataire au<lb/>Conseil général, demandez a vos can-<lb/>didats de se prononcer nettement ea faveur<lb/>de la République. Et si l'on vient vous<lb/>dire que la politique n'a rien à voir dans<lb/>des élections pour des assemblées non po-<lb/>litiques, répondez que ces subterfuges ne<lb/>sont plus de saison : que la France a appris<lb/>à ses dépens à se defier de ceux qui n'osent<lb/>montrer leur drapeau.</p>
+        <p rend="labelled"><lb/><lb/>dans le cas d'un coup d'Etnt, la défense de<lb/>la République aux delegués des Conseils<lb/>généraux de Prance; répondez que les<lb/>conservateurs demandent la création d'une<lb/>seconde Chambre dont certains membres<lb/>seraient pris parmi les Conseillers géné-<lb/>raux, ou pourraient être nommés par eux<lb/>Ne sont-ce pas la des fonctions politiques</p>
+        <p rend="labelled"><lb/>Faites done passer au premier rang la<lb/>considération politique; oublicz vos pré-<lb/>férences personnelles, sacrifiez les rivalites<lb/>locales et les compétitions de clocher.</p>
+        <p rend="labelled"><lb/>fommez des républicains ; nous vou¬<lb/>lous dire des hommes convaincus et prêts<lb/>a déclarer hautement que la République<lb/>est le seul gouvernement capable de met-<lb/>tre aujourd hui la Prance a l'abri des re¬</p>
+        <p rend="labelled"><lb/>Nommez des répablicnins, si vous<lb/>voulez que l'Assemblee nationale, faisant<lb/>un effort suprème, impose définitivement<lb/>aux partis monarchiques.<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>Nommez des républicnins, si vous<lb/>voulez bientôt, rentrant dans la plénitade<lb/>de vos droits, être appelés à nommer une<lb/>Assemblée qui assurera l'avenir en organi¬</p>
+        <p rend="labelled"><lb/>Nous n'avons pas qualité pour vous<lb/>donner des conseils, ni pour diriger vos<lb/>choix. C'est à vous de vous entendre dans<lb/>chaque canton, de tenir des reunions pri-<lb/>vées, puisque, à notre grand regret, la loi<lb/>n'autorise pas les réunions publiques, et<lb/>de constituer des comités cantonaux char-<lb/>gés de susciter le zèle, d’organiser la pro-<lb/>pagande, de veiller nux affichoges, aux<lb/>distributions de bulletins, de contrôler les<lb/>depouillements du serutin, de signaler les<lb/>actes de pression administrative ou simple-<lb/>ment d'ingerence illégale des agents offi-</p>
+        <p rend="labelled"><lb/>Vous étes libres, aucune action admi-<lb/>nistrative ne saurait, sans appeler une ré-<lb/>pression sévère, prétendre à s'exercer sur<lb/>vons. La candidature officielle est morte<lb/>avec l'empire: que si elle osait reparaitre,<lb/>vous trouveriez vos représentants unis<lb/>pour exiger la stricte exécution des lois.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.6">
+        <head><lb/>Election de Maine-et-Loire</head>
+        <p><lb/>itre étra<lb/><lb/><lb/><lb/><lb/>Maine-et-Loire, adresse à M. le Minstre de</p>
+        <p rend="styled"><lb/><lb/>Latour, ministre de rinterieur.</p>
+        <list>
+          <item>Monsieur le Ministre.</item>
+        </list>
+        <p rend="labelled"><lb/>Roptembre, devant la ee<lb/>héetue de voire pence</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>a protescion de foi du cant</p>
+        <p><lb/>de ra trouvee trés-blamable, ete défét<lb/>re était un candidat.<lb/>véritable exces, et je désire que ces<lb/>ermettent, et jo le dis huutement pour que</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>porez pas, monsieur le minis¬<lb/>stration, la candidature de l'honorable</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>de la part de votre Ex¬<lb/>toute l'efflencité qu'il était permis d'on esp<lb/>ninistre de l'intérieur<lb/>de poursuites judiciaires,<lb/>tuenues de la loi comm<lb/>irnaux vont annoncer mon dé-</p>
+        <p rend="labelled"><lb/>hoursmtes<lb/><lb/></p>
+        <p rend="labelled"><lb/>dana la justice du pas<lb/>r'assurunce de ma haute consideration<fw type="digitisation-artefact"><lb/>ource gallica.bnf.fr/Bibliothèque nationale de France</fw></p>
+      </div>
+      <div type="article-multicol">
+        <p rend="labelled"><lb/>Grìces se sont-elles procure</p>
+        <p rend="dateline"><lb/>Paunaxtos vn TÉcho de Morlaix.</p>
+        <p rend="heading"><lb/>L'ESCLAVE DE LUXE</p>
+        <p><lb/>mee versa</p>
+        <p rend="styled"><lb/>veir le somaro de te septe<lb/>parchanda qui le tenniec</p>
+        <p rend="labelled" ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_nci_0.6"><lb/>Nos sineres compurcate à</p>
+        <p rend="labelled"><lb/>viens-tul qui l'a vondu et revendu"</p>
+        <p><lb/> faire Calate et lita pal-</p>
+        <p rend="labelled"><lb/>intimidé qu'inquiet, ne rópon¬</p>
+        <p rend="labelled"><lb/>n'aurait-il pas compria? demanda le<lb/> dit Urbana, vous a compei</p>
+        <p rend="labelled"><lb/>r de e dvae fa<lb/></p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>la table des époux Farnir t<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>tant. dit le sieur Heraldos.</p>
+      </div>
+      <div>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-continued">
+        <p rend="labelled"><lb/>M. Maillé, l'ex-maire destitué d'Angers.<lb/>le candidat républicain qui a obteuu une n<lb/>jorité de plus de vingt mille voix sur cha¬<lb/>clde su dnux cone erete, adense la cir-</p>
+        <p><lb/>Au serutin du 13 septembre vous m’<lb/>accordé 45,339 suftre 2.000 voxne Majo.</p>
+        <p><lb/>J'ai hûte de vous exprimer ma reconnais-<lb/>sance. Ce témoignage d'estime sera l'hon-<lb/>neur, et, j'ose le dire, la récompense de maa</p>
+        <p><lb/>nées dont ma enlsture a ete l'ojet; mes<lb/>compatriotes, les électeurs de cette géne<lb/>reuse ville d'Angers doat j'ii etè maire pe<lb/>dant trois ans et demi, et qui me connais-<lb/>uent tous, ont répondhu pour moi en me don¬</p>
+        <p><lb/>Quant à l'avis placardé par M. le préfet<lb/>avec tant d'éclat au milien du vote, je m'en<lb/>remets à l'opinion publique du soin de l'ap-</p>
+        <p><lb/>econd tour de scrutt fxé au</p>
+        <p><lb/>Ceux dont je porte le drapeau se feront un</p>
+        <p><lb/>Ceux qui, pour des motifs divers, se sont<lb/>prononces en sens contruire, étant désor¬<lb/>mais mieux éclaires, voudront affirmer avec<lb/>es les grands principes que je représente,<lb/>cest-à dire la sonveraineté nationale. P'ordre,</p>
+        <p><lb/>soin de changer de langage; vons connais<lb/>sez ma profession de foi. je la maintiens dans</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Le prósident de la République diss<lb/>quelques jours: S'appelle à moi on</p>
+        <p><lb/><lb/>au parti républicain. de ne veux rien chan¬<lb/>ger aux pouvoirs delégues pour sepi ans.<lb/>maréchal de Mac-Mahon. Je ne demande<lb/>qu'une chose: c'est qu'on les fortifie par des<lb/>institutions définitivea qui en assureront lo<lb/>fonctionnement régulier et mettront fit<lb/>toutes les inirigues dont noire pays a deja</p>
+        <p><lb/>greez, chors concitoyens, l'assurance de</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>Il ne sert de rien de disserter sur le suf-<lb/>frage universel, qui a pris déflnitivement<lb/>irouverons proft á recueillir les leçons qu'il</p>
+        <p><lb/>De mème qu'a propos d'une élection, fa-<lb/>mense sous l'empire, on a dit si justemet<lb/>que « la France pouvait, en se contemplan.<lb/>comme à la dérobve dans ce fragment de mi-<lb/>même le ministère peut jeter un regurd in<lb/>quiet sur le dópartement de Maine-et Loire<lb/>y retrouvera le tableau fidele des errours<lb/>equioque dans taquelle il se complalt si<lb/>nar hated, ueun fuit nent nan foct our<lb/>firait pas à hui-même; il le soit et ne s'en dé¬<lb/>aspire non à faire un gonvernement de parti,<lb/>mais à couvrir toutes les intelligences et</p>
+        <p rend="labelled"><lb/>la proposition de M. Casimur Perier et</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>puissance, les purtis étant ineapables de fon-<lb/>der un gonvernement, n'est-ee pas un dexi<lb/>commun toutes les forees vives de la natie<lb/>Ce terruin existe, c'est la Rópublique. Qui<lb/>pir exécutif, qui prond le titro do P'rósidene<lb/>de la Republique, et n'en pout prendre d'an¬<lb/>1a tait annoncer dans tous len départemen<lb/></p>
+        <p><lb/><lb/>sence des majorites considerables et persis<lb/>jours de péril, bui refuser les vertus néces</p>
+        <p><lb/><lb/>dans les systemes qui ajournent la formaiton<lb/>d'un gouvernement; les véritables conservn</p>
+        <figure type="decoration"/>
+        <p><lb/>Le Français constate que «l'Etoile, d'An¬<lb/>gers, journal de l'extrè̂me droite, travaille<lb/>avec un redoublement de passion à faire</p>
+        <p><lb/>L'Union n'est pas plus favorable à M.<lb/>Bruns que l'Etoile, d'Angers. Après avoir<lb/>cite un passoge fort modéré de la cireu¬<lb/>laire de M. Maillé, l'Union termine ainsi:</p>
+        <p><lb/>rer plua soptennaliste Si nous étione, no<lb/>  d</p>
+        <p><lb/>Le Glaneur de Saint-Quentin, nous ap¬<lb/>porte aujourd'hui le récit de la visite du<lb/>Président de la République à Saint-Quen-<lb/>tin. Il décrit ainsi l'arrivée du marechal de</p>
+        <p><lb/>donte miltaire; il était à cheval, entoenre<lb/></p>
+        <p rend="labelled"><lb/>Sur tout le parcours. les cris de Vive le<lb/>tenti d'une façon exceptionnelle. Notre popu<lb/>luer le chef du gouvernement rémublieam. De<lb/>toutes les fonêtres, de tous les balcons, par¬</p>
+        <p><lb/>le cris de« Vive la Republique! Vive l<lb/>eris de la journee; suns cesse ils ont retenti<lb/>aux oreilles du premier magistrat de notre<lb/>les aspirations de cette ville dont le patrio<lb/>tisme est si conno. Toutes les classes de lu<lb/>ociété se sont rencontrees daas l'unimit.<lb/>petit nombre, en ont montri quelqui de<lb/> </p>
+        <p><lb/>Au moment où le Président sortait de l'im<lb/>Craud a pousse le cri de : Vive l'empere<lb/>condut an poste. Un auvrier a éto également</p>
+        <p><lb/>lice a prévenu offcieusement un impérmbiste<lb/>u cd</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p><lb/>die treluneia ai illee de lanoeuet<lb/>(Louis), cultivateur formier, et de Le Mare ha</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>maison manale, une éeurie, deux<lb/>étables et une grange. le tout coucert e<lb/><lb/>reste que les mura; une partie du mobilie.</p>
+        <p><lb/>paille, dane laivo, on lon tattait dun bls noir<lb/>et s'ust ensnite comiutique aux batimene</p>
+        <p><lb/>necident : à un fumeur imprudent peut-être,<lb/>ou a des enfants jouant avec des allumeltes</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>ape sont eauora a uouo de</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>recteu de Pouéour Menez, M. Le Bertit<lb/>(Clet-Marie), se rendait en voiture nu Re-<lb/>lec, lorsque pres du village de Kernélec,<lb/>rencontra plusieurs jeunes chevaux qu'on<lb/>rondiisait à la foire de Landivisian et qui<lb/>folûtraient et hennissaient sur le chemin. Le<lb/>écart et versa la voiture dans une douve<lb/>profonde, jetant violemment M. le recteur<lb/>à terre. Une des roues lui froissa fortement la</p>
+        <p><lb/>́ peers</p>
+        <figure type="decoration"/>
+        <p><lb/>MontAIX. - Le même jour, la nommée La<lb/>Corre (deanne-Louse), femme Dandurand,<lb/>ment, à l'age de 66 ans. Elle emsnit tranquil¬<lb/>lement avec une vieille amie à qui elle etat<lb/>allée faire visite loreque tout d'un coup elle<lb/>tomba sur le plancher, et mourut aussitôt,</p>
+        <p><lb/>Le docteur lanégrie appelé sur le champ.<lb/>la rupture d'un anésrisme an eour.</p>
+        <p><lb/>e a nt du a it a de eon nalaloe<lb/>ar la nommée Hizien (Olarguerite), femme<lb/>Tangny, journalière. Le fon a été comauni<lb/>tombées, suns doute, sur du ln que la femme</p>
+        <p><lb/>Talabardon, maréchal ferrant, a été euule<lb/>ment alleinto par les flammes et menaçait<lb/>d'être réduite en cendres, lorsque sont urri-</p>
+        <p><lb/>en nea due ce 13 ea<lb/>ratan esime trur</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#swadesh-fr_poit-1241_0.9"><lb/>'OEU-t mour, le<lb/><lb/><lb/> fre 150 f. naé</p>
+        <p><lb/>M. le Ministre de la guerren décide qu'un<lb/>officier de troupes à cheval serait détache<lb/>dons chacun des bureaux de mobalisation<lb/>pour être spocialement chargé des requisi¬<lb/>uons des chevaux et voitures sous les ordres</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>rement par des offciers des radres de lac¬<lb/>tixité, mais M. le Ministre de la guerre vou¬<lb/>drait qu'ils fussent conflés a des ofciers en</p>
+        <p><lb/>M. le Minisire de la gueree à la connsisaance<lb/>tempa, que les candidats devront faire par-<lb/>Poffieier général qui exercera le commando<lb/></p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les coniions d'admission sont les sui-</p>
+        <p><lb/>Eare du grade de capitaine, leutenant ou</p>
+        <p><lb/>une aptitude rece aux sonc¬</p>
+        <p><lb/><lb/>demande la règion dans laquelle ils désirene<lb/>s deren<lb/> d o<fw type="digitisation-artefact"><lb/>ce gallica.bnf.fr / Bibliothèque nationale</fw></p>
+      </div>
+      <div type="article-multicol">
+        <p><lb/>eeen co</p>
+        <p><lb/><lb/><lb/>des malr</p>
+        <p><lb/><lb/>eure e éit</p>
+        <p ana="#swadesh-fr_poit-1241_0.7 #zabanshenas_nrm_0.8"><lb/>ranchi la dermere barriere<lb/>Zâment dans le cher</p>
+        <p><lb/>e</p>
+        <p><lb/>Sts irncontait son histoie<lb/><lb/><lb/></p>
+        <p><lb/>astunt serat une fante irreparablo peut-être.</p>
+        <p><lb/>aio ne pro-</p>
+        <p><lb/> ei is-</p>
+      </div>
+      <div>
+        <pb facs="0003.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>Supplément de l'Echo de Mortaix, du 23 Septembre 1874.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.1">
+        <head><lb/>A SAUVEGARDE DE L'AGRICULTURE</head>
+        <head><lb/>7.00O ACTIONS DE sOO FR.</head>
+        <p><lb/>artition 12 francs-</p>
+        <p><lb/>prévoir que, commes existantes, le surpa<lb/>ne sera pc appeé existantes, le sup</p>
+        <ab type="head"><lb/>A IaRanqueNLE, PILLONetC</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>Nadéneyer, terre labourable, portée au cn reuve Nicolas Bescond, et d'antre part, par</ab>
+        <ab type="head"><lb/>,N, Mr, ue de</ab>
+        <ab type="head"><lb/>Par le Ministire de Me PENFRAT, Notaire<lb/></ab>
+        <p><lb/>e d<lb/>ares, et d'un revenu cadastral de ( franc 3) cen-<lb/>times, cerné d'une part, par terre à Yves-Jean<lb/>Roualee, et d'antre part, par terre a la veuve<lb/>di franc, e la ie à peix de quair-ingt-</p>
+        <p><lb/>sontenance de trois ares scixante-dia-huit cen<lb/>tiares, et d'on revenu eadastral de ! frane !<lb/>centiroes, cerré d'une part, par terre aux en-<lb/>fants Yves Servet, et d'actre part, par terre<lb/>fahe Mol, sur la mie a prix de co fringt</p>
+        <ab type="head"><lb/>ndatre orto</ab>
+        <p rend="labelled"><lb/>contenance de trois ares quatre centiares, et<lb/>d'un revenu endastral de i franc 82 centimes,<lb/>d q</p>
+        <p rend="labelled"><lb/>dastre tecllon A, numero 302; d'une con<lb/>nanre de heit ares douze centiares, et d'un re-<lb/>venu cadastral de 4̀ frabes 87 centices, cerne<lb/>d'une part, par terre à Jean-Perre la Micux, et<lb/></p>
+        <p rend="labelled"><lb/>poriée au eodastre stecllon a, numero stu<lb/>sept centiares, et d'un revenu cadastral, de<lb/>terre à Jess Auter. et d'autre part, par terre</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Mézou- Copariou, terre labourable, portée au<lb/>tenaace de un are vingi-cinq centlares, et d'un<lb/>dastre section A, numero (6a1 ; d'une conte-,<lb/>nance de trois ares soiaante centiares, et d'un<lb/>revenu cadastini de e frane 90 centienes, cerné</p>
+        <p><lb/>logt-neuf centiares, et d'un revetu endastral<lb/>ancs, bescond, sur la mise a pix de cent</p>
+        <p><lb/>portée an endastre soction B. nutero 32; d'une<lb/>conlenance de einquante-sept ares, et d'un re-<lb/>venu cadastral de 28 franes 51 centimes, cerne<lb/>d'une part, pur terre a Yves Moulin, et d'autre</p>
+        <p><lb/><lb/>B, numéro 33; d'une contenaner de quatre ares<lb/>franes 50 centimes, cerné d'une part, par terre<lb/>etc, , la s </p>
+        <p><lb/>meigne, terre labourabie<lb/>d'un reveou cadasteal de i franc 3i centimes,<lb/>ise à prix de quaire tingi- dix francs,</p>
+        <p><lb/>dun revenu cadastral de ofranc 93 contimes,<lb/>de Batz, sur la mise a peix de cinquante francs.</p>
+        <p><lb/>Et le sendi vingtdes entequ<lb/>ots d'immeubles cl'apres: des trentequs</p>
+        <ab type="head"><lb/>VIsOT-SIXIEME Lo7</ab>
+        <p><lb/>sit ares quare-vingt-dix-sept centiares, et d'un<lb/>Moal, et d'autre part, par lerre a Nicolas Tré¬<lb/>franes, . u. 220 fr.</p>
+        <p><lb/>enne de diunt cs qusore caes e o<lb/>né d'une part, par terre a Nicolas Trémintin<lb/>lge, sur la mise a piix de soirunte francs,</p>
+        <p><lb/>n cadastre section B, numéto 176, d'one con¬<lb/>d'un revenu cadastral de 3 franes 82 centimes.<lb/>cerné d'une part, par terre à Nicoias Bescond,<lb/>et d'antre part, par terre à Louis Moulin, sur ta<lb/>mise à prix de deux cents francs, ei. 200 fr.</p>
+        <p><lb/>an esdasite section B, numero 20; dune<lb/>tiares, et d'un revenu cadastral de 7 franes 03<lb/>centimes, cerré d'une part, par terre à Yves<lb/>Savin, et d'autre par, par terre à Louis Moulin<lb/>sur la mise à prix de cent quatre-vingt francs,</p>
+        <p><lb/>au codosie ectlon . punto 202, dune co<lb/>tenance de deux ares trente-quaire centiares, e<lb/>d'un revenu esdastral de 2 franes 81 centimes.<lb/>mise a prix de soirante-dix fruncs, et. 70 fr.</p>
+        <p><lb/>nance de trois nres doure centiores, et d'un re<lb/>venu eadastrai de a franes 74 centimes, ceroe<lb/>d'une part, rar terrea la veuve Nicotas Tancuy</p>
+        <p><lb/>mise à prix de deux cents francs, e. 200 fr.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>daste weon , eto 7: d'ne con<lb/>qureingt d francs, ir.</p>
+        <p><lb/>cadastre section B. ouméro 325 ; dune conte-<lb/>nance de six ares quaire-vingt-un centiares, et<lb/>f'un reveno esdostral de ü franes 45 centimes,</p>
+        <p><lb/>sdasice sction B, numero 107; d'ane conte-<lb/>d'un revenu cadastrai de 4 franes 15 centimes,<lb/>rancs en, s la e pe de f</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Mézou-Houllac'h, terre labourable,P<lb/><lb/>au cadastre section B numéro 575 ; d'une con-<lb/>tenance de cinq ares trente-un centiares, et<lb/>d'un revenu esdostral de 6 franes 37 centimes,<lb/>cerné d'une part, par terre á Jeanne Diraison<lb/>et d'autre part, par terre à Michel Diraison, sur<lb/>la mise a prix de cent soiaante-dix francs.</p>
+        <p><lb/>coante meuln Be namero col, dune conte=<lb/>nance de neof ares elnquante cinq centiares, e<lb/>d'un revenu cadastral de 41 francs 46 ceatimes,<lb/>cerné d'une part, pur terre à P'rençois Turlu-<lb/>cher, et d'autre part par terre à la seove Jean<lb/>Roustec, sur la mise a prix de trois cents</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>nance de deux ares quarante-deux centiares,<lb/>et d'un revenu cadastra! de a franes 90 cen-<lb/> deur<lb/>mise a vrix de qufrre</p>
+        <p><lb/><lb/>ance de un are onze centiares, et d'un revenu<lb/>cadastral de i frene 33 centimes, cerné d'une<lb/>part. par terre à Jacques Hulot, et d'autre part,<lb/>peter rr a Jo, ep Even, sur la mise a pfx. e</p>
+        <p><lb/>cadastre section 1. numero 836 ; d'une conte-<lb/>nance de douze ares cinq centiares, et d'un re¬<lb/>venu esdastrai de 7 franes 23 centimes, cerné<lb/>quatre-vingte franca</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Pare-Kerseno, terre labourable, portée au<lb/><lb/>Roualee, et d'autre part, par terre à Jean Hu-<lb/>lot, sur la mis à prix de cent cinquante francs,</p>
+        <p><lb/>tre sectton B, numéro 935 ; d'une contenanee<lb/>de neaf ares huit erntiares, et d'ua revenu ca-<lb/>dastrai de 10 franes 90 centines, cerué d'une<lb/>part. par terre à Thomas Tanguy, et d'autre<lb/>ci. . .. .-.28 fr..</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>au cadiste sectlon B. numero 1291 ; d'une<lb/>contenance de quatre ares trente-neuf centiares,<lb/>et d'un revenu endastral de ( frane 9 centimes,<lb/>cerné d'une part. par terre apppartenant <lb/>i'Hlospiee de Roscoff, et d'autre part, par terre</p>
+        <p><lb/>dasitre seclon C, noméro 111 d'une contenanee<lb/>de vingi-trois ares quatorre centiares, et d'ui<lb/>revenu eadastral de 13 francs 88 ceotimes, cer-<lb/>Roux, et d'autre part, par terre à Jean Bescond,<lb/>sur la miss a prix de sept cent einquante franes,<lb/></p>
+        <p><lb/>porte au eodastre sectlon C, nutvero 197,<lb/>8i centimes, cerné d'unc part, par terre à Mi¬<lb/>cinquante srancs, e... 30 t.</p>
+        <p rend="structured"><lb/>rable, poctée au cadostre section C. namero<lb/>3;7; d'une contensnce de deux aes quaranie-<lb/>frane 12 centimes, cerné d'une part, par teire<lb/>quatre ingts francs . 0 r.</p>
+        <p><lb/>1<lb/>d'une pari, por terre à Yves Robin, et d'autre<lb/>la mise a prix de sorrante francs el. co fr.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>e t A, numro 829 du<lb/><lb/>tenanee de trois ares deux centiares, et d'un<lb/>reveno csdastral de 1 frane 81 centimes. cerne,<lb/>mise a prix de quatre-ringt-dix francs,</p>
+        <p ana="#zabanshenas_ron_0.9"><lb/>ane 64 ernit<lb/>revenu cadastrai de <lb/>cenuimes, cerné<lb/><lb/></p>
+        <p ana="#zabanshenas_cat_0.6"><lb/>centiares, et d'un revenu cadostral de s francs<lb/>peix de cral cin fe.</p>
+        <p rend="labelled"><lb/>dsitre section A, numero 1154 ; d'une conte-<lb/>nance de soirante-sis ares, et d'on revenu ca¬<lb/>pa de e r </p>
+        <p ana="#zabanshenas_ron_0.6"><lb/>tenanee de un are quntre-vingi-seize centiares,<lb/>ver, nur ta mise a prix de sonrante francs,</p>
+        <p><lb/>et d'an revenu esdastial de A franes 64 cen-<lb/></p>
+        <p><lb/>d'on revend csdastral de 11 francs 63 centines.<lb/>coff, et d'autre part, par terre nux héritiers<lb/>rns escond, sur la mise a peix de troi cent́s</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>an codasite seclton à. nomer 1135; d'one<lb/>tiares, et d'un revenu cadastral de 5 franes 38<lb/>rentimues, cerné d'une part, pur terre à la veuve<lb/>quante fruné, el 130 f.</p>
+        <p><lb/>conienance de trois ares quatre centisres, et<lb/>cerné d'une part, par terre à la veuve Pierre<lb/>Moal, sur la mise a peia de cent francs,</p>
+        <p><lb/>contenance de un are soixante quinze centiares,<lb/>et d'un revenu cadastral de 1 frane 03 centimes<lb/>cerné d'une part, par terre à Yves Le Roy, e<lb/>à prix de cinquante franes, et. . 30 fr.</p>
+        <p rend="labelled"><lb/>Radéneyer, terre lebourable, portée su ca-<lb/>dastre section A, bumèro 1637; d'une conte¬<lb/>revenu cadostral de 2 fennes 79 centimes, cer-<lb/>d'antre part, par terre aux enfants Jenn Par<lb/>fope, s es la mn a peix de trois cent cinqua</p>
+        <p rend="labelled"><lb/>et d'on revene cadastrai de 1 franc 13 ce<lb/>times, cerné d'une part, par terre à Nicolas<lb/>Pailippe, et d'autre part, par terre à Nicolas<lb/>rerne, aur la mise a peix de cent quare tingts<fw type="digitisation-artefact"><lb/>purce allica.n./Bibliotèque naionae</fw></p>
+        <pb facs="0004.xml"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>Supplément de l'Écho de Morlaix, du 23 Septembre 1874.</ab>
+        <p><lb/>cedastre sectton C. numero 374; d'une conte-<lb/>nance de trois ares soltante-quaterze centiares,<lb/>et d'un revenu cadasteai de 2 franes 43 cen-<lb/>f.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Mésou- lénanoc, terre laboorable portee au<lb/>naoce de cinq ares soixante dix-huit centiares<lb/>et d'un revenu endastral de 2 feanes 60 cen<lb/>times cerné d'une part, par terre à Jean Le<lb/>Fraon, et d'autre pait, par terre appartecant<lb/>at frns, f</p>
+        <p ana="#zabanshenas_mwl_0.7"><lb/>sou an.Hent-Rian, terre isbourable, por¬<lb/>onienance de quatre-viagt-seize centiares, et<lb/>a prix de trente francs, et.... 10 fr.</p>
+        <p><lb/>contenance de deux ares trente cinq centiares<lb/>et d'un revenu eadastral de 2 franes 39 cen<lb/>times, cerné d'une part, por terre à Jean Roua-<lb/> Breton sur la misen prix de quatre-vingts</p>
+        <p><lb/>Liors dirae un-Ty, terre labourable portée<lb/>au csdastre section C. numére 726; d'une con-<lb/>tensnce de deux ares soixante-dix centiares,<lb/>et d'un revenu cadastrul de 2 franes 70 cen-<lb/>Floch, et d'autre pari par terre a Froncois<lb/>Bescond, sur la mise a pels de quatre-riugi-</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>dastre secion C, numéro 676; d'une conte<lb/>nance de deux sres quarante ceatiares, et d'u</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>tenance de deux ares soixante-neof centiares<lb/>limes, cerné d'une paet, par terre a la veuve<lb/>quatreving-dx frs, </p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>tée u endastre sectlon C, numéro 1027; d'une<lb/>ecatimes, cerné d'une pait, par terre a ia veuve</p>
+        <p><lb/>té au eadastre rection C, nomero 1050; d'une<lb/>contenance de quarante-huit centiares, et d'e<lb/>revenu cadastral de 6 frane 58 centimes, crrne<lb/>l'une part, par terre à Michel Moat, et d'autre<lb/>pix de vingt francs, M.20 fr.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>lésou-Rumare, terre labourable, portée au<lb/>cadastre section C, noméro 1176; d'une con-<lb/>centimes, cerué d'une part, par terre Nicolas<lb/>francs, el, sur la mise u prix dequo tinte</p>
+        <p rend="labelled"><lb/>csdastre section C. numéro 1122; d'une conte¬<lb/>cerné d'une part, par terre à Prançois Bescond,<lb/>m p de quareingte fra</p>
+        <p><lb/>contenance de ne are sept centiares, et d'un re<lb/>a Jean Pierre Baplisie<lb/>Le Mieux, our la mis a prix de fren s0 fr</p>
+        <p><lb/>mance de quaite afes quatre-tagt-treize centi,<lb/><lb/> e a p 1.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Blortaia, en date da vingt et-un sout 1871, dû-<lb/>nt enregistré et sguille tant u Avoné qu'a</p>
+        <p rend="labelled"><lb/>Monsieur Jacques nobio, son mori, qui lauto-<lb/>B M- RIOUAY, Aoe,</p>
+        <p rend="labelled"><lb/>iadame Jeunnette<lb/>Even, menagere, et Monsieur Joseph Goasdoue,<lb/>marin, son mari, pour l'autoriser, les deux de<lb/>nicities et demeorant en la commune de l'lle¬<lb/>et deincurant ensembte en la commune de l'ite<lb/>teux domiciles et demeurant en la commune de<lb/>Monsieur Neotas Roltand Hounire, mensgère<lb/>scuve de Monsieur Jean Robin, ménagere, de<lb/>de-Baiz; — 17e Monsieur Pierre Kerné, dour<lb/>aelen</p>
+        <ab><lb/>Ava. Rill</ab>
+        <p><lb/>Enregistré a Morlaix, le quinze septembre<lb/>mil huit cent soixante quatorz, f19 vo, case 2.<lb/>Recu un frant einquante crutimes. décimes</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <ab ana="#zabanshenas_lij_0.6"><lb/> di e t s</ab>
+        <ab type="head"><lb/>Porlais placr Saint-Me</ab>
+        <p rend="labelled"><lb/><lb/>de Mo LANCIEN, Notalire a Carhaix, Il sera<lb/>les immenbles dont la designntion suit: t</p>
+        <ab type="head"><lb/><lb/>Callao, Côtes-du-Nord et en ses dépeedance</ab>
+        <p rend="labelled"><lb/>10 Une Maison construite en maçonnerle de<lb/>ses deux longères et ses deux pignons entiers<lb/>ave couveriures en pierres de tailie dans la lon¬</p>
+        <p rend="labelled"><lb/>tolt de chaume, avee envertures en taille dans</p>
+        <p><lb/>bourg, et contena¬</p>
+        <p><lb/> Pre Evé-i, abourabte, desoirante<lb/><lb/><lb/>midi qui est maitoyen, jolgnant da nord, eham<lb/>a Guiftanne Le Ploc'h, du levant chemin, et du</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>aanie ares ayant fosses au nord-ouest et du<lb/>nord-est sur chemnio, dennant du sod ouest</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/><lb/>Houlinon, dannant du nord sur Claude Oui¬</p>
+        <p rend="labelled"><lb/>nant cnviron soixante-douze ares, avec haic<lb/>tive au midi, donnant du nord sur chemin, de<lb/>levant sur Henri Lucas, et du milli sur Pran¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>contenant environ deux ares, cernant do nord<lb/>sur chemin, da levant sur Yves Thépsuit d</p>
+        <p><lb/><lb/>3.000 ir.<lb/><lb/></p>
+        <figure type="table"/>
+        <ab type="head"><lb/>Au eillage de Langeaterern de C<lb/>Cotes-du-Nord.Cat, cunton de Caac<lb/></ab>
+        <p><lb/>coipa de Ferme, composé des Im¬<lb/>dastre de Carnoet, sous les numeres ei-apres de</p>
+        <p><lb/>ne ancie de toselons, cous ton d'ardelses,<lb/>dont la partie midi sert d'habitation et le bout</p>
+        <p rend="labelled"><lb/>Memennee tie au moilon,<lb/>dadit édiee, une erèrhe aussi en moellons<lb/>.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>méros 1304, 1308. 1312, etdo conchant le no<lb/>nero 1302, et du midi les numéros 1300;<lb/>1318, contenant sous fonds douze ares viogt</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>le huit ares soixante dix centiares, donnant du<lb/><lb/></p>
+        <p rend="labelled"><lb/>1293 et 1297, du midi pur chemin de desserte,</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>tiares, donnant du nord sur chemin et 1274<lb/>du couchant sur chemin et do levant sur 1346.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>de quatre vingt seize ares cinquante cen<lb/>tiares, cernant du midi sur 1316 et 1347, et</p>
+        <p rend="labelled"><lb/>de quarante huit ares quatre-vingis centiares<lb/>1293 ci - dessus, et du couchont sur 1296,</p>
+        <p><lb/>an 24 mi 121 et 1281, et au nod</p>
+        <p><lb/>nord sur 1414 et du midi sur 1424 et 4423,</p>
+        <p rend="structured"><lb/><lb/>de nord sur 1520 et du midi sur 1485,</p>
+        <p rend="structured" ana="#zabanshenas_pica-1241_0.8"><lb/>1363, du couchant sur chemin et 1540,</p>
+        <p><lb/>rable, de vingt- six ares quatre vingts centiares<lb/>erruant du couctant sur 1561 et du levant et</p>
+        <p ana="#swadesh-fr_bour-1247_0.6"><lb/>nord 1523 et 1321, nu conchant 1509, 1500 et<lb/>1326, au midl 1342 et 1365 et partie de 1546,</p>
+        <p rend="labelled"><lb/>16 Numéro 1214. Prot-ar-Goas frunten, pré.<lb/>sur 124, du midl sur 1243, et du couchant sur</p>
+        <p rend="labelled"><lb/>du crntares, cernant du terant sur 1210<lb/>1279, et du couchant sur 1194 et 4183,</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>Cachaix, patuse et pro de colrante-treize ares<lb/>ch min, da levant sur 4483 et du couchan sur</p>
+        <p><lb/>trente quatre ares dia centiares, cernant au<lb/>nord sur 1542 et 1341, du couchant et du midi</p>
+        <figure type="table"/>
+        <p rend="structured"><lb/>ב<lb/>eix centlares, et</p>
+        <figure type="table"/>
+        <p><lb/>10.000 anc<lb/></p>
+        <p rend="styled"><lb/> ea, canton de Corneix fisere</p>
+        <p><lb/>La nue proprieté seclerent pour l'asurfruit y<lb/>être reoni nu deces de Pra¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>moellons couverte en chaume, avec cout, don¬<lb/>nant du nord sur chemin, des levant et midi sur</p>
+        <p rend="labelled"><lb/>ur chee e de eran</p>
+        <p><lb/>Les trois derniers articies se tenant et cernant<lb/>da midi et de coschant sur l'Etat, de levant sur<lb/>pré à Groates et du nord sur chemin, contens<lb/>en totalté un hectare elnquante ares quaire¬</p>
+        <p><lb/>da couchant sur Guenver et du midi sur Bian-</p>
+        <p rend="labelled"><lb/>sept ares, donoant du nord sur Blanchard, de<lb/>levant sur chemin et du midi sur lancien canal</p>
+        <p rend="labelled"><lb/>a lEtat et du couchant sur terre à</p>
+        <p rend="structured"><lb/><lb/>inidi Pore-Broonee ei- dessus, da rouchant l'Etat<lb/>et des levant et nord Prat-Mene ci-apres,</p>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>Meur, d'environ soixante ares, donnant du no<lb/>sur sutre parcelle à M. Allain, du midi sur che-<lb/>min et Prat-Biau ci-dessus et du couchant sur</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>14e Prat-Stang-Coz, pralrie d'un bectare qus¬<lb/>tre-vingt-quatorze, joignant du levant garenne<lb/>Bianchard, au nord la rivière d'Auloe,</p>
+        <p><lb/>12o Et en géneral tous les drota mob<lb/>et dépendances, sans excepton at remve<lb/></p>
+        <p><lb/>B, c, </p>
+        <figure type="table"/>
+        <p><lb/><lb/>cotric eat a Morteir, le 1 sot 1874.</p>
+        <p rend="heading"><lb/>De M' Armand CLOAREC, enne près le Tn¬</p>
+        <p><lb/>bunal eivil de premiere iastance séant à Mor¬<lb/>laix, agissant en qualite de Syodie de la failute<lb/>de daene Marie-Louise RoLLAsD veuve Yves</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>b huq<lb/><lb/>qui occuperont ces emplois seront traités<lb/>comme s'ils étaient en activité. Leur traite-<lb/>cumulera avec leur pension de retraite; cette<lb/>solde et les accessoires de solde d'activité</p>
+        <pb facs="0005.xml"/>
+        <p><lb/>pubene, N. o Maien deean etco nie<lb/>sur les ressources que présente la eatégorie<lb/>cial du service quil s'agit de conatitner.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>,ure sttaqué sur des</ab>
+        <p><lb/>et l'êtat-major, en arrière. Les cuisines fonc</p>
+        <p><lb/>faite. Vous savez peut-être que les sous-<lb/>de ne pas voir tomber trop deum dans</p>
+        <p><lb/>ot aeen de arone on neam ao</p>
+        <p><lb/>tranger a paru très-iroppé de la guieté de<lb/>plaindre, ne vient pas cepondant sur des</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>troupes doivent toucher du pain, du bisen<lb/>du bois, de l'eau-de-vie, du suere, du cafe<lb/>contenant le nombre de colonnes necesanire<lb/>particuliers pour</p>
+        <p><lb/>eier a donné devant moi une expli¬<lb/>cation de ce fuit ; elle est peut-être exacte</p>
+        <p rend="labelled"><lb/>marche par bonds succexsifs. Les comptables<lb/>grès; eux aussi fonctionnent par bons suc-</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>Je vous livre l'explication pour ce qu'elle</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/><lb/>occuper des ponitions défensives en avant</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>lcan-tréveiay. Celait la donnée de la ma¬<lb/>noeuvre. Une donnée est indispensable pout<lb/>obtenir l'ordre et oviter des conftita; mais il<lb/>c'est l'imprévu qui sert le plus à f'instruction</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>atet eteuinie lo<lb/>ee du monln<lb/>prises, et nos jeunes soldata, abrités der-<lb/>rière des haies et des murs da clôture, a<lb/>raient, dans un comhat réel, tenu l'ennemar<lb/>en échee. L'attaque commença vers 10 hou-<lb/>res, mais très-mollement de notre côté<lb/>pendant qu'à droite, au contraire, on enten<lb/>doit une cannonade et uno fusillade des plu¬<lb/>nourries. C'était une feinte. L'ennemi vo<lb/>droite, pour nous pousser enanite vigouren<lb/>parlais tout à l'heure). Notre commandant<lb/>ganche, envoya quelques compagnies dans<lb/>les bois et deux autres en réserve à Bodin<lb/>sur les hauteurs qui dominent le pont. En<lb/>sition nous assurait le passage de la rivière,<lb/>des intentions de nos adversaires, fôlicita le<lb/>commandant du 118e sur le choix des posi¬<lb/>tions qu'il avait fait prendre à ses troupes.-<lb/>Quelques instants apria, P'eunemiprononea,<lb/>Nous battimes en retruite. petit à petit, pour<lb/>nous conformer au programme, mais le ré<lb/>giment put passer le pont en toute securite<lb/>La pluio. en ce moment, se remit de la par-<lb/>été certainement moins mouillés en passant</p>
+        <p><lb/>L brigade va alors campor sur un<lb/>d'all est vraiment tres-pittoresque. Les offi¬<lb/>mae complêtement vule. Tout-à-couples clui-</p>
+        <p><lb/>mence vora 8 hourvs. C'ent la 1t' brigndo qu<lb/> , e </p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><milestone unit="column" n="2"/><lb/>sesseurs sont forcés de se débarrasser<lb/>raison de cette pénurie, ne se sont guère<lb/>relevés; ils s'avifiront peut-ètre plus encore<lb/>dans la snison rigoureuse: celm du bétail<lb/>gras a cessé lui-meme d'êtro rémunérateur.<lb/>à raison des frais considérables qu'exigu la</ab>
+        <p><lb/>propriétaire qui chusso dans son enclos<lb/>de fileis et antres engins prohbés? Tolle est<lb/><lb/>finité de nos lecteurs, et á laquelle nous allons</p>
+        <p><lb/>La cour de Besançon a dit om. Elle a con¬<lb/>riétaire dans son enclos attenant à son ha-<lb/>jugé, en outre, que la simple détention d'en-<lb/>pas, l'art. 12 de la loi du 3 mai 1844, sur<lb/>ne dans le clos aitenant</p>
+        <p><lb/>Cette doctrine a et<lb/>de cassntion, dans son prrêt du 26 avril 1815.</p>
+        <p><lb/>délinquant, sans un mandat du juge d'ins-<lb/>  de o oe de e o <lb/>as 181 la cour de Metz, per aet de<lb/>rot spres 4 ou ba ville cssan<lb/>La meilleur<lb/></p>
+        <figure type="decoration"/>
+        <p><lb/>marquer que le Ministre de la Guerre sera tou¬</p>
+        <p><lb/> par ces motifs exonéré<lb/></p>
+        <p><lb/> <lb/>l iniere</p>
+        <p ana="#zabanshenas_nci_0.7"><lb/>ro bi frécise que</p>
+        <p><lb/>or que la ville reste</p>
+        <p rend="labelled"><lb/>entièrement<lb/><lb/>Mre à traiter avec le département de la guerre<lb/></p>
+        <p><lb/>M</p>
+        <p><lb/>Consell voie cette proposition à Tunani<lb/></p>
+        <ab type="head"><lb/>Lostir demunde que cux des eleves bour¬</ab>
+        <p><lb/>égorie, soient privén du benefice de leur</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>devrait avolr hiou que sur un vote</p>
+        <p><lb/>-<lb/><lb/><lb/></p>
+        <p><lb/>Al est donné lecture de l'article 5 des statuts<lb/><lb/>rdecret du 24 octobre 1868, article ainsi<lb/></p>
+        <p rend="labelled"><lb/>ees seux premieres anes e<lb/>meres anne</p>
+        <p><lb/>och, Fuyu, Eamond, Mairo, Vacher, docode</p>
+        <p rend="structured"><lb/>G Creissant: Le Noa et Le Roy,<lb/>pustav</p>
+        <p ana="#zabanshenas_ina_0.6"><lb/> la <lb/><lb/>ident le Ce<lb/><lb/></p>
+        <p><lb/>municipal de Mor<lb/>et desire avoir une copie de la delibèration</p>
+        <p><lb/>Le Consell se réferant à sa detibérution en</p>
+        <p><lb/>périté agricole est regrettable, mais nou<lb/>Sensons que le mal pouvait être considé-<lb/>rablement atténué par la prévoyance des in-<lb/>téressés. Quand on sait combien un revire-<lb/>ment absolu de la température de l'année est<lb/>chose rare, c'est fort bien sans doute d'es<lb/>pérer que la Providence, ne voulant pas faire<lb/>les choses à demi, nous enverra juste à point<lb/>nne humidité régénératrice; muis il est mieu<lb/>ns x, Les gros fermern, gens positifs</p>
+        <p><lb/>La petite culture est générolement moins<lb/>dans l'intervention céleste, quelquefois<lb/>meme, comme c'est le cas. elle en montre<lb/>trop. Soit insouciance, soit crainte de<lb/>avisde que si le printemps et lé̂té avaient été<lb/>secs, l'antomne pouvait bien l'être aussi; elle<lb/> négligé de so ménager des navets en cul<lb/>ture dérobée, de semer la spergule, les col-<lb/>zas fourragers, la montarde, etc., ressources<lb/>qui nénnmoins permettent de retarder l'heure<lb/>ù l'on rendra visite aux greniers; aussi la<lb/>disette dont nous parions pèsera-t-elle lout<lb/>dement sur elle. li serait bon de lui appren-<lb/>nous traversons, elle a sous la main des ali<lb/>point précieux a la provision de fouerage<lb/>chauffer les fours, dans le Michi on les fait<lb/>offre encore l'avantage de preserver ces ani-</p>
+        <p><lb/>Dans les environs de Chitenu-Renard et<lb/>de Montargis, ou recueille en soût les bran¬<lb/>chies vortes des peuphers: sechees et mises<lb/>de frènes, de planes traitées de la mème fa<lb/>Ouest. Convenablement broyées, ses son<lb/>limentation de l'espèces bovine. En 1870.<lb/>lorsque l'invasion nous cut enlevé nos der¬<lb/>hières réserves de foin, nous nous somme<lb/>l'avons indiqué et mélange à de l'avoine. l'a-<lb/>fone était gouté avec quelque avidité par ce<lb/>animaux qui se maintinrent en excellente<lb/>condition pendant les quelques semaine</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>Le rendement nu baltage de cette mer¬<lb/>veilleuse récolte de blé depasse nos espé<lb/>rances, et tout seroit chez nous dans le meil¬<lb/>leur des mondes sans la pénurie des four-<lb/>tanguit, semble s'affiemer de plus en plus.<lb/>vons truversée a rendu le sol tellement<lb/>aride que les pluies sur lesquelles nousavions<lb/>pour rondre quelque vigueur à la végotation<lb/>des prairion naturellos ou artificielles. Leurs<lb/>rix du betad<lb/>maigre, d'est -a-dire des vuches dont les pos-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <p><lb/> e de</p>
+        <p><lb/>A Thouars seront internés les condamnés</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <head><lb/>CONSEIL MUNICIPAL</head>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_bar_0.9"><lb/>fonds ne<lb/>ois ctablissements du Refuge, du Calvaire et<lb/></p>
+        <ab><milestone unit="column" n="3"/><lb/>ource gallica.bnf.fr/Bibliothèque nationale de France<lb/>date du 10 Mai 1872, est d'ave<lb/>afoires existani ett</ab>
+        <pb facs="0006.xml"/>
+        <fw type="runningTitle"><lb/>L'Echo de Morlaix</fw>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>elairage à Trondonstin</ab>
+        <p ana="#zabanshenas_tsn_0.6"><lb/>M. le Maire a<lb/></p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7"><lb/>Etablissement d'une borne fontaine au Creou</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>bur létablissement d'une born</p>
+        <p rend="styled"><lb/>Hérision dde la comtmand de Mortais</p>
+        <p><lb/>licntins dounées par le Maire.<lb/>tenciern, hoancoup trop ne cont pas sufleam</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_bret-1244_0.2 #zabanshenas_lat_0.1">
+        <head><lb/>MOUVEMENT DE LA POPULATION</head>
+        <head ana="#zabanshenas_bcl_0.8"><lb/>Du 10 1 Septembre 174</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.4 #zabanshenas_pica-1241_0.3">
+        <ab><milestone unit="column" n="1"/><lb/>Pour teus les artíctes non rignés:</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <p rend="labelled" ana="#swadesh-fr_poit-1241_0.5"><lb/>francs, et pr le 1.200 fr.</p>
+        <p><lb/><lb/>rendu par le Teibanal civil de Mortaix, le qua-<lb/>torze soût mil huit cent soixante-quatorze,<lb/>mologuant une delibération du conseil de fa-<lb/>mille, des mineurs ci après dénommés, tenue<lb/>en la justice de poix du canton de Landivisiau,<lb/>le huit juillet mil huit cent seixante-quato,</p>
+        <p rend="styled"><lb/>A la requête de :</p>
+        <p><lb/>Matie-Jranne Miogam veuve en premières<lb/>noces de Martia Coei, épouse actuellement as-¬<lb/>sistée et autorisce de Nicoles Bouroullec, tutrice<lb/>et co-tuteur de : 4° François Coat, agé de seize<lb/><lb/>2° Marie-Françoise Coat, âgée de onze<lb/>ans ; 3e Gabriel Coat, Agé de sept ans, enfants<lb/><lb/>mineurs lssus du mariage de ladite Marie-<lb/>Jeanpe Mingam avec ledit Martin Coat, demen-<lb/>rant tous à Praon-Yven-Querné, en Plouné-<lb/>venter, et y domieillés</p>
+        <ab type="head"><lb/>M' ADMAND CLOAREC, tOué.</ab>
+        <p><lb/>septembere 181<lb/></p>
+        <p><lb/>Enregistré ù Morloix, le dix-huit septembre<lb/>; follo<lb/>cinquante centimes, décimes trente-huit cen-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <head><lb/>DE BIEITS DE MIEURS</head>
+        <p><lb/>geuel vingt-deux Octobre<lb/>cent solxante quatorze.<lb/>l'etode et par le ministère<lb/>de Mr GOURMIELON, Notaire<lb/>l'adjudication publique des<lb/>Immeubles dont la designation su</p>
+        <ab><lb/>EN LA COMMUNE DE PLOLNEVENTER</ab>
+        <p><lb/>Un CMAMP de terre laboarabie, nomne<lb/>Pare-an-llus, figurant au plan cadastral sec<lb/>tion A, sous le numero a<lb/>nance de cinquante-cinq ares cinquante cen-<lb/>tiares; il est borné su<lb/>Lesneven, au midi par terre<lb/>Jean, au levant par la route de Lexneven,<lb/>conchant par les numéros 641 et 642 ei-après,<lb/>et par terre joule par Le Bian.</p>
+        <p><lb/>te francs, e. 1.200 fr.</p>
+        <ab type="head"><lb/>EN LAPITE COENTENE DE</ab>
+        <ab type="head"><lb/>Au même terroir de Kerilien</ab>
+        <p><lb/>Un CHAMP, terre lebourable, nomme<lb/>Parc-an-fius, figurant au pian cadastral, see-<lb/>oe A. sous le numéro 641,<lb/>nnce de vingt-sept ares soixnte dix cent rs,</p>
+        <p><lb/>Il est borné nu nord, par la<lb/>route de Lesnesen, au levaet<lb/>par le premier lot, au midt</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Il a ses fossés nord et midi<lb/>Autre CRAMP, terre<lb/>labourable, nommé Parc-an¬<lb/>Hus, figurant au plan cadas-<lb/>trai section A, sous le numéro<lb/>641, pour une contenance de</p>
+        <p><lb/> est borné au nord pat<lb/><lb/>et au couchant par terre jou<lb/><lb/>par Le Bihan, au levant<lb/>ce pretier lot et l'articte pré-</p>
+        <p><lb/>Total de la contenance du</p>
+        <p rend="labelled"><lb/>elot</p>
+        <p ana="#zabanshenas_srd_0.8"><lb/>su<lb/> e mnt Septomira<lb/><lb/>reaire à Morinix<lb/><lb/><lb/>xante quatorze, folio 35, verso, case<lb/></p>
+        <ab><lb/>Signé: GAUTHIER.</ab>
+        <p ana="#zabanshenas_lin_0.9"><lb/>a eté formé une SOCIETÉ en NOM<lb/>DSTECOM</p>
+        <p><lb/>eurnta Me. rue de Colse, N</p>
+        <p><lb/>M. Aiberi-Rodorant a Morleis, u<lb/>le la Voie d'Acces, jant à Morlais, ue<lb/></p>
+        <p><lb/>mence le sept Septembre<lb/>mit huit cent snrante-quatorze et finira<lb/>sept Septembre mil huit cent quatre vingt-neuf</p>
+        <p><lb/>commerciale sera: GRAL.L. et</p>
+        <p><lb/>ESSENETERciale sera oussi: GRALL et</p>
+        <p><lb/><lb/>rue de la Voie d'Acces de la Gare, No</p>
+        <p><lb/>Le Capital social est de soixante mille<lb/>fomnen: trente mille franes fourni<lb/>nir par M. Gnart. rente milte francs a four-</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Expéditions de l'acte de Société ont été de¬<lb/>posées: l'un au Greffe de ln Justice de poir de<lb/>Moriaix, et l'autre au Greffe du Tribunal de<lb/>Commerce de Morlaix, un même jour, dix sept¬<lb/>sept Septembre mil huit cent soixante-quatorze.<lb/></p>
+        <figure type="decoration"/>
+        <ab><lb/>Morlaix, Imprimerie de J. HASL.E.</ab>
+        <note>
+          <p rend="styled"><lb/> griuomnge</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>Aux Enchères publiques</head>
+        <p rend="styled"><lb/>DE CESSATION DE COMMERCE</p>
+        <p rend="labelled"><lb/>samedi 26 Septembre 1874,<lb/>oit heures du matin,<lb/>ministere de M' DOURVER,<lb/>Moriaix, procédé au domielle de<lb/>Monsieur Louis Dagoy, commnerçant pisee de<lb/>Viarmes, en cette ville à l<lb/>et dernier encherisseur de Marchandises telles<lb/>que Lainages, Camisoles en laines et en coton<lb/><lb/>insi que de quelques Objets Mobiliers, au<lb/>comptant et 5 0jo en sus du prix d'adjudication,<lb/>Cette vente a été autorisee<lb/>Tribenai de Commeree de Morlaix, en date du<lb/>14 de ce mois, enregistré.</p>
+        <ab><milestone unit="column" n="2"/><lb/>ENGRAISBONDY<lb/>es. qual som<lb/>POUDRETTE-ENGRAIS RICHE<lb/>Vente avec garantie et sur analyses. — Envoi sur demande de la brochure d'instruction.<lb/>Dépôt à Landerneau, chez M. Paul KERIEN.</ab>
+        <figure/>
+        <ab><lb/>Le MONITEUR de la BANQUE etdela BOURSE<lb/>JOURNAL. FINANCIER (7 anDée) PARAISSANT TOUS LES DIMANCHES<lb/>LISTE OFFICIELLE DE TOUS LES TIRAGES<lb/>Renseignemenis complets sur Emprunt d'Etat, Actions, Obligations, etc.<lb/>a fr. par an pour l'aris et les Départements. En mandat ou timbres-poste, 7. rue Lafoyette, Paris.<lb/>nnements d'essai, po</ab>
+        <note>
+          <p rend="styled"><lb/>En Mairie, à Morlaix, le 23 Septembre 1874.<lb/>Vu pour legalisation de la tinature ci-c</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_uzb_0.6">
+        <ab><lb/>A va<lb/>UN CHIEN COUCHANT</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.4">
+        <ab><milestone unit="column" n="3"/><lb/>S'adresser au Bureau du Journal.9</ab>
+        <figure type="decoration"/>
+        <ab><lb/>UNE ÉTUDE DE NOTAME<lb/>dans l'arrondissement de Morlaix<lb/>BACHLATEA POUN LK PALEMENT</ab>
+        <p rend="heading"><lb/>A VENDRE</p>
+        <p rend="heading"><lb/>POLR CAUSE DE DÉPART</p>
+        <p><lb/>Une Jument bale e<lb/><lb/>un Brench omnibus,<lb/>ane Victoria, une Charrette sve<lb/></p>
+        <p><lb/>LOWER, rue de Ploujean, 17, une<lb/>BMaison avec Robinet d'esu à boire, e<lb/>ée de Cave, Bucher, trois Chambres avee<lb/>Cabfets, deux Mansardes et Grenler ; prix</p>
+        <p><lb/>Sadre AM. de LA VIESBRET. 24</p>
+        <p rend="heading"><lb/>A YREDRR</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/> dans le jardie du </p>
+        <ab><lb/>epd, </ab>
+        <figure type="decoration"/>
+        <ab ana="#zabanshenas_fr_0.7"><lb/><lb/>rile est adherente et itisite,<lb/>Elle est adherente et iolpe<lb/>aussi dorne-t-elle en teins<lb/>une fratcheur et une beauté naturelles.<lb/><lb/></ab>
+        <ab ana="#zabanshenas_som_0.6"><lb/>GOUVERNEMENT DU PÉROU<lb/>DREYFUS PRERES &amp; C<lb/>21, BOULEVARO HAUSSMANN.<lb/>GUANO<lb/>DU PEROU<lb/><lb/>GUANO DISSOUS<lb/></ab>
+        <figure/>
+        <figure/>
+        <figure/>
+        <ab><lb/>irce gleque aorale de Franc</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

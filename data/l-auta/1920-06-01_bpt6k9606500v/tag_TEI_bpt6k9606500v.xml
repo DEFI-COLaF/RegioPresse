@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9606500v</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1920-06-01">1920</date>
+          <idno type="ARK">bpt6k9606500v</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9606500v</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pap_0.8"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.6">
+        <div ana="#swadesh-fr_fr_0.9">
+          <pb facs="0001.xml"/>
+          <fw type="runningTitle"><lb/>NOUVELLE SÉRIE No 29</fw>
+          <ab ana="#zabanshenas_pap_0.8"><lb/>Que bufo un cop cado mes<lb/>ORGANE DE LA SOCIÉTÉ</ab>
+          <note type="handwritten"><lb/>Juin 1920</note>
+          <ab><lb/>LES TOULOUSAINS DE TOULOUSE</ab>
+          <figure type="decoration"/>
+          <p rend="styled"><lb/>Réunion générale mensuelle le 12 Juin, à 8 h. 30 du soir,<lb/>à la Chambre de Commerce franco-espagnole. Entrée 3, allée<lb/>Jean-Jaurès.</p>
+          <p><lb/>Ordre du Jour : CAUSERIE de M. Mesplé, sur le peintre<lb/>Alexandre Serres.</p>
+          <figure type="decoration"/>
+          <p><lb/>Le Dimanche 13 Juin, la société visitera les Arènes romaines<lb/>et le Château de Saint-Michel-du-Touch, sous la Direction de<lb/>M. Chalande.</p>
+          <p><lb/>Rendez-vous a 9 h. 30 aux Arènes (tramway à 9 heures, place<lb/>Esquirol, Blagnac ou Colomiers. Dans ce dernier cas descendre à<lb/>Purpan).</p>
+          <p><lb/>Le Dimanche 20 Juin, la société visitera le Salon des Artistes<lb/>Méridionaux, sous la direction de M. J.-R. de Brousse.</p>
+          <p><lb/>Rendez-vous à 10 heures, dans la cour de l’Ecole des Beaux-Arts.<lb/>Entrée rue du Tabac.</p>
+          <figure type="decoration"/>
+          <figure type="decoration"/>
+          <p rend="heading"><lb/>La Vie de la Société</p>
+          <figure type="decoration"/>
+          <p><lb/>Etant donné le retard considérable survenu dans cette publication, nous nous<lb/>voyons obligé pour cette fois, et à seule fin de nous mettre à jour, de publier cette<lb/>ehronique réduite à sa plus simple expression : un titre et un nom.</p>
+          <p ana="#zabanshenas_fr_0.6"><lb/>Nous prions nos lecteurs de bien vouloir nous excuser et nous les assurons que<lb/>dès le prochain Auta (qui va paraitre mensuellement) ils retrouveront le résumé<lb/>habituel de nos conférences et de nos promenades.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

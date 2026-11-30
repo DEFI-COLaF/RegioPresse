@@ -1,0 +1,551 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Cassaïre</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k61559259</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Cassaïre : eis bouèneis pèços prouvençalos et à tout escrit francès sur la Prouvençou / [dir. Marius Feraud]</title>
+          <publisher>M. Feraud (Marseille)</publisher>
+          <date when="1864-03-20">1864</date>
+          <idno type="ARK">bpt6k61559259</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k61559259</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.5"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-25">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0002.xml"/>
+        <milestone unit="page" n="506"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>(2) Une ceinture.<lb/>il a en 1856 publié une édition complète de ses Chansons pro-<lb/>vençales.</ab>
+        <figure type="decoration"/>
+        <p><lb/>Un instant !... Sans doute l'idiòme provençal est condamné à<lb/>périr dans notre unité littéraire; le franciot nous a conquis:<lb/>c’est fini. Que la fontaine de Vaucluse murmure sa poétique élé-<lb/>gie; la tradition est brisée; sera-t-elle perdue pour nous? Oh!<lb/>certes, je suis attaché de toutes les forces de mon âme à notre<lb/>Provence, mais je m'incline devant la fatalité des choses; je sais<lb/>qu’elle a été morcelée en départements, et tous mes regrets se-<lb/>raient impuissants à ressusciter ma bien-aimée Provence; j'en<lb/>accepte le deuil. Nous marchons à la plus monotone des unifor¬<lb/>mités sous l'influence de nos idées modernes; et je subis l'avenir;<lb/>aous allons à l'unité littéraire, elle est mème accomplie; soitt ne<lb/>parlons plus du passé comme règle du présent. Sic fata!...</p>
+        <p><lb/>Mais le passé sera-t-il infécond pour nous ? N'a-t-il pas au moins<lb/>son droit à l'histoire et même à notre reconnaissance? Le dédain<lb/>que professent nos parvenus pour notre idiôme, en souillerons-<lb/>nons la mémoire de notre splendide Provence? Non ! et mille fois<lb/>non. J'en atteste les travaux patients auxquels se sont voués des<lb/>hommes d’élite, j'en atteste le mouvement qui se produit à l’heure<lb/>qu'il est dans les esprits sous l'influence des sociétés académiques.<lb/>Si le latin m'intéresse, et si le grec fait partie du bagage de mon<lb/>instruction universitaire, notre idiôme me touche de plus près, et<lb/>je n'ai pas à oublier que je suis Français et Provençal avant<lb/>d’être Grec ou romain, comment donc resterions-nous indifférents<lb/>en présence du passé de notre langue?</p>
+        <p><lb/>Il importerait que l'étude de ce passé entrât pour quelque chose</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-continued">
+        <ab ana="#zabanshenas_wln_0.7"><milestone unit="column" n="2"/><lb/>dans l'instruction classique de notre jeunesse.</ab>
+        <p><lb/>Permettez donc, lecteur, que je vous demande un moment de<lb/>bienveillante attention pour vous entretenir de poésies proven¬<lb/>cales ; je vous préviens d'avance, si un pareil attrait peut tenter<lb/>votre esprit, que j'ai à vous parler d’un poète sérieux qui a su<lb/>admirablement saisir les derniers traits de notre idiôme condam-<lb/>né: et c’est en quoi Victor Gélu mérite une lecture approfondie.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>C’est plus qu’un poète, c’est un historien.</p>
+        <p><lb/>C'est un témoin.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Et surtout pas de confusion; c'est le moment de le dire : cer¬<lb/>tains enthousiastes maladroits ont vu dans Victor Gélu une espèce<lb/>de chansonnier banal, un chantre de guinguettes ; d’autres en ont<lb/>fait je ne sais quel rauque tribun, une sorte de rimailleur égali-<lb/>taire. Victor Gélu n'est rien de tout cela; c’est un artiste pro-<lb/>fond, vrai, sérieux, convaincu: son pinceau vigoureux a pris sur<lb/>de fait des scènes populaires dans leurs robustes réalités ; mais le<lb/>poète a toujours respecté la Muse. Depuis quand Rembrandt vaut-<lb/>il moins que Mignard?</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Finissons-en donc avec toutes les conventions stupides. Notre<lb/>littérature de boudoir nous aurait-elle affadi l'esprit et le cœeur au<lb/>point de ne plus pouvoir supporter la mâle vigueur d’un poète?<lb/>en sommes-nous revenus aux ruelles des Précieuses ? L'immoralité<lb/>seule de la pensée sera-t-elle excusée sous le déguisement d’un<lb/>style moisi de parfums?</p>
+        <p><lb/>Victor Gélu a fait des chansons, c'est-à-dire de petits drames;<lb/>ses héros parlent le provençal, un idiôme qu’on ne retrouve plus<lb/>que dans le populaire; quel langage devait-il leur prèter, sinon<fw type="digitisation-artefact"><lb/>lica.bnf.f/Bib</fw><lb/>leur propre langage? Pouvait-il déguiser ses portefaix, ses tonne-<lb/>liers, son Pégou, etc., en Tircis? Victor Gélu a eu raison de ne<lb/>pas enrubaner ses portraits, qui seraient devenus ridicules. Cha-<lb/>que personnage s'exprime avec sa vérité locale; il est naturel, il<lb/>est frappant.</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>M'en mouestret un! — Eh ! qu'ero? — Ero un siblet.</ab>
+        <lg>
+          <l><lb/>Oui, cade jour ai leis aurilhos plenos</l>
+          <l><lb/>D’uno cansoun emplido finqu’au bout</l>
+          <l><lb/>De mirlitouns, mirliti, mirlitenos....</l>
+          <l><lb/>Que touteis diaz et mais rediaz pertout,</l>
+          <l><lb/>Sabi pas troou se l’ooujest que si noumo</l>
+          <l><lb/>Un Mirlitoun, countent fouesso amarours;</l>
+          <l><lb/>Va saurai ben; nen farai part à Roumo:</l>
+          <l><lb/>En esperant, taisaz-vous per toujours. »</l>
+        </lg>
+        <lg>
+          <l><lb/>Entandooument, lou brave predicaire</l>
+          <l><lb/>Auvent miech-jour, s'encamino à l'houstau ;</l>
+          <l><lb/>Eici siet dich, lou mies de soun affaire</l>
+          <l><lb/>Ero d'anar ben emplir lou fanau.</l>
+          <l><lb/>En arribant, Clero, sa domestiquo,</l>
+          <l><lb/>Lou reçubet d’un er tout enterdich ;</l>
+          <l><lb/>Et la resoun d’ello-mume s'expliquo:</l>
+          <l><lb/>Clero sabiet tout ce que s'ero dich.</l>
+        </lg>
+        <lg>
+          <l><lb/>Messiro Doffo en viant Clero que courre</l>
+          <l><lb/>Et que li fa la breguo de canteou,</l>
+          <l><lb/>Li dis en riant : — Ount'as croumpat lou mourre</l>
+          <l><lb/>Que v'hui mi fas ?... nen resti rababeou.</l>
+          <l><lb/>Clero respouende: — Ah! se vous fau la trouncho,</l>
+          <l><lb/>Es pas per ren: siaz esta ben marrid'</l>
+          <l><lb/>A vouestre prone avez coumpli la jouncho;</l>
+          <l><lb/>Eis mirlitouns de vous cadun a ri.</l>
+          <l><lb/>Li soungeaviaz, quand avez fach defenso</l>
+          <l><lb/>De leis cantar, eme tant de mespres?</l>
+          <l><lb/>Dins aqueou cant li vieou pas ges d'oouffenso,</l>
+          <l><lb/>N'avez parla senso saupre ce qu'es.</l>
+          <l><lb/>Un mirlitoun, tenez, es ma Janetto (1),</l>
+          <l><lb/>Un beou riban, un noux, un estiblet (2),</l>
+          <l><lb/>Et l'autre jour meste Toni Garetto</l>
+        </lg>
+        <p rend="labelled"><lb/>(1) Un cœur en or.<lb/>Viaz qu'un siblet a ren de coundamnable.</p>
+        <lg>
+          <l><lb/>— Mai, qu'es que dies ! s'escreido lou cura;</l>
+          <l><lb/>A cooup segur es un tour trooup blamable</l>
+          <l><lb/>Que mume v’hui sera leou repara.</l>
+          <l><lb/>Es per acò qu'en sourtent de l'egliso</l>
+          <l><lb/>Ai vist leis gens que souto nas risient;</l>
+          <l><lb/>Aro li sieou, risient de ma soutiso;</l>
+          <l><lb/>Per ieou, Signour, que fouarto counfusien!—</l>
+        </lg>
+        <lg>
+          <l><lb/>Lou cura dino et Clero lou gascouno</l>
+          <l><lb/>Sus soun sermoun tout de long dan repas;</l>
+          <l><lb/>Au darrier cooup de vespros que resouno,</l>
+          <l><lb/>S'hissoun toueis dous et s'en van à grand pas.</l>
+          <l><lb/>Au moument dich, moussu Doffo es en chero,</l>
+          <l><lb/>Moucho, toussio, escuro seis grapaus,</l>
+          <l><lb/>Si viro ben en presenço de Clero,</l>
+          <l><lb/>Et descadaulo eme aquesleis prepaus :</l>
+          <l><lb/>— Eston matin. en cresent de ben faire.</l>
+          <l><lb/>V'ai defendu de dire uno cansoun</l>
+          <l><lb/>Qu'auvieou toujours cantar dins lou terraire,</l>
+          <l><lb/>Qu’a per refrin Mirliti, Mirlitoun;</l>
+          <l><lb/>Meis chiers enfants, senso saupre ce qu'ero.</l>
+          <l><lb/>V'aviou priva d'un plesir innoucent ;</l>
+          <l><lb/>Rieou de ma gaffo et rieou de ma coulero;</l>
+          <l><lb/>Cantaz, cantaz autant que vous counvent!</l>
+          <l><lb/>Lou Mirlitoun, siet dich senso repliquo,</l>
+          <l><lb/>Es pus poulid que ce que lou cresieou ;</l>
+          <l><lb/>Nen sieou segur: Clero, ma domestiquo,</l>
+          <l><lb/>Apres dina m'a fach veire lou sieou.</l>
+        </lg>
+        <p rend="dateline" ana="#zabanshenas_fr_0.6"><lb/>Les Chartreux, janvier 1864.</p>
+        <ab><lb/>L. PICHE.</ab>
+      </div>
+      <div>
+        <pb facs="0003.xml"/>
+        <milestone unit="page" n="507"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <head><lb/>LOU TENCHURIER.</head>
+        <lg>
+          <l><lb/>Un tenchurier, au tour de soun peiroou,</l>
+          <l><lb/>En retegnent quaucaren de pas noou,</l>
+          <l><lb/>Tout espantat, vis sa tenchuro</l>
+          <l><lb/>Qn'au luego d'estre bluro</l>
+          <l><lb/>Es verdo. Oh! dis, mais qu'es acò ?</l>
+          <l><lb/>L'ai pas mens mes que d'indigò;</l>
+          <l><lb/>Tau fet mi trebouero la testo.</l>
+          <l><lb/>Soun pichoun apprendis, à lengo toujours lesto,</l>
+          <l><lb/>Li respouende:— Patroun, mais vous, tant fouart ouvrier,</l>
+          <l><lb/>Qu’en sus d’estre bouen tenchurier</l>
+          <l><lb/>Siaz encaro chimisto,</l>
+          <l><lb/>Troubaz la cauvo tant requisto</l>
+          <l><lb/>De veire blound ce qu'avez tegnut brun:</l>
+          <l><lb/>Seriaz à pardounar mens vous que pas degun;</l>
+          <l><lb/>Quand m'avez dich mais que d'un viagi</l>
+          <l><lb/>Que lou mesclagi</l>
+          <l><lb/>Dau negre eme dau blanc fant gris.</l>
+          <l><lb/>Dounc s'es ansin, iou siou d'avis</l>
+          <l><lb/>Qu'a toumbat dins vouestro tenchuro</l>
+          <l><lb/>Quauque ingredien qu'aura devessat sa naturo.</l>
+          <l><lb/>— Es tu, mourveloux! poulissoun!</l>
+          <l><lb/>Que l'as mes quaucaren? — Nani, nani, patroun;</l>
+          <l><lb/>Mais saurez que Joouset vouestre premier garçoun,</l>
+          <l><lb/>Souvent per estudiar, un quart d’houro s'estremo</l>
+          <l><lb/>Dins la chambro de vouestro fremo,</l>
+          <l><lb/>Et qu’ensemble despuis huech jours</l>
+          <l><lb/>Assageount d’inventar de nouvelleis coulours,</l>
+          <l><lb/>Vo tout au mens quauquo nuanço.</l>
+          <l><lb/>Hui pareis qu'ant agut la chanço</l>
+          <l><lb/>De brassar quauquo droguo, et que dau vasistas</l>
+          <l><lb/>Nen es un pau toumbat. Oh ! patroun, ve, gueiraz!</l>
+          <l><lb/>Es de jaune ! N'avez talament sur la testo</l>
+          <l><lb/>Que me semblo de veire un paquet de ginesto.</l>
+        </lg>
+        <p><lb/>Gélu est un arttste profond: il n’y a peut-être pas un trait dans<lb/>chacune de ses poésies qui ne soit étudié, calculé ; il sait la place<lb/>qu'il convient de donner à l'expression de sa pensée avec autant<lb/>de sûreté qu’un peintre sait ménager le meilleur jour à ses toiles.<lb/>Il possède au plus haut degré la puissance du rhythme, et cette<lb/>faculté m'a vivement saisi : dans le Credo de Cassian; chaque<lb/>strophe présente un magnifique crescendo, l'harmonie grandit d'un<lb/>vers à l’autre pour éclater au dernier avec tout l’éclat d'un ly-<lb/>risme enthousiaste. Ecoutez la musique de Vuousé Megi; je vous<lb/>défle de lire toutes ces odes sans les chanter, et sans en même<lb/>temps remarquer la bonhomie et l'énergie, la tendresse et la vi-<lb/>gueur du poète.</p>
+        <p><lb/>Gélu a donné le plus éclatant démenti à ceux qui soutenaient<lb/>que notre langue pouvait à peine supporter le sonnet et l'ydille ;<lb/>il est âpre, il est critique, il est doux, il est grand : il est toujours<lb/>poète inspiré.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Lisez ses chansons. Et que serait-ce encore si vous l'entendiez?<lb/>Il lit comme personne au monde; il lit comme il écrit et comme<lb/>il chante de sa voix bien timbrée. Il fit dire à Jasmin, après avoir<lb/><lb/>lu une de ses poésies: « Oh! monsieur, je n'avais jamais bien<lb/>senti que j'étais un grand poète, je viens de le comprendre en<lb/>vous entendant.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.8">
+        <head><lb/>UN PROUVENÇAU</head>
+        <head><lb/>Au Felibre de la Caussano.</head>
+        <lg>
+          <l><lb/>Oou vé! t'aviou pas enca vis,</l>
+          <l><lb/>Beou Felibre de la Caussano !....</l>
+          <l><lb/>M'estouno pas ; dins toun pays</l>
+          <l><lb/>Mounto leou la marrido grano.</l>
+        </lg>
+        <lg>
+          <l><lb/>Cresiou coumo leis bouaneis gens</l>
+          <l><lb/>Counouisse touteis li felibre.</l>
+          <l><lb/>Ah! pas mais! coumo de pignens</l>
+          <l><lb/>Nen regrio de tout calibre.</l>
+        </lg>
+        <lg>
+          <l><lb/>Connouissiam aqueou di Poutoun.</l>
+          <l><lb/>Di Jardin et de la Miougrano,</l>
+          <l><lb/>De Bello-Visto, di Meloun,</l>
+          <l><lb/>Mais pas aqueou de la Caussano.</l>
+        </lg>
+        <lg>
+          <l><lb/>Salut au bel ambassadour</l>
+          <l><lb/>Mandat per la santo sequello!...</l>
+          <l><lb/>Salut au felibre auratour</l>
+          <l><lb/>Qu'an destaca de la favello...</l>
+        </lg>
+        <lg>
+          <l><lb/>Et qu t'a dich que n'aviam gès</l>
+          <l><lb/>De felibre de touto meno?...</l>
+          <l><lb/>Eici soun samenas espès,</l>
+          <l><lb/>La pauro Marsilho n'es pleno.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="styled"><milestone unit="column" n="2"/><lb/>(Moucheron),</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.7">
+        <head><lb/>CHRONIQUES SALONAISES</head>
+        <figure type="decoration"/>
+        <ab><lb/>Par Louis GIMON</ab>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#swadesh-fr_pica-1241_0.6"><lb/>(Suite.— Voir le n^o 414).</p>
+        <ab type="head"><lb/>CHAPITRE XI.</ab>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Nouvelles tentatives de François Ier sur le Milanais. — Invasion de</l>
+          <l><lb/>Charles-Quint en Provence. — Mort du Dauphin. — Lettres patentes</l>
+          <l><lb/>de François Ier au sujet de l'état consulaire de Salon et des armoiries</l>
+          <l><lb/>de la ville.— Enceinte fortifiée des faubourgs de Salon.</l>
+        </lg>
+        <ab type="head"><lb/>1535 à 1550.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>François Ier avait perdu en la personne de Clément VII, le<lb/>meilleur de ses alliés. Ce pape, quand la mort le surprit, nego-</p>
+        <lg>
+          <l><lb/>La chimio a resoun: jaune eme blur fant vert.</l>
+          <l><lb/>Mais qu'avez dounc, patroun? Semblaz à l'Ucifer,</l>
+          <l><lb/>Lou blanc de vouestreis uils dintre lou sang s'encauno:</l>
+          <l><lb/>Es parço que Joouset v'a fach de coulour jauno?</l>
+          <l><lb/>Se dous soous de safran causoun parier malhur.</l>
+          <l><lb/>Huroux lou tenchurier que li vis que de blur.</l>
+        </lg>
+        <ab><lb/>Me FERAUD.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Lisez-le donc. Vous trouverez à la fin de son volume un glos¬<lb/>saire, sous lequel il vous donne lui-mème la clé de notre langue<lb/>oubliée; mais en mème temps. il vous y raconte avec beaucoup<lb/>d’esprit et de charme des anecdotes séduisantes.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>C'est avec regret que je m'interdis le plaisir d’entreprendre l'a-<lb/>nalyse de l'œeuvre de notre poète; mais je ne puis pas sortir du<lb/><lb/>cadre que je me suis imposé en créant dans notre journal les<lb/>silhouettes, plus difficiles peut-être à peindre que ne saurait l'ima-<lb/>giner mon lecteur.</p>
+        <ab><lb/>STACK<fw type="digitisation-artefact"><lb/>allica.bnf.fr / Bibliothèque nat</fw></ab>
+        <pb facs="0004.xml"/>
+        <milestone unit="page" n="0"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <lg>
+          <l><lb/>Avem G..., P... et cœtera...</l>
+          <l><lb/>Mais d'un que coumo neographo,</l>
+          <l><lb/>Se vouas louchar ti toumbara</l>
+          <l><lb/>Sus la questien de l'orthographo.</l>
+          <l><lb/>L'un ti dira per darrier mot:</l>
+          <l><lb/>Vouali cantar que la canailho.</l>
+          <l><lb/>Leis autreis sabonn que l'argot</l>
+          <l><lb/>De Sant-Jean vo de la peissailho.</l>
+          <l><lb/>Tu, felibre descaussanat,</l>
+          <l><lb/>Puisque sies ounte ero Petrarquo.</l>
+          <l><lb/>Digo au pouelo passiounnat</l>
+          <l><lb/>Que t'ajude à menar ta barquo.</l>
+        </lg>
+        <lg>
+          <l><lb/>Ti creses parlar prouvençau!</l>
+          <l><lb/>Coumladin, ta croio t'engano!</l>
+          <l><lb/>As mes lou ped dins lou mourrau,</l>
+          <l><lb/>Vo ben as trapiat la caussano.</l>
+        </lg>
+        <lg>
+          <l><lb/>T'ai pres mesuro de lhabit...</l>
+          <l><lb/>Mais se voues dins la caravano</l>
+          <l><lb/>Passar per un homme d'esprit,</l>
+          <l><lb/>Leisses pas veire ta caussanno.</l>
+        </lg>
+        <ab type="head"><lb/>BARJOMAOU.</ab>
+        <lg>
+          <l><lb/>A nouesteis jùès a pres lissoun,</l>
+          <l><lb/>Per aver. dedins sa brouchuro,</l>
+          <l><lb/>Tant ben ramplit d'après naturo,</l>
+          <l><lb/>Lou fin role doou tirassoun</l>
+          <l><lb/>Que se vicutoulo dins l'ourduro.</l>
+        </lg>
+        <ab><lb/>2.2</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>LOU TIRASSOUN.</p>
+        <lg ana="#zabanshenas_viva-1235_0.7">
+          <l><lb/>Dins At, quant un escamoutagi</l>
+          <l><lb/>Fouguet noumat leis Juès flouraux,</l>
+          <l><lb/>Sabez touteis en que lengagi</l>
+          <l><lb/>Roumanio, escumant de ragi,</l>
+          <l><lb/>Escrivet eis messiès Artaud.</l>
+          <l><lb/>Un cadet d'Aix, vesent soun libre,</l>
+          <l><lb/>Diguet subran : Aqueou felibre</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.6">
+        <ab><milestone unit="column" n="2"/><lb/>— Noun, noun, noun.</ab>
+        <ab type="head"><lb/>LOU CHIN-NANA-POUN!<lb/>CANSOUN.<lb/>Eis Felibres d'Avignoun.</ab>
+        <ab type="head"><lb/>ER: Des Filles de Marbre.</ab>
+        <lg>
+          <l><lb/>Aimaz-ti, braveis felibres,</l>
+          <l><lb/>La rimo vo la resoun,</l>
+          <l><lb/>Aimaz-ti, deis autonrs libres</l>
+          <l><lb/>Aguer lou lusent renoum?</l>
+          <l><lb/>Dins la lenguo deis troubaires,</l>
+          <l><lb/>Eis mots tant harmonious,</l>
+          <l><lb/>Aimaz-ti, finots coumpaires,</l>
+          <l><lb/>Faire de vers plens de gous?</l>
+        </lg>
+        <lg>
+          <l><lb/>— Eh ! qu'aimaz-ti, cadenoun?</l>
+          <l><lb/>Ni la lengo deis troubaires,</l>
+          <l><lb/>Ni la rimo, ni leis cants,</l>
+          <l><lb/>Ni la resoun deis bouens fraires</l>
+          <l><lb/>Que vous ant pouarju leis mans...</l>
+        </lg>
+        <p rend="labelled"><lb/>— Chin-chin, na-na, poun-poun !<lb/>Vaquit ce qu’aimo Avignoun.</p>
+        <lg>
+          <l><lb/>Aimaz-ti faire revieoure</l>
+          <l><lb/>Lou gay-saber et seis lais,</l>
+        </lg>
+        <ab><lb/>e gallica.bnf.fr / Bibliothèque nationale<lb/>de</ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.6">
+        <ab><lb/>François Sforce, que le pape et l'Empereur avaient autrefois<lb/>ciait auprès de l'empereur l'investiture du Milanais au profit du<lb/>prince Henri, duc d'Orléans. Désormais il ne fallait plus compter<lb/>sur le bon-vouloir de Charles-Quint.</ab>
+        <p><lb/>La possession du Milanais avait toujours été le rêve de François<lb/>"; mais c'était aussi sa pierre d'achoppement. Plus cette province<lb/>lui est disputée, et plus il s’opiniâtre à sa conquête. Les contra-<lb/>riétés, les humiliations et les immenses sacrifices qu’elle lui coûte,<lb/>au lieu de le décourager, ne font qu’irriter ses désirs. Ainsi, déses-<lb/>pérant, après la mort de Clément VII, de l'obtenir par la voie<lb/>des négociations, il entreprend de l'avoir par la force des armes.</p>
+        <p><lb/>investi du Milanais, étant mort, depuis peu, sans enfants, le<lb/>roi de France trouve l'occasion favorable pour faire valoir ses<lb/>prétentions sur ce duché devenu vacant. Il demande, au duc de<lb/>Savoie, Charles III, le passage dans ses états; mais celui-ci,<lb/>déjà contrarié du voisinage d’un pays puissant comme la France<lb/>du côté de la Provence et du Dauphiné, ne se souciait guère de<lb/>l'avoir encore pour voisin en Italie. C'est pourquoi il diffère de ré-<lb/>pondre et s'entend avec l'empereur pour s'opposer ensemble aux<lb/>projets ambitieux du roi de Françe. François Ier, soupçonnant ces<lb/>mauvaises dispositions à son égard, quoiqu'il n’en ait pas des<lb/>preuves évidentes, envoie des troupes pour s'emparer des états du<lb/>duc de Savoie, dont la conquête devait lui ouvrir celle de Milan,<lb/>Il prend. pour prétexte de son invasion, le retard que l'on met<lb/>à le satisfaire des droits de Louise de Savoie, duchesse d'Angou¬<lb/>lème, sa mère.</p>
+        <p><lb/>La Bresse et la Savoie furent envahies en peu de temps. Char-<lb/>les III, traqué dans ses états, alla se réfugier à Verceil avec sa<lb/>Tamille et tout ce qu'il avait de plus précieux.</p>
+        <p><lb/>L'Empereur, ne se dissimulant pas que l'entreprise des Fran-<lb/>çais en Savoie est dirigée sur le Milanais, traverse le Piémont<lb/>avec une armée formidable et vient tomber sur la Provence. II<lb/>passe le Var, le 25 juillet 1536, à la tête de dix mille chevaux et<lb/>de quarante mille hommes d’infanterie, auxquels s’étaient jointes<lb/>les troupes du duc de Savoie. Dans le même temps, André Doria,<lb/>parti de Gênes avec une flotte de cent voiles, s'avançait vers An¬<lb/>tibes. " L'an 1536, " dit Honoré de Valbelle, p. 424, « et lo jort<lb/>de sanct Jaume, l'Emperador passet lo Var ambe toto sa puis-<lb/>sanso, et si venguet lojar pres de Grasso, et son armado de mar<lb/>que eron cent vellos, tant latinos que caracos, vengueron à Anti¬<lb/>bol, Canos, Napollo, et prengueron fins à Hyeros, tot al long de<lb/>la marino.</p>
+        <p><lb/>Il y avait dejà plusieurs mois que l'on s'attendait en Provence<lb/>à l'invasion de l'Empereur puisque, dès le 25 mai 1536, le conseil<lb/>municipal de Salon délibère de faire réparer les fortifleations de<lb/>la ville et d'armer les habitants. Cette délibération porte que:<lb/>« las murailhas de la villa aurien ben besoun de reparations pré¬<lb/>maximes, attendent lou temps que court et brouyt de guerra que<lb/>se fa, et que serie bon de repparar las brachas que son en las<lb/>dichas murailhas, et per aquo fayre seriet bon un impost sun<lb/>tous particuliers et gens tenent audich luech et terratori de Sallon,<lb/>en tau modo que se n’en suit : per aquellous que tenon millo flo¬<lb/>rins en sus pagod dous florins, et aquellous que tenon de millo<lb/>florins jusques cinq cents que pagon vng florin, et aquellous que<lb/></p>
+      </div>
+      <div>
+        <pb facs="0005.xml"/>
+        <milestone unit="page" n="509"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>L'AOUMORNO</p>
+        <p rend="heading"><lb/>(Suite).</p>
+        <lg>
+          <l><lb/>Aquelo barouneto</l>
+          <l><lb/>Preven soun amigueto,</l>
+          <l><lb/>En parlan bas,</l>
+          <l><lb/>Li dis : Jhou las ramilios</l>
+          <l><lb/>Avez aqui las filios</l>
+          <l><lb/>Que nous parlas.</l>
+        </lg>
+        <lg>
+          <l><lb/>Se ma voues s'es gandido,</l>
+          <l><lb/>Doous elos m’an aouzido,</l>
+          <l><lb/>Saique un paouqué,</l>
+          <l><lb/>Son dis touto emblaimado,</l>
+          <l><lb/>La marquiso espaimado (1),</l>
+          <l><lb/>D'un er mouké.</l>
+        </lg>
+        <lg>
+          <l><lb/>D'aici ieuncho à cent canos,</l>
+          <l><lb/>Elos que soun per planos</l>
+          <l><lb/>An pas pougu,</l>
+          <l><lb/>Sou li fan ren entendre</l>
+          <l><lb/>Feno de voste tendre</l>
+        </lg>
+        <quote><lb/>Compte-rendu.</quote>
+      </div>
+      <div type="article-continued">
+        <ab><milestone unit="column" n="1"/><lb/>— Noun, noun, noun.<lb/>— Eh! qu'aimaz-ti, cadenoun!<lb/>Ni lou gay-saber qu’ensenço<lb/>Nouestre pays tant vanta!<lb/>Ni la muso de Prouvenço,<lb/>Ni seis rais, ni sa beouta...<lb/>— Chin-chin, na-na, poun-poun!<lb/>Vaquit ce qu’amo Avignoun.<lb/>— Noun, noun, noun.<lb/>— Chin-chin, na-na, poun-poun!<lb/>Es tout ce qu'aimo Avignoun.<lb/>lenon en bens cinq cents florins en bas pagaran sieis souls ou de<lb/>fayre vng emprunt, etc.... Tout home que tendra de bens dintre<lb/>lo luech de Sallon et son terratori que aura millo florins de va¬<lb/>lour sie tengut auer ung arquebus à sa maison, et de millo florins<lb/>en sus dous arquebus, et de millo florins en bas una alabarda ou<lb/>sno piquo dintre quinze jours ; et affin que vengue à notisso de<lb/>chascun, messiers les officiers requeriran monsur lo viguier et<lb/>monsur lo juge de faire publicar uno preconia per toto la villa sus<lb/>bona pena. " (Arch. de Salon, BB 1. f. 177 et 178.)</ab>
+        <p><lb/>Les mêmes précautions durent être prises dans les autres villes<lb/>et places de Provence.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le roi de France rappela ses troupes du Piémont pour venir<lb/>défendre le royaume. Il avait réuni son conseil à Lyon ; on s'y<lb/>rappela la grande faute commise à Pavie; aussi fut-il décidéqu’au<lb/>lieu de se risquer aux hasards d'une bataille, il fallait détruire<lb/>l'ennemi par la famine et s'en tenir à une guerre absolument dé-<lb/>fensive. Des troupes furent donc envoyées pour aller faire le dégât<lb/>dans tous les pays que devaient parcourir les impériaux. « Aneron<lb/>lins à Grasso, Draguignan; Frejus, et tot leueron et feron lo gast,<lb/>brulant blas, escampant vins, ollis et totos pasturos, afin que<lb/>l'Emperador non trobesse que manjar. » (Valbelle, p. 424). On<lb/>jetait en outre du blé dans les puits pour en corrompre l’eau; on<lb/>démolissait les fours et les moulins, afin d’empêcher l’ennemi de<lb/>faire usage des provisions de blé qu’il pourrait trouver.</p>
+        <p><lb/>François Ier dépêcha en Provence Robert Stuart, seigneur d'Au-<lb/>bigny, maréchal de France et capitaine de cent lances, avec ordre</p>
+        <lg>
+          <l><lb/>Aimaz-ti, per ben escrieoure,</l>
+          <l><lb/>la poesio et seis rais?</l>
+          <l><lb/>Aimaz-ti mettre souto alo,</l>
+          <l><lb/>Per la faire reflourir,</l>
+          <l><lb/>Nouestro muso prouvençalo,</l>
+          <l><lb/>Quand creidoun : S'en va mourir!</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>Aimaz-ti dins uno festo,</l>
+          <l><lb/>Vo dins vouestreis fiers councours,</l>
+          <l><lb/>Pauvar la looureio en testo</l>
+          <l><lb/>D'aqueou qu'a dret eis hounours?</l>
+          <l><lb/>Aimaz-ti seguir leis piados</l>
+          <l><lb/>D'Isauro et dau grand Rimbau,</l>
+          <l><lb/>Aimaz-ti seis pleiados,</l>
+          <l><lb/>Glori dau noum prouvençau?</l>
+        </lg>
+        <lg>
+          <l><lb/>— Noun, nonn, noun.</l>
+          <l><lb/>— Eh ! qu'aimaz-ti, cadenoun!</l>
+          <l><lb/>Ni de dounar la courouno</l>
+          <l><lb/>A que v'auriet merita,</l>
+          <l><lb/>Ni la vrai glori que douno</l>
+          <l><lb/>Lou noum lou mies reputa...</l>
+        </lg>
+        <p rend="labelled"><lb/>— Chin-chin, na-na, poun-poun!<lb/>Vaquit ce qu'aimo Avignoun.<lb/>de s'emparer d'Avignon et d'y former un camp. D'Aubigny em¬<lb/>menait avec lui 8000 Suisses et 400 hommes d’armes.<lb/></p>
+        <lg>
+          <l><lb/>Aimaz-ti cantar la plano</l>
+          <l><lb/>Que verdegeo en plen souleou,</l>
+          <l><lb/>Vo la lisquetto campano</l>
+          <l><lb/>Que counvido tout l'hameou?</l>
+          <l><lb/>Aimaz-ti leis grands mysteris</l>
+          <l><lb/>Que fan la grandour deis cieoux,</l>
+        </lg>
+        <p><lb/>Le comte de Tende se retira à Marseille, avec tout son monde,<lb/>pour défendre cette ville. On fortifia en diligence Arles, Tarascon<lb/>et Beaucaire. Nous avons vu que Salon s'était déjà mis en état de<lb/><lb/>défense. Le grand maître de Montmorency étant allé prendre le<lb/>commandement du camp d’Avignon, le sieur d’Aubigny vint s’é<lb/>ablir à Salon avec ses compagnies; et de là il les envoyait, tous<lb/>Des jours, faire le dégât à Pelissanne, Grans, Lancon Aurons, Ver-<lb/><lb/>nègues, Allein, Eyguières, Istres, Cornillon, Saint-Chamas et au-<lb/>tres villages voisins.</p>
+        <p><lb/>Quant aux villes telles qu'Antibes, Aix, qui n’étaient pas en<lb/>état de se défendre, les habitants furent invités à se réfugier<lb/>ailleurs. On ne laissa que le strict nécessaire aux familles pauvres<lb/>qui voulurent rester. Le roi, par lettres patentes, transféra le par-<lb/>lement d'Aix à Montdragon. Le Grand-maître de Montmorency<lb/>donna ordre d’enlever tous les registres anciens et nouveaux des<lb/>archives du roi et les fit mettre en sûreté au château fort des<lb/>Baux;</p>
+        <p><lb/>Pendant que se faisaient tous ces préparatifs de défense, le<lb/>Dauphin, qui se rendait au camp d’Avignon, mourut presque<lb/>subitement en route; ce qui causa un deuil général dans le royau-<lb/>me. « En lo dich temps et mes," raconte Honoré de Valbelle, p.<lb/>426, « lo rey que ero à Lyon, mandavo monsur lo Dauphin, son<lb/>filh, en Auignen, et aquo à causo de far dreissar un camp contro<lb/>l'Emperador, et si trobant lo dich Dauphin à Tournon, si mes à</p>
+        <lg>
+          <l><lb/>Aimaz-ti, grosseis arleris,</l>
+          <l><lb/>Cantar vouestreis fouarts pieou-pieous?</l>
+        </lg>
+        <lg>
+          <l><lb/>— Eh! qu'aimaz-ti, tron de noum!</l>
+          <l><lb/>Ni la plano que verdegeo,</l>
+          <l><lb/>Ni la terro, ni leis cieux,</l>
+          <l><lb/>Ni lou matau que souenegeo,</l>
+          <l><lb/>Ni deis ausseoux leis pieou-pieous...</l>
+        </lg>
+        <ab><lb/>L'ARAGAN Marsiés.<fw type="digitisation-artefact"><lb/>ealli.f/Bibèque nati</fw></ab>
+        <p rend="dateline"><lb/>18 mars 1864.</p>
+        <ab><lb/>ou</ab>
+        <pb facs="0006.xml"/>
+        <milestone unit="page" n="510"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>Toco-toco anam estre<lb/>En d’elos sus lou chestre (2)<lb/>Din qu’un saci,<lb/>Dis la noblo assemblado;<lb/>Encaro uno brevado<lb/>Et soun aici.<lb/>Aro passou la troupo<lb/>Que beou à la secoupo<lb/>De l'amista ;<lb/>As surs à cur moudeste<lb/>Disou lous mots ouneste<lb/>Que voou canta:<lb/>— Qunte bon ven vous porto,<lb/>Relijhouso, sus l'orto<lb/>D'aqueste bour,<lb/>Aici sus la peiraoubo (3),<lb/>A la clarta de l'aoubo,<lb/>Jhou l'escabour (4)?<lb/>Tan matiné,<lb/>Se venem, venem aro<lb/>Per saupre s'un Lazaro<lb/>Es san pané.<lb/>Dis aie! cante, bru, courre,<lb/>(De que li disou ?), ploure<lb/>De coumpassiou...<lb/>— Parla! — Noste semblable,<lb/>Aco's no racountable<lb/>Din ma missiou.</ab>
+        <lg>
+          <l><lb/>Das sores, la majhoro (5)</l>
+          <l><lb/>Respond : — Se sen deforo</l>
+        </lg>
+        <lg>
+          <l><lb/>Finalament, la sorre</l>
+          <l><lb/>Sou dis : — la res que more</l>
+          <l><lb/>Aici de fam.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.6">
+        <ab><milestone unit="column" n="2"/><lb/>(A continuer.)</ab>
+        <ab type="head"><lb/>— As quarties de la vilo,<lb/>Mounjho, gna mar de milo,<lb/>Et lous cercan.</ab>
+        <ab type="head"><lb/>Lou Souleou troou matinau.</ab>
+        <ab><lb/>Un villageouas disiet à soun fieou : Paressous!<lb/>Coumo, à douge ans, sies pas hountous<lb/>D'estre enca dins lou liech à huec'houros sounados!<lb/>Es bouen per de ratos-penados!<lb/>(1) Epouvantée. — (2) Sur le champ.<lb/>Pierre blanche. (4) Crépuscule<lb/>(5) Supérieure. — (6) Froment, blé.</ab>
+        <lg>
+          <l><lb/>Aquelo richo colo,</l>
+          <l><lb/>En or coumo en moussolo (6)</l>
+          <l><lb/>Sou fai ; sen sept</l>
+          <l><lb/>Qu'anan sus las androunos</l>
+          <l><lb/>Per trouva las persounos</l>
+          <l><lb/>Qu'an fam et set.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.7">
+          <l><lb/>— Se soui pa tro creirouso,</l>
+          <l><lb/>Sou dis la relijhouso,</l>
+          <l><lb/>Digas-me doun,</l>
+          <l><lb/>Messieus et damos, l'aoure</l>
+          <l><lb/>Que voulez faire ou paoure</l>
+          <l><lb/>De l'enviroun.</l>
+        </lg>
+        <lg>
+          <l><lb/>Aquel mounde a richesso,</l>
+          <l><lb/>Vite dis à l'abesso,</l>
+          <l><lb/>Qu'es ou secous</l>
+          <l><lb/>Que vai d’aquel qu'enduro</l>
+          <l><lb/>Fam, freg, din sa masuro,</l>
+        </lg>
+        <p><lb/>De rescoundous.</p>
+        <ab><lb/>Mathieu LACROIX, maçon.</ab>
+        <ab><lb/>(La Grand-Combe<fw type="digitisation-artefact"><lb/>ali./Bbeue nao</fw><lb/>jugar à la paumo, et segon lo plaser de Diou de jort el morit, en<lb/>que lo rey et toto la cort fou troublado. Lo remedi es de auer<lb/>patienso.</ab>
+      </div>
+      <div type="article-multicol">
+        <p><lb/>L'Empereur, après avoir fait reposer son armée quelque temps<lb/>à Grasse, s’avança en hardi conquérant dans la Provence. Che-<lb/>min faisant, il envoyait des soldats ravager le pays de droite et<lb/>de gauche. Il livra au pillage Brignolles et Saint-Maximin, petites<lb/>villes tout-à-fait inoffensives. Il est vrai qu’il n'eut pas beaucoup<lb/>à faire pour accomplir ces œuvres de destruction, dans lesquelles<lb/>il avait été devancé par les Français. Il avait, avec lui, les meil¬<lb/>e ures troupes de son empire, et peut-être d'Europe; aussi se van-<lb/>tait-il de soumettre la Provence en quelques jours, et de livrer<lb/>ensuite une grande bataille, décisive comme celle de Pavie, qui<lb/>le rendrait mattre, cette fois, de la France entière. En passant le<lb/>Var, il avait dit à Paul Jove, son historien, de faire provision de<lb/>papier et d’encre, parce qu'il allait lui donner bien de la besogne.</p>
+        <p><lb/>Il arriva à Aix et n'y rencontra aucune résistance. Ses murs<lb/>étaient abattus, ses portes ouvertes; la plupart des habitants<lb/>avaient pris la fuite et les compagnies qui y tenaient garnison,<lb/>battant en retraite, à la nouvelle de l'arrivée des impériaux à<lb/>Saint-Maximin, étaient allées se joindre aux troupes du sieur d’Au¬<lb/>bigny à Salon. L'Empereur fit son entrée en triomphe, dans la<lb/>ville d'Aix. le 9 août 1536. Le lendemain, il se rendit au palais,<lb/>et s'y flt couronner roi d'Arles et de Provence. Par ironie, il fit<lb/>l'appel des juges et des conseillers du parlement ; ils étaient tous<lb/>absents. Leurs siéges, lorsqu’on leva la séance, furent couverts<lb/>d'ordures.</p>
+      </div>
+      <div>
+        <pb facs="0007.xml"/>
+        <milestone unit="page" n="11"/>
+      </div>
+      <div type="article-continued">
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>Deja lou souleou luso au quart de soun houtour....<lb/>Alors, lon fleou defouero dau liech sauto<lb/>Et dis : Moun paire es pas ma fauto<lb/>Se lou souleou si levo avant lou jour!</ab>
+        <ab><lb/>J.-A. MARTIN. (St-Barnabé).</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.2">
+        <head><lb/>CHARADE.</head>
+        <lg>
+          <l><lb/>Qui goûte l'un, fait la grimace.</l>
+          <l><lb/>Qui parcourt roman ennuyeux,</l>
+          <l><lb/>à l'autre parvenu, respire et se délasse,</l>
+          <l><lb/>Se déride et devient joyeux.</l>
+          <l><lb/>Qui de triple cuirasse</l>
+          <l><lb/>S'arme contre le tout,</l>
+          <l><lb/>Des tours malins qu'il brasse,</l>
+          <l><lb/>L'empêche d'aller jusqu'au bout.</l>
+        </lg>
+        <p rend="heading"><lb/>LoGOGriPHE.</p>
+        <lg ana="#zabanshenas_frp_0.7">
+          <l><lb/>Pintro, poeto, autour, esculptour, musicien,</l>
+          <l><lb/>Avoucat, medecin, sourdat et coumedien,</l>
+          <l><lb/>Touteis voudrien venir moun entier, car per v'estre,</l>
+          <l><lb/>Cadon dintre soun art tacho de venir mestre:</l>
+          <l><lb/>Lectours, se mi levaz la testo eme lou couit,</l>
+          <l><lb/>Ce que vous restara courre ben senso fouit.</l>
+        </lg>
+        <ab><lb/>ALPHONSE BARBAROUX (La Fare).</ab>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Le mot du dermer Logögrphe est: Drame, dans lequel on<lb/>trouve : rame, âme, me, e.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>AVIS.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Messieurs les abonnés qui ayant été<lb/>prévenus par bulletin que leur abonnement</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_wln_0.5">
+        <head><lb/>SOULUTIEN</head>
+        <head><lb/>Doou proublemo doou radier numero.</head>
+        <p><lb/>Le problèms de M. Piche a été résolu par M. G.V., de<lb/>Sénez (Basses-Alpes), de la façon suivante:</p>
+        <p><lb/>Lou moussu aviet 4 soous, 4 deniers et demi, vo per<lb/>mies dire, 52 deniers et 4/2. Lou premier paure li va dou¬<lb/>blo, a dounc 90 deniers ; mai se li douno 60 deniers, n'y<lb/>nen restara plus que 45,<lb/></p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Se lou segound paure li doublo leis 45 deniers que li<lb/>resto, lou moussu aura alors 90 deniers ; mai se n'y nen<lb/>douno 60, n'y nen restara plus que 30.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Arribo au tresieme paure, et se li doublo leis 30 deniers<lb/>que li resto, es segur que lou moussu aura 60 deniers ; et<lb/>se d’apres seis engageaments, li douno 60 deniers vo cinq<lb/>soous, lou moussu restara leis mans vegeo.</p>
+        <p><lb/>Aro, bessai mi direz: — Mai coumo va que lou moussu<lb/>aviet la mita d'un denier ?</p>
+        <p><lb/>Veici l'affaire:</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Aqueou moussu, diguem-vo leou, ero un pau sar. Sa<lb/>frumo, un jour li va reprouchavo et li disiet que coupariet<lb/>un denier en dous. Soun enfant, qu’ero un enfant terrible,<lb/>en estent sus leis ginous dau pero, li demandavo coumo<lb/>fariet per coupar un denier en dous? Lou pero coumpren¬<lb/>guet, et li dis: Voou ti va far veire. Prend un ciseou de<lb/>ferri, puis eme cauquois cooup de marteou, partageo lou<lb/>denier en dous, nen douno la mita au pichoun et gardo<lb/>l'autro mita.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Vaqui coumo coumo va qu'ero poussessour de la mita<lb/>d'un denier.<lb/>était expiré, ne nous ont pas encore fait par¬<lb/>venir le montant de leur réabonnement,<lb/>sont priés dele faire au plus tôt par un mandat<lb/>sur la poste ou en timbres-poste.<fw type="digitisation-artefact"><lb/>bnf.f.</fw><lb/>Il part lui-même à la tête de 8000 hommes, pour reconnattre la<lb/>place de Marseille; arrivé près d'Arenc, il fait arrêter ses troupes<lb/>et s'avance avec un petit détachement vers la ville. Pendant qu'il<lb/>parcourt les environs de Marseille, il est reconnu à son habille¬<lb/>ment; il portait à la tête une bourguignotte à panaches orangés,<lb/>violets et blancs, et, sur son armure, il était recouvert d’une ca-<lb/>saque de damas blanc; ce qui le fesait appeler par les proven-<lb/>çaux Juhan Gipoun. Au moment qu'il passait à portée de l'artil-<lb/>lerie marseillaise, on lui tira plusieurs coups de canon, dont un<lb/>faillit l'atteindre. Charles-Quint, se voyant le point de mire de la<lb/>place, ne poussa pas plus avant sa reconnaissance. Le soir encore,<lb/>sur l'avis de ses capitaines, il donna le signal du départ. Honoré<lb/>de Valbelle, qui se trouvait alors à Marseille, dit, page 427:"Lo<lb/>lendeman, que fou dimenche, en tot nostre terradou, non li paret<lb/>ni homes, ni chiuals de toto aquello canailho.»</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_nrm_0.6">
+        <p><lb/>Peu après son arrivée au camp d'Ailhane, l'Empereur reçut des<lb/>instructions sur la ville d'Arles, qui ne furent rien moins que sa¬<lb/>tisfaisantes. Cette ville était fort bien gardée et munie d'une artil-<lb/>lerie formidable. Elle était fortiflée de tous les côtés, et les endroits<lb/>qu'on lui avait représentés comme les plus faibles, étaient préci¬<lb/>sément ceux qui se prêtaient le moins à l'attaque, défendus qu'ils<lb/>étaient par des marais larges et profonds.</p>
+        <p><lb/>Tandis que l'armée française, échelonnée jusqu'à Avignon, se<lb/>grossissait de nouvelles troupes vivant dans l'abondance, celle de<lb/>l'Empereur dépérissait tous les jours, consumée par la famine, la<lb/>misère et les maladies. Les paysans de Provence couraient sus aux<lb/>soldats impériaux qui s'écartaient des troupes ; des bandes de par-<lb/>tisans arrêtaient les convois de biscuits que la flotte envoyait de<lb/>Toulon. Les lansquenets, pour apaiser leur faim, se crèvaient de<lb/>raisins verts et périssaient presque tous de la dyssenterie. Antoine<lb/>de Lève, leur chef, mourut de langueur et de déplaisir, disant à<lb/>l'Empereur, avant d’expirer, que s’il ne retournait au plus vite en<lb/>Italie, la Provence, avant la fin de l'an, serait le tombeau de Sa<lb/>Majesté et de toute son armée.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Charles-Quint regretta vivement Antoine de Leve; il perdait<lb/>en lui, comme homme de tête et d’action, le meilleur de ses géné-<lb/>raux. C’était malgré ses sages avis qu'il avait entrepris l'expédi-<lb/>hion de Provence. Mais cette fois il était bien décidé à suivre le<lb/>conseil que ce fidèle et prudent serviteur venait de lui donner, à<lb/>son lit de mort.</p>
+        <p><lb/>Le 13 septembre 1536, l'armée imperiale partit d'Aix, après<lb/>avoir saccagé la ville, dévasté les églises et brûlé le palais de jus¬<lb/>tice, ainsi que les archives du greffe. Palatium regis pulchrum<lb/>brulavit aqueuse, dit Antoine Arena.</p>
+        <p><lb/>Rien de pitoyable et de lugubre comme la retraite de l'Empe¬<lb/>reur. Son armée le suit dans le plus affreux désordre, poussant de<lb/>hurlements de rage et se désespérant d’avoir été vaincue sans<lb/>combat. Allemands, Espagnols et Piémontais confondent les blas-<lb/>phèmes de leurs différents jargons, pour maudir le Ciel et la<lb/>France. Cà et là, fantassins et cavaliers s’arrêtent par centaines,<lb/>par milliers, et réfusent d'aller plus loin; les uns tombant d'ina-<lb/>nition, de fatigue ou de maladie, se trainent dans les fossés ou<lb/>vers les champs voisins, pour y attendre la mort; d'autres; poussés<lb/>par la soif et la faim, vont à la recherche d’un peu de nourriture.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

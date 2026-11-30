@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72835957</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1874-10-28">1874</date>
+          <idno type="ARK">bpt6k72835957</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72835957</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>36e Année. — No 70.</fw>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <dateline><lb/>28 Octobre 1874</dateline>
+        <ab><milestone unit="column" n="3"/><lb/>rue d'Aiguillon, 8.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>UN NUMÉRO : 10 CENTIMES</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>orlaIx</p>
+        <p rend="heading"><lb/>JOURNAL POLITIQUE</p>
+        <p rend="styled"><lb/>Les Abonnements partent des 17 es de chaque mois. — On reçoit les Annonces chez MM. Mavas, Laveirt, BoLAra et C, Place de la Bourse, 8, à Paris.</p>
+        <p rend="styled" ana="#zabanshenas_wln_0.7"><lb/>Tout ce qui concerne la Récection du dourvsl<lb/>doitêtre adressé à M. E.X'X.EI., Rédactour en chef,</p>
+        <figure type="table"/>
+        <p rend="heading"><lb/>AEONNENENTS:</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Tout ce qui concerne F'Administration du Journai<lb/>doit être adressé à M. MASE.ME, directeur-Gérant,</p>
+        <ab><lb/>rue Saint-Yves. No 14.</ab>
+        <p rend="styled"><lb/>L'abonnement fni, le dufant de reavoi de deur numéros<lb/>suirants, équivandra à un REXOUVELAXMEXT.</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p rend="styled"><lb/>Nous prévenons le public que les<lb/>personnes qui auraient besoin de<lb/>s'adresser à M. IIASL.E, soit comme<lb/>administrateur-gérant du journas<lb/>l'EcnO DE MORLAIX. soit comme impri-<lb/>meur, devront, à partir du 1ur Oc-<lb/>tobre, le demander au n^o 4 de la rue<lb/>Saint-Melaine, au second étage.</p>
+        <p rend="styled"><lb/>Son imprimerie et le bureau du<lb/>journat seront prochainement trans-<lb/>fèrés rue de Brest. n^° 36, pour cause<lb/>d'agrandissement.<lb/>société; mais ce sont eux qui ne veulent;<lb/>pas, en faisant la part de la démocratie, la<lb/>lacher, et qui sentent qu'elle leur échappe.<lb/>De la leur désespoir et leur frayeur.<lb/></p>
+        <p><lb/>Ce ne sont pas les harhares qui sont à<lb/>craindre, ce sont les bysantins Ce n'est pas<lb/>la fièvre, c'est la léthargie. L'ajournement<lb/>indefini est devenu un système politique :<lb/>et les partisans de ce beau régime révent en<lb/>ce moment, pour l'Assemblée, le rôle de la<lb/>Belle au bois dormant: une nouvelle étape<lb/>de sommeil jusqu'en 1880.</p>
+        <quote><lb/>Duleix et alta quies. Plucidoque simillima morti</quote>
+        <p><lb/>Enveloppée de bandelettes. comme une<lb/>momie égyptienne, l'Assemblee s'étendrait<lb/>dans sa boite laquée, peinturlurée d'hiéro-<lb/>glyphes, et attendrait l'heure du réveil.</p>
+        <p><lb/>En tout cas, elle n'atteindrait pas le ju-<lb/>gement. Il y a longtemps que le pays l'a<lb/>prononcé. Et c'est un jugement sevère. L.a<lb/>majorité monarchiste, impuissante a rien<lb/>constituer, tout en se declarant consti¬<lb/>tuante, a été, par ce fait, hapuissante<lb/>rendre au pays qui ne demande qu'à tra¬<lb/>vailler, sons l'égide de la République, le<lb/>repos qui lui est indispensable</p>
+        <p><lb/>Qu'avonenous vu depuis le 24 mai?<lb/>Dans l'Assemblée, une sérle d'ajournements<lb/>ou d'avertements ; dans le pays une allir-<lb/>mation indéfiniment répétée de sa cons¬<lb/>tante volonte d'organiser le gouvernement<lb/>qu'il possède depuis quatre ans deja et au¬<lb/>quel il doit son salut.</p>
+        <p><lb/>On va se retrouver, à la rentrée, en pré¬<lb/>senee de la tache éludee jusqu'ici: les lois<lb/>constitationnelles Pour les faire il faudrait<lb/>une majorité : et cette majorité, le centre<lb/>droit n'en pourtait retrouver l'appoint que<lb/>dans les nuances les plus modérées du<lb/>centre gauche; mais a la condition sine<lb/>qua non d'accepter enfin la proposition de</p>
+        <p rend="labelled"><lb/>Le Journal des Débats le dit avec raison<lb/>an centre droit « Les vaeanees retardent<lb/>tout et n'arrangent rien. Le 30 novembre,<lb/>l'Assemblée se retrouvera dans les disposi-<lb/>1 tions où elle dtait à la fin de juillet,<lb/>ment ou elle s'est separée... Non, ne l'es-<lb/>pérez pas, le centre gauche n'aura pas<lb/>change pendant ces quatre mois de va-<lb/>cances. Il reviendra, la proposition Périer<lb/>dans une main, et la dissolution dans<lb/>l'antre. Cest à vous de choisir.</p>
+        <p><lb/>Oui, on peut compter que le centre gat-<lb/>che, composé d'esprits serieux, fermes au-<lb/>tant que moderés, ne se laissera pas jouer<lb/>par le centre deoit. Il a posé son program-<lb/>me et le maintiendra.</p>
+        <p><lb/>Les septonnalistes en fair setont cofine<lb/>forces de redescendre de leur ballon ea<lb/>tif, et de reprendre terre sur un terrom<lb/>solide, qui par la foree des choses, sera le<lb/>sot d'une Républiqne constitnée, definic</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <dateline><lb/>Mortaix. 28 Octobre 1874.</dateline>
+        <p><lb/><lb/>son impatience personnelle, il aurait le<lb/>uerfs agacés des obstacles toujours renais-<lb/>sants que le parti de la révolution monar¬<lb/>chique ne ceste d'élever sur la route du<lb/>gouvernement legal de la France.</p>
+        <p><lb/>Mais, voyant les choses de plus hant, les<lb/>republicaius se disent que la lenteur mème<lb/>avec laquelle la République perce nu tra¬<lb/>vers de tant d'obstacles ne fait que lui<lb/>donner des forees: sa croissance n'en est<lb/>que plas sure. C'est donc, comme on dit.<lb/>an mal pour un bien ; aussi doit-on le<lb/>prendre en patience.</p>
+        <p><lb/>La République fait son chemin, étape<lb/>par étape, ayant une longue carrière à par-<lb/>courir. La première étape s'est faite sons<lb/>la conduite de M. Thiers, et l'impartiale<lb/><lb/>histoire diea qu'en des circonstances si pé-<lb/>nibles elle s'est accomplie avec un succès<lb/>qui a étonné nos ennemis memes.</p>
+        <p><lb/>La deuxième étape se fait à présent sous<lb/>la présidence du maréchal de Mac-Mahon,<lb/>non sans peine, par suite des intrigues<lb/>incessantes du groupe reactionnaire qui<lb/>pour unique soin d'enrayer la République,<lb/>sous pretexte de la diriger.</p>
+        <p><lb/>Ces résctionnaires intrigants essayent de<lb/>persuader au Maréchal que les nouvelles<lb/>conches sociules veuient s'emparer de la</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <ab><lb/>piration passionnée</ab>
+        <ab type="head"><lb/>ÉCHOS DE PARTOUT</ab>
+        <p><lb/>Pe<lb/>bean-fròre et ami, M. Casimir l'ér<lb/>es de loutes ortes<lb/></p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>cho e ll fera buon d<lb/>dant : – Les Ronapartistes peints par eux¬<lb/>ignorons encore s'il<lb/>des gravures à l'appui du texte. Quoiqu'll en<lb/>soit. la préface de cet ouvrage appartenait<lb/>de plena droit a un prince du sar</p>
+        <figure type="decoration"/>
+        <p><lb/>est Plon plon qui s'en est chargé</p>
+        <p><lb/>s heureux de la mettre in-<lb/>yeux de nos lecteurs<lb/>leur déclarant touiefois que bètes pour bêtes<lb/><lb/>ous préféruns de beaucoup celles de Ga¬</p>
+        <p><lb/>apoléon vieni d'adresser aux<lb/>électeuradu canton d'Ajaccio lu lottre suvante<lb/>la Volonté nationale et l'Ern<lb/>nouvelle des Chares</p>
+        <p><lb/>parie pour la premiere</p>
+        <p><lb/>nt été envorées au non<lb/>leter la majorité de<lb/>u ra <lb/></p>
+        <p><lb/>r la tradition na-<lb/><lb/></p>
+        <p><lb/><lb/><lb/>b</p>
+        <p><lb/>Titahe. lannexion</p>
+        <p><lb/>nsiant des candiniu-<lb/><fw type="digitisation-artefact"><lb/>urce alicae e Frac</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

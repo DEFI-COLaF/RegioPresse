@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k96058403</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1912-05-01">1912</date>
+          <idno type="ARK">bpt6k96058403</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k96058403</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_glg_0.9"><catDesc>Langue « glg » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_kab_0.7"><catDesc>Langue « kab » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_mwl_0.6"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.2"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>MAI-JUILLET 1912</fw>
+        <fw type="runningTitle"><lb/>NOUVELLE SERIE No 3</fw>
+        <head ana="#zabanshenas_glg_0.9"><lb/><lb/>A<lb/>Que bufo un cop cado dus meses<lb/>ORGANE DE LA SOCIÉTÉ<lb/>LES TOULOUSAINS DE TOULOUSE</head>
+        <figure/>
+        <p rend="styled" ana="#zabanshenas_fr_0.8"><lb/>Adresser ce qui concerne L’Auta, la Société et le Musée</p>
+        <ab><lb/>au Président, rue Lapeyrouse, 3</ab>
+        <ab><lb/>rde geer des Toulousains de oulouse</ab>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>Un plan des Capitoulats de Toulouse.<lb/>2<lb/>La Sainte-Estelle. — Maintenance de Languedoc. —<lb/>Jeux Floraux de l’Escolo Moundino. — Un mot<lb/>du Capoulié. — A Toulouse.<lb/>NADAL DE LA FOUNT. Countaralhos: Une bouno plaço.<lb/>Visite des Jacobins ; Excursion à Vieille-Toulouse;<lb/>Visite à la Chapelle des Carmélites.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.1 #zabanshenas_frp_0.3">
+        <head><lb/>LES TOULOUSAINS DE TOULOUSE</head>
+        <head><lb/>SOCIÉTÉ FÉLIBRÉENNE DU VIEUX TOULOUSE</head>
+        <head><lb/>Siège social : Caserne de la Mission, 1, quai de la Daurade.</head>
+        <p rend="styled"><lb/>Administration: rue Lapeyrouse, 3.</p>
+        <p rend="styled"><lb/>Président : J. Rozès de Brousse. — Vice-Présidents: Henri Rouzaud. Dr Et. Escat.<lb/>—Secrétaire général : J. Mesplé. —<lb/>Trésorier : Paul Roucolle. — Archiviste:<lb/>Rougé. — Secrétaire-adjoint: Bures. — Directeur du Musée : le Président. —<lb/>Conservateur du Musée : Gabriel Gay.</p>
+        <p><lb/>Conseil d'administration : MM, Gros, Paul Feuga, Dr Gendre, L. Manaud, Faure-<lb/>Dère, J,-M. Labedan, Bouffartigues, Massip.</p>
+        <p rend="heading"><lb/>Que bufo un cop cado dus meses</p>
+        <list>
+          <item>Gabriel GAY.</item>
+        </list>
+        <p><lb/>LE FÉLIBRIGE.</p>
+        <p><lb/>PROMENADES ET EXCURSIONS :</p>
+        <ab><lb/>VIE DE LA SOCIÉTÉ.<lb/>Convocations. — Réunions générales. — Cartes pos-<lb/>tales du Vieux-Toulouse. — Notre Musée. — Nou-<lb/>veaux adhérents.</ab>
+        <p><lb/>BIBLIOGRAPHIE.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>L'AUTA</p>
+        <list>
+          <item ana="#zabanshenas_kab_0.7">Sommaire du n° de Mai-Juillet</item>
+          <item>Dédié aux Capitouls.</item>
+        </list>
+        <p><lb/>En supplément de ce numéro, Vieille-Toulouse.<fw type="digitisation-artefact"><lb/>urce gallica.bn./Association es Toulousans e<lb/>puse</fw></p>
+        <pb facs="0003.xml"/>
+        <p rend="dateline"><lb/>Mai-Juillet 1912.</p>
+        <p><milestone unit="column" n="1"/><lb/>Nouvelle Série No 3.</p>
+        <p rend="heading"><lb/>L'AUTA</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>Un plan des Capitoulats de Toulouse</head>
+        <figure type="decoration"/>
+        <p><lb/>Le Musée des Toulousains de Toulouse s’est beaucoup en-<lb/>richi depuis quelques mois. Les adhérents de la Société, les<lb/>visiteurs du dimanche sans cesse plus nombreux rivalisent<lb/>de générosité pour augmenter nos collections et spécialement<lb/>la section iconographique et la bibliothèque. Nous sommes très<lb/>sensibles à ces dons et nous remercions vivement tous ceux<lb/>qui nous permettent de constituer une collection précieuse<lb/>pour l’histoire de Toulouse, les métiers et les mœurs des<lb/>Toulousains. Toutefois, nous devons des remercîments parti-<lb/>culiers à M. J. Chalande pour le plan de Toulouse qu’il a bien<lb/>voulu confectionner à notre intention.</p>
+        <p><lb/>Il n’existait qu’un plan de Toulouse divisé en huit Capitou-<lb/>lats, et encore était-il aux archives municipales du Donjon,<lb/>soit dans un endroit difficilement accessible à tout le monde.<lb/>La Société archéologique en a une copie dans la Salle des<lb/>séances de l’hôtel d’Assézat, copie exécutée en coloriant un<lb/>plan moderne et en y traçant les divisions des Capitoulats.</p>
+        <p><lb/>Désormais, les Toulousains de Toulouse possèdent, grâce<lb/>à M. Jules Chalande un plan de la ville au XVIIIe siècle,<lb/>avec les remparts et les portes. Ce plan, que M. Chalande a<lb/>dessiné lui-même, porte les huit Capitoulats ou quartiers de<lb/>la ville. Sa connaissance exceptionnelle des anciens Cadastres<lb/>lui a permis de rectifier quelques erreurs qui s’étaient glissées<lb/>dans le plan précédent.</p>
+        <p><lb/>Prochainement, nos visiteurs trouveront aussi au Musée un<fw type="digitisation-artefact"><lb/>ulousai<lb/>lica.bnf.fr/Association e</fw><milestone unit="column" n="1"/><lb/>plan de l’ancien Capitole, reconstitué d’après les documents<lb/>des archives ; ils verront le Capitole tel qu’il était avant les<lb/>démolitions et le vandalisme du XIXe siècle.</p>
+        <pb facs="0004.xml"/>
+        <milestone unit="page" n="2"/>
+        <p><lb/>Pour les travaux exécutés ou à venir qu’il destine à notre<lb/>musée, M. Jules Chalande mérite nos remercîments les plus<lb/>chaleureux.</p>
+        <p><lb/>M. le Docteur Gendre nous a offert un lot important de vo-<lb/>lumes dont on trouvera la liste plus loin. Qu’il trouve ici nos<lb/>remercîments les plus sincères.</p>
+        <p rend="styled"><milestone unit="column" n="2"/><lb/>Gabriel GAY.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <head><lb/>DEDIÉ AUX CAPITOULS</head>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><lb/>Un peu partout, l’ignorance des bureaucrates et des spécialistes<lb/>menace la beauté des monuments et des paysages de France. Au<lb/>contraire, un fort courant se dessine dans le public et dans les<lb/>groupements afin de combattre le vandalisme, de protéger notre<lb/>pays natal, de faire connaître son caractère ancien, ses coutumes<lb/>et sa vie propre. Glanons dans les faits de ces derniers mois<lb/>quelques exemples significalifs de ce renouveau, et soumettons¬<lb/>les à la réflexion de nos modernes Capitouls. Ils verront que le<lb/>souci de protéger la beauté des villes a fini par s’imposer à quel¬<lb/>ques-uns de nos pouvoirs publics.</p>
+        <p rend="labelled"><lb/>PARIS. — On ne touchera pas à la place des Vosges, dont<lb/>la patine était menacée par les prescriptions de nettoiement<lb/>des façades qui s’appliquent cette année aux immeubles du<lb/>troisième arrondissement.</p>
+        <p><lb/>M. Delanney vient, en effet, de signer un arrêté exemptant<lb/>cette admirable place des «travaux de badigeonnage, peinture<lb/>ou grattage » qui, tous les dix ans, doivent être effectués sur<fw type="digitisation-artefact"><lb/>lic..f/ciatio</fw><lb/>les façades des maisons de Paris, et qui eussent été là une<lb/>véritable mutilation.</p>
+        <pb facs="0005.xml"/>
+        <milestone unit="page" n="3"/>
+        <p><lb/>Le préfet de la Seine a étendu la même immunité à certains<lb/>hôtels historiques des environs, notamment à l’hôtel Sully et à<lb/>l’hôtel Lambert, joyau de l’île Saint-Louis.</p>
+        <p><lb/>Les amis du Vieux Paris sauront gré à M. Delanney de<lb/>cette preuve de goût.</p>
+        <p rend="labelled"><lb/>— Tous les ans, au printemps, a lieu à Paris une exposition<lb/>de gravures, tableaux, dessins, ayant trait à une période de<lb/>l’histoire de Paris ou à l’un de ses quartiers. L’exposition de<lb/>cette année, organisée à la Bibliothèque historique de la ville,<lb/>installée à l’Hôtel Saint-Farjeau, était consacrée aux transfor-<lb/>mations du Boulevard.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>MARSEILLE. — Un Musée du Vieux-Marseille vient de s’ou-<lb/>vrir dans cette ville. Mais il n’est pas installé dans un galetas<lb/>comme certain musée connu de nous.</p>
+        <p rend="labelled"><lb/>ORLÉANS. — A l’occasion des Fêtes de Jeanne d’Arc, le<lb/>Comité a reconstitué un quartier du Vieil-Orléans avec des<lb/>boutiques des anciens métiers,</p>
+        <p rend="labelled"><lb/>VENISE. — Une série de vues représentant les campaniles<lb/>construits dans les États de la République de Venise a été<lb/>réunie lors de l’inauguration du nouveau campanile de Venise.</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Le FÉLIBRIGE</p>
+        <p rend="heading"><lb/>LA SAINTE ESTELLE</p>
+        <p><lb/>La fête annuelle du Félibrige a été célébrée à Narbonne,<lb/>les 27 et 28 mai. Les Toulousans de Toulouso, école affiliée,<lb/>étaient représentés par M. Rozès, président. et Mesplé, secré-<lb/>taire général.<fw type="digitisation-artefact"><lb/>allica.b.</fw></p>
+        <figure type="decoration"/>
+        <pb facs="0009.xml"/>
+        <milestone unit="page" n="1"/>
+        <p rend="heading"><lb/>Promenades et Excursions</p>
+        <p rend="heading"><lb/>19 MAI. – Visite des Jacobins</p>
+        <p><lb/>Les Sociétaires ont visité l’ancien couvent des Jacobins. La<lb/>visite a commencé par l’église dont ils ont admiré les belles<lb/>proportions et l’originalité architecturale ; elle a continué par<lb/>le cloître, la salle capitulaire et la chapelle de Saint-Antonin.<lb/>Dans le grand corridor, ils ont remarqué l’escalier de fer<lb/>forgé signé d’un Toulousain et daté de 1773 et au-dessus d’une<lb/>porte le blason de l’Ordre des Dominicains.</p>
+        <p><lb/>A la fin de la visite, M. Henri Rouzaud, qui avait donné<lb/>des explications historiques et artistiques, a remercié M. Ro-<lb/>mestin, qui avait bien voulu se joindre aux visiteurs ; il s’est<lb/>également félicité, au nom de tous, que les travaux de restau-<lb/>ration des Jacobins aient été confiés à M. Romestin, qui est<lb/>non seulement compétent et homme de goût, mais Toulou-<lb/>sain; ce qui lui permet de diriger cette restauration avec un<lb/>respect plus grand de notre génie local et des caractères de<lb/>notre architecture. « Des architectes renommés se sont gros-<lb/>sièrement trompés, parce qu’ils étaient étrangers à notre<lb/>ville : le Donjon du Capitole en porte les marques, » a conclu<lb/>en terminant M. Rouzaud.</p>
+        <p><lb/>Quelques intrépides sont ensuite montés au clocher des<lb/>Jacobins, d’où l’on découvre une vue magnifique sur Toulouse<lb/>et sur les anciens monuments de l’ancien Bourg.</p>
+        <p rend="heading"><lb/>23 Juin. – Excursion à Vieille-Toulouse.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Deux grands omnibus emportaient à 10 heures les adhé-<lb/>rents à la promenade. A sa sortie de la ville, le cortège pre-<lb/>nait la rue des Récollets, s’arrêtait à Saint-Roch devant l’an¬<lb/>cienne nécropole romaine. De là, il continuait son chemin jus-<lb/>qu'à Pouvourville.<fw type="digitisation-artefact"><lb/>sociati</fw></p>
+        <pb facs="0010.xml"/>
+        <milestone unit="page" n="8"/>
+        <p><lb/>Première station au Plateau du Cluzel ; M. Chalande, chargé<lb/>de diriger la promenade, fournit les explications historiques ;<lb/>il montre dans l’épaisseur du talus quelques débris de cuisine<lb/>et des poteries.</p>
+        <p><lb/>A midi, déjeuner à Pouvourville. Deux heures, descente de<lb/>voiture jusqu’au bas de la côte de Vieille-Toulouse. Montée à<lb/>pied jusqu’à la plate forme artificielle improprement nommé<lb/>tumulus. La vue est splendide : on découvre la vallée de la<lb/>Garonne, celle de l’Ariège, le Lauraguais. Seules les Pyrénées<lb/>font défaut, elles sont cachées par le temps un peu couvert.<lb/>Nouvelles explications par M. Chalande qui fait en outre passer<lb/>sous les yeux de ses auditeurs un lot de monnaies découvertes<lb/>à Vieille-Toulouse. Tandis que les photographes opèrent<lb/>avec joie, une discussion archéologique des plus intéréssantes<lb/>s'engage entre M. Chalande et M. Cazac.</p>
+        <p><lb/>Mais le temps presse, nous allons à pied jusqu’à l’agglomé-<lb/>ration de Vieille-Toulouse. Un coup d’œil à l’église et les voi¬<lb/>tures repartent. Elles prennent le chemin des Etroits, l’an¬<lb/>cienne Via Stricta. Ce trajet ne devait pas être sans profit<lb/>pour notre Musée. A l’intersection du chemin de Pouvour¬<lb/>ville. nous avons remarqué un bloc de marbre orné de sculptu¬<lb/>res romaines. Voilà un souvenir intéressant pour notre Musée,<lb/>dit quelqu’un Ce vœu à peine formulé, notre trésorier l’ob-<lb/>tient sans peine du propriétaire qui l’offre avec plaisir aux<lb/>Toulousains de Toulouse. On remercie, on charge le bloc sur<lb/>l’une des voitures, et l’on repart.</p>
+        <p><lb/>A la villa des Moines, M. et Mme Rodière nous attendaient.<lb/>Avec une bonne grâce parſaite, ils nous font les honneurs de<lb/>cette belle résidence, et du parc qui domine la rive du fleuve.<lb/>Une collation est servie aux visiteurs. Notre président récite des<lb/>vers ; on évoque des souvenirs et notamment Armand Silves-<lb/>tre dont la mémoire reste inséparable de la villa des Moines.<lb/>M. Rodière répond par quelques paroles émues. Et l’on se quitte<lb/>à regret, car le jour décline. Telle fut la dernière scène de cette<lb/>charmante journée d’excursion, qui fut parfaitement réussie.<fw type="digitisation-artefact"><lb/>/<lb/>n<lb/><lb/></fw></p>
+        <pb facs="0011.xml"/>
+        <p rend="dateline"><lb/>Supplément à lAuta Mai-Juillet 1912.</p>
+        <ab><milestone unit="column" n="1"/><lb/>No 2</ab>
+        <p><lb/>Promenades de la Socièté des Toulousains de Toulouse.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <head><lb/>Vieille-Toulouse</head>
+        <figure type="decoration"/>
+        <p><lb/>Depuis 400 ans, les origines de Toulouse ont préoccupé nos<lb/>érudits. En 1515, Bertrandi, dans ses «Gesta Tholosanorum »,<lb/>et en 1560, Noguier, dans son «Histoire Tolosaine » ont décrit<lb/>des monuments de Vieille-Toulouse, encore debout ou en<lb/>ruines, qu’ils n’avaient vu que dans leur imagination, et que<lb/>Catel, notre historien le plus consciencieux, qui écrivait avant<lb/>1626, chercha vainement.</p>
+        <p><lb/>L’abbé Audibert (Dissertation sur les origines de Toulouse,<lb/>1764) est le premier qui fit des études sérieuses sur Vieille-<lb/>Toulouse. Nommé vicaire de ce village, il fut frappé de la<lb/>quantité prodigieuse de monnaies et de débris antiques qu’on<lb/>y trouvait et remarqua que les monnaies romaines de l’empire<lb/>appartenaient la plupart aux règnes d’Auguste et de Tibère,<lb/>devenaient rare à partir de Claude. et disparaissaient complète¬<lb/>ment au règne de Néron (68 ans avant notre ère). Entraîné par<lb/>les récits des romanciers du XVIe siècle, il en conclut que l’opu¬<lb/>lence de Vieille-Toulouse avait disparu sous les premiers<lb/>règnes de l’empire, et que ses habitants étaient alléfonder sur<lb/>les bords du fleuve la ville de la plaine, la Toulouse actuelle.</p>
+        <p><lb/>Les historiens du XIXe siècle ont tour à tour adopté ou<lb/>combattu les conclusions de l’abbé Audibert, qui ont été com¬<lb/>plètement rejetées depuis la remarquable étude de Barry, dans<lb/>l’Histoire du Languedoc. Aujourd'hui, la question du premier<lb/>emplacement de Toulouse est définitivement résolue, les deux<lb/>agglomérations ont appartenu l’une et l’autre à l'époque pro-<lb/>tohistorique, et l’existence de l’Emporium de la plaine fut<lb/>concomitante avec celle de l’Oppidum des coteaux.</p>
+        <pb facs="0012.xml"/>
+        <p><lb/>La ville des hauteurs de Pech-David, la Veterem Tolosam<lb/>du XIIIe siècle, existait déjà à l’époque préceltique et subsista<lb/>jusqu’au 1er siècle avant notre ère, époque où son importance<lb/>déclina rapidement, et la ville de la plaine, la Toulouse ac-<lb/>tuelle, fondée par les Celtes, devint au 3e siècle avant notre<lb/>ère la capitale des Volkes-Tectosages.</p>
+        <p><lb/>C’est à la ville de la plaine, qui fut plus tard la Tolose quin-<lb/>tuple d’Ausone, qu’on doit rapporter la révolte des Tectosages<lb/>de l’an 106 avant notre ère, et le sac de Cépion (107). Ce n’est<lb/>que là que pouvaient se trouver les lacs sacrés vus par le phi¬<lb/>losophe Posidonius, qui écrivait plus d’un siècle avant l’ère<lb/>chrétienne, et non sur les coteaux de Vieille-Toulouse, où la<lb/>déclivité des terrains a toujours été un obstacle à la stagna-<lb/>tion des eaux.</p>
+        <p><lb/>Les fouilles faites dans ces dernières années et les travaux<lb/>de M. Joulin, n’ont fait que confirmer l’étude de Barry.</p>
+        <ab type="head"><lb/>LES STATIONS ANTIQUES DES COTEAUX DE PECH-DAVID.</ab>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.6"><lb/>— Ces stations comprennent : 1o Entre la vallée de Pech-<lb/>busque à l’Est, le village de Vieille-Toulouse au Sud, et les<lb/>abrupts de la Garonne à l’Ouest, un grand éperon qui s’a-<lb/>baisse progressivement du Sud au Nord, divisé en deux par-<lb/>ties par la route de Vieille-Toulouse. La partie Ouest forme<lb/>une série de plateaux sur lesquels était établi l’Oppidum, en¬<lb/>touré et défendu par de larges murailles de terre, dont les<lb/>restes ont été retrouvés çà et là. Du côté du village, le point<lb/>le plus vulnérable était défendu par la butte artificielle (Tumu¬<lb/>lus) appelée encore dans le pays le Castera.</p>
+        <p><lb/>C’est sur toute l’étendue de l’Oppidum, que depuis 200 ans<lb/>on n'a cessé de recueillir des quantités considérables de<lb/>vieilles monnaies, d’objets antiques et de débris de poteries<lb/>et d’amphores.</p>
+        <p rend="labelled"><lb/>2° L'éperon de Puybusque, où se dresse un grand cavalier<lb/>de terre de 80 mêtres de longueur, séparé de la ferme Aloy-<lb/>Savignac par un fossé de 20 mètres de large et de 5 mètres de<lb/>profondeur, taillé dans le sol.</p>
+        <pb facs="0013.xml"/>
+        <p rend="labelled"><lb/>3° L’éperon du Cucurelle, au sommet duquel se dresse un<lb/>autre grand cavalier, qui était limité également à l’Est par un<lb/>large et profond fossé, taillé à main d’homme.</p>
+        <p rend="labelled"><lb/>4° L’éperon de Pouvourville, que couronne au-dessus des<lb/>abrupts de la Garonne, une vaste plate-forme, le Cluzel, taillée<lb/>dans la marne du côté Sud et constituée par un rehaussement<lb/>artificiel du côté Nord. C’est sur ce plateau que la Société<lb/>Archéologique a fait faire des fouilles en 1889.</p>
+        <p><lb/>Enfin, au pied des coteaux, au lieu dit du Férétra, était une<lb/>nécropole romaine, qui devint plus tard le cimetière de Saint-<lb/>Roch. On voit encore contre l’ancienne chapelle de ce nom,<lb/>au bord de la route, une substruction antique.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>OUVRAGES DE TERRE. — Nous avons cité déjà les deux grands<lb/>cavaliers, le plateau du Cluzel et le Castera; tous ces ouvrages<lb/>ont été élevés en terre et ne comportent aucun matériaux. Au<lb/>lieu dit La Croix de Fer, sur l’oppidum, devait s’élever un<lb/>autre cavalier qui a été rasé.</p>
+        <p><lb/>Le Castera ou Castella (Castrum ou Castellum) n’a jamais<lb/>été un lieu de sépulture comme pourrait le faire supposer le<lb/>nom de Tumulus, que les archéologues continuent à lui donner.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Les murailles qui formaient l’enceinte de l’oppidum, et dont<lb/>on a retrouvé çà et là quelques parties, présentaient jusqu'à<lb/>4 et 5 mètres de largeur et étaient construites en terre corroyée<lb/>de débris d'amphores et de poteries, ce qui atteste qu’elles<lb/>n'ont été élevées que postérieurement à la conquête de la<lb/>Gaule Narbonnaise.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Çà et là, on a retrouvé les vestiges de quelques construc-<lb/>tions en terre battue et de fours de potiers, plusieurs subs-<lb/>tructions en caillous roulés et mortier de terre, et quelques<lb/>aires carrelées avec de petites briques de champ. Les maté-<lb/>riaux de pierre font complètement défaut. Seule une dalle,<lb/>portant une inscription de l’an 47 avant notre ère, a été trouvée<lb/>près de la fontaine qui coule au bord de la côte de la route<lb/>de Vieille-Toulouse.</p>
+        <pb facs="0014.xml"/>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>AMPHORES. — Les débris des grandes amphores italo-<lb/>grecques, jonchent d’immenses surfaces, et principalement,<lb/>le lieu appelé la plaine au centre de l’Oppidum, le plateau au¬<lb/>dessous de Borde-basse, et tout le flanc nord de l’éperon du<lb/>Cucurelle, par contre on n’en trouve presque aucun vestige à<lb/>Estarac et au Cluzel. Ces amphores, qu’on trouve parfois en-<lb/>tières, isolées ou par groupes, ont environ 1 mètre de hauteur,<lb/>et o, 40 centimètres de diamètre. Celles de la nécropole du<lb/>Férétra sont plus ventrues et moins hautes, ce qui nous por-<lb/>terait à croire que celles de l'oppidum de Vieille-Toulouse<lb/>étaient des amphores vinaires, qui pouvaient être employées<lb/>ensuite commes funéraires, tandis que celles du Férétra étaient<lb/>fabriquées uniquement pour ce dernier usage.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>MONNAIES. — C’est dans la partie de l’oppidum appelé la<lb/>planho (la plaine), qu’ont été trouvées presque toutes les vieilles<lb/>monnaies, phéniciennes, gauloises à la croix, celtibériennes,<lb/>massaliotes et romaines, Au XVIIIe siècle, ces monnaies de<lb/>bronze ou d’argent étaient tellement abondantes, que les ou-<lb/>vriers laboureurs ne recevaient pour salaire que les pièces<lb/>qu’ils trouvaient, et qu’on désignait alors, et qu’on désigne<lb/>encore dans le pays, sous le nom de Sarrasines.</p>
+        <p rend="labelled"><lb/>AUTRES OBJETS ANTIQUES. — On trouve également de nom-<lb/>breux débris de poteries, de tuiles à rebord, de lampes et de<lb/>meules à bras, des anneaux de bronze, des objets de parures<lb/>pour femmes et enfants ornés de phallus, des chevilles de fer,<lb/>des fibules, et enfin des restes de foyer et des débris de cuisine.</p>
+        <p rend="labelled"><lb/>J. CHALANDE.</p>
+        <note>
+          <p rend="styled"><lb/>Toulouse. — Imprimerie Antonin GAY, 22, rue Montardy.</p>
+        </note>
+        <pb facs="0015.xml"/>
+        <milestone unit="page" n="9"/>
+        <p rend="heading"><lb/>21 JUILLET. — Visite de la Chapelle des Carmélites.</p>
+        <p><lb/>Chacune de nos visites voit grossir le groupe de nos adhé-<lb/>rents, heureux d’y faire connaissance avec quelque œuvre<lb/>d’art peu connue ou d’un accès difficile et de bénéficier des<lb/>explications qui sont données.</p>
+        <p><lb/>M. Graillot, le sympathique professeur d’histoire de l’art,<lb/>avait bien voulu accepter de nous guider à travers les bâti-<lb/>ments de l'ancien grand Séminaire, occupés aujourd'hui par la<lb/>Bibliothèque de l’Université et qui contiennent trois œuvres<lb/>intéressantes pour l’histoire et l’art de Toulouse.</p>
+        <p><lb/>La visite commença par la Chapelle des Carmélites, cons-<lb/>truite au XVIIe siècle, mais décorée au siècle suivant par le<lb/>peintre toulousain Despax. Nous sommes en présence d’un<lb/>ensemble harmonieux, harmonie des lignes, harmonie des<lb/>couleurs, convenance du décor à la surface décorée. Ces quali-<lb/>tés, rares aujourd’hui, frappent vivement tous les visiteurs.<lb/>M. Graillot nous apprend une bonne nouvelle : c’est que la<lb/>chapelle a été classée comme monument historique.</p>
+        <p><lb/>Au XIVe siècle, une partie du bâtiment logea le Collège de<lb/>Périgord. Il en reste une galerie de bois, pleine de caractère.<lb/>Enfin, M. Graillot nous conduit à la tour de Mauran, mai-<lb/>son forte d’un des notables de la ville au moment de la Croi-<lb/>sade. Malheureusement, la salle du rez-de-chaussée n’est pas<lb/>visible pour quelques mois.</p>
+        <p><lb/>Notre Président signale à M. Graillot l'intérêt qu’il y aurait<lb/>à rappeler par une inscription placée sur la rue ce qu’était<lb/>cette tour de Mauran, qui passe aujourd’hui inaperçue. Il re-<lb/>mercie M. Graillot de la bonne grâce avec laquelle le savant<lb/>professeur s’est mis à la disposition des Toulousains de<lb/>Toulouse.<fw type="digitisation-artefact"><lb/>sociation<lb/>o</fw></p>
+        <pb facs="0016.xml"/>
+        <milestone unit="page" n="10"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <head><lb/>LA VIE DE LA SOCIÉTÉ</head>
+        <head><lb/>Convocations</head>
+        <p><lb/>Selon l’usage, il n’y aura pas de réunion pendant la période<lb/>des vacances.</p>
+        <ab type="head"><lb/>Réunions générales.</ab>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>15 juin 1912. — Présidence de M. le Dr Escat, vice-président.<lb/>M. Escat présente les excuses de M. Rozès, absent de Toulouse en<lb/>ce moment.</p>
+        <p><lb/>Sur la proposition de MM. J. Raymond et Bures des félicitations<lb/>sont adressées à Mle Jane Duran pour la distinction obtenu par<lb/>elle au salon des Artistes français ainsi qu’aux chorales de Merville<lb/>et de Marengo pour les succès que ces deux Sociétés ont remporté<lb/>au concours international de Paris.</p>
+        <p><lb/>M. Faure-Dère demande qu’il soit apposé une plaque sur la fa-<lb/>çade de la maison habitée par Vestrepain, et il émit ensuite le vœu<lb/>que les journaux et surtout l’Auta signalent la nouvelle édition des<lb/>œuvres du poête. édition faite par Marqueste et préfacée de J. R. de<lb/>Brousse, cette initiative méritant d’être hautement encouragée.</p>
+        <p><lb/>Ces propositions sont adoptées à l’unanimité et M. Faure-Dère<lb/>est chargé des démarches à faire auprès du propriétaire de l’an-<lb/>cienne maison de Vestrepain.</p>
+        <p rend="styled"><lb/>20 juillet 1912. — Présidence de M. Rozès, président.</p>
+        <p><lb/>M. Mesplé, secrétaire général, fait une intéressante causerie sur<lb/>le service de postes organisé de Toulouse aux principales grandes<lb/>villes, par les Capitouls en 1588. Un échange de vues fort intéres-<lb/>sant a lieu ensuite entre MM. Guénot, Chalande et Mesplé.</p>
+        <p><lb/>En l’absence de M. G. Gay, conservateur du Musée, M. Rouzaud<lb/>donne quelques renseignements sur les nouveaux objets entrés au<lb/>Musée et sur ceux qui en feront prochainement partie, entre autres<lb/>une reconstruction en relief d’une des portes de Toulouse.</p>
+        <p><lb/>Les nouveaux adhérents sont admis par l’Assemblée générale.</p>
+        <ab type="head"><lb/>Cartes Postales du Vieux-Toulouse.</ab>
+        <p><lb/>Ces Cartes ont obtenu de nos amis et du grand public le meilleur<fw type="digitisation-artefact"><lb/>allica.bnf.fr/ Association des Toulo</fw><lb/>accueil. La deuxième série de dix, qui est en préparation, compren-<lb/>dra des vues anciennes du Capitole disparu, des Sceaux des Comtes et<lb/>des Comtesses de Toulouse, la Porte de l’Inquisition, les Cordeliers,<lb/>quatre Capitouls du XVIe siècle, etc.</p>
+        <pb facs="0017.xml"/>
+        <milestone unit="page" n="11"/>
+        <p><lb/>Le prix est fixé comme pour la précédente série, à o fr. 80 la<lb/>pochette de dix, tirage ordinaire, et 1 fr. 25, le tirage de luxe.</p>
+        <p><lb/>Les cartes du Vieux Toulouse, Collection des Toulousains de Tou¬<lb/>lonse sont éditées par MM. Labouche frères. Mais elles sont en dé-<lb/>pôt dans les principaux magasins de cartes postales.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>NOTRE MUSÉE</head>
+        <head><lb/>Dons et acquisitions</head>
+        <p><lb/>Plan de Toulouse au XVIIIe s. divisé en huit Capitou-<lb/>lats (exécuté et offert par M. J. Chalande).</p>
+        <p><lb/>La ville de Toulouse était sous l'ancien Régime divisée en huit<lb/>quartiers, qui avaient chacun un représentant à l’hôtel de ville. Ces<lb/>représentants étaient les Capitouls, d’où le nom de Capitoulats<lb/>donnés aux quartiers. Ces divisions, dont les limites n’étaient con-<lb/>nues que de quelques archéologues, ont été portées par M. Chalande<lb/>sur un plan manuscrit qu’il a lui-même exécuté d'après les anciens<lb/>plans de la ville.</p>
+        <p rend="labelled"><lb/>— Fragment romain, ayant fait partie d’une façade. Marbre<lb/>blanc de Saint-Béat. (Don de M. Laval, laitier à Pouvourville).</p>
+        <p><lb/>Les sculptures de ce bloc de marbre représentent la partie supé-<lb/>rieure d’une colonne engagée, dont le fut est cannelé et le chapiteau<lb/>d’un style corinthien évolué. Un fragment d’archivolte est visible.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Il se trouvait dans le chemin de Pouvourville, à quelques mètres<lb/>de son intersection avec le chemin des Etroits, et servait de borne.<lb/>D’après la déclaration de M. Laval, donateur, il avait été apporté<lb/>là, il y a une vingtaine d’années, et provenait de la démolition des<lb/>maisons qui formaient un moulon entre la place du Salin et la place<lb/>place du Palais. Ce fragment étant certainement romain, nous nous<lb/>trouverions donc en présence d'un vestige du Château-Narbonnais.</p>
+        <figure type="decoration"/>
+        <pb facs="0021.xml"/>
+        <milestone unit="page" n="15"/>
+        <ab><lb/>663. M. Albert Caors, étudiant en Médecine, 28, rue des<lb/>Polinaires.<lb/>Présenté par MM. Rozès et Chalande.<lb/>664. M. Pierre Laborde, dessinateur, 14, rue d’Astorg.<lb/>Présenté par MM. Rozès et Rouzaud.<lb/>Présenté par MM. Rouzaud et Couzié.<lb/>668. M. Pierre Barutel, 11 bis, rue de Verdun.<lb/>Présenté par MM. Roucolle et Rougé.<lb/>Présenté par MM. Roucolle et Antonin Gay.<lb/>670. M. Adrien Bergues, 51, rue des Paradoux.<lb/>671. Mme Chenu, 27, rue Lafayette.<lb/>Présentée par Rozès et Paul Feuga.<lb/>Présenté par MM. Ferrand et Roucolle.<lb/>673. M. Darné, Boulevard de Strasbourg, 63.<lb/>Présenté par MM. Rozès et Pigasse.</ab>
+        <list>
+          <item>665. M. l'Abbé Louis Jean, professeur au petit Séminaire, 25, rue Malaret.</item>
+        </list>
+        <p rend="styled"><lb/>Présenté par MM. Esparbès et Rozès.</p>
+        <list>
+          <item>666. M. Georges Lizop, licencié en droit, 5, rue de la Chaîne.</item>
+          <item>667. M. Fernand Pifteau, antiquaire, rue de la Trinité. Présenté par MM. le Dr Escat et Roucolle.</item>
+          <item>669. M. l’Abbé Albert Lafont, 8, avenue de Lyon.</item>
+        </list>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Présenté par MM. Gabriel Gay et Roucolle.</p>
+        <list>
+          <item>672. M. Adrien Maleterre, entrepreneur, 2, rue St-Germier.</item>
+          <item>Présenté par MM. Escat et Rozès.</item>
+        </list>
+        <p rend="labelled"><lb/>674. M. Latapie, 23, rue des Lois.<fw type="digitisation-artefact"><lb/>ulouS<lb/>.n./Aatio</fw></p>
+        <list>
+          <item>Présenté par MM. Rouzaud et le Vte de Luppé.</item>
+          <item>675. M. Paul Désarnauts, avocat, ancien bâtonnier, Main- teneur des Jeux Floraux, rue de la Dalbade, 29.</item>
+        </list>
+        <pb facs="0022.xml"/>
+        <milestone unit="page" n="16"/>
+        <ab><milestone unit="column" n="1"/><lb/>L'Administrateur-Gérant : ROUCOLLE.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.2">
+        <ab><lb/>676. M. H. Parayre. de la Société des Artistes Méridionaux,<lb/>professeur à l’Ecole des Beaux-Arts, 24. rue Vélane.<lb/>Présenté par MM. Rozès et Rouzaud.</ab>
+        <ab ana="#zabanshenas_pica-1241_0.6"><lb/>677<lb/>M. Alphonse Rodière, rue d’Alsace-Lorraine, 31.<lb/>Présenté par MM. Rozès et Escat.<lb/>678. M. Cazac. proviseur du Lycée d’Aurillac, rue de la<lb/>,8.<lb/>Présenté par MM. Chalande et Delort.<lb/>Mme Cazac, rue de la Dalbade, 8.<lb/>679.<lb/>Présentée par MM. Chalande et Delort.<lb/>M. René Thomas, ancien Juge au Tribunal de com-<lb/>680.<lb/>merce, 3, rue du Pont-Vieux.<lb/>Présenté par MM. Chalande et Rozès.<lb/>M. Paul Ducuing, statuaire, 41, rue Denfert-Rochereau.<lb/>681.<lb/>Paris.<lb/><lb/></ab>
+        <p rend="styled"><lb/>Présenté par MM. Ollier et Rozès.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>BIBLIOGRAPHIE</p>
+        <p rend="heading"><lb/>Carte Touristique et Routière du Sud-Ouest et des Pyrénées.–<lb/>(Labouche, éditeurs),</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Ce qui doit faire à nos yeux le principal mérite de cette carte, c’est<lb/>qu'elle a pris Toulouse comme centre et qu'elle sera par conséquent<lb/>précieuse aux touristes et voyageurs toulousains qui devaient jus-<lb/>qu’à présent réunir plusieurs cartes pour se guider dans le Midi.<lb/>Cette carte, parfaitement gravée, commence au nord à Cahors et<lb/>Rodez, elle s’étend jusqu’aux Pyrénées. Son point extrême à l'est est<lb/>Béziers, et à l’ouest, Mont-de-Marsan. C’est dire quels services<lb/>elle peut rendre aux Toulousains, surtout dans la saison d’été.</p>
+        <figure type="decoration"/>
+        <note>
+          <p rend="styled"><lb/>Toulouse. — Imprimerie spéciale de L'Auta.<fw type="digitisation-artefact"><lb/>r/Ac</fw></p>
+        </note>
+        <pb facs="0023.xml"/>
+        <ab><lb/>Vêtements tout faits et sur mesure pour Hommes, Jeunes gens et Enfants<lb/>Automobiles, Sports, Chasse, Imperméables, grande et petite<lb/>Livrée, Institutions, Uniforme.<lb/>CHEMISERIE, BONNETERIE, GANTERIE, COLS, CRAVATES</ab>
+        <p rend="heading"><lb/>MESDAMES!</p>
+        <p rend="heading" ana="#zabanshenas_mwl_0.6"><lb/>La grande Maison de Modes</p>
+        <p rend="heading"><lb/>F. BAUDONIS FILS</p>
+        <p rend="heading"><lb/>10, rue Temponières, 10</p>
+        <ab><lb/>Offre, à des prix remarquablement avantageux, de jolis<lb/>Modèles inédits pour Dames et fillettes</ab>
+        <p rend="styled"><lb/>Visitez cet important Magasin</p>
+        <p rend="heading"><lb/>MAGASINS GÉNÉRAUX d’AMEUBLEMENTS</p>
+        <list>
+          <item>25, Boulevard Strasbourg — 16, Place Victor-Hugo — 8, Rue Rempart-Matabiau</item>
+        </list>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>MAISON SPÉCIALE, LA PLUS IMPORTANTE DE LA RÉGION</p>
+        <lg>
+          <l><lb/>Choix immense de Meubles de tous Genres et tous Styles, abso-</l>
+          <l><lb/>lument garantis, à des prix d’un bon marché extréme.</l>
+          <l><lb/>NOTA. - Tous les mobiliers exposés sont marqués en chiffres connus.</l>
+        </lg>
+        <figure type="decoration"/>
+        <ab><lb/>CHAPELLERIE SÉGUÉLA</ab>
+        <p rend="heading"><lb/>L. LIZON, Successeur</p>
+        <list>
+          <item>42, rue de la Pomme (Angle rue ALSACE)</item>
+        </list>
+        <p rend="styled"><lb/>Premières marques — Modèles exclusifs – Dernières créations<lb/>Spécialité pour hommes. — Capes anglaises et françaises.</p>
+        <p rend="styled"><lb/>Réduction à MM. les Toulousains de Toulouse</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/><lb/>GRANDS<lb/>MAGASINS<lb/>THEHT &amp; SIGRAND</p>
+        <ab><lb/>32-34, rue Alsace-Lorraine — TOULOUSE<fw type="digitisation-artefact"><lb/>gallica../Assciatione Toulous</fw></ab>
+        <pb facs="0024.xml"/>
+        <ab><lb/>Demander partout<lb/>66, Rue de la Pomme<lb/>Flacon, 1 fr. ; franco, 1 fr. 10.<lb/>Corricide PEYRARD<lb/>Pharmacie Peyrard.</ab>
+        <p rend="heading"><lb/>LES TIMBRES-RABAIS (VERTS)<lb/>Magasin d'Exposition:</p>
+        <ab><lb/>Rue Victor-Hugo, 1 - Toulouse</ab>
+        <ab><lb/>Spécialité de Lingerie Fine pour Dames<lb/>TROUSSEAUX-LAYETTES-CHEMISES</ab>
+        <p rend="heading"><lb/>MANUEL &amp;<lb/><lb/></p>
+        <list>
+          <item>66. rue de la Pomme</item>
+        </list>
+        <ab><lb/>Maison fondée en 1780</ab>
+        <ab><lb/>OLIVIER<lb/>FRERES<lb/>CONFISEURS, CHOCOLATIERS, DISTILLATEURS<lb/>Place Olivier - Rue Lafayette<lb/>Spécialité de Boîtes de luxe pour Baptémes et Mariages<lb/>FONDANTS - CHOCOLAT - FRUITS CONFITS</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>Maisons recommandées par la Société les Toulousains de Toulouse<lb/>PAPETERIE H. MÉRIC, rue Sainte-Ursule, 12<lb/>HORLOGERIE SUISSE, rue d’Alsace-Lorraine, 14.<lb/>PHARMACIE PEYRARD, place du Capitole.</p>
+        <ab><lb/>e gallica.bnf.fr/Association des Toulousains de</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

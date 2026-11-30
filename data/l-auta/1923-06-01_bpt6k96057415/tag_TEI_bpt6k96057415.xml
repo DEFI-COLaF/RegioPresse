@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k96057415</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1923-06-01">1923</date>
+          <idno type="ARK">bpt6k96057415</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k96057415</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pap_0.8"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>NOUVELLE SÉRIE No 59</fw>
+        <ab ana="#zabanshenas_pap_0.8"><milestone unit="column" n="1"/><lb/>Que bufo un cop cado mes<lb/>ORGANE DE LA SOCIÉTÉ</ab>
+        <ab><milestone unit="column" n="3"/><lb/>ſuin 1923.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>1</p>
+        <figure/>
+        <p rend="heading"><lb/>LES TOULOUSAINS DE TOULOUSE</p>
+        <p rend="styled"><lb/>6, Rue Saint-Jean</p>
+        <p rend="styled"><lb/>Ce Bulletin et les similaires sont à conserver et à relier dans la série de<lb/>L'Auta dont ils font partie intégrante.</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>La réunion générale mensuelle aura lieu samedi 16<lb/>Juin à 8 heures 30 du soir au Sénéchal, rue de Rémusat, au fond<lb/>de la cour, à gauche, au second.</p>
+        <p rend="heading"><lb/>Causerie de M. J.-R. de Brousse:</p>
+        <p rend="styled"><lb/>Un adversaire toulousain de Pasteur : le Dr N. Joly</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>Le Dimanche 17 Juin la Société visitera l’Usine à Gaz sous<lb/>la conduite de son directeur, M. Versepuy.</p>
+        <p><lb/>Rendez vous à dix heures du matin, à l’usine à gaz. Entrée rue<lb/>du Béarnais.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <head><lb/>La Vie de la Société</head>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>REUNIONS</ab>
+        <list>
+          <item>26 mai 1923 — Présidence de M. J.-R. de Brousse.</item>
+        </list>
+        <p><lb/>M. Albert Guittard fait une conférence sur</p>
+        <ab type="head"><lb/>Le Conventionnel Barère aux Jeux-Floraux</ab>
+        <p><lb/>Bertrand Barère qui ajouta à son nom celui d'une de ses terres<lb/>« de Vieuzac » naquit le 10 septembre 1755 à Tarbes. A 15 ans il<lb/>fut envoyé à l'Université de Droit de Toulouse et le 8 Juillet 1775 il</p>
+      </div>
+    </body>
+  </text>
+</TEI>

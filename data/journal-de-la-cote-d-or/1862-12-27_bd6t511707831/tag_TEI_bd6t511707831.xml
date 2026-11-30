@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511707831</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-12-27">1862</date>
+          <idno type="ARK">bd6t511707831</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511707831</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>10 18 FRANCS PAR AN.</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62e année. — No 155</fw>
+        <dateline><lb/>Samedi 27 Décembre 1862.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal de</p>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <ab><lb/>ADMINISTRATION BT RÉDACTION, PLACE DU PALAIS,<lb/>s Bureaux sont exterts tous les pours de 8 à 5 heure<lb/>Toi ce qui concerno Admraon e la Redscion don eiro ndecra rncs M. Charlon NoILAT.</ab>
+        <figure type="table"/>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <ab><lb/>tors du département, 1 fr. de plus par triee</ab>
+        <p><lb/>moment ien Pologne, produit danx e</p>
+        <p><lb/>de la Chambre des députés a été arrêtée<lb/>dans le dernier conseil tenu à Berlin. Le<lb/>roi Guillaume pense-t-il que des élections<lb/>générales puissent changer quelque chose</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>souverain-pontife n'a pas officié le jour de<lb/>Noel. quoique remis d'une légère indispo-<lb/>sition dont il avait souffert les jours pré-<lb/>cédents, mais il a reçu individuellement<lb/>plusicurs membres du corps diplomatique.</p>
+        <p><lb/>ique ferait à Paris le roi Victor Emmanuel,<lb/>pour assister au baptéme du fils du prince</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>Ces buîches du molheureox commencent à faire<lb/>res r u pnche </p>
+        <p><lb/>tais donnés par le Temps. Il ne a'agit pas<lb/>les ressources de la charité locale peuvent<lb/>aisément réparer, il y a la des milliers<lb/>d'individus qui suecombent obscurément<lb/>dans uné lutte impostible, dont la fin n'es<lb/>de s'aggraver. Hatons nous done de faire<lb/>pour nos ouvriers dans la détrese ce que</p>
+        <p><lb/>sion faite par l'Angieierre a la Grece des<lb/>iles loniennes, Le Journal de Saint-Péters-<lb/>bourg soutient que l'Angleterre est libre de<lb/>renoncer au protectorat des iles loniennes,<lb/>maisil appartient sculement à l'Europe de</p>
+        <p><lb/>roi Ferdinand, on remet en avant de nou-<lb/>velles condidatures. Une lettre de Vienne<lb/>assure que le prince Nicolas de Nassau est<lb/>disposé à acxpter la couronne de Grèce et<lb/>tionnel. D'autre pari, les lettres d'Athènes,<lb/>disent qu'il est question de la candidature</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>parti republicaim paralt prendre aujenr<lb/>d'hui le dessus en Grèce. Trois membres<lb/>duns les élections, et Grivas est arrivé avec<lb/>un millier de ses partisans à Atbènes. On<lb/> que Grias est aujourd bui le chel du</p>
+        <p><lb/>intenté eux marechaux de la diete de o<lb/>dolie devant le sénat de Saint-Pétersbourg.<lb/>D'après le Cras de Cracovie. le sénat aurait<lb/>ordoné, la majorité des voix, la mise en</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.6">
+        <p><lb/>commencer, aux termes du décret régle-<lb/>mentaire du 2 ſévrier 1852, la révision des<lb/>listes pout l'élection des membres du Corps</p>
+        <p><lb/>ment, les éiccteurs ine sauraiènt s'y pren¬<lb/>dre de trop bonne heure. Aussi voudrions.<lb/>nous que tous les citoyens qui ont le moin¬<lb/>dre doute sur leur ioscription, n'attendis¬<lb/>sent pas au dernicr instant pour vérifier<lb/>s'ils sont dûment inscrits ou s'ils n'au-<lb/></p>
+        <p><lb/>taire, la liste éleciorale, dressée par ordre<lb/><lb/>alphabétique et déposée au sccrétariat de<lb/>la préfecture et, dans chaque commune, au<lb/>secrétariat de la mairie. doit étre, à toufe<lb/>époque de l'année, communiquée à tous<lb/>ceux qui se présentent pour la consul-<lb/>liste de 1862. Dans le cas où lecitoyen qui<lb/>se fivro à cette vérification verrait son nom<lb/>omis, il devra immédiatement se procurer<lb/>les pièces nécessaires à son admission ét<lb/>les adresser au maire qui. chaque année,<lb/>est tenu d'ajouter à la liste courante 4° les<lb/>citoyens qu'il reconnait avoir acquis les<lb/>qualités exigées par la loi; 2o eoux qui doi-<lb/>micile avant le 4^er avril ; 3^o ceux qui au-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>le 10 janvier, et le tablesu rectificatif de<lb/>cette opération sera affichée du 15 au 25.<lb/>Il faut donc étre en mesure avant l'expira-<lb/>tion de ce délai, ofin de n'être pas exclu<lb/>au dernier moinent, faute d'une pièce mal</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>cette annee, et dans on delai ptos ou oins<lb/>prochain les élections générales auront<lb/>lieu. Le moment est plus opportun que ja¬<lb/>mais d'asurer l'exereice de nos droits de</p>
+        <p><lb/>liberies promues comcoe le courenaenent<lb/>vec des députés libéraux et indépendants.<lb/>et indépendanis qu'autant que nous use¬<lb/>rons de toutesnos prérogatives et que<lb/>nous remplirons scrupuleusement tous nos<lb/>devoirs. Daos une loi électorale, rien ne<lb/>peut suppléer à l'indépendance et à la fer-<lb/>mete de l'électeur. Tant vaut l'électeur,</p>
+        <p><lb/><lb/>N NCIE AUJOUR</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><milestone unit="column" n="3"/><lb/>dole qui brillall comme plosicurs soleils d'ot</ab>
+        <p><lb/>texite a tant de controverses, a des discustions<lb/>si animées, qu'elle n'a plus l'imporiance d'une<lb/>simple conlédie rénssie, mais qu'elle est dere¬<lb/>question qui remplace pour eux la question<lb/>de se réjouir de nos sucers au Mexique; les<lb/>plus philanthropes ne songent plus aux misères<lb/>mavrantes qui décolent nos grends centres in-<lb/>dustriels ; dans quelques jours, des électeurs<lb/>maire de leur commuoe, chargé d'inserire<lb/>le mémoire que le percepteur qui leur réchme<lb/>Tout cela á propos du Fils de Giboyer. Voilà,<lb/>l'espère, de quoi réjouir l'auteur de cette comé¬<lb/>die-affaire en cinq actes, par M. Bmnile Augier,<lb/>académicien, «rompu aux langages des cours,»</p>
+        <p><lb/>do eoendte coo teptroun de ce<lb/>qu'il appelle une pièce sociale; le nombre de<lb/>ennemis; mais qu'on ne s'y trompe pas: les<lb/>fum de libéralisme qu'erhale une pièce politi¬<lb/>que où le régime triomphant n'est pas glorifé<lb/><lb/>ב</p>
+        <p><lb/>iderte, et nel ne songe — à moms detre ia-<lb/><lb/>nom de lbert́ de son prosrumme polinique</p>
+        <p><lb/>ne, pu , p le ocn,</p>
+        <p><lb/> <lb/>paane et à Molière — prenne bien garde : les<lb/>approbations dont on l'enivre plaident plutôt la<lb/>cause de la nécessité de la liberté au theatre.<lb/>pièce et de la pureté des intentions dé son su-</p>
+        <p><lb/>   o <lb/>vir de férules contre un ennemi impuissant.<lb/>votre babileté inouie, nol ne sy cerait, laissé</p>
+        <p><lb/>Pu le mot est blen falblet Porn<lb/>sant — le mot est bien faible! —<lb/>ne frondeur moteren<lb/>de cœeur et d'imagination. Fernand ne s'en-<lb/>Housiasmait pas, ne s'cublioit pas; il raison¬<lb/>nait, ce qui ne voulait pas dire qu'il raisonnit</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.7">
+        <p><lb/>sa physionomie démenisient quelques brins<lb/>d'argent dont la nuance s'harmonissit avec le</p>
+        <p><lb/>I smblait toné et meme un peu cotrsiat,<lb/>dorée a la voix sonore, au guéridon de laque<lb/>de Chine, et des grandes draperies de damas<lb/>ndres sculpiés si brilanis que les printures<lb/>qui leur servient de prétexte ne produisaien<lb/>pas le moindre effet; et ses peux éblouis s'abais-<lb/> eh no bel da er </p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>dieporsts esient deu anciens amnis, nes dans<lb/>ila méme rue, ils avoient été camarades de<lb/>mes, leurs aptitudes différentes les avaicnt sé-<lb/>parés. Fernand, placé dans unc maison de<lb/>banque, s'était lancé dans les spéculations.<lb/>Jules avait succédé à son père, petit négo-<lb/>odo or no deado s raons<lb/>commercisles de sa maison. Les deox omis se<lb/>rexoynient de temps en temps, quand le ha¬<lb/>sard les réonissait. En dernier lieu, le hasard<lb/>avait laissé passer sopi ans sans les réusir.<lb/>Aussi, de grands événements éfsient advenus<lb/>dans leur existence particulière dont en ce mo¬</p>
+        <p rend="labelled"><lb/>par compensation il répétait couvent les mé¬</p>
+        <p rend="labelled"><lb/>à notr 15, on néchl. de ois nties je<lb/>vais être recu dans le monde; ma femme, par<lb/>sa fortune, m'ouvre les salons de la nouvelle<lb/>aristocratie, Ce n'est pas avec des gueux</p>
+        <p rend="labelled"><lb/>L'arais liotelligence des slaires; seulement le <lb/>moren pour réussir me manqusit. Il ne me<lb/>curs qui me paralysent en ce moment...,</p>
+        <p><lb/>calait des repos, en homme qui calcule et snit</p>
+        <p rend="labelled"><lb/>Ah! tu ar épouré Hraciethe, la blond́<lb/>nette, qui jousit avec nous le soir après le</p>
+        <figure type="decoration"/>
+        <p><lb/> marbre blanc habillée de</p>
+        <p><lb/>Fernand agita une sonette: un laqusis pa-<lb/><lb/></p>
+        <p rend="labelled"><lb/>Informez vous si madame es visible.</p>
+        <p rend="labelled"><lb/>plutót iuni peu de bonne heure: la fatigue,<lb/>l'excitation d'un souper où il a fallu... poser<lb/>car je vais éire an hommo important; l'entrain<lb/>d'one causerie obligée ont augienté cette né-<lb/>vralgie qui porfois paralyse mes moyens. To<lb/>comprends que, placé dans un certain monde,<lb/>j'oie quelques devoirs à remplie, et les récep¬<lb/>tions, les spectacles, les bais, c'est une ga-</p>
+        <p rend="labelled"><lb/>Entre six et sept houres,</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/><lb/>vamment combinés ne rassatiene pas, du moma</p>
+        <p rend="labelled"><lb/>vant ; tu me présenteras à ta femme dans un</p>
+        <p rend="labelled"><lb/>monde, et pois ele a le mauin trois enfants à<lb/>habiller et pas la moindre femme de chambre</p>
+        <p><lb/>ces, ou plutôt leurs réminiscences. Il semble<lb/>que plus le passé s'éloigne, plus il devient lu¬<lb/> <lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

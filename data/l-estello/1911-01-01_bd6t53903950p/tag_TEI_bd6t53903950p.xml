@@ -1,0 +1,813 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Estello</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t53903950p</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Estello : gascougno lengado prouvenço ["puis" Aquitani lengado prouvenço]</title>
+          <publisher>[s.n.] (Marsiho)</publisher>
+          <date when="1911-01-01">1911</date>
+          <idno type="ARK">bd6t53903950p</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t53903950p</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.1"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_bour-1247_0.2"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_bour-1247_0.5"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_gasc-1240_0.2"><catDesc>Langue « gasc-1240 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_arg_0.8"><catDesc>Langue « arg » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_cat_0.7"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_ext_0.8"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fur_0.9"><catDesc>Langue « fur » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.5"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_ile_0.8"><catDesc>Langue « ile » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_ile_0.9"><catDesc>Langue « ile » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.6"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pag_0.6"><catDesc>Langue « pag » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pag_0.8"><catDesc>Langue « pag » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_roh_0.7"><catDesc>Langue « roh » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_sun_0.9"><catDesc>Langue « sun » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.4"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>JANVIÉ-FEBRIÉ 1911</fw>
+        <fw type="runningTitle"><lb/>SEGONDO ANNADO — No 9-10</fw>
+        <ab><milestone unit="column" n="1"/><lb/>E qu'ei athéu ra Madouno,<lb/>Vieure e canta<lb/><lb/>E counquista<lb/>Ed yeri, r'estelo bouno<lb/>La puro estello de Beuta!<lb/>Qui m'enspiro e qui-m sourrech.<lb/>AQUITÀNI</ab>
+        <figure/>
+        <p rend="heading"><lb/>Pareissent Cade Mes</p>
+        <p rend="styled"><lb/>DIREICJOUN e AMENISTRACIOUN, enco de VALÈRI BERNARD, 15, quèi de Ribo-NovO, MARSIHO<lb/>n ABOUNAMEN: S ERANC PER AN an</p>
+        <figure type="decoration"/>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.8">
+        <ab><lb/>moun car Majcurau! Se d'aquesto amo glouto de liberta, vosto amo sau- de l'Estrucioun publico. E tout à la</ab>
+        <ab type="head"><lb/>DicHO DOu CAPOULIÉ</ab>
+        <p rend="styled"><lb/>EN OUNOUR DE MAURISE FAURE</p>
+        <p rend="styled"><lb/>A la 1000 Dinado dou « Provençal de Paris»</p>
+        <ab type="head" ana="#zabanshenas_hat_0.9"><lb/>Moun car Majourau, moun car Menistre,</ab>
+        <p><lb/>Quau nous aurié di, i'a bèn long-<lb/>tèms d’acò, alor qu'en plen cartié latin<lb/><lb/>fasian clanti nòsti cansoun de Prou¬<lb/>vènço, e que lou Felibrige de Paris.<lb/>tout bèu just founda, devenié lou re¬<lb/>catadou dis enfant dóu paîs esmarra<lb/>dins la nèblo, lou recatadou d’aquéli<lb/><lb/>qu’an pas crento de parla la lengo dóu<lb/>miejour, e que gardon au cor lou desi<lb/>pougnènt de s’entourna viéure à soun<lb/>fougau, dins sa patrio. Quau nous<lb/>aurié di alor, qu'un jour, vous sarias<lb/>Menistre e iéu Capoulié dóu Felibrige,<lb/>le qu'alor, coume Capoulié auriéu<lb/>l’ounour ensigne de vous benastruga,<lb/>e lou plesi bèn grand, coume ami, de<lb/>vous douna ma brassado.</p>
+        <p><lb/>.Ah! moun car Majourau ! — E save<lb/>qu'amas miéus e forco miéus, en<lb/>aquesto acampado, qu'emplegue lou,<lb/>aitre de Majourau, car es au felibre<lb/>que parle, e save qu'à la fèsto de vuei,<lb/>móugudo pèr noste bon Frissant, i' a<lb/>que de patrioto miejournau. — Ah!<lb/>cimo ounte sian parvengu jitan un<lb/>cop d’iue vers la baisso, que de bèllis<lb/>amo envoulado ! Que d'ami leiau<lb/>perdu pèr sèmpre qu’aurian à-n¬<lb/>aquesto ouro à noste entour, urous de<lb/>nosto joio e risènt de nosté rire ! Es<lb/>Pau Areno que nous cantarié si can-<lb/>soun malancounivo e graciouso ; es<lb/>Juli Bouissiero nous disènt li païs es-<lb/>trange de l’Estrème-Ouriènt; es Amou¬<lb/>retti, lou saberu ; es Sestius Miquéu<lb/>lou bon pantaiaire ; es l’amirable<lb/>pouêto liri Clouvis Hugues ; es, ai !<lb/>las! pus proche de nautre l'arderous<lb/>Albert Tournier dins quau revivié<lb/>l’amo di grands Albigés. E quand<lb/>d’autre que n'óublide lou noum, quand<lb/>d'autre parti, que</p>
+        <lg>
+          <l><lb/>Segur se l'amo es inmourtalo</l>
+          <l><lb/>An degu renaice cigalo.</l>
+        </lg>
+        <p><lb/>Mai d’autre soun vengu, e d’autre<lb/>vendran au Felibrige. Se tout lou<lb/>meiour de noste sang se vèn perdre<lb/>dins lou gourg d’uno centralisacioun<lb/>moustruouso que fai lou vueje e la<lb/>mort à soun entour, i'a 'ncaro d’ome<lb/>que sabon vèire e pensa d’esperéli, e<lb/>que, devinant la toco escrèto dóu Feli¬<lb/>brige ié dounon touto soun amo e<lb/>touto sa vido.</p>
+        <p><lb/>Aquélis ome, gaire noumbrous,<lb/>devendran un jour lou pau-ferre que<lb/>souslevara lou mounde.</p>
+        <p><lb/>Evous un di proumié, ò moun car<lb/>Majourau, vous, fiéu de prouscrit, un<lb/>di proumié ié sias vengu à-n-aquéu<lb/>Felibrige, ié sias vengu emé vosto<lb/>nouso de tóuti lis enjustiço umano,<lb/>noun poudènt óublida que la lengo de<lb/>vosto maire, desempièi sièis cènts an<lb/>matrassado, secutado e coussejado,<lb/>èro encaro foro-bandido dis escolo<lb/>l'ouro de vuei.</p>
+        <p><lb/>E m'ensouvèn emé qunto elou¬<lb/>quènci e qunto amiracioun nous par¬<lb/>lavias de l’obro que i'aurié à coum-<lb/>pli... Mai n’en dirai pas pus long:<lb/>sarié desvela li pensado escrèto que<lb/>fan passa sus vosto fàci coume uno<lb/>flamo d’iluminacioun interiouro.</p>
+        <p ana="#zabanshenas_ile_0.9"><lb/>Repetarai simplamen li paraulo<lb/>simplo que noste grand e venera Fre-<lb/>deri Mistral adreissavo à Frissant<lb/>dins aquesto letro que couneissès<lb/>tonti:</p>
+        <p rend="labelled"><lb/>« ..... Sabes en efet la guerro, la<lb/>« guerro ouficialo, la guerro despie-<lb/>« touso que, desempièi toujour, se<lb/><lb/>« fai dins lis escolo à nosto lengo<lb/><lb/>« prouvençalo, coume dóu rèsto en<lb/><lb/>« tóuti li vièi parla de Franço. Eh?<lb/>« bèn, quand se cercavo lou mejan de<lb/>« metre un terme à-n-aquéu long sa-<lb/>« crige, veici, un cop, ço que diguère:</p>
+        <p rend="labelled"><lb/>« Tout co que dèu veni au sujèt de;<lb/>« nosto causo, acò 's escri dins Santo-<lb/>« Estello. Se dèu un jour cessa la<lb/>« descounsideracioun que lis escolo<lb/>« jiton sus lou parla dóu pople, sus<lb/>« nosto lengo maire, acò sara quand<lb/>« Santo-Estello, patrouno dis escolo,<lb/>« fara veni menistre de l'Estrucioun<lb/>« publico un felibre voulountous de la<lb/>« reabili.....»</p>
+        <p><lb/>E lou felibre es devengu menistre<lb/>joio, à l'ouro de vuei, nòsti cor des-<lb/>boundon ; e coume cadun de nautre<lb/>gardo dins lou meiour d’éu-meme la<lb/>vesioun radiouso de soun païs e la<lb/>couneissènço de soun anciano esplen-</p>
+        <pb facs="0002.xml"/>
+        <lg>
+          <l><lb/>Qu'èro ded tèms amistadous</l>
+          <l><lb/>De l'ount bebèm à coupo arraso,</l>
+          <l><lb/>Ded tèms beroi deds troubadous</l>
+          <l><lb/>At co hèt de mèu e de braso,</l>
+          <l><lb/>Qu'èro ded tèms amistadous</l>
+          <l><lb/>De l'ount èrom mèstres à caso...</l>
+        </lg>
+        <p><lb/>Pièi, fisançous dins l'aveni, canta-<lb/>ren emé lou grand Maianen:</p>
+        <lg>
+          <l><lb/>Nautre, en plen jour,</l>
+          <l><lb/>Voulen parla toujour</l>
+          <l><lb/>La lengo dóu Miejour,</l>
+          <l><lb/>Vaqui lou Felibrige.</l>
+          <l><lb/>Nautre, en plen jour,</l>
+          <l><lb/>Voulen parla toujour</l>
+          <l><lb/>La lengo dóu Miejour</l>
+          <l><lb/>Qu'aco 's lou dre majour !</l>
+        </lg>
+        <p><lb/>Au noum dou Felibrige tout entié<lb/>beve à l’egrègi Majourau En Maurise<lb/>Faure, menistre de l'Estrucioun Pu¬<lb/>blico e di Beus-Art,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <head><lb/>ESCAPOULOUN</head>
+        <head><lb/>Dou Discours de Maurise Faure</head>
+        <p rend="labelled"><lb/>..... Dans tous les discours qui ont<lb/>été prononcés il a été fait allusion à<lb/>mon dévouement aux idées de décen-</p>
+        <p><lb/>L'application de ces idées doit, dans<lb/>ma pensée, se concilier avec le main¬<lb/>tien absolu de l’unité de la nation. Il<lb/>est indispensable à la grandeur et à la<lb/>force du pays que tous les Français de<lb/>toutes les anciennes provinces, dont<lb/>adhésion volontaire a formé la Patrie,<lb/><lb/>soient attachés de cœur et d’âme à la<lb/>France une et indivisible, suivant la<lb/>formule de la Convention.</p>
+        <p><lb/>Notre belle et douce langue fran-<lb/>çaise, toute imprégnée du génie des<lb/>littératures antiques, est la vivante<lb/><lb/>expression de cette unité politique.<lb/>Partout, jusque dans les moindres<lb/>hameaux, on doit la parler avec pu-<lb/>reté, l'écrire avec correction, et c'est<lb/><lb/><lb/>le plus haut devoir du ministre de<lb/>l'Instruction publique de contribuer,<lb/>de tout son pouvoir, à sa diffusion et<lb/>à ses progrès, non seulement en<lb/>France, par l’action de l'école laique,<lb/><lb/>mais encore à l’étranger où il importe<lb/>d'assurer la prépondérance de la cul-<lb/>ture française.<lb/></p>
+        <p><lb/>Tout potre Midi provençal, dauphi-<lb/>nois, languedocien et gascon qui a la<lb/>bonne fortune de trouver dans ses<lb/>vieux parlers une sorte de latin po¬<lb/>pulaire, parle et écrit couramment la<lb/>nos départements méridionaux que<lb/>se rencontre la plus forte proportion</p>
+        <p><lb/>De là, cette opinion, qui est celle<lb/>d’éminents philologues comme Michel<lb/>Bréal, que la connaissance de ce bas-<lb/>latin populaire, naturellement su<lb/>par les enfants du peuple, loin de<lb/>nuire à l’enseignement du français,<lb/>peut, au contraire, le seconder et<lb/>l'éclairer. Et l’on conclut, non sans<lb/>raison, qu’on doit à ce double élément<lb/>intellectuel cette netteté de pensée,<lb/>cette vigueur de style qu’on remarque<lb/>dans plusieurs écrivains originaires<lb/>de Provence, tels que Vauvenargues,<lb/>Thiers ou Mignet, et qui apparait<lb/>mieux encore dans la nouvelle Ecole<lb/>contemporaine du Félibrige, dont l’ori-<lb/>ginalité a été d’introduire dans la lan-<lb/>gue nationale, à la façon de Montai-<lb/>gne et de Rabelais, des mots ou des<lb/><lb/>tournures provençales ou languedo¬<lb/>ciennes. Tels, entre autres, Alphonse<lb/>Daudet, Paul Arène, Ferdinand Fabre,<lb/>Léon Cladel, et Emile Pouvillon, pour<lb/>ne parler que des disparus.</p>
+        <p><lb/>Voilà, dans quel esprit d’attache-<lb/>ment filial à la langue française, qui<lb/>peut trouver ainsi, sans recourir aux<lb/>éléments étrangers, une sorte d’atta-<lb/>chement et de rénovation, nous ai-<lb/>mons nos dialectes provençaux, ceux<lb/>de Provence, comme le patois naif et<lb/>charmant des autres régions françai¬<lb/>ses que Littré appelle les archives de<lb/>la langue nationale, et dont Victor<lb/>Hugo disait, écrivant à Georges Sand,<lb/>très éprise de son parler du Berry:</p>
+        <p rend="labelled"><lb/>« Les patois ébauchent la langue<lb/>comme l’aurore ébauche le jour, ils<lb/>ont la grâce de l’aube matinale.</p>
+        <p><lb/>C’est parce que Mistral a conservé<lb/>pieusement à la France et immorta-<lb/>lisé, dans ses poèmes impérissables,<lb/>le plus beau de ses dialectes, la langue<lb/>provençale — qui, si elle n’est pas la<lb/>langue française est, comme a dit l’un<lb/>de mes plus éminents prédécesseurs,<lb/>Jules Simon, une langue française, —<lb/>que nous aimons et admirons le grand<lb/>félibre, auquel vont à cette heure nos<lb/>pensées, nos vœux et nos acclama-<lb/>lou felibre Majourau devengu me-</p>
+        <p><lb/>Sabian proun qu’au menistèri lou<lb/>mot d'ordre èro : Pas de Félibrige!<lb/>Plus de Félibrige! E cresian qu'emé<lb/>l’arribado de Maurise Faure au poudé,<lb/>lou mot d’ordre chanjarié, e li porto<lb/>se durbirien à-brand à la voues em<lb/>is espèr dóu pople dóu miejour, d’a-<lb/>quéu que, tèsto-aqui, vòu counserva<lb/>sa lengo e soubra de la mort ço que ié<lb/>rèsto encaro d’óuriginalita e de fierta.</p>
+        <p><lb/>Ai! las! Se sian engana, lou poudèn<lb/>dire, e i'a pas vergougno de lou dire,<lb/>se sian engana, fisançous dins l’es-<lb/>perit felibren d’un Majourau qu’aurié<lb/>legu teni lengage de Majourau. Es<lb/>verai que, de liuen, emé noste esperit<lb/>de prouvinciau (pèr parla coume à<lb/>Paris), nous es dificile de crèire à la<lb/>perdurablo e inbrandablo oustileta de<lb/>tout gouvèr qunte que fugue contre<lb/>ço qu’apellon «la Province» e sa lengo<lb/><lb/>que traton de «patois ».</p>
+        <p><lb/>E se i' a de felibre à Paris, ai ! las!<lb/>passaran soun tèras à se faire per¬<lb/>douna d’èstre felibre, parlaran de « la<lb/>petite Patrie!» Davans la glòri moun¬<lb/>dialo dóu grand Mistral lou lau-<lb/>senjaran sènso fin, mai faran lou<lb/>silènci sus lou Felibrige, sus aquelo<lb/>tamirablo respelido qu'es en trin de<lb/>sousleva la terro dis àvi coume quand<lb/>greio lou blad; parlaran voulountié<lb/>dis escrivan de lengo franceso vengu<lb/>à Paris e aguènt fa sa plego — aco<lb/>pòu servi!— mai jamai ! jamai un cop<lb/>d’iue, un mot sus aquéli que rèston<lb/>estaca à sa terro, à soun pais, à la<lb/>memòri de si vièi, coume à la pus<lb/>fervourouso de tóuti li religioun.</p>
+        <p><lb/>L’unita franceso, quau la contro-isto!<lb/>La béuta de la lengo franceso, quau<lb/>la contro-dis! — Mai l’unita sènso la<lb/>diversita es la mort, mai à cousta de<lb/>la lengo franceso i'a la Lengo-d'O<lb/>qu'es ni le latin du pauore, ni un<lb/>patois, mai uno lengo fiero, uno lengo<lb/>noblo, uno lengo bello que pòu faire<lb/>mostro de si papié de noublesso autant<lb/>que l’autro, e que, pus richo que l’au¬<lb/>ro emé l’amirablo diversita de si dia-<lb/><lb/>lèite, respond miès au cor di poupu-<lb/>lacioun miejournalo e retrai miés sa<lb/>naturo e soun óuriginalita nativo.</p>
+        <p><lb/>Vaqui perqué vourrian vèire mai de<lb/>fierta dins lou Felibrige.</p>
+        <p><lb/>E vaqui perqué nosto desilusioun<lb/>fuguè grando d’ausi un Majourau teni<lb/>tau lengage.</p>
+        <p><lb/>Adounc es entendu definitivamen,<lb/>e uno fes pèr touto, que i' aura rèn é<lb/><lb/>jamai rèn de rèn à-n-espera dóu gou-<lb/>vèr. De proumesso e de proumesso<lb/>encaro, vous n’en faran tant que vou¬<lb/>drès, enterin que, sènso brut, sarraran<lb/><lb/>de mai en mai lou destré fin-qu’à co</p>
+        <p><milestone unit="column" n="2"/><lb/>Sarié esta uno grando simplesso<lb/>de s’espera à-n-autro causo, de<lb/>coumta sus de paraulo pus preciso.<lb/>Tóuti li menistre, de qunte gouvèr que<lb/>fugue, podon pas teni lengage diferènt.<lb/>Mai de la part d'un Majourau espera-<lb/>sian quicon autre, lou poudèn dire<lb/>françamen, amor que, segound l’es-<lb/>pèr dóu Mèstre e segound lou mou-<lb/>vemen espountaniéu dóu Felibrige<lb/>tout entié, avèn agu la naïveta d’ana<lb/>langue française, et ce n'est pas dans à Paris benastruga capoulieramen que la radiero silabo de nosté parla</p>
+        <pb facs="0006.xml"/>
+        <fw type="runningTitle"><lb/>L'ESTELLO</fw>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.5">
+        <head ana="#swadesh-fr_poit-1241_0.7 #zabanshenas_frp_0.8"><lb/>Subre la refòrma de l'estatut</head>
+        <p><lb/>Aicest còp, non podrà èstre dit que<lb/>la discusion de la refòrma de l'Estatut<lb/>nelibrenc sera estada escamotada! Es<lb/>question d’acò dempèi lèu dos ans, e,<lb/>ara, es largament permés à tot felibre<lb/>de dire so que pensa subre aquel<lb/>projèt. Ailas! ne foguèt pas atal,<lb/>en Bartalasa, le 22 de mai de 1904!<lb/>Alavets, dins una parladisa de quinze<lb/>o vint minutas, entre un brinde e una<lb/>cigara, lo Consistòri decidèt cop-sèc,<lb/>subre la propozicion del capolher De¬<lb/>voluy e de son baile Ronjat — l’Ome<lb/>de las Tretze-Lengas! — la supresion<lb/>radicala de las Mantenensas e, con¬<lb/>sequentament, aquela de l’Estatut<lb/>de 1876. Volèm pas afortir que lo còp<lb/>èra preparat; lo tot es qu’un sol Ma-<lb/>joral — un Arquemist! — parlèt<lb/>contra. L’endeman, à Font-Segunha,<lb/>un dels sius amics, Majoral tant-ben,<lb/>— e non dels mendres! — li diguèt,<lb/>mièch serios e mièch rizeire : « As<lb/><lb/>vist coume acò fuguè mena lestamen.<lb/>aièr? » E lo Majoral que, la vèlha,<lb/>abià parlat contra li respondèt : « Vei¬<lb/>rem lèu ont tot acò nos menara! »<lb/>Acò nos a menats à... la taulejada de<lb/>Sant-Gili!</p>
+        <p><lb/>Mas laisem lo Pasat e virem-nos<lb/>vès l’Avenidor! Dins l'abant-projèt<lb/>d’Estatut felibrenc prezentat al Con-<lb/>sistòri, lo 1r de novembre pasat, per<lb/>nòstre amic l’Asesor En de Gantèlmi<lb/>d’Ille e lo valent baile En J. Fallen, al<lb/>nom del Burèu consistorial, auriam<lb/>marrida gràcia de faire de tròp nom-<lb/>brozas criticas, pramor qu’aqui se<lb/>tròban fòrsa de nostras idèias. Men-<lb/>trestant, i a dos punts subre los quals<lb/>non podèm gardar lo silenci. Pregam<lb/>la Comision consistoriala de cinq<lb/>membres cargada d’alestir lo Projèt<lb/>definitiu d’escotar nostre dire :</p>
+        <p rend="labelled"><lb/>1o Legisèm, à la fin de l'article 38:<lb/>« Lou Consistòri se prounouncio<lb/>encaro sus li questioun gramaticalo<lb/>e ourtougrafico » e, à l’article 46 :<lb/>« Per trenca li questioun gramaticalo<lb/>e ourtougrafico, fau di tres part dos<lb/>di sufrage espremi per escri souto la<lb/>signaturo dóu voutant ».</p>
+        <p><lb/>Faguem la supozicion qu’acò sià<lb/>votat pel Consistòri, dins sa sezilha<lb/>venenta. E aprèp? Es que cadun sos-<lb/><lb/>metra son vocabulàri, sa gramatica e<lb/>sa grafia à-n-una asemblada pel mens<lb/>autant bigarrada que competenta?<lb/>Jamai de la vida ! Dins aquelas ques-<lb/>tions, deu i aber per tots la plus<lb/>granda libertat, e es solament l'acor-<lb/>dansa reciproqua dels escribants e de<lb/><lb/>sors legidors asabentats que comta,<lb/><lb/>Los torns d’escrutin n' i podon res.<lb/>Voler metre en aplicacion la fin de Peirót dins son poema : «Las Sacous ».<lb/>l'article 38 e l'article 46 serià voler<lb/>semenar la divizion dins una asocia-<lb/>cion dejà pro divizada. Regatz acò del<lb/>Projet!</p>
+        <p rend="labelled"><lb/>2o L'article 53 instituis un rodatge<lb/><lb/>qu'à primièra vista pareis nòu e que...<lb/>les gaire. Volèm parlar del « Cou-<lb/><lb/>mita generau de l’Acioun felibrenco ».<lb/>I vezèm tot fresc rezurgit aquel novèl<lb/>Lazàri : Lo Conselh general del Feli-<lb/>brige, que volià estre tot e abià la<lb/>pretencion de supremir lo Consis-<lb/>tòri... Solament, aisò non serià qu’un<lb/>atahut reblanquit. Que ne fariam<lb/><lb/>d’aquel « Coumita generau » sens<lb/>responsabletat, sens poders, mèmes<lb/>sens Burèu elegit per el? (Cf. Art. 54,<lb/>55 e 56). Es que tot bon felibre, es que,<lb/>cada Escòla felibrenca, esque las Man¬<lb/>tenensas, talas que seran restablidas, e<lb/>lo Consistòri aurian encara bezonh<lb/>de trigosar aquel bolet, per faire sen-<lb/>tir lor accion felibrenca? Vos òc dizi<lb/>en tota vertat : L’article 53 e los tres<lb/>seguents serian bons qu’à nos faire<lb/>recomensar las discusions afastigozas<lb/>e lo destorbe d'antan. Regatz-los!</p>
+        <ab><lb/>JAN DOC.</ab>
+        <lg>
+          <l><lb/>Vai, lauza de contun, lauza sens t'alazar</l>
+          <l><lb/>Lo Trobaire famos que t'a faita immortala ?</l>
+          <l><lb/>E sempre entuza l' foc, com l'antica Vestala,</l>
+          <l><lb/>Aquel grand foc d'amor qu'as per ton clar Parlar!</l>
+        </lg>
+        <lg>
+          <l><lb/>E tu, Mèstro, regarda ! Al entorn de ta cara,</l>
+          <l><lb/>Desenduts del Larzac, lauraires e pastors</l>
+          <l><lb/>En còlha son venguts te faire las onors</l>
+          <l><lb/>E te probar que te debremban pas encara.</l>
+        </lg>
+        <lg>
+          <l><lb/>Com lors paires valents, dins los camps eiretats</l>
+          <l><lb/>Sabon far creise l' milh, lo blat e la cibada.</l>
+          <l><lb/>Son pas los flacs rebrots d'una rasa acabada,</l>
+          <l><lb/>Mas la seguida d'aquels forts qu'as tant cantats.</l>
+        </lg>
+        <lg>
+          <l><lb/>Son los apasionats de lor bèla Patria,</l>
+          <l><lb/>E la Patria, pr' els, comensa à lor ostal.</l>
+          <l><lb/>Se qualcun i venià lor faire tròp rambal,</l>
+          <l><lb/>Pòs creire que s'apararian ambe furia.</l>
+        </lg>
+        <lg>
+          <l><lb/>E, mai que tot, apararian la Lenga d'Oc</l>
+          <l><lb/>Qu'an apreza, en popant, sul faudal de lors maires,</l>
+          <l><lb/>Aquela Lenga encantadora, als mòts tindaires</l>
+          <l><lb/>Que 'ls filhs dels paizans debremban pas enloc.</l>
+        </lg>
+        <lg>
+          <l><lb/>Sabi que, qualque temps, escolas e cazèrnas</l>
+          <l><lb/>L'amudison un pauc... Mas nòstres bèls jovents</l>
+          <l><lb/>Com la fan resontir, quand son venguts sabents</l>
+          <l><lb/>O quand tornan dalhar esparsets e luzèrnas !</l>
+        </lg>
+        <lg>
+          <l><lb/>Oc. Lenga d'Oc! ton vielh engenh sompre floris,</l>
+          <l><lb/>Del pais de Mistral à la fièra Gasconha,</l>
+          <l><lb/>E ne sabi mai d'un qu'es lènh d'aber vergonha</l>
+          <l><lb/>De t'emplegar dins las carrièras de Paris !</l>
+        </lg>
+        <lg>
+          <l><lb/>Que 'ls bastards del Mièchjorn ajen l'êime reguèrgue</l>
+          <l><lb/>Pel Parlar que nos plai de trobar sens parier !</l>
+          <l><lb/>Dins nòstres còrs a sas racinas ton Laurier,</l>
+          <l><lb/>Claudi Pèirot, ò bloza glòria del Roùrgue!</l>
+        </lg>
+        <ab><lb/>ProSPÉn ESTIEU.</ab>
+        <p rend="styled"><lb/>La Canson Occitana (Seguida).</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.9">
+        <ab><milestone unit="column" n="1"/><lb/>(1) Aire de dansa oceitana.</ab>
+        <ab type="head"><lb/>A Claudi Pèirot</ab>
+        <p rend="styled" ana="#zabanshenas_frp_0.6"><lb/>Per son segond Centenári.</p>
+        <lg>
+          <l><lb/>Canti dins un terraire, d prior de Pradinas,</l>
+          <l><lb/>Ont lo Verbe occitan s’es pro ben mantengut.</l>
+          <l><lb/>Sens tròp rafir lo pòt al laus que t'es degut.</l>
+          <l><lb/>Auzis lo tindament de mas rimas mondinas!</l>
+        </lg>
+        <lg>
+          <l><lb/>La flor del Gai Sabor'dins l'aracha e l'agram</l>
+          <l><lb/>Caitivejaba e, de perfum, n’abià pas gaire,</l>
+          <l><lb/>Quand ta canson pr' cla valguet trabalh d'araire;</l>
+          <l><lb/>Acò 's pracò qu'enfin t'arboras dins l'aram.</l>
+        </lg>
+        <lg>
+          <l><lb/>S'abiàs, dins ta jovensa, ostudiat forsa libres,</l>
+          <l><lb/>A la Lenga del brès demorères fidel.</l>
+          <l><lb/>Foguèt, ela, lo buc ont faguères ton mèl,</l>
+          <l><lb/>E te saludi com l'Aujol dels grands Felibres !</l>
+        </lg>
+        <lg>
+          <l><lb/>Diguères las «Sazous », jos tos agradius cèls,</l>
+          <l><lb/>E los trabalhs dels camps e las bèstias de lana</l>
+          <l><lb/>D'un tal biais que, dempèi, la terra Mantoana</l>
+          <l><lb/>A l' dret de gelozar las pradas de Creisèls.</l>
+        </lg>
+        <lg>
+          <l><lb/>A nostra lenga d'Oc lo rire s'aparenta,</l>
+          <l><lb/>E, per lo rire franc, òras jamai darrier.</l>
+          <l><lb/>Atal, dins tos bèls cants, Jaques lo menestrier</l>
+          <l><lb/>Jòga al lop afamat l'aire de la Corenta (1)</l>
+        </lg>
+        <lg>
+          <l><lb/>E. ara, Mas-Jonquet, Solanas e Montèls, (2)</l>
+          <l><lb/>Miratz dins lors amors Guiral e Francezeta !</l>
+          <l><lb/>Ribas del Tarn, miratz la pastora Lizeta</l>
+          <l><lb/>Que, dins sa prima, abià de tant polidets elhs !</l>
+        </lg>
+        <lg>
+          <l><lb/>Milhau ! d'autras ciutats foguèron croicas,</l>
+          <l><lb/>Quand lor calguèt lutar contra 'ls Envazidors.</l>
+          <l><lb/>Tu, rizenta demest tos granius terradors,</l>
+          <l><lb/>Tròbas dins ton pasat que siaudas Georgicas.</l>
+        </lg>
+        <p rend="labelled"><lb/>(2) Bordas al entorn de Milhan celebradas per Clandi</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.7">
+        <head><lb/>עע</head>
+        <head><lb/>A Las NIMFAS DeL Rôze</head>
+        <lg>
+          <l><lb/>Vautras que bresèretz ma Prima,</l>
+          <l><lb/>L’Amor azima</l>
+          <l><lb/>Lo foc abrandant de ma rima.</l>
+        </lg>
+        <lg>
+          <l><lb/>Auzisètz! Mon cant</l>
+          <l><lb/>De pichon trobaire pacan</l>
+          <l><lb/>Sempre soscant</l>
+        </lg>
+        <lg>
+          <l><lb/>Vos prèga am prigonda esperansa</l>
+          <l><lb/>E remembransa,</l>
+          <l><lb/>Nimfas d'un bel flume de Fransa!</l>
+        </lg>
+        <lg>
+          <l><lb/>Vuèjas d'abòrd</l>
+          <l><lb/>Dedins lo trefons de mon cor</l>
+          <l><lb/>Vostre estrambòrd</l>
+        </lg>
+        <lg>
+          <l><lb/>Emai l'ardor e l'armonia</l>
+          <l><lb/>De l'Ionia</l>
+          <l><lb/>Que regrèlha en Occitania!</l>
+        </lg>
+        <lg ana="#zabanshenas_roh_0.7">
+          <l><lb/>E cantarai</l>
+          <l><lb/>Dins la Beltat e la Verai,</l>
+          <l><lb/>Tant que viurai,</l>
+        </lg>
+        <lg>
+          <l><lb/>La gesta de la miuna Rasa</l>
+          <l><lb/>Que, la paurasa,</l>
+          <l><lb/>Manquêt perir dins l'orra Aurasa....</l>
+        </lg>
+        <pb facs="0007.xml"/>
+        <fw type="runningTitle"><lb/>L'ESteLLO</fw>
+        <figure type="decoration"/>
+        <ab ana="#zabanshenas_sun_0.9"><milestone unit="column" n="1"/><lb/>Veiretz dins ieu<lb/>L'eime patrial renadieu,<lb/>Gracias à Dieu!</ab>
+        <ab><lb/>E, s'es mon Obra un pauc pagana,<lb/>Sera pas vana,<lb/></ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.9">
+        <head><lb/>CERCAMON</head>
+        <p rend="styled"><lb/>Quand l'aura doucar s'amarsis...</p>
+        <p><lb/>Quand l'aura dosa s'afredis e que la<lb/>fèlha tomba del ram, quand los auzèls<lb/>cantan lor latin, ieu, aisi, sospiri e canti<lb/>d'amor, que me ten cordelat e encadenat,<lb/>d'aquel amor qu'encara non l'ai agut en<lb/>mon poder.</p>
+        <p><lb/>Ailas ! d'amor n'ai conquistat que las<lb/>penas e los torments, car res non ven<lb/>tant greu com sò qu'òm va sempre dezi-<lb/>rant; ni res non vos fa tala enveja com sò<lb/>qu’òm non pòd aber.</p>
+        <p><lb/>Pracò, ai un gauch dont m'esgaudisi :<lb/>lo gauch que me ven d'una Dòna qu’aimi<lb/>com non n'aimèri jamai tant una autra.<lb/>Quand som am ela, som tant esbalauzit<lb/>que non sabi dire mon dezir ; e, quand<lb/>me n'vau, m'es vejaire que perdi tot lo sen</p>
+        <p><lb/>La Dôna la mai genta que jamai òme<lb/>vejèt, prèp d'ela non la prèzi un ardit.<lb/>Quand lo temps pertot s'entrumis, lai ont<lb/>Ela es, aqui resplendis. Dius m’a donat<lb/>l'esper juscas que l'aji o que la veji s'anar</p>
+        <p><lb/>Ni mòri ni vivi, non garisi ni sentisi<lb/>mon mal, e Dius sab se l'ai grand... Car<lb/>non som pagat am son amor, e non sabi<lb/>se l'aurai ni quora l'aurai ; en ela es tot<lb/>lo mercés que pòd m'enausar o m'abaisar.<lb/></p>
+        <p><lb/>Tot entier tresauti e tremoli e fremisi<lb/>per son amor, que dormigui o que velhi.<lb/>Ai tala paur qu'aquel amor me manque,<lb/>que non sabi com faire per lo demandar,<lb/>mas me la cal servir dos ans o tres, e pèi<lb/>ben leu saurai la vertat.</p>
+        <p><lb/>S'ela non me vol, maldit sià lo jorn<lb/>ont me prenguèt per son servidor ! Ai !<lb/>mon Dius ! com tot dosament m'auciguèt,<lb/>quand me faguèt semblansa de son amor,<lb/>car m’a tuat, e non sabi perque ne voli<lb/>plus veire d'autras.</p>
+        <p><lb/>Ai gauch se m'enfoletis o se me fa mu-<lb/>zar o se dabant ela vau badant, e m’a-<lb/>grada se m'escarnis o me vira darrier o<lb/>dabant, car, aprèp lo mal, me n'vendra lèu<lb/>lo ben, s'acò li ven à plazer.</p>
+        <p><lb/>Pr'ela serai tot fals o tot fin, o vertadier<lb/>o plen d'engan, o tot vilan o tot cortès, o<lb/>trabalhaire o fenhant.</p>
+        <p><lb/>Cercamon dis: pauc sera cortés l'ome<lb/>que d'amor se dezespèra.</p>
+        <p><lb/>Ailas ! s'Ela oc vòl, un pauc de plasa<lb/>dins son còr pòd me gardar.</p>
+        <ab><lb/>Revirat per JOZÈP ROQUET.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.9">
+        <head><lb/>Antologia occitana</head>
+        <head><lb/>dels grands Trobadors</head>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>JAUFRE RUDEL</ab>
+        <p rend="styled"><lb/>Lanquand li jorn son tonc en mai...</p>
+        <p><lb/>Quand los jorns son longs en Mai,<lb/>m'agrada lo dos cant dels auzèls que me<lb/>ven de lenh, e quand me n' som anat, me<lb/>remembri un amor de lenh. Me n' vau,<lb/>trist de la talent d'amor e lo cap clin,<lb/>talament que cant ni flor d'albespin non<lb/><lb/>me plazon mai que l'ibèrn gelat.</p>
+        <p><lb/>Jamai non aurai gauch d'amor, se non<lb/>ai gauch d'aquel amor de lènh, car non<lb/>sabi Dòna ni plus genta ni melhora enlòc,<lb/>ni prèp ni lènh ; son prètz es tant verai e<lb/>Nin que, dins lo pais dels Sarrazins, abal,<lb/>voldriai per ela viure dins la mizèria!</p>
+        <p><lb/>Grand gauch me semblara, quand li<lb/>demandarai per l'amor de Dius l'albère<lb/>de lènh, e se li plai, demorarai prèp d'ela,<lb/>per tant que sia de lènh; alavets trobara<lb/>la parladura dosa, quand l'aimaire de lèna<lb/>sera tant vezin que i aura gauch e solàs<lb/>am bèls dires.</p>
+        <p><lb/>Trist e gaujos me n' anarai, quand<lb/>veirai aquel amor de lènh ; mas non sabi<lb/>quora veirai ma Dòna, car nostras terras<lb/>son tròp lènh; i a fòrsa pases e camins, e<lb/>per acò non som devinador ; mas que tot<lb/>sià com à Dius plai!</p>
+        <p><lb/>Crezi plan en Nostre-Senhor, tant-ben<lb/>veirai aquel amor de lènh ; mas per un<lb/>ben que me n' arriba, n'ai dos mals, car<lb/>aquel amor es tant lènh ! Ai ! com non<lb/>som abal en pelerin, per que mon baston<lb/>e ma vestidura sian remirats de sos polits</p>
+        <p><lb/>Que Dius, que faguèt tot sò que ven e<lb/>va e que formet aquel amor de lènh, me<lb/>done lo poder, qu'ai dins lo còr, de veire<lb/>lèu aquel amor de lènh vertadièrament<lb/>dins un lòc aizat, talament que la cambra<lb/>e l'òrt me semblen totjorn un palais !</p>
+        <p><lb/>Dis plan la vertat lo que m'apèla golut<lb/>e dezires d’amor de lènh, car nul autre<lb/>gauch non me plai tant com lo gauch<lb/>qu’auriai d'aquel amor de lènh; mas sò<lb/>que vòli m'es un tal pensament! Atal m'a<lb/>fait la Destinada: qu'aimèsi e non foguèsi</p>
+        <p><lb/>Nimfas de la Terra Occitana!</p>
+        <ab><lb/>Loïs GOIER.</ab>
+        <p rend="styled"><lb/>Pont-Sant-Esprit.</p>
+        <p><lb/>Mas sò que vòli m’es un tal pensament!<lb/>Maldida sià la Destinada qu'a fait que<lb/>non foguèsi aimat!</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.8">
+        <ab><milestone unit="column" n="2"/><lb/>Lo Comitat del monument de la granda</ab>
+        <ab type="head"><lb/>Bolegadisa Occitana</ab>
+        <p><lb/>Es question d'arborar, à Rabastens (Tarn),<lb/>un monument en onor del bon rodier Augier<lb/>Galhard, trobaire que fazià tindar nostra<lb/>Lenga, al sècle setzenc. Se ne jutjam d'aprèp<lb/>las tròbas que coneisèm del : A Mounseignou<lb/>de Mountalba, lo sonet : Jamai nou me cei¬<lb/>riatz jouga de la pigasso, e d'autras d'aquel<lb/>biais, podèm dire francament qu'en Augier<lb/><lb/>Galhard èra pas un trobaire d'inspiracion<lb/>espectacloza, mas un bon rimaire populàri<lb/>que, oe volent o non, ajudèt belcòp à mante¬<lb/>nir dins son terrador l'amor de sa lenga rei¬<lb/>rala. E aqui n'i a pro, per que las gents de<lb/>l'encontrada tarneza volguen se remembrar<lb/>del e l'arborar en glòria. Es que trobatz pas<lb/>qu'un vent novèl bufa subre la terra d'Oc?<lb/>Lo marbre e l'aram que, tròp sobent, ailas!<lb/>i foguèron degalhats per la vana glorificacion<lb/>dels jots-veterinaris de la politica parizenca,<lb/>i servison ara al enausament dels fidèls à nòs-<lb/>ra Lenga... Orbs e tres còps orbs los que<lb/>vezon pas que i a quicom de cambiat en</p>
+        <figure type="decoration"/>
+        <p><lb/>Esclarmonda de Fois mandarà lèu à totas las<lb/>Escolas e Asociacions felibrencas una circu-<lb/>cularia per las pregar de balhar lor consen-<lb/>tida e lor ajuda à-n-aquela obra patriotica.<lb/>Totas, volèm oe creire, respondran favora-<lb/>blament, per que lor nom e aquel de lors<lb/>Capiscols pòguen se trobar, à temps volgut,<lb/>dins la tièra dels Membres d'Onor. Acò fait,<lb/>la soscripcion sera doberta.</p>
+        <figure type="decoration"/>
+        <p><lb/>La brocadura istorica Esclarmonde de Fois,<lb/>pel felibre manteneire En Loïs Palauqui,<lb/>qu'abèm anonciada, lo mez pasat, ven de<lb/>parestre. (Lafont de Sentenac, editor, Fois).<lb/>Acò's un trabalh vertadièrament sientific que<lb/>fa grand onor à son autor. Mas laisem parlar<lb/>à-n-aquel prepaus lo bon tolozan C. Phalippou,<lb/>qu'escriu aiso dins Le Midi Socialiste del 14.<lb/>«... M. Louis Palauqui, le jeune et dévoué</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>secrétaire du Comité d'Esclarmonde, qui réu¬<lb/>nit sans distinction de parti toutes les notabi¬<lb/>fités littéraires et artistiques méridionales,<lb/><lb/>vient de rappeler dans une remarquable bro¬<lb/>chure et au cours d'une conférence qu'il fit, le<lb/>9 janvier, au Salon des Poetes Méridionaux<lb/>(Toulouse), la vie d'Esclarmonde, l'influence<lb/>qu'elle eut et le rôle qu'elle joua pendant la<lb/>guerre des Albigeois. Après nous avoir appris<lb/>en quelques pages alertes et très sérieuse-<lb/>ment documentées l'origine de l'héroine, les<lb/>principes fondamentaux de la religion du<lb/>Paraclet ou doctrine cathare, que prati¬<lb/>quaient les gens du Midi et pour laquelle ils<lb/>payèrent un si lourd tribut de sang, M. Louis<lb/>Palauqui nous montre la courageuse Esclar¬<lb/>monde, inspiratrice de la résistance, défendant<lb/>éloquemment la liberté de sa conscience à la<lb/>conference théologique de Pamiers et dirigeant<lb/>vers Montségur, dernierrempart des Albigeois,<lb/>les seigneurs et les gueux du pays dépossédés<lb/>de leurs chàtaux et de leurs terres. Et, après<lb/>nous avoir montré toute l'horreur de la défaite,<lb/>M. Louis Palauqui, dans une très belle péro¬<lb/>raison, nous parle de la Renaissance méridio¬<lb/>nale, du triomphe de notre génie indépendant<lb/>et joyeux. « Maintenant, dit-il les temps sont<lb/>révolus et les choses justes vont s'accomplir !</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>« Esclarmonda de Fois tornà s'es arbo-<lb/>rada !» Occitanie ! si tu as souffert peut-être<lb/>plus qu'aucun autre pays d'Europe, si tes villes<lb/><lb/>furent inondées de sang, saccagées et incen¬<lb/>diées, si tes beaux terroirs furent ravagés, et<lb/>si, durant des siècles, parut tari dans sa<lb/>source le fier génie de tes poètes, vois comme<lb/>tes fils savent porter la tète haute ! Pour<lb/><lb/>rénover ta langue, de nouveaux Trobadors<lb/>sont nés ; le grand Aleul est à leur tète, et sa<lb/>Chanson a fait le tour du monde ! » C'est de<lb/>cette renaissance, de ce beau triomphe du<lb/>régionalisme, que la statue d'Esclarmonde sera<lb/> graciiux sy deoe etcust pourquoi nous y</p>
+        <figure type="decoration"/>
+        <pb facs="0008.xml"/>
+        <figure type="decoration"/>
+        <p><lb/>Jos la prezidensa d'onor del grand Malha-<lb/>nenc e l'aflat de mantun membre de l'Acade-<lb/>mia de Nimes, parestra lèu un libre de tròbas<lb/>lengadocianas titolat : Li Coupèu dou felibre<lb/>Tourniquet (Lois Bard). Tots los felibres<lb/>ב<lb/>sabon que Lois Bard èra un simple menuzier,<lb/>dont la fegonditat e l'enabant poètics èran<lb/>vertadièrament mirabilhozes. L'obratge es<lb/>mes en soscripcion al prètz modèst de 1 fr. 50.<lb/>Escriure, per aco al doctor Mazel, 12, Grand-<lb/></p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6"><lb/>Micchjornals que se tenguet à Toloza, al mez<lb/><lb/>d’agost pasat, vèici sò que dis de nòstre<lb/>Capolher lo manteneire En Armand Praviel,<lb/>dins la Reoue des Pyrénées (4e trimèstre<lb/>de 1910) : « Les dessins, les eaux-fortes, les<lb/>projets de fresques et de mosalques de M. Va¬<lb/>lère Bernard, quand ils ne se souviennent pas<lb/>trop de Rops, nous révèlent la splendeur pro¬<lb/>fonde et éclatante de la Provence et de son<lb/>passé ; un portrait magistral fixe à jamais a<lb/>nos yeux les traits purs et le visage inspiré<lb/>d'une grande felibresse ; et, quand le Capoulié<lb/>du Félibrige aura exécuté ses décorations du<lb/><lb/>Museon Arlaten (salle du Consistoire), il aura<lb/>aussi bien travaille pour sa patrie par le pin-<lb/></p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Nostre amie En Carles-Brun ſaguèt, lo 29<lb/>de decembre pasat, una bèla Conferensa à<lb/>Biarritz subre Mistral e son Obra. Věici so<lb/>que dis d'acò Le Courrier de Bayonne (30 de<lb/><lb/>decembre) : «... Et, pour terminer, Charles-<lb/>Brun montra comment l’œuvre de Mistral se<lb/>rattache au grand mouvement régionaliste, au<lb/>développement de plus en plus vigoureux de<lb/>la vie provinciale, développement qui, seul,<lb/><lb/>pourra faire une France plus grande, plus<lb/>forte, plus originale et surtout plus diverse et<lb/>plus variée dans son unité même. Des applau-<lb/>dissements unanimes et nourris accueillirent</p>
+        <figure type="decoration"/>
+        <p><lb/>Durenço is Aupiho, libret de trobas proven-<lb/>salas, pel felibre manteneire L. Vidau (P. Ruat,<lb/>editor, Marselha). Aco sentis la ferigola à<lb/>plen naz. Segur, l'autor n'a pas de grandas<lb/>pretencions literarias, mas tala quala, son<lb/>robra agrada e reten. Com òc dis en Valeri<lb/>Bernard, que n’a escriut la prefacia, « tout<lb/>voste libre, moun brave Vidau, es embauma<lb/>d'aquel amour, d’aquéu chale souleious qu'es<lb/>mandam al autor nostrs felicitacions</p>
+        <figure type="decoration"/>
+        <p><lb/>Autres libres recebuts : Enquesto sus la<lb/>Reformo de l'Estatut Felibren, dont parla-<lb/>rem dins nòstre numerò venènt ; — Visca<lb/>Rossello! cantata catalana, per l'Ermitá de<lb/>Cabrenc, qu'auziguèrem e remirèrem, à Per-<lb/>pinhan, lo bèl jorn de la darrièra Santa-<lb/>Estèla; — Discours prononcé à la Réunion<lb/>de la « Freiriè Prousençalo », pel doctor<lb/>bete lacomet, edit., Villedieu-aison).<lb/></p>
+        <figure type="decoration"/>
+        <p><lb/>decembre) : Chronique du Midi, per Paul<lb/>Souchon; — Le Petit Niçois (15 de decem-</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.9"><lb/>une tache qui devient de jour en jour plus<lb/>Il n'est plus aujourd'hui que les pires sots</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>pour pliser les lèvres, hausser les épaules et<lb/>jeter un mot dédaigneux : patois ! — quand<lb/>on parle de ces admirables idiomes romans qui,<lb/>jadis et de nos jours, ont produit les chefs-</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Nous ne sommes pas encore aussi avancés<lb/>dans le domaine de l'histoire ; aussi faut-il être<lb/>reconnaissants à ceux dont le labeur et la<lb/>patience révèlent ou vulgarisent les «gestes»</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Tel est M. Louis Palauqui. notre colla-<lb/>borateur,qui consacre à la grande Esclarmonde<lb/>de Foix une élégante plaquette, et campe en<lb/>un lumineux relief la noble et fière figure de</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7"><lb/>Il le fait sans lourdeur et sans violence <lb/>n'étant ni pédant, ni pamphlétaire — sous une<lb/>forme simple et concise, avec toute la loyauté<lb/>d'un historien et la vibrante émotion d'un</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>ses origines jusqu'a la fin tragique et glorieuse<lb/><lb/>de Montségur. l'existence agitée d'Esclarmonde<lb/>l'âme du « Paraclet » — âme mélancolique.<lb/>passionnée et douloureuse, en qui s’incarna</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.9"><lb/>Cette lecture captive comme un roman, elle<lb/>étreint le cœeur d'une émotion saine et virile,<lb/><lb/>et fait courir dans nos veines de Méridionaux<lb/>le frisson patriotique dont parle, en sa préface,</p>
+        <figure type="decoration"/>
+        <p><lb/>lo mez pasat, al teatre d'Aurilhac, una confe-<lb/>rensa en lenga d'Oc subre lo grand e regretat<lb/>felibre Arsèni Vermenouze, qu'aura lèu dins<lb/>son terraire un monument de glòria dinne de<lb/>son engenh. Ajustem que lo Majoral En La<lb/>Salle-Rochemaure va publicar en dos volumes<lb/>a Les Troubadours Cantaliens du XIIe au<lb/><lb/>XXe siècle » ont se trobaran, am lo tèst de<lb/>cada ôbra sa traduccion franceza, la biografia<lb/>dels Autors, etc. Tornarem subre aquela<lb/>.</p>
+        <figure type="decoration"/>
+        <p><lb/>editor), l'Antologia poetica provensale, per¬<lb/>Emmanuèl Portal. Acò sera un bel libre de<lb/>mai de 700 paginas in-12 que caupra las òbras<lb/>poèticas cauzidas de tots los felibres, morts o<lb/>vius, dempèi 1854, am lor traduccion italiana.<lb/>Recoandm aquel libre à nostres legidors e</p>
+        <figure type="decoration"/>
+        <p><lb/>Audenco, de Carcasona, a clegit Capistol En<lb/>Jozèp Poux, archivist departamental de l'Aude,<lb/>en plasa d'En Prosper Estieu, demisionàri.<lb/>qu'es estat elegit Capiscol d'Onor ; secretári<lb/>general: A. Rouquet; secretàri-clabaire : J.<lb/>cadpa libecab-</p>
+        <figure type="decoration"/>
+        <p><lb/>cion en provençal am traduccion franceza,<lb/>per Savinian (lo Majoral En Lhermitte), e<lb/>ilustracions per En Valèri Bernard (in-8, Au-<lb/>banel, editor, Avinhon). Sèm trop à l'estreit<lb/><lb/>per dire tot lo ben que pensam d'aquela bèla<lb/>obra. Acó 's fait de man de mèstre e, quand<lb/>l'ora esperada picara, tots los escolans de<lb/>Provensa i trobaran segurament Plutile dulci,<lb/>bre) : L'Antiquité de la Race Ligure, per<lb/>Lois Funèl, article que meritarià un long<lb/>comentàri e subre loquel direm plus tard nos-<lb/>tra pensada. Per ara, mandam solament nos-<lb/>tras melhoras felicitacions a son autor ; —<lb/>L'Ame Latine (novembre) : Les Adieux de<lb/><lb/>« L'Ame Latine », dont l'obra de decentrali-<lb/>zacion literària e artistica entrepreza per<lb/>Armand Praviel e sos amics sera perseguida<lb/>Dins la Reoue des Pyrénées, ont retrobarem<lb/><lb/>tots sos colaboradors : Francez Tresserre,<lb/>J.-R. de Brousse, Enric Muchart, L. de Mon¬<lb/><lb/>taugé, Prosper Estieu, J. de Lahondès, etc. <lb/>— Comœdia (15 de decembre) : Maurice<lb/>Faure, per En L. Savierde Ricard ;— Journal<lb/><lb/>de l'Aveyron (18 e 26 de decembre) : Sent<lb/>Clar, per Gustàvi Bessière; Lou Premié de<lb/>l'On, per Antòni Bouviala ; — La Bouts de<lb/>la Terre (1 de janvier) : Pages d'Istorie, per<lb/>A. Brun, que dedicam à las meditacions d'An¬<lb/>toni Berthier, de Bel-Caire ; — Lou Felibrige<lb/>(decembre) : Boulegadisso deis Escolo ;<lb/>La Cigalo Lengadouciano (novembre e de¬<lb/>cembre) : Languitudo, per Rottner ; A Mir,<lb/>per P. Albarel ; Li Tres Coupo de Vin, per<lb/>Donzèla Dode ; — Era Bouts dera Moun-<lb/>tanho (novèmbre-decembre) : La Cigalo dis<lb/>Aupiho (Arremercioment at Counsistori),<lb/>per En Bernard Sarrieu ; — Rerue Catalane<lb/>(decembre) : Cant de Mare, per Joan Amade ;<lb/>— Reclams de Biarn e Gascougne (janvier):<lb/>Les Mariages en Béarn, per Lhept; —<lb/> Prouvenço!.. (janvier): Crouniqueto de</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>vende mandar aicesta letra à tots los Capiscols</p>
+        <figure type="maths"/>
+        <p rend="labelled"><lb/>« Sabetz que lo pais d'Arièja, aquel ancian<lb/>Comtat de Fois tant famos dins nostra Istòria<lb/>mièchjornala, vòl arborar en glòria, dins un<lb/>monument d’aram, la granda ESCLARMONDA<lb/>DE Fois, que foguet l'aparairis dels drets de<lb/>nostra Rasa raubats, ailas ! dempèi set cents<lb/></p>
+        <p rend="labelled"><lb/>Felibrige de segondar de tot son poder aquel<lb/>presfait patriotic. Tant-ben, Na Filadelfa de<lb/>Gerda, Rèina de poezia, e lo valent Capolher<lb/>En Valèri Bernard an agradat am grand gauch</p>
+        <p rend="labelled"><lb/>«Adonc, venèm vos pregar de donar, al<lb/>nom de l'Escòla felibrenca qu'abètz l'onor de<lb/><lb/>prezidar, vostra consentida e vòstra ajuda à<lb/><lb/>Obra entrepreza, que, se Dius òc vòl, sera<lb/>subretot una obra de Revenje nacional. Tre-<lb/>qu'aurem recebut vòstra bona responsa, pau-<lb/>zarem vòstre nom et lo de vòstra valoroza<lb/>Escòla demest aquels dels Membres d'Onor</p>
+        <p rend="labelled"><lb/>« Dins aquel esper, vos pregam d’agradar,<lb/>car Confraire, l'aseguransa de nòstra amistat</p>
+        <p rend="labelled" ana="#zabanshenas_cat_0.7"><lb/>« Pel Comitat del Monument d'Esclarmonda:</p>
+        <p rend="labelled"><lb/>« N. B. — Las letras de consentida debon<lb/>èstre mandadas, abant lo 1er de Mars venent,<lb/>al Felibre manteneire En LoIs PALAUQUI,<lb/>Secreari el Comitaonment d'Esclar-<lb/></p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>Legisèm dins La Vie Montpelliéraine del<lb/>« Pour conduire dans les voies de l'indiffé-</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>rence et de l’oubli les descendants du vièl pople<lb/>fièr e libre que nous fûmes, on leur inocula<lb/>langue et l'ignorance de leur histoire.</p>
+        <pb facs="0009.xml"/>
+        <fw type="runningTitle"><lb/>L'ESTELLO</fw>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.2 #zabanshenas_frp_0.6">
+        <figure/>
+        <p rend="styled"><lb/>Tout ço que toco ra Redacciou aqui-<lb/>tano de r'Estello déu esta mandat<lb/>à Na Filadelfo de Yerdo, à Yerdo-en-<lb/>Bigorro (Hautos-Pireneus).</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_frp_0.4">
+        <head><lb/>A nouSTO</head>
+        <p><lb/>Hè, hè! que ba toustem pla à nous-<lb/>to ; melhe que pla : de melhe en<lb/>melhe!</p>
+        <p><lb/>Despuch mia darrèro crounico,<lb/>sense counda ra hèsto de La Bouts<lb/>de la Terre à Madira ount Camelat e<lb/>Palay hasoun mirando dab ed parla<lb/>de caso, qu’abem bist esclòie eds tres<lb/>armanats de ra Gascougno, déu bou<lb/>Biarnés e de ra Mountagno qui, far-<lb/>cits de bous bérs e de berois coundes<lb/>e tirats à miliés, an pourtat ed yèrmi<lb/>felibrenc e ra bouno paraulo en Diu<lb/>sab quant de larès gascous. Parechudos<lb/>tabé entretant aqueros duas obros tant<lb/>coulou de nousto : Sans-Parro de<lb/>Oço (dramo Coumenyés) e Et Perdut<lb/>(pastouralo Luchouneso) ded Mayou-<lb/>rau Bernat Sarrieu, ount couelhem<lb/>èsto poulido canto :</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_hat_0.5">
+        <head><lb/>Edj Andgelus det Guelhè</head>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Quan et pastou</l>
+          <l><lb/>Pera hautou</l>
+          <l><lb/>Ei tout soulet ta guara's guelhes,</l>
+          <l><lb/>Det moun es bruts</l>
+          <l><lb/>Pes aires muts</l>
+          <l><lb/>Nù-arriben bric as sos aurelhes;</l>
+          <l><lb/>Parcrò 's esclats</l>
+          <l><lb/>Que hèn pes bats</l>
+          <l><lb/>Es aigues blanques ja l'aténhen,</l>
+          <l><lb/>E'dj angelus</l>
+          <l><lb/>Qu’au ba’dj en sus</l>
+          <l><lb/>Trouba pes ceus blus que l'au cénhen.</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Ha, tindo, tindo, biéu quarrilhoun!</l>
+          <l><lb/>Souno, campano,</l>
+          <l><lb/>Coumo un esquerilhoun!</l>
+          <l><lb/>Dits as mounts e dits ara plano</l>
+          <l><lb/>Que Dieu ei boun</l>
+          <l><lb/>E qu'a misericordio grano!</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_frp_0.9">
+        <head><lb/>Doune se jamès</head>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Sus es serrès</l>
+          <l><lb/>Quauco misèro l'au miaçaue,</l>
+          <l><lb/>Quan crenherié,</l>
+          <l><lb/>Qu'es brembarié</l>
+          <l><lb/>Det cla quarrilhoun qu'escoutaue...</l>
+          <l><lb/>Et de qui cré</l>
+          <l><lb/>Que Dieu l'au bé</l>
+          <l><lb/>E que ra Bièrges l'au proutédje,</l>
+          <l><lb/>Mèmo isoulat,</l>
+          <l><lb/>(siédje.</l>
+          <l><lb/>Abandounat</l>
+        </lg>
+        <p rend="styled"><lb/>Nous-s sent, per tant qu'et mau l'as-</p>
+        <p><lb/>Yusticio tournado at Passat, birem-<lb/>ze cap à-d-Abengue. Beici d’abord<lb/>Gascougno d'Estièn Levrat qui s'em-<lb/>primo, e, ded madech, en coulabou-<lb/>raciou dab ed abat Daubian, ed ba-<lb/>lent bici-president de r'Escolo de ras<lb/>Pireneos, u bèt dramo felibrenc, obro<lb/>bertadèramen remarcadero qui hara<lb/><lb/>ed sutyèt d’u tros de nousto crounico<lb/>de Mars ; puch, publicat ped souegn<lb/>pious de La Bouts de la Terre, ed<lb/>recouelh de ras cantos gascounos d’a¬<lb/><lb/>quet brabe Delbousquet — e, anfin...<lb/>Mes aço es merito u titre especiau, uo<lb/><lb/>istòrio particulàrio:</p>
+        <p rend="styled"><lb/>U gran Pouëmi Pirenenc.</p>
+        <p><lb/>Qu'em cau dise tout permé que, tau<lb/>coumo em beiet, èi soufrit mentre uo<lb/>binteno d’ans d’u estounamen ensu-<lb/>pourtable : aquet de demanda-m dèts<lb/>cops at lounc ded dio quinamen es<lb/>hasè qu’en touto ra lenco de terro qui<lb/>raso ras Pirenéus de Toulouso à<lb/>Bayouno, aquiu madech ount se<lb/>parlo ed beroi gascou qui-a ed article<lb/><lb/>ed e era ou ra en plaço ded lou e la<lb/>de touts eds autes dialèctes d’Oc —<lb/>nou s’estèsse pas encoro lhebat u<lb/>poueto de prou lounco let per</p>
+        <p rend="styled" ana="#zabanshenas_ile_0.8"><lb/>dise coumo es déu</p>
+        <ab type="head"><lb/>Era canto de Bernadeto.</ab>
+        <p><lb/>Ra bito estraourdenàrio d’aquero<lb/>pastouro mountagnolo de qui ra blan¬<lb/>cou d’amo e ra douçou de cò fenis-<lb/>coun per estira ra bouno Bièrye den-<lb/>Siò terro, sués doutze permés ans eno<lb/>caso patriarcalo deds Laguos, à Bar-<lb/>très, ou peds brocs en-horo, at darrè<lb/>ded troupèt, ou ped lounc deds<lb/>gabes en cèrco de buscalhs</p>
+        <p rend="styled" ana="#zabanshenas_ext_0.8"><lb/>Enta qu'es cauhèsson à suo,</p>
+        <p><lb/>em semblabo esta ed mes urous<lb/>sutyèt de pouêmi loucau qui-s pou-<lb/>dousse trouba. Que de beroios causos<lb/>à dise sus aquero droulleto « ats<lb/>grans ouelhs dous » qui, resoulbudo<lb/>e seguro coumo uo roco e felibresso<lb/>sense ad sabé, descouncertè tant de<lb/>rusos,desyougè tant de malicios e nou<lb/>boulou yàmes ne recouneche, ne re¬<lb/>bira, ne redise ras paraulos de ra<lb/>Santo Bièrye en francés, at gran des-<lb/>piei de ra Coumissiou d'Enquèsto e<lb/>sustout ded escribe cargat de dressa<lb/><lb/>ed berbau de ras Aparicious.</p>
+        <p rend="styled"><lb/>- « Que dises doune que l'a dit:<lb/>Je suis l'Immaculée Conception ? »<lb/>- « Nâni, Moussu, n'èi pas dit aque¬<lb/>rò, e n'ei pas atau que ra Damo a<lb/>parlat; qu'a dit: Que soi r'Imma¬<lb/>culado Councebciou! » – «E bé!<lb/>qu'ei ra madecho causo, sounque qu'ei<lb/>en francés. » — « Mes ra Damo nou<lb/>m'a pas parlat francés, e qu'a dit<lb/>coumo you disi e nou pas coumo bous<lb/>diset ! » — « E pensos doune hè-nze<lb/>créie que saben ço qu'ei en Cèu ed<lb/>tué praube lengatye ? » – «Oh! per<lb/>praube, ed mié lengatye, Moussu,<lb/>nou-n ei pas mes qu’u aute quand ei<lb/>parlat aunèstamen, e per ço qu'ei de<lb/><lb/>sabé-s, ié pènsi pla que soun, en Ceu,<lb/>autant sabents qu’en èste mounde...»</p>
+        <p><lb/>E qu'en calou passa pr'aquiu!</p>
+        <p><lb/>Quino bèro obro felibrenco nou-s<lb/>poudè hè dab tout acò s’em disèi e<lb/>s’em tournàbi dise !... Quand, u<lb/>maiti ded mes passat, m’arribè uo<lb/>pichoto letro seguido d’u gran paquet.<lb/>Ra letro disè : « M'abet soubent par-<lb/><lb/>lat de bosto aidio fitso à prepaus d'u<lb/>pouemi sus era drollo de Bartrès...<lb/>Beiat ço que bèngui d’acaba. » Ed<lb/>paquet èro u manuscrit de près de<lb/>dus milo bèrs titulat : Bernadeto — e<lb/>coumençant coumo aço :</p>
+        <lg>
+          <l><lb/>Que canti uo drollo de nousto</l>
+          <l><lb/>Qui-ds pèds descaus, su era brousto,</l>
+          <l><lb/>Peds terrès e peds arrabents,</l>
+          <l><lb/>Sano de ouelhs, puro d'aurelhos,</l>
+          <l><lb/>Deniiò tretze aus gaitè ras ouelhos</l>
+          <l><lb/>Per touts eds tems e touts eds bents.</l>
+        </lg>
+        <lg>
+          <l><lb/>Que canti uo drollo tant praubo</l>
+          <l><lb/>Que cado dio at saut de r'aubo,</l>
+          <l><lb/>Ped loune deds gabes ed iber,</l>
+          <l><lb/>Enta qu'es cauhèsson à suo,</l>
+          <l><lb/>Anabo couelhe no à bèro uo</l>
+          <l><lb/>R'arramo seco e-d buscalh berd.</l>
+        </lg>
+        <pb facs="0010.xml"/>
+        <fw type="runningTitle"><lb/>L'ESTELLO</fw>
+        <ab ana="#zabanshenas_fur_0.9"><milestone unit="column" n="1"/><lb/>Que soi tant près de boste azu,</ab>
+        <p><lb/>Ah! miés Frais! quin bèt maiti<lb/>per you qu’aquet maiti ! E quin sou¬<lb/>latyamen despuch ! Car. i’a pas à<lb/>dise, ei hèt ed pouêmi de mié soun-<lb/>ye, e hèt de ma de mèstre, b’asse-<lb/>gùri ! E tout ed nouste parla i’ei,<lb/>bèramen encastrat, fitsat à yàmes !<lb/>E pot, aro, acaba de passa, s’ad bò,<lb/>r'aurasso qui bouho tant-a sus nouste<lb/>praube endret, s’en pourtant cado<lb/>dio u tros ou aute de nouste bé... —<lb/>ra lengo deds auyòs, ed dous parla<lb/>deds parsas noustes ei aro, gràcio à<lb/>Diu ! horo de sua pourtado ; ra lengo<lb/>de Nousto-Dramo, ei aro at sès !</p>
+        <p><lb/>Escoutat mes lèu aqueste tros ded<lb/>cant sèten:</p>
+        <lg>
+          <l><lb/>E quet maiti quin ero bet!</l>
+          <l><lb/>E ras esquèros ded troupet</l>
+          <l><lb/>Anèn de traço tant alèsto</l>
+          <l><lb/>E tringalhèn tant clar e dous</l>
+          <l><lb/>Que peds camps eds tribalhadous</l>
+          <l><lb/>N'agoun dentiò-d sé r'amo en hèsto.</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_pag_0.8">
+          <l><lb/>— « Aro qu'as fenid ed brespalh,</l>
+          <l><lb/>Labri, tiro-t'em de ras ouéios</l>
+          <l><lb/>E bè-m couelhe acéros duas ouélhos</l>
+          <l><lb/>Qui pepiqueyon ed ardalh.</l>
+        </lg>
+        <lg>
+          <l><lb/>Bè-i, ou que-i boi! Bè-i: qu'ei n'aidio</l>
+          <l><lb/>De prega Diu, tout d'aci-n-la,</l>
+          <l><lb/>Ta que pastoureyem depla.</l>
+          <l><lb/>Penso dounc: nouste permé dio!</l>
+        </lg>
+        <lg>
+          <l><lb/>Se nad agnet, — praubes de nous!–</l>
+          <l><lb/>Hasè dòu mau ou biebo à-s pèrde...</l>
+          <l><lb/>Que ra bouno Bièrye enz en guèrde!»</l>
+          <l><lb/>E ra drollo es bouto à yenous:</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>« Que soi aci tant près de bous,</l>
+          <l><lb/>Moun Diu! e qu'ei tant leuyè daire</l>
+          <l><lb/>Qu'èi pas besougn de crida gaire</l>
+          <l><lb/>Ta que b'arribe ra mia bouts,</l>
+          <l><lb/>Omoun Diu! qu'ei tant leuyé-daire!</l>
+        </lg>
+        <lg>
+          <l><lb/>Que soi tant près de boste asu,</l>
+          <l><lb/>O moun Diu,que r'amo m'en tremblo...</l>
+          <l><lb/>Tant près en soi que deya-m semblo</l>
+          <l><lb/>Qu'eb bei à trabès ed bent blu,</l>
+          <l><lb/>O moun Diu! e r'amo m'en tremblo.</l>
+        </lg>
+        <lg>
+          <l><lb/>Mes belhèu nous sabet qui soi...</l>
+          <l><lb/>Que soi, moun Diu! tant poc de causo:</l>
+          <l><lb/>U tros de mouscalhou qui gauso</l>
+          <l><lb/>Espia boste cèu tant beroi...</l>
+          <l><lb/>Que soi, moun Diu! tant poc de causo!</l>
+        </lg>
+        <lg>
+          <l><lb/>Mes, se nou-m counechet pas, Bous,</l>
+          <l><lb/>Era Mai bosto em counech, Ero ;</l>
+          <l><lb/>Quand prègui Diu na sua capèro,</l>
+          <l><lb/>Qu'em hè-ds ouelhs touts amistadous.</l>
+          <l><lb/>Ah!ra Mai bosto em counech, Ero!</l>
+        </lg>
+        <lg>
+          <l><lb/>Pusque, de cops, se m'en arris</l>
+          <l><lb/>Coumo se-u hasè goi de béie-m;</l>
+          <l><lb/>Mes coumo arris nou bleré créie-m,</l>
+          <l><lb/>N'ad gausi pas dise à-d-arris.</l>
+          <l><lb/>Epourtant que-u he goi de béie-m!</l>
+        </lg>
+        <lg ana="#zabanshenas_hat_0.7">
+          <l><lb/>O moun Diu ! que r'amo m'en tremblo,</l>
+          <l><lb/>Tani près, tant près que deya-m semblo</l>
+          <l><lb/>Qu'eb bèi à trabès ed bent blu,</l>
+          <l><lb/>O moun Diu le r'amo m'en tremblo.</l>
+        </lg>
+        <lg>
+          <l><lb/>E nou sei mes qué-b demanda:</l>
+          <l><lb/>Tè, hèt qu'ed mié troupèt demouro</l>
+          <l><lb/>Dentiò ra net e s'assadoure</l>
+          <l><lb/>Enta que-u me tournen hida,</l>
+          <l><lb/>Moun Diu, hêt que pèchque e demoure!</l>
+          <l><lb/>Het que n'encountrei nad luzèr,</l>
+          <l><lb/>Nad ca rouyous ne nado broucho,</l>
+          <l><lb/>E qu'en tout trabessa ra boucho</l>
+          <l><lb/>Nou-m gnaque tapoe nado sèr,</l>
+          <l><lb/>E que n'encountrei nado broucho!</l>
+        </lg>
+        <lg>
+          <l><lb/>Het qu'eds arroumecs ded cami</l>
+          <l><lb/>Nou m'esperrèquen era pelho</l>
+          <l><lb/>E que se m'adròmi eno houelho,</l>
+          <l><lb/>Nou-m gahe trop hort ed droumi,</l>
+          <l><lb/>E que nou m'esquissei ra pelho!</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.6">
+          <l><lb/>Que soi aci tant près de bous,</l>
+          <l><lb/>Moun Diu, e qu'ei tant leuyè-d aire</l>
+          <l><lb/>Qu'ei pas besougn de crida gaire</l>
+          <l><lb/>Ta qu'enteniat era mia bouts,</l>
+          <l><lb/>O moun Diu! qu'ei tant leuyè-daire!»</l>
+        </lg>
+        <lg>
+          <l><lb/>Mes ed sourelh es hèbo en-bat;</l>
+          <l><lb/>Meyo oro encoro de rebat</l>
+          <l><lb/>E-ds hums pouyèron de ras plagnos...</l>
+          <l><lb/>— E-ds lauradous, harts de sourelh,</l>
+          <l><lb/>Que s'en benguen dab ed parelh</l>
+          <l><lb/>En semiant Aqueros Mountagnos</l>
+        </lg>
+        <lg>
+          <l><lb/>A trabès ed aire halop,</l>
+          <l><lb/>E ra drollo es tirè-d esclop:</l>
+          <l><lb/>Ra ièrbo èro deya gouhido!</l>
+          <l><lb/>– «A hum, Labri, cap à-d-oustau!</l>
+          <l><lb/>Tè, béne, té ! Tè, téte sau!»</l>
+          <l><lb/>E-ds agnerets, melant de hido,</l>
+        </lg>
+        <lg>
+          <l><lb/>S'atrebiscoun ped mei ded broc ;</l>
+          <l><lb/>A bèts sautets, d'arroc n'arroc,</l>
+          <l><lb/>Qu'estèn à caso à ra bèro uo</l>
+          <l><lb/>Tout yust coumo sus eds plagnés,</l>
+          <l><lb/>Per dela-d cap deds castagnés,</l>
+          <l><lb/>Lusibo ed permé rai de luo.</l>
+        </lg>
+        <p><lb/>Per ço qu'ei ded noum ded poueto<lb/>qui canto atau, ié n’ei pas ra peno<lb/>d’endica-u : i'a pas uo amo à nousto<lb/>qui risque de troumpa-s’i.</p>
+        <p rend="styled"><lb/>E parlam que perbous, òbrabo yent de nousto!</p>
+        <p><lb/>Mes tout acò n'ei que literaturo, ai-<lb/>las ! — e Diu sab que, per aqueste<lb/>cop — en boutant qu’ayem ed debé<lb/>d’estira r'atenciou de noustes legui-<lb/>dous sus eds hèts marcants qui ten-<lb/>guen at Felibritye — Diu sab, disi,<lb/>qu’abem mes impourtant à hè, mes<lb/>hort à estudia.</p>
+        <p><lb/>E, d’abord, recoumandem ed beroi<lb/>coumplimen que Viro Prouvenço enze</p>
+        <lg>
+          <l><lb/>Pirenenes ! que canti uo choio</l>
+          <l><lb/>Tant inoucento e tant beroio</l>
+          <l><lb/>Que ra Rèino de La-Dela,</l>
+          <l><lb/>Ra blanco Reino de Là-Horo</l>
+          <l><lb/>Enta ra béie uo bèro oro</l>
+          <l><lb/>S'en dabarè ded Ceu en-la.</l>
+        </lg>
+        <lg>
+          <l><lb/>Pirenenes! ie sabet ço d'aute.</l>
+          <l><lb/>Que-i tournaram u dio ou-d-aute.</l>
+          <l><lb/>Per oué, seguit-me entiò-d oustau</l>
+          <l><lb/>Ount, youeno mai, ra Soubirouso,</l>
+          <l><lb/>Brèsso uo nano adroumilhouso</l>
+          <l><lb/>En u bressou de bouès de hau.</l>
+        </lg>
+        <lg ana="#zabanshenas_pag_0.6">
+          <l><lb/>Oh tra porto ei toustem aurito:</l>
+          <l><lb/>Era yent praubo aimo ra bito,</l>
+          <l><lb/>Ed brut, ed eschaure e ra luts ;</l>
+          <l><lb/>E se ra maisou n'ei pas grano</l>
+          <l><lb/>Ne bèro, aumen qu'ei neto e sano</l>
+          <l><lb/>– E, pusque souno ed Anyelus,</l>
+        </lg>
+        <lg>
+          <l><lb/>Que r'i bam dise touts amasso,</l>
+          <l><lb/>Amics ! E Nousto-Dramo hasso</l>
+          <l><lb/>Que pousquei dise coumo es déu</l>
+          <l><lb/>Era canto de Bernadeto</l>
+          <l><lb/>Qui-ei r'amistouso mainadeto</l>
+          <l><lb/>Que ra sua mai cugnero atyeu!</l>
+        </lg>
+        <lg>
+          <l><lb/>Ed an d'après, u ela maiti,</l>
+          <l><lb/>Eds de Bartrès beièn parti</l>
+          <l><lb/>Ped permé cop era mainado</l>
+          <l><lb/>Dab ed troupèt e-d ca, bet mau!</l>
+          <l><lb/>D'u gran Diu ra guèrde de mau !</l>
+          <l><lb/>Que s'en anabo acoumpagnado.</l>
+        </lg>
+        <lg>
+          <l><lb/>Mes ero, eds ouelhs perduts en-la,</l>
+          <l><lb/>Anabo coumo en tout boula</l>
+          <l><lb/>A trabès era primabèro.</l>
+          <l><lb/>Oh ! tout u dio at gran sourelh</l>
+          <l><lb/>Dab ed Ceu à pourtado d'ouelh...</l>
+          <l><lb/>Que ra bito anabo esta bèro!</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_frp_0.6">
+        <pb facs="0011.xml"/>
+        <milestone unit="page" n="75"/>
+        <fw type="runningTitle"><lb/>L'ESTELLO</fw>
+        <ab><milestone unit="column" n="1"/><lb/>Mounsegne de Carsalado ei ed Abesque à si douce, si magnisique et si simple qui à<lb/>mando à touts en bloc, à r’aucasiou<lb/>de Cap d’An, en aperant aqueste<lb/>yournau ed « recatadou dis Arquèmi<lb/>e di Barbarismo » e tabé « la fueio<lb/>ouficialo dóu Barbarisme e de l’Ar-<lb/>quèmi »... Acò à prepaus d’uo peleyo<lb/>persounalo propro à ra partido Prou-<lb/>venço e à ra qui eds d'Aquitànio soun<lb/>demourats absouludamen estranyès.</ab>
+        <p><lb/>...E que diseré Vivo Prouvenço se<lb/>pourmou qu’a plasut à u felibre en-<lb/>quièt de hè emprima sus yournau u<lb/>abis d'aquesto traco : « Devoluy se<lb/>défend; il a bec e ongles », enze prenè<lb/>fantasiè de desclara que tout ed sué<lb/>mounde escriu à ra modo deds espar-<lb/><lb/>bès, balent à dise en esgarrapant ?</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Enta hè touto ra luts, ed felibre<lb/>susdit — que sinno F. S. eno Gasette<lb/>Aptesienne — nou-s countento pas<lb/>d'abisa-nze de bècs e unclos prèstes à<lb/>bouta-s en tri, ai-las ! enze anòun-<lb/>cio entretant r’aprèsso deds lèus<lb/>dios: « L'un et l'autre, (Devoluy e<lb/>Ronjat) dits, préoccupés surtout de la<lb/>question linguistique vont lutter coun-<lb/>tre les tendances (qu'on le veuille ou<lb/>non, séparatistes) de certains féli-<lb/>bres....»</p>
+        <p><lb/>Hè ! acò coumenço à préne aire, à<lb/>senti hort ! — e nou bouleri pas de<lb/>bèro pauso esta na pèd de couate ou<lb/>cinq qu’en sàbi — ai ! — n’abé ra<lb/>respounsabletat d'oubretos d'èste sens:</p>
+        <lg>
+          <l><lb/>Per touts eds qui saben coumpréne</l>
+          <l><lb/>Esta bincut bo dise açò:</l>
+          <l><lb/>Qu'om ei estat libre quauco oro</l>
+          <l><lb/>E qu'om ne pouiré tourna encoro</l>
+          <l><lb/>S'om ad boulè de prou gran co.</l>
+        </lg>
+        <p><lb/>E coumo nou-m prèsso pas mes de<lb/>hè-m suprima ed trattamen que de<lb/>prene ed cami de Nouméa..., qu’aca-<lb/>barèi sus èste crid saubadou :</p>
+        <p rend="styled"><lb/>Sian de la grando Françoeni courtni coustié!</p>
+        <p rend="labelled"><lb/>— S'ei soulamen à prepaus de lin-<lb/>guistique puro ou de simplo grafio<lb/>que Moussu F. S. parlo de luto prou-<lb/>chano « contre les tendances sépara-<lb/>tistes de certains félibres», cau bouta<lb/>qu’emplego de pla grans mouts à<lb/>prepaus de poc de causo — e s’èri en<lb/>plaço deds dus mayouraus en ques-<lb/>tiou, supourtari pas que mié noum<lb/>housso barreyat à taus plasenterios.</p>
+        <ab><lb/>YAN DE RA PLAGNO.</ab>
+        <p rend="labelled"><lb/>P.S. — En mia prèsso de bouta-m en<lb/>gardo countre eds perseguissis poussibles<lb/>de ra nabèro Enquisiciou, m'anabi des-<lb/>broumba d’apera r'atenciou de noustes<lb/>amics sus dus autes hèts, encoro mes<lb/>counsequents, bist ed esprit nabèt qu’en¬<lb/>dicon : ed discours ded majourau M.<lb/>Fauro at 100 soupa deds Felibres de<lb/>Paris e ra counferèncio d'En Y Ch. Roux<lb/>— majourau tabé — à Marselho, ed mes<lb/>passat.</p>
+        <p><lb/>Ed permé, alabets que sab que tout ed<lb/>Felibritye gaito sués yèstes e béu suas<lb/>paraulos, en proufito per etzalta « notre<lb/>telle et douce langue... française » ! e<lb/>apera r'Auto, ra Nousto, aquero qu’abem<lb/>yurat de sauba e de mantengue — « ed<lb/>lati ded praube, ed patouès» ! Pas be-<lb/>sougn d’ensista...</p>
+        <p><lb/>Ed segound, à meyo counferèncio largo<lb/>aço:</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>« Cependant, certains félibres, dévorés<lb/>du délire de la persécution, se plaignent<lb/>des maigres résultats obtenus depuis la<lb/>naissance de l'institution et daubent sur le<lb/>dos des Parisiens qui se font de la récla-<lb/>me, disent-ils, en s'occupant de régiona-<lb/>lisme et parlant ou écrivant en français.<lb/>... Il est, en outre, à mon humble avis,<lb/>aussi injuste que maladroit de se mettre<lb/>en hostilité ouverte avec la Capitale et<lb/>ceux qui l'habitent... Est-ce légitime de<lb/>les proserire du cénacle en les traitant de<lb/>Jranchimants et de se priver de leur con-<lb/>cours ? Je le pense d'autant moins que c'est<lb/>parmi les Provençaux de Paris que le<lb/>Félibrige a trouvé et trouvera ses plus<lb/>sérieux adeptes et ses meilleurs soutiens.»</p>
+        <p><lb/>Co que béie-m ras causos de trabès en<lb/>Proubincio ! Mes, ei egau, enze espera-<lb/>bon pas à-d-aquero... Ed esprit nabèt,<lb/>seb disi...</p>
+        <p><lb/>...E tout acò per acoustuma-nze poc à<lb/>poc à-d-aquero aidio carnabalesco d'u<lb/>Capouliè francimand e d'uo Rèino pari¬<lb/>senco... per abant gaire...<lb/></p>
+        <p><lb/>Abem pas acabat de rise, ai-las ! ne de<lb/>ploura!</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>Mes, coumo per counsoula-nze d’aqueros<lb/>duas faussos notos, — o, faussos absou-<lb/>Audamen e absouludamen antifelibrencos,<lb/>mau-grat qu’es sié troubat pas mau de<lb/>felibres per aplaudi-las e u yournau ded<lb/>Felibritye per apera r'uo (ed dise ded<lb/><lb/>Menistre qui parlam mes haut) u « flame<lb/>discours» — per relheba-nze de toutos<lb/>aqueros platitudos dabant Paris, balent à<lb/>dise dabant ed Enemic, beici, urousamen !<lb/>u bèt, u fier atte d'ome libre e resoulbut ;<lb/>que boui parla de ra Letro de Mounsegne<lb/>de Carsalado, abesque de Perpigna, ats<lb/>sués caperas, Letro qui troubam en u<lb/>yournau de Bretagno, Le Pays Breton,<lb/>après abé-la leguido eno Croix de Paris.</p>
+        <p rend="labelled"><lb/>... S'en ei pas trop parlat enos houelhos<lb/>sant-estelencos d'aquero Letro...s'en ei pas<lb/>bouhat u soul mout en ed yournau qui<lb/>banto ed discours ount ra lengo d'Oc ei<lb/>batisado de « patois »... Ei bertat que<lb/>qui ed Capouliè pune ed Anet enos cir¬<lb/>counstèncios qui sabem... Qué qu'en sié,<lb/>leguiscat drin :</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>« Ily a en France, disons-le en passant,<lb/>des intellectuels qui s'irritent contre l'or-<lb/>dre établi en ce monde par la dioine Pro-<lb/>vidence et qui prétendent modifier cet<lb/>ordre au profit de leurs idées personnelles.<lb/>Or, saches que Dieu a voulu ce qu'il a<lb/>établi, la diversité des peuples. Il a donné<lb/>à chacun d'eux un caractère particulier,<lb/>une personnalité propre qui est le reflet<lb/>de la terre qu'il habite, de la langue qu'il<lb/>parle et qui determine sa race. La terre et<lb/>la race sont inséparablement liées l'une à<lb/>l'autre, et de leur union est née la langue,<lb/>après une gestation quelquefois séculaire.<lb/>Tenter de détruire l'un des trois termes de<lb/>cette trinité, la race ou la langue, même<lb/>sous prétexte d'unité nationale, est unc<lb/>œuvre impie et chimérique.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>.. Il est également incontestable, et<lb/>c'est un fait d'expérience, que l'abandon<lb/>de la langue catalane pour la prédication<lb/>a été, dans certains milieux, une des prin-<lb/>cipales causes de l'abaissement du niveau<lb/>seligieux. Nos populations rurales n'ont<lb/>plus compris ce qu’on leur prêchait, ou si<lb/>elles l'ont compris, sur le moment, elles<lb/>n’ont pu le retenir, parce que la langue<lb/>dans laquelle on leur expliquait la doc-<lb/>trine chrétienne, n’était pas celle avec<lb/>laquelle elles ont l'habitude de penser.<lb/>Quoi d'étonnant, après cela, que le Con¬<lb/>cile de Trente ait fait un devoir strict aux<lb/>pasteurs des âmes d’évangéliser leurs<lb/>peuples dans la langue populaire.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>MM. les archiprêtres, les doyens et les<lb/>ecclésiastiques que nous avons convoqués,<lb/>avec les membres de notre Conseil, pour<lb/>discuter la question du petit catéchisme,<lb/>tous prêtres de grande expérience, ont été<lb/>unanimes à réclamer l'édition catalane que<lb/>nous vous présentons. Ils ont exprime<lb/>aussi le très vif regret que les jeunes<lb/>prêtres délaissassent trop facilement la<lb/>prédication dans la langue du pays, et ils<lb/>nous ont prié d'interoenir pour mettre un<lb/>terme à cet abandon qu'ils jugent avec<lb/>nous absolument désastreux. M. le supé¬<lb/>rieur du Grand Séminaire pénétré de la<lb/>mème pensée et toujours soucieux d'armer<lb/>Tes juturs prêtres en oue du plus grand<lb/>bien à jaire, a exigé d'eux qu'ils sussent<lb/>leurs prières en catalan et qu'ils s'exer-<lb/>cassent à la prédication catalane autant<lb/>qu'à la prédication française. Nous som-<lb/>mes heureux de cette occasion qui nous<lb/>est offerte d'exalter devant vous la vieille<lb/>langue des aîeux, d'en célébrer les incom-<lb/>parables mérites, de la proclamer avec<lb/>vous, les savants du monde, la fille ainée<lb/>du latin, filla primogenita del llati, de<lb/>vous dire, enfin, qu'il y a pour tous un<lb/>devoir sacré d'honorer et d'aimer cette<lb/>langue si belle, si sonore, si énergique et<lb/>été pendant des siècles la lanque unique de<lb/>nos pères, la langue des chartes de vos<lb/>libertés et de vos coutumes, la langue de<lb/>pos chroniques, de vos poésies, de vos<lb/>chants populaires, de vos goigs si pleins<lb/>de joi et de piété, la langue surtout de<lb/>pos admirables prières. »</p>
+        <pb facs="0012.xml"/>
+        <fw type="runningTitle"><lb/>ESTELLO</fw>
+        <p rend="labelled"><lb/>« Quel magnifique et patriotique lan<lb/>gage !» dits Le Pays Breton. Quin «flame<lb/>discours »! disem nous auti, dab autant<lb/>e mes de goi que Mounsegne de Carsalado<lb/>ei u Gascou ded pais d’Armagnac, u de<lb/><lb/>nousto, qué!</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Se touts eds Abesques d'Oc parlabon e<lb/>ayissèn coumo aquet, se touts eds supe-<lb/>riours de Grans Seminaris hasèn coumo<lb/>loué brabe counfrai de Roussilhou, ah !<lb/>alabets, o, que-u pouderem crida ed Aro<lb/>que i'èm ! tant inutilamen yetat à prepaus<lb/>ded Menistre-Mayourau .. alabets, o!</p>
+        <p><lb/>Mes nàni : i'a pas u tros de bilayot<lb/>prou perdut entre Bourdèu e Niço ount<lb/>ed capera, per tant bèstio qui sié, nou-s<lb/>crego aubligat, ped aunou de sua mai, ra<lb/>Santo Glèiso, de couhessa et predica en<lb/>francés. Arris ou prèsque arris nou-u<lb/>coumpren, arris nou-u escouto, mes sua<lb/>dinnitat ei atau saubo, se-u semblo ! Atau<lb/>eds paisants penson qu'ei sabent e hill de<lb/>bouriés, se cré... se crèien touts ! E pour-<lb/>tant, s’a defaut de drin de sentimen pa-<lb/>trioutic, abèn soulamen per dus ardits<lb/>Nesprit de malicio, aro que, pe ra gracio<lb/>de ra lei de Separaciou, nou despenen<lb/>mes de nad Menistèri, ...nou housse que<lb/>per embestia ed Goubèr...</p>
+        <p><lb/>Basto ! ed tout èro de coumença. An!<lb/>Noustes-Ségnes ded Meidio! at bèt et-<lb/>zemple de Mounsegne de Carsalado!—<lb/>e touts eds felibres, à part couate ou<lb/>cinq proutestaires, eb punaran ed Anet,<lb/>escambiant dab plasé loué subernoum de<lb/>Ben-Apia per aquet pla mes galant de<lb/>Baiso-Anèu.</p>
+        <ab><lb/>Y. DE RA P.<lb/>Droumit, droumit, bet Rei en Peiro!<lb/>E touts eds brabes de Muret!</ab>
+        <p><lb/>Afelibri-n tantes qu’èi poudut,<lb/>semia ed yèrmi sant-estelenc pertout<lb/>ount soi anado, estira drin de ra cu¬<lb/>bèrto de Proubenço ded nouste es-<lb/>trem, apera en Gascougno — peds<lb/>autes ! — autant de cigalos que de<lb/>yuste, n’èi yàmes agut auto causo en<lb/>bisto en mies bint ans de Felibritye.<lb/>Qui nou-ad sab ? e qui gausaré abé rà<lb/>malo fé de dise ed countro à hauto<lb/>bouts. — Pas u ! mémo d’aquets qui<lb/>ensinuon eno oumpro.</p>
+        <p><lb/>Soulamen, per acaba-n tout en u<lb/>cop e tranquilisa per toustem aquets<lb/>qu’ed perilh femini empacho de<lb/>droumi, pusque s’arrebiso ed Estatut,<lb/>qu’u bou e clar article establisque<lb/>netamen que ras portos de r'Acade-<lb/>mio... felibrenco soun barrados at<lb/>beroi sètse... — nou housse que per<lb/>destinga ed Counsistòri de ras Aca-<lb/>demios de Paris!</p>
+        <ab type="head"><lb/>FILADELFO DE YERDO.</ab>
+        <p ana="#swadesh-fr_bour-1247_0.5"><lb/>Mes, ai-las ! coumo om dits, ra<lb/>Mourt nou guèrdo arré !</p>
+        <p><lb/>At houns, n’èi coumençat aqueste<lb/>prousei que per assegura-n quauques<lb/>us e bouta-n d’autes à r'aiso en disènt<lb/>ats permés — eds candidats — que<lb/>n’ei pas you qui-us enlhebarèi ra<lb/>mendre chanço de reussido : em pre-<lb/>senti pas! ats segounds— eds mayou-<lb/>raus amics qui-s créien aubligats de<lb/>prepausa-m — que poden hè aquero<lb/>gràcio à qui-us semble, que you refusi<lb/>d’abanço, sense regret ne mei, ed<lb/>aunou de béie-m sus ra loanco listro<lb/>deds ahamats de Cigalos d'Or. Ra<lb/>d'aryent em sufis largamen... per ço<lb/>qu’en boui hè!</p>
+        <p><lb/>En i' a bèro troupo en ed Felibritye<lb/>de qui-an ed esprit de prebeienço hèro<lb/>mes desbeloupat que yuste ; en i’a<lb/>sustout trop qui, n’empoussibletat de<lb/>hè qué que sié de bou ne d'util, em¬<lb/>plegon loué néantè à desgousta eds<lb/>de qui-auren ed boulé e ed poudé de<lb/>hè bouno besougno. Ei atau que, ed<lb/>an passat, mié noum n’agou pas mes<lb/>lèu parechut dab eds dèts-e-nau per<lb/>très setis que, d'aci, d'aquiu, partiscou<lb/>u crid de póu : Filadelfo en Counsis-<lb/>tòri... garo at Capoulierat ! — e eds<lb/>mes hardids estèn espabentats...</p>
+        <p><lb/>Dounc, Filadelfo, pusque Filadelfo<lb/>i’a, n'abè counsentit à decha-s pre-<lb/>senta que per balha ua lessou à u<lb/>mayourau mau-aprés — en l'a ! — de<lb/>Proubenço qui, u dio, s’abè dat ed<lb/>aire de hè ed estounat de ço que pas u<lb/>mayourau de Gascougno n’agousse ed<lb/>estoumac de prepausa-la.</p>
+        <p><lb/>Ed amic Ratier relhebè ed dèfi, e<lb/>Bigourdas e Biarnés ded Counsistòri<lb/>ensegnèn autant lèu que ra Courtesio<lb/>abè cours encoro per nousto en-la.</p>
+        <p><lb/>Mes, lessou dado, n’agoui arré de<lb/>mes pressat que de hè plaço à de mes<lb/>interessats que you... e Diu sab s’en<lb/>i'abè!</p>
+        <p ana="#zabanshenas_mwl_0.6"><lb/>Aquiu touto r'istòrio; – eds pobles<lb/>urous nou-n an pas!</p>
+        <p><lb/>E oué que, de nabèt, en seguido de<lb/>sa mourt d’aquet brabe Fonado, ed<lb/>espabent de Filadelfo sus ed cami ded<lb/>Capoulierat es tourno quilha, de piatat<lb/>preso, de nabèt tabé, tòurni lheba ra<lb/>bouts per ataisa ras àncios.</p>
+        <p><lb/>Pas mes mayouralo que Capou-<lb/>lièro ! n’ayat pòu, Felibres, ò miés<lb/>Frais! ne mémo counselhèro, — aute<lb/>punt qui-b preoucupo! — n'arré d’arré;<lb/>poudet droumi tranquiles, anat!</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>KNN</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_frp_0.7">
+        <head><lb/>PER ACABA-n</head>
+        <p><lb/>A mes d'u punt de bisto embisatyat,<lb/>aquet brabe mayourau qu’èro Bac-<lb/>quié-Fonado auré melhe hèt de nou<lb/>pas s’en ana d’aqueste mounde, au<lb/>men de quauque tems encoro. D'abord,<lb/><lb/>u gran chegri seré estat espragnat à<lb/>sués amics qui-èron noumbrous,puch,<lb/>per nouste counde, aurem agut plasé<lb/>à béie eds quinze candidats dechats<lb/>en pano ped Counsistòri de Tous-<lb/>sants demoura encoro u an, se mes<lb/>nou, dab ed bèc eno aigo ; enze serem<lb/>passado, coumo bèt sarrot d’autes,<lb/>ded maucouramen de tourna béie,<lb/>tant cop sus cop, ed espectacle enhas-<lb/>tiant d'aquero courso holo ats titres...</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.9">
+        <p><lb/>Coumo sinnam ed bou à tira d'Aqui¬<lb/>tanio, enze arribo ra nabèro de ra<lb/>chute ded Menistèri ount ra Cigalo de<lb/>Gardoun èro... Menistre de r'Enstru¬<lb/>ciou Publico.</p>
+        <p><lb/>E be, tè ! ped segound cop despuch<lb/>cinq mes qu’enze dits qu’aucarré<lb/>aquero causo tant boueito e tant cou¬<lb/>muno, ra chute ou ed remaneyamen<lb/>d’u Menistèri. E coumo quand estem<lb/>desbarrassats ded Doumèrgo de ma-<lb/>lur, enze semblo que bènguion d’a-<lb/>leuyeri-nze d’u gran pés. E o ! tant<lb/>qu’a entene mau parla de nousto<lb/>Lengo, tant qu’à béie mau serbi nousto<lb/>Causo, enze estiman mes, de bèt tros!<lb/>qu’acò bengo de d’autes que de quaucu<lb/>deds noustes. De ra pouletico antife-<lb/>librenco d’u Doumèrgo, s’en hassen<lb/>ras patos ou ras alos eds Tabas e ras<lb/>Moucos, se bon, Diu en guèrde ras<lb/>Cigalos !... ou qu’eds Mayouraus<lb/>càmbien tout biste de simbèu ! Qu'u<lb/>cop sié prou, pusqu’ei estat trop!</p>
+        <p><lb/>E dab aco, « adieu, Monsieur Mau-<lb/>rice Faure ! » coumo ad dits courte-<lb/>samen Carlos Maurras eno Action<lb/>Française.</p>
+        <ab><lb/>F.deY.</ab>
+        <figure/>
+        <figure type="decoration"/>
+        <pb facs="0013.xml"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><milestone unit="column" n="1"/><lb/>Reitificacien. — Uno couquiho malen-<lb/>countrouso nous a fa dire que lou tiràgi de<lb/>l'Armana deu bou Biarnés èro de 1.500 —<lb/>alor qu'es de 15,000 (quinge milo). Cresen pas<lb/><lb/>que dins tout lou Miejour, a despart, bessai,<lb/>de l'Armana prouvençau li ague uno publi¬<lb/>cacien tant espandido. Apoudrèn encaro<lb/>qu'aquel Armana deu bou Biarnès es la<lb/>prouprieta dou felibre Simin Palay que lou<lb/>beilejo soulet — Simin Palay e Camelat fa-<lb/>guèron ensen l'Armana patoués de la Bigorro<lb/>en 1893 — e l'Armana Gascoun en 1894.</p>
+        <p><lb/>Dins la Revisto Catalano, bel article<lb/>necroulougi sus l'egrègi Vergès de Ricaudy,<lb/>presidènt de la soucieta d'Estudi Catalan,<lb/>pèr Jan Amado — raconte deis oussèqui, dis¬<lb/>cours d'Euri Parès, discours catalan de l'abat</p>
+        <quote><lb/>« ..... Adlu, en nom dels Trobadors de<lb/>« Provença y de Catalunya que t'han conegut<lb/>« y apreciat : avuy ja en llurs diaris entor¬<lb/>« nejan lo nom d'En Emmanuel Vergès de<lb/>« Ricaudy de paraulas d'un negre anyoré,<lb/>« d'un baf de tristesa y d'una recansa amar-<lb/><lb/>« Adiu, en nom de la Reyna de las Festas</quote>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.6"><lb/>« del 5 de juny. Eix jove reyna de la qual te<lb/>« constituhires alguns dias lo fervoròs cabal-<lb/>« ler, y que 'ns porta à Rossello un raig de sol<lb/>« robat à la gloria d'En Mistral, nos escriu<lb/>« avuy « qu’ella mira de reull, ja que son<lb/>« sirvent es mort, la corona que so 'l seu<lb/><lb/>« front los Catalans havian posada.</p>
+        <p><lb/>Paraulo esmougudo de J. Delpont reme-<lb/>mouriant lei festo de Montangas regaladas e<lb/>de la Santo-Estello ounte lou defunta fague</p>
+        <p rend="labelled"><lb/>« .... Quan nos vingué la festa de Mon¬<lb/>« tanyas Regaladas y de la Santo-Estello,<lb/>« al veurer com li sallia una feyna tant estesa,<lb/>« y sobretot tant delicada, va tenir un mo¬<lb/>« ment d'espant ; mes lo seu amor-patria<lb/>« sigué desseguit mes fort que tot, y s’hi<lb/><lb/>« va posar de cor y d'anima. Cal haver vist<lb/>« amb quina galanura, quina llestesa, cumpli<lb/>« amb la reyna de la festa, Na Magali; amb<lb/>« lo Capoulié En Valèri Bernard ; amb lo<lb/>« senyor batlle, y amb lo senyor bisbe de<lb/>« Perpinya ; amb la distinguida poetisa Na.<lb/>« Filadella de Gerda ; tot sol, de tot ell se<lb/>« va treure, y va complaure à 'n tots. També,<lb/>« com li 'n donà bones mercès, lo patriarca</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.9"><lb/>« Bon cristià y bon català, es « pera Deu<lb/>« y pera la Patria » com deya Mossen<lb/>4 Jacinto Verdaguer, qu’En Vergès de Ri-<lb/><lb/>« caudy ha viscut. Deu lo tingui à la gloria. »</p>
+        <p><lb/>Letro de Francés Tresserre, de J. de Wit-<lb/>ver de Froutinguen, etc., etc.</p>
+        <p rend="labelled"><lb/>Esclarmonde de Foix, Louis Palauqui,<lb/>Foix, imprimerie Laſont de Sentenac. — Es<lb/><lb/>a l'oucasien de l'aubouramen de l'estatuo de<lb/>a grando Esclarmoundo de Fouis que si dèuf<lb/><lb/>faire à Fouis l'an que vèn, que lou felibre Louvis<lb/>Palauqui fa parèisse aquesto noutiço istourico.<lb/>caupènt touto la doucumentacien que rèsto<lb/><lb/><lb/>sus la grando erouino Oucitano. E dins<lb/>aquélei pajo d'uno bello soubrieta, si sente<lb/>l'emoucien prefoundo dóu patrioto óucitan,<lb/>emoucien que, countengudo tout-de-long dóu<lb/>libre, finisse puei pèr esclata dins la radiero<lb/></p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>...... Maintenant, les temps sont révo¬<lb/>« lus, et les choses justes vont s'accomplir!<lb/>«Que nous importent l'indifférence ou la¬<lb/>« raillerie des uns, les murmures ou les<lb/>« calomnies des autres? Nous avons l'enthou¬<lb/>« siasme, et, seul, l'En,</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>« Elle surgit du Passé ténébreux et sa tête<lb/>« s'auréole du Soleil levant. De ses grands<lb/>« yeux profonds et tristes, ou toute la souf-<lb/>« france d'un peuple martyr est enclose, elle<lb/>« nous regarde. Autour d'elle, des Voix s'elé-<lb/>« vent: c'est, d'abord la mélodie voilée des<lb/>« harpes et le bercement des strophes d'a-<lb/>« mour, puis le chant sauvage des buccins<lb/>« dans la mêlée et les cris de douleur des<lb/>« Vaincus, enfin, l’hymne éclatant du Triom-<lb/>«Occitanie ! si tu as souffert peut-être plus</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.9"><lb/>Poesies. Francesch Matheu, colecciò<lb/>« Varia », Barcelona, libreria Millá. — Bèu<lb/>voulume plen d'estrambord e de Fe.— Si saup<lb/>que Francesch Mathèu es un dei menaire lei<lb/>pus ardit de la causo Catalano — anavian dire<lb/>de la Causo śucitano. Nous fai gau de cita</p>
+        <lg>
+          <l><lb/>De fer prèdiques als sorts</l>
+          <l><lb/>Cèrca'ls fills y digals : Ara !..</l>
+          <l><lb/>Llamp de Deu, no som pas borts!</l>
+        </lg>
+        <p rend="labelled"><lb/>Trobas e Sonets, de Fernand Guy en<lb/>seguida de son raport subre los joes florals<lb/>de la Cigala lengadouciana (Agosi 1910)<lb/>Beziés. — Poulido plaqueto estampado em<lb/>goust ounte l'autour avans de debana sei vers<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.9"><lb/>« Com lenga, ai ensajat d'aplicar los prin-<lb/>« cipes de Perbosc e d'Estieu. E som dins la<lb/>« crezensa que lo Verbe qu'ells an edificat,<lb/>« es apelat à devenir la Lenga Nacionala</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_cat_0.7"><lb/>Pouden pas resista au plesi de cita aquest<lb/>« car c'est un peu du souffle de Dieu ! Reten-<lb/>« tis donc plus que jamais,langue maternelle!<lb/>Esclarmondo de Fois tourna s'es arborada!</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>« qu'aucun autre pays d'Europe, si tes villes<lb/>« furent inondées de sang, saccagées et<lb/>« incendiées, si tes beaux terroirs furent<lb/>« ravagés et si, durant des siècles, parut tari<lb/><lb/>« dans sa source le fier génie de tes poètes,<lb/>« vois comme tes fils savent porter la tête<lb/>« haute! Pour rénover sa Langue, de nou¬<lb/>« veau Trobadors sont nés ; le grand Aieul<lb/><lb/>« est à leur tète, et sa Chanson a fait le tour</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>« Les descendants des faidits enfin se sou-<lb/>« viennent! Ils veulent exalter l’hérolsme de<lb/>« leurs Ancêtres et aimer d'un égal amour<lb/>« leur Province natale et la France.... Pour<lb/><lb/>« les chérir toutes les deux, ils ont le cœur<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.1 #zabanshenas_viva-1235_0.4">
+        <lg>
+          <l><lb/>Patria, Patria, quina guerra</l>
+          <l><lb/>Los set càlzers d'amargura;</l>
+        </lg>
+        <lg ana="#zabanshenas_arg_0.8">
+          <l><lb/>Quan t'has vista flaca y pobra,</l>
+          <l><lb/>Y, ab treball, de lo que't sobra</l>
+          <l><lb/>Per mil boques brama y crida;</l>
+          <l><lb/>Te duia u gumayt la vida!—</l>
+        </lg>
+        <lg>
+          <l><lb/>Com colom entre esparvers</l>
+          <l><lb/>Per que'l menjen forasters.....</l>
+          <l><lb/>Que no't surten bandolers?</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.9">
+        <lg>
+          <l><lb/>Felibres, fargaretz de contes rizolhers:</l>
+          <l><lb/>Diretz, lo got en man, de sornetas gaujozas ;</l>
+          <l><lb/>Lauzaretz una domna en Trobas amorozas;</l>
+          <l><lb/>Cantaretz la belor de las vostras molhers;</l>
+        </lg>
+        <lg>
+          <l><lb/>Non dize que seretz del bon grand degalhers!</l>
+          <l><lb/>Mas, ieu, vole lauzar las amas verturozas</l>
+          <l><lb/>Dels martirs occitans, qu'en d'oras dolorozas,</l>
+          <l><lb/>Pel Droit, n'an pas crentat de montar sul lenhers.</l>
+        </lg>
+        <lg>
+          <l><lb/>Dirai, d'aquel Pasat roje del sang dels Reires,</l>
+          <l><lb/>Lo coratje dels pros, e la beltat dels creires,</l>
+          <l><lb/>Lo combat eroic contra l'envahidor.</l>
+        </lg>
+        <lg>
+          <l><lb/>E dins l'Alba del jorn que s'enausa, porpora,</l>
+          <l><lb/>Sera 'n cant de combat e de fo vincedora</l>
+          <l><lb/>Qu'anrai per saludar lo bel Avenidor!</l>
+        </lg>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>Johannès Plantadis. – « L'Agitation<lb/>autonomiste de Guienne et le Mouvement<lb/><lb/>jédéraliste des Girondins en Limousin (1787-<lb/>1793). Paris, Champion, 1910 ».</p>
+        <p><lb/>Si saup que, quauquies an avans la Revou¬<lb/>lucien, lei prouvinco de Franço s'agitèron<lb/>pèr recoubra lei liberta loucalo e lei fran-<lb/>quesso qu'avien fa sa forço à l'agi-mejan.</p>
+        <p><lb/>Aquéu mouvamen fuguè particularimen<lb/>atiéu dins lou Centre e lon Sud-Ouest, souto<lb/>l'impulsien dei noble de Guieno. Es la res¬<lb/>tountido en Limousin d'aquel episòdi de<lb/>nouesto istòri que M. J. Plantadis fa reviéure<lb/>dins lou libre que ven de publica. Es gaire<lb/>counouissu. M. Lavisse éu-meme, dins la<lb/>grando Istòri de Franço, que vèn d'acaba,</p>
+        <p><lb/>Aguènt demoustra que la Revoulucien sourtè<lb/>d'un emperious besoun de decentralisacien<lb/><lb/>e d'autounoumio loucalo, l'autour espauso<lb/><lb/>lei resoun que faguèron cala lei proujèt de<lb/><lb/>recoustitucien deis Estat-Generau d'Aquitàni,<lb/>à la fin de 1788 em'à la coumençanço de 1789,<lb/>echèc dou quau lou Tiers-Estat a d'èstre<lb/>rendu respounsable. Mai aquéu aguènt reçaupu<lb/><lb/>satisfacien dins seis aspiracien qu'èron de<lb/><lb/>deveni lou mèstre dei poudé loucau pèr<lb/>l'ourganisacien deis amenistracien desparta¬<lb/><lb/>mentalo en 1790-91, s’enrabiè e proutestè,<lb/><lb/>en 1793 quouro la Counvencien, pèr la voues<lb/>dei Jacoubin, soustengu pèr lei seicien pari-<lb/><lb/>senco insurjado, vouguè douna à Paris la<lb/><lb/>predouminènci dins la direicien deis afaire<lb/>publico e que lei Giroundin, pantaiant d'aplica<lb/><lb/>a la Franço lou sistème federatiéu de la<lb/>Souisso e deis Estat-Uni d'Americo, s'oupou¬<lb/>sèron à n'aquelo restauracien de la centra-</p>
+        <p><lb/>Lei ressouon doulourous qu'aguèron lei<lb/>journado dei 31 deMai e 2 de Jun dins lei des-<lb/>partamen limousin, lei lucho que li sousten-<lb/>guèron leis autourita loucalo, — travaiado<lb/>pèr lei club e lei representant en missien<lb/>(Philippeaux, Baudot, Brival, Lanot) — pèr<lb/>defèndre sei dret e soun independènci, l'echèc,<lb/><lb/>en fin de comte, dóu mouvamen giroundiste,<lb/>formon lei chapitre de la secoundo partido de<lb/>Nestudi de M. J. Plantadis e presènton lou<lb/><lb/>tablèu lou mai vidant e lou mai entié d’aquelo</p>
+        <pb facs="0014.xml"/>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>exposée aux étudiants (imp. L. Hynde-<lb/>ryæ, Bruxelles). — Pichouno plaqueto dei<lb/>pus interessènto sus la respelido dou parla<lb/><lb/>flamen, respelido tant bèn menado qu’es à<lb/>mand de lucha de front emé la lengo francesq</p>
+        <p><lb/>Citarèn emé plesi aquéstei paraulo d'Elisée</p>
+        <p rend="labelled"><lb/>« perseverènci que soun parla fugue amés<lb/>« tourna-mai dins lei court de justici, dins lei<lb/>« burèu de l'amenistracien, dins leis escolo,<lb/><lb/>«dins l'armado, a-n-uno egalita vertadiero<lb/>« emé lou francés, la reussido depènde que<lb/>« d'élei; rèn leis empacho de recoubra soun,</p>
+        <p><lb/>ciado per van der Kindere, reitour d'uni-</p>
+        <p rend="labelled"><lb/>« es necite que la lengo famenco, reducho à<lb/>« l'ouro de vuei à l'estat de parladuro toule¬<lb/>« rado, redevèngue un estrumen atiéu de<lb/>« civilisacien..... Es impoussible de faire<lb/>« ametre dins noueste èro de poulitico rea-<lb/>« fisto, qu'uno mita de la nacien ague besoun<lb/>« d'uno lengo fourestiero, e que pousque pa¬<lb/>« mens juga un role dins uno soucieta de¬<lb/>« moucratico.» (Universita libro de Bruxello.<lb/>Annado academico 1880-81. Discours d'ouber-<lb/>turo prounouncia en sesiho publico lou 18 óu-</p>
+        <p rend="labelled"><lb/>enco d'Aubanet fraire, e de Champion, quai<lb/>Malaquais, Paris. — Pouème d'educacien<lb/>emé traducien franceso. Uno prefaci de Mis-<lb/>tral e 'no letro de Maurici Barrès durbon lou<lb/>libre. Aquéu pouème plen de vido e de mou¬<lb/>vamen nous dis la gèsto erouico dei pople<lb/>dóu Miejour luchant contro lei Sarrasin,<lb/>gèsto counservado dins lei legèndo e dins lei<lb/><lb/>vièiei cansoun. Es la lucho entre doues civi¬<lb/>lisacien, entre doues raço. La Prouvènço<lb/>erestiano matrassado pèr lou creissènt, en un<lb/>souslevamen desespera fenisse puei pèr faire<lb/>triounfla la crous e rejita dins la mar o vers<lb/>l'Espagno lei Mouro aloubati. Aquelo epoco<lb/>grandarasso, aquelo guerro desesperado entre<lb/>doues religien poudié que faire mirando en un</p>
+        <p><lb/>L'autour, que tóutei counouisson pèr sa<lb/>metodo d’ensignamen, entitulo soun libre,<lb/>em' uno grando moudestio : Pouème d'edu-</p>
+        <p><lb/>veire entre le: man de toutei leis istitutour de<lb/>Prouvènço, lou fènt legi, e lou coumentant à<lb/>seis escoulan en li dounant counsciènci de la<lb/>raço, de l'aveni de sa lingo prouvençalo se<lb/>sabon la manteni, la parla emé pureta, e</p>
+        <p><lb/>Obro bello que nous provo que Savinian<lb/>que counouissian enjusqu'aro coumo un gra¬<lb/>matician d’elèi e un istitutour fegound, es de</p>
+        <p><lb/>tens-en-Albigés si va auboura lou buste dóu<lb/>Basteo A, ne Gaull 1. «lu roudié de Ra-</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>« Nous avons jugé, digne d’une résur-<lb/>rection littéraire, ce successeur des Trou-<lb/>badours, que ses contemporains proclamèrent<lb/>immortel et dont le nom est à peine connu<lb/>aujourd'hui dans son pays, dans sa propre<lb/>ville. Combien peu savent, en effet, qu’il a<lb/>existé en Languedoc, dans la seconde moitié<lb/>du xvIe siècle, un charron que le ciel fit poète<lb/>et qui vit un jour sa gloire s'envoler, sur l'aile<lb/>de son modeste génie, de la boutique de l’arti¬<lb/>san au castel du gentilhomme et jusques dans<lb/>le palais des rois ! Combien peu ont recu-illi<lb/>les accents de cette muse qui s’exprima en<lb/>deux langues, et tressa à Auger Gaillard une<lb/>double couronne de poète ou, si l'on veut, de<lb/>rimeur habile, dans cette fin de siècle où la<lb/>poésie semblait exilée de la terre de France?»<lb/></p>
+        <p><lb/>Lou buste, qu'a figura au saloun de 1908 es</p>
+        <p><lb/>l'egrègi majourau Dujarric-Descombes estu¬<lb/>dio loungamen e'me grand judici l'obro de<lb/>Filadelfo de Gerdo, despuei Posos perdudos<lb/>fin qu'à Cantos en Do, « obro, que dis, au-<lb/>tant remarcablo pèr sa valour literari que pèr<lb/>soun elevacien mouralo » e que « li a vaugu<lb/>la cigalo d'argènt de Mèstre en Gai-Sabé en<lb/>esperant la Cigalo d'or de majourau. » Ço que<lb/>porto à quatre sus sièis lou noumbre deis<lb/>assessour qu’an publicamen soustengu que la<lb/>candidaturo de la pouẽtesso Bigourdano au<lb/>majouralat n'èro pas un «dangié pèr lou Feli-<lb/>brige, » mai bèn un ounour pèr lou counsistòri.</p>
+        <p><lb/>Uno fes de mai la Tèsto aura ensigna er<lb/>Pèd! E pèr acò lou simpatic assessour d'Aqui-<lb/>tani merito d'èstre autant particularimen<lb/>coumplimenta que sei valent counfraire Mou¬</p>
+        <p><lb/>Lou 26 dóu mes de janvié lou Majourau<lb/>Leoun Spariat, capelan-óumounié de Sant¬<lb/>Mandrié, li faguè la 4e charradisso en parlant<lb/>deis us e tradicien de Prouvènço pèr la majo<lb/>festo de Calèno (nouvè, crecho e pastouralo).</p>
+        <p rend="labelled"><lb/>Lei Pastouralo. — Aquest an lei pastou-<lb/>ralo an fa flòri. L'Escolo de la Mar aguènt durbi<lb/>un councours à Marsiho, douge soucieta si<lb/>presentèron pèr lei joio, vingto-tres autro ju¬<lb/>gueron de pastouralo en fouero dou coun¬<lb/>cours. Rèn que dins lei Bouco-dóu-Rose de<lb/>pastouralo si soun dounado au Martegue, à la<lb/>Courouno, à Castèu-nou, à Sant-Louei, à Ta-<lb/>rascoun, á-z-Ais, à Rocovaire, à La Cioutat,<lb/>à Auruou, à la Bouiadisso, à Sant-Savour-</p>
+        <p ana="#zabanshenas_hat_0.7"><lb/>Dins lou Var li aguè de pastouralo a Tou-<lb/>loun, Oulioulo, au Bausset, à Brignolo, Dra-</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Citarèn en particulie la pastouralo lou viagi<lb/>dei Pastouro dóu majourau baile J. Falen,<lb/><lb/>que si juguè en grando soulennita à Bormo,<lb/>Li 21e, 22 de janvié, puei , et cà Bagnou, la<lb/></p>
+        <p rend="labelled"><lb/>attivo a decida de douna uno tiero de charra-<lb/>disso felibrenco à resoun d'uno pèr mes. Es<lb/>lou Majourau Pau Chassary qu'en desèmbre<lb/></p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Apoundrèn que Pau Chassary, pèr la se-<lb/>goundo annado, fa eis estudiant fourestié que<lb/>soun à l'Universita de Mountpelié un cours<lb/>sus l'istòri dou Felibrige. Aquéu cours duro,<lb/>à resoun d'uno ouro pèr semano, de l'intrado<lb/>à Pasco, — cinq mes à pau près — E es pèr<lb/>aquéu cours qu'aboundènci de libre e de dou¬<lb/>cumen sarié pèr éu fourtuno. Demando,<lb/>adounc, en tóuti leis ami encò dei quau pòu<lb/>quista sènso si faire trata de «senso geino»<lb/>de li douna un eisemplari dei libre o dei brou-<lb/>caduro felibrenco qu'an en double e que li</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>(pèr lou Miejour) que lou felibre M. de Beau¬<lb/>repaire-Froment publico tóuti lei dimècre uno<lb/>crounico meridiounalo dins le Midi Socialiste,</p>
+        <p><lb/>es esta nouma cabiscòu d'ounour de la Clou-<lb/>cado des Clastres, de Moissac, filialo de l'Es-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>menço la publicacien dou libre d'or dei Jue-</p>
+        <p><lb/>Li trouvan emé plesi : l'Imno à la Moun-<lb/>tanho (edelweis d'or), de J.-M. Servat ; Lou<lb/>Cant de la Mountanho (roso d’argènt), d'E.<lb/>Levrat ; Ara Mountanho (medaio d'argent),<lb/>de Luis de Nouguès; Oh! Ma Mountagne?<lb/>(medalo de brounze), de L. Arrix ; At Pin (di-<lb/>plome d'óunour de J. Sandaran-Bacaria;<lb/>Cant Reial (medalo d'argènt), de F. Escaich ;<lb/>Hilairos, hilats ! (medalo d'argènt), de<lb/>Mme T.-P. de Libertat; L'Hore desencatade<lb/>(diplome d'ounour), de Francés de Lartigue ;<lb/>Lou Lapin e l'Esquirol (medalo d'argènt),de E.<lb/>Castex; Ai bastit (medalo de vermèi), de L.<lb/>Gouyer; Cant d'Asur, d'Eisil e de Dóu (medaid<lb/>de vermèi), à n'Antòni Coniò ; e Lou Jour de<lb/>la neissènço de Nosto Damo la Vierge (me-</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Dins la Semaine Auvergnate de Febrié<lb/>legissèn la bello counferènci qu’Antounin<lb/>Meyniel faguè lou 12 de Febrié à la tresenco<lb/>serado regiounalisto de la semano auvergnato<lb/>à Paris, sus l'obro felibrenco dou majourau</p>
+        <p><lb/>La Poula Negra, dóu majourau Eusèbi</p>
+        <p><lb/>Tres persounagi soulamen fan l'interès<lb/>d’aquelo pichoto coumèdi pleno de sau e<lb/>a' a-prepaus, qu'es estado jugado à-n-Argen-</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Es pèr lou teatre que gagnarèn lou pople<lb/>e nous fai gau, en esperant, de vèire si fourma<lb/>de troupo seriouso d'actour en lingo d'O, de<lb/><lb/>coustata un pau de pertout aquéu reviéure<lb/>dei teatre loucau, es ansin qu'à Niço lou feli-<lb/>bre Juli Eynaudi vèn de faire paréisse dins<lb/>l'Armana Niçart : MIsÈ POUNCHOUN cou-<lb/>mèdia en un ate e en prosa, em 'uno letro<lb/>prefàci de Jousè Giordan que nouéstei legèire<lb/>auran plesi de n'en counouisse quamquse</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Li a deja nòu o dès an, mi trouvàvi un<lb/>cop dintre la sala d’espetacle dei Amis de la<lb/>Jeunesse, aquéu teatroun qu’aguèt lou siéu<lb/>moument de voga en la jouventura niçarda.<lb/>Aquéu sera, si jugava —nouvèutà— una cou¬<lb/>mèdia en dialète : Lou Cagancio, d'un autour</p>
+        <p><lb/>role de Babias, aquéu tip de doumestica beva-</p>
+        <p><lb/>un' inouvacioun, perqué crèsi que despi Gui¬<lb/>sol, despareissut una vintena d'an avant — e<lb/>degun avant d'éu — noun s’èra plus escrich</p>
+        <p><lb/>men, mé lou beu courage de la jouinessa<lb/>escriéuguerias la vouostra pèça e la juguerias.</p>
+        <p><lb/>La pouorta èra espalancada, ma degun,</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Quauque an après, pougnut, iéu tambèn, de<lb/>la taràniola dóu dialète. vous mandèri a l'in¬<lb/>tencioun de l'Armana Niçart, un sounet —<lb/>la miéu premièra prova. La letra qu'acoumpa-<lb/>gnava la miéu pouesia dèuguèt vous pareisse</p>
+      </div>
+    </body>
+  </text>
+</TEI>

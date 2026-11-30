@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Catholique</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k66150133</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Catholique</title>
+          <publisher>[s.n.] (Dijon)</publisher>
+          <date when="1878-06-08">1878</date>
+          <idno type="ARK">bpt6k66150133</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k66150133</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_na"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_ile_0.9"><catDesc>Langue « ile » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_sme_0.9"><catDesc>Langue « sme » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><milestone unit="column" n="1"/><lb/>de cet homme n'a été qu'une chaine in- voulons reposer les regards de nos lec<lb/>veur connu du peuple, le contempteur le elle donne des preuves de sa mission<lb/>plus grossier du laboureur et de l'ouvrier, providontlelle, elle électrise l'armée; tou¬<lb/>de ses serviteurs. Ils se disent français et de victoire en victoire ; l'Anglais est re-<lb/>l'injure et le mépris contre la France; à elle-même, et celle qui a été à la peine<lb/>songe audacieux, des calomnies les plus |phème par la prière parmi les soldats de<lb/>Dans leur rage impie les folliculaires l'étranger, le découragement avait en-<lb/>de la libératrice, aussi pure dans les discours prononcé par celui-ci au Cente¬<lb/>torieuse, son souvenir s'est ravivé, en¬ scandale voltairien; de là, la lettre au</ab>
+        <p><lb/>levés et rallient les français dans deux<lb/>camps diamétralement opposés : celui</p>
+        <p><lb/>pour l'instruction de l'avenir, la figure<lb/>abjecte d'un homme, dont les écrits sou-<lb/><lb/>lèvent l'indignation et le dégoût. La vie<lb/>interrompue de blasphèmes contre sa<lb/>mère, contre son pays, contre son Dieu.</p>
+        <p><lb/>ignorants qui ont aujourd'hui la parole vahi les cœurs; notre patrie semblait<lb/>et la force dans la France affolée, l'ont destinée à n'é̂tre plus qu'une annexe de<lb/>malencontreusement arraché deson tom- l'Angleterre. Mais Dieu veillait sur elle<lb/>beau où il dormait inconnu de la foule, Une faible enfant du village de Domrémy</p>
+        <p><lb/>sent pour leur type le plus grand insul¬ quelqu'hésitation, elle se lève, elle va.<lb/><lb/>le maltre le plus dur et le plus méprisant<lb/>ils exaltent l'homme qui a le plus affiché<lb/>ils parlent de gloire patriotique et ils<lb/>dépensent leur enthousiasme en faveur<lb/>de l'être immonde qui a épuisé sa verve<lb/>railleuse à attaquer l'honneur de l'ar-<lb/>mée française, à triompher de ses dé-<lb/>faites, par les plus indignes moqueries.</p>
+        <p><lb/>Mais cet homme qui a souillé de sa<lb/>plume infecte toutes nos gloires les plus<lb/>pures, s'est proclamé l'ennemi furibond<lb/>du catholicisme : durant toute sa longue<lb/>vie, il a dépensé tous ses soins, tous les<lb/>talents dont Dieu l'avait doué pour un<lb/>autre usage, à écraser l'Eglise du Christ<lb/>qu'il appelait l'infâme. Il a ourdi dans<lb/>ce but, une vaste conjuration, et dans ce<lb/>duel acharné il a mis en ceuvre toutes,<lb/>Des armes de l'iniquité: il a usé du men¬<lb/><lb/>odieuses, en en recommandant effronté-<lb/>ment la pratique constante à ses adeptes;<lb/>il a falsifié l'histoire et nos livres saints;<lb/>ila voulu faire de la science une complice;<lb/>mais la science lui a donné les démentis</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_viva-1235_0.7"><lb/>piété que la democratio contemporaine,<lb/>au nom de la libre-pensée, ose lui élever</p>
+        <p><lb/>les plis humiliants de co drapeau désho-</p>
+        <p><lb/>entend des voix mystérieuses qui<lb/>Ils se disent démocrates, et ils choisis¬pressent d'aller délivrer sa patrie. Après<lb/>jours la première à l'ennemi, elle marche<lb/>poussé de partout; la France est rendue<lb/>se trouve à l'honneur au sacre de son roi</p>
+        <p><lb/>La piété de l'héroine égalait la valeur</p>
+        <p><lb/>jours restés chers aux cœeurs vraiment<lb/>français, et depuis que notre patrie bien-<lb/>aimée a été meurtrie par la Prusse vic-</p>
+        <p><lb/>qu'un insulteur, et c'est Voltaire, ce Vol¬<lb/>taire qui souhaitait d'être nè Anglais. Il<lb/>l'insultait parce que Jeanne d'Arc avait<lb/>placé le nom de Jésus sur son étendard,<lb/>parce qu'elle avait remplacé le blas<lb/>la France, parce qu'elle avait relevé sa<lb/>patrie de ses ruines, en réveillant le pa-</p>
+        <figure type="decoration"/>
+        <p><lb/>Celui de Jeanne d'Arc, le vrai signe nistre de l'intérieur est de son avis.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>çais vient de donner une preuve de sa<lb/>foi et de son patriotisme en détournant<lb/>la tête avec dégon̂t du centenaire de<lb/>Voltaire, en reniant son drapeau désho<lb/>noré, et montrant par un vif élan son<lb/>admiration reconnaissante pour l'immor¬</p>
+        <p><lb/>gent dans le camp opposé : ils repoussent<lb/>Jeanne d'Arc à cause de ses vertus, de<lb/>même qu'ils acclament son insulteur,a<lb/>cause de ses vices. Ils accordent les hon-<lb/>neurs de la place publique à la Virago<lb/>couverte du bonnet phrygien; ils ne per<lb/>mettent pas qu'on offre une fleur et des<lb/>couronnes à celle qui a sauvé la France,</p>
+        <p><lb/>cun de juger les deux drapeaux et les</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <figure type="decoration"/>
+        <p><lb/>fellcitations á̀ M. Victor Hugo pour l<lb/>naire de Voltaire. Le fait a étè enregis¬<lb/>tré par un organe de M. de Marcère, le</p>
+        <p><lb/>associer autant que possible le gouver-<lb/>nement et à s’associer lui-mème au<lb/>pontife de la fête. Mais cette participa¬<lb/>tion prend un caractère plus grave quand<lb/>on se reporte au texte du discours de</p>
+        <p><lb/>tout ce qui précéda la Révolution; M. le<lb/>ministre de l'intérieur s'associe donc à</p>
+        <figure type="decoration"/>
+        <p><lb/><lb/>magistrat; M. le ministre de l'intérien,</p>
+        <p><lb/>Hugo a comparé Voltaire a<lb/>Jésus-Christ; M. le ministre de l'intèrieu.,</p>
+        <p><lb/>M. Victor Hugo a réclamé lamies<lb/>pour tous les communards; M. le <lb/></p>
+        <p><lb/>dissements de son public trié, qu'il n'y<lb/>a pas de différence entre la couronne<lb/>du souverain et le bonnet du forçat,<lb/>c'est-à dire que les rois sont des crimi¬<lb/>nels comme les forçats, et c'est peut-<lb/>être après la lecture de ce discours et de<lb/>cette phrase que Nobiling a laché la<lb/>détente de son fusil contre le roi de</p>
+        <p><lb/>rieur a pris sa part de responsabilité de<lb/>toutes les coupables insanités débitées<lb/>par Victor Hugo, et il a étendu, dans<lb/>la limite de son pouvoir, cette responsa-</p>
+        <p><lb/>tour au milieu des Louis Blanc, des En,<lb/><lb/>gelhard, des Hérisson, des Grossetète,<lb/>les discours communards et libres<lb/>penseurs, salués par la Marseillaise;<lb/>l'oubli n'était pas plus grave que la<lb/>lettre de M. le ministre de l'intèrieur au<lb/>pontife du Centenaire. On ne saurait<lb/>trop arrêter l'attention de la France hon-<lb/>vète sur de tels faits, qui montrent avec<lb/>une douloureuse éloquence où l'on en</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <p><lb/>que le ministre de rintérieur doit offrir<lb/>aux maires des princípales villes de<lb/></p>
+        <p><lb/>fert aux autoritès municipales de la ville</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/><lb/>Victor Hugo a trainé dans la boue les municipalités d'Eure-et Loir, du Loi¬<lb/>ret, de l'Yonne, de la Nièvre, de la Côte-<lb/>d'Or, du Cher, de la Haute-Saône, de</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>Soyes juste, il suffit le reste est arbitraire. tachez de faire une place à M. Dupré, qui<lb/>eur du mur mitoyen qu'il sera appelé à sous le règne de Léonidas! s'écria-t-il.<lb/>à l'audience et payé pour parler. Je n'ai a êté fait chrétien par le baptème na de<lb/>cinq ans, essaya de lier conversation<lb/>avec une dame d'un âge mûr. Il finit par<lb/>réussir. On arriva, après quelques pro¬<lb/>pos insignifiants, à causer religion. Le<lb/>jeune homme attaqua audacieusement<lb/>le catholicisme que la dame défendit de<lb/>son mieux. Plus d'une fois l'avocat,<lb/>était avocat, fut battu par les arguments<lb/>de son adversaire, des arguments bien<lb/>simples cependant. Cela m'eût donné la sai-je.<lb/>qu'une femme qui va à la messe et au<lb/>ser mon en sait plus en fait de religion<lb/>qu'un jeune libre penseur, fût-il avocat.</ab>
+        <p><lb/>chaleur que je le fus en allant, il y a déja<lb/>plusieurs années, de Fosseneuve au Mas¬<lb/>Poirler. Nous étions trois hommes et.<lb/>trois dames dans la rotonde d'une étroite<lb/>diligence, sans compter les paniers, les<lb/>sacs de voyage, les parapluies, les om-<lb/>brelles, les cannes, les chapeaux de re¬<lb/>change et autres objets qui finissent,<lb/>réunis, par occuper de la place. Les por-<lb/>tières de la voiture étant fermées, je pro-<lb/>posai d'en ouvrir une afin d'introduire</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>geurs demandèrent à grands cris que le<lb/>ן<lb/>portière fût fermée, tant était aveuglante<lb/>la poussière soulevée et introduite par le</p>
+        <p><lb/>opiquement le front et de souffrir en<lb/>optiqueme le front et de soona en<lb/>plus vite à la civilisation actuelle avec serait fâcheux.,<lb/>les croyances et les mœurs du paga<lb/>nisme. Il ajoutait que les vérités révélées<lb/>et les vertus surnaturelles étaient des ab¬<lb/>surdités. Il s’en tenait, lui aux lumières<lb/>de la raison et à la voix de la conscience.<lb/>La probité, l'humanité, la bienfalsance,</p>
+        <p><lb/>grammatique le jeune homme s'inelina,</p>
+        <p><lb/>Mas-Poirier, où nous nous rendions tous,<lb/>lorsque notre véhicule s'arrêta. Le con<lb/>Ne citera til pas Voltaire? pen apercûmes a côté de lui un vieillard d'au<lb/>ducteur ouvrit une des portières et nous</p>
+        <p rend="labelled"><lb/>ducteur, quoique vous soyez au complet<lb/>attend sur la route, depuis deux heures<lb/>le passage de la voiture. Il se rend au<lb/>Mas Poirier, auprès de sa fille très-dan-<lb/>Que ne suis-je né à Lacédémone et sible de trouver une autre voiture que<lb/>gereusement malade. Il lui est impos-<lb/></p>
+        <p><lb/>nous fit un éloge pompeux de l'andienne</p>
+        <p rend="labelled"><lb/>si ce monsieur n'est pas plus ferré sur<lb/>le Codo civil que sur le catéchisme, j</p>
+        <p rend="labelled"><lb/>Comme j'aurais aimé et pratiqué le</p>
+        <p rend="labelled"><lb/>sieurs, dit le villard, je vous en supplie,<lb/>donnez-moi une petite place, que f'ar-<lb/></p>
+        <p><lb/>que battu par sa partie adverse, le jeune<lb/>jamais entendu déraisonner avec au¬<lb/>tant d'aplomb. II soutenait que la venue Et puis, ajonta-t-elle, si vous étiez né<lb/>du christianisme avait été un malheur</p>
+        <p rend="labelled"><lb/>homme parlait, parlait comme s'il eutété que quelqu'un qui est né Français et qui rive assez tôt pour voir ma fille avant su<lb/>vrait pas sou haiter une naissance paſenne.<lb/>Sparte et sous le règne de Léopidas,<lb/>Seul un jeune homme d'environ vingt- pour le gonre humain, qui serait arrivé vous scriez mort depuis longtemps, et cé sommes au complet ; jo m'oppose donc</p>
+      </div>
+      <div>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-continued">
+        <ab><milestone unit="column" n="1"/><lb/>Jean-de Losne. Seurre, Arnay. pour ne depuis des mois et qu'on attend toujours</ab>
+        <p><lb/>res de Beaune, Chatillon, Dijon es Somur<lb/>auront linsigno honneur de diner avec<lb/>le ministre! Que vont dire les elus des<lb/>villes moins importantes, Nuits, : aint</p>
+        <p><lb/>les maires de leurs départements respec-</p>
+        <p><lb/>content et fier de voir les ministres de la<lb/>République s'amuser et donner quoti-<lb/>diennement des rastels avec l'argent des</p>
+        <p><lb/>et de tous les ctoyons devant la Répu<lb/>blique et devant l'impòt, pourquoi tous<lb/>les fonctionnaires, jusqu'aux facteurs et<lb/>aux cantonniers, ne seraient ils pas ad<lb/>mis à un banquet de leur ministre respec-<lb/>tif? Et pourquoi pas tous les citoyens</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Progrès, changeant de langage, va nous</p>
+        <p><lb/>donc tellement va nus-pleds que les pau¬<lb/>vres ouvriers doivent contribuer à leur<lb/>payer une glace au banquet du ministre?</p>
+        <figure type="decoration"/>
+        <p><lb/>nommes en pleine guerre sociale et reli-<lb/>gieuse. Cette ère, d'apaisement dont on<lb/>fictive que l'ere de prospérité annoncés<lb/>en vain. La haine est à P'ordre du jour,<lb/>haine rélle dirigée contre les personnes</p>
+        <p><lb/>sans y lire des injures, des menaces, des<lb/>dénonciations, des excitations au mal<lb/>si, ce qu'à Dieu ne plaise, un mouve<lb/>ment révolutionnaire d'uction éclate, c<lb/>sera quelque chose d'infernal. Nous ver<lb/>rons dépasser les horreurs de 93 et de<lb/>1871, parce que l'explosion sera géné</p>
+        <p><lb/>r'Empereur d'Allemage une invitation<lb/>au Congrès pour le 13 juin prochain.<lb/>M. le ministre des affaires êtrangères e<lb/>M. de Saint-Vallier, ambassadeur à Ber¬</p>
+        <p><lb/>on, peu empressés de se rendre en<lb/>des fusils Nobiling.nte d'y rencontrer<lb/>va prendie la régener,<lb/>paix. Le peincc imperial, <lb/>festmontré glactal envers le chauceller La majorii<lb/>les apprécintions de l'impératrice Augusta sur in i.</p>
+        <figure type="decoration"/>
+        <p><lb/>pas ecor parfrenu à decourtr, don la societe re<lb/>grète, solt le complot dont Sobiling falsalt partie,<lb/>tous les gouvern ments étrangers pour obtenir de<lb/>effectue en ce moment une véritable chasse après<lb/> da ee d eoe er , t </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <figure type="decoration"/>
+        <p><lb/>gréner la minorité conservntriee par l'in¬<lb/>validation. La diacussion du traité de<lb/>commerce avee P'italie, traité si oppose<lb/>aux intérêts français, rencontre de rudes<lb/>résistances, malgrè la faveur dont le<lb/>couvre M. Gambetta. Le ministre de la<lb/>guerre a énergiquement défendu la gen¬<lb/>darmerie, odieusement attaquée par les<lb/>radicaux. Il s'est déclaré prêt à rendre<lb/>son portefeuille plutôt que de livrer ces<lb/>généreux défenseurs de l'ordre public.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>neuses des rouges, ne visent que les ca-<lb/>tègories de citoyens dont le mot déroua<lb/>ment résume toute la vie. Le prêtre, lo<lb/>magistrat, la sour de charité. le gen¬<lb/>darme, le sergent de ville, le soldat.<lb/>L'héroisme et l'abnégation du gendarme<lb/>ne font question pour personne : Incen<lb/>die à éteindre, assassin à arrêter, bêtes<lb/>enragées à tuer, victimes à arracher.<lb/>tous les fléaux, préservation de la pro¬<lb/><lb/>prièté, défenses des personnes, tout es<lb/>de leur emplol. Qu'importe, sus aux gen-<lb/>Commune. Ces braves gens de Nouméa<lb/>en ont fusillé par douzaines! sus aux<lb/>gendarmes! c'est encore le mot d'ordre</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_fr_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>are qui domine tantes les antres, e'est le</p>
+        <p ana="#zabanshenas_sme_0.9"><lb/><lb/>enivorselle réprobation. Ulnn saurall y avoi</p>
+        <p><lb/>socialieme.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>été atteinte au bras, a l'épanle, à la tigure et á la téte</p>
+        <p><lb/>botdesiactien sept arrestions, frois</p>
+        <p><lb/>e. L'impé<lb/>tette politique sans principes. qui s'est alliéc aux<lb/>fer les aspirations allemandes vers les bienfaits de l.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p ana="#zabanshenas_mwl_0.9"><lb/>en necosa a lhome<lb/><lb/></p>
+        <p><lb/>Or. Dicu qui. aprés l'œeuvre sublime de<lb/>iême jour. le bemt et te ranctifin, achoisi<lb/>pour ho j res Partan</p>
+        <p rend="labelled"><lb/>c'-st le repos du Seigneur, ton Dieu.<lb/></p>
+        <p><lb/>T'Abel, de Noe, d'Abrahum, d'Isanc et de</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/><lb/>pouvait le changer et il le changen, en<lb/>voix de son Eglise. Le précepte du Déca-<lb/>logue s'appliqua désormais au Dimanche,<lb/>eur et de la descente de l'Esprit-Saint</p>
+        <p ana="#zabanshenas_ile_0.9"><lb/>encore celle de nations protestantes com-</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>dence, il se trouve que cette loi divine est<lb/>rieux de l'homme, d'uccord avec les fois<lb/>de la ruison et de l'expérience, d'accore</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>cur, dit quelque part Proudhon, a dimi¬<lb/>nuez la semaine d'un seul jour. le travait<lb/>il devient excessif. Etablissez ions les<lb/>trois jours une demi-journée de relâche,<lb/>vous multipliez par le fractionnement la<lb/>perte de temps. Accordez au contraire<lb/>uez l'homme par l'inertie aprés l'avoir</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>pecté, il est constant que l'on ne travaille<lb/>oi du Dimanche est observée, l'industrie<lb/>et le commeree ont atteint le plus haut<lb/>degré de prosperite, témoins l'Angleterre</p>
+        <p><lb/>e quar st ps</p>
+        <p><lb/>sal avo ese singe aonarho<lb/>aussi avoir son jour et il a dita T'hon</p>
+        <p><lb/> Nons: comparons les e produit</p>
+        <p><lb/>mme e</p>
+        <p><lb/>la condition eme uu trava<lb/>vrier, la condition même du travan</p>
+        <p><lb/>e du Dimanche constitue et</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <ab ana="#zabanshenas_fr_0.6"><milestone unit="column" n="3"/><lb/>Nous lisons dans la Gasette du Lan ce: car la ou le Dimanche n'est pius res-<lb/>carmette de Beaune Sur la demande du</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>testant énergiquement contre les maxi¬<lb/>mes d'une menteuse et exécrable philo-</p>
+        <p><lb/>foi, homme sans morale et sans dignité</p>
+        <p><lb/>copat français et de la presse catholiqu<lb/>et indigne de désapprobation.</p>
+        <p><lb/>Guillaume, qui ont indigné l'Europe ci<lb/>vilisée, ont soulevé d'energiques protesta-<lb/>tions contre le système persécuteur de<lb/>M. de Bismarck envers les catholiques<lb/>Il est permis d'espérer, qu'éclairée par<lb/>l'expérience, la Prusse va réparer envers<lb/>les catholiques des torts qu'elle expie</p>
+        <p><lb/>lettre à M. Victor Hugo et une autre<lb/>lettre à la République française, où il<lb/>met en relief leur doctrine abaissée et<lb/>répond victorieusement aux injustes at-<lb/>taques lancées contresa dignite d'évéque</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>duse, — on salt qu'l s'appele spullere<lb/>est Badois d'origine, — ferma pour deux<lb/>mois le Cercle des Amis de l'ordre, à Avi¬<lb/>gnon, coupable d'avoir illuminé pour<lb/>célébrer l'avénement de Léon XIII au</p>
+        <p><lb/>d'Avignon illuminèrent pour fêter le cen¬<lb/>tenaire de Voltaire, et, au lieu de les sus<lb/>dit on, une lettre de félicitations.</p>
+        <p rend="structured"><lb/>Corgo1 Echevronne; - Vendred 14.</p>
+        <figure type="decoration"/>
+        <p><lb/>verain Pontite une lettre en réponse <lb/>une adresse de félicitation qu'il lui avait<lb/>envoyée au nom de son clergé et de ses</p>
+        <p><lb/>bénédiction apostolique pour tout le</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>dement avec l'encyclique de Léon XIII.<lb/>vation sur la chairo de saint Pierre.</p>
+        <figure type="decoration"/>
+        <p><lb/>ics avorabio ia uco d vonerauble<lb/>sœur Marguerite du Saint-Sacrement,<lb/>tulateur de cette cuuse, le curdinul Pitru<lb/>avait proposé à la Sacrée congrégation,<lb/>s'il conste de la validité du proces dressé,<lb/>sur la renommée de saintete, de vertus<lb/>et de miracles en général de ln dito véné¬<lb/>ont répondu airmativementurdinux</p>
+      </div>
+      <div type="article-multicol">
+        <head><lb/>ener Mai</head>
+        <p rend="labelled"><lb/>que de se gèner un peu pendant trois</p>
+        <p><lb/>d'environ einquante ans, qui avait as<lb/>sisté, silencieux, à cette scène, ainsi qu’à<lb/>il prit la parole : la question religieuse,</p>
+        <p rend="labelled"><lb/>cruanté á laisser ce vieillard sur la route.<lb/>Je suis certain que M. l'avocat ne persis¬</p>
+        <p rend="labelled"><lb/>dais à mieux de la part d'un homme qui<lb/>fait profession de pratiquer l'humanité<lb/>la bienfaisance et toutes les vertus natu<lb/>relles. On parlait il y a un instant, de La-<lb/>cédémone: tout le monde sait quels<lb/>égards on avait dans cette ville pour les</p>
+        <p rend="labelled"><lb/>ment ferez vous pour arriver au Mas</p>
+        <p rend="labelled"><lb/>vous quil soit nécessaire d'être Spartiate<lb/>pour faire deux lieues à pied sous le so</p>
+        <p><lb/>Nous étions tous indignés de sa conduite<lb/>Moi, surtout je ne me possédais plus. Je<lb/>serais beaucoup plus calme aujourd'hui.<lb/>Il y a longtemps que je suis fixé sur l<lb/>valeur de la raison et de la conscience<lb/>séparées de la foi : je ne le suis par<lb/>des ibres penseurs, avocats ou non.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

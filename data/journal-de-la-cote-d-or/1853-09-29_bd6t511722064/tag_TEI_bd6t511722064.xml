@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511722064</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1853-09-29">1853</date>
+          <idno type="ARK">bd6t511722064</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511722064</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.2"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE PoLITIQUE, LIttÉRAIRE, CoMMERCIALE Et iNDUSTRIELLE,</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.2">
+        <p ana="#zabanshenas_fr_0.7"><lb/>annonce dans les termes suivonts l'entrée des frégates an</p>
+        <p rend="labelled"><lb/>qu'à la demande des ambassadeurs anglais et français. d'accord<lb/>avce le gouvernement ottoman, deux frégates françaises et deux<lb/>régates anglaises ont passé les Dardanelles, et ont mouillé devant</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>tails sur les motifs qui ont décidé M. de Lacour et lord Red-<lb/>cliffe à appeler des vaisseaux anglais et français dans le<lb/>Bosphore; mais les renseignements particuliers que l'on a<lb/>déjà reçus par le paquebot le Nil, qui est arrivé à Marseille<lb/>avec des dépéches de Constantinople du 15 courant, indi-<lb/>quent suffisamment les motifs de cette grave mesure des</p>
+        <p><lb/>qu'il n'y eût une explosion, lorsque l'on ferait connaître le<lb/>refus de l'empereur de Russie de consentir aux modifica-<lb/>tions demandées par la Porte. Les ulémas n'ont pas posé<lb/>au sultan l'ultimatum brutal dont il était question dans la<lb/>dépêche télégraphique arrivée dimanche dernier de Vienne;<lb/>mais ils avaient fait une démarche de nature à exciter en-<lb/>core le fanatisme ottoman. Une centaine d'ulémas s'étaient<lb/>rendus processionnellement, le 8septembre, à la Porte, et ils<lb/>avaient remis au grand-visir une adresse revêtue d'un<lb/>assez grand nombre de signatures, et dans laquelle les si-<lb/>gnataires demandaient que le gouvernement fit cesser l'état<lb/>d'inquiétude dans lequel se trouve la Turquie depuis plu¬<lb/>sieurs mois, et déclare immédiatemant la guerre à la Rus-</p>
+        <p><lb/>cette adresse ne dégénérât en révolte, lorsque le refus du<lb/><lb/>français et anglais ont été appelés à Constantinopie.</p>
+        <p><lb/>cifique; la mission de M. le Barbier de Tinan, qui com-<lb/>mande l'escadre anglo-française, paraft être seulement de<lb/>protéger le sultan et de lui préter son appui pour le cas où<lb/>il se déciderait à accepter la note de Vienne sans condition,<lb/>malgré la vive opposition du parti de la guerre, qui a pris<lb/>une influence dangereuse dans le sein même de son gouver-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>voir de quelle manière elle sera accueillie par l'empereur<lb/>de Russie. Le czar admettra-t-il les motifs qui ont détermi¬<lb/>né les cabinets de France et d'Angleterre à faire passer les<lb/>Dardanelles à un e partie de leurs flottes ? ou bien, persiste-<lb/>ra-t-il, malgré les explications qui lui seront données par<lb/>les cabinets de Paris et de Londres, à considérer le passage</p>
+        <p><lb/>Vienne, auxquelles ont pris part les cabinets de France et<lb/>d'Angleterre, auront modiflé sur ce point les idées de l'em-<lb/><lb/>pereur Nicolos; et si la présence de nos vaisseaux à la<lb/>pointe de Constantinople suffit pour comprimer le fana-<lb/>tisme musulman, on peut encore espérer que la paix euro¬<lb/>Péenne ne sera point troublée. Cependant, tel est l'état<lb/>d'incertitude où se trouvent maintenant les négociations au<lb/>sujet de la note de Vienne et des explications données ré-<lb/>ciproquement par le czar et le sultan, qu'il est diffieile que<lb/>cette note soit désormais adoptée sans quelques change-<lb/>ments de nature à définir nettement la position réciproque<lb/>de la Russie et de la Turquie, à l'égard des sujets de la</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>que deux frégates françaises et deux frégates anglaises seu-<lb/>lement ont passé les Dardanelles; mais comme la position<lb/>n'est plus tenable pour les flottes dans la baie de Besika, on<lb/>doit supposer que le reste de la flotte ne tardera pas à arri-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>seaux anglais et français n'est plus contestable. Le Times<lb/>n'avait parlé que de deux vaisseaux; le Morning-Post<lb/>avait dit six ; le Moniteur prend le milieu entre le Times<lb/>et le Morning-Post, il parle de quaire vaisseaux qui sont<lb/>entrés dans les Dardanelles, d'accord avec le gouverne-<lb/>ment oltoman. Il ne dit pas s'ils vont protéger les Francs<lb/>et le sultan; c'est qu'apparemment les vaisseaux ont cette<lb/>double mission. Au reste, la communication du Moniteu</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Moniteur. Toutefois, ils se renferment dans les généralités<lb/>et se tiennent toujours dans la réserve. Je ne sais si je me<lb/>trompe, mais le gouvernement français semble attendre que<lb/>le gouvernement anglais, toujours flottant entre lord Aber-<lb/>deen et lord Palmerston, ait pris une allure franche et dé-<lb/>cisive. Autrefois, le Moniteur reproduisait les articles du<lb/>Morniny-Post et du Times; aujourd'hui, il n'en cite pas<lb/>une ligne. L'empereur n'a pas prononcé de discours au</p>
+        <p><lb/>core enveloppée de nuages, voici un extrait de la Gazetla</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>gastares araient éé recnoilles dans le plus srand secre et par<lb/>des ulémos. Lord Redeliffe et l'ambassadeur de France, après en<lb/>avoir cu connsissance, se sont reudus auprès de la sublime Porte,<lb/>et ont demandé un firman autorisant le passage libre de la flotte<lb/>anglo-française dans les Dardanelles. Le bateau à vapeur français<lb/>a été envoyé à Marseille, en passant par la baie de Besika. Lesflottes<lb/>seront appelées pour protéger les chrétiens. Une fois que les flot-<lb/>tes seront devant Constantinople, aucun danger ne menacera plus<lb/>la tranquillité publique. Les événements suivront leur cours re</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>niteur. Yoici ce P. S.: «Hier, il y a eu grand conseil à la<lb/>sublime Porte. On dit que le divan ne veut pas accorder le<lb/>firman demandé par les ambassadeurs, et que ceux-ci ont<lb/>déclaré qu'ils feraient venir les vaisseaux, même sans aulo¬</p>
+        <p><lb/>cours adressé au czar par le méiropolltain Philaréte, a son<lb/>arrivée à Moscou. « Vous vous étes levé, dit le pontife grec</p>
+        <figure type="decoration"/>
+        <p><lb/>Les journaux anglais ne sont pas du tout rassurés seh<lb/>l'état des affaires d'Orient, et considèrent toujours les nou¬</p>
+        <p rend="labelled"><lb/>tend à chaque instant à des ordres de départ pour l'escadre<lb/>de Queenstown, et qu'on fait défense aux officiers et ma-<lb/>telots de quitter leurs vaisseaux. La destination de celte<lb/>escadre est, dit-on, la Baltique. Le même journal annonce<lb/>qu'une escadre française a passé devant Douvres vendredi<lb/>dernier, se rendant dans le nord. Il est probable que c'était<lb/>l'escadre de l'Océan qui, à l'occasion du voyage de l'empe-</p>
+        <p><lb/>Aberdeen sur le moyen trouvé pour faire entrer quelques<lb/>bâtiments dans les Dardanelles, sans offenser l'autocrate<lb/>russe. Ces bátimenis n'entrent que pour protéger les rési-<lb/>dents anglais et français contre les Tures; mais le strata-<lb/>gème est bien transparent. Voilà vraiment bien des petites<lb/>roueries qui ne sont pas faites pour relever le nom anglais,<lb/>et l'on s'étonne que lord Palmerston en accepte la solida-</p>
+        <p><lb/>chester, Leeds et autres villes manufacturières, s'accordent<lb/>toutes à signaler l'eflet produit par la physionomie belli-<lb/>queuse actuelle des affaires. Une langueur extrême régnait<lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>occidentales de passer les Dardanelles en présence de l'oc-<lb/>cupation des principautés par la Russie, et la déclaration<lb/>faite par la Russie qu'elle considérait la note délibérée à<lb/>Vienne comme étant analogue à celle du prince Mentschi-<lb/></p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>et dans la cité, par suite de la position dans laquelle la po-<lb/>litique et les chances du maintien de la paix sont placées<lb/>par l'entrée des escadres combinées dans les Dardaneltes.<lb/>On reconnail généralement que le statu quo politique de<lb/><lb/>l'Europe est chaogé, attendu que des traités solennels qui<lb/>lient toutes les puissances sont annulés par cette démarche.</p>
+        <p><lb/>contient ce qui suit à propos de la démarche faite par les</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>40 softas ou étudiants du Koran se sont présentés au conseil,<lb/>qui étoit olors assemblé: ils ont demandé une audience. Admoig<lb/>dans lo salle du conseil, ils ont produit unc pétition sigoče par<lb/>de nombreux ulémas et softas, pétition demondant la guerre. La<lb/>pétition se composoit de nombreuses citations du Koron, préchan<lb/>la guerre contre les ennemis de l'islamisme: elle contenoit de<lb/>nenaees indirectes de troubles et désordres, si on ne les écoutsit<lb/>ont srcondé la toute puissance de la parole impériale, et la<lb/>terreur que ces armes ont répandue parmi les puissances<lb/>étrangères nous inspire la conviction que votre auguste pa¬<lb/>role triomphera des forces ennemies, comme en triompheront</p>
+      </div>
+    </body>
+  </text>
+</TEI>

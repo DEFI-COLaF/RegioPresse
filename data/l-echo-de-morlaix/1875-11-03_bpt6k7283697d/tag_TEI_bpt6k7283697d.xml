@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283697d</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-11-03">1875</date>
+          <idno type="ARK">bpt6k7283697d</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283697d</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <ab><milestone unit="column" n="3"/><lb/>Les Abonnements partent des !" et 15 de chaque mois. — On reçoit les Annonces chez MM. DoNGREL, et BULLIEa, Place de la Bourse, 35, Rue Vivienne.<lb/>Tout ce qui concerne la Rédaction du Journal</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>UN NUMÉRO 10 CENTIMES</p>
+        <p rend="heading"><lb/>Je POLITIQUE</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Tout ce qui concerne l'Administration du Jouraal<lb/>doit être adressé à MM. MXASL.ÆÉ, directeur-Gérant</p>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/>doit être adrossé à M. XWJZEX., Rédacteur en chef,</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.8"><lb/>L'abonnement Ani, le défaut de ronvoi de doux numero</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>Moriaix, le a Novembre 1878</head>
+        <p><lb/>de vacances vient d'être close par<lb/>une lettre très-remarquable, trés-<lb/>modérée et très-politique adressée<lb/>par M. Gambetta à la démocratie<lb/>lyonnaise, qui l'avait invité à assister<lb/>à un banquet qu'elle offrait à ses re-<lb/>présentants. Nous aurions désiré pou¬<lb/>voir reproduire intégralement ce<lb/>programme de la conduite à tenir<lb/>par les républicains dans les élec-<lb/>tions prochaines, mais l'abondance<lb/>des matières nous force à nous en<lb/>lenir aux passages qui nous ont paru</p>
+        <p><lb/>fin sortir la Republique de letat précaire,<lb/>à peine toléré, toujours menacé, où la te¬<lb/>naientles partisréactionnairesconjurés à si<lb/>perte depuis le 8 février 1871. Elle est de-<lb/>venue la loi fondamentale des Français.<lb/>Elle a été arrachiée à l'impuissance et à la<lb/>dans une heure de bon sens et de patrio-<lb/>tisme, qui servira à balancer dans l'his-<lb/>toire bien des fautes et bien des défaillan-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>pression des périls intérieurs et des néces<lb/>blée nationale ont fait taire leurs préfé-<lb/>rences exclusives. Ils ont su mettre le sa-<lb/>lut de la France au-dessus de leurs pas-<lb/>sions, de leurs préjugés, de leurs théories<lb/>personnelles. Ils ont fondé le seul gouver-<lb/>nement qui, en rassurant les intérèts, ré¬<lb/>servait a la démocratie le soin de sauve¬<lb/>garder elle-même ses destinées ultéricures.<lb/>La nation tout entière l'a accueillie avec un<lb/>vif sentiment de gratitude et de soulage-<lb/>ment. La sécurité est rentrée dans tous les<lb/>nal. Les excédants d'impôts se chiffrent<lb/>par plus de 100 millions de francs. Les<lb/>royalistes de toutes nuances en sont ré-<lb/>impuissante. Les bonapartistes s'apprètent<lb/>à tenter un dernier effort, que le sentiment<lb/>de l'honneur national suflira à déjouer,<lb/>en l'absence d'une administration asser<lb/>ferme pour appliquer la loi à des factieux.<lb/>Eit cependant, cette constitution n'est en-<lb/>core qu'une loi qui attend son exécution.<lb/>Les adversaires de la démocratie soup¬<lb/>connaient si bien l'accueil enthousiaste qu'elle<lb/>allait recevoir du pays, quils en ont ajour-<lb/>né l'application par les plus misérables ex-<lb/>Les élections sont proches.Grace à elles, les<lb/>amis comme les adversaires de l'œuvre des<lb/>constituants de février pourront juger ce<lb/>que pèsent dans les sympathies du pays les<lb/>institutions nouvelles. Je suis tranquille</p>
+        <p><lb/>la France ayant à choisir entre l'affermis-<lb/>sement de la légalité republicaine et les<lb/>fauteurs de désordre, de réaction et de res-<lb/>tauration, n'hésitera pas, d'un bout à l'au-<lb/>tre du territoire, aussi bien au nom des in¬<lb/>progressives, à envoyer sur les bancs des<lb/>deux Chambres une forte majorité de gou-<lb/>vernement républicain, décidée à portes<lb/>tous ses fruits à la politique suivie en ces</p>
+        <p><lb/>is tous nos dient<lb/>os efforts;<lb/>vese po dre un résultat aussi déci-<lb/>sif pour la fortune de la France, qu'il im¬<lb/>porte que le suffrage universel soit consulté,<lb/>aux élections législatives, par la voie du<lb/>scrutin de liste. En dehors des considéra-<lb/>tions générales qu'on peut faire valoir, e<lb/>qu'on fera valoir, en faveur du scrutin de<lb/>liste contre tout autre mode de votation et<lb/>lutte d'opinion substituée à une lutte de<lb/>encore et plus pressante pour les défenseurs<lb/>de la constitution de s'attacher énergique¬<lb/>ment au scratin de liste. Le scrutin de liste<lb/>seul permet, dans chaque département,<lb/>suivant son tempérament propre, la con-<lb/>ciliation et l'alliance électorales entre toutes<lb/>les fractions du parti loyalement constitu-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>conclue à la Chambre, sous les auspices<lb/>d'hommes comme MM. Thiers, Casimir Pé-<lb/>effet, être continuée devant le suffrage uni-<lb/>versel. Il ne faut jamais oublier les services<lb/>rendus et ceux qu'on est en droit d'attendre.<lb/>L'exemple de ces citoyens s'engageant ré-<lb/>solùment dans les voies de la democratie<lb/>fué sur l'opinion publique. et il est ne-<lb/>cessaire de montrer à tous que ce n'est pas<lb/>là un accord passager, que peut rompre la<lb/>première diflfienlté, mais au contraire une<lb/>coopération relléchie et durable, en mème<lb/>temps qu'un encouragement à l'union, à la<lb/>concorde des bons citoyens, pour le relève-</p>
+        <p><lb/>les compétitions personnelles, en rompant<lb/>toute unité d'action d'un arrondissement<lb/>à un autre, en surexcitant les haines et les<lb/>choix et transforme cette grande consulta-<lb/>tion du suffrage universel en une multitude<lb/>de petites guerres de clochers, sans gran-<lb/>deur et sans siguification politique. Il im-<lb/>porte au succès et à laduree d'unepolitique<lb/>d'apaisement et de modération que le seru-<lb/>tin de liste, qui est à l'heure actuelle l'état</p>
+        <p><lb/>térêt au succes définitif du scrutin de</p>
+        <p><lb/>ment, et je ne crains pas d'être démenti</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>duellement, du simple au composé ; mais,<lb/>plus que toutes les autres sciences, elle<lb/>exige l'esprit de circonspection, de pru-<lb/>dence, de tempérament. La politique n'est<lb/>pas une géométrie dont toutes les cons-<lb/>tructions sont tracées en des lignes parfaites,<lb/>dont tous les problèmes reçoivent néces-<lb/>sairement des solutions exactes; elle doit<lb/>s'inspirer, sans aucun doute, de principes<lb/>fixes et certains, mais elle se fait avec des<lb/>hommes, pour des hommes, au travers des<lb/>face de traditions qui résistent. Elle doit<lb/>done savoir composer avec la nécessité et<lb/>ne jamais risquer le sort d'une idée ou d'un<lb/>peuple pour l'honneur d'une théorie sans<lb/>espoir. Nous avons eu des prédécesseurs,<lb/>nous aurons des successeurs; nous ne leur<lb/>transmettrons qu'un patrimoine bien im-<lb/>parfait, car toutes les conquètes que nons<lb/>aurons pu réaliser ne pourront donner que<lb/>la mesure du progrès mème des morurs po¬</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>plus difficiles de ce siècle, nous n'avons<lb/>qu'un devoir : maintenir, augmenter et<lb/>transporter l'héritage à des générations<lb/>mieux préparées et plus heureuses. Il faut<lb/>doie mesure: et régler sa marche pour</p>
+        <p><lb/>fabri de la cou<lb/>tution, à la lutte pacifique et légale du<lb/>parti conservateur et du parti novateur,<lb/>disputant les suffrages de l'opinion et se<lb/>suecédant régulièrement au pouvoir. Dans<lb/>cette France unifiée, il nous sera peut-être<lb/>donné de voir tomber les haines et les pré-<lb/>jugés de classe à classe, la paix civile sera<lb/>ties de la Révolution française et du suf¬<lb/>frage universel, réconciliées avec l'élite de<lb/>plus féconde du prolétariat et de la bour-<lb/>1789. Sous cette bienheureuse influence,<lb/>fervent aux institutions républicaines, une<lb/>obeissance de plus en plus rigoureuse à la<lb/>blique. L'Europe, voyant la France stable,<lb/>forte et sage, lui rendra ses sympathies et<lb/>son rang légitime. Alors on pourra tenter<lb/>avee confiance la révision de la Constitution<lb/>républicaine toujours perfectible du 25</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>e maritime de Toulonp<lb/>e maritime de To</head>
+        <p ana="#zabanshenas_fr_0.6"><lb/>mergoes. S'avais pris laaution de faire<lb/>éloigner tous les bâtiments environnants du<lb/>foyer de l'incendie, et sous ce rapport nous<lb/> </p>
+        <figure type="decoration"/>
+        <p><lb/><lb/>égarement pris a la toiture de la cdle de l'F.<lb/>sans importance, ont été éteints presque</p>
+        <p><lb/>des ronscignoments détaillés me soront par-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>batimenta de la flotte cuirussee. Son blin<lb/>dages, d'une épaisseeur de 12 contimètres<lb/>Lancé à Brest en 1861, il a été longtemps et<lb/>celle de nos typos nouveaux, le Magenta fai<lb/>sait sa dernière campagne, et devait désar¬<lb/>velle construction et d'un type plus perfec-<lb/>tionné. La destruction du Magenta par l'in¬<lb/>cendie est le prinier désastre de ce genre quie<lb/>rassé fût parvenu anterme de sa carrière,<lb/>rensoment, personno na été victime.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>cobro der<lb/>octobre derme</p>
+        <p><lb/>plus sagu et le plus consorvatour des dépar¬</p>
+        <p><lb/>don grand sabru pour nu poutiendre quo le<lb/></p>
+        <p><lb/>J'avais eu l'idée, — bonne ou mauvaise<lb/><lb/>ditions de la loi de 1875 sur l'enseignement<lb/>supérieur et de la loi de 1868 sur les réu-</p>
+        <p><lb/>d'aucun trouble, d'aucune observation, d'au-<lb/>police présent, en écharpe, à chacune de ces</p>
+        <p><lb/>fussent fuites un antre jour, - etnana doute</p>
+      </div>
+    </body>
+  </text>
+</TEI>

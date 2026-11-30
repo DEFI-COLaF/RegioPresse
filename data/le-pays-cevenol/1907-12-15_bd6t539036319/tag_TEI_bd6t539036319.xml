@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Pays cévenol</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t539036319</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Pays cévenol : hebdomadaire littéraire, artistique, félibréen, mutualiste, commercial, industriel et d'annonces</title>
+          <publisher>[s.n.] (Alais)</publisher>
+          <date when="1907-12-15">1907</date>
+          <idno type="ARK">bd6t539036319</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t539036319</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_gasc-1240_0.2"><catDesc>Langue « gasc-1240 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.3"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_glg_0.6"><catDesc>Langue « glg » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wol_0.7"><catDesc>Langue « wol » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_yor_0.1"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>29me Année.<lb/>No 1357</fw>
+        <fw type="runningTitle"><lb/>5 Centimes</fw>
+        <ab><milestone unit="column" n="1"/><lb/>15 Décembre 1907<lb/>La Direction laisse à ch<lb/>fans<lb/></ab>
+        <p rend="heading"><lb/>REVUE HEBDOMADAIRE<lb/>RÉGIONALISTE * LITTÉRAIRE</p>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>ET D'ANNONCES</p>
+        <ab><lb/>ABONNEMENT:<lb/>4 ir. par an</ab>
+        <ab><lb/>BUREAUX<lb/>Imprimerie J. BRABO<lb/>Square de Sauoages</ab>
+        <lg>
+          <l><lb/>le paya corenot es racotes</l>
+          <l><lb/>rediteur est</l>
+          <l><lb/>eer propriétare</l>
+        </lg>
+      </div>
+      <div type="article-continued">
+        <ab><milestone unit="column" n="3"/><lb/>venant de l'Empereur du Soleit lui-même.</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>L'autre, « l'archivio » provençale, dans la<lb/>chantante cité papale, dans Avignon. De<lb/>la part de Paul Mariéton, par la Fatalité fa-<lb/>vorable. qui le guide en tout et partout,<lb/>par l'influence de l'Etoile, cela devait être.<lb/>Car Mariéton aime Avignon, les Papes, la<lb/>Reine Jeanne, plus que tout au monde. Il<lb/>est aussi un Italien de la Renaissance, un<lb/>héritier de ces princes florentins ou véni-<lb/>tiens qui, gonfaloniers du Pape, ou ser-<lb/>vants d'adorables reines, prodiguatent des<lb/>cadeaux magnifiques.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>La «librairie » du Grand-Maillanais au<lb/>Palais du Félibrige en Arles, « l'archivio de<lb/>Paul Mariéton au Palais des Papes en<lb/>Avignon, de telles richesses à la Matrie.....<lb/>louange en soit à leurs auteurs, au disci-<lb/>ple et au Maitre!</p>
+        <ab><lb/>R. BRUNEL.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <head><lb/>PHONO - CINÉMATOGRAPHE</head>
+        <head><lb/>Fiez-vous aux apparences !......</head>
+        <p><lb/>(Un restaurant à 23 sous). Un Monsieur<lb/>trop brun, évidemment Brésilien, lit une feuille<lb/>des plus exotiques, en finissant un dessert.<lb/>Entre l'«habitué » fonctionnaire, chauve et<lb/>méridional à la fois, car:<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>— L'NABITUÉ. — « Ah !Ah! ... J'arrive des<lb/>courses... Bonsoir messieurs.» — Il s'assied à<lb/>la table de l' «Etranger », en face d'un Monsieur<lb/>quelconque et sans âge, habitué lui aussi.</p>
+        <p rend="labelled"><lb/>— LE MONSIEUR (monoSyllabiquement)...</p>
+      </div>
+      <div type="article-multicol">
+        <head><lb/>« L'archivio » de Paul MÁRIÉTON</head>
+        <p><lb/>« L'archivio ». c'est un nouveau mot, qui<lb/>se crée dans la moderne langue provençale<lb/>presque sœeur de sa voisine l'italienne. I1<lb/>sonne cristallinement.</p>
+        <p><lb/>Paul Mariéton, chorège d'Orange et<lb/>chancelier du Félibrige, à qui l'on doit la<lb/>définitive restauration du Théâtre-Antique<lb/>dela Provence, «ces assises solennelles de<lb/>l'art gréco-latin» selon M. Gabriel Boissy.<lb/>destine au Paláis des Papes d'Avignon<lb/>toute son « archivio » provençale.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>C'est un précieux don que le résur-<lb/>recteur d'Orange fera à cette Provence<lb/>dont il a célébré quelque part la vertu civi-<lb/>lisatrice. Celui-là aura bien mérité de la<lb/>Patrie provençale. Tous les patriotes de la<lb/>Provence sauront lui garder une belle gra-<lb/>titude. Et du petit ruban rouge. qui venait<lb/>il y a quelques mois tacher la boutonnière<lb/>de sa noire jacquette, l'on peut dire que si<lb/>jamais décoration fut méritée, ce fut bien</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Comment est composée cette «archivio »<lb/>provençale, nous aurons d'ici quelque<lb/>temps le motit d'en instruire nos lecteurs,<lb/>comme aussi nous les instruisons de « la<lb/>librairie » de Mistral. Nul sujet n'est plus<lb/>intéressant. «Il se faisait temps », m'écrit<lb/>un poète que j'estime infiniment, « de<lb/>constituer des bibliothèques innamovibles de<lb/>notre tittérature provençale et d'Oc».</p>
+        <p><lb/>Eh bien! ce que de riches Irlandais, de<lb/>riches Catalans, de riches Polonais, de<lb/>riches Tchèques ont fait pour l'Irlande,<lb/>pour la Catalogne, pour la Pologne, pour<lb/>da Bohème, Paut Mariéton le va faire pour<lb/>la Provence.</p>
+        <figure type="decoration"/>
+        <p><lb/>Des trésors de littérature, d'histoire, des<lb/>documents sur notre pays, seront ainsi<lb/>groupés, rassemblés, classés en un unique<lb/>endroit. Par cet acte de souverain patrio-<lb/>Aisme, les recherches des philologues et<lb/>des savants, celles de pieux télibres.<lb/>seront facilitées. indubitablement. Cela.<lb/>surtout au moment où la bibliothèque<lb/>« l'Arbaudenco » d'Aix est convoitée par<lb/>des Barbares ; où les inestimables docu¬<lb/>ments félibréens du regretté Berluc de<lb/>Pérussis, malgré le vœu de ses héritiers,<lb/>s’éloignent un peu chaque jour de leur<lb/>installation destinée à l'Hôtel de ville de<lb/>Forcalquier...</p>
+        <p rend="labelled"><lb/>« L'archivio » de Paul Mariéton, avec la<lb/>« librairie maillanaise » que Mistral s’ap-<lb/>prête à installer au Palais du Félibrige, en<lb/>Arles, ne vollà-t-il pas deux faits que la<lb/>provence et le Midi lettrés seront heureux<lb/>d'apprendre?</p>
+        <p><lb/>Et certes, la « librairie » que le Maitre de<lb/>Maillane, «l'urchivio » que le discipie - le<lb/>nom de Paul Mariéton est pour jamais lié<lb/>à celui de Mistral — donnent, d'un noble<lb/>geste, à la Patrie Provençale, ne pouvaient<lb/>pas être mieux placées. Regardez bien<lb/>Ces deux monuments intellectuels « se<lb/>situeront» au plein cœur de la Provence<lb/>rhodanienne, sur le chemin des civilisa-<lb/>tions et des nations. L'un, la bibliothèque<lb/>sacrée de Notre-Père-de-Maillane, dans<lb/>l'auguste cité impériale, dans Arles « cité<lb/>de vie intérieure » comme dit Barrès, en<lb/>Arles la future capitale de l'Empire du<lb/>soleil, ainsi que cela devait se produire,</p>
+      </div>
+      <div type="article-continued">
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>LE MONSIEUR quelconque, et habitué lui<lb/>aussi (concis mais très affirmatil) Brésil '...<lb/>— L'HABITUE .. Mais vous ne le parlez pas ?...<lb/>— L'uADITOÉ (suffoqué).. En voilà un im¬</ab>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>— L'RAMTUÉ (au Monsieur). — « Je viens<lb/>de voir sur les boulevards un bien pénible<lb/>spectacle : une pauvre femme tomber en dé-</p>
+        <p rend="labelled"><lb/>— LE GarçoN (d'un trait)... potage consom¬<lb/>mé, vermicelle julienne, comme vin, du blanc ?</p>
+        <p rend="labelled"><lb/>— L’nAmTUÉ (au garçon) oui... heu... julien¬<lb/>ne (s'adressant visiblement à l'homme trop<lb/>brun. lecteur de la feuille au titre barbare)</p>
+        <p rend="labelled"><lb/>– En Russie la misère et le paupérisme doi-<lb/>vent actuellement être bien plus étendus.....</p>
+        <p rend="labelled"><lb/>(L’Etranger par dessus son journal<lb/>esquisse un affirmatif signe de tête et sourit).</p>
+        <p rend="labelled"><lb/>— L'HABITUÉ (reprenant, pour le Monsieur<lb/>d'un ton conciliant)... En Amérique aussi<lb/>mon Dieu !... (A l'Etranger).. Ainsi vous arri-<lb/>vez du Brésil ?.. .. Beau voyage !...</p>
+        <p rend="labelled"><lb/> (L'étranger, toujours souriant, esquisse un</p>
+        <p rend="labelled"><lb/> L'HABITUÉ. — Vous comprencz un peu le</p>
+        <p rend="labelled"><lb/>L'ETRANCER.... même manège que ci-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>— Et vous ếtes venu à Paris seul, c'est très<lb/>courageux, cela : venir directement apprendre<lb/>la langue dans le pays même et sans la savoir!...</p>
+        <p rend="labelled"><lb/>— (L'Etranger, visiblement intéressé, continue<lb/>son sourire approuvant d'un hippique et</p>
+        <p rend="labelled"><lb/>— L'RABITUÉ — (lancé à fond)... Voyez-vous,<lb/>la foule est le meilleur maltre ; vous voulez<lb/>allez vite ? Parlez, parlez toujours, dans toutes<lb/>les occasions ; d'autant plus qu'il faut que vous<lb/>sachiez que le français ce n'est pas le parisien...<lb/>Le parisien c'est plutôt l'argot (se sentant<lb/>incompris) vous savez l'argot ?... le... enfin<lb/>quand quelque chose est chic on dit « bath »<lb/>par exemple ; — même, tenez, je dirai plus :<lb/>(Plaisantant) Allez y carrément, tapez sur la...<lb/>figure au premier passant venu : tout de suite<lb/>vous aurez un rassemblement et une explication<lb/>vive. Il faudra bien alors vous débrouiller, un<lb/>Sergot arrive.... vous savez ? la police, on<lb/>vous mène au poste tous les deux et là vous en<lb/>avez pour trois heures à discuter et mème plus,<lb/>puis après vous pouvez espérer une affaire au</p>
+        <p rend="labelled"><lb/>— LE MoNSIBUR an monoverbe — Joli !...</p>
+        <p rend="labelled"><lb/>— L'HABITUÉ (flatté de ce léger succès devient<lb/>protecteur)... Et ? vous vous plaisez ici ?... La<lb/>nourriture ne vous surprend pes trop ?...<lb/></p>
+        <p rend="labelled"><lb/>— L'Etranger, qui a réglé son addition en<lb/>poli !... (au garçon)... Dites donc garçon?<lb/>vous connaissez cet étranger qui s'en va...</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p rend="labelled"><lb/>— Le GaņON (bruyamment hilare)... Je<lb/>vous crois! Il est de Pantin !... Je suis<lb/>né dans la maison de son père, gros entrepre¬</p>
+        <p rend="labelled"><lb/>L'RABITUÉ (oexé et cassant)... Enfin! II</p>
+        <p rend="labelled"><lb/>— LE GARÇON (élevant la voix) mais non !II<lb/>est sourd-muet !... C'est dommage, un si brave<lb/>garçon... Etant gamin je le voyais... etc. (sui¬<lb/>rent de filandreuses explications coupées d'un<lb/>Boum !... Voila ! sonore et de la fuite préci¬<lb/>pitée dn fidèle serviteur... Le monsieur quel-<lb/>conque (sortant lui aussi, parbleu)... Soir</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <lg ana="#zabanshenas_fr_0.7">
+          <l><lb/>C'est de vous que j'appris cette Sérénité</l>
+          <l><lb/>Fille de la Misère et de la Fortitude,</l>
+          <l><lb/>Et ce culte profond de la pure Beauté</l>
+          <l><lb/>Sur le poignant autel de votre Solitude l</l>
+        </lg>
+        <lg>
+          <l><lb/>Vous avez condamné ma vaine liberté</l>
+          <l><lb/>Pour tracer à mon verbe une route plus rude:</l>
+          <l><lb/>Et la noble, et la fine et française Santé</l>
+          <l><lb/>Assainit mon désir de labeur et d'étude!</l>
+        </lg>
+        <lg>
+          <l><lb/>Vous m'avez révélé la Gloire des Meilleurs,</l>
+          <l><lb/>Des classiques amants de ces divines Sœurs</l>
+          <l><lb/>Qui lauraient d'or le front de notre La Fontaine!</l>
+        </lg>
+        <lg>
+          <l><lb/>Leur sourire chassa l'ombre de mes rancœeurs</l>
+          <l><lb/>Et le nuage obscur des plaintives douceurs,</l>
+          <l><lb/>Pour éclairer mon Art d'une Loi souveraine!</l>
+        </lg>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Une fleur de silence éclose au ciel sans fond</l>
+          <l><lb/>Parfume la Nuit sombre, et l'esprit croit entendre</l>
+          <l><lb/>Une plainte infinie où des rèves s'en vont,</l>
+          <l><lb/>Dans les roseaux penchés àl'hymne lent et tendre!</l>
+        </lg>
+        <lg>
+          <l><lb/>Ecoutez: le Mystère a jonché l'Horizon</l>
+          <l><lb/>De pétales subtils plus légers qu'une cendre.</l>
+          <l><lb/>L'étang noir a frémi sous un large frisson</l>
+          <l><lb/>Et le Choeur blanc des Morts dans l'ombre va</l>
+        </lg>
+        <lg>
+          <l><lb/>Les dédales obscurs de la Forêt en fleurs</l>
+          <l><lb/>Des calices fermés laissent tomber des pleurs :</l>
+          <l><lb/>La Chimère s'étend sur la Terre élargie!</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <head><lb/>PARIS ou MAILLANE</head>
+        <p><lb/>Nos lecteurs liront dans Prouoènço le compte<lb/>rendu de la réunion générale du Flourège d'Avi¬<lb/>gnon où les amis d'Alès étaient au nombre<lb/>fatidiquet. de sept Au dessert le capoulié Dévo<lb/>luy lut une superbe lettre de Mistral qui saluait<lb/>les flour d'esparga- ganeu qui fleurissaient<lb/>délicieusement la réunion. Ces fleurs de Rhône<lb/>Etaienttrop nombreuses pour que nous puissions<lb/>les citer. Sans parler de Mlle de Baroncelli Javon,<lb/>l'exquise du Félibrige, de Mme Dévoluy née Ser¬<lb/>res presque Alésienne, de Mme Boissière Rou¬<lb/>manille, fille du primadiè, et de Mlle Dugat,<lb/>sœur du nouveau secrétaire général, il y avait<lb/><lb/>plus qu'il n'était nécessaire pour justifier l'en-<lb/>thousiaste cuvoi du maitre. Le Pays Cévenol<lb/>était représenté par notre ardent ami Léon<lb/>Teissier qui après avoir dit ou chanté des<lb/>extraits de son poeme : « l'Or di Ceveno<lb/>et la cansoun di Gardianeto » salua les<lb/>alésiennes présentes par son adresse is escoula-<lb/>no que nous donnons plus loin, et fit ses débuts<lb/>de jeune avocat, et d'avocat des bonnes causes</p>
+        <p><lb/>Se ièu cevenou d'Alès m'atrove au mitan<lb/>d'Avignounen es que l'unificacioun de la Prou¬<lb/>rènço patrialo fai soun camin. La lèi naturalo<lb/>d'evoulucioun regènto meme li naciounalita. La<lb/>pouden vèire aquelo lènto pénétracioun acou¬<lb/>mençado dins moun pais cevenou, s'espelimajes<lb/>tuouso enco di fraire niçard e peirigourdin — E<lb/>que me dison pas que vole estrassa ma terro<lb/><lb/>pageso, la terro de Lafare, de Gaussen e d'Ar-<lb/>naveille : Aro marque soulamen que li dialeite,<lb/>s lou vièstie li tradicioun devon seguio loucamin<lb/>dou Paris neblous e de lapourridiè, o lou camin<lb/>de Meiano, lou camin de l'unificacioun tradi¬</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Ah ! lou saven que trop, dempiei set siecle es<lb/>Paris que tèn lou grand gouver, encadeno la<lb/>coumtesso, raubo li relicle e li venus.<lb/>Je songe à ses baisers qui nous mordent le cœeur,<lb/>Pauvres Etres d'amour d'un Monde sans pudeur,<lb/>Sous la Nuit formidable où se traine la Vie!</p>
+        <figure type="decoration"/>
+        <pb facs="0003.xml"/>
+        <p><lb/>Mai soulets, de longo la meisson s'amaduro<lb/>e flourège e flourejaire que mai e per aco n'avèn<lb/>pas besoun di counsèu di gendarme parisèn de<lb/><lb/>Narbouno. Es pas soulamèn.</p>
+        <quote><lb/>Sus lis espino di bouisson<lb/>di bouissounaio e di bouissounairé de Béziers</quote>
+        <lg>
+          <l><lb/>Li plus belli flour dou printèms</l>
+          <l><lb/>E tu..... mirau, mirau fas me la veire</l>
+          <l><lb/>Tu que l'as visto tant souvén</l>
+        </lg>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>Ma douço amigo bèn amado, la mervihouso<lb/>beuta, la chatouno encantarello de moun Alès<lb/>tant pouli, que (sempre liuen de l'orre Nana de<lb/>la terro d'Artès. restara l'Estello de noste bèu<lb/>Flourian e la Teldeto de noste Valerous Aràbi<lb/>amai que siègue esperado avans Rose per sa<lb/>sorre, per aquelo Coumtesso impérialo que se<lb/>noumo Nerto, que se noumo Esterello e que se<lb/>noumo Mireio. Amigo, devers tu la Coupo au¬</p>
+        <ab><lb/>Léon TEISSIER.</ab>
+        <p><lb/>L'évènement parisien de la semaine a été<lb/>l'inauguration de la nouvelle salle de l'Unni¬<lb/>versité des Annales. Une merveilleuse repré¬<lb/>sentation y fot donnée dimanche, avec le<lb/><lb/>concours de l'illustre tragédienne Sada Yacco,<lb/>qui n'avait pas paru devant le publie depuis<lb/>Exposition universelle de 1900, et des plas<lb/>grands artistes de la Comédic-Française. On<lb/>trouvera, dans les Annales de cette semaine,<lb/>toutes les jolies choses inédites qui figuraient<lb/>au programme, et, en plus, des articles d'ac-<lb/>tualité du plus haut intérèt: an Victorien<lb/>Sardou, très amusant, de Jules Claretie ; la<lb/>Revue des livres de Jules Bois sur le lauréat du<lb/>prix Goncourt ; des poésies inédites du roi<lb/>Oscar, une scène de l'Affaire des Poisons, la<lb/>Vie Féminiae d'Yonne Sarcey, etc.</p>
+        <figure type="decoration"/>
+        <p><lb/>Partont: 25 centimes. Abonnements: 10 fr.<lb/>par an; 12 fr. 50 pour l'Union postale. On s'a-<lb/>bonne sans frais dans tous les bureaux de</p>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>EN CATALOGNE</p>
+        <figure type="decoration"/>
+        <p><lb/>Les Catalanistes préparent un grand meeting<lb/>à Perpignan, où ils protesteront contre la loi<lb/>des juridictions et demanderont l'autonomie.</p>
+        <p><lb/>Plusieurs antimilitaristes de France doivent<lb/>assister à cette réunion.</p>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.9">
+        <ab><lb/>Dins la cieuta cevenoto</ab>
+        <ab type="head" ana="#zabanshenas_glg_0.6"><lb/>Is Escoulano de la Carriero<lb/>Frédéri MISTRAL, en Alès.</ab>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Quand rounflo lou cènt terrau</l>
+          <l><lb/>Que sourtès de vosto escolo.</l>
+          <l><lb/>En vesent lou noum: Mistrau,</l>
+          <l><lb/>Pensès pas à Mirèiouno</l>
+          <l><lb/>E pensès pas à Vincen</l>
+          <l><lb/>Que betèu belli chatouno</l>
+          <l><lb/>Vous espèro de longtem?</l>
+          <l><lb/>Bessai dempièi dous annado</l>
+          <l><lb/>Lou poulit Valabregan</l>
+          <l><lb/>A trouva'no bello fado</l>
+          <l><lb/>Permie vautre: lou bregand!</l>
+          <l><lb/>O. Vincenet cous regardo</l>
+          <l><lb/>Dins la carriero Mistrau;</l>
+          <l><lb/>Chatouneto prenès gardo</l>
+          <l><lb/>Quand rounfto tou vent terrau.</l>
+        </lg>
+        <ab><lb/>Léon TEISSIER.</ab>
+        <p rend="styled"><lb/>Ales 3 de Novómbre 1907.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p rend="labelled"><lb/>Les Pages Modernes (numéro de décembre)<lb/>étudient en détail la Crise française actuelle.<lb/>On y lit non sans inquiétude les articles docu¬<lb/>mentés de MM. Jennissen et Ribet sur la menace<lb/>étrangère, de MM. Gueneau et Français sur<lb/>l'état critique de notre industrie et de notre<lb/>librairie, de MM. Bonetti et Poinsot sur la<lb/>nécessité urgente d'une défense économique et<lb/>d'un expansionnisme national.</p>
+        <p><lb/>Ces révélations attristantes et trop réel'es en<lb/>regard desquelles les auteurs montrent cepen¬<lb/>dant le remède et affirment leur foi dans la<lb/>vitalité du pays sont des plus captivantes. Elles<lb/>indiquent de plus à quelle hauteur de pensée<lb/>veut se tenir cette courageuse revne dont les<lb/>débuts si brillants sont pleins de promesses.</p>
+        <p><lb/>Le numéro: 0 fr. 30. Bureaux: 9, ruc de<lb/>Bagneux, Paris, VI.</p>
+        <figure/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p rend="labelled"><lb/>Malataverne. — Nous ne pouvons venir que<lb/>le premier dimanche de janvier.</p>
+        <p><lb/>Bonnes embrassades et soignez-vous</p>
+        <p rend="labelled"><lb/>Panpan, Dallet. — Madame, Monsieur,<lb/>sommes très pris. Profitons journal pour adres-<lb/>ser bonnes nouvelles. Santé, affaires, sont<lb/>prospères. Meillleurs souhaits à tous les deux</p>
+        <p rend="styled"><lb/>Albert Saint-Mandrier. — Bons souvenirs,</p>
+        <p rend="labelled"><lb/>soignez l"eschirpe et embrassez-le bien. Vous</p>
+        <p rend="labelled"><lb/>Jep. — Meilleurs souvenirs. Félicitations<lb/>pour littérature. Bonjour aux cop....</p>
+        <p rend="labelled"><lb/>Carolus. - La fam fai sourti lou loup</p>
+        <p rend="labelled"><lb/>2^o Le dit Monsieur CODDET<lb/>meilleures qualités, et comme<lb/>mari pour assister et autoriser<lb/>son épouse, tous deux demeu-<lb/>(oulon (Var), avenue</p>
+        <p rend="labelled"><lb/>Marie Hen<lb/>riette BRAHIC. sa<lb/>avenue Colbert, No 6, mineure<lb/>tion du Conseil de famille<lb/>suivant délibéra<lb/>la dite mineure, pris<lb/>présidence de Monsieur<lb/>trente août mil neuf e<lb/>PierrO RRANIC propriétaire<lb/>res fonctions, suivant la de¬<lb/>ration du Consell<lb/>l'assistance de son curateur.</p>
+        <p><lb/>Les requérantes seules héri-<lb/></p>
+        <p><lb/>endu par le Tribunal Civil<lb/>Foulon. le neuf Juillet mil neuf<lb/>commis Mr FAGEY, notaire<lb/>Saint-Ambroix (Gardi, pour pro¬<lb/>céder à la vente des immeubles,<lb/>teront plus bas énoncés<lb/>Françof<lb/> <lb/>lesquelles<lb/>à Toulon: lesquelles<lb/>PNOORAMIO BRAN<lb/>Conseil de famille pour le nom<lb/><lb/>nil neuf cont sept. vingt<lb/></p>
+        <p><lb/>l sera procédé le sae<lb/>ze Janvier mil no,<lb/><lb/>ent huit<lb/>rants ou de teur mandataire, e<lb/>Ne FAGET, notaire, commis par<lb/>leur adjudication en<lb/>dot, en faveur du plus offrant et<lb/>dernier enchérisseur, savoir</p>
+        <p><lb/>1o Unegrande maison d'habita-<lb/>tion avec terre attenante, en<lb/>ture de mûriers, pré et jardin,<lb/>Saint-Jean-de-Valériscie<lb/>tées au plan cadastral sous<lb/>numéros cent quatre-vingt-<lb/>seize, cent quatro-vingt-dix-sep<lb/>cent quatre-vingt-dix-huit, cent<lb/>quatre-vingt-dix-neu<lb/>cent, deux cent dix-neuf, et deux<lb/>cent vingt de la section B, d'une<lb/>aisseau: du midi, Martie,<lb/><lb/>a<lb/> Fontaine ; du couchan<lb/><lb/>SpaVANe et du nord la</p>
+        <p><lb/>2 Et une pièce<lb/>slure de bois, heee<lb/>peta<lb/>Brousse<lb/>Saint-Jean-de-Valériscie, sous<lb/>mance de huit hectares onze<lb/>ares quatre-vingt centiare</p>
+        <p><lb/>L'adjudication sera faite sur<lb/>prix fixée par le<lb/>neuf cent sept, ci-dessus<lb/>fran</p>
+        <p><lb/>REBoUL, formie<lb/><lb/>aint-Jeau-de-Valériscle,<lb/>et pour connaitre les charge<lb/>M'FAGET, rédacteur et dépo-<lb/>sitaire du cahier de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.3 #zabanshenas_frp_0.3">
+        <ab><lb/>POUR PARAITRE LE 15 JANVIER 1908<lb/>IRRÉVOCABLEMENT<lb/>LA CANSON OCCITANA<lb/>avec traduction française en regard<lb/>(Beso relumo la 8, d'environ 300 psgos, 1ar fos rolia, oné do, rigaettes)<lb/>Prosper ESTIEU<lb/>de l'Académio des Joux Pioraux, Fólibre Majorar<lb/>Auteur de LOU TERRADOU e de FLORS D'OCCITANA<lb/></ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_wol_0.7">
+        <ab><milestone unit="column" n="2"/><lb/>adame Elisa<lb/>LOuis BRAme<lb/>ET</ab>
+        <ab type="head"><lb/>D'AUTORITÉ dE JUSTicE</ab>
+        <ab><lb/>M^o FAGET<lb/>VENTE</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>MFAGET, notaire<lb/>(Gard), commis par just</p>
+        <note>
+          <p rend="styled"><milestone unit="column" n="3"/><lb/>Alois — Imprimerie J, BRABO</p>
+        </note>
+        <pb facs="0004.xml"/>
+        <ab ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="2"/><lb/><lb/>areed.1<lb/><lb/><lb/>vu pour la légalisation de la signature ci-contre:<lb/>1007</ab>
+        <ab><lb/>SERVICE D'HIVER 1907-08</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>MARCHE DES TRAIN<lb/></p>
+        <figure type="table"/>
+        <figure type="table"/>
+        <figure type="table">
+          <head><lb/>Alais a Lézan et a Anduze</head>
+        </figure>
+        <figure type="table"/>
+        <figure type="table"/>
+        <figure type="table">
+          <head><lb/>Anduze à Lézan et à Alais</head>
+        </figure>
+        <figure type="table">
+          <head><lb/>Paris A Aiais</head>
+        </figure>
+        <figure type="table">
+          <head><lb/>Alais à Quissac et au Vigun</head>
+          <head><lb/>Le Vigan a Quissac et a Alais</head>
+        </figure>
+        <figure type="table"/>
+        <figure type="table">
+          <head><lb/>Alais à Nimes, Tarascon et Marseille</head>
+          <head><lb/>Marseille a Tarascon, Nimes et Alats</head>
+        </figure>
+        <figure type="table"/>
+        <figure type="table">
+          <head ana="#zabanshenas_pica-1241_0.6"><lb/>Alais a Montpelller par Quissae</head>
+        </figure>
+        <figure type="table">
+          <head><lb/>Montpellier à Alais par Quissae</head>
+        </figure>
+        <ab><lb/>DES<lb/>INONDATIONS D'OCTOBRE 1907<lb/>avec<lb/>LA NOUVELLE POCHETTE DE 15 CARTES POSTALES<lb/>EN VENTE A LA<lb/>PAPETERIE NOUVELLE<lb/>Place de l'Abbaye, ALAIS</ab>
+        <note>
+          <p><lb/>Alais. — Imprimerie J. Brabo, Square de Sauvages.</p>
+        </note>
+        <figure type="table">
+          <head><lb/>ALAIS A L'ARDOISE</head>
+          <head><lb/>GARDEZ LE SOUVENIR</head>
+        </figure>
+        <note>
+          <p rend="styled"><lb/>Alais, le</p>
+        </note>
+        <ab><lb/>de Maire,</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_yor_0.1">
+        <figure type="table">
+          <head><lb/>Alnis a Nozières et a Uzès</head>
+          <head ana="#zabanshenas_frp_0.6"><lb/>Uzès a Nozieres et a Alais</head>
+        </figure>
+        <ab><milestone unit="column" n="3"/><lb/>Cartes Postales Illustrées<lb/>ERES<lb/><lb/>apiers à Lettres de toute Fantaisie<lb/>our<lb/>PAn 1<lb/>1" Communio<lb/>Fouriiures compeetes de Bure<lb/>fimbres<lb/>Bibliothèque de Lecture Publique</ab>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>Le plus bel assortiment de<lb/><lb/>SURPRISES, etc, etc. COLLECTIONS, VUES, ARTISTIOUES<lb/></ab>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Papeterie Nouvelle<lb/>Rue de la République et Place de l'Abbaye<lb/>ALAIS (GARD)</ab>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Le Directeur-Gérant : J. BRABO.</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

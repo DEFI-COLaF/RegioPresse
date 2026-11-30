@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511706665</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-03-29">1862</date>
+          <idno type="ARK">bd6t511706665</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511706665</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_bjn_0.8"><catDesc>Langue « bjn » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_lat_0.7"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>48 FRANCS PAR ANNO</fw>
+        <dateline ana="#zabanshenas_bjn_0.8"><lb/>Samedi 29 Mars 1862.</dateline>
+        <ab><milestone unit="column" n="2"/><lb/>ADMINISTRATION ET RÉDACTION, PLACE DES CORDELIERS, 17, A DION.<lb/> Bureaux sont onserts tous les jours de 8 à 5 heur.</ab>
+        <p rend="heading" ana="#zabanshenas_lat_0.7"><lb/>Feuille Penque, erane, commerciale et Industrielle</p>
+        <p rend="heading"><lb/>TMAAMOAA LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <ab><milestone unit="column" n="1"/><lb/>gent, 1 fr. dé pir r trines<lb/>Hors du département, 1 fr. de plus par trnectte</ab>
+        <p rend="styled"><lb/>Tout ce qui concerne l'Admipitrtion et a Réistion doit être sdresté franc M. Charle NOELLAT.</p>
+      </div>
+      <div type="article-continued">
+        <ab><lb/>malheureusement pas sans précédent en<lb/>Espagne. Onvient de condamner à Malaga<lb/>sept personnes aux galères (et quelques.<lb/>pour crime de protestantisme. On a peine<lb/>à croire à un acte légal auxsi monstrucux<lb/>en pays civilisé et en plein dix-neuvième</ab>
+        <p><lb/>où des sacrifices sont devenus néces-<lb/>saires pour maintenir notre ville à la<lb/>hauteur de sa réputation. Nous pen¬<lb/>treront dignes du mandat qui leur a</p>
+        <p><lb/>par les voies ferrées qui y viennent<lb/>tale des départements de l'Est; tous<lb/>tant, et bientôt les terrains à batir man-<lb/>queront. L'important n'est donc pas<lb/>d'avoir sculement des rues bien ali-<lb/>de la place aux nouveaux venus. Que<lb/>cette triple enceinte de remparts, de<lb/>bastions et de fossés soit donc sacrifiée,<lb/>et la ville se trouvera de suite et sans</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>pouvons disposer de 150,000 fr. cha-<lb/>que année; faisons dono quelque chose<lb/>de grand et d'utile. La ville attend avec<lb/>impatience la décision du Conseil; car<lb/>chait vers la capitale a été mise en fuite.<lb/>Un projet de loi concernant la juridiction<lb/>burcau des Chambres. La question de l'am¬<lb/>sure « d'affirmer, d'après une source au<lb/>toutes les provinces du royaume, au cri<lb/>unanime de : Vire le prince Oddone de Sa-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>méc méridionale avec l'armée régulière,<lb/>lisme dangereux dans les forces nationales.<lb/><lb/>sigoé comme un des ministres qui sorti-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>nous apprend la Gazette d'Augsbourg, de<lb/>piete de cato il fitran d'acheter des</p>
+        <p><lb/>donner de sérieuses inquiétodes. L'hono<lb/>rable ministre a éprouvé avant-hier une at¬</p>
+        <p><lb/>de la Gazette de Breslau, reproduites par</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>six fois la somme demandéc, a atteint le<lb/>chiffre de 30 millions de livres sterling.<lb/>Quelles réflexions cette nouvelle doit ins-</p>
+        <p><lb/>tantinople confirmé l'exactitude de ootte<lb/>ipforati ey Dt rmplacé à</p>
+        <p><lb/>œeuvres de Voltaire à Alicante. Voici main¬</p>
+        <p><lb/> d o e t o reLl e</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>velle qu'à la date du 44 mars l'arméc fé-<lb/>dérale continuait sa marche en avant. Les<lb/>troupes commandées par le général Beau-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>tendre un rapport sur le projet de sénatus-</p>
+        <p><lb/>dévouée, et rico n'est finf. Les nouvelles<lb/>d'Athènes du 20 annoncent que, dans la</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>get extraordinaire, comme nous l'avions<lb/>nait pressentir à nos lecteurs, maintient<lb/>les surcharges et du sel et du sucre; la<lb/>surtaxe sur lesel est fixée à 31,530,000<lb/>fr.; celle sur lesucre à 86,840,000 fr.Il<lb/>de l'avis de M. le ministre des finances,</p>
+        <p><lb/>est répandue dans l'atmosphère politique.<lb/>Le ministère italien n'est pos solidement<lb/>assis; il veut appliquer les règles étroites<lb/>d'un gouvernement régulier à une situa-<lb/>tion révolutionnaire. C'est une difficulté<lb/>bien rédoutablé, et il aurait besoin dans<lb/>sa lulte d'être bien plus ouvertement ap-<lb/>puyé par la bienveillance de la diplomnatie</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>le retour de M. de Lavalette. Il est arrivé<lb/>disposition, et a cu, dit on, presque au dé-<lb/>botté une audience de l'empereur. M. de<lb/>Iavalette est, dit on, depuis longtemps vis-<lb/>à-vis dé M. Goyon dans une position per¬<lb/>sonnelle assez délicale qui tient à ce que le<lb/>diplomate et le général envisagent la ques-<lb/>tion romaine à des points de vue radicale-<lb/>ment opposés. Mais jo crois qu'on exagère<lb/>un peu, quand on a dit que M. de Lavalette<lb/>ne consentirait à reprendre son poste que<lb/>si le génétal abandonnait le sien. Les pelits<lb/><lb/>froissements en pareille situation sont?<lb/>peu près inévitables, et si M. de Lavalette<lb/>est arrivé à toute vitésse, c'est sans doute<lb/>pour des motifs plus importants. Le gou-<lb/>vernement est, diton, assez embarrassé<lb/>dans la question du voyagé des évé̀ques à<lb/>Rome, et dans celle de la société de Saint-<lb/>fectant peut-être à dessein des cruintes</p>
+        <p><lb/>vraics et celles qui n'ont pas passé par des<lb/><lb/>mains intéressées, sont tout à fait opposées<lb/>à certaines dépéches optimistes. Le mouve-<lb/>ment insurrectionnel est loin d'êtro entiè-<lb/>rement réprimé. Tenez pour certain que<lb/>c'est là un soulèvement qui a de profondes<lb/>racines dans tout le pays, et avec lequel le</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>sixième chambre, les affaires correction-<lb/>nelles du journal politique le Monde et du<lb/>journal littéraire le Tracail. Il y avait au¬<lb/>tour de la salle d'audience unc affluence<lb/>énorme bien avant l'ouverture. J'espère<lb/>avoir le résultat au moment de jeter ma</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <figure type="decoration"/>
+        <p><lb/>pas mort. La persistance de ce bruit a par<lb/>elle-méme de la gravité, car il est bien cer-<lb/>tain que des dépèches de Rome ont annon-<lb/>accrédités et les plus sérieux de Paris, M.<lb/>Outinger, avait hier et montrait une de ces<lb/>dépèches; en sorto qu'on en infère qu'en<fw type="digitisation-artefact"><lb/>ource gallica.n./Bibliothèque</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

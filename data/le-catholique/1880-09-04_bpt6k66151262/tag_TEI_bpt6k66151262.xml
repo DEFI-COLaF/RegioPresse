@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Catholique</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k66151262</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Catholique</title>
+          <publisher>[s.n.] (Dijon)</publisher>
+          <date when="1880-09-04">1880</date>
+          <idno type="ARK">bpt6k66151262</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k66151262</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_bcl_0.9"><catDesc>Langue « bcl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.9"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#zabanshenas_bcl_0.9"><lb/>Samedi 4 Septembre 1880.</fw>
+        <fw type="runningTitle"><lb/>Quatrième Année. — Numéro 36</fw>
+        <figure/>
+        <ab><milestone unit="column" n="2"/><lb/>L'ABONNEMENT EST PATABLE D'AVANCE<lb/><lb/></ab>
+        <figure type="table"/>
+        <p ana="#zabanshenas_lin_0.9"><milestone unit="column" n="1"/><lb/>piré le délai supréme que le gouverne-<lb/>ment dansfsa générosité libérale a accor<lb/>dé aux établissements d'enseignement</p>
+        <p><lb/>prieentes a Paris et dans tout la France<lb/>pour exécuter les décrets, et partont ils<lb/>se sont trouvés en présence des sociétés<lb/>civiles qui ont pris en mains les intérets</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>sigeants entrent dans une colère terribie<lb/>et déclarent qu'il n'est pas possible que<lb/>le gouvernement laisse plus longtemps<lb/>les conservateurs catholiques se jouer</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>cette expression a il n'est pas possible»<lb/>Veulent ils insinuer que le gouvernement<lb/>va entrer plus avant dans la voie de l'ar<lb/>bitraire pour renverser) les sociétés ci<lb/>viles comme il a renversé les congréga-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><lb/>police du quartier s'est présenté dans la St-Claude, pourrait du moins faire com¬</ab>
+        <figure type="decoration"/>
+        <p><lb/>publia le texio d'une declaration collec¬<lb/>tive que les congrégations non autorisées<lb/>autres que la compagnie de Jésus doi¬<lb/>vent, diton, adresser au ministre des<lb/>cultes. Cotte déclaration est la grosse<lb/>question du moment, et a soulevé de</p>
+        <p><lb/>rauthencite de ce document, disant qu'il<lb/>n'est pas possible que le souverain Pon¬<lb/></p>
+        <p><lb/>et flamme, prétendant que cette déclara-<lb/>tion émane de sources ministérielles et<lb/>qu'elle couvre les avances faites par le</p>
+        <p><lb/>d'hui de commenter la chose; mais quant<lb/>à l'authenticité de la nouvelle nous lais<lb/>serons la parole à l'Univers qui est, co</p>
+        <p rend="labelled"><lb/>exactement... mais ce qui n'est pas exact,<lb/>c'est que cette déclaration vienne de Rome<lb/>et qu'elle ait été envoyée en méme tomps<lb/>à tous les évêques français. Cette pièce <lb/>été simplement soumise à leur apprécia-<lb/>tion et nous dontons que l'accord fût<lb/>complet lorsque la Guyenne avec une<lb/>blic... Il est certain d'autre part que <lb/>gouvernement n'a pas ignoré cette dé-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>fluer beaucoup sur la politique de cet<lb/>Eeru-natin eon d parti-</p>
+        <p><lb/>constante opposition avec l'autocratie<lb/>prussienne ; à la suite des guerres prus-<lb/>siennes le parti libéral se divisait en<lb/>prêter son appui au gouvernement tout<lb/>libérales et prit le nom de libérale natio-<lb/>nale ; l'autre conserva son indépendance</p>
+        <p><lb/>tieurs personnalités du parti libéral-na-<lb/>tional avaient résolu de s'arrêter dans<lb/>la vole des concessions au gouvernement<lb/>politiques; c'est cette scission mnies<lb/>faite officiellement ces jours derniers<lb/>Da nprigpar lex posi qu'a fait M. Rickerb</p>
+        <figure type="decoration"/>
+        <p><lb/>de cette visite dans les termes suivants:</p>
+        <p><lb/>Jésuites expulsés de Strasbourg et s'oc-<lb/>cupant exclusivement du service spiri¬tion. M. le président de la République qui,<lb/>tuel des Alsaciens, le commissaire de lui ne peut l'ignorer, étant du diocèse de<lb/>matinée. Reçu par le supérieur, il lui a<lb/>fait entendre que le Gouvernement, ac¬<lb/>ceptant de le considérer comme un<lb/>prêtre réguller placé par le diocèse à la<lb/>tête d'une église spéciale, et les autres<lb/>Pères comme ses vicaires, consentait à<lb/>ne pas prendre contre eux des mesures</p>
+        <figure type="decoration"/>
+        <p><lb/>perd aucune occasion de manfoster son<lb/>lier, il ne sera pas sans utilité de signaler<lb/>ce qui se passe dans le département du</p>
+        <p><lb/>que Mgr<lb/>ami du président de la République et dé<lb/>que temps aux prises avec des difficulté.<lb/>que, malgré son esprit très conciliant il</p>
+        <p><lb/>Lons -le Saunier, et Arbois, sont vacantes<lb/>ment représenté par M. Jabouille, préfet<lb/>un ou deux prètres selon ses vnes et veut<lb/>les imposer au choix de l'évéque pour les<lb/>postes les plus importants. Celui-ci n'a<lb/>révolteruient absolument tout le monde.<lb/>pas méme les honneurs de l'examen. A<lb/>pour signifier l'arrété de M. Andrieux. toutes on oppose une fin de non recevoir ces jeunes braillards, leur adressa une<lb/>absolue dans l'espoir de l'amener à com-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <ab><lb/>senté le 1" dans la maison dirigée par Et voilà pourquoi ses propositions n'on<lb/>pelle a été laissée a la dispositon du sont priv́en de pastours. De junes pré</ab>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.8"><lb/>les Pères Jésuites, rue Lafayette, 212,<lb/>La République française rend compte rêts religieux sont en souffrance. M. le<lb/>président du Conseil, qui affirmait sa sol'<lb/>licitude pour eux dans son discours de<lb/>Montauban, ignore sans doute cette situa¬<lb/>prendre au préfet du Jura et au ministre<lb/>des cultes qu'elle ne peut se prolonger</p>
+        <p><lb/>cation porte, diton, sur M. lo curé de<lb/>Mont-sous-Vaudréy, et nous ne pensons<lb/><lb/>pas qu'il puisse éprouver quelque répu¬<lb/>gnance à favoriser l'élévation du pasteur<lb/>avec lequel il a toujours vécu dans de</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>nui avait abusé de ses fonctions pour<lb/>commettre des escroqueries, M. Roydon,<lb/>vient d'être condamné à quatre mois de<lb/>prison et cinq ans d'interdiction de ses</p>
+        <figure type="decoration"/>
+        <p><lb/>sept ou huit jounes gens débarqunit à<lb/>Césambre. Après avoir insulté un prètre<lb/>qui n’y prit pas garde, ils s'en allèrent<lb/>dans l'ile pour se promener, et ne trou-<lb/>vèrent rien de mieux que de s'installer<lb/>à manger dans la petite chapelle dédiée<lb/>saint Brandais, très connue de tous les<lb/>voyageurs. Le repas fini, une saturnale<lb/>indigne commença : ils jetèrent du vin<lb/>dans le trone destiné à l'entretien de l'o-<lb/>ratoire, brisèrent la table de l'autel et la<lb/>statue de la Sainto-Vierge, lancèrent les<lb/>restes de leur repas sur le Christ et sur</p>
+        <p><lb/>sang ímpur, hurte a gorgo déployée par<lb/>verte reprimande, et menaça de les dé-<lb/>noncer à la police et de les retenir dans<lb/>l'ile s'ils ne payaient pas leurs dégâts:<lb/><lb/>ce qui fut fait immédiatement et sans</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <ab ana="#zabanshenas_fr_0.8"><lb/>la fausser, n'est il pas un des caractères et dans une série de tableaux tracés de</ab>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>adressé son fraternel et respectueux hom-<lb/>mage au Prélat « qui portesitendrement la charité ou déplore les tristesses ou le<lb/>et si virilement le sceptre pastoral du<lb/>diocèse de Dijon, Il rappelle qu'il à lui-<lb/>même reçu un coin du manteau de saint<lb/>François de Sales et qu'il pent dès lors<lb/>sans présomption parler de la femme<lb/>forte que son prèdécesseur avait rencon¬ elle était destinée; saint Francois de Sa-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>acconts d'une éloquence qui n'est pas non<lb/>plus dépourvue de poésie; comme le di¬<lb/>sait P'orateur romain; quel poème plus<lb/>beau que des paroles artistoment grou-<lb/>pees: quod carmen artificiosa verborum<lb/>conclusione aptius? Or, l'art qui se dissi-<lb/>mule et perfectionne la nature au lieu de<lb/>de l'éloquence de Mgr Mermillod. C'est<lb/>le torrent qui tombe du sommet des Al-<lb/>pes, gonflé par la fonte incessante des<lb/>neiges; s'il n'a pas l'ampleur et la majesté et quelle fraicheur! quelle exquise déle<lb/>du Rhóne, il possède en revanche la lim-<lb/>pldite et la pureté; ce murmure de je ne¬<lb/><lb/>sais quoi de suave et do poétique que l'on<lb/>écoute à l'ombre des grands pins, le coude<lb/><lb/>sur un rocher, et les yeux fixés sur de<lb/>horizons qui n'ont plus rion de commun<lb/>Après avoir Salué dans un gracieux pain dans l'oisiveté, faisantrégner autour les filles se cachent volontiers sous<lb/>prélude le sol prédestiné de Bourbilly, et d'elle l'ordre, la paix et l'enjouement. Il l'humble voile des servantes des pauvres;<lb/>s'ément lorsqu'il raconte les prodiges de<lb/>recueillement du veuvage : il emprunte<lb/>le pinceau des prophètes pour redire les<lb/>visions dont Dieu favorisa sa servante et<lb/>par lesquelles il lui fit entrevoir le guide<lb/>des bénédictions pour ce clergé que la<lb/>sainte aimait à recevoir dans sa maison;<lb/><lb/>pour ces fortes races de laboureurs, qui<lb/>cultivent leurs champa sans perdre de<lb/>vue les perspectives de l'éternité<lb/>pour ces mères de famille qui élèvent<lb/>leurs fils dans le mépris du respect hu-<lb/>main, et plantent dans le cœeur de leurs<lb/><lb/>filles « des prétentions vaillantes pour le<lb/>service de Dieu. » Enfin, par un mouve-<lb/>ment d'une éloquence saisissante il con-<lb/>jure la sainte de faire surgir partout des<lb/>Bourbilly en Bourgogne et de multiplier<lb/>dans la France et dans le monde « les<lb/>logis de la paix, de l'honneur et de la ci-</p>
+        <p><lb/>Entrant ensuite dans <lb/>sionomie du président Frémyot et les<lb/>premières années de sa fille; mais il in-<lb/>main de maltre, il décrit les differentes<lb/>phases de l'existence de la sainto dans le<lb/>vieux manoir des Rabutin. Quelle grâce<lb/>catesse dans la peinture des amours de<lb/>tienne sur les rivés dù Serain. Le ton de</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>le sanctuaire de l'amour conjugal, le<lb/>sanctuairo de l'organisation domestique<lb/>et des oracles. Il termine en disant qu'au¬<lb/>nédictions pour adoucir les tristesses de<lb/>son exil; des bénédictions pour les res<lb/>confié un grand honneur et une grande<lb/>de sa maison, et ne mangeant pas son saints et les annales de la Frunce et dont en s'entretonant de la córómoniedu matin</p>
+        <p><lb/>épiscopale qui les consacre, la foule se<lb/>disperse sous les ombrages du parc, pour<lb/>prendre un frugal repas; les groupes se<lb/>forment çà et là sur la verdure avec un<lb/>tandis que l'ane rétif ou le coursier docile<lb/>broutaient aux pieds des chènes, les pè¬<lb/>lerins se livralent à d'innocentes àgapes<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Bugadiera</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135644g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Bugadiera : giournal critic e satiric en lingua nissarda ["puis" giournal nassional nissart]</title>
+          <publisher>[s.n.] (Nice)</publisher>
+          <date when="1878-05-12">1878</date>
+          <idno type="ARK">bpt6k8135644g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135644g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_eus_0.6"><catDesc>Langue « eus » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lmo_0.6"><catDesc>Langue « lmo » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_xho_0.1"><catDesc>Langue « xho » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>7ma Annada - No 134.</ab>
+        <ab><milestone unit="column" n="3"/><lb/>Dimeneghe 12 Mai 1878.</ab>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+      </div>
+      <div type="article" ana="#zabanshenas_xho_0.1">
+        <figure/>
+        <figure/>
+        <note type="handwritten"><lb/>Tiournal</note>
+        <p><lb/>Pareisse cada Dimeneghe.</p>
+        <ab><lb/>NICENA AMAZON<lb/>IRRVENTIBUS TVRCIS OCOVRRIT<lb/>EREPTOQUE<lb/>VEXILLO TRIUMPHUM MERUIT<lb/>MDXLIII</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>UN NUMERO 10 SENTIMA</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.9">
+        <head><lb/>NISSA MODERNA</head>
+        <p rend="labelled"><lb/>Pollan Andrea — agiount au mèra, ar-<lb/>chiteta, empresari e proprietari. Deu la<lb/>sieu magnifica posission au sieu talent<lb/>natural. D’autre diran a la sieu entelli-<lb/>gensa unida au sieu toupet. Unir l'es-<lb/>tima, la confiansa, lou meriti e l'ounour<lb/>embe lou titre, lou compas, la tibla e la<lb/>renta, es estre abilamen abil.</p>
+        <p rend="labelled"><lb/>Broccardi Ipolita – Preire liberal, ch'es<lb/>professour de lenga italiana a l'escola<lb/>munissipala de la carriera San-Fransè-<lb/>de-Paula. Es l’autour d’una gramma-<lb/>tica a l'usage dai Fransès che desiron<lb/>counouisse la divina comedia de Dante.</p>
+        <p><lb/>Es fier dou sieu travail ma merita d'es-<lb/>tre complimentat.</p>
+        <p rend="structured"><lb/>Cais César Comte De Pierlas —Ex-con¬<lb/>segliè munissipal; maugrà che si<lb/>pouorte ben, ha la maladia de la peira.<lb/>Fa construrre touplen de majon, aïma<lb/>lou sieu païs, tout en occupan touplen<lb/>d'oùvriè. La sieu noblessa es ansièna;<lb/>ha fournit d’illustrassion. Es aimat de<lb/>l'Italia e de la Fransa. — E de Nissa es<lb/>estimat.</p>
+        <p rend="structured" ana="#zabanshenas_lmo_0.6"><lb/>Acocat Gioan - Galant'ome che si fa<lb/>ressevur munissipal per non plaidegiar.<lb/>L'erudission che s'unisse a l’onestetà.</p>
+        <p rend="labelled"><lb/>Abbat Tribaudini — ansien conseglié mu-<lb/>hissipal, professour de lenga itu<lb/>Ome consiliant e bouon patriota. Res-<lb/>petta la capa, ma non aima estre au<lb/>servissi de minga de Gleja. Es la de-<lb/>vossion che s'allia embe la libertà.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>Guide — Cèf de Division a la Prefettura,<lb/>ansien commandan de la Mobila en la<lb/>penibla gherra doù 1870, Civaliè de la<lb/>Legion-d’Ounour, ha malurousamen<lb/>perdut una camba su lou camp de l’ou-<lb/>nour, ma lou sieu couor es tougiou plen<lb/>de patriotisme. Emb'eù, pa d’orgueil e<lb/>pa de fiertà, servissiable e gentil ; ri-<lb/>gourons au sieu bureu.</p>
+        <p rend="labelled"><lb/>Draghi Gian — Bouticari, ansien mèra<lb/>de Nissa, ansien consigliè munissipal,<lb/>bouon'ome, umanitous e generous. Non<lb/>es estat e non es recounouissut lou sieu<lb/>devouamen au pais.</p>
+        <p rend="labelled"><lb/>Pierre Arnulphy – Omeopate, ansien<lb/>consigliè munissipal, ome de carattère,<lb/>de sciensa e d'umanità. Passa la sieu<lb/>vida a souognar lu ric, en garissen lu<lb/>paure; convenensa e gratuità. Aima lu<lb/>Bei-Art e lou progrès, Dissiple de l'o-<lb/>meopatia, l'esérsa embe noblessa e<lb/>convission. Ha lu sieu defaut.</p>
+        <p><lb/>Proun per ancuei.</p>
+        <p rend="styled"><lb/>JULES BESSI.</p>
+        <p><lb/> copia conforma,</p>
+        <p rend="styled"><lb/>CATTARINA LA BUGADIERA.<milestone unit="column" n="2"/><lb/>PER L'ABOUNAMEN E LA REDASSION<lb/>s'adressar Dessenta de la Casorna, No 1.</p>
+        <figure type="decoration"/>
+        <figure/>
+        <figure/>
+        <p><lb/>Nassional</p>
+        <p rend="dateline"><lb/>Pareisse cada Dimeneghe.</p>
+        <ab><lb/>Sieu SEGURANA — antica Bugadiera,<lb/>Sieu la terrour — dai Turc e Musulman;<lb/>Viva tougiou — la Nissarda Bandiera;<lb/>E per lu trait — hai la massola en man</ab>
+        <p rend="heading"><lb/>UN NUMERO 10 SENTIMA</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.6">
+        <head><lb/>LOU TEATRE ITALIAN<lb/>L'OPÉRA-COMIQUE</head>
+        <head><lb/>LA MUSICA MUNISSIPALA</head>
+        <p ana="#zabanshenas_frp_0.8"><lb/>La Commission Teatrala-Munissipala,<lb/>souta l’onorabla presidensa de Moussù<lb/>Igynus Tiranty es offisiellamen d'avis de<lb/>reorganisar lu spetacle doù nouostre<lb/>Teatre Italian. La sènà lirica de la car-<lb/>riera San-Fransè-de-Paula, che ven, en<lb/>lou sieu gianre, après d’achella de Paris,<lb/>ha beson d'una reorganisassion seriouva,<lb/>en l'interès doù païs, de la Colonia estran-<lb/>giera e de l'Empresa. Li dernieri seson<lb/>teatrali han prouvat amplamen che lou<lb/>Teatre Munissipal es en baissa, en deca-<lb/>densa. Lou regrettan en l’interès general.<lb/>Es dounca lou nouostre dever de recou-<lb/>nouisse sinceramen che touta amelioras-<lb/>sion che si produise per lou ben e la pros-<lb/>perità de Nissa — deu francamen estre<lb/>encouragiada, capida e counouissuda; es<lb/>sench’anan faire sensa esprit de partit,<lb/>embe patriotisme, embe bouon sens. Sien<lb/>sepandan prount a satisfaire touti li<lb/>reclamassion fondadi che pourrion si pro-<lb/>durre après la publicassion d'achest'ar-<lb/>ticle che serà publicat en cauchi fes.</p>
+        <p ana="#zabanshenas_eus_0.6"><lb/>La Commission teatrala estudia embe</p>
+        <ab><lb/>de gemrarif.f/Bibliothèques de Marseille</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

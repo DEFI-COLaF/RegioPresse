@@ -1,0 +1,383 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Bouil-abaïsso</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k54183156</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Bouil-abaïsso : journaou populari en vers prouvençaous ["puis" journal en vers provençaux, languedociens et comtadins]</title>
+          <publisher>[s.n.] (Marseille)</publisher>
+          <date when="1842-02-11">1842</date>
+          <idno type="ARK">bpt6k54183156</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k54183156</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_zea_0.7"><catDesc>Langue « zea » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="decoration"/>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>LO<lb/>Qu lou voou pa lou laisso.</p>
+        <lg>
+          <l><lb/>Un moussuro roua, chivalier d’industrio,</l>
+          <l><lb/>Espeço de crano mendian</l>
+          <l><lb/>Que tirasso l'orguil, la ruso, la paourio,</l>
+          <l><lb/>Que vieou quasi toujours dessu barbo de pian,</l>
+          <l><lb/>En un mot, deis faquins, la crèmo;</l>
+          <l><lb/>Dimècre, bouen matin, premier jour de carèmo,</l>
+          <l><lb/>Après la sourtido doou bal,</l>
+          <l><lb/>Eme quaouqueis amis voulien faire un regal</l>
+          <l><lb/>D'un bouil-abaisso fin vo d'uno remoulado</l>
+          <l><lb/>Per si désengraissa leis dent.</l>
+          <l><lb/>Pas gaire ben mounta d'argent,</l>
+        </lg>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>JOURNAOU PoPULARI EN VERS PROUVENÇAOUS.</p>
+        <p rend="heading"><lb/>MARSIO.</p>
+        <figure type="decoration"/>
+        <ab><lb/>ב</ab>
+        <ab><lb/>UNO DOUBLO TROLMPARIÉ.</ab>
+        <ab><lb/>CONTE HISTORIQUR.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.9">
+        <head><lb/>2mo anmado. — No 54.</head>
+        <head><lb/>PRIS DE L'ABOUNNAMEN.</head>
+        <lg ana="#zabanshenas_hat_0.7">
+          <l><lb/>De moun journaou fixi lou pris</l>
+          <l><lb/>A quatré francs chasqué trimestré,</l>
+          <l><lb/>L.a Prouvinço coumo Paris,</l>
+          <l><lb/>Poura l'avé chascun es mestré,</l>
+          <l><lb/>L'editour taxo per siei mes</l>
+          <l><lb/>V'abounamen sept francs cinquanto</l>
+          <l><lb/>Quatorzé l'an, et vou proumes</l>
+          <l><lb/>De peis à la saouço piquanto.</l>
+        </lg>
+        <ab type="head"><lb/>EIS COURRESPOUNDENS.</ab>
+        <lg>
+          <l><lb/>Courrespoundens, hommé d'intelligengo,</l>
+          <l><lb/>Mi mandes reu que noun siegué airanchi,</l>
+          <l><lb/>Per lou courrié vo per la diligenço,</l>
+          <l><lb/>Car, messiés, senso aquo pouriou gairé trach</l>
+        </lg>
+        <lg>
+          <l><lb/>Dré de la pescarie si dirigeo d'amblado;</l>
+          <l><lb/>A peno a despassa lou darnier escalier,</l>
+          <l><lb/>Cresen de veire un nouvel escoulier</l>
+          <l><lb/>Chaquo peissouniero li bramo:</l>
+          <l><lb/>« Venes, brave moussu, l'a de pouli roucaou,</l>
+          <l><lb/>Soun fres et beou, lou prex n'es pas troou coou;</l>
+          <l><lb/>Venes, seres countent, pesan qu'oou kilogrammo,</l>
+          <l><lb/>Fen pas ges de benoit, couneissen leis chalans.»</l>
+          <l><lb/>Enſin, tout coumo poou, chacuno aqui s'appliquo</l>
+          <l><lb/>D'attira finament la credulo pratiquo.</l>
+          <l><lb/>Per malhur, aqueou jour, leis loups et leis merlans</l>
+          <l><lb/>N'avien pas l'air d'estre troou catholiquo.</l>
+          <l><lb/>La vapour que de Cetto eici n'adué souvent</l>
+          <l><lb/>Avié resta long-tems en routo:</l>
+          <l><lb/>Ero blouquado per lou vent</l>
+          <l><lb/>Vo ben sa machino ero routo.</l>
+          <l><lb/>Cependant aqueou jour n’ero pas bouen marca;</l>
+          <l><lb/>N'importo, nouestre gus que chacuno counvido</l>
+          <l><lb/>A veni vers soun banc, eou va pas tant cerca</l>
+          <l><lb/>S'approcho de Goutoun, qu’ero la mies prouvido,</l>
+        </lg>
+        <ab ana="#zabanshenas_zea_0.7"><milestone unit="column" n="3"/><lb/>soarde gemreen Dooereque natioraie de France</ab>
+        <figure/>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>inserarai leis achats et leis vento<lb/>De tout trafie, mariagi, oubjel divers;<lb/>Metraï gratis ce que l'esprit invento,<lb/>Lou resto coustara cinq soou pèr chosqué vers.</ab>
+        <p rend="heading"><lb/>Divendré 11</p>
+        <p rend="heading"><lb/>VENTO EN DÉTAIL.</p>
+        <lg>
+          <l><lb/>Lou Bouil-Abaïsso tout en vers</l>
+          <l><lb/>Jouyous, piquan et populari;</l>
+          <l><lb/>Dutertre, Chaix, Camouin, Masvert,</l>
+          <l><lb/>Lou vendran sici soou P'exémplari;</l>
+          <l><lb/>Eis dous Tiâtres per lou creidur</l>
+          <l><lb/>Lou soir tan ben nen larai vendré,</l>
+          <l><lb/>Que lou temps siegué mouel vo dur,</l>
+          <l><lb/>Pareissira chasqué divendré.</l>
+        </lg>
+        <p rend="heading"><lb/>PRIS DEIS INSERTIENS.</p>
+        <figure>
+          <figure type="decoration"/>
+        </figure>
+        <figure/>
+        <p rend="heading"><lb/>ADRESSO DOOU BUREOU.</p>
+      </div>
+      <div>
+        <pb facs="0002.xml"/>
+        <figure/>
+        <figure/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Aquelo fremo, soi-disan,</l>
+          <l><lb/>Qu’eis moussu coumo eis artisan,</l>
+          <l><lb/>N'a jamai fa lou pes douis cous dedins sa vido;</l>
+          <l><lb/>Eme l'espoir de la troumpa,</l>
+          <l><lb/>Maougra qu’avié lou ſieou enjusqu’à la mounturo,</l>
+          <l><lb/>S'avanço per faire capturo</l>
+          <l><lb/>Et si disposo à li croumpa</l>
+          <l><lb/>Un pei doun la frescour li pareissié doutouso;</l>
+          <l><lb/>Mai l’adrecho poissardo, ello qu'es pas crentouso,</l>
+          <l><lb/>Li dis: «Risquas pas ren, aqueou marlus es fres,</l>
+          <l><lb/>Eme lou palangre l'an pres;</l>
+          <l><lb/>Regarda-li sa gaougno a tout lou dedin rouge:</l>
+          <l><lb/>Vourié ben quienze soou vous lou laissi per douge,</l>
+          <l><lb/>Empougna-lou, ténes, quatre lieoure et demi,</l>
+          <l><lb/>A douge soous farien quarante-quatre,</l>
+          <l><lb/>Mai voou pas tant cerca, tenes, moun bouen ami,</l>
+          <l><lb/>L’ooures oou compte round senso plus ren rabattre,</l>
+          <l><lb/>Vias qu’à quaranto soous lou marlus n’es pas chier:</l>
+          <l><lb/>L'oourias paga ben mai ahier. »</l>
+          <l><lb/>Nouestre marri fena derrabo de sa bourso</l>
+          <l><lb/>Senso troou discuta lou prex,</l>
+          <l><lb/>Uno peço d'un soou doou paoure Charles-dex</l>
+          <l><lb/>Blanchido à l'argent vieou, soun uniquo ressourço,</l>
+          <l><lb/>Subran la douno et desparei</l>
+          <l><lb/>Goutoun, en si truffan, li creido: adieou moun pei,</l>
+          <l><lb/>Taou que ti va couina n’en sera per soun oli !...</l>
+          <l><lb/>L’aoutre que l’aouso rire en filan, la coumpren</l>
+          <l><lb/>Si reviro et respouende en fen semblan de ren:</l>
+          <l><lb/>Vai, es cou changi que ti vouelli.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ENVOI</p>
+        <lg>
+          <l><lb/>Désanat, Désanat, leis aiguos sount gealados:</l>
+          <l><lb/>Meis peis soun toutis mouars oou found de moun barquieou,</l>
+          <l><lb/>Te mandi cependant, per far de remoulados,</l>
+          <l><lb/>Lou soulet pei de l'Arc qu'ai trouva encaro vieou;</l>
+          <l><lb/>Es geala coumo ieou!</l>
+        </lg>
+        <p rend="heading"><lb/>LA REOU.</p>
+        <p rend="heading"><lb/>IAMBOS.<fw type="digitisation-artefact"><lb/><lb/>bnf.fr/Bibliothèque</fw></p>
+        <lg>
+          <l><lb/>L'hyver, aquelo vieillo eis babinos passidos,</l>
+          <l><lb/>Que tramblo souto soun lançoou,</l>
+          <l><lb/>A mousu deis doues mans seis mammellos blesidos</l>
+          <l><lb/>Per samena de neou lou soou.</l>
+          <l><lb/>La campagno, acclapado en sa blanco lieoureio,</l>
+          <l><lb/>Es palo, souto d'aqueou doou,</l>
+          <l><lb/>Coumo uno jouino fillo, amistouso, la veio,</l>
+          <l><lb/>Que la nuech es mouarto de poou.</l>
+        </lg>
+        <figure/>
+      </div>
+      <div type="article-continued">
+        <lg>
+          <l><lb/>Leis valats babillards que lou counglas empougno,</l>
+          <l><lb/>Se sentoun coupar lou siblet!</l>
+          <l><lb/>Et la couello dins l'air, coumo un couel de cigougno</l>
+          <l><lb/>S’emplumo de soun blanc coulet</l>
+          <l><lb/>Leis lagremos doou ciel que gealoun, dins l'espaço,</l>
+          <l><lb/>En floucounets toueis tremoulens,</l>
+          <l><lb/>Sembloun de flous qu'espaousso un bel angi que passo</l>
+          <l><lb/>De seis gouarbins tant redoulens.</l>
+          <l><lb/>L'oousseloun que tremouelo, en pieoutant su la branquo,</l>
+          <l><lb/>De cris pietous ramplis leis airs,</l>
+          <l><lb/>Plouro lou beou printemps et lon gran que li manquo,</l>
+          <l><lb/>Dins aqueleis vasteis desers.</l>
+          <l><lb/>Dins la villo, en siblant, s'amourro la fresquiero:</l>
+          <l><lb/>La mountahniero oou bec couyen</l>
+          <l><lb/>Et l'halen doou mistraou, dedins chaquo gouttiero</l>
+          <l><lb/>Mioulount un duo mitouyen.</l>
+          <l><lb/>Lou cristallin de l'aigo abaisso sa parpelo</l>
+          <l><lb/>Et gealo en badayan de souen;</l>
+          <l><lb/>L'aoubetto, en tremouelant, suspende uno candello</l>
+          <l><lb/>A la nappo de chaquo fouen.</l>
+          <l><lb/>Es alors. qu'en plourant, la paourio affamado</l>
+          <l><lb/>Que n'a plus de travail ni pan,</l>
+          <l><lb/>A travers leis grapaoux de sa voix enrooumado,</l>
+          <l><lb/>Crido qu'a frech, crido qu'a fam.</l>
+          <l><lb/>Lou désespoir soounous coucho dius la mansardo</l>
+          <l><lb/>Per assassinar, chaque souar;</l>
+          <l><lb/>Et la foulo, oou matin, esglaïrado, regardo</l>
+          <l><lb/>Lou cadabre d’un mouar.</l>
+          <l><lb/>La mouar coumo uno boumbo à la çanaillo toumbo:</l>
+          <l><lb/>Et puis esclato en mitraillant ;</l>
+          <l><lb/>Lou gara qu'a cava serve per uno toumbo,</l>
+          <l><lb/>Traou found, souloumbous, esfrayant.</l>
+          <l><lb/>Mounte de corps tout blus s'entasso un long rouséri,</l>
+          <l><lb/>Em’un entrainament affrous.</l>
+          <l><lb/>Chapelet de doulours qu’alongo la miseri</l>
+          <l><lb/>Avant d'arribar à la crous!</l>
+          <l><lb/>Vaoutreis que la fortuno a bressa su sa faoudo:</l>
+          <l><lb/>— Vous que, darrié lou paravent,</l>
+          <l><lb/>Escoutas, asseta dins uno chambro caoudo,</l>
+          <l><lb/>Bredounegear lou chant doou vent;</l>
+          <l><lb/>— Vous que, per vous parar de la biso gavouato</l>
+          <l><lb/>Que siblo dins l’air tremoulent,</l>
+          <l><lb/>Attapas vouestro carn souto dous dels de vouato,</l>
+          <l><lb/>— Vous que, d’un regard insoulent,</l>
+          <l><lb/>Espousquas la rudesso et la fregeo irounio</l>
+          <l><lb/>Oou couchier, eis uils esgaras,</l>
+          <l><lb/>Que counduit, en tramblant, vouestre char que cranio</l>
+          <l><lb/>Dessu leis pavés toueis vitras;</l>
+          <l><lb/>— Vous surtout, angis blans, eis uils blus, grandos damos,</l>
+        </lg>
+        <figure/>
+        <figure type="decoration"/>
+        <pb facs="0003.xml"/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>Voulant su l'alo deis désirs,</ab>
+        <lg>
+          <l><lb/>Que cadun voou plegar dins de coutoun en ramos,</l>
+          <l><lb/>Flous neissudos per leis plesirs;</l>
+          <l><lb/>Quand la neou su lou soou s’escarayo et se brousso</l>
+          <l><lb/>Coumo un froumé dessu lou ſuech</l>
+          <l><lb/>A la vitro mettes un paou vouestro frimousso,</l>
+          <l><lb/>A l'houro ounté toumbo la nuech.</l>
+          <l><lb/>Oh! regardas trapiar, dins la fango et la glaço,</l>
+          <l><lb/>Aquel escaboué rababeou</l>
+          <l><lb/>D'êtros à qu lou frech esquicho uno grimaço</l>
+          <l><lb/>A faire avortar un femeou.</l>
+          <l><lb/>La malici doou temps a crusa soun squeletto;</l>
+          <l><lb/>La miseri a seca seis couars;</l>
+          <l><lb/>Soun nas s'es coumbouri coumo uno pero bletto,</l>
+          <l><lb/>Et, boutis coumo d'arrifouarts</l>
+          <l><lb/>Seis dets sount bavareous coumo un coui de limaço,</l>
+          <l><lb/>Lou malhur, fantome espeya,</l>
+          <l><lb/>Eme soun croc de ferre, oou matin, leis ramasso</l>
+          <l><lb/>Ooutant que n’en poou rabaya.</l>
+          <l><lb/>Puis de soun fouit d’acier eis sanglantos courregeos,</l>
+          <l><lb/>Leis pousso dessu leis trottonars,</l>
+          <l><lb/>Estrassant de sais coous seis fessos touteis fregeos;</l>
+          <l><lb/>Et quand peo la doulour sount touars,</l>
+          <l><lb/>Que toumbo en langastouns sa debilo carcasso</l>
+          <l><lb/>Coumo un mouceou de boues arna,</l>
+          <l><lb/>La mouar durbé la gulo et subran leis recasso</l>
+          <l><lb/>Dins soun goousié desbadarna!</l>
+          <l><lb/>Alors, dins leis boudoirs, ó damos parfumados,</l>
+          <l><lb/>O déessos de la beouta,</l>
+          <l><lb/>Que de l’encens deis couars vives toueis enfumados,</l>
+          <l><lb/>Alors, oou ped de vouestre oouta ,</l>
+          <l><lb/>Fes descendré doou ciel, rayounanto de flammos,</l>
+          <l><lb/>Aquelo viergi oou couar de meou</l>
+          <l><lb/>Que jietto un rail d'espoir oou found de toueis leis amos,</l>
+          <l><lb/>Que destapo soun blane mammeou,</l>
+          <l><lb/>Per far tetar la sé de touto amo atterado;</l>
+          <l><lb/>L'estello de l'humanita</l>
+          <l><lb/>Per qu la terro, hélas ! n'es pas proun esclarado:</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>LA SaNtO CARITA.</p>
+        <lg>
+          <l><lb/>Es doux de samenar lou denier et l'obolo</l>
+          <l><lb/>Sur lou destapa d’un bouen found;</l>
+          <l><lb/>De portar eis grabats la toupetto ou la bolo</l>
+          <l><lb/>Mounte la vido luse oou found.</l>
+          <l><lb/>Es ben doux de sentir sa blanco counscienço,</l>
+          <l><lb/>Coumo un chant d'oousseou dins les flours,</l>
+          <l><lb/>Melar seis cris eis cris de la recouneissenço</l>
+          <l><lb/>Que benis en secant seis plours.</l>
+          <l><lb/>L’oourmouarno es uno pluio aboundanto et fecoundo</l>
+          <l><lb/>Que souris eis paoures countens:</l>
+          <l><lb/>Riches que palegeas leis louis, mounedo bloundo,</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.1 #zabanshenas_frp_0.9">
+        <head><lb/>A NYoussu MAlLLET,</head>
+        <head><lb/>Encien taillur, pouèto.</head>
+        <lg>
+          <l><lb/>L’aoufre jour ai légi leis vers d'un bouen troubaire,</l>
+          <l><lb/>M'en lippi enca leis dets; aqueou, vai! les soou faire!</l>
+          <l><lb/>Doou fiou que s’es servi suivant la qualita</l>
+          <l><lb/>Vias trelusi pertout ſinesso vo beouta.</l>
+          <l><lb/>Coumo un doux va ladet fa couera seis pensados;</l>
+          <l><lb/>Coumo corduro ben seis vers et seis tirados!</l>
+          <l><lb/>Chascun dit sa petado, eh ben ! dirai la miou</l>
+          <l><lb/>Tout darnagas que siou.</l>
+          <l><lb/>D'abord taillur et puis troubaire,</l>
+          <l><lb/>Lou cher MAILLET, qu’es pas gournaou,</l>
+          <l><lb/>Mai pu leou finochou coumpaire,</l>
+          <l><lb/>Quittant leis gros ciseoux, l'aguio et lou dedaou,</l>
+          <l><lb/>De seis enciens patrouns renegant la guenio</l>
+          <l><lb/>A coupa soun talent su d'aqueou doou genio.</l>
+        </lg>
+        <ab><lb/>Ls. JOUVE, de Roquevaire.</ab>
+        <lg>
+          <l><lb/>Que fes la pluio et lou beou temps,</l>
+          <l><lb/>Espooussas oou malhur seis frescos gouttelettos;</l>
+          <l><lb/>Fremos, angis neissus de Dieou,</l>
+          <l><lb/>Et vouestro voix sera la voix deis dindoulettos</l>
+          <l><lb/>Qu'announço l'approcho doou nieou.</l>
+        </lg>
+        <ab><lb/>J.-B. GAUT, d'AIx.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>A Moussu Louis JOUVE, de Roquevaire,</p>
+        <p rend="heading"><lb/>Estudiant en dret, à z'Aix.</p>
+        <p rend="heading"><lb/>LOU POUETO.<fw type="digitisation-artefact"><lb/><lb/>a.bnf.fr/Bibliothèque<lb/></fw></p>
+        <lg>
+          <l><lb/>Ma Muso, levo-(i; lou souleou su la couello</l>
+          <l><lb/>Ven deja rescoouda lou timide quinsoun,</l>
+          <l><lb/>De lou veire lusi, lou verdet que tremouello</l>
+          <l><lb/>Su soun aoubae quia li canto uno cansoun;</l>
+          <l><lb/>Tout s'animo et reprend uno nouvello vido:</l>
+          <l><lb/>La flour beisso sa testo oou soufle doou mistraou,</l>
+          <l><lb/>L’angelus volo oou ciel, et prochi la bastido</l>
+          <l><lb/>En si batten leis flancs cascaregeo lou gaou;</l>
+          <l><lb/>La mar s’emblo agita soun aigo vagaboundo,</l>
+          <l><lb/>La velo en tremouelant s’enflo coumo un balloun,</l>
+          <l><lb/>Et lou gai pescadou, senso cregne soun oundo,</l>
+          <l><lb/>Retiro seis filets per prendré lou peissoun.</l>
+          <l><lb/>Anen, despacho-ti, siegues plus paressouso,</l>
+          <l><lb/>Mete ta bello raoubo, alisqu’un paou toun peou,</l>
+          <l><lb/>Que toun air siegué ſin et ta voix ben mouallouso;</l>
+          <l><lb/>Iou, vaou passa ma vesto et mettre moun capeou,</l>
+          <l><lb/>Puis touis dous anaren dedin la matinado</l>
+          <l><lb/>Veire aqueou beou moussu que troves tant charmant,</l>
+          <l><lb/>Et coumo va saouren li touquaren l'ooubado.</l>
+        </lg>
+        <figure/>
+      </div>
+    </body>
+  </text>
+</TEI>

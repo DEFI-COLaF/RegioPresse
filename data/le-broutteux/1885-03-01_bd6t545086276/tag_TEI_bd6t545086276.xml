@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545086276</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1885-03-01">1885</date>
+          <idno type="ARK">bd6t545086276</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545086276</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.2"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.5"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Un Numéro: 10 centimes</fw>
+        <fw type="runningTitle"><lb/>Numéro 136. (4me ANNÉE).</fw>
+        <fw type="runningTitle"><lb/>ABONNEMENTS:<lb/>payables d'avance<lb/>3mois. fr.1-50<lb/>6<lb/>Etranger, port en sus.</fw>
+        <dateline><lb/>DIMANCHE 1er MARS 1885.</dateline>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#swadesh-fr_pica-1241_0.5"><milestone unit="column" n="1"/><lb/>"Byades bánlses<lb/>qu'm homme d'espuri<lb/>achéterait.o<lb/>vIsE<lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="styled"><lb/>Adminis ration : FRERE-GLORIEUX, Imprimeur, rue de Lille, 18. — Rédaction : Jules WATTREUW, rue Desurmont, 31</p>
+        <p rend="heading"><lb/>La FIN du MoNDe</p>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>La fin du monde arrivera!</ab>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Alors on verra le soleil s'obscurcir,<lb/>et la lune ne donnera plus sa<lb/>lumière, et les étoiles du ciel<lb/>tomberont.<lb/></p>
+        <p><lb/>Ebé, v'la des jeux! ch'est la fin du<lb/>monde à l'année qui vint! Vous pinsez<lb/>qu’ch’est pou rire ? nin, non ch’est la pure<lb/>et sainte vérité, d'après chin qu'a dit Nos-<lb/>tradamus.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Vous allez dire : tchi qu'ch'est c'Nos-<lb/>tradamus? ébé accoutez :</p>
+        <p><lb/>Nostradamus, qui s'appelot d'sin véri-<lb/>table nom, Michel de Nostredame, étot<lb/>né natif de St-Remy (Provence) in l'année<lb/>1503 (inter nous, y a lommint qui n’a pus<lb/><lb/>ma à ses dints). Comme ch’n’étot po in<lb/>nochint, y s'a mis a étudii vin les gros<lb/>liffes et y a v'nu savant ! savant! qui étot<lb/>anstrut qu’au d'but de l'z’ongres. Ch'étot<lb/>inne célébrité, à l'époque, comme méde-<lb/>chin, astrologue, et prophète.</p>
+        <p><lb/>In 1555, y a publii à Lyon, in ovrache,<lb/>lommé, « Les Centuries » et ch'est la d'vin<lb/>qui a prédit cha chi :</p>
+        <p rend="labelled"><lb/>Quand Georges Dieu crucifiera,</p>
+        <list>
+          <item>Que Marc le ressuscitera,</item>
+        </list>
+        <lg>
+          <l><lb/>Et que Saint Jean le portera;</l>
+        </lg>
+        <p><lb/>Vla l'conte, Robert mon onque... Vous,<lb/>avez compris cha la ? Cha veut dire que<lb/>l'année qu'Saint Georges tchéra l'Vinder di<lb/>Saint, Pâques l'jour de Saint Marc, et<lb/>l'Saint Jean-Baptiste à l'Fête-Dieu, in pora<lb/>faire ses patchets.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Ebé, mes gins, vus n'avez qu'a wetti<lb/>sus l’calendri perpétuel du qu’les grandes<lb/>fêtes de l'année y sont martchis a l'avan-<lb/>che, vus verrez qu’l'année 1886, l'année<lb/>qui vint, quo : l'Vinderdi Saint y tché<lb/>Njour de St Georges, l’23 d’avril, Pâques<lb/>l'jour de St Marc, l'25 du même mos, ben<lb/>attindu, et l'Fête Dieu l’jour de St Jean-<lb/>Baptisse, l’24 de juin. Crac ! y n’d’a eu...<lb/>ch’est la fin du monde.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Ebé, in est propre!! quo qu’ché qu'vous<lb/>in dites? à vou motte?</p>
+        <p><lb/>Vus veyi d'ichi l'tableu? ah! mais,<lb/>ch'est qui n'a po d'quo rire, demen ? In<lb/>n'pora po vudi de s’majon sans attraper<lb/><lb/>inne étoile sus l’tête! in ara bel à overt<lb/>sin paraplu. Et tout d'inne in cœup, v'la<lb/>du fu qui vude de terre et vous êtes grii<lb/>comme in pourcheu. Ou ben l'pavé y<lb/>s’overt et vous muchi d’vin comme inne<lb/><lb/>Quenecque qu’ill' tché vin in arqueduc... et<lb/>Sus, tchan qu’in tra tertus ingloutis, l’mer<lb/>vernera passer par deseur tut, prope<lb/>l'même qu'inne femme qu'ill' jette inne<lb/>sellée d’eu pou répommer sin trottoir et<lb/>pus ni vu, ni connu, j’t'embroulle, n, i, ni,<lb/>ch'est fini ! bonsoir la compagnie.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Saclé vingt non de quisse, tchan qu’in<lb/>y busie ben, y a rire et rire, mais cha chi<lb/>ch'n’est pus rire. Mais, à dire la vérité, y<lb/>a d'quo à s'douter qu'cha va beteu finir,<lb/>du train qu’y va euch’teur, vu qui est<lb/>dit que ch’étra « l’abomination de la dé¬<lb/>solation, les droits du sang seront oubliés,<lb/>les frères combattront contre les frères,<lb/>on ne verra plus que meurtres, rapines,<lb/>etc, » et à vou motte que ch’n’est po<lb/>l'quart d’heure, qui est arrivé? In vot des<lb/>dynamitards qui font sauter d'z'établisse-<lb/>mints tout intir du qui périt inne masse<lb/>de gins. Vus n’avez qu’a overt les jour¬<lb/>nals, ch’n’est foque : suicides, tuaches,<lb/>assazins et tut la bertantaine, sans compter<lb/>la djerre qu’ill' n'in fait disparaîte inne<lb/>quantité. Vus veyi les gins, à queminchr<lb/>pa les femmes, tuer l'z'hommes à cœups<lb/>d'révolver prope l’même que si y tirottent<lb/>in carton, vin in salon d'tir à la foire. Et<lb/>des voleries, des trucs de filous, des trim-<lb/>belmints d’terre d’tus les côtés, est ce<lb/>qu’in n’a jomais vu des jeux essin, d’pus<lb/>que l'monde est monde ? Aussi, c’est pou<lb/>cha qui porot ben arriver qu'Nostradamus<lb/>arot dit la vérité.</p>
+        <p><lb/>In peut tertus qu'minchi à faire sin<lb/>patchet : que sti qui est in train de s’cas-<lb/>ser la tête pou s’inrichir, bâtir, ou n’im-<lb/>porte quo, qui busiche que l’année qui,<lb/>vint y li faura tchitter ses briques et ses<lb/>doupes, y n'a po ni cric ni crac ch'est<lb/>essin. Que sti qui a chuchi d’l'argint aux<lb/>dépins de l’z’autes qui s’apprête à faire<lb/>sin conte, y li va folloir passer à la glace<lb/>comme qu’in dit in français. Que sti qui<lb/>fait méchant menache qui faiche ben vite<lb/>la paix inveuc s’créature pasque l’menache<lb/>tra beteu jus d'l'achelle pou toudis et que<lb/>sti qui a l’invie d'rire acor in momint qui<lb/>acate hardimint l’Broutteux, pindant qui<lb/>est temps, y va fauloir chirer ses bottes<lb/>et faire sin patchet, l’antechrist va arriver.<lb/>Y n'a n'in d’avanche de s’butchi l’tête<lb/>conte l’mur ch'est essin, in tous cas : ben<lb/>faire et rin crainte, et qui n’d'euche po in<lb/>qui vinche m'dire, si in s’ertrouve in jour<lb/>d'l'aute côté: saclé Broutteux! te n'savos<lb/>nin l'dire que ch’étot beteu la fin du<lb/>monde ? j'li dirai : j'l'ai prévenu lommint<lb/>assez à l’avanche et sti qui s’sinto morveux<lb/>y n’avot qu’a amoutchi sin nez. V"la<lb/>Pete... bon.</p>
+        <ab><lb/>JULES WATTEBUW.</ab>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><lb/>FIL TÉLÉGRAPHQUE SPÉCIAL<lb/>DU BROUTTEUX<lb/>Agence Havaque</ab>
+        <figure/>
+        <p rend="styled"><lb/>Kartoum, 14 décembre 1884.<lb/>Adieux de Gordon</p>
+        <p><lb/>C'en est fait de nous. J'attends la catas-<lb/>trophe dans dix jours. Il n’en aurait pas<lb/>été ainsi si le parlement anglais avait<lb/>écouté le Broutteux.</p>
+        <p><lb/>Mes compliments à ce cher Watteeuw.</p>
+        <ab><lb/>Gordon.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>L'MARIAGE DE RIGAUBERT</head>
+        <p rend="labelled"><lb/>(suite)</p>
+        <ab type="head"><lb/>L'BOURGUEMESTRE</ab>
+        <p><lb/>Mitche Kiberlock, prenez-vous pour<lb/>ton époux... (l'porte s'ouvert d'in cœup<lb/>n'pid, Nini ill' rinte inveuc in pistoulet.)</p>
+        <ab type="head"><lb/>NINI</ab>
+        <p><lb/>Ah ! je l'savos bien qu'j'aro arrivé à<lb/>temps... Tiens, grande latte, avale cheulle<lb/>pilule, ti... pan ! (Il' tire après Mitche.)</p>
+        <ab type="head"><lb/>MITCHE</ab>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>(IIl' tché vin les bras du garde-champête)</p>
+        <p><lb/>Oh !io, 10. Ze suis morue ! (Y sautent<lb/>tertus sus Nini).</p>
+        <p rend="heading"><lb/>LE GARDE CHAMPETE</p>
+        <p rend="labelled"><lb/>(Inveuc Nini vin ses bras).</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.6"><lb/>Au nom de la loi, ze vous t'arrête.</p>
+        <ab type="head"><lb/>NINI</ab>
+        <p><lb/>Viens, ichi, ti flahutte. (Il' se met à<lb/>jeuer de l'chavate, mais ill' tché à terre et<lb/>y font tertus au moncheu.)</p>
+        <ab type="head"><lb/>L'BOURGUEMESTRE</ab>
+        <p><lb/>Vela un noce, ze l'as jamais acor vu la<lb/>parelle.</p>
+        <ab type="head"><lb/>MONSIEUR FADASSE</ab>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Ah ! pourou que cela ne retarde pas<lb/>L'instant sacramentel de notre repas.</p>
+        <ab type="head"><lb/>L'MA MÈRE RIGAUBERT</ab>
+        <p><lb/>Y n's'agit po d'tout cha, y faut wetti du<lb/>qu'Mitche ill' a été amoutchi.</p>
+        <ab type="head"><lb/>MITCHE</ab>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Ze ne pas rien sentir... ze l'as pas de<lb/>mal nulle part, ma petite Ligoberr.</p>
+        <ab type="head"><lb/>L'BOURGUEMESTRE</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>On va continuer le cérémonie.</p>
+        <ab type="head"><lb/>GASTON (chantant)</ab>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Ohl flâte alors, pour la cérémonie!<lb/>Tra, la, la, la, la, la, la,</p>
+        <ab type="head"><lb/>L'BOURGUEMESTRE</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Monsieur Rigaubert, si vous te veux<lb/>venir ici, près de table.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.6">
+        <head><lb/>RIGAUBERT</head>
+        <p><lb/>J'sus contint, mais y n'faut po l'laichi<lb/>aller, savez, pasqu’ill' va erqueminchi.</p>
+        <ab type="head"><lb/>L'BOURGUEMESTRE</ab>
+        <p><lb/>Soyez tranquille le garde-zampêtre y va<lb/>conduire à de prizon.</p>
+        <ab type="head"><lb/>Le GARDE CHAMPÊTRE</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Avec l'assistance de ces Monsieurs, s'il<lb/>vous plaît.</p>
+        <ab type="head"><lb/>NINI</ab>
+        <p><lb/>Vous n'serez point d'trop. J'maronne<lb/>de n'point avoir esquinté c’grand dada.</p>
+        <ab type="head"><lb/>L'BOURGUEMESTRE</ab>
+        <p><lb/>Mitche Kiberlok, prenez vous pour ton<lb/>époux, Rigaubert ici présent?</p>
+        <ab type="head"><lb/>MITCHE</ab>
+        <p><lb/>Ia, ze suis bien contente.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Et mi j'paie la goutte.</p>
+        <ab><lb/>(A suivre).</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>BROUETTE LOCALE</head>
+        <p><lb/>In a perdu: Inne petite liche à poils ras,<lb/>noirte, inne grante liche poil gris, inne blouque<lb/>d'orelle in or et in paraplu marron.</p>
+        <p><lb/>In a treuvé : Inne piche quarante sus, inne<lb/>quemiche d'homme et in béret.</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>te</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Appel à les bourleux.<lb/>Tchi qui veut ristchi d'gagni inne belle jour-</p>
+        <p><lb/>née, qui voiche à l'Brasserie du Globe, à Rou-<lb/>baix, du qui tra offert, l'dimanche premi<lb/>d'mars et l'dimanche d'après, l'8, in grand<lb/>jeu d'bourle à l'platine. 1,900 francs d'prix.</p>
+        <p><lb/>1er prix, 200 fr. ; 2° 150 fr.; 3º, 110 fr.; 4°,<lb/>100 fr.; 5º, 80 fr.; 6º, 65 fr.; 7º, 50 fr.; 8⁰, 45 fr.;<lb/>9o 40 fr.; 10⁰, 35 fr. ; 11° 30 fr.; 12o, 25 fr.;<lb/>13o, 20 fr.; 14º, 20 fr.; 15e, 15 fr.; 16o, 10 fr.;<lb/>17, 5 fr.</p>
+        <p><lb/>Qu'in se l'diche.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.4">
+        <ab><lb/>Ebé, j't'ermercie.<lb/>— Ah! je n'sais po si l'étchelle tra<lb/>grande assez.</ab>
+        <ab type="head"><lb/>t</ab>
+        <p><lb/>Vin l'z'invirons d'Paris, à l'barrire, in copa-<lb/>gnon d'Tourco qui pourmenot, y a vu inne<lb/>affiche essin conte l'mur d’in cabaret:</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>« Bal champetre, rue de la Lune, au qua¬<lb/>» trième, sur le derrière. Prix du billet d'en¬<lb/>» trée pour un cavalier et une dame, 10<lb/>» centimes, que l’on pourra consommer en<lb/>» rafraichissements dans l'intérieur de la salle<lb/><lb/>» tels que petits pains, flûtes et autres liqueurs<lb/>» fraiches. La salle est parfaitement illumi-<lb/>» née; on invite les amateurs à ne point trem¬<lb/>» per leurs pains dans les lampions, ainsi que<lb/>» cela est arrivé au bal de dimanche dernier. »</p>
+        <p rend="labelled"><lb/>— Ouais, Madame, y dit Mathurin,<lb/>ajotchi in cœup, j'vins.</p>
+        <p><lb/>Et y tcheur tous ses pus rate, pour aller<lb/>dépinte l'étchelle qui rapporte d'sus s'n'é-<lb/>paule.</p>
+        <p rend="labelled"><lb/>- Du qu'ch'est qui faut bouter c'cleu,<lb/>Madame?</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>— Bé, la en haut, contre la fenêtre du<lb/>premier.</p>
+        <p rend="labelled"><lb/>— Si, si, essayez toujours.</p>
+        <p><lb/>Mathurin y grippe qu’in heut et y s’met<lb/><lb/>tout drot sus l'derni boujon, y étot au<lb/>coupet... in veyot s’maronne tronner, inne<lb/>mioche, pasque Mathurin y n’est po fort<lb/>franc... cra, cra, craque, bam! l’étchelle<lb/>ill' s’overt, Maturin y brandelle et y tché<lb/>sus l'deu à les pids d'Madame, qu'ill' se<lb/>met à crii :</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Au s'cours! au s'cours! ébé, bé, bé,<lb/>bé. Mon Dieu que malheur! de l'eau! du<lb/><lb/>vinaique!</p>
+        <p><lb/>Mais hureusemint, Mathurin y n'étot<lb/>nin mort... y s'erleffe inne mioche et y<lb/>overt ses is in faijant : fûu! fûu!</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.6"><lb/>— Vous vous êtes fait mal, Mathurin?<lb/>ill' dit Madame.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Nin, non... au contraire, y répond,<lb/>l'domestique.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Enfin, Dieu vous a fait une belle<lb/>grâce.</p>
+        <p rend="labelled"><lb/>— Quo? vous appelez cha inne belle<lb/>grâce, vous Madame? y dit Mathurin, y<lb/>n'm'a seulemint po fait grâce d'in boujon.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_hat_0.5">
+        <head><lb/>INNE BELLE GRACE</head>
+        <p rend="labelled"><lb/>— Mathurin, v’nez un peu avec votre<lb/>échelle pou mettre un clou ici dans l’mur,<lb/>ill' dit Madame Clouchoire à sin domesti-<lb/>que.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.7">
+        <head><lb/>LIBERTÉ !</head>
+        <p><lb/>Djustin y a in garchon qu’in appelle<lb/>Liberté, y œuff'tent insonne vin les pous-<lb/><lb/>sires à l'même majon, si ben que l'mon<lb/>père y a toudis l’œil sus la flotte, comme<lb/>in dit, et Liberté n’a qu'a ben s'tenir.</p>
+        <p><lb/>Mais, quoqu’cha y n’a rin à dire, y fait<lb/>ben sin serviche, l’niche du tchin est<lb/>toudis ben nettii, proper mint, y n’a jomais<lb/>rin qui traigne à l'intour.</p>
+        <p><lb/>Si ben, qui faut vous dire, que l'tchin<lb/>est amisse inveuc inne glaine qu’ill' vint<lb/>faire à part vin sin telleu et l'premi cœup<lb/>djeule est acor à donner (in vot par la<lb/>qu’les bêtes y montrent l'eximple à les<lb/>gins, ené?)</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Mais v'la t'y po qu'jeudi passé, Liberté<lb/>y treuffe in œeuf vin l’niche du tchin<lb/>habile ! habile ! c’garchon grippe quatte à<lb/>quatte l'z’émontés pour aller trouver<lb/>Djustin, in criant:</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>– Min pèrel min pèrel l'ichin y a<lb/>pondu in aufi</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>L'RO ET L'REINE</head>
+        <p><lb/>Pire, qu'in appelle toudis Sans-Orelles<lb/>pasqu’y n’d’a beteu aussi grandes que des<lb/>plats à barpe, ch’est in chaveti qui reste<lb/>inveuc s’femme, l'grosse Purificate, vin<lb/>inne petite cambuche, tout du long de<lb/>l'vo d'cayeux, qu’ill' va au gris mouchon.</p>
+        <p><lb/>Du matin, à bonne heure, d’vant que<lb/>l'diabe n'euche bouté des cornes, Sans-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

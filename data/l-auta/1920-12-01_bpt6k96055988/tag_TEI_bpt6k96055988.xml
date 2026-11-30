@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k96055988</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1920-12-01">1920</date>
+          <idno type="ARK">bpt6k96055988</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k96055988</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pap_0.8"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>NOUVELLE SERIE No 32</fw>
+        <dateline><lb/>Décembre 1920</dateline>
+        <ab ana="#zabanshenas_pap_0.8"><milestone unit="column" n="1"/><lb/>Que bufo un cop cado mes<lb/>ORGANE DE LA SOCIÉTÉ<lb/>Réunion générale mensuelle le 18 Décembre, à 8 h. 30<lb/>du soir, à la Chambre de Commerce Franco-Espagnole. —<lb/>Entrée : Allees Jean-Jaurès, 3.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>LES TOULOUSAINS DE TOULOUSE</p>
+        <p rend="styled"><lb/>Ce Bulletin et les similaires sont à conserver et à relier dans la série de<lb/>L'Auta dont ils font partie intégrante.</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>Ordre du jour: Causerie de M. le Dr Levrat, Mestre en<lb/>Gai-Saber:</p>
+        <p rend="heading"><lb/>L'École Néo-Romane.</p>
+        <p><lb/>La semaine après, le Dimanche 26 Décembre, la Société<lb/>visitera la grande Salle de Peinture au Musée des Augus¬<lb/>tins, sous la direction de M. Rachou, Conservateur du Musée.<lb/>Rendez-vous à 10 heures précises, devant la porte, rue Alsace.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>La Vie de la Société</head>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>REUNIONS</ab>
+        <p rend="labelled"><lb/>27 Novembre. — Présidence du M. J.-R. de Brousse, président.<lb/>M. Maurice Boyé fait une Conférence sur :</p>
+        <p rend="labelled"><lb/>Le P. Venance Dougados, Moine, Poète, Soldat.</p>
+        <p><lb/>Jean-François Dougados. en religion Frère Venance naquit à<lb/>Carcassonne le 12 août 1763. Capucin, on le retrouve successive-<lb/>ment à Béziers, Toulouse et Rodez.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

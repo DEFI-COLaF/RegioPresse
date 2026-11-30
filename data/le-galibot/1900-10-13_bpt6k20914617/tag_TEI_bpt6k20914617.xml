@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Galibot</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k20914617</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Galibot : journal humoristique et littéraire de la région minière rédigé en français et en patois du Nord</title>
+          <publisher>[s.n.] (Denain)</publisher>
+          <date when="1900-10-13">1900</date>
+          <idno type="ARK">bpt6k20914617</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k20914617</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="mmm">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_kok_0.7"><catDesc>Langue « kok » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-20" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>1" Année. </fw>
+        <note type="handwritten"><lb/>Emues Vicser dins CoeR</note>
+        <note type="handwritten"><lb/>Lenaris le 13 Octoby 1900</note>
+        <ab><milestone unit="column" n="1"/><lb/>No 8 Du 13 au 27 Octobre 1900.</ab>
+        <ab><milestone unit="column" n="3"/><lb/>Le No: 5 Centimes</ab>
+        <p rend="heading"><lb/> E<lb/><lb/><lb/>Cale</p>
+        <p rend="heading" ana="#zabanshenas_frp_0.6"><lb/>Journal humoristique et Littéraire (Rédigé en Français et en Patois)</p>
+        <p rend="heading"><lb/>EA RÉGION MINIÈRE ET MÉTALLURGIQUE DU NORD.</p>
+        <ab><lb/>ABONNEMENTS: 1 fr. 50 par an.<lb/>La reproduction des articles inédits est<lb/>interdite à moins d'autorisation.</ab>
+        <ab><lb/>ADMINISTRATION:<lb/>à l'Imprimerie -Papeterie E. VINSTOCK<lb/>4, rue de la Station, 4,<lb/>à DENAIN (Nord.)</ab>
+        <ab><lb/>Directeur: E. VINSTOCK<lb/>4, rue de la Station, 4.<lb/>DENAIN (Nord.)</ab>
+        <p rend="styled"><milestone unit="column" n="2"/><lb/>Les manuscrits ne sont pas rendus.<fw type="digitisation-artefact"><lb/>ource gallica.n.fr/ Bibnoteque nationale de France</fw></p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_pica-1241_0.9">
+        <head><lb/>L'Capitaine des Pompiers</head>
+        <figure type="decoration"/>
+        <p><lb/>Y avot dins l' temps, dins un villa-<lb/>che pas lon d’ichi, un capitaine des<lb/>pompiers qui s’appelot Ducasque</p>
+        <p><lb/>Monsieur Ducasque exerçot l’com¬<lb/>merce ed boucher. — Margré tout's<lb/>les occupations d'sins métier, i trou¬<lb/>vot cor moïen d’rimplir ses ſonctions<lb/>d'capitaine avec un zèle qui faisot<lb/>T'admiration dé s' compagnie.</p>
+        <p><lb/>in peuvot dire qué ch' étot un offi-<lb/>cier modèle, à qu'vau d'sus l'réguel-<lb/>mint, et n’connaissant qué l’service.</p>
+        <p><lb/>Presqué tous les diminches, i ras-<lb/>semblot ses hommes pour les faire<lb/>manœuvrer.</p>
+        <p><lb/>Vermillon, l' peintre bin connu<lb/>(surtout comme carottier), vénot qua¬<lb/>simint tous les samedis trouver Du-<lb/>casque dins s’bouch'rie pou tâcher<lb/>de s'faire eximpter pou l'service du<lb/>diminche.</p>
+        <p rend="labelled"><lb/>— Capitaine, i m' s' ra cor impossi-<lb/>ble d'aller d'main à l'manœeuvre. J'sus<lb/>obligé de..</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>— Impossible, m'n'ami, tertousse<lb/>égaux ; jé n'connos qué l'réguelmint,<lb/>mi.</p>
+        <p rend="labelled"><lb/>— Chest qué...</p>
+        <p rend="labelled"><lb/>— Ta, ta, ta, ... Inutile, j'vous dis.</p>
+        <p><lb/>Pis Vermillon, cangeant d’con-<lb/>versation:</p>
+        <p rend="labelled"><lb/>— I m'faudrot un rosbif, là, pou<lb/>d'main.</p>
+        <p rend="labelled"><lb/>— Ah! j'ai justémint un biau mor-<lb/>ciau pou vous, dit Ducasque. Combin<lb/>qu'i vous in faut?</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>— Deux kilogs, deux kilogs et<lb/>d' mi... I m' faurot aussi...</p>
+        <p><lb/>Ducasque tout in décopant l'ros-<lb/>bif:.</p>
+        <p rend="labelled"><lb/>— Ch'est qu'in est fort sévère pou<lb/>les pompiers .. L'minisse.. les der-<lb/>nières circulaires...</p>
+        <p rend="labelled"><lb/>— I m' ſaurot aussi, monsieur Du-<lb/>casque, un kilog au bin deux pou<lb/>fair' des boulettes et eune livre de...</p>
+        <p><lb/>Ducasque subtil'mint:</p>
+        <p><lb/>-- Si cha n'dépindot fauque ed<lb/>mi .. Mais vous comperdez .. Infin<lb/>j'tach' rai d'arringer cha...</p>
+        <p><lb/>Mais ch'est bon pou un cop, vous<lb/>savez.</p>
+        <p><lb/>Ducasque r'conduisant Vermillon</p>
+        <p rend="labelled"><lb/>— A r' voir, monsieur Vermillon...<lb/>N' vénez pas d'main à l' manœuvre,<lb/>savez !... Bah! nous in verrons à<lb/>bout!</p>
+        <p rend="heading"><lb/>T TT+T++T+</p>
+        <ab><lb/>J. BARETTE.</ab>
+      </div>
+      <div>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_wln_0.6">
+        <head><lb/>LCANTEU ET S'FEMME</head>
+        <ab ana="#zabanshenas_kok_0.7"><lb/>A mon ami Jehan LILAS</ab>
+        <ab><lb/><lb/><lb/>Queull' bell' soiré 'tout d'même! On l'avot acclamé,<lb/>Erdémandé, bissé, — s'i a un diape à dire! ..<lb/>I't tous les gins d'Fiv's-Lille i l'avott'nt surnommé,<lb/>Li, si modest' pourtant ! — l'quaterrièm' cord' del lyre !<lb/>h ! queu souv'nir ! Queu bruit ! Et dins l's applaudiss'mints,<lb/>On li'avot apporté des bouquets d'sus l'estrate;<lb/>Des homm's in buss' venott'nt pou liserrer les mains!<lb/>Et li, vraimint heureux, riot, l'brav comarate !...<lb/>Pis, dins l'fond on avot fait buquer les bouchons:<lb/>Tou l'vie ed micux, les gins l'avott'nt monté su l'tape<lb/>Comme un bon Dieu ! Tout l'mond' cantot,— faux! — ses canchons,<lb/>I'ndant qu'i ressuot ses godillets su l'nappe!<lb/>A minuit, i rallot à s' coron, un peu saoûl!<lb/>— (Pou s'soùler d'umps in temps, on n'offins' mi' personne!)<lb/>L' b'elle crluijot dins l'nuit, aussi fièr' qu'un nué sou.<lb/>— L' président avot dit : « Nous s'inrirons insonne!»<lb/><lb/>Est l'canteu marchot l'mieux qu' i pouvot, tout honteux,<lb/>Butant ses gamb's aux murs, n'pariant point pus qu'eun' planque:<lb/>(in arot vraimint dit l'tiot Bâtiss P'erbouteux, —<lb/>Si trist' que l' président, n' povant pas taire es' lanque,<lb/>1l'mande: «Est-c' qué l' champann' qu'nous avons bu n'pass' point!...<lb/>Et voudrot' -vous d'aller quéqu'part, dans eun' ruelle ?...<lb/>« — Eh ! non, répond l'canteu !! J'vous r'merci : j' nai point b'so'n:<lb/>J'rins' scul'm'int qu'à ch l'heur' chi, ch'est tard, et m'iemme ronfelle,<lb/>In s' moquant bin d'la lune et del couleur des cieux ... »<lb/>— Qu' cha fait ! Nous l'révill'rons in faisant du tapache !...<lb/>C’n'est rien d'cha! Vous n'avez point peur du voisinache ?...»<lb/>— C' n'est point pou l'bruit, qu' jai peur, dit l'autr'! C'hest pou<lb/>[mes yeux<ab><lb/>Un ex-zeph.</ab></ab>
+        <p><lb/>lives-Lille, Octobre 1900.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>SGENES DE LA RUE</head>
+        <p><lb/>A Denain-Min's, in train vient d'arriver.</p>
+        <lg>
+          <l><lb/>Fonflit sous Ppoids d'cun' grosse valis qu't porte. —</l>
+          <l><lb/>Un pauf gamin, minape et déloqu'é,</l>
+          <l><lb/>In suppliant démand' aux femm', aux hommes:</l>
+          <l><lb/>«Monsieur, Madame, i n' faut rien vous porter ?»</l>
+          <l><lb/>L'monsleur bin mis s'arréte ed' d'vant l' bonhomme.</l>
+          <l><lb/>Donne es' s'val's' et dit: «Su's-moi, mon p'tit</l>
+          <l><lb/>L'tiot prind l'paquet, contint, riant dé s'veine,</l>
+          <l><lb/>Quat sous c'dringuell !. Mais ch'est pus lourd qué li. —</l>
+          <l><lb/>I' march', i queurt, s'arrête, arprind s'n'haleine...</l>
+          <l><lb/>Et, pu avant, monsieur marche en flânant....</l>
+          <l><lb/>In s'artournant, i vot l' gosse in arrière,</l>
+          <l><lb/>R' vient su ses pas, faché, in bertonnant,</l>
+          <l><lb/>Arrif' su'ltiot, prind eun' mine in colèr e</l>
+          <l><lb/>In li d'sant: «March'! donc c'est dégoûtant!»</l>
+          <l><lb/>Mais l'tiot répond, posant l'valise à tierre:</l>
+        </lg>
+        <p><lb/>Les gins desquind in s'dirigeant su l'porte.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.9"><lb/>Un grand monfieur, bin mis, l'air énervé,</p>
+        <list>
+          <item>«Port' lé ti-mêm", sacré grand fainéant!»</item>
+        </list>
+        <ab><lb/>V.RITAS.</ab>
+        <ab><milestone unit="column" n="1"/><lb/><lb/>L'PORTEU D'PACUETS <lb/>-</ab>
+        <ab><lb/>ougumBqeale de</ab>
+        <pb facs="0003.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>Beaux Arts</head>
+        <p><lb/>Nous exposons à la Librairie Vinstock<lb/>[Bureaux du Galibo:] un charmant paysa-<lb/>ge dû au pinç au d'un enfant de Denain,<lb/>M. Lucien Daubresse, peintre décorateur<lb/>de l'Opéra et plus'eurs fois exposant au<lb/>S</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p rend="labelled"><lb/>Donain. — Abondence de théitres<lb/>ne nuit pes! — A l'oscaion de la «du-<lb/>casse », le grand ThÂtre Dramat'que de<lb/>M. Olvier fils, ex-d'recteur des Théa res<lb/>de Charleroi, Armentières, Doullens, Bé¬<lb/>thune, et,, s'installera dans notre ville et<lb/>donnera, avec une troupe no breuse com¬<lb/>posée d'arcistes de premier ordre, le drame,<lb/>la comédie et le vaudeville. Un grand<lb/>succès, b'en justifié, l'attend chaque soir.</p>
+        <p><lb/>Répondez, tonnerre de Brest? Pour-<lb/>quoi n'avez-vous pas brossé vot' capote?<lb/>Voulez-vous me répondre?</p>
+        <p rend="labelled"><lb/>— Mon capitaine, je....</p>
+        <p rend="labelled"><lb/>—. Hein !... ah ! j'vous prends en dé¬<lb/>fau et vous osez rouspéter !.., Vous aurez<lb/>quatre jours de plus, pour vous apprendre<lb/>à vous taire !... Marquez, fourrier! Voilà<lb/>des gens qui sont en tort et qui ont encore<lb/>le toupet de répiiquer!</p>
+        <ab><lb/>J. MOUSSERON<fw type="digitisation-artefact"><lb/>Soucuoque nationale de France</fw></ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_pica-1241_0.9">
+        <head><lb/>Souv'nir du régimint</head>
+        <figure type="decoration"/>
+        <p><lb/>Nous étotes in grands' manœuffes.</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>L'régimint étot cantonné à Noyelle, et<lb/>toute m'section étot logés dins cune gran-<lb/>ge</p>
+        <p><lb/>In veyant qu'in étot incore toudis r'kéhu<lb/>dins un hôtel sans draps, in avot dépouré<lb/>chacun ses loques à l'va-vite ; pis in étot<lb/>parti boire des pintes, jusqu’a l’heure<lb/>d'aller s'couquer. Si bin qu’au soir, m’co¬<lb/><lb/>marate Louvtout fils, (del Bacqueterie), et<lb/>mi, querqués d'enne légère pronne, nous<lb/>introns dins l'cinse dùssqué les autes<lb/>comarates étotent déjà rétindus pour dor-<lb/>mir. I in avot d'pus l'porte d'intrée jus-<lb/><lb/>qu’au fond.</p>
+        <p><lb/>I faisot noir là d' dins comme dins un<lb/>four, et nous v' à obligés d'imgamber pa<lb/>d'zeur les autes pour nous trouver eune<lb/>plache. Vous comperdez bia qu'il étot<lb/>diffic le dé n'point marcher sur des bras et<lb/>des gambes. Aussi fallot intindre crier:</p>
+        <p rend="labelled"><lb/>— Alo, fainévyt !</p>
+        <p rend="labelled"><lb/>— Fa's attintion à ti, espèce de bleu!</p>
+        <p rend="labelled"><lb/>— Aio !in io! j'eros qué tpied traverse<lb/>é m'vintre, L'dernier individu qui v'not<lb/>d'erier, avot tell mint du mau, qu'i nous<lb/>lance un cop d'poing etnousinvo dinguer,<lb/>mi et m'comarate, sur un mancheau d'fa-<lb/>gots, quiis' trouvot près del grand'porte.<lb/>I n'faisot point là tout à fait aussi douche<lb/>que sur un mat'las d'pleumes. Mais nous<lb/>faisons contre mauvaise, fortune, bon cœeur,<lb/>et nous nous indormons sur les ramures<lb/>in nous rimmonchlant l'un conter<lb/>l'aute.</p>
+        <p><lb/>L'nuit alle s'est a peu près bin passie.<lb/>In dormot eune demiheu:e ; p's, quand<lb/>in s' sintot ingélé d'frod, in sortot del<lb/>grange, et in piquot un pas d' gymnast'-<lb/>que pindant eune aut' démi-heure. Aussi-<lb/>aôt récauffés, in rintrot s’ercoucher! Vous<lb/>veyez-bin qu'nous n’avottes point trop<lb/>d'misères!</p>
+        <p><lb/>Infin, v'I r'rével.</p>
+        <p><lb/>In s' liève, raides comme des palissartes,<lb/>et in s'in va s'placher in rang tout près<lb/>d'no compagnie déjà à tro quarts rassem-<lb/>blée.</p>
+        <p><lb/>Louvtout et mi, nous étottes fraiches<lb/>comme des saur. ts camous.és ! L' basd'no<lb/>capote étot incore crotté comme l'arrière.<lb/>train d'un monten, et les pleumes ed fa¬<lb/>gots d'noyore'lleis avottent impriné des<lb/>zig-zags su nos figures!</p>
+        <p><lb/>In peut dire qué nous ét ottes à croquer!</p>
+        <p><lb/>L'capitaine, qui nors ermarque tout<lb/>d'suite, nous d't comme cha :</p>
+        <p rend="labelled"><lb/>— D'tes-donc, vous autres, où étes-vous<lb/>allés pour vous croter de la sorte? Regar¬<lb/>dez-moi ça ! Vous êtes dégoûtant?</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>— Fourrier, marquez quatre jours de<lb/>salle de polce à ces deuxsas.</p>
+        <p rend="labelled"><lb/>— Oui, mon capitaine.</p>
+        <p rend="labelled"><lb/>— Pourquoi, r'prind core el capitaine,<lb/>n'avez-vous pas brossé vos effets?</p>
+        <p rend="labelled"><lb/>1</p>
+      </div>
+      <div ana="#zabanshenas_fr_0.6">
+        <pb facs="0004.xml"/>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Solo de trombone</p>
+        <p rend="heading"><lb/>MONOLOGUE</p>
+        <p rend="styled"><lb/>(Le soliste se présente sur la scène<lb/>avec son instrument comme s'il allait<lb/>iouer. Il salue, s'approche de son pu¬<lb/>pitre, ouvre son cahier et prend la<lb/>position voulue, le tout pour faire<lb/>supposer au public qu'il ra commen-<lb/>cer. Il se penche sur sa musique.)</p>
+        <p><lb/>Sapristi ? c'est un morceau pour mando-<lb/>line qu'on m'a mis là! La Prière d'une<lb/>vierge!» Et moi je dois jouer une fantaisie<lb/>fur Lakmé. C'est regrettable! (Il cherche<lb/>dans un paquet de musique).</p>
+        <p><lb/>Ah! la voilà, la fantaisie sur Lakmé. (II<lb/>la pose sur son pupitre et l'ouvre).</p>
+        <p><lb/>C’est drôle! chaque fois que je veux jouer<lb/>en public, il m’arrive quelque chose.</p>
+        <p><lb/>Ainsi, tenez... (Il pose son instrument).<lb/>L'année, dernière j'étais dans le midi, je<lb/>devais jouer un grand morceau de concert;<lb/>justement la fantaisie que je vais jouer...<lb/>Je ne sais que celle-là. Au moment<lb/>de commencer, mon instrument retes<lb/>introuvable; un mauvais plaisant l'avait<lb/>réexpédié par le chemin de fer, à mon<lb/>adresse à Guigneville-en-Caux - et en port<lb/>dû ! Je l'ai retrouvé cu rentrant!. Il m'at¬<lb/>tendait tranquillement chez moi !..</p>
+        <p><lb/>Un autre jour, dans une ville d'eaux, je<lb/>devais jouer aussi une fantaisie: Tenez,<lb/>la fantaisie sur Lakmé.. Je nesais que celle¬<lb/>là; je crois vous l'avoir dit. Arrivé sur la<lb/>scène, comme maintenant, j’essaie vai-<lb/>nement de tirer des sons de mon instru¬<lb/>ment: Il ne veut rien dire... Je me dis:<lb/>Bah ! tout à l'heure il sera mieux disposé ;<lb/>pas du tout... J'essaie de nouveau, rien!<lb/>Singulier, n’est-ce pas? On avait mis un<lb/>oignon dedans.. Un oignon! Est-ce ridi-<lb/>cule ? Est-ce de mauvais goût ? Il y a<lb/>vraiment des gens qui se croient de l'esprit<lb/>et qui n'en ont pas, ou, du moins, qui n'en<lb/>ont pas beaucoup!</p>
+        <figure type="decoration"/>
+        <p><lb/>Tenez encore ; il y a deux mois j'étais<lb/>en Suisse, je devais encore figurer dans un<lb/>concert, toujours avec lui (désignant son<lb/>instrument), ça va sans dire. Nous som.<lb/>mes des inséparables... J'arrive sur la<lb/>scène, je veux conmencer ma fantaisie<lb/>sur Lakmé. Je crois vous avoir dit que je<lb/>ne sais que celle-là. Impossible de lire la<lb/>musique... Je me frotte les yeux. Ce<lb/>n'était plus ma fantaisie, mais plus du tout.<lb/>C'était de la musique.., mais ce n'était<lb/>pas de la musique... Bref, je me dis : Je<lb/>vais tâcher de jouer de mémoire: Ah!<lb/>ouiche ! Impossible. J'examine le morceau<lb/>de nouveau ; on l'avait retourré. Il avait<lb/>toutes les clés à droite, les pieds en l'air<lb/>et la téte en bas, évidemment ; une posi-<lb/>tion bien génante. Alors, vous compre¬<lb/>nez, c'était illisible! On m'a hué d'une<lb/>façon abomir able, et pourtant il n'y avait</p>
+        <note>
+          <p rend="styled"><lb/>Denam. - Imprimene du GAIIBOT, 4, rue de la Station, Denain. Le Dírecteur-Gérant, E. Victor VINSTOCK.<lb/>pas de ma faute., C'était encore un malin<lb/>de village qui m’avait joué ce tour là !</p>
+        </note>
+      </div>
+      <div type="article-continued">
+        <p><lb/>Mais je cause, je cause... Je vous deman¬<lb/>de mille pardons ! Je vais commencer, il<lb/>est temps (avec un sourire) Vous ſiniriez<lb/>par croire que je suis venu vous dire<lb/><lb/>un monologue (il reprend son instrument<lb/>et s'adressant à lui) : Ah !Pauvre ami, que<lb/>de succès nous avons remportés ensem-<lb/>ble, l'un portant l'autre... Allons, assez<lb/>de sentiment.</p>
+        <p><lb/>Je commence... (au public) Tenez, je<lb/>parie que ça ne va pas encore marcher...<lb/><lb/>Chaque fois que je n'ai pas pu jouer j'avais<lb/>comme un pressentiment. Allons, je<lb/>commence. (Il souffle dans l'instrument<lb/>sans résultat). Voyez-vous ? II ne veut<lb/>rien dire. Je l'avais bien dit! On m'a enco-<lb/>re joué un tour. (Il regarde dans le pa¬<lb/>villon) ça! il y a encore quelque chose<lb/>dedans. Il y a encore ici des mauvais plai¬<lb/>sants et des gens qui jalousent mon talent.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>(Il retire du pavillon un petit paquet)<lb/>Quest-ce que c'est que ça ? [II le dévelop-<lb/>pe et fait détonner un pétard] Ah ! ... [II<lb/>se sauve, laissant là son trombone.]</p>
+        <p><lb/>[Un instant après, montrant la tète seu-<lb/>lement et d'un air effaré] : Hein ! qui l'eût<lb/>cru ? C'était une bombe! Mon trombone<lb/>s'est laissé séduire par les nouvelles théo-<lb/>ries! Il est anarchiste!</p>
+        <ab><lb/>Léon DELMOTTE.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <head><lb/>Petites Nouvelles</head>
+        <p><lb/>Denain. ... Notre jeune et brillant<lb/>concitoyen M. Ludovic Blareau, qui fut<lb/>reçu premier, sur plus de 80 concurrents,<lb/>il y a deux ans, au concours de professo¬<lb/>rat de la Sorbonne, vient d'être admis<lb/>comme élève de la classe d'Harmonie et<lb/>de composition du Conservatoire de Paris.<lb/>Il a obtenu ainsi en une seule fois, un<lb/>emploi que les auditeurs attendent<lb/>parfois trois ans. Le distingué composi¬<lb/>teur bien connu, M. Emile Pessard, a pris<lb/>M. Blareau comme élève ; et, en tenant<lb/>compte du courage et des aptitudes spécia.<lb/>les de notre concitoyen, on peut lui pré¬<lb/>dire, sous la direction d'un tel maitre, une<lb/>superbe carrière musicale.</p>
+        <p><lb/>Un autre enfant de Denain, M. Evariste<lb/>Guyot, quiexplore l'Afrique depuis 20 ans,<lb/>vient de publier une très intéressante bro-<lb/>chure sur la Navigation fiuviale au<lb/>Congo (1) Ce petit ouvrage, daté de<lb/>Brazzaville, fourmille d’aperçus techni¬<lb/>ques sur les pirogues et notamment sur<lb/>l'emploi du chaland, préconisé par M.<lb/>Guyot, qui'a fait preuve de connaissances<lb/>approfondies et se présente comme un ju-<lb/>dicieux observateur.</p>
+        <p><lb/>Cet opuscule mérite d'étre étudié de</p>
+        <p rend="labelled"><lb/>(1) F. DESCAMPS, éditeur, à Condé.<lb/>près par les connaisseurs et peut étre lu<lb/>agréablement par tous.</p>
+        <p><lb/>M. Joseph Lesaffre, de Denain, dont<lb/>nous avons relaté le succès comme chef<lb/>de la Fanfare de Wallers, vient de rem-<lb/>porter de nouveaux lauriers comme chef<lb/>de l'Union Chorale d'Hornaing. Celle-ci<lb/>est revenue du concours de Paris avec un<lb/>premier prix d'exécution, un premier<lb/>prix de lecture à vue et un premier prix<lb/>d'honneur ascendant. De plus, un prix de<lb/>direction a été accordé au chef.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Nos félicitations à M. J. Lesaffre, qui,<lb/>comme nous l'avons déjà dit, est un ex-<lb/>galibot.</p>
+        <p><lb/>Notre collaborateur, M. Léon Delmotte,<lb/>de Bavay, vient d'étre excellemment classé<lb/>au concours de poésie de l'Union Fran-<lb/>çaise do la Jeunesse. Tous nos compli.<lb/><lb/>ment pour la palme bien méritée rempor-<lb/>tée par notre confrère.</p>
+        <p><lb/>Le Théâtre de Denain, dirigé par M.<lb/>Hincelin-Rives, vient de débuter par Les<lb/>Cloches de Corneville, où nous avons<lb/>pu remarquer l’excellent jeu de plusieurs<lb/>artistes vraiment bien doués.</p>
+        <p><lb/>On nous promet pour samedi soir la<lb/>charmante pièce: Boccace, qui ne<lb/>pourra manquer d’attirer encore un public<lb/>nombreux et sympathique.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>AUX MILLE COUPONS</p>
+        <ab><lb/>BRICOUT-ALGRAIN<lb/>Rue de St.-Amand 71, DENAIN<lb/>Grand choix de Tissus, Draps et<lb/>Nouveautès en tous genres vendus aux<lb/>prix de Fabrique.</ab>
+        <ab><lb/>PHOTOGRAPHIE PARISIENNE<lb/>132, Rue de Villars.—DENAIN.<lb/>A. RENAUT<lb/>AORANDISSEMENTE - REPRODUCTIONE<lb/>Installation spéciale pour Groupes de Noces.</ab>
+        <figure type="decoration"/>
+        <ab><lb/>MAISON THONET<lb/>Fondée en 1873<lb/>A LA BELLE JARDINIERE<lb/>Desmoucelles-Thonet<lb/>82 et 84, Rue de VIllars — DENAIN<lb/>Confections-Chapellerie-Chemises<lb/>Parapluies depuis 1.45.</ab>
+        <ab><lb/>En vente à la Librairie VINSOCK<lb/>Fleurs d'en Bas, par J.Mousseron 1f.50<lb/>Croquis au Charbon, par id. 1f.50<lb/>Ennoi Franco contre mandat ou<lb/>timbres Poste.</ab>
+        <ab><lb/>oùueae</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

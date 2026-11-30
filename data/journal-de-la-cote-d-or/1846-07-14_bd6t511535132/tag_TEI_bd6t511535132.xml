@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511535132</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1846-07-14">1846</date>
+          <idno type="ARK">bd6t511535132</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511535132</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_egl_0.8"><catDesc>Langue « egl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><milestone unit="column" n="1"/><lb/>Nous avons entendu bourdonner bien des noms autour</ab>
+        <p><lb/>C'est celle où chaque citoyen doit, rentrant dans sa con-<lb/>science, se demander si celui auquel il avait accordé sa<lb/>confiance a bien géré; c'est celle encore de se demander<lb/>si, en raison de la marche du pouvoir, il convient de con¬<lb/>tinuer le mandat conféré, ou si l'on doit faire choix d'un</p>
+        <p><lb/>uir compte des embarras sans nombre, des circonstan-<lb/>es diverses dans lesquelles s’est trouvé le député sor¬<lb/>tant, au moment où il émettait chaque vote. Il faut encore<lb/>je demander s’il comprend la situation actuelle du pays,<lb/>afin de connaître si, ayant convenablement rempli le man¬<lb/>lat précédent, il est digne et capable de remplir celui</p>
+        <p><lb/>onduite parlementaire a répondu aux vues des électeurs,<lb/>le remplacer, alors qu il serait disposé à accepter un autre<lb/>nandat, serait une noire ingratitude. Ce serait sans raison<lb/>aucune vouloir un changement et, par suite, jeter une es-<lb/>pèce de blâme sur un concitoyen honnête, dont le temps,<lb/>les veilles ont été employés, sans intérêt pour lui, à gérer</p>
+        <p><lb/>pul particulier ne voudrait le contrister en le remplaçant,</p>
+        <p><lb/>confiance doivent inspirer aux électeurs de notre départe¬<lb/>ment les députés qu'ils avaient honorés de leur confiance<lb/>aux dernières élections; et si des raisons tirées, soit de<lb/><lb/>leur conduite parlementaire, soit des besoins nouveaux</p>
+        <p><lb/>pien active à toutes les mesures législatives qui intéres-<lb/>aient sa ville natale. Membre de la commission chargée<lb/>d'examiner la loi de 1842, qui trace le grand réseau des<lb/>oies de fer qui bientôt sillonneront la France, c'est à ses<lb/>constans efforts que nous devons de voir la ligne de Paris<lb/>à Lyon passer sous nos murs ; c’est à lui que nous devons.</p>
+        <p><lb/>cita? qui ne se souvient des efforts nombreux de chaque<lb/>jour, de chaque instant, de M. Saunac, pour obtenir le<lb/>maintien de la loi de 1842, et empêcher le percement du</p>
+        <p><lb/>dobtenir la mise à l'étude du chemin de fer de Dijon à<lb/><lb/>Langres, projet qui, n'en doutons pas, se réalisera, et au-<lb/>la pour effet de faire de notre cité un centre vers lequel<lb/>rayonneront autant de voies de fer qu’il existe, aujour¬</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>en présence de ceux qu’il peut lui rendre encore, que M.<lb/>Saunac puisse n’être pas réélu, ce serait admettre chez nos<lb/>concitoyens une ingratitude dont nous les croyons inca¬<lb/>des intérêts de son pays, le plus sincèrement attaché à ses<lb/>institutions, le plus intéressé au maintien d’un gouverne-<lb/>ment qui nous a procuré la tranquillité intérieure, la paix<lb/>au dehors et le bien-être matériel, que l'on voudrait faire</p>
+        <p><lb/>de nous; nous savons que des ambitions nombreuses et di-<lb/>verses s'agitent. Nous attendrons que ces candidatures en<lb/>herbe se soient nettement dessinées pour discuter la valeur<lb/>relative de chacune d'elles. Aucune, probablement, n’a<lb/>l'espoir d'arriver à petit bruit, en tapinois. Dans un gou-<lb/>vernement de publicité, c’est au grand jour qu’il faut se<lb/>produire: les candidatures opposées se produiront nettes</p>
+        <p><lb/>M. Muteau est entré à la chambre comme député conser-<lb/>vateur, avec les voix des électeurs qui partageaient ses<lb/>opinions d’alors. M. Muteau s’est modifié, et maintenant,<lb/>avec les voix opposantes réunies à la portion des voix con¬<lb/>servatrices qui ont suivi l'homme et non la bannière, M.</p>
+        <p><lb/>C'est une étrange anomalie, sur laquelle nous conseil¬<lb/>lons à nos amis politiques de méditer; sur laquelle nous<lb/>appelons l'attention la plus sérieuse de tous les électeurs<lb/>appartenant à l'opinion conservatriee, en leur rappelant<lb/>qu'en matière électorale, on ne fait pas de l'amitié person-</p>
+        <ab type="head"><lb/>Un homme, quelle que puisse être son éloquence, quand</ab>
+        <p><lb/>il a été exproprié durant la dernière législature; quand il<lb/>ne doit sa qualité d’éligible qu’à une délégation d’impôts ;<lb/>quand il ne conserve l'inviolabilité de sa personne, quand<lb/>il ne se soustrait à l’exercice de la contrainte par corps<lb/>qu'en raison de sa qualité de député, mérite-t-il une réélec-</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Nous posons cette question à toutes les consciences hon-<lb/>nêtes, auxquelles l’esprit de parti a laissé un peu de libre</p>
+        <p><lb/>La succession de M. Mauguin au collége de Beaune est<lb/>réclamée par un enfant de la localité, appartenant à unc<lb/>famille considérable, dont l'un des ancêtres est une des<lb/>illustrations de la France; par un homme qui, lui aussi, a<lb/><lb/>conquis sa position, la renommée dont il est entouré, par<lb/>son travail ; par un élève de cette école polytechnique fon-<lb/>dée par son aïeul, qui, en courant les hasards et les périls<lb/>de la profession des armes, est parvenu, jeune encore, à</p>
+        <p><lb/>Nous avons nommé le général Marey-Monge. Né dans<lb/>l’arrondissement de Beaune, habité par sa famille, il con¬<lb/>naît les besoins de son arrondissement; il saura demander<lb/></p>
+        <p><lb/>Une intrigue intéressée voudrait, dit-on, opposer au dé-<lb/>puté sortant un candidat, qu’on nous passe l’expression,<lb/>chauve-souris, montrant à l'un ses ailes, à l’autre ses<lb/>pattes, selon qu'il se présente à des opposans ou à des</p>
+        <p><lb/>Laissons cette candidature se produire au grand jour;<lb/>nous tenons dans notre main tous les fils de l'intrigue,<lb/>nous saurons la dévoiler et montrer aux Châtillonnais<lb/>qu’on voudrait, dans un intérêt tout personnel, les ame¬<lb/>ner à retirer leur confiance à l'homme de mérite qu'ils ont<lb/>une première fois choisi pour député, et qui, dans l'ac-<lb/>complissement de son mandat législatif, a toujours su con¬<lb/>cilier les intérets de son arrondissement avec ceux de la</p>
+        <figure type="decoration"/>
+        <p><lb/>M. Vatout n'a pas encore de concurrent produit au<lb/>grand jour. Aussi bien il est des personnalités qui, en rai-<lb/>son de la conscience éclairée avec laquelle le mandat qui<lb/>leur avait été confié a été rempli, ne sauraient é̂tre atta-</p>
+        <p><lb/>Electeurs de notre département, nous vous avons indi¬<lb/>que les choix que nous ferions dans chaque arrondisse¬<lb/>ment, si nous étions appelés à déposer un suffrage con¬</p>
+        <p><lb/>Nos choix ne seront pas acceptés par tous; nous<lb/>attendons à des critiques vives, passionnées; nous les pèse¬<lb/>rons, et nos réponses, toujours exemptes de fiel (le bon<lb/>droit ne doit faire appel qu'à la froide raison), entraîneront<lb/>la conviction des électeurs qui, avec nous, voudront re¬<lb/>chercber ou est le veritabte intéret de lcur Collége elcto-</p>
+        <figure type="decoration"/>
+        <p><lb/>La circulaire adressée par M. le ministre de l'intérieur<lb/>à MM. les préfets est commentée aujourd'hui par les feuil¬<lb/>les opposantes. Nous comprenons leur dépit, car le langage<lb/>si plein de franchise et de loyauté tenu par M. Duchâtel,<lb/>le caractère de moralité politique dont toutes ses paroles<lb/>sont empreintes, enlèvent à l'opposition ses dernières chan-<lb/>ces, en détruisant l'échafaudage de calomnies qu'elle avait<lb/>élevé à si grands frais pour tromper le corps électoral. Si<lb/>elle comptait gouverner les élections à son profit, elle doit<lb/>être fort désillusionnée aujourd'hui, car il ne lui est plus<lb/>possible de persuader le pays que la conscience des élec-<lb/>teurs est faussée par les séductions ou les violences du</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>dans l'habitude de réunir les chambres à court délai, afin<lb/>de connaître les opinions qui ont prévalu dans les colléges,<lb/>et de savoir sur quelle majorité il peut compter. La nomi¬<lb/>nation du président, les débats qui ont lieu pour la véri¬<lb/>fication des pouvoirs, sont ordinairement significatifs.<lb/>Cela fait, les chambres sont prorogées et convoquées en¬<lb/>suite pour leur session ordinaire. Le ministère connaît<lb/>ainsi la force des partis dans la nouvelle chambre, et il<lb/>peut, d'après cela, régler sa conduite et les actes de sa po¬<lb/>litique. Suivant les journaux, il n’y aurait pas de discours<lb/>d’ouverture, mais un discours de prorogation prononcé<lb/>par le roi le jour où la vérification des pouvoirs des nou-<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p rend="styled"><lb/>Loi portant suppression de la taxe du décime rural sur les<lb/>lettres, et réduction du droit sur les envois de fonds ou</p>
+        <p><lb/>Art. 1^er. A partir du 1^er janvier 1847, la taxe d'un dé-<lb/>cime établie par l'article 2 de la loi du 3 juin 1829, sur les<lb/>lettres recueillies ou adressées dans les communes ou il<lb/>n'existe pas d’établissement de poste, cessera d’être per¬</p>
+        <p><lb/>Art. 2. A partir également du 1^er janvier 1847, la taxe à<lb/>percevoir sur les envois de fonds ou sur la valeur des ob¬<milestone unit="column" n="1"/><lb/>us montant des envois ou de la valcur des objets. cent</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_nrm_0.6">
+        <p><lb/>s'était laissé entraîner par le feu de la jeunesse à faire volontaire¬<lb/>ment une bien mauvaise action, en s’associant à la bande de Maji¬<lb/>ois de la conscription; mais depuis lors, la vie de soldat, longue¬<lb/>nent pratiquée, l'avait accoutumé à respecter le devoir. La guerre<lb/>ierais tout ce que je possède que son cœur ne fut jamais souillé</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>gens qui n’en soient revenus meilleurs. Je sais bien que l’on sou¬<lb/>ient souvent le contraire, et qu'on regarde assez généralement les<lb/>rappé. Jamais une parole de colère ou d'envie; jamais un mou¬<lb/>erie sur son compte; et quand par hasard quelqu’un de ceux qui<lb/>ier des airs de fanfaron, Tony ne manquait jamais de prendre<lb/>que de temps en temps, le soir, et toujours avec son ami. Il y res-<lb/>tait peu, et ordinairement il tenait les enfans dans ses bras en cau-<lb/>sant avec Marie d'une manière si simple et si naturelle qu’ils pa-<lb/>raissaient avoir oublié le passé. Nous étions tous tentés de le</p>
+        <p><lb/>montai dans un bois de châtaigniérs et j'entrai dans la vigne qui<lb/>appartenait à la famille de Tony. Je l'apeicus, se croyant seul dans<lb/>ce lieu écarté; il s'était assis les mains appuyées sur la bêche posée<lb/>entre ses jambes et la figure cachée sur les mains. Je m’arrêtai<lb/>quelque temps à le regarder; et comme ordinairement on le voyait<lb/>travailler gaiement en apparence, je me sentis embarrassé d'avoir</p>
+        <p><lb/>J'avais le cœur serré et je me retournais pour rentrer dans le<lb/>bois; mais la précipitation de ma marche fit craquer quelques<lb/>branches sèches. A ce bruit, Tony leva la tête, m'aperçut et m'ap-</p>
+        <p rend="labelled"><lb/>Oui, jesuis fatué; parce quesa vt rauvous, j'avais pou<lb/>oublié le métier de vigneron en faisant l'autre..... mais, peu a</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Je fus très-content, et lui aussi, je crois, de pouvoir entamer<lb/>ainsi la conversation; car il n'y a rien qui fasse parler sur un sujet<lb/></p>
+        <p rend="labelled"><lb/>bérie, avec votre maître qui, Dieu me pardonne, était un vrai</p>
+        <p><lb/>que nous voulions éviter tous les deux: aussi ne répondit-il pas.</p>
+        <p rend="labelled"><lb/>— Pauvre Tony, lui dis-je alors, vous étes toujours bon daus<lb/>toutes les circonstances; et comme vous avez été bon fils et bon</p>
+        <p><lb/>Cette fois j'avais visé juste. Tony me répondit vivement comme</p>
+        <p rend="labelled"><lb/>veut que nous fassions, et prendre ce qu'il nous envoie. Tantôt<lb/>une bonnejournée, tantôt une mauvaise; tantôt une victoire, tan-<lb/>tôt une défaite; aujourd'hui de l'avancement ou une croix à la<lb/>parade, demain une balle reçue dans une bataille. Et ici aussi,<lb/>tantôt une bonne, tantôt une mauvaise année ; une fois une bonne<lb/>récolte ou une belle vendange, puis ensuite de la grèle. Je trouve</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>semblance; et c’est peut-être ce qui fait dire que les bons labou¬<lb/>reurs font les meilleurs soldats. Mais vous n'étiez plus soldat, et il<lb/>ne s’en fallait guère que vous ne fussiez nommé officier. Dites-moi<lb/>un peu, sans cette fameuse balle vous l’auriez été certainement au</p>
+        <p ana="#zabanshenas_egl_0.8"><lb/>Jfiter de l'occasion pour suivre mne dée q; cme venue de</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.9"><lb/> quand vous 'av quilt́? Peutêtre p<lb/>z-vous le re-</p>
+        <p><lb/>A ces mots, la glace fut rompue; et il me répondit qu’il y avait<lb/>pensé, et pris des informations dans le pays; mais tout le monde<lb/>lui avait dit que c'était trop difficile, et qu'il ne pourrait rentrer au<lb/>service que comme soldat. A la vérité, on lui faisait espérer d'être<lb/>bientôt sous-officier, peut-être officier; mais, à dire vrai, il n’a-<lb/>vait pas le courage de reprendre ainsi depuis le commencement.<lb/>Si encore on était en temps de guerre, il pourrait regagner tous<lb/>ses grades comme la première fois; et, en tout cas, il aurait la sa-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <pb facs="0002.xml"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>grave et douloureux accident arrivé le 8 juillet, sur le</p>
+        <p rend="labelled"><lb/>de 26 voitures et remorqué par deux locomotives, était arrivé près<lb/>de la station de Rœux, après avoir dépassé de 8 kilomètres la ville<lb/>d’Arras, lorsque la deuxième voiture, qui était un fourgon de<lb/>bagages, a subitement déraillé, a rompu ses chaînes d’attache et</p>
+        <p rend="labelled"><lb/>teur, et traverse un terrain marécageux, duquel on a ancienne-<lb/>ment extrait de la tourbe. Treize voitures ont été précipitées du<lb/>haut du remblai dans une tourbière pleine d’eau, et profonde<lb/>d’environ 3 mètres. Ce sont deux fourgons à bagages, un fourgor<lb/>à bagages des messageries Laffitte et Caillard, deux voitures de<lb/>première classe, deux de deuxième classe, et deux de troisième,<lb/>une chaise de poste et trois diligences, dont deux venant de Paris</p>
+        <p rend="labelled"><lb/>le général</p>
+        <p rend="labelled"><lb/>sept ont été blessés, dont trois assez grièvement. Les autres voya-<lb/>geurs, parmi lesquels se trouvait M. Lestiboudois, ex-député du<lb/>Nord, se sont sauvés à la nage ou ont pu être retirés de l’eau im-</p>
+        <p rend="labelled"><lb/>soldats; Mmes. Dernelde, d’Armentières; Mme. Marie Flamand,<lb/>de Bouchain; Mme. Legay, de Fampoux. Trois enfans, savoir<lb/>Fabary, d’Arras; Pirard, de Montalaire; Lefebvre, de Rocein-<lb/>court. Deux cadavres, celui d’une religieuse et celui d’un enfant<lb/>dans la tourbière. Un aide-de-camp du général Oudinot, blessé</p>
+        <p rend="labelled"><lb/>ris; Mme. Picard, clavicule cassée et fortes contusions à la tête<lb/>Mme. Braine, d’Arras, contusions; un Anglais et sa femme, bles¬</p>
+        <p rend="labelled"><lb/>missaire de police spécial de la station d’Arras, M. le procureur<lb/>du roi et M. le maire d’Arras, accompagnés de médecins, se ren-</p>
+        <p rend="labelled"><lb/>sées, sous la<lb/>direction duquel a été construite la deuxième section du chemin<lb/>ion d,<lb/>du Nord, y était accouru de son côté, accompagné de M. Barreau,<lb/>ingénieur ordinaire. M. le préfet du Pas-de-Calais dirigea la gen¬<lb/>darmerie sur le lieu du sinistre, et une compagnie de soldats du<lb/>génie, munie d’outils, partit pour aider à relever les wagons ren¬<lb/>versés. Les premiers soins ont été immédiatement donnés aux<lb/>blessés, et tous les secours organisés le plus complètement possi-</p>
+        <p rend="labelled"><lb/>rivé est terminé depuis plus de dix-huit mois; depuis cette époque,<lb/>cette partie a été parcourue par de nombreux wagons chargés de<lb/>matériaux, et aucune ligne de chemin de fer ne pouvait, sous ce<lb/>rapport, offrir plus de sécurité. Enfin, depuis le 1er avril dernier<lb/>toute la section d'Arras à la frontière a été livrée à la compagnie<lb/>et, depuis ce moment, le service régulier de l'exploitation y est</p>
+        <p><lb/>à Paris, M. Frissard, membre du conseil des ponts et chaussées et<lb/>inspecteur de la division du Nord, a reçu de M. le ministre des<lb/>travaux publics l'ordre de se rendre au plus tôt sur les lieux, et de</p>
+        <figure type="decoration"/>
+        <p><lb/>galion fuviale qui sera de la plus haute importance pour<lb/>son commerce. Le Rhin et le Danube, et par conséquent la<lb/>mer Noire et la mer du Nord, sont unis par un canal qui<lb/>fonctionne depuis quelques mois, et qui permet à un na-<lb/>vire parti de Rotterdam ou de Londres de porter sa car-<lb/>gaison à travers la Bavière, l’Autriche, la Hongrie et la<lb/>Valachie jusqu’à Trébisonde et à Constantinople. Ce ca¬<lb/>nal, qui porte le nom de canal Louis (Ludwigts-Kanal),<lb/><lb/>est l’œuvre du roi Louis de Bavière. Il réalise la pensée</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>pour servir d'instruction à ses délégués, les instructions</p>
+        <p rend="labelled"><lb/>vra être immédiatement dissoute; 2° la députation votera<lb/>pour tous les moyens d’exécution et rendra les cantons qui<lb/>font partie de ligue responsables de toutes les conséquen¬<lb/>ces qu’un refus de leur part pourrait entraîner; 3° aussi<lb/>long-temps que la suppression de l’alliance n’aura pas été<lb/>obtenue, la diète ne devra pas se dissoudre, mais elle pourra<lb/><lb/>cependant s’ajourner; 4° si cette instruction ne réunit pas<lb/>de majorité, la députation pourra voter pour la proposi-</p>
+        <p><lb/>à Saint-Gall, ont signé une pétition adressée à la diète con¬<lb/>cernant la suppression des couvens, l'administration de<lb/>l'etat et les lois sur le noviciat. La pétition est écrite en<lb/>latin; mais elle a été accompagnée de deux traductions,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab ana="#zabanshenas_frp_0.7"><milestone unit="column" n="2"/><lb/>sa piraterie à coups de ciseaux, il s’en prend à un autre</ab>
+        <p><lb/>l'habileté et le savoir-faire de son accoucheur, l'Echo a pu<lb/>venir au monde vivant; nous croyions qu’il succomberait<lb/>dans le sein maternel à la faiblesse de sa constitution, et<lb/>que, mort-né, on l'enterrerait sans tambours ni trompettes,<lb/>tout son cortège funèbre se composant des porteuses du<lb/>Courrier en guise de pleureuses; mais, nous nous sommes<lb/>trompés, l'avorton rachitique et difforme a vu le jour le 11<lb/>juillet courant. Comme nous nous y attendions, ses pre¬<lb/>miers vagissemens sont des injures et des grossièretés<lb/>que nous relèverons, lorsque nous aurons vidé les diffé-<lb/>rends judiciaires que nous avons avec son patron. Le pu¬<lb/>blic pourra juger alors de quel côté sont la loyauté et le<lb/>désintéressemeut, et si l'incorruptible et indépendant M<lb/><lb/>Pelliat ne ferait pas la guerre au Journal de la Côte-d'Or<lb/>par un déplorable esprit de haine et pour le compte d'au-</p>
+        <p><lb/>dues manœuvres à l'endroit de son entreprise commer¬<lb/>ciale, nous attendons qu’il s’exprime plus clairement pour<lb/><lb/>lui répondre; le public verra encore de quel côté ont été les<lb/>manœuvres et les captations. Quoi qu’il en soit, nous pou¬<lb/>vons affirmer que, malgré les recruteurs d’abonnés, la si¬<lb/>tuation du Journal de la Côte-d’Or est plus prospère que<lb/>lorsqu'elle était confiée à M. Pelliat : le nombre de nos</p>
+        <p><lb/>sions faire à notre loyal adversaire, en attendant que le<lb/>respect dû à la justice nous permette d'être plus explicite</p>
+        <p><lb/>avec une grace et une érudition si parfaites, il doit s’y con¬<lb/>naître mieux que nous, et, si Romains de cette espèce il y a,<lb/>nous croyons qu’on les trouverait plutôt dans les bureaux</p>
+        <p rend="labelled"><lb/>journal qu’il aurait volé! — Il appelie cela, emprunter!<lb/>–L'innocent ! S'il lui fallait restituer tous ses emprunts,<lb/>que lui resterait-il ? rien, ou bien peu, le denier de la<lb/>veuve. Et, pour preuve, voyez son n° du 11 courant. Que<lb/>de haillons, que de guenilles pris dans toutes les basses-<lb/>fosses des journaux!Otez-lui quelques lignes, tout le reste,<lb/>de la deuxième colonne de sa première page à la signa¬<lb/><lb/>ture de son gérant à la quatrième page, n’est qu’une<lb/>lourde et indigeste compilation, à la manière de ce bon</p>
+        <p><lb/>encore une fois rendre hommage au Journal de la Cote-<lb/>d'Or, en lui empruntant textuellement, comme il dit, le<lb/>premier petit entre-filet de son no du 11; mais vous verrez<lb/>qu’il le niera, ou qu’il l’expliquera catholiquement, tout<lb/>en traitant M. de Montlosier de monomane, et en se cou=</p>
+        <figure type="decoration"/>
+        <p><lb/>être bien que ses ciseaux n’ont jamais profané les quel¬<lb/>ques articles politiques ou littéraires qu’il a pu publier</p>
+        <p><lb/>à cet axiome. Il est vrai que le poète n'était pas tenu de</p>
+        <p><lb/>des acclamations d’une foule nombreuse et vivement im-<lb/>temps superbe et l'absence presque complète de vent ont<lb/>pendiculairement à une trés-grande hauteur, a été conduit<lb/>passé la ville, quand le vent, changeant tout-à-coup, le<lb/>arbre, laissant l’intrépide aéronaute suspendue dans sa<lb/>nacelle le long du mur du rempart, qu’elle put franchir à</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>rent sortir de cette barque. Déjà deux de ces enfans étaient<lb/>pit et Renaud fut entraîné. Effrayé, il s’élança, croyant<lb/>éloigné, et tomba dans l’eau, d’où il ne fut retiré qu’une<lb/>empressés lui furent prodigués, mais inutilement; il était</p>
+        <p rend="labelled"><lb/>croyons à propos de rapporter deux arrêts de la chambre<lb/>civile de la cour de cassation qu’il est de l'intérêt des élec¬</p>
+        <p><lb/>termes de la loi du 19 avril 1831, une mère ne peut délé¬<lb/>guer à son fils, pour former le cens électoral, que les im¬</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>dans son cens électoral la part contributoire de sa mère dans<lb/>l’impôt des portes et fenêtres, lorsqu’il n’est pas établi<lb/>qu’elle paie une portion de cet impôt; la présomption</p>
+        <p><lb/>prestations en nature ne peuvent être comptées pour le<lb/>cens électoral qu'aux chefs de famille portés sur le rôle des</p>
+        <p rend="labelled"><lb/>jon prévient les contribuables de cette ville qui ont à faire<lb/><lb/>opérer des mutations foncières pour 1847. que leurs décla¬<lb/>rations seront reçues à la mairie depuis le 15 du présent<lb/>mois jusqu’au 25 du même mois inclusivement (le diman¬</p>
+        <p><lb/>munis de leurs avertissemens de 1846, et des actes en vertu</p>
+        <p rend="labelled"><lb/>et le mal hideux auquel il a succombé n’est autre que la morve<lb/>tisfaction de combattre une fois pour son prince et son pays; mais<lb/>en temps de paix la carrière militaire ne lui avait jamais plu. La<lb/>caserne, même à Paris, et l’exercice de la garde impériale lui<lb/>avaient toujours semblé insupportables. Une chose lui faisait de la<lb/>peine: c’était d’avoir été obligé à la frontière de cacher ses deux<lb/>croix qu’on lui avait laissées sur sa chemise et sur ses haillons,<lb/>même en Sibérie. Il savait qu’on les lui changerait contre une au¬<lb/>tre s'il rentrait au service, et il avait été plusieurs fois tenté de le<lb/>faire pour ce motif; mais il n’en avait pas eu le courage; et, puis¬<lb/>qu’il se retrouvait chez son père, autant valait y rester pour le soi¬<lb/>gner tant qu’il plairait à Dieu... bien que cependant il ne fût pa<lb/>nécessaire à son père!...... Là, il parut accablé sous le poids de</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <p rend="labelled"><lb/>voir, à trente ans, disparaître et comme s'anéantir toute sa vie</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>me disposais à partir. Il me prit la main, soit pour me la serrer<lb/>soit peut-être pour me retenir; puis, ayant mis sa bêche sur son</p>
+        <p><lb/>vés à l'unisson, nous causâmes désormais très-souvent ensemble<lb/>quoiqu’il fût sans aucune culture, et qu’il n’eût rien appris dans<lb/>les livres, l'éducation de l’expérience et de la vie lui avait telle-<lb/>ment formé le cœur et l'esprit qu’il aurait pu faire honte aux<lb/>hommes les plus instruits. Jamais, quoique ma profession et mon<lb/>les rapports me fussent si agréables. Pauvre Tony! je ne pouvais<lb/>écarter de mon esprit ces deux pensées que j’aurais voulu arra¬<lb/>cher du sien: qu'il était inutile à son père, et qu'à trente ans, on</p>
+        <p><lb/>parquée chez tous ceux qui étaient revenus. Ceux qui avaient<lb/>uviron vingt-cinq ans se faisaient facilement une vie nouvelle et<lb/>sans retour sur le passé; mais ceux qui étaient revenus avec<lb/>trente ans sur le corps s’étaient difficilement fait de nouvelles ha¬<lb/>bitudes.—Les uns ne cessaient de gâter le présent en regrettant<lb/>inutilement le passê, et de se lamenter sur la condition que la paix<lb/>leur avait faite. Les autres, rentrés au service, ne tardaient pasa<lb/>y mourir de langueur et d’ennui.— A ceux-là j’avais conseillé de<lb/>se marier, et je m’étais mis à faire des mariages, sans égard pour<lb/>les moqueries de ceux qui m’appelaient le grand faiseur de no<lb/>ces. Je les laissais dire, parce que c’est, je le crois, la seule ma<lb/>nière de pouvoir reprendre à la vie: une femme, si elle est bonne,<lb/>et les enfans, qui sont toujours aimables, sont un baume et un re-<lb/>nouvellement qui ferait revivre les morts. Mais pour le pauvre<lb/>Tony que faire? A dire le vrai, la pensée m’en vint; mais je n’o¬<lb/>sai jamais la lui exprimer clairement. Je tournai bien autour</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>meur que je ne lui avais jamais vu, et nous fûmes quinze jours<lb/>sans nous dire une parole. Je voyais le pauvre garçon changer de<lb/>our en jour, se forcer et s’affaiblir de plus en plus; et, pensant<lb/>bien que cela ne pouvait durer, je fus, sans le lui dire, à la ville<lb/>et, par mes relations avec un colonel, je sollicitai pour lui un poste<lb/>de sous-officier. — On me le fit espérer. En revenant, je lui en<lb/>parlai. Il me remercia avec un triste sourire et refusa. Je vis que<lb/>son esprit s’affaiblissait en même temps que son corps. Sa raisor<lb/>lui disait bien que l'éloignement était le seul remède possible<lb/>pour son mal, mais il n’avait pas le courage de partir. Du reste,<lb/>moi seul, je crois, et peut-être aussi Marie, nous nous aperce<lb/>vions de son changement et du dépérissement de sa santé. Il ne<lb/>se plaignait jamais. Il ne suspendait ni ne diminuait son travail, et<lb/>cette fatigue contribuait chaque jour à empirer son état. Il ne se<lb/>reposait que quand il se croyait seul comme le jour où je l’avais sur¬<lb/>pris pour la première fois, ce qui m'arriva souvent encore de-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>neige venaient couvrir la terre, il reprenait la pioche et allait tra-</p>
+        <p><lb/>ne tress</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

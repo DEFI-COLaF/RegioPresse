@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511719512</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1857-02-12">1857</date>
+          <idno type="ARK">bd6t511719512</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511719512</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_na"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nap_0.8"><catDesc>Langue « nap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><milestone unit="column" n="1"/><lb/>mentation est donc de près de i milliard, soit d'environ | toujours contradictoires. De Berne, on dit que les bases<lb/>à luvenant, cest à la nature qu'il faut s'en prendre ausui bien fiere rivale. Orl es magniticonces de Rabastens consistaient ca</ab>
+        <p><lb/>pestion qui interesse tour Ala fois le capital mobiie<lb/><lb/>rente. On annonce que, décidé enfin à faire participer<lb/>poserait d'imposer au capttal mobitier des charges ana-<lb/>d'un droit sur leur mutation. Quant au mode de per¬<lb/>eption de cette taxe, on parte des trois systèmes sui-<lb/>ants : un droit fixe de !jà p. cent par chaque mutation<lb/>le titres; un droit de 5 p. cent sur le revenu net des at<lb/>ons ; un droit de la pour cent sur le pair des actions<lb/>de chemins de fer, et de 112 pour cent sur le pair des ac-</p>
+        <p><lb/>sants renseignements sur le nouvel impôt dont il est<lb/>uestion de frapper les valeurs industrielles: Iln'es<lb/>mpôt alarme outre mesure, que les obligations de che<lb/>nins de fer ne peuvent é̂tre soumises à la taxe dont il<lb/>agil. Les obligations représentent une créance quasi-<lb/>empagnies devront donc, après le prélèvement de l'im-<lb/>jement, sur les produits de leur exploitation, faire le<lb/>taxe sur les valeurs mobilières qui figure pour ordre<lb/>dans l'un des chapitres du budget des recettes de 1858<lb/>Nous reproduisons ce chiffre, très-rassurant d'ailleurs,<lb/>seil d'Etat ne contenant aucune évaluation oflicielle.<lb/>prononcer sur cette innovation dans le courant &amp;<lb/></p>
+        <p><lb/>Il n'y a donc pas lien de s'émouvoir trop vivement<lb/>ue larumeur publique exagere évidemment. Les doutes<lb/>esseront, du reste, dès la présentation du budget au<lb/>corps législatif, et l'on reconnaitra que, si le chiffre de<lb/><lb/>la baisse qui a dějà frappé toutes les valeurs est beau<lb/><lb/>de la taxe, on peut être certain que l'administration<lb/>n'adoptera pas un droit de mutation qui atteindrait in-<lb/>distinctement les transactions au comptant et les tran-<lb/><lb/>sactions à terme. La doi ne reconnait pas les marchés<lb/>terme, et tout porte à croire que ce mode de spécula.<lb/>tion ne sera pas introduit dans notre législation com-</p>
+        <p><lb/>eu llen en 1856. La masse s'en eléve a 5 miliards 809<lb/>millions, contre 4 mitlards 865 millions en 1855. L'aug-<lb/>un cinquième. Sur cette masse d'opérations, l'escompt¬<lb/>674 millions, contre 3 milliards 762 millions en 1855;<lb/>ce qui prouve que, malgré certains services accessoires<lb/>ue la Banque de France a été appelée à rendre, soit<lb/>l'Etal, soit au crédit public, sous forme d'escompte de<lb/>pons du trésor et d'avances sur dépòts de valeurs mo-<lb/>bilières, elle n'a pas trop dévié de sa destination prin-<lb/>cipale, qui est d'étre la Banque du commerce. C'est au<lb/>commerce, qu'en 1836, ont été réservés les quatre cin-<lb/>que de Eranc des opérations commerciales de la Ban¬<lb/>millions au 22 juin 1856, s'est élevé à 575 millions au<lb/>tuelle, est parvenu à 605 millions. Ce mème portefeuille,<lb/>avant 1858, ne dépassait pas 210 millions, et il était en-<lb/>pre, ii y a deux ans à peine, de 300 millions en moyenne<lb/>qui appartient à la Banque dans les transactions com¬</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>etet pubries et sur vaconte de chomtos de ter a 184<lb/>En 1856, comme le dit le rapport, la marche a été pres¬<lb/>que identique, ou plutôt la variation a été plus forte en-<lb/>fore, car le chiffre a varié de 190 millions à 62. Des ve<lb/>riations semblables ont dù naturellement exercer une<lb/>certaine inlluence sur le crédit public; elles porten</p>
+        <p><lb/>rables que cet établisement a du faire pour maintenie<lb/>son encaisse métallique à un chiffre convenable. Commo<lb/>'année dernière, la Banque a été obligée d'acheter à<lb/>l'étrangér des métaux précieux, et la dépense payée en<lb/>sition de lingots pour une valeur de 360 miltions. Mal¬<lb/>l'année. Au 16 octobre, elle était descendue à 159 mil¬<lb/>tions (chiffre minimum); etle était de 197 millions au</p>
+        <p><lb/>voir, a côté de l'augmentation considérabte des opéra¬<lb/>tions de toute nature, et de la diminution successive de</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>ont varié entre 189 et 93 millions; celte des dépots de<lb/>titres, qui se sont élevés à 1,100,000 fr.; et il indique<lb/>enfin la création de trois nouvelles succursales, à Car¬</p>
+        <p><lb/>coup de l'articte du Moneur sur l'amelioration des</p>
+        <p><lb/>Sur l'affaire de Neufchâtel, les renseignements sont<lb/>ce que j'en veux laisser le soin à ceux qui me liront. S'ajou¬<lb/>terai, toutefois, que, sur la quantité de vieux garçous qui four¬<lb/>millent en Europe, il en est, et heaucoup, dont ſe &amp;libat n'<lb/>ce sont les infortunes conjugales qui les ont détournés du ma¬<lb/>ringe; leur amour-propre s'est eftrayé de la sotte classifica¬<lb/>chant au juste s'il était poltron ou brave, n'alla jumais à l'en¬</p>
+        <p><lb/>des gros accidents de ménage, ont beaucoup moins consulté<lb/>elles ont reculé devant la douleun; en un mot, elles ont pris</p>
+        <p><lb/>Ce nest pas à dire, pour cela, que les vieilles filles soient<lb/>tontes d'agreables créatures. Dieu me garde d'une si gro¬<lb/>imposture, dont je serais, moi première, l'une des preuves<lb/>absolues; mais jiose le proclamer, les vieilles filles ont ét<lb/>sont et seront, probablement de tout temps, culomniées. C'est<lb/>par trop volontiers qu'on se plait à leur reconnaitre toutes<lb/>cortes de travers, de ridicules et de défauts. Onadopte, pour<lb/>les peindre en pied, un modèle que la malignité de chacur<lb/>copie. Au physique, ce sont de longues perches efllunquées<lb/>avec un visage amnigei taillé en coin de rue, des narines<lb/>des lèvres pincées, des mains sèches armées de doigts en grif¬<lb/>fes, et un maintien de pédagogue. Au moral, ce sont bêtes v<lb/>uimeuses cherchant à mordre un peu partout, flairant les pé¬<lb/>chés d'autrui, faisant bonne aubaine de tout scandale, et so<lb/>nant de la trompette arec un zèle que n'ont pas toujours les<lb/>valets de ville payés pour ce métier. On leur prête largement<lb/>les plus laids penchants de la jalousie, et c'est merveille de<lb/>voir comme elles s'entendent, dit-on, à tripoter dans les peti¬<lb/>tes aſſaires de ce bas monde, et à mentir au bon Dieu, en ac</p>
+        <p><lb/>e quedrop, la vicille fille scrait a adre n<lb/>et on ne les croit que drop, la vicille fille scrait a pendre <lb/>Cette opinion me révolte à bon droit. Je n'essayerai pas de</p>
+        <p><lb/>plaider contre chacune de ces calomnies; je dirai sculement<lb/>que nous avons une éminente qualité, celle de savoir aimer<lb/>lun arrangement ont été arrètées à Paris, et qu'elles<lb/>mands sont moins affirmatifs, et ne croient pas les cho-<lb/>eux, les négociations, qui devaient être conduites si ra¬<lb/>pidement, ne sont pas mème entamées ; et il paralt, en<lb/>ete des prisonniers royalistes. A ses yeux, le conseil<lb/>fédéral n'a rempli tont juste que son devoir. Rien n'an¬<lb/>   </p>
+        <p><lb/>Des correspondances particulières des mers de Chine<lb/>en date du 16 décembre, donnent sur la situation de<lb/>Canton des détails étendus qui, dit le Moniteur de lla<lb/>Flotte, permettent de rectifier les récits exagérés ré-<lb/>pandus en grande partie dans un but d'intérêt privé.</p>
+        <p rend="labelled"><lb/>Seymour, l'état des affaires a toujours empiré; de non-<lb/>truite, comme on l'a dit á tort, et sur les treize quartiers<lb/>que renferme le Chy-San-Mang ou faubourg habité par<lb/>les Européens, cinq seulement ont été brùlés ; le dom-<lb/>mage est moins grand qu'en 1825, époque d'un des plus<lb/>terribles incendies qu'on ait encore vus. Mais ce qui est<lb/>plus regrettable que les pertes matérielles, c'est l'an<lb/>antissement du commerce, des affaires et du crédit.<lb/>elles ne trouvent ni sécurité ni protection pour l'ave-</p>
+        <p rend="labelled"><lb/>hostilités pour s'emparer de toutes les positions forti¬<lb/>fiées de la ville et de la rivière, les Buropéens comprirent<lb/>les représentants étrangers se rendirent auprès de l'a-<lb/>miral, qui promit de prendre les dispositions néces¬<lb/>saires pour épargner les personnes et les propriétés d<lb/>leurs nationaux. Mais, malgré ses intentions, il ne tarda<lb/>pas à être débordé, et ne fut plus dès lors maitre de la</p>
+        <p rend="labelled"><lb/>odes de la che dans celte miio rico et populeuso<lb/>pour y exercer leur coupable industrie. Leur nombre<lb/>est de 25 à 30,000, et ils se sont assuré l'impunité en se<lb/>rendant redoutables aux autorités et aux habitants.<lb/>Dès que l'escadre anglaise eût ouvert son ſeu, la peur<lb/>s'empara des esprits et répandit partout la plus vive<lb/>inquiétude. Ces misérables, profitant du désordre<lb/>néral, se répandirent en foule dans le Chy-San-Hang et<lb/>e mirent à incendier les magasins des Buropéens après<lb/>d'aller s'embosser à portée de canon et de lancer des<lb/>obus au milieu des groupes de pillards. Ces ordre fut<lb/>exécuté : un grand nombre de ces misérables furent<lb/>tués, et les autres commencèrent à être intimidés; mais<lb/>en même temps les obus envoyés par les Anglais aug-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.6">
+        <head ana="#zabanshenas_fr_0.8"><lb/> me prend fantaisie de raconter quelques listoixs — une</head>
+        <p><lb/>douzaine environ — plaisantes ou terribles, qui, sel<lb/>e à l'umpresion des souvenirs qui faisaient duma¬</p>
+        <p><lb/>Ce ne sont pas des Mémoires que je vais écrires l'opinion<lb/>ectrices à se moquer du grand scrieux dont j'ai honoré ces<lb/>cune, riche, belle, — comme on me l'a dit pendant quinze<lb/> de<lb/></p>
+        <p><lb/>  e p e de o pour lo de</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>La nature, en effet, veut que tout être obeisse aux lois de<lb/>n l'ubsolution, du moins la bienreillanee partiule du juge</p>
+        <p><lb/>laant à moi, sans m'embarrasser lans les considérations<lb/>ire, en passant et une fois pour toutes, leur fait aux vieux<lb/>ros, voia le portrait dont jené sinirai pus le désis, pr¬<lb/>qu'a la terre ingrate où nous poussons; que si nous nous mé¬<lb/>lons un peu trop des affaires des autres, c'est que rien ne nous<lb/>intéresse personnellement; que si nous parlons avec une sorte<lb/>entretiens incessants où la femme, épouse et mère, a le loisir<lb/>d'user on peu sa langue; enfin, si nous mettons une ferveur<lb/>trop apparente ù adorer Dicu, c'est que, un aimable phil<lb/>sophe l'a dit, notre renommée nous défend toute autre ado-</p>
+        <p><lb/>Bref, la vieille fille, avec tous ses travers, me parait valoir<lb/>mieux que le vieux garçon; et, pour mon compte, je ne chan¬<lb/>gerais aucune de mes trois jupes contre les chereux postiches<lb/>Et la barbe printe de ces verts-galants dont les victoires se</p>
+        <p><lb/>solut de compléter (c'est l'expression ambiticose qu'emplo<lb/>d'ordinaire la vanité paternelle) mon éducation par des<lb/>royages. Nous partimes pour la Suisse, pays cher aux poëtes<lb/>et aux désouvrés, pays où l'âme est éblouie tout autant q<lb/>les yeux au spectacle des émouvantes spleñdeurs de la nature.</p>
+        <p><lb/>Mion père était un homme de haute intelligence: pensant,<lb/>non sans ruison, que mes maltres avaient suffisamment bar¬<lb/>montrer,<lb/>xomme á travers un prisme, la vie humaine dans sa plus ra"</p>
+        <p><lb/>rchete pour mon promier vojaze, vint se runger, attelé de<lb/>quatre beaux percherons gris, devant notre porte et dans la<lb/>cour du châteuu de Glatigny, que nous habitions en tol<lb/>saison, parce qu'il portait notre nom, parce que mon aieul,<lb/>mon grand-père, mon père et moi y étions nés, parce que m<lb/>mère, holust y était ensevelio depuis plus de quatorze année</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Mes expeditions les plus lointaines, jusqu'alors, n'uraient<lb/>jaloux de la sous-préfecture dont il dépend, et qui, par vani¬<lb/>lutter de somptuosité avec le conscil municipal de la seconde</p>
+        <p><lb/>Comme la plupart de mes amies d'onfance, j'étais possédée<lb/>de cette rage patriotique qui me faisait admirer les grossières<lb/>magnificences de ma petite ville et dédaigner, par parti pris,<lb/>mje ne les connaissais pas, les prétendues merveilles de sa trop</p>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>oui, répondit<lb/></ab>
+        <p ana="#zabanshenas_frp_0.8"><lb/>á Galata, lesquelles se multipliont a tol point, qu'il arrive¬<lb/>ra ici ce qui est arrivé à Kamiesch: la trop grande concur<lb/>rence ruinera les plus faibles. Sans doute les capitalistes fran<lb/>cais n'ont pas autant de raison que les Anglais pour venire<lb/>ce pays; mais il était peut-être bon, au point de vuc de notre<lb/>influence nationale, que quelque grande entreprise fût faite<lb/>trioles n'ont pas de bonheur en ce pays. Le capitaine Maguit<lb/>pus de cet avis, et l'univers entier attend encore la réalisation</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>millions de thalors (50 miltions de franes) sans heritiers! Cest<lb/>d'annoncer à un négociant d'Inspruck, en lui demandant de<lb/>renscignements sur la famille d'un certain Martin Reinert ou</p>
+        <p><lb/>l'électorut de Treves ou le duce de Luxemnbour;. L'un des fre<lb/>Martin entra au service de la France, puis se rendit aux Indes<lb/>Orientales, et fit une brillante carrière militaire daus P'armé<lb/>d'un prince indien, dont il épousa la fille sous le nom de Son<lb/>sus-indiquée. Walter Reinhard, qui avait épousé la fille de l'a<lb/>miral anglais Jorrgis, étant mort en 1840, suns enfants, cotte</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>d'ajouter quelques détails familiers nux détails officiels publiés<lb/>Mais, avant tout, il faut parler de teurs pipes, car l'installa¬</p>
+        <p><lb/>démontage, nu nettoyage, au remontage de ces miraculcux<lb/>narghilès qui font passer la fumée à travers l'eau et dont l'u<lb/>teindraient jamais. Ces narghilès sont beaux, quelques un<lb/>prnés à profusion de rubis et de diamants assez gros, assez<lb/>mal taillés et négligemment incrustés; un d'entre cux nous<lb/>a bien étonnes par les peintures sur émail qui le décorent, e<lb/>qui représentent des officiers curopéens, anglais, russes, valsant</p>
+        <p><lb/>une Nuits, manipulant du riz et désostant des volailles, tout et<lb/>gardant sur la tête leur énorme cornet d'astracan et leurs ro<lb/>bes fourrées, garanties cependant par un tablier blanc. Le<lb/>telligence. Les marmitons parisiens, exerces aux subtilités de<lb/>leur art imposteur, raillent la simplicité des deux calenders.<lb/>Ceux-ci grognent, et si ce n’était la considération du nombre,<lb/>les Persans se permettraient peut-être de désosser les Fran-<lb/>çais et de les accommoder en pilau. Quant aux gens de pipes<lb/>ils ne daignent avoir aucun rapport avec les autres serviteurs.</p>
+        <p><lb/>res, dine à six heures, prend du thé, jamais de cafe; su cu<lb/>deux cuisiniers persans qui se chargentdes mets traditionnels.</p>
+        <p><lb/>jorité du personnel parle français. Au milicu de tous ces nom<lb/>pelle Mirza Malcolm. Par quelle singulière aventure ce ae</p>
+        <p><lb/>airie nouvelle le Monte Cristo d'Alexandre Domai;<lb/>la librairie nouvelle le Monte Cristo d'Alexandre Dama</p>
+        <p rend="labelled"><lb/>ment de 150 hommes à terre avec quatre obusiers de<lb/><lb/>montagne pour achever de disperser les pillards, qu<lb/>sens, après avoir laissépar terre un grand nombre des<lb/><lb/>-<lb/><lb/></p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>sulterait que, sur les quatre -vingts factoreries et magasins<lb/>comprenant le consulat anglais et ses dépendances, au<lb/>raient échappé à l'incendie. C'est une erreur complète<lb/>Les pertes, tant directes qu'indirectes, sont assez gran<lb/>des pour qu'on doive éviter avec soin de les augmenter<lb/>encore. Sur les quatre-vingts établissements étrangers<lb/>que renfermait la ville, vingt et un ont été détruits pai<lb/>les flammes. C'est beaucoup trop; mais cela n'approche</p>
+        <p rend="labelled"><lb/>sées près de la ville tartare, neuf ont été incendiées<lb/>lors de la première attaque. Les négociants anglais in<lb/>téressés dans ces établissements ont particulièrement</p>
+        <p rend="labelled"><lb/>dans les positions miltaires des Chinois, n'avait plus<lb/>combattre; mais on craignait une nouvelle irruption<lb/>des bandes de malfaiteurs qui ont été déjà si funestes<lb/>da ville. Il était impossible de prévoir l'avenir. Ur<lb/>grand nombre de négociants émigraient sur Shang-Ha?<lb/>tout entière pour aller chercher fortune ailleurs. Cetté<lb/>population ne vit que du commerce, et, s'il vient à lu<lb/>manquer pour l'avenir, il en résultera des malheurs in-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>montre l'indifférence la plus stupide. Elle n'a pas donné<lb/>signe de vie, et ne semble pas plus comprendre ses de<lb/>voirs et ses obligations vis-à-vis de l'Burope que l'inté-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <p><lb/>de ere ooe etoee e eeie e</p>
+        <p rend="labelled" ana="#zabanshenas_nap_0.8"><lb/> de e e, d prpio d r </p>
+        <p rend="labelled"><lb/>termine a éteindre les excitations famatiques du journal de<lb/>prélat aura pour nuxiliaires les catholiques les plus fervents de</p>
+        <p rend="labelled"><lb/>ey la-Porét, rrondisement de Sarrebourg. Le nommé Olliot,<lb/>bûcheron, à la suite d'une discussion avec sa femme, a tu<lb/>cette dernière à coups de hache, et a fait subir le mé̂me sore<lb/>à sa belle-mère et à sa petite fille, âgée de six ans. L'assassi<lb/>blé dans une auberge. Arrêté immédiatement par la gendar-<lb/><lb/>derie, il a été remis entre les mains de la justio</p>
+        <p rend="labelled"><lb/>de l'argont. me dans ce canton a fixation de linteret légal</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>ene les ms des Aglai, oroat depuis qu neuude Pachs<lb/>est grand vizir. Le chemin de fer de Smyrne à Aidin est fait<lb/>par les Anglais; le chemin de fer de la vallée de l'Euphrate<lb/>golfe de Saros est accordé aux Anglais; la banque sera fondée<lb/>d'é̂tre concédée aux Anglais. On ne parle pas d'une foule d'au-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><milestone unit="column" n="1"/><lb/>tes les ligures le péctié d'evie que chacun commettait en a<lb/>s'ouvrait deux fois l'an, soit pour la distribution solennelle des<lb/>prix de l'école communale, soit pour un concert que d'obstinés<lb/>amateurs donnaient vaillamment le soir de Paques fleuries.<lb/>Dans ces deux circonstances, nos dames faisaient d'extrava-<lb/>trer aux étrangers assez imprudents pour avoir accepté les in-<lb/>vitations lancées dans le département, que si elles étaient<lb/>d'habitude, d'une mise plus que modeste, ce n'était pas faute</ab>
+        <p><lb/>containe monumentale, une promenade poudreuse et solitaire<lb/>un hôtel de la mairie, de belles lanternes à poulies qu'on af¬</p>
+        <p><lb/>chère à mes souvenirs d'enfance, où nous nous rendions, me<lb/>ère et moi, tous les dimanches, et où je trouvais un petit cer<lb/>cle de demoiselles de mon âge avec lesquelles j'étais liée d'é¬</p>
+        <p><lb/>juasi champétres et navais entendu parler de rien; mon pere<lb/><lb/>m'avait élerée dans une simplicité correcte, et Rabastens me</p>
+        <p><lb/>parcourue, soit à pied, soit dans un vénérable char-à-bancs</p>
+        <p><lb/>rice Marceline, et moi. Marceline était de la famille depuis la<lb/>mort de ma mère, elle m'aimait avec passion, et je le lui ren-<lb/>dais tendrement, quoiqu'elle fût souvent maussade, j'ordonne<lb/>et despote comme les vieux serriteurs en général. Joseph, vieux<lb/>valet de chambre de mon père, se carrait sur l'arrière siége, et<lb/>ce fut dans ce triomphant équipage que nous traversámes Ra-<lb/>bastens, brûlant le pavé, faisant trembler les vitres et attirant</p>
+        <p><lb/>personne aurait dû rougir. Je fus moins sensible au chagrin de<lb/>me séparer de mes compagnes qu'au plaisir de faire claquer<lb/>fait à ses compagnons la lecture, et au besoin la traduction de<lb/>cette rèverie plus brillante que les légendes de Bagdad. L'am-<lb/>chyites fervent qui n'est pas accessible aux tentations spiri</p>
+        <p><lb/>cerises pendant ses repas, et n'imite pas ces Tures aimables et<lb/>a ses convives des sirops de mûre, de curise, de cipillaire et<lb/>zogne, de Bordeaux, de Chablis et de Xérès, dont la coule¬</p>
+        <p><lb/>donné des espérances qui seront sans donte déques. Les Per¬<lb/>sans paraissent déterminés à ne pas accrocher sur des épaules</p>
+        <p rend="labelled"><lb/>guies industrielles sera établi par un simple article inscrit au<lb/>législatif sera bien diminué, les députés ne pouvant rejet.<lb/>simple article du budget sans rejeter le chapitre toar</p>
+        <p rend="labelled"><lb/>sulats Ce décret, qui paraitra ces jours- ei nu Moniteur, porte<lb/>suls dont plusieurs sont mis à la retraite, tandis que d'sutres re-<lb/>oivent de l'arancement; le décret crée, en outre, divers poste<lb/>de consuls et de vice-consuls sur le Danube et dans quelques</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>ne s'est pas amélioré, puisqu'il s'est vu forcé de continuer ses</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>parties, uppropriée au progrès de nos inccurs, scra sensible-</p>
+        <p rend="labelled"><lb/>Constantinople, vient d'arriver à Paris charge, anure-i-<lb/>de la part de M. de Thouvenel, de communications importantes<lb/>tives à l'influence de plus en plus prédominante de l'Angleterre<lb/>ractère ardent et dominateur de lord Redeliffe qu'à l'influenc<lb/>l'occupation prolongée de la mer Noire par l'escadre de l'am<lb/>ral Lyons, que les maisons de banque et du commerce auglai<lb/>se sont multipliées non pas sculement à Constantinople, mais</p>
+        <p rend="labelled"><lb/><lb/>ture assez sombre de la situation intérieure de74<lb/>d'ateliers, de la cherté des subsistances, de la rareté du nu</p>
+        <p rend="labelled"><lb/>Trébizonde, du 20 janvier, annonce qu'on venait d'apprendre<lb/>aux troupes anglaises, avait quitté l'Irak-Adjémi pour se por¬</p>
+        <p><lb/>lu B<lb/>l'autres points, n'ont jamais pu forcer cette position, défen-</p>
+        <p rend="labelled"><lb/>prendre unc tournure très-séricusc. Plusicurs généraux con¬<lb/>de la Perse, sur le littoral de la mer Caspienue et dans le Caq</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>Outre que le récit scrait fade et fastidicux, il me tiendrait<lb/>trop longtemps en scène, et j'ai hâte de ne plus parier de</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>faire lire, en conmençant par son dernier chapitre, ce grand,<lb/>de civilisé est le théâtre permanent. Nous courûmes sur Stras-<lb/>bourg et Kchl, où la majesté du Rhin me pénétra d'admiration<lb/>et me fit prendre en pitié le Tarn, ce blond cours d'eau que la<lb/>muse ignorée de Rabastens a si souvent chanté dans do<lb/>vers maladifs dont j'avais cependant bercé mes innocentes</p>
+        <p><lb/>Schaffouse, ni de Constance, etapes charmantes de notre iti<lb/>néraire; j'arriverai de suite à Frauenfeld, blanche et déli¬<lb/>cieuse petite ville assise sur la route de Constance à Zurich,</p>
+        <p><lb/>et moderer les clans de mon imagination que tant de beaas<lb/>spectacles exaltaient, de faire une halte prolongée, et nod<lb/>primes nos dispositions pour rester, durant quinze jours au</p>
+        <p><lb/>comme nous sortions, mon père et moi, pour faire une pro<lb/>menade à travers champs, nous rencontràmes un homme qui<lb/>s'arrétant et nous examinant avec grand soin, porta la mait<lb/>demment nous faire. Mon père se dirigea aussitòt vers cet<lb/>homme âgé de cinquante ans environ, du moins en apparence<lb/>et, n'ayant plus que quelques pas à faire pour l'uborder, il</p>
+        <p rend="labelled"><lb/>vrant; mais vous trouverez mon indiscrétion bien naturelle<lb/>lorsque vous saurez qu'en vous voyant j'ai cru reconnaitre un</p>
+        <p><milestone unit="column" n="3"/><lb/>a e, oui, répondit M. Furster; car tu me croyais</p>
+        <p rend="labelled"><lb/>tu et bien la dans les geltes que M Michel Furster de Man¬</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>oup, ne parlons pas de ccla.. Non, tu n'us pas révé: Miche<lb/>Furster est mort.. ce n'est pas, ce n'est plus lui que tu revois.</p>
+        <p><lb/>bras. Nous nous trouvions dans un chemin de culture qui tra¬<lb/>versait, en contours irrégoliers, unc prairie et allait se perdre<lb/>Mon père me parat affecté du ton que M. Furster avait pris, eo<lb/>il garda le silence; moi, je me sentis piquée de curiosité, car<lb/>çonner qu'il y eût dans cette phrase si triste: « ce n'est par<lb/>ceux dont ma nourrice Marceline me régalait au temps où elle</p>
+        <p rend="labelled"><lb/>rant la main de son ami et la mienne; ma fille, ma bien-ai¬<lb/>mée Clarisse, est le portrait de sa mère; je retrouve sur son vi<lb/>sage des traits qui ne s'effaceront jamais de ma mémoire,<lb/>je trouve dans son cœeur les vertus que j'ai si amèrement ples</p>
+        <p rend="labelled"><lb/>semble a personne ; mon histoire est une dans le livre de<lb/>Bky, à Orunienbourg, et au général prince Orbéliani, daus</p>
+        <pb facs="0003.xml"/>
+        <p rend="labelled"><lb/>Marcelle fecrier. Le Tab<lb/>férrier. Un régim</p>
+        <p><lb/>Les Russes semblaient marcher en avant pour pénétrer en<lb/>tre des fiuances, avuit érité unc disgràce à l'aide de la pro-</p>
+        <p rend="labelled"><lb/>Autriche avec la France, au sujet des possessions autrichien</p>
+        <p rend="labelled"><lb/>pendant l'ancien système de transportation. Cette mesure s<lb/>s. Dans la séance de la chambre des lords, le comte de Cla-</p>
+        <p rend="labelled"><lb/>départ. Les mêmes feuilles ropoussent avec vivacité les at<lb/>eriminent contre les illézalités commises par les autorités</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>En Perse, le général Buhler a été envoyé sur le théâtre de<lb/>guerre, mais il a laissé Hérat et Candahar en bon état le</p>
+        <p><lb/>On a reçu aussí la confirmation d'un b rtívolte a Magraca. Les</p>
+        <p ana="#swadesh-fr_pica-1241_0.9"><lb/>La Palestine est pacifiée. Pour extrait: J.-B.-Is.-Vincent.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>róle de sir Georges Walker, qu'il a créé à Paris; Ma¬<lb/>demoiselle Teisseire, celui de Jenny. — Un Bas bleu<lb/>audeville en i acte. M. Levassor remplira six rôles dif¬<lb/>chansonnette comique de M. Gustave Nadaud, chantée<lb/><lb/>erM. Levassor. M. Prud'homme à l<lb/><lb/>gement, chansonnette comique de MM. Bourget et<lb/>son mari, romance nouvelle chantée par Mlle Teisseire<lb/><lb/>dAdor</p>
+        <p rend="labelled"><lb/>L'exposiion de ces diérents lots aura leu au Mu¬</p>
+        <p><lb/>ée, de 2 à a heures, aujourd'hui jeudi 12 février, les<lb/>andi 23, mardi 24, mercredi 25 et jeudi 26 courant;</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>pendant l'exposition; chez Mme Décallly, lbraire, place¬<lb/>P'Armes ; et chez M. V. Cromback, orfévre, rue Condé.<lb/>Nous publierons prochainement le programme du con¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>ont antorisés tous les ans a accorder aux olciers, pen¬<lb/>dant la saison des semestres, qui expire le 31 mars, des<lb/>tonstances actuelles permettent d'user d'une plus grande<lb/>latitude, et de donner aux officiers qui n'ont pas obtene<lb/>dle semestre la faculté de vaquer à leurs aflaires person-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Le ministre de la guerre a, en conséquence, décidé, le<lb/> janvier, que les généraux commandant les divisions<lb/>erritoriales pourront accorder dès à présent des con¬<lb/><lb/>gés, dans la limite de six mois, aux ofliciers qui en fe</p>
+        <p rend="labelled"><lb/>eaux de la Saonc aient commencé à s'embarrasser de gla-<lb/>our d'hui, la température s'étant sensiblement radoucie,</p>
+        <p rend="labelled"><lb/>D'après le compte-rendursae de Dijon solde <lb/>gerte de 76,70 fr. 96 cent.ccure de Dijon solde </p>
+        <p rend="labelled"><lb/>re part aux exhibittons régionales agricoles les moy¬<lb/><lb/>1. le ministre de l'agriculture et du commerce a déja<lb/>lésigné la ville de Mâcon comme lieu où se tiendra, du<lb/>17 au 20 mai 1858, le concours d'animaux reproducteurs,<lb/>P'instruments et de produits agricoles, institué chaque<lb/>innée dans les principaux centres de la région compre<lb/>tant les départements de la Haute-Saône, de la Côte<lb/>l'Or, du Doubs, du Jura, de l'Ain, de la Loire, du Rhô¬</p>
+        <p><lb/>'agriculture et du commerce, aux préfectures et au:<lb/>es condiions d'admission et la liste des récompenses</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>urs Rebulliot-Germain et Claude Plêche. On n'a pu<lb/>auver que le bétail et une très-petite partie du mobi-<lb/>ב</p>
+        <p rend="labelled"><lb/>Meursanlt, vient de mourir à Beaune. L'éloge le plus¬<lb/><lb/>digne de cette noble femme est dans les regrets profonds<lb/>mpathie unanime de nos concitoyens pour la douleur</p>
+        <p rend="labelled"><lb/>nard, mendiant, qui habitait Chaudenay, canton d'Ali-<lb/>près du pont de bois qui le traverse sur le territoire de<lb/>Bouchay, et s'est noyé. Ce malheureux était presque</p>
+        <p rend="labelled"><lb/>culture, du commerce et des travaux publies, le con<lb/>tours régional agricole des départements du nord-est<lb/>de la France, dont fait partie la Côte-d'Or, fixé à Ver¬<lb/>dun, se tiendra à Bar-le-Duc en 1857. Toutes les disp<lb/>itions de l'arrèté de Verdun sont applicables à l'exhi¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>dre des Frères Précheurs, prieur de Klavigny, avait été<lb/>attaqué par deux malfaiteurs, dans la soirée du 27 jan¬<lb/>ier, en un lieu sinistre, non loin de la commune de<lb/>Charrecey. Le fait ne semble point avoir la gravité que<lb/>nous lui avions donnée sur la foi d'un correspondant.<lb/>Le 26 janvier, et non le 27, comme nous l'avions dit pas<lb/>erreur, le R. P. Roussot, revenant de Saint-Jean-de<lb/>Trézy, avait traversé le village de Charrecey, et en était<lb/>éloigné de 500 mètres environ, lorsqu'il fit rencontre de<lb/>deux jeunes gens conduisant une voiture. Ces jeun<lb/>gens étaient ivres; ils invitèrent le religieux à monter<lb/>sur leur voiture. Celui-ci refusa. Alors l'un d'eux, le<lb/>plus grand, eut l'audace de passer un bras sous un de<lb/>ceux du Dominicain, disant: «Allons, venez donc, Mon<lb/>» sieur le curé; nous sommes de bons chrétiens, et nous<lb/>pouvons bien faire route ensemble. . Le R. P. Roussot<lb/>broussa chemin, et retourna à Charrecey, ou il passa la</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>yons des rensement puses a b<lb/>Bure</p>
+        <p rend="labelled"><lb/>ent de succomber àune longue</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>d'asphyxie, suivis de mort, par des poeles en fonte<lb/>chauffés au rouge. Comme la saison dans laquelle nous<lb/>ous trouvons est celle où ces fàcheux accidents se pro¬<lb/>duisent, il estutite d'en expliquer la cause, afin d'en pré-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>bone; or, il arrive que, lorsque l'on chauffe au rouge un<lb/>poèle composé de cette matière, le carbone qu'elle ren¬<lb/>ferme se combine avec l'oxygène de l'atmosphère ; le<lb/>ainsi que cela a lieu dans les fours à puddler. Cette com¬<lb/>pustion du carbone étant très-lente, vu la densité de la<lb/>fonte, il se forme de l'oxyde de carbone, et si l'on n'y<lb/>end garde, on sent bientôt un assoupissement qui<lb/>dégénère en anesthésie, et par suite en asphyxie, lors-<lb/>rive surtout, quand la pièce dans laquelle on se trouve</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>tous, de faire rougir ces sortes de poêles, surtout quand<lb/>ils sont neufs et quand la pièce chauffée est étroite et<lb/>eu ventilée. On a aussi l'habitude de noircir ces poc<lb/>les, quand ils sont vieux, avec de la mine de plomb (gra-<lb/>p hite, plombagine) : c’est encore un danger à signaler</p>
+        <p rend="labelled"><lb/>de fer. Ce carbone, en brûlant, dégage aussi de l'oxyde<lb/>de carbone et tend à rendre l'atmosphère délétèr</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>I. l'empereur; — et deux lots donnés de gaz qui s'est produite dans une des galeries<lb/>nouillère de Ronchamp. Un ouvrier mineur s'était en¬<lb/>lormi dans le cours de son travail, laissant sa lamp<lb/>suspendue à une des parois de la galerie. Pendant son<lb/>nmeil, le grisou, se dégageant par quelque fissure,<lb/>s'est répandu dans l'intérieur de la mine. La lampe que<lb/>système inventé par Davy, peut bien, dans les premiers<lb/>mnédiaire d'une toite métallique l'inflammation du gaz<lb/>ampe à l'extérieur. Mais, au bout d’un certain temps,<lb/>lorsque la température de cette (toile métallique aura<lb/>Été suffisamment élevée, elle aura livré passage au gaz<lb/>en combustion, et l'incendie se sera propagé dans toute<lb/>déplorables résultas. lieu l'eplosion qui a eu de si<lb/>dans les grands commandements militaires: le maréchal Can<lb/>robert serait placé à la tête de la garde impériale; le maréchal<lb/>Bosquet à la tête de l'armée de Lyon; le maréchal Pélissier<lb/>deviendrait gouverneur général de l'Algérie, et le maréchal<lb/>Randon ministre de la guerre. Le maréchal Vaillant passera<lb/>remplaccrait le comte de Morny à Saint-Pétersbourg comme</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.7"><lb/>pus apprenons, dit l'Ami de la Retigion, que le grand</p>
+        <p rend="labelled"><lb/>ste et compositeur François Liszt a demandé et obtenu<lb/>on admission dans l'ordre de saint Franc<lb/></p>
+        <p rend="labelled"><lb/>principautés; que les assertions de la presse anglaise à ce su-<lb/>t sont dénuées de tout fondement ; que la Russie maintient<lb/>let maintiendra l'opinion émise par son représentant an con¬</p>
+        <p rend="labelled"><lb/>Prance; on deait méme que le voyage de Mgr. Morlot a Rome<lb/>dance de la Gazette du Midi tendrait à confirmer ce projet du<lb/>saint-père. Nous y lisons: «M. le comte de Ségur, premier seer<lb/>taire d'ambassade à Rome, est arrivé ces jours derniers à Paris.<lb/>M. de Ségur serait venu se renscigner près du gouvernement<lb/>u sujet de l'arrivée du pape en France. Si Pie IX entreprend<lb/>ce voyage pénible, dans son état de faible santé, il désire qu'if<lb/>plus grand nombre possible de fidèles. Ainsi, Sa Sainteté sé<lb/>ournerait toute une semaine à Marseille, deux jours à Avi¬<lb/>détails de ce voyage avant de le savoir officiellement décide</p>
+        <p rend="labelled"><lb/>ommunes, M. D'Israëli a reproduit l'histoire du traité secret<lb/>déclarant que la signatore était en date du 22 décembre 1854,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Lord Palmerston a répondu qu'il s'agissait tout simplement<lb/>d'un e convention en verta de laquelle la France devait refuser<lb/>convention n'a même pas été signée, attendu qu'elle n’était<lb/>qu'un arrangement temporaire pour un objet également tem-</p>
+        <p><lb/>La chambre était au grand complet, et son attitude a été</p>
+        <p rend="labelled"><lb/>de M. D'Israěli, relatif au traité secret entre la France et l'Au¬<lb/>Palmersion, et que dans ce duel partementaire M. Disraeli a</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les deux chambres se sont ajournées après une certoine agi-</p>
+        <p rend="labelled"><lb/>vriennes a culieu hier. Le comte de Kielmanseze, commissaire<lb/>royal, a la le discours d'ouverture, annonçant que les élection</p>
+        <p><lb/>Le président de la première chambre est M. Crampe; celui</p>
+        <p rend="labelled"><lb/>tero, capitaine géneral, r<lb/>a été destitué. Le général Zapatero, capitainé genorn, reur¬</p>
+        <p rend="labelled"><lb/>lions de Rhône-et-Loire, 4 010, 470; de la ville de Lyon<lb/>900; des mines de la Loire (nouv.), 942 50; de la Méditerra.<lb/>re, 490; fonderies du Creuzot, 825; H.-F., forges et acié-<lb/>ries de la marine et des chemins de fer, 500; des hauts<lb/>de l'Horme, 550; de Pont-Béque, 285. , 2;</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p rend="labelled"><lb/>voir annoncer qui le choix du riéze des conférences pour la<lb/>solution de la question de Neuſchâtel est aujourd'hui défini-<lb/>tivement arrêté, et, comme on le prévoyait depuis un mois,<lb/>férence pourra probablement se réunir avant la fin de février;<lb/>nais nous ne croyons pas, cependant, que le jour de P'ouver<lb/>ture soit encore définitivement urrêté. La mission de M. le</p>
+        <p rend="labelled"><lb/>lions. Ce chiffre est loin de celui de 17 millions indiqué par la<lb/>Patrie. Peut-être le premier est-il beaucoup trop fort, et le sc.<lb/>il existe, d'après le même journal, une loi de l'an vII qu</p>
+        <p><lb/>frappait d'un impôt d'un demi pour cent la transmission des<lb/>valcurs industrielles faite par les agents do change : cette loi<lb/>pliquer de nouveau, mais en la modifiant et en réduisant le</p>
+        <p rend="labelled"><lb/>d'arance pour fuire partie de l'expódition de Kabylic, quelle</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_fr_na">
+        <p rend="labelled"><lb/>ro notre Bulte </p>
+        <figure type="table"/>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p rend="labelled"><lb/>Naissances.—Du 9 au 11 février 1857,2 garçons, 1 fille.<lb/>toinette Marie-Philippine-Pierrette Junot, ouvrière e<lb/>dentelles. — Nicolas Piot, jardinier, et Marie Michaud,<lb/>ouvrière. — André-Louis Mariotte, menuisier, et Mar<lb/>guerite-Joséphine Cornibert, blanchisseuse. — Honoré<lb/>Charles de Laval, peintre en bâtiments, et Jeanne Beau-<lb/>roisin, sans profession. — Antoine Fricot, cordonnier,<lb/>et Marie Deguin, sans profession.— Jean-Flavien Merle,</p>
+        <p rend="labelled"><lb/>,<lb/>de Saint Louls, rue Berbisoy, , 85 ansu</p>
+      </div>
+    </body>
+  </text>
+</TEI>

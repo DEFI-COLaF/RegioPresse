@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511536921</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1847-09-04">1847</date>
+          <idno type="ARK">bd6t511536921</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511536921</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_gasc-1240_0.2"><catDesc>Langue « gasc-1240 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_yor_0.0"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.0 à moins de 0.1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="6"/><lb/>ANNONCES (la ligne) 155 cen.<lb/>RÉCLAMES (id.) 30 id.</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Fenille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS</p>
+        <ab ana="#zabanshenas_fr_0.6"><milestone unit="column" n="4"/><lb/>que ces troupes seront arrivées à la pointe de la Calabre et avoir, selon son habitude, donné d'excellens conseils aux<lb/></ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>utés ; ce qui suffirait seul pour donner toute confiance</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p ana="#zabanshenas_nrm_0.6"><lb/>les affaires ne marchent pas, à ce qu'il paraît, au gré de<lb/>patience du cabinet de Vienne. Le consul d’Autriche,<lb/>geant à Livourne, a inventé un projet qui eût eu un résul¬<lb/>le si bien sur l'Italie, n'avait fait éventer la mêche avant</p>
+        <p><lb/>desquelles nous vivons, en voyant une nation barbare</p>
+        <p><lb/>u reste, les troupes autrichiennes continuent à se ren¬<lb/>cer sur toute la ligne du Pô, qu'eiles ont passé sur plu¬<lb/>irs points ; on nous signale surtout une forte avant-gar¬<lb/>2,000 hommes sont arrivés à Rovigo, et l'on jetait un<lb/>uveau pont à Brescello pour le passage d’une autre divi¬<lb/>composée de 12 bataillons. Si l’on en juge par les dis¬<lb/>itions prises par l'avant-garde, une partie de cette der-</p>
+        <p><lb/>cend du nord vers le centre qu'elle envahit sur une lon¬<lb/>que la paix de l'Europe aura été à jamais compromise.</p>
+        <p rend="labelled"><lb/>P. S. Au moment de fermer la lettre, nous recevons des<lb/>nouvelles d’une haute importance. On nous donne comme<lb/>positif que le roi de Piémont a envoyé en courrier extraor¬<lb/>dinaire une dépêche au souverain pontife, par laquelle il<lb/>déclare épouser sa cause en tout et pour tout, et mettre à sa<lb/>disposition son armée et son trésor. Honneur! trois fois<lb/><lb/>honneur à Charles-Albert! si le fait est tel qu'on l'annonce.</p>
+        <p><lb/>En revanche, M. de Metternich a écrit au pape pour lui<lb/>declarer que les Autrichiens se retireront, lorsque la garde<lb/>nationale sera dissoute, et lorsqu'il aura détruit la repré¬<lb/>sentation provinciale à Rome; dans le cas contraire, il se<lb/>permet de déclarer au grand Pie IX que le règne temporel<lb/>des papes est fini ! Que l'on juge de l'indignation générale</p>
+        <figure type="decoration"/>
+        <p><lb/>La cour d'assises de la Seine a terminé l'examen de l'af-</p>
+        <p><lb/>Les deux accusés sont: 1^o le sieur Goblet, gérant de<lb/>l'entreprise des moutures de la guerre, âgé de 62 ans<lb/>2o Alfred Bénier, officier comptable à Provins, âgé de 29</p>
+        <p><lb/>Les témoios sont au nombre de plus de cinquante. On re-<lb/>marque parmi eux MM. Boissy-d’Anglas, député, ancien<lb/>intendant militaire, qui a été mis à la retraite à la suite de<lb/>la découverte des dilápidations de Bénier père; Evrard<lb/>Saint-Jean, directeur au ministère de la guerre ; Join-</p>
+        <p><lb/>MM. Favre et Berryer ont présenté la défense des ac-</p>
+        <p><lb/>Le Conseil général de la Côte-d'Or est définitivement</p>
+        <p><lb/>Après un rapport de M. le prêfet sur l'ensemble de la<lb/>situation financière et morale du département, M. Muteau<lb/>a été nommé président, M. Philippon, vice-président, et</p>
+        <p><lb/>Le conseil a ensuite nommé des cinq commissions qui<lb/>doivent préparer des rapports sur les difierentes questions</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>puelques repris de justice, largement salariés par cet<lb/><lb/>er d'y mettrè le feu, et, en tout cas, s'emparer de l'écus-</p>
+        <p><lb/>est encore le peuple qui s’est fait, à Livourne comme à</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>Mardi dernier, 31 août, il a été procédé à la distribution<lb/>des prix aux écoles communales de Dijon. Cette solennité,<lb/>qui a eu lieu de 2 à 5 heures dans l'ancienné église du<lb/>collége des Godrans, avait attiré un nombre considérable<lb/>de spectateurs, portant un vif intérêt à cet établissement,<lb/>dans lequel près de 800 enfans reçoivent l'instruction pri-</p>
+        <p><lb/>M. Dumay, maire, accompagné de M. Lépine, son ad-<lb/>joint, et de MM. de Cléry, Perrenet, Gaudelet, Joliet et<lb/>Forgeot, conseillers municipaux. a, en présence de M. le<lb/>recteur, ouvert la séance par un discours dans lequel, après<lb/>jeunes élèves, les avoir engagés à se livrer avec ardeur au<lb/>travail et avoir fait ressortir les avantages de l'instruction<lb/>dans toutes les classes de la société, il a payé un juste tribut<lb/>d’éloges aux maîtres, et, en particulier, à M. Thevenot<lb/>directeur, dont le savoir, le zèle infatigable et les vertus<lb/>modestes ont si puissamment contribué à faire atteindre à<lb/><lb/>l'établissement le haut degré de prospérité auquel il est<lb/>parvenu.— Voici, du reste, à peu près en quels termes<lb/>sest exprime M. le maire; si ce ne sont les paroles litéra-</p>
+        <p rend="labelled"><lb/>«Le retour périodique de cette solennité ne pourrait atténuer le<lb/>haut intérêt qui s’y rattache. Chacun s'y promet et y trouve de<lb/>nouvelles et douces-émotions. Les administrateurs de la cité sont<lb/>fiers et heureux de décerner aux élus de la génération appelée?<lb/>nous remplacer les nobles récompenses du travail et de la bonne<lb/>conduite. Les citoyens voient, dans les succès de cette jeunesse<lb/>orgueil futur de la patrie, un gage assuré de la prospérité et de la<lb/>grandeur de notre belle France. Enfin les parens sont avides de<lb/>saluer, dans le triomphe de leurs enfans, l'aurore fortunée d’une</p>
+        <p rend="labelled"><lb/>vilégiées qui, par suite, étaient seules admises̀-</p>
+        <p rend="labelled"><lb/>Aujourd'hui, grâce aux progrès incessans de nos améliorations<lb/>sociales, l'homme, dans toute condition, a reconquis ses droits, et<lb/>les lumières del'a science pénètrent jusque sous l'humble toit du</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>En présence d'un aussi grand bienfait, le premier sentiment qui<lb/>doit s'élever dans vos cœurs est celui de la reconnaissance et d’un<lb/>inviolable attachement pour nos institutions qui, conformes aux<lb/>idées généreuses de notre époque, favorisent chez tous le déve¬<lb/>loppement des précieux germes de l'intelligence, de la raison et<lb/>de la vertu, et permettent à tous de recucillir les fruits que leur<lb/></p>
+        <p rend="labelled"><lb/>Gardez-vous, en effet, de céder à l'ingratitude en méconnais-<lb/>sant le bien qui existe, et en nourrissant dans vos jeunes ames un<lb/>désir immodéré d'innovations et de changemens qui, pour être<lb/>véritablement utiles et avoir une gárantie de durée et de stabilité,<lb/>doivent répondre à un besoin général et recevoir leur consécra-</p>
+        <p rend="labelled"><lb/>ardez-vous surtout, en faussant le principe si fécond e<lb/>éminemment juste de l'égalité devant la loi, de repousser toute.<lb/>autorité et de ne voir qu’avec un œil d'envie et de haine tout ce<lb/>qui paraît s’éleyer au-dessus de vous, tout ce qui semble apporter<lb/>un obstacle à l'accomplissement de vos désirs et de vos passions.<lb/>La liberté ainsi entendue, sans frein, sans limites, serait la pire de<lb/>toutes les tyrannies, puisqu’elle ne pourrait profiter aux uns que<lb/>par l'asservissement des autres. Dans la société, la vraie liberté ne<lb/>peut consister que dans le respect du droit de tous par chacun, et</p>
+        <p rend="labelled"><lb/>Ah! sans doute, aujourd'hui que la noblesse de l'ame a rem-<lb/>placé celle de la naissance, et que le mérite seul est un titre pour<lb/>arriver aux plus hauts emplois, il ne vous est pas défendu d’aspirer<lb/>à une position plus élevée et à l'honneur de remplir d'éminentes<lb/>fonctions. Mais cette louable ambition ne doit être pour vous quo<lb/>le but d’un désir sans impatience, et il ne faut pas qu’elle anéan-<lb/>tisse les inclinations heureuses et les sentimens de vertu que vous</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <head><lb/>aces<lb/>itéré pa rapiqrt,̀ 'Ette et intex changemens</head>
+        <p ana="#zabanshenas_fr_0.8"><lb/>lessieurs, de tous les résultats de l'effort que la France, depuis<lb/>siècles, fait vers l’unité nationale, l'organisation et la direction<lb/>de faire voir dans ce tableau raccourci de l’enseignement pu¬</p>
+        <p><lb/>etons un coup-d’œil rapide sur les Francs mérovingiens, long-<lb/>, et a soamettre la culture de</p>
+        <p><lb/>Dans l’organisation de cette belle monarchie administrative, es-<lb/>sayée par le restaurateur de l'empire d'Occident, on trouve déjà<lb/>ces idées de généralité que le travail des siècles a fixées; on ad-<lb/>mire la pensée vaste qui saisit les grands rapports, embrasse, ran¬<lb/>ce et emploie toutes les parties du mécanisme social, ce génie ac-<lb/>tif et partout présent, étendant son empire à tout, à l’administra-<lb/>tion civile, à l'Eglise et aux comtes subordonnés aux missi domi-<lb/>nici, rattachant tous les pouvoirs locaux à la force centrale et ré-<lb/>gulatrice, pendant que l'Académie palatine, chargée, sous les yeux<lb/>du monarque, de la direction générale des études dans l’empire<lb/>donne aux écoles un commencement d’organisation. Les princi-<lb/>paux services publics, qui aboutissent au pouvoir suprême, con¬<lb/>courent à l'affermissement de l'unité; mais la marche progressive<lb/>de la société est bientôt suspendue, et cette harmonie tombe dans</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>L'astre radieux qui s'est levé sur l'empire franc se cache sous<lb/>l'horizon, et les-ténébres s'épaississent en Occident, malgré les<lb/>efforts pour continuer le mouvement littéraire, renouvelés sous<lb/>Lothaire, dans un concile tenu à Paris, où les évèques demandent<lb/>l'établissement de grandes écoles dans trois villes principales<lb/>Charles-le-Chauve lutte aussi contre cette décadence; mais déjà<lb/>la royauté carlovingienne est partout impuissante, et la vie et la<lb/>force, qui se retirent de la société civile, se concentrent dans la<lb/>société religieuse. L’initiative des réformes et des progrès appar-<lb/>tient, depuis cette époque, à l'Eglise, dépositaire des sciences du<lb/>temps et veillant au pâle flambeau qui éclaire encore l'Occident.<lb/>Le cloître recueille les débris sauvés du naufrage qui a tout en-<lb/>glouti, culture intellectuelle, institutions et gouvernement. La<lb/>puissance ecclésiastique, auxiliaire de Charlemagne dans la régé¬<lb/>nération de la société, en devient l'unique artisan pendant plu¬<lb/>sieurs siècles. L'enseignement, tout ecclésiastique pendant l'épo<lb/>que carlovingienne, se resserre de plus en plus dans l'Eglise,<lb/>mesure que s'affaiblit le foyer de lumière qu'elle entretient: no-¬<lb/>ble mission échue à la religion, durant la domination de la féo<lb/>dalité, pour perpétuer les traditions de la science et l'amour des</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>ilfant traverses la seconde moitie du Ix^ siecle, tout lee<lb/>la première moitié du XI, suivre les derniers efforts de la culture<lb/>intellectuelle dans le clergé, efforts vigoureux dans Gerbert (le<lb/>pape Sylvestre),. le Roger Bacon de la fin du Xe siècle; il faut les<lb/>observer dans le mouvement politique et religieux de cette épo¬<lb/>que, dans les écrits de l’archevêque Hincmar, en possession de la<lb/>seule royauté de ces siècles; rechercher plus t'ard les traces pres-<lb/>que effacées de, cette culture intellectuelle dans les chroniques<lb/>sèches, mais instructives, des écrivains des premiers règnes capé¬<lb/>tiens, pour établir, parmi les écolâtres, la filiation de ces scolastiques<lb/>qui vont bientôt poser les fondemens de l'Université de Paris,<lb/>grande institution nationale, investie d’une véritable influence po¬<lb/>litique, qui concourt avec le pouvoir royal à la recomposition de</p>
+        <p><lb/>Les écoles ecolésiastiques n'ont pas succombé dans la tourmente<lb/>du IXe siècle et du X^e. De nouveaux ordres religieux s’associent<lb/>Sainte-Geneviève, dans l'abbaye de Saint-Victor, les moines, l<lb/>partie active et démocratique du clergé, les premiers affranchis<lb/>du peuple, vivant avec lui, ranimant son esprit, représentant se<lb/>besoins, plus hardis, moins étroitement liés à la métropole spiri¬<lb/>tuelle, soufflent un esprit nouveau dans les écoles; ils réveillent<lb/>le sentiment et les instincts nationaux, et impriment une impul-<lb/>sion bienfaisante à la France féodale sous les premiers princes de<lb/>la troisième dynastie. La nation est poussée par eux dans cette<lb/>voie de progrès où la royauté et les communautés bourgeoises.<lb/>dont la religion est l'égide, marchent à pas lents vers l'émancipa-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>oici la papauté qui seconde ce mouvement, et, en s'élevant au<lb/>dessus de la puissance civile, elle humanise et pacifie cette société<lb/>militaire en lutte avec elle même; à sa voix les seigneurs quittent<lb/>leurs manoirs, les vilains leurs charrues, les populations se lèvent,<lb/>le cri de détresse parti de l'Orient a retenti jusqu’en France. On<lb/>n'entendait que le fracas des armes, les plaintes des opprimés, les<lb/>clameurs du désespoir et de la terreur; tout-à-coup le calme suc<lb/>cède au tumulte, la France s'ébranle et vole à la défense des<lb/>nevalerie, dont le caractère se fixe</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>pendant les croisades, s'éclaire en moissonnant des lauriers ; les<lb/>manans reviennent de ces pélerinages guerriers avec la liberté.<lb/>prix de leur courage; les bourgeois, durant cette trève du Sei¬<lb/>gneur, resserrent les lieus qui les unissent contre les oppresseurs</p>
+      </div>
+      <div type="article-continued" ana="#zabanshenas_fr_0.6">
+        <pb facs="0002.xml"/>
+        <p rend="labelled"><lb/>non l'abaissement des autres, mais votre propre élévation par la</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>préférer ce qui est juste à ce qui n’est qu’utile; qui vous rend es¬<lb/>clave de votre parole, vous fait attribuer à chacun ce qui lui est<lb/>dû sans acception de personnes et sans égard aux conséquences<lb/>qui peuvent en résulter pour vous; en un mot, qui, n’attendant<lb/>de récompense que du témoignage de votre conscience, finit par</p>
+        <p rend="labelled"><lb/>Par la science, ce brillant flambeau qui développe notre in-<lb/>telligence, éclaire notre esprit, nous révèle notre divine origine<lb/>nous élève au-dessus des autres êtres de la création, nous initie<lb/>aux secrets admirables de la nature et fait tourner à notre profit<lb/>les richesses qu'à la seule condition de les mettre en œuvre, elle</p>
+        <p rend="labelled"><lb/>sommes tous soumis, dont l'infraction, si funeste à la société, ne<lb/>manque jamais d'être punie par la misère, par l'ennui et souvent<lb/>même par l’opprobre, mais dont la stricte observation, en revan-<lb/>che, nous procure les jouissances les plus pures auxquelles il nous<lb/>soit permis d'aspirer, nous donne la santé du corps et la tranquil-<lb/>lité de l'ame, nous préserve des passions honteuses et avilissantes,<lb/>et nous console jusque dans les étreintes cruelles de la douleur et</p>
+        <p rend="labelled"><lb/>Livrez-vous donc avec assiduité au travail, jeunes élèves, ac<lb/>quérez la science et pratiquez la vertu; c’est à cette condition seu¬<lb/>le que vous pouvez espérer de jouir de la somme limitée de bon¬<lb/>heur qu’il est permis à l’homme d’obtenir sur la terre. Ne séparez<lb/>jamais l'accomplissement de ces devoirs; ils sont tous essentiels;<lb/>en en négligeant quelques-uns, vous ne parviendriez jamais à at-</p>
+        <p rend="labelled"><lb/>tion que je vous porte m'a engagé à insister, je m'aperçois que<lb/>ne fais que résumer les sages et utiles leçons que vous prodiguent.<lb/>chaque jour, dans cet établissement, les habiles maîtres préposés<lb/>à votre éducation; répondez par votre obéissance, par votre assi¬<lb/>duité et par vos progrès aux soins vraiment paternels dont ils vous<lb/>entourent, à leur zèle et à leur dévouement, qui a élevé cette<lb/>école à un degré de prospérité qui en fait un sujet d’orgueil pour</p>
+        <p rend="labelled"><lb/>sance, ainsi qu'au haut dignitaire de l'uUniversité, qui, étendant sa<lb/>sollicitude sur toutes les parties de l'instruction, y maintient, d'u-<lb/>ne main ferme et impartiale, l'équilibre et l'unité qui en font la</p>
+        <p rend="labelled"><lb/>seil éclairé dont j'ai l'honneur d’être l'organe en ce moment, et<lb/>que vous trouverez toujours suivant avec un vif intérêt vos pro<lb/>grès et vos efforts, et secondant, avec toute l'énergie d’une pro-<lb/>fonde conviction, les vues larges et libérales d’un gouvernement<lb/>disposé à accorder aide et honneur à la vertu et à la science. »<lb/></p>
+        <p><lb/>Après ce discours substantiel, et rempli d’excellens con¬<lb/>seils, qui a été écouté par le jeune auditoire avec une at-<lb/>tention religiense, les prix et accessits très-nombreux ont<lb/>été délivrés par M. le maire aux élèves. Parmi eux, nous<lb/><lb/>avons remarqué les jeunes Legoux, fils de M. l'avocat-gé¬<lb/>néral à la cour royale; Clerget-Vaucouleurs, fils de M. le<lb/>procureur du roi; Perrenet et Forgeot, fils de deux de MM<lb/>les conseillers municipaux; Petitjean, fils du notaire de ce</p>
+        <p><lb/>Nous citerons aussi deux élèves qui ont su mériter, par<lb/>leur travail, le plus de prix et de couronnes; ce sont le<lb/>jeune Oulmann, et le jeune Feuchot, fils du télégraphier et<lb/>frère du boursier de la ville, qui, lui même, vient de rem-</p>
+        <p><lb/>Dans les intervalles, des morceaux de chant ont été exé¬<lb/>cutés avec beaucoup de précision par plusieurs éléves de</p>
+        <p rend="labelled"><lb/>2 :Mouret, Ni olas, ex AboE, Phili à-Armand, ń à Di</p>
+        <p rend="labelled"><lb/>Version latine. 1er prix: Aliy, Nicolas-François-Emile, pens.<lb/>2^e: Silvestre, Adolphe-Léopold, pens. — 1^er accessit: Guényet<lb/>Dijon, pens.; 3^e : Tarnier, Bernard-Emile, pens.; 4^e: Eiffel,Gus-<lb/></p>
+        <p rend="labelled"><lb/>Thême latin. 1^er prix: Ally, Nicolas-François<lb/>Tarnier, Bernard-Emile, pens. — 1^er accessit : Paquis, Louis-<lb/>Guillaume, né à Magny-lès-Villiers, ext.; 2e : Silvestre, Adolphe<lb/>Léopold, pens. ; 3^e : Cautain, Sosthène-Marie-Philibert, né</p>
+        <p rend="labelled"><lb/>Vers latins. 1er prix: Silvestre, Adolphe-Léopold, pens.; 2e<lb/>Ally, Nicolas-François-Emile, pens. — 1er accessit : Mollerat, An¬<lb/>(Ain), ext.; 3^e: Abord, Philibert-Armand, pens.; 4^e: Cautain,</p>
+        <p rend="labelled"><lb/>Version grecque. 1er prix: Ally, Nicolas-François-Emile, pens<lb/>2^e: Silvestre, Adolphe-Léopold, pens. – 1er accessit : Guényot<lb/>Edmond, ext. ; 2e : Tarnier, Bernard-Emile, pens. ; 3e : Eiffel</p>
+        <p><lb/>Thême grec. 1^er prix: Tarnier, Bernard-Emile, pens.; 2^e; Al-<lb/>ly, Nicolas-François-Emile, pens. — 1er accessit : Silvestre, Adol-<lb/>phe-Léopold, pens.; 2^e: Bordet, Xavier, ext. ; 3^e accessit: Gué-<lb/>nyot, Edmond, ext.; 4e Bordet, Adrien, né à Confrançon, ext.</p>
+        <p rend="labelled"><lb/>Histoire du moyen-âge. 1er prix : Silvestre, Adolphe-Léopold-<lb/><lb/>Petitjean, Edmond-Elie, né à Dijon, ext.; 4^e: Paquis, Louis-Guil</p>
+        <p><lb/>Mémoire. 1er prix: Ally, Nicolas-François-Emile, pens.; 2e<lb/>Paquis, Louis-Guillaume, ext. – 1^er accessit: Silvestre, Vivant-<lb/>Désiré, pens.; 2^e Masson, Eugène, né à Is-sur-Tille, ext.; 3<lb/>Bader, Jules-François, né à Dijon, ext.; 4e Bordet, Xavier, ext.</p>
+        <p rend="labelled"><lb/>Géométrie. 1^er prix: Gerbier, Fulgence, ext.; 2^e: Simon<lb/>Louis-Charles-François-Laurent, né à Commarin, pens. — 1e<lb/>accessit : Brocard, Pierre-Bonaventure, né à Chaume, pens.; 2e<lb/>Masson de Morfontaine, Joseph-Jules, né à Bar-sur-Aube, pens.;</p>
+        <p rend="labelled"><lb/>Arithmétique. 1^er prix: Berthot, Pôl, né à Autun, pens.; 2^e<lb/>Bastien, Léon, né à Paris, pens. — 1er accessit : Royer, Charles-</p>
+        <p><lb/>Excellence. 1^er prix: Caro, Emmanuel, né à Rennes, ext.; 2^e<lb/>Oulmann, Edmond, né à Dijon, ext. – 1^er accessit: Paris, Ar-<lb/>mand, né à Dijon, pens.; 2e : De Bast, Philibert-François-Louis<lb/>né à Beaune, ext.; 3^e Beaune, Henri, né à Dijon, ext.; 4^e: Roux,</p>
+        <p><lb/>Version latine. 1^er prix: Paris, Armand, pens. ; 2^e: Jusseau-<lb/>me, Nicolas-Cyprien, né à Saint-Jean-de-Losne, ext. — 1^er acces-<lb/>sit : Caro, Emmanuel, ext.; 2^e: De Bast, Philibert-François-Louis,</p>
+        <p rend="labelled"><lb/>Thême latin. 1^er prix: Beaune, Henri, ext.; 2^e: Caro, Emma-<lb/>nuel, ext. — 1er accessit : Oulmann, Edmond, ext ; 2^e : De Bast<lb/>Philibert-François-Louis, ext.; 3^e : Roux, Jules, pens.; 4^e : Paris,</p>
+        <p rend="labelled"><lb/>ers latins. 1^er prix: Oulmann, Edmond, ext.; 2^e Caro, Em-<lb/>manuel, externe. — 1^er accessit: Paris, Armand, pens.; 2^e: Beau<lb/>ne, Henri, ext.; 3e Roux, Jules, pens.; 4^e Jusseaume, Nicolas-Cy-</p>
+        <p rend="labelled"><lb/>Version grecque. 1^er prix: Caro, Emmanuel, ext.; 2^e: Oul-<lb/>mann, Edmond, ext. – 1^er accessit: Jusseaume, Nicolas-Cyprien<lb/>ext.; 2^e: Paris, Armand, pens.; 3^e: Leroux, Henri, né à Beaune.</p>
+        <p rend="labelled"><lb/>Thême grec. 1^er prix: Oulmann, Edmond, ext.; 2^e Roux, Ju-<lb/>les, pens. — 1^er accessit: Paris, Armand, pens.; 2^e: Caro, Em-<lb/>manuel, ext.; 3e de Bast, Philibert-François-Louis, ext.; Jusseau-</p>
+        <p rend="labelled"><lb/>Histoireromaine. 1^er prix: Oulmann, Edmond, ext.; 2^e: Paris<lb/>Emmanuel, ext.; 3^e: de Bast, Philibert-Henri-Louis, ext.; 4^e</p>
+        <p rend="labelled"><lb/>Mémoire. 1^er prix: Waseige, Jules-Hippolyte-Auguste, pens.<lb/>2^e: Caresche, Victor, né à Autun, ext. — 1er accessit, Oulmann,<lb/>Edmond, ext.; 2^e Pingaud, Edouard, né à Dijon, exi.; 3e : Paris.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_yor_0.0">
+        <p><lb/>Excellence. 1^er prix: Ally, Nicolas-François-Emile, né à Gran<lb/>cey, pens.; 2^e: Silvestre, Adolphe-Léopold, né à Savoisy, pens</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <p><lb/>commencera par le Quadrille sous le règne de Louis XI</p>
+        <p rend="labelled"><lb/>vécolte des prairies artificielles qui, généralement, est<lb/></p>
+        <p><lb/>de 70 fr. à 140 fr.; 50 pores maigres presque tous vene</p>
+        <p><lb/>marchés. Le blé se vendait à raison de 26 fr. les 100 kilo<lb/>l'orge, 2 fr. le double-décalitre; et l'avoine, de 1 fr. 60</p>
+        <p rend="labelled"><lb/>Euphrône, près Semur, voyant son chien malade, le re<lb/>ferma, pensant qu’il pouvait être atteint d'hydrophol<lb/>fermé. Par suite une douzaine de chiens qu'il avait mor<lb/>on crut qu'ils étaient morts de la rage, mais il a été co</p>
+        <p rend="labelled"><lb/>froment dressé pour servir de régulateur aux droits d'iu<lb/>97 c.; 3^e section, 22 fr. 40 c. — 4e classe, 1re section, 21</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

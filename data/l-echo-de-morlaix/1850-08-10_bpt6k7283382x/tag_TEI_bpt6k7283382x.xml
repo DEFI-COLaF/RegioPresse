@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283382x</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1850-08-10">1850</date>
+          <idno type="ARK">bpt6k7283382x</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283382x</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>SAMEDI 10 AOUT 1850.</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>DOUZIEME ANNÉE. — No 32</fw>
+        <note type="handwritten"><lb/>Refut</note>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE D'ANNONCES.</p>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/>() Ce Jeuraal, Annences judieiaires, administratives, commereiales, Uttéraires, industrieller,</p>
+        <p rend="styled" ana="#zabanshenas_wln_0.7"><lb/>azrieeles, et les Avis der.</p>
+        <p rend="styled"><lb/>aate de Menenr.<lb/>L'Eche pareit le samedi de chaque srmaine. — Le prix de l'abennement pour une année, est de 1o fr. pour Mer¬<lb/>On Cabonne, à Paris, à l'ofsee correspondasre de Mosse<lb/>Moivent eire adressès franco, au Barran du Journai, cher<lb/>Cuumsa, Imprimeur Libraire, à Meriaix,<lb/>Finistere<lb/>Ch. L. ssotivar et C., rue Notre-Dame-des Vietoires, 46 ( Place de la Routse), entrée par la rue Brongniart, et à C'Agence des Feuilles politiques, Directeur M. Havas, 3, rue Jeaa-Jecque¬<lb/>tion: 25 crnt. la ligue</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><lb/>O Dieu, vous étes fort! — Votre souffle soulève<lb/>Le terrible occ̀an sur la plage endormi;<lb/>Le foudre à votre voix sillonne comme un glaive<lb/>Le ciel calme — et d'effroi le méchant a frèmi!<lb/>Morsque vous ordonnez les grandes funérailles,<lb/>La terre sous nos pieds entr'ouvre ses entrailles,<lb/>Et dévore en un jour temples, palais, autels !<lb/>Ou l'onde qui s'épanche à votre signe, 6 juge!<lb/>Monte, monte et poursuit à leur dernier refuge<lb/>Ceux qui bravaient hier vos dècrets immortels!<lb/>O Dieu, vous êtes bon! — La terre bienheureuse<lb/>Est pleine de parfums, de lumière et de chants.<lb/>Aux bords du lit profond que le fleuve se creuse<lb/>Les fécondes moissons viennent parer les champs.<lb/>La Muse à quelques-uns dévoile ses mystères;<lb/>Pour boire la science à ses sources austères,<lb/>D'autres portent au front de divines paleurs;<lb/>Il est un peu de miel aux plus amers calices;<lb/>L'amour plus que de peine est rempli de délices,<lb/>Et l'amitiè fleurit à travers moins de pleurs!</ab>
+        <ab type="head"><lb/>PRIERE DANS LA SOLITUDE.</ab>
+        <lg>
+          <l><lb/>O Dicu, vous êtes grand! — Dans voire cuvre sublime</l>
+          <l><lb/>On trouye voire nom écrit à chaque pas;</l>
+          <l><lb/>Depuis le mont dont l'aigle a scul touché la cime</l>
+          <l><lb/>Jusqu'au brin d'herbe vert qui végète ici-bas!</l>
+          <l><lb/>Les astres suspendus à Féternelle voûte</l>
+          <l><lb/>Où votre main divine a dessiné leur route;</l>
+          <l><lb/>Les soupirs ou les chants de loiseau dans son nid;</l>
+          <l><lb/>L'ombre et les frais parfums sous les forèts sauvages,</l>
+          <l><lb/>Et les grandes ciameurs des mers sur leurs rivages,</l>
+          <l><lb/>En signes éclatants prociament l'infini!</l>
+        </lg>
+        <lg>
+          <l><lb/>Eh bien! grand, fort et bon, e Dieu! — votre clémence</l>
+          <l><lb/>Au lieu de: Repentir! ne dira pas: Jamais!</l>
+          <l><lb/>Pour les plus bas perdus au fond du gouffre immense</l>
+          <l><lb/>L'étoile de l'espoir luira sur les sommets.</l>
+          <l><lb/>De l'erreur écartant les entraves funèbres</l>
+          <l><lb/>Quelque âme chaque jour, au dessus des ténébres,</l>
+          <l><lb/>Prendra son vol vers vous, le seul, l'éternel don!</l>
+          <l><lb/>Et l'épreuve accomplie, enfin sonnera l'heure</l>
+          <l><lb/>Où, pourvu que l'on aime et pourvu que l'on pleure,</l>
+          <l><lb/>Nui ne sera banni du céleste pardon!</l>
+        </lg>
+        <ab><lb/>GesTAvE DE PENMARC'n.</ab>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Sans l'atteindre plus d'un peut-être tombera,</l>
+          <l><lb/>Après avoir tenté des rèves inutiles;</l>
+          <l><lb/>Mais gardons notre foi ; car, fussent-ils stériles,</l>
+          <l><lb/>Tous nos efforts vers lui, Dieu nous les comptera!</l>
+        </lg>
+        <ab><lb/>Mortaix, 7 S.ptembre 1849.</ab>
+        <ab><lb/>J. K.</ab>
+        <ab><lb/>d'eire<lb/>do<lb/><lb/><lb/></ab>
+        <p rend="heading"><lb/>A TH́ODORE VALLÉE.</p>
+        <lg>
+          <l><lb/>Pour ne pas recourir aux vulgaires moyens,</l>
+          <l><lb/>Craignons de nous choisir notre but trop vulgaire ;</l>
+          <l><lb/>Leurre ou réalité, mieux vaut l'erreur contraire,</l>
+          <l><lb/>Que de rester courbés sous d'indignes liens.</l>
+        </lg>
+        <lg>
+          <l><lb/>Jugeons-nous sans orgueil mais aussi sans faiblesse:</l>
+          <l><lb/>Toute âme se mesure à son ambition!</l>
+          <l><lb/>Ayons de l'idéal la sainte passion;</l>
+        </lg>
+        <note>
+          <p rend="labelled"><lb/>Adorons -le tout haut et tendons y sans cesc.</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <ab><lb/>.</ab>
+        <ab type="head"><lb/>COURSES A LA VOILE.<lb/>course. L'Rapérance, bijou nau tique fait par M. Ker¬<lb/>enfort, de Roscoff, pour M. Du Laz, de Saint-Pol-de.<lb/>Léon, a facilement devancé ses concurrents et rentre<lb/>au port assez longiemps a vant les autres.</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Au coup d'attention les gabarres et les bateaux pè-<lb/>cheurs se préparent, et partent au second coup. A<lb/>peine avait commence cette deuxième course à la<lb/>voile que dans la mer, à l'avant du Balthaser, et du<lb/>côté opposé aux spectateurs du quai, apparaissent 4<lb/>cygnes, de couleurs diffè rentes, nageant vers la terre,<lb/>an grand éhahissement de certains speclateurs qui<lb/><lb/>avouent tout naivement n'avoir jamais vn d'aussi jolis<lb/>oiseaux. Ces formes de cygnes, assez bien imitèes<lb/>pour faire un peu d'illusion à distance, s'adaptent<lb/>parfaitement à la tête des nageurs et cachent leur fi-<lb/>gure et leurs mouvements. Les cygnes ont un grane<lb/>suceès de rire chez les uns et d'admiration chez les<lb/>autres.</p>
+        <p><lb/>Au retour des gabarres et des bateaux pécheurs<lb/>commencent les courses des bateaux à l'aviron : elles<lb/>semblent plus particulièrement intéresser les specta-<lb/>teurs : elles offrent en effet plus d'animation que les<lb/>courses à la voile, surtout quand celles-ci ne sont pas<lb/>favorisées par une brise su flisante ou qu'il survient des<lb/>accalmies subites arrêtant tout court les bateaux — et<lb/>Pintèret qui s'y rattache. Ces péniches aux formes<lb/>sveltes, allongè́es, rasent la surface de la mer comme<lb/>des oiscaux marins; le mouvement de la nage, le<lb/>rythme des avirons forment un agréable spectacle<lb/>auquel s'ajoute l'intérêt de la lutte: car chacune a son<lb/>public et ses sympathies qui la suivent. La Clarisse,<lb/>de llle-de-Batz, vicorieuse aussi l'an dernier, a fait<lb/>la première son évolution. La Françoise-Eugenie, de<lb/>Roscoff, la suit de prés — et toutes deux rangent le<lb/>Baifhasar, aux applaudissement de la foule. — Puis<lb/>vient la course des baieaux au-dessous de six mèires.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Pendant ces deux courses à l'aviron, des oies, des<lb/>canards sont lâchés du navire et les nageurs s'élancent<lb/>à leur poursuite. Les canards sont atteints sans trop<lb/>de fatigues. Les oies distancent ceux qui les poursui¬<lb/>vent. Commes elles se dirigent vers le rivage, elles<lb/>prennent terre avant les nageurs et ceux-ci sont obli-<lb/>ges de continuer leur poursuite à la course, sur la<lb/>grève. Quelques-unes des oies eependant sont refou-<lb/>lées dans la mer par les spectateurs, et alors sé font<lb/>prendre.</p>
+        <p><lb/>Dès que sont rentrés au port les batcaux de la der-<lb/>nière course, les membres de la commission des ré-<lb/>gates, Messieurs le Sous-Préfet de Morlaix, le desser-<lb/>vant de Roscoff, les Maires des communes du canton<lb/>de Saint-Pol-de-Léon montent sur l'estrade destinée à<lb/>la distribution des prix, et M. le Maire de Roscoff,<lb/>Président de la commission des régates, fait r'appel des<lb/>vainqueurs dans l'ordre qui suit:</p>
+        <ab><lb/>1re Coursc. - Bateaux d' Amateurs.</ab>
+        <p rend="labelled"><lb/>1^er Prix. — L'Espérance, patron Londoux, proprié-<lb/>taire M. Du Laz.</p>
+        <p rend="labelled"><lb/>2me Prix. — La Thérèse, patron Lesquin- de Loc-<lb/>quénolé.</p>
+        <p rend="labelled"><lb/>3me Prix. — La Marie-Jeanne, Jean Guillasser.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Chaque premier prix est salué d'un coup de pierrier.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.9">
+        <head><lb/>RÉGATES ROSCOVITES.</head>
+        <p><lb/>Dimanche, 4 août, ont eu lieu les régates de Ros-<lb/>coff, par un temps magnifique qui ne laissait rien à<lb/>desirer, si ee n'est peut-être un peu plus de brise à<lb/>l'avantage des bateaux à voile. Mortaix, Plouescat,<lb/>toutes les communes du canton de Saint-Pol-de-Léon<lb/>avaient fourni largement à la ſête leur contingent de<lb/>curieux. L'amluence était telle qu'il y avait foule par-<lb/><lb/>tout, sur le quai, sur les bordis de la grève, sur le<lb/>plateau de Sainte-Barbe, sur les bateaux dans le port.<lb/>— Le quai, si bien appropriè à un spectacle nautique,<lb/>offrait à tous ses banquelles de granit, et les souscrip-<lb/>teurs des règates avaient pour tout privilège des gra-<lb/>dins en planche. A l'entrèe de l'enceinte qui leur<lb/>avait étè réservée s'élevait à la hauteur du parapet du<lb/>quai, pour la distribution des prix, une estrade dè¬<lb/>corèe de tapis, de vases de fleurs, et surmontée à<lb/>chacun de ses angles d'un mat au bout duquel flottait<lb/>le pavillon national. En face, dans le port, présentait<lb/>son travers le Batthasar, patache de la douane, pa-<lb/>voisè des couleurs de France et d'Amérique : son<lb/>beaupré, consciencieusement suivé, servait de mât de<lb/>cocagne horizontal, à 7 ou 8 pieds au-dessus de la<lb/>mer. — A un petit mât de pavillon fixé perpendicu-<lb/>lairement sur l'extremité de ce beaupré remuaient à<lb/>la brise — comme pour mieux tenter — mouchoirs,<lb/>cravates, chemises et chapeaux de matelot.</p>
+        <p><lb/>A midi la foule inondait déjà le quai. — Les bateaux<lb/>de la première course à la voile attendaient, tous<lb/>rangés sur la même ligne. Un pierrier du Batthasar<lb/>fait entendre le coup d'attention. Les bateaux sont<lb/>prêts à partir, et bientôt ils partent, au coup de<lb/>départ. Pendant qu'ils parcourent l'espace qui leur a<lb/>été désigné à l'avance, le signal des jeux nautiques<lb/><lb/>est donné par un membre de la commission des ré-<lb/>gates qui se tient à bord du joli cutter de la douane,<lb/>avec tous les jeunes marins ou paysans qui se sont<lb/>fait inscrire comme nageurs. — Chacun alors s'aven-<lb/>ture á son tour, sur le mât horizontal, à la conquête<lb/>d'un prix. — L'un s'avance, à tâtons, sur ce ter-<lb/>rain glissant, les bras en balancier, le corps tantôt<lb/>droit, tantôt portè en avant ou en arrière, tantôt os-<lb/>cillant à droite ou à gauche : — Bravo! encore un<lb/>pas ! — mais il tombe sans pouvoir le faire; il plonge<lb/>reparait, nage et monte à bord pour recommencer á<lb/>son tour. — Un autre fait le premier pas avec l'assu-<lb/>rance d'un triomphateur, et tombe au second. Un<lb/>autre arrive presque jusqu'aux prix, il tend la main<lb/>pour en saisir un : ce mouvement dérange l'équilibre<lb/>du corps, il sent qu'il va tomber; il se raidit contre<lb/>l'oscillation, se redresse, mais s'incline malheureuse-<lb/>ment un peu trop de l'autre côté — et tombe. — Et<lb/>toujours les éclats de rire de la foule accompagnent<lb/>les chutes. Tous finissent par arriver plus ou moins<lb/>souvent au but. Les bateaux aussi arrivent de leur</p>
+        <ab><milestone unit="column" n="3"/><lb/>oa./Biblot̀ued</ab>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>.</ab>
+        <p rend="labelled"><lb/>de-Lèon, aura lien le lundi 12 du courant. — La ren-</p>
+        <p rend="labelled"><lb/>soir, au moment où le sieur Le Cam, Jean Louis,<lb/>fournier, demeurant à Traoulen, passait dans le che-<lb/>min de la carrière rouge, en la commune de Saint-<lb/>Martin-des-Champs, trois individus inconnus lui de-<lb/>mandèrent de l'argent pour avoir du tabac, l'assail¬</p>
+        <p><lb/>A la suite d'une instruction commencée par la gen-<lb/>darmerie, le sieur Henry, François, dit volligeur, cor¬<lb/>donnier, demeurant rue de Bourret, a déclaré avoir<lb/>portè des coups au sieur Le Cam mais que les camarades</p>
+        <p rend="labelled"><lb/>— Mutations dans le clergé.— Sont nommés: Recteur<lb/>de Pouldreuzie, M. Bollorè, recteur de Trégarvan;<lb/>recteur de Trègarvan, M. Boga, vicaire de Landunvez;<lb/>vicaire de Landunvez, M. Calvez, vicaire de Taulè;<lb/>vicaire de Rèdenè, M. Gourvèz, vicaire de Quémè-<lb/>neven; vicaire de Quémèneven, M. Corvellee; vicaire<lb/>de Lopéree, M. Cren, vicaire de Plomodiern; vicaire<lb/>de Plomodiern, M. Huguen, vieaire de Lopéree ; vi¬<lb/>caire de Saint-Louis de Brest, M. Marzin, vicaire de<lb/>Fouesnant ; vicaire de Fouesnant, M. Tanniou, de<lb/>Fordination : vicaire de Scaer, M. Quelènee; vicaire<lb/>de Beuzec-Cap-Sizun, M. Morvan, vicaire de Scaër;<lb/>vicaire de Locqueffret, M. Le May, vicaire de Beuzec-<lb/>Cap-Sizun; vicaire de Plouvorn, M. Pouliquen, vi-<lb/><lb/>rcaire de Loqueffret ; vicaire de Plouigneau, M. Grall,<lb/>vicaire de Plouvorn ; vicaire de Lampaul-Guimiliau,<lb/>M. Lojou, vicaire de Plouigneau; vicaire de Ploudal-<lb/>mèzau, M. M. vicaire de Lampol-Guimiliau; vicaire<lb/>de Plougastel-Daoulas, M. Guesdon, vicaire de Plou-<lb/>dalmézeau; vicaire de La Martyre, M. Salaun, vicaire<lb/>de Plougastel-Daculas; vicaire de Taulè, M. Pluchon,<lb/>vicaire de Rédènè; vicaire de Saint-Martin de Morlaix,<lb/>M. Bourhis, vicaire de Châteaulin ; vicaire de Cha-<lb/>teaulin, M. Messager; vicaire de Melgven, M. Pavec,</p>
+        <p rend="labelled"><lb/>avant Pétablissement du rail nay, la ligne du Havre á̀<lb/>Rouen, concurremment avec la Seine, a été vendu à<lb/>une compagnie de Bordeaux ; il avait quittè le Hlavre,<lb/>le 23 juillet dernier, pour se rendre à cette desti-</p>
+        <p><lb/>part, ce batiment, qui était construit spécialement<lb/>pour la navigation fluviale, avait rencontré de très-</p>
+        <p><lb/>La soleanite est elose par quelques paroles de M. le<lb/>Sous-Préfet heureusement inspirées à l'endroit des ré¬</p>
+        <p><lb/>P'entrée du quai danse au violon, sur la place danse<lb/>au haut-bois et au tambourin. Jamais on ne vit a Ros<lb/>coff une telle foule ni un tel entrain. Tous les ages<lb/>dansent et se mélent, petits enfants et vieillard, et<lb/><lb/>Fon dit de tous côtès: « Le monde ne va pas encore à</p>
+        <p><lb/>et riche journèe — et si Roscoff veut, la vogue est<lb/>gros tempa dans la première partie de sa traversèe,<lb/>et était entré coutant has d'eau a Pori-Louis, sur la<lb/>côte de Bretagne. Par suite de la violence des coups de<lb/>mer, toutes les cabines de la Normandie avaient été</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>est morte au milieu du bal. Croirait-on que cel événe¬<lb/>ment n'a pas interrompu les danses? Les tambourins<lb/>ont seutement quitté la place, et le bal a repris un peu<lb/>plus loin. On a du sang-froid chez les danveurs de<lb/>Sespèmes! La jeune fille était, dit-on sur le point de</p>
+        <p rend="labelled"><lb/>dit-on, d'être commis dans la commune de Mur-de¬<lb/>Barrea (Aveyron). Des malfalteurs, profitant de F'ab-<lb/>sence du curé, en ce moment à Rhodez pour la retraite<lb/>pastorale, se seraient introduits nuitamment dans le<lb/>presbytère où se trouvait alors toute seule une pauvre<lb/>servante; ils auraient assassiné cette malheureuse fille,<lb/>pille la maison, et, pour effacer les traces de ce double</p>
+        <p rend="labelled"><lb/>bourg, sous la date du 3 août, annoncent que le Rhin<lb/>menace d'envahir le département du Bas-Rhin sur<lb/>deux points, notamment Altenheim par Strasbourg.</p>
+        <p rend="labelled"><lb/>— Le charbon de bois possède la propriété de désin¬<lb/>fecter parfaitement les matières organiques putrèfiées<lb/>en absorhant avec rapidité les gaz dèlètères. On le ré-<lb/>duit en petits morceaux après lavoir préatablement<lb/>fait rougir pour lui faire rendre les gaz qu'il pourrait<lb/>déjà avoir absorbés; on met dans de l'eau bouillante<lb/>la viande, le poisson infecté avec le charbon concassé;<lb/>en moins de cinq minutes, ces matières auront perdu<lb/>leur odeur, et on pourra les manger sans répugnance.<lb/>Un bouitlon aigre peut être purifié en le faisant bouillir</p>
+        <p rend="labelled"><lb/>meux Montès, en voulant donner le coup de mort à<lb/>un taureau encore très vigoureux, parce qu' il avait<lb/>peu tracaille, fut atteint au mollet par une de ses<lb/>cornes. Le maestro se trouva pendant un moment<lb/>suspendu dans les airs. Le public était dans une émo¬<lb/>tion inexprimable. Heureusement les cupotes arrisèrent<lb/>immèdiatement et delivrèrent Montès d'une seconde<lb/>atteinte qui aurait pu être mortelle. La santé du célèbre<lb/>espuda donne de l'inquiêtude. Il était survenu une forte<lb/>inflammation à la jambe, et, d'après les mèdecius,<lb/>cette inflammation présentait des symptômes très-<lb/>graves. La maison du fameux toréador est continuel-<lb/>lement visitèe par un grand nombre de personnes de<lb/>toutes classes qui vont s'informer de l'état du blessé,<lb/>auquel portent un vil intérêt non-sculement ses amis,<lb/>mais tous les amateurs du divertissement le plus popu-</p>
+        <p rend="labelled"><lb/>vanis sur un double assassinat commis à Heiteren</p>
+        <p rend="labelled"><lb/>ditapidations continuelles, et, bien que la clameur publi¬<lb/>que désignat comme coupables quatre ou cinq individus,<lb/>repris de justice de la plus dangereuse espèce, toujours<lb/>ils étaient parvenus à tromper la surveillance de la<lb/>police. Un nouveau vol de navette ayant étè commis.<lb/>les deux gardes champètres s'engagèrent, malgrè le<lb/>danger qu'il y avait à courir, à découvrir les voleurs<lb/>et à les mettre entre les mains de la justice. Le corps<lb/>du délit caché dans un champ de blé, n'avait pu être<lb/>enlevé par les délinquants. Durant quatre nuits les<lb/>gardes veillèrent dans ce champ ; mais enfin, à la qua¬<lb/>trième nuit, extènués de fatigue, ils s'assoupirent.<lb/>Le voleur n'avait pas cessé de veiller aussi. Il était à<lb/>dix pas de là, arrondi sur lui-mềme, comme la bète<lb/>fauve qui guette sa proie. L'empreinte de ses souliers,<lb/>celle de ses coudes, des cendres de tabac, indiquent<lb/>la patience qu'il a mise dans l'exécution de son horrible<lb/>projet. Entre minuit et une heure, il s'élance enfin de<lb/>sa retraite et se jette sur les gardes endormis et les<lb/>frappe. Séewald se défend un instant ; il appelle du<lb/>secours, mais il retombe bientêt, atteint d'un coup<lb/>qui lui brise le crâne. Flesh se précipite sur l'assassin:<lb/>il était armé d'une demi-pique; mais il est à son tour<lb/><lb/>renversé; cependant il se relève encore, la tête ensan-<lb/>glantée, et il lutte, bien que le sang qui ruisselait de<lb/>ses blessures lui remplit les yeux, jusqu'au moment<lb/>où un coup de serpe qui lui brisa les dents et la mâ-<lb/>choire inférieure, rabattit mourant aux pieds de l'as-<lb/>sassin, qui continua à frapper la tête de sa malhcurcuse<lb/>victime avec une massue. Enfin le massaere cessa,<lb/>lorsque l'amasin crut n'avoir plus de témoins:<lb/>craindre; mais la Providence ne pouvait laisser impuni<lb/>un crime aussi horrible, et lorsque le lendemain dans<lb/>la matinée on découvrit les deux cadavres, Flesh con.<lb/>servait encore un souffle de vie; on l'interrogea et il</p>
+        <p rend="labelled"><lb/>informe; mais les habitants de la commaune ont com¬<lb/>pris que la socièté avait aussi un devoir à remplir<lb/>envers les enfants de Séemald. Le conseil municipal<lb/>s'est immédiatement rèuni, et il a décide, à l'unani¬<lb/>mité, que les trois orphelins seraient placés, aux frais<lb/>de la commune, en apprentissage cher d'honnêtes<lb/>ouvriers, pour leur apprendre un état en rapport avec<lb/>leurs forces et leur aptitude. Cette décision fait le plus<lb/>grand honneur aux habitanis de Heiteren. La commune<lb/>est pauvre; son budgel est deja obèrè; il faut espèrer<lb/>que, dans cette circonstance, le gouveruement lui</p>
+        <p rend="labelled"><lb/>« L'une des plus belles et des plus riches vallées de<lb/>la Savoie est menacée ou, pour parler plus exactement,<lb/>commence à être frappèe d'un fleau dèvastateur, au<lb/>dèveloppement duquel on ne saurait apporter trop de<lb/>remèdes. Une nuée d'insectes que le peuple confond<lb/>avec les sauterelles (locestes) s'est abaltue, depuis<lb/>quelque temps, dans la vallée de l'lsère, auprès de<lb/>Saint-Pierre d'Albigny. Ces insectes herbivores, dont<lb/>on nous a montré hier des echantillons recueillis sur<lb/>les lieux, sont mille fois plus dévastateurs que les<lb/>sauterelles; ce sont les criquets (acridum) ; ils ont<lb/>déjà signalè leur prèsence par des dégats déplorables<lb/>qu'ils ont commis dans les récoltes de mais, qui s'an-</p>
+        <p><lb/>frayante, car les femelles déposent dans les petits<lb/>ereux qu'elles font dans la rue ou dans les fentes qu'elles<lb/>y rencontrent, chacune plusieurs milliers d'œufs, qui<lb/>éclosent bientêt de sorte que lorsqu'un nuage de cri¬<lb/>quets s'est abattu sur une contrée, il y a á redouter la<lb/>naissance d'innombrables myriades de ces êtres des-<lb/>tructeurs. Ils dètruisent en peu de temps les récoltes<lb/>entières, et lorsqu'un canton est dévasté, ils passent</p>
+        <p rend="labelled"><lb/>fisque de devenir la proie du fleau, mais il s'étend de<lb/>proche en proche, et si on ne prend quelques mesures<lb/>efficaces, une grande partie de la Savoie, surtout la</p>
+        <p rend="labelled"><lb/>autant á redouter après leur mort que pendant leur<lb/>vie : si une circonstance imprèvue, telle qu'une pluie<lb/>froide, vient à les faire mourir subitement, leurs ca¬<lb/>davres amoncelés dans les champs produisent une in-<lb/>fection et des miasmes pestilentiels qui engendrent<lb/>des maladies épidèmiques dans les lieux mêmes où</p>
+        <p rend="labelled"><lb/>sans retard de ce fléau dévastateur, et à aviser au<lb/>moyen d'en conjurer les consèquences. Le meilleur<lb/>moyen, ce nous semble, scrait d'ordonner une chasse<lb/>contre ces inseetes pour en recueillir la plus grande<lb/>quantitè possible avant la ponte, si l'on est encore à<lb/>temps, pour les brûler ou les enterrer dans de grandes<lb/>fosses après les avoir tués. Mais il faut que cette me¬<lb/>sure s'étende à toutes les localités envahies par le fléau,<lb/>à defaut de quoi, les criquets, chassés d'un lieu,</p>
+        <p rend="labelled"><lb/>commission de savants d'établir la stalistique et de re-<lb/>chercher les causes du crétinisme dans les Etats sardes.<lb/>Cette commission vient de terminer son travail, dans<lb/>lequel on trouve des détails fort curieux qui jettent un<lb/>nouveau jour sur la nature de cette maladie mysté¬<lb/>rieuse. La commission sarde a constaté que le créti¬<lb/>nisme était presque toujours accompagné d'une con-<lb/>formation défectueuse du crine, de l'absence de toute<lb/>énergie musculaire, de l'impuissance, et de plus ou<lb/>moins d'idiotisme. Des observations faites sur le ca-<lb/>davre de quelques crétins, lui ont démontré que cher<lb/>ces étres incomplets, la matière cérébrale se trouvait<lb/>en bien plus faible quantité que chez les autres hommes.<lb/>Elle ne croit pas que le crétinisme et le goitre soient</p>
+        <p><lb/>Suivant la commission sarde, le crétinisme endé-<lb/>mique se rencontre seulement dans les vallées et dans<fw type="digitisation-artefact"><lb/>burce gallica.bnf.fr/ Bibliothèque nationale de France</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

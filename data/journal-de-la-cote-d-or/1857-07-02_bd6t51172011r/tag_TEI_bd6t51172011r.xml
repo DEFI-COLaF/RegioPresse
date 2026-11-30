@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51172011r</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1857-07-02">1857</date>
+          <idno type="ARK">bd6t51172011r</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51172011r</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_na"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fur_0.9"><catDesc>Langue « fur » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hun_0.6"><catDesc>Langue « hun » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_ltz_0.7"><catDesc>Langue « ltz » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+      </div>
+      <div type="article-continued">
+        <ab rend="continued"><lb/>os, nest rien de dise la ne</ab>
+        <p><lb/>préfecture de Semur, sous la présidence de<lb/>M. le sous-préfet, par M. le maire de Sous<lb/>du logement de l'instituteur. Ces travaux</p>
+        <p rend="labelled"><lb/>té à Pouilly-sur-Saòne, dans l'usine de Mm<lb/>veuve Mollerat Un corps de bâtiment a été<lb/>fort endommagé ainsi que ec qu'il conte-<lb/>nait. Les pertes sont assez importantes;</p>
+        <p rend="labelled"><lb/>Laignes, nommée Auger, s'est noyée vo-</p>
+        <p><lb/>classe à Saint-Anthot et Lachaleur, institu-</p>
+        <p><lb/>teur à Cléry, en remplacment de M. Ré-</p>
+        <p><lb/>finstituteur à Quincey, en remplacoment de<lb/>M. Mairet, ex-instituteur à M</p>
+        <p><lb/>Nitteaux, instituteur à Broicdon, en <lb/></p>
+        <p><lb/>31. Répond, instituteur à Clea<lb/>rempcme d G, n</p>
+        <p rend="labelled" ana="#zabanshenas_fur_0.9"><lb/>is D<lb/>courant, à Chazilly. Lesicur Denis Dero¬<lb/>par une ruade de son cheval. Ia mort a</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>élevés et que les achietours se décident dif-</p>
+        <p><lb/>rait six mille francs; les chevaux de selle<lb/>étaient moins nombreux, et ceux qui se</p>
+        <p rend="labelled"><lb/>jet de l'effet produit sur les céréales par les<lb/>qui ont souffert ; quelques blés et quelque.<lb/>avoines ont été couchés, mais en géneral<lb/>l'aspect des récoltes est toujours magnifi¬<lb/>vait vu des blés aussi forts et des épis gar¬</p>
+        <p rend="labelled"><lb/>enoyée saedi dernier, de cioq heures de<lb/><lb/>soir à cinq heures et demie, dit le Journal<lb/>de la Haute-Saóne, a cousé moins de mal<lb/>dans le bassin de Vesqul qu'on ne l'ap¬<lb/>préhendait. Si la gréle était d'un volume<lb/>méc et mélangée d'une grosse pluie. Elle<lb/>la brisébon nombre de carteaux de feuètres<lb/>et les vergers, quelques fruits ont été abai-<lb/>y ait cu de bien graves dommages dans foi</p>
+        <p><lb/>partement qui auraient été plus maltraités<lb/>Ferroux, Breurey-lès-Faverney et surtout<lb/>Fleurey-lès-Paverney. Il paralt que cette</p>
+        <p><lb/>travaux de fenaison commencés depuis plu-<lb/>sieurs jours. Dès lundi, on a pu, gràcc au<lb/>temps rederenu favorable, continuer dans<lb/>de bonnes conditions la fauchaison et la</p>
+        <p rend="labelled"><lb/>Parandler, lugenieur ea chel des poats<lb/>et chaussées, actuellément chargé du ser-<lb/>vice du Doubs, sera chargé, sous la direc-<lb/>tion de M. Belin, des études et travaux à<lb/>exécuter dans les bassins du Doubs et de<lb/>rOgoon pour prévenir les inondations. Ii<lb/>restera chargé, en outre, du service hy-<lb/>drallque dans le dépariement du Doubs?</p>
+        <p><lb/>ts somnolles, suiie<lb/><lb/>setà dater du ter Pet pr<lb/>fet à dater du 4e jaillet pro</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <p><lb/>néral Fleury, side de camp. premier é-<lb/>cuyer ; M. le prince de la Tour d'Auver-<lb/>gne, officier d'ordonnance; M. Mocquard.<lb/>secrétaire de l'Empereur et chefde son es-</p>
+        <p><lb/>venu à Paris, après avoir aecompagné So</p>
+        <p rend="labelled"><lb/>rection générale de la sureté publique et la<lb/>direction générale des lignes télégraphi-<lb/>ques ont été supprimées; ces deux services,<lb/>places sous les ordres directs du ministre,<lb/>formeront à l'avouir deux simples directions</p>
+        <p><lb/>rales supprimées, sont appelés à d'a</p>
+        <p rend="labelled"><lb/>Rhòne, M. Besson, préfet du Nond, en rem-<lb/>placement de M. de Crèveccur, mis en non¬</p>
+        <p><lb/>let-Meygret, directeur général de la sureté</p>
+        <p rend="labelled"><lb/>sue les marchés dits régulateurs, publió par<lb/>le Moniteur, présente des résultats aussi ſa¬<lb/>ment, c'est au mois de juin que la tendan¬<lb/>quani les apparences des récoltes en terre.<lb/>au contraire, rassurantes, et que les culti¬<lb/>vateurs expriment pariout le ferme espoir<lb/>d'une bonne année, les prix restent les<lb/>mêmes que pendant le mois de mai ou in-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>actuelle, on apprendra avec plaisir que la<lb/>27 fr. 48 c. en juin contre 27 fr. 46 c. en</p>
+        <p><lb/>le pour les quatre a ieres anné<lb/>mois pour les quatre dernières annec</p>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>n'appellera bientôt plus que Mathieu Laens¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>pluies locales, qui pourront artiver vers le</p>
+        <p><lb/>que , la Suisse et la Savoie. Le nombre des<lb/>bre sera de Gcuviron. Les plus fortes quan-</p>
+        <p><lb/>mène doive donner de la pluic. il est cer-</p>
+        <p><lb/>tout un arsenal d'armes à feu diverses et<lb/>vous confirmer, malgré son inviaisemblan¬<lb/>ce, l'asscrtion d'après laquelle on aurait<lb/>pistolet absolument sembiable à cetui de<lb/>Pianori, et qui en devait compléter la pai¬<lb/>re. Il n'est pas encore certain, vu le déve-<lb/>pu encoro étre mise entro los inains de la<lb/>les affaires sont bien difficites et l'argent est<lb/>licu ca co moment, savoir: celle de la Ban¬<lb/>di, de 40 millions, et de la Compagnie du<lb/>Nord, de 20 millioas. pèsent et pèseront</p>
+        <p><lb/>en ce moment à Paris et sont reçus chaque<lb/>jour par M. Roulland, le ministre des cul-<lb/>tes. On considère comme se trouvant ajour¬<lb/>néc au moins pour quelques mois l'orgoni¬</p>
+        <p rend="labelled"><lb/>rapports venus de Laghouat font connaitre<lb/>que le chiffre des surfaces ensemencées en<lb/>coton dans l'étendue de ce cercle s'élève à<lb/>44 hectares. Chaque propriétaire de jardin<lb/>fite surface pour ces essais; il en a été de<lb/>lement été faits à Djolfa. Enfin, 10 kilogr.<lb/>sion faite au mois de janvier, dans le Sud.<lb/>aux principaux membres des Djemaxs,<lb/>qui on a donné des instructions détaillées</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>Barcelone, plusicurs fabriques ont repris<lb/>deurs travaux, et la récolte, qui promet</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>serait la reconstitution d'un royaume des</p>
+        <p rend="labelled"><lb/>légraphique de Tizi-Ouzou à Souk-el-Arba</p>
+        <p rend="labelled"><lb/>prolonges, l'une du génie, l'autre de l'ad-<lb/>di, est arrivée au camp, parcourant la nou-<lb/>velle route de 25 kilomètres de dévéloppe¬</p>
+        <p rend="labelled"><lb/> de dc<lb/>es soldats au milicu de difficul</p>
+        <p rend="labelled" ana="#zabanshenas_ltz_0.7"><lb/>Bourse de Paris, du 29). An comp</p>
+        <figure type="table"/>
+        <p><lb/>de cette perte considérable. Le Courrier de<lb/>cipaux laboratoires de la capitale. Il a été<lb/>chambre des députés, il siégea au centre¬<lb/>le 11 octobre. il fut nommé pair de France;<lb/>fil fit partie de l'une des promotions les plus<lb/>tifiques qu'ait nommées Louis Philippe. Le<lb/>Bertin de Vaux, M. Victor Cousin. M. Hum-<lb/>de Montosier. le comte Raderer, Tripier<lb/>le baron Thénard s'était entièrement retiré<lb/>tions de la chimie à l'industrie, Il a renda<lb/>de grands services au travail national, ct<lb/>fils ce qui vaut mieux encore, un nom il¬<lb/>iustro et ta réputation d'un honnéte hom-</p>
+        <p><lb/>Geofroy Saint-Hibire, au nom de l'Aca¬<lb/>démie des sciences, a prononcé le discourt</p>
+        <p rend="labelled"><lb/>trappée de coups plus cruels et plus répé-<lb/><lb/>tés; chacune de nos sections est atteinte à<lb/>son tour dans ses plus hautes sommités, et<lb/>an tombe vient de se refermer sur les res-<lb/>tes d'un de nos plus éminents géologues.<lb/>d'un de nos plus illostres géomètres; et<lb/>déja elle se rouvre pour le doyen vénéré de</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>malbeur pouvait être prévu ; et cependant<lb/>lequel d'entre nous s'est trouvé préparé à<lb/>cocur plein de la plus vive comme de la<lb/>plus donloureuse émotion, de cette Acadé¬<lb/>hommes privilégiés pour qui les années<lb/>semblent ne compter que par les services<lb/>qu'ils ont rendus, par les titres qu'ils one<lb/>acquis à la reconnaissance publique: la<lb/>vieillesse n'est pas pour eux l'affaiblisse<lb/>ment, mais la majesté de l'age. Tel a été,<lb/>jusqu'au dernier jour, notre illustre con-<lb/>temps encore : dans sa ferme vieillesse, il<lb/>était resté jeune d'esprit et de cœeur; et je<lb/>ne sais même si l'age n'avoit pas donné une<lb/>et à ce désir du bica public qui ont été les<lb/>deux nobles passions de la vie de M. Thé¬<lb/>nard. C'est co qui imprime à cette solenni¬<lb/>té et a noire douleur, au moment de ces fu¬<lb/>nébres adieux, le double caractère de la<lb/>mur le préent et tavemir. M. Thénaré<lb/>nétait pas seulement une des illusirations<lb/>de l'Académie; il en avait toujours été, et,<lb/>rer qu'il en resterait plusieurs années en-<lb/>core une des plus vives lumières. Et sa voix.<lb/>libérations, que son nom sur notre liste où<lb/>il brillait à un des premiers rangs depuis</p>
+        <p rend="labelled"><lb/>lin et f'ami de Gay-Lussae. Il a reculé les<lb/>limites de sa science de prédilection; il l'a<lb/>appliquée à l'industrie; il la enscignée<lb/>arec un succés qui apu et pourra étre éa-<lb/>ceux que les jeunes chimistes actuels s'ho¬<lb/>norent d'avoir cus pour maitres, s'hono¬<lb/>rent à leur tour du titre d'elèves de Thé-<lb/>nard; et tous f'ont toujours entouré de<lb/>lcor affection la plus respectueuse et la<lb/>Théna;d aimé ses élòves et n'en a été aimés<lb/>il y avait quelque chose de paternel dans<lb/>pour eux; qu'on ne s'étonne pas s'il y avait<lb/>quelque chose de fillal dans leur recon-</p>
+        <p rend="labelled"><lb/>Administrateur du Collége de France et de<lb/>la Faculté des sciences, membre et ensuite<lb/>vice-président, pendant un grund nombre<lb/>tion publique, il a contribué plus que per¬<lb/>au développement et au progrés de nos<lb/>mais administrateur ne se montra plus<lb/>leneuve-Saint-Georges, par Corbeil et Ju-</p>
+        <pb facs="0002.xml"/>
+        <p><lb/>faite qui sépare la vallée de la Loire de<lb/>ב<lb/>celle du Rhône et aboutira à la ligne de<lb/>mié pa ldministration qu ser déter-</p>
+        <p><lb/>du Guétin à Clermont, avant le passage de<lb/>la vollée de l'Alller. Les points de départ<lb/>et d'arrivée scront déterminés par l'Admi-</p>
+        <p><lb/>Etienne, à ou près la Pouillouse, passera à<lb/>ou près Andrézieux, traversera la Loire et</p>
+        <p rend="labelled"><lb/>sera à ou près Brioude, à ou près de Pay.<lb/>à ou près Firminy et aboutira à la station</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>commun, partant de cette dernière ligne en<lb/>un point à déterminer de Chalon à Chagay,<lb/>et de deux branches dirigées. l'une sur<lb/>par le Bourbonnais en des points à déter¬</p>
+        <p rend="labelled"><lb/>à déterminer d'Ancy-le-Franc à Montbard,<lb/>et aboutira à Chatillon au point qui sera</p>
+        <p rend="labelled"><lb/>frontière suisse partira d'un point de la<lb/>ligne de Dole à Salins à déterminer par<lb/>PAdministration, passera par ou près Pon¬<lb/>les Verrières. L'embranchement de Jou-<lb/>goe se détachera de cette dernière ligne<lb/>en un point à déterminer, et joindra la</p>
+        <p rend="labelled"><lb/>Delie et à Audincourt partira de la station<lb/>de Montbéliard, sur la ligne de Dijon à Bé-<lb/>fort, et se portera, d'une part, sur Delle<lb/>par la vallée de l'Atlan, et, d'autre part.</p>
+        <p><lb/>lignes setions à consiruire sont fixéssin-</p>
+        <p><lb/>a Dole, do Bourg a Lonele Saunier et à<lb/>Dole, six années à partir du décret auquel<lb/>2. Pour la ligne de Mareille à Toulon</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>sition de l'Etat. le 1« mars de la méic an-</p>
+        <p><lb/>branchement sur Bourg et Maco<lb/>embranchement sur Bourg et Maco,</p>
+        <p><lb/> tre Part et Ne¬<lb/>ise entre Paris et No-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>minution depuis quelques jours. C'est ce<lb/>diatement le taux de l'escompte de 100;<lb/>qui a été finalement adoptée. On a fait ob-<lb/>fournir beaucoup de numéraire pour les<lb/>remettre le nouveau taux de l'escompie à<lb/>600, et peut être mème de faire usage de<lb/>la faculté accordée à la Banque de Franco<lb/>térét de 600. Il est probable que les dé¬<lb/>tails de cette discussion, qui ont circule<lb/>dans le public, n'ont pas été étrangers à la<lb/>sures prises par la Banque en faveur du</p>
+        <p rend="labelled"><lb/>Lcttres, délibérant dans sa séance du 26<lb/>de la France, a décerné les trois prix dont<lb/>elle dispose aux auteura dont les noms sui¬</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>aeur d'un ouvrage syant pour titre: Eta¬<lb/>de sur la Giographie historique de la Gaule.<lb/>et particulièrement sur les anciennes divi¬</p>
+        <p rend="labelled"><lb/>2o Un autre premier prix à M.<lb/>uteur d'un ouvrage intitulé: Aiic. Eta<lb/></p>
+        <p rend="styled"><lb/>vre, auteur d'une Histoire de la Basoche, et<lb/><lb/>titre: Recherches sur la Peinture en émail</p>
+        <p rend="labelled"><lb/>établissement de marchand de vin restan-<lb/>ponneau. Or, le propriétaire de ce curieux<lb/>lais sur la chaussée de Clignancourt,á</p>
+        <p rend="labelled"><lb/>Pour la rectification de la </p>
+        <p><lb/>Chatillon à la même ligne, de la ligne de<lb/>Dole à Salins à la frontière suisse, de Mont<lb/>béliard à Delle et à Audincourt, huit an¬<lb/>legislatif sera juge lors de la vérificstion<lb/>préfet de Saono et Loire, et candidai ex-<lb/>d'une protesiation pour être jointe au pro-</p>
+        <p rend="labelled"><lb/>Gazete du Languedoe sous linculpation du<lb/>délit de fausse nouvelle, à l'occasion d'une<lb/>correspondance envoyée à ce journal p</p>
+        <p rend="labelled"><lb/>des contéquences les plus désstreuses de<lb/>scène. Miile Rachel n'est plus mattresse de<lb/>l'émission du son; elle veut parler à voix<lb/>bassc, sa voix lui échappe en éclats invo-<lb/>lontaires ; veut-elle au contraire parier<lb/>avec vigueur, avec énergie, dire le sortez!<lb/>et de Camille, la voix lui manque tout-à<lb/>qu'un son rauque et éteint. C'est cet état<lb/>bien constaté qui a rendu inévitable la re¬</p>
+        <p rend="labelled"><lb/>mie imperile de Médecine. M Malhe, pro-<lb/>fesscur agrégé à l'Reole de Médecine, a fait<lb/>celle de l'iode dans les eaux minérales de<lb/>Pougues. Il a présenté des cristaux de cya¬<lb/>nure d'iode résultant d'une opération faite<lb/>en commun avec le D'O. Henry fils. Il exis¬<lb/>te donc ainsi en France unc source qui ne<lb/>nous rend plus tributaires des caux Saxon<lb/>et de celles de Creutznach et de Nauheim<lb/>en Allemagne, les seules qui présentassent<lb/>de l'iode.M. Mialhe explique par la prèsen-<lb/>ce de ce précieux agent thérapeutique les<lb/>succes que les caux de Pougues obtiennent<lb/>dans les maladies lymphatiques et scrofu¬</p>
+        <p rend="labelled"><lb/>Nous lisons à ce sujet dans le Siècie: D'a-<lb/>tendue, non sans inquiétude, a été signalée<lb/>primanté en faveur d'un astronome alle-<lb/>le 22 juin, à 3 heures 28 m. 31 s. du temps<lb/>heures 42 m. 29 s. d'atcension droite et<lb/>par 39 56 de déclinaison boréale. La co-<lb/>mète a un rayon brillant comme celui d'u¬<lb/>rement horaire est de plus de 47 secondes<lb/>et í sixiènes en oscension droite. et, en<lb/>déclinaison, do plus de 157 sccondes 2<lb/>dixièmes. Ajoutons que cette comète n'est<lb/>nullement attendue, qu'elle n'est pas re¬<lb/>relation avec celle de Charles-Quint, qui<lb/>devait bouleverser le monde. Cest une<lb/>encore comment elle s'est glissée subrepti-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>rondissement, à Toulon, a succombé à une<lb/>bourdicu, né le 43 juin 1804 á la Martini-<lb/>che emportée par un boulot. Capitaino de<lb/>frégate en 1831, capitaine de vaisseau en<lb/>ral en 1852, il prenait la préfecture mari-<lb/>time de Toulon des 1853. Bn 1856. l'Em-<lb/>norables services en l'élevant à la dignité</p>
+        <p><lb/>encore d'honorables services; c'est une</p>
+        <p rend="labelled"><lb/>vient de la tentative d'a sssisat commise<lb/>le 42 mars dernier, contre la personne du<lb/>président du tribunal à Eperoay. La fa-<lb/>assises de la Marne, le père et la mère<lb/>pour être condamnés à la peine de mort,<lb/>Le pourvoi des époux Bouquet avait été<lb/>rejeté par la cour de cassation. Un recoura<lb/>en grìce avait été formé aussitot par le<lb/>condamnés. Il n'aura d'effet que pour la<lb/>aujourd'hui à Paris où elle sera l'obje<lb/>a été condait au bague et est parti ausse<lb/>dans la voiture cellulaire, par le convos<lb/>de trois heures. La femme Bouquet était<lb/>conduite à part avec l'escorte de deux<lb/>gendarnes, qui l'accompagneront jusqa<lb/>Paris. Cette nuit, Bocquet pére a eté em-<lb/>il a subi, ce matin. le dernier supplice. Le<lb/>rant le tribual de Dieu.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>Souffarés, espagool d'origine et professeur<lb/>à l'Ecole normale de Toulouse, se rendit<lb/>cuez Broustet, professcur à l'Ecole des arts<lb/>de la méme ville, afin de se venger des vio-<lb/>assouvir sa coupable possion. Arrixé dans<lb/>la chambre de Broustet, où celui-ci, le dos<lb/>de pistolet à bout portant, qui l'auteignit</p>
+        <p><lb/>Aujourd'hui, il comparait devant la cour<lb/>d'assises de la Haute Garonne pour rendre<lb/>taire arec préméditation portée contre</p>
+        <p><lb/>s'empora de la dame Souffarès. Deux jours</p>
+        <p><lb/> der<lb/>gers de garnir leurs etaux de la que<lb/>de pain bis nécessaire à la consommation.<lb/>d'eu soigner la confection, la bonne qualité<lb/>et parfalte cuisson, et d'en vendre an détail<lb/> ceux qui ne pourrsient acheter uho mi¬</p>
+        <pb facs="0003.xml"/>
+        <p rend="labelled"><lb/>dans la Facuité de Dijon, s'ouvrirn le 25<lb/>juillet matin, et que, ceite fois, il n'y au¬<lb/>ra pas d'examens dans la seconde quinzaine<lb/>du mois d'coût. — Lasession suivante,<lb/>pour le mème grade, s'ouvrira le 17 no¬</p>
+        <p rend="labelled"><lb/>Gráce, à Paris, le 28 mai dernier, sont in-<lb/>vités à le présenter au secrétariat de la<lb/>cès de ce militaire et un mandat de la</p>
+        <p rend="labelled"><lb/>suivanis sont approuvés par M le Préfet</p>
+        <p rend="labelled"><lb/>7 heures du soir, dans le jardin de l'Arque-</p>
+        <p rend="labelled"><lb/>a ou le soleil entro-</p>
+        <p rend="labelled"><lb/>d'un vol. Des filous se sont introduits dans<lb/>la sacristie et y ont dérobé deux burettes</p>
+        <p rend="labelled"><lb/>dans toutes les vignes de la côte, de la<lb/>plaine et méme des arrières-coles, on peut<lb/>déjé donner une évaluation approximative<lb/>ra généralement abondancs dans les vine<lb/>communs, quantitémoyenne dans les planis<lb/>qui fournissent les fons ordinaires, el guère<lb/>plus d'unc demi-récolte dans nos grands</p>
+        <p><lb/>batsent, le prix des qualites auperieuren<lb/>se maintiendra. Ainsi, les gomets de 1856<lb/>s'obticanent aujourd'hui à meilleur mar-<lb/>ché qu'il y a un mois seulement, tandis<lb/>que le prix des vins fins et des bons ordi-<lb/>naires se soutient, surtout pour les vins<lb/>vieux, qui deviennent si rares que les 1855<lb/>quand ils gagnersient encore à atten-</p>
+        <p><lb/>/aire; et si, au contraire, nos esperances ne,<lb/>reux dé s'étre approvisionnés de 1855.</p>
+        <p><lb/>et il y a tant de risques à courir encore d'ici</p>
+        <p><lb/>Meursault blancs, qui ont particuliérement</p>
+        <p rend="labelled"><lb/>les epoux Pierre Guillien, de Buisson, com-<lb/>Beaunc, des voleurs se sont introduits dans<lb/>leur domielle à l'aide de crochets ou de<lb/>cachée. M. le commisaire de police s'est</p>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.2">
+        <figure type="table"/>
+        <p><lb/>douraine, selon la quolité, de 22 à 40 fr.</p>
+        <p rend="labelled"><lb/>épouvantable a éclaté sur une partie de l'ar-<lb/>grands désasires. La pluie et la grêté alter.<lb/>naient sans relàche. Les localités situées<lb/>aux pieds des moniognes ont particulière-<lb/>ment soufferi. En certsins endroits des<lb/>champs entiers étnient bouleversés par l'esu<lb/></p>
+        <p rend="labelled"><lb/>sançon, à la station de Ranchol, canton de<lb/>Dampierre. Cinq wagons chargés de mar¬<lb/>chaodises occupaient encore la vole prin¬<lb/><lb/>cipale au moment où le train qui dexait lex<lb/>emmener est arrivé sur enx, venant de Be¬<lb/>sançon, avec assez de vitesse pour qu'il en<lb/>résultat un choc violent. Les trois premiers<lb/>wagons ont été brisés sur place par la loco<lb/>motive. qui, elle-même, an été endomma-<lb/>géo; les deux outres ont été lancés sur la<lb/>bonheur providentiel, personne n'a été</p>
+        <p rend="labelled"><lb/>ante communes de noire départeinent sont<lb/>gés par la grêle. La perte s'élève déjà<lb/>ticis, au milieu de l'abondance générate,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>ditions favorables daus le Jura. Toutes les<lb/>récoltes sont servies á soubait par la cha¬<lb/>dées. Sur les bords de la Saóne notamment.<lb/>les blés sont de toute beauté et doaperon<lb/>grain et pallle en abondance, si aucun ora-<lb/>ge ne vient désoler nos compagnes. On s'ac-<lb/>gue n'a jamais présenté des raisins plus<lb/>nombreux; ils sont d'une grosseur extraor-<lb/>dinaire. La fleur a passé dans de bonnes</p>
+        <p rend="labelled"><lb/>tiers, nous lisons: La forme en fuseau est<lb/>une des plus avantageuses pour la culture<lb/>du poirier. — Désormais dans tous nos<lb/>iaos le paysager, il formera des massifs<lb/>aussi beaux, aussi réguliers que les arbus.<lb/>tes d'agréments les plus recherchés. Dans<lb/>métriques, il se placera entre chaque py¬<lb/>ramide, ei, dès la seconde année de plan¬<lb/>ation, il donnera des fruits assez nom-<lb/>breux pour faire attendre patiemment la<lb/>mise á fruit des pyramides. Ne possédez-<lb/>vous qu'un petit jardin ? plantez des fu-<lb/>seaux; — ils ne gèneront pas voire passa-<lb/>ne vous donneront point d'ombrage, ne fe-<lb/>ront obstacle à aucune do vos cultures, et<lb/>chaque automne ils verteront dans vos frui¬<lb/>produits.A toutes les poires je preſère celles<lb/>Denues sur fuscaux, elles ont en général plus<lb/>tres formes sous lesquelles on cultive le<lb/>seulement à presque toutes les variétés de<lb/>l'applique encore avec avantage à tous les<lb/>groseillers à grappe, et spécialement aux<lb/>bien mélanger les couleurs, de bien nuan¬<lb/>charmant. Si Pon combiné leur culture<lb/>le plus pur, aux contemplations de l'ocil le<lb/>plus artiste, la source de douces, d'in¬<lb/>tarissables jouisances pendant toute la<lb/>Dient se balancer mollemient sur la même<lb/><lb/>ers embranchements dont se compossit<lb/></p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>res annoncent que l'Empereur qui a com-<lb/>cellente santé, et s'occupo chaque matin de<lb/>l'expédition des affaires, à mesure que les</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>meltaient les tribus hostites de la Kábylie,<lb/>série d'opérations coutonnées d'un pleia</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>abandonnéx aux caisses d'éporgne par leurs<lb/>tion de l'articie 4 de la loi du 7 mai 1853,<lb/>convertis en rentes sur l'Etat, et toutes les<lb/>inscriptions de rentes achetées par appli¬<lb/>cation de cette mesur, ou mentionnées<lb/>dans la présente publication, seront remi¬<lb/>ses à la Caissé des dépóts et consigna.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>invités à faire, avant le 31 dééembré pro¬<lb/>chain, toutes les diligences nécessaires au-<lb/>près des caisses d'épargues qui détienuent<lb/>les dépôts dont il s'agit, pour prévenir la<lb/>conversion de ces dépôts en rentes et la</p>
+        <p rend="labelled"><lb/>boise sur les vins, depuissi longtemps dé¬<lb/>tous les centres de production. Si les pro¬<lb/>grès de ce mouveinent ne sont pas très.<lb/>marqués, si le fléchissement des prix n'est<lb/>récolte, incertitudes entretenues par les<lb/>trarié la foraison sur certains points, et<lb/>par les dégàts qu'ont causés les orages sur<lb/>quelques autres poinis. Toutefois il fant<lb/>préciation dont la récolte prochaine va.<lb/>suivant toute apparence, frapper les autres<lb/>vins Encore quelques jours, et la florsi¬<lb/>son sera partout aecomplie; la question du<lb/>rendement pourra étre alors étudiće, et sa<lb/>solution déterminera l'importance de la<lb/>baisse qui nous parait d'ailleurs luévita</p>
+        <p><lb/>dent leurs hauis prix, et les mélanges sont<lb/>délaissés por le commerce, qui leur préfere<lb/>les caux. de-vie de cannes à sucrc. Gesl ce<lb/>qui fait monter chaque semaine le cours<lb/>des tafas qui je paient à cette heure de<lb/>puis 110. fr. jusqu'a 130 fr. et 135 fr., sui-<lb/>vant qualité, et les rhums, depuis 210 fr.<lb/>jusqu'à 260 fr. l'hectolitre, suivant ige et</p>
+        <p><lb/>Les vinsigres de vin cont de plus en <lb/>rares; aussi les prix e maintin</p>
+        <p rend="labelled"><lb/>nier, a adopté, à l'unamité, une proposi-<lb/>tème de mesure pour tonte l'Aflemague,<lb/>letre qul existeen Suse. dièmes de</p>
+        <p rend="labelled"><lb/>l a paru un sac de blé nouvesn venant de</p>
+        <p rend="labelled"><lb/>uation des affaires dans l'inde rendant<lb/>Chine, lord Palmersion se sersit adressé à</p>
+        <p rend="labelled" ana="#zabanshenas_hun_0.6"><lb/>nes a ́té déco nerte. Quaranta aeststons</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>L'escadre de l'amiral Lyon. alten<lb/>à la Spezia et le 8 à Genes, e<lb/></p>
+        <p rend="labelled"><lb/>M. Berkeloy pour le vote au terutin dans<lb/>les élections parlementaires; combattue<lb/>parie ouvernement; a ́té rajte à la</p>
+        <p><lb/>eategorie elevee</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <ab ana="#zabanshenas_wln_0.7"><milestone unit="column" n="2"/><lb/>l et do orel rern de d-</ab>
+        <p ana="#zabanshenas_fr_0.8"><lb/>6, 12 et 17 de la convention pasée, le 14<lb/>et la Compagnie du chemin de fer de Paris</p>
+        <p><lb/>Bouon de lo roupogno du Gunda c</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7">
+        <p rend="labelled"><lb/>Roman d' Enéas de Ben-it de Saint-More.<lb/><lb/>par S. Sklower. — La Sept Mai, nouvelle,<lb/>Césars, poésie, par N. Martio. — Salon de<lb/>1857, préliminaires, scoipture: François<lb/>mesmay, etc. par Paul Maniz. — Las Danses<lb/>grecques, la pyrhique, par Ferdinand Fon¬<lb/>Silrestré de Sacy, par Charles Asselineau.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ois, le 1er, le 10 et le 20, par numéres de<lb/>quatre fcuilles grand in.8º, formant chaque<lb/>année quatre magnifiques volumes. Prix<lb/>e, 5. rue du Pont-de Lodi. Dans les dé¬<lb/>partements, chez les principaux libraires,<lb/>de M.J. orcl, l'undes directeurs</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_fr_na">
+        <figure type="table"/>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><milestone unit="column" n="3"/><lb/>des céréales donné toujours les phis belics<lb/>cinq jours encore après les dernières nou¬<lb/>xelles, et toutes les vignes doivent diro à</ab>
+        <p><lb/>ment du jaux de l'esçompte à la Banque de<lb/>France. Quelques ordres imporiants, sans<lb/>cesse pjournés en raison des difficultés de<lb/>disparait. Il faut un long temps pour roir<lb/>rensitre cette ardeur extraordinaire qui a<lb/>Jager les populations curopiennes, obligées</p>
+        <p><lb/>encor a prudus levée et qui nuit<lb/>cial de l'article Paris ost presque nul à l'é-<lb/>poque del'anuée ou nous nous trouvous. Le<lb/>demi pour 100 a montéjdejt0 ot (à 91 fc. 9o</p>
+        <p><lb/>e troispour 100 apaisé dé 65 es (a 66 E<lb/></p>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>Obligations de la ville de Lyon 1857.1000;<lb/>Nonderies du Creusot, 835̈: de la Loire et de</p>
+      </div>
+    </body>
+  </text>
+</TEI>

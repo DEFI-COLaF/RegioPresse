@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153594h</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1847-01-19">1847</date>
+          <idno type="ARK">bd6t51153594h</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153594h</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div ana="#zabanshenas_frp_0.7">
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p><milestone unit="column" n="7"/><lb/>NNONCES (la ligne) 15 cent<lb/><lb/>RÉCLAMES (Id.)<lb/>3010</p>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <p rend="heading"><milestone unit="column" n="4"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <p><lb/>porté approximativement à 18,949,118 fr. Les économies réali-</p>
+        <p><lb/>Malheureusement il n'en sera pas ainsi de l’exercice 1846.V<lb/>qtte en<lb/>trer dans ses appréciations un boni sur les recettes de 33 millions,<lb/><lb/>somme de 81,237,963 fr., qui se réduit à 79,305,899 fr., si on l’at-<lb/><lb/>ténue par compensation du montant de l'excédant des recettes de</p>
+        <p><lb/>ter a , fu.e s pun us enssetor de diers genres parmi les</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>lequel, toutefois, on ne peut encore former que des conjectures.<lb/>Des données approximatives élèvent à 433,515,691 fr. l’ensemble<lb/>des découverts des budgets de 1840 et années suivantes, qui doi-<lb/>millions 996,765 fr.; cétait dans le courant même de 1846 que les<lb/>heur qu'on ne peut raisonnablement attribuer qu'à l'inclémence</p>
+        <figure type="table"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>commission chargée d’examiner le projet de loi relatif à<lb/>l'importation des grains étrangers. On sait que ce projet<lb/>propose de ne percevoir, jusqu'à la récolte prochaine, sur<lb/>Nes importations de grains étrangers effectuées dans les<lb/>ports de France, que le minimum des droits déterminés<lb/><lb/>par la loi du 15 avril 1832, et d’étendre, momentanément, à<lb/>tous les ports du royaume, pour les navires chargés de<lb/>grains ou de farines, la franchise des droits de tonnage</p>
+        <p><lb/>Darblay, Proa, Paul de Gasparin, Clappier (Victor), Ed-</p>
+        <p><lb/>les bureaux ont été unanimes pour en demander le vote</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>dans le bureau dont il est membre, que le projet de loi sur<lb/>l'instruction secondaire sera incessamment présenté aux</p>
+        <p ana="#zabanshenas_hat_0.7"><lb/>la La Pres de apprce cootlèe tat la délisico prise p<lb/>à 5 p. 100 pour l’établissement principal comme pour ses<lb/>comptoirs. Après avoir puissamment aidé le commerce, la<lb/><lb/>banque a dû prendre une mesure qui empèchât les espèces<lb/>sortant de ses coffres de passer à l'étranger. Peu importe<lb/>au commerce de payer 1 p. 100 de plus pendant quelques<lb/>mois pour les opérations auxquelles il se livre; l’essentiel<lb/><lb/>pour lui est de trouver de l’argent; c’est d’avoir la disponi¬<lb/><lb/>bilité de toutes ses ressources, c’est de n’être paralysé dans<lb/>a été nommé commissaire par 24 voix contre 2 données à</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>missaire par ce bureau, à la majorité de 20 voix contre<lb/>17, a soutenu que la politique étrangère avait été conduite<lb/>avec prudence, fermeté et dignité, et a approuvé la politi¬</p>
+        <p rend="labelled"><lb/>nommé commissaire par 24 voix. M. Manuel en a eu 3, M.<lb/>Janvier 3. M. de Bussières a éloquemment soutenu la po-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>gees entre M. Berryer et M. de Salvandy, au sujet de len-<lb/>seignement. M. le ministre a annoncé qu’il allait présen¬</p>
+        <p rend="labelled"><lb/>quelle ont pris part MM. Nicolas et Monnier de la Sizeran-<lb/>ne, et dans laquelle ce dernier a appuyé la politique du<lb/>gouvernement dans la question des mariages, M. de Pey¬<lb/>ramont a été nommé commissaire par 20 voix contre 7,</p>
+        <p rend="labelled"><lb/>gées entre MM. de Quatrebarbes, Vitet et de Laver-<lb/>gne. Ces deux derniers ont soutenu la politique du gou¬<lb/>vernement, et particulièrement la protestation de M. Gui¬</p>
+        <p rend="labelled"><lb/>MM. Vavin qui en a eu cinq, Dufaure 5, Dubois (de Nan-</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>Neuvième bureau. - M. Desmousseaux de Givré a été<lb/>nommé commissaire au troisième tour de scrutin, par 16<lb/></p>
+        <p><lb/>3^e, M. Muret de Bort; 4^e, M. de Bussières; 5^e, M. Saunac;<lb/>6^e, M. de Carné; 7e, M. de Peyramont ; 8e, M. Vitet; 9º,</p>
+        <figure type="decoration"/>
+        <p><lb/>sadeur à Vienne, par M. le ministre des affaires étrangères,<lb/>au sujet de l'incorporation de Cracovie, est datée du 3 dé-</p>
+        <p rend="labelled"><lb/>dernier, me communiquer des dépêches de M. le prince de Met-<lb/>ternich, en date du 6, annonçant au gouvernement du roi que<lb/>l'incorporation à l’empire d’Autriche de la ville et du territoire<lb/>de Cracovie a été résolue par les cours de Vienne, de Berlin et de<lb/>St.-Pétersbourg, et expliquant les motifs de cette résolution. J’en<lb/>ai rendu compte au roi dans son conseil. Le gouvernement du roi<lb/>en a ressenti une profonde et douloureuse surprise. Nous avons<lb/>reçu en février et en mars dernier, comme en 1836 et en 1838.<lb/>l'assurance que l'occupation de Cracovîe par les troupes des trois<lb/>puissances était une mesure purement militaire et non politique,<lb/>commandée par la nécessité et qui cesserait avec la nécessité. On<lb/>dit maintenant qu’une occupation temporaire ne suffiit point, et<lb/>que la mesure adoptée par les trois cours est indispensable pour<lb/>garantir définitivement dans leurs Etats l’ordre et la paix inces-<lb/>samment troublés par les conspirations et les insurrections dont<lb/>Cracovie était devenu le foyer permanent. Mais pour que la sup-<lb/>pression du petit Etat de Cracovie mît effectivement un termea<lb/>ces désordres, il faudrait que son existence indépendante en fût</p>
+        <p rend="labelled"><lb/>souvent renaissante des anciennes provinces polonaises provient<lb/>d’une cause plus générale et plus puissante. Ce sont les membres<lb/>épars d’un grand Etat, violemment détruit, qui s'agitent et se<lb/>soulèvent encore. Les traités qui reconnaissent de tels faits ne<lb/>font point tout à coup disparaître les angoisses et les plaies socia¬<lb/>les qui en résultent. Le temps, l'équité, une bienveillance cons-<lb/>tamment active, le bon gouvernement prolongé, peuvent seuls y<lb/>réussir; car ce sont les seuls moyens que la civilisation de l'Europe<lb/>rende aujourd’hui possibles et pratiques. Les souverains et les<lb/>hommes d’Etat réunis au congrès de Vienne en avaient jugé ainsi.<lb/>Ils avaient voulu, au moment même où l'Europe réunie consacrait<lb/>le partage de la Pologne, donner à la nation polonaise et à la con<lb/>sience de l'Europe troublée par ce partage une certaine satisfac-<lb/>tion morale. Ils avaient en même temps ouvert devant leurs sujets<lb/>polonais des perspectives d’amélioration pour les institutions et<lb/>pour le gouvernement intérieur du pays. Des troubles graves<lb/>peuvent interrompre le cours de cette politique sage à la fois et gé¬<lb/>néreuse, mais non la faire entièrement abandonner et abolir. Rien<lb/>ne compromet davantage le pouvoir que de se déclarer hors d’état<lb/><lb/>d’accomplir, même lentement et avec le temps, ses propres pro¬<lb/>messes et les espérances qu'il a lui-même données. La destruction<lb/>du petit Etat de Cracovie peut enlever à l'esprit de conspiration<lb/>et d'insurrection polonaise quelques moyens d’action; mais elle<lb/>peut aussi entretenir et même irriter les sentimens qui font naître<lb/>et renaître si obstinément ces déplorables entreprises. Et en mê¬<lb/>me temps elle fait perdre aux influences qui pourraient les préve</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p ana="#zabanshenas_fr_0.7"><lb/>ont pris part aux votes. Les candidats conservateurs ont<lb/>été nommés dans les 9 bureaux. L'Opposition n’a présenté</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>re par 26 voix sur 42 votans. M. Garnier-Pagès a eu 11</p>
+        <p><lb/>font partie de ce bureau, et notamment M. Thiers, s’étant<lb/><lb/>nir une grande partie de leur autorité. Elle affaiblit partout en<lb/>Europe, dans cette question douloureuse, les principes d’ordre et<lb/>de conservation, au profit des passions aveugles et des desseins</p>
+        <p rend="labelled"><lb/>covie lobligation d'éloigner de son territoire les perturbateurs<lb/>et les trois puissances protectrices avaient, sans nul doute,<lb/>droit d’exiger que cette obligation fût remplie. Mais n’y avait-il,<lb/>pour atteindre ce but, point d'autre moyen que d'abolir l'indépen-<lb/>dance de ce petit Etat et de le supprimer lui-même? Les limites<lb/>si étroites de la république, l’immense force des trois grandes<lb/>puissances dans les Etats desquelles elle est enclavée, les droits de<lb/>protection conférés à ces mêmes puissances par l’art. 6 du traité,<lb/>tout porte à croire que des mesures combinées avec soin et sur¬<lb/>veillées avec vigilance dans leur exécution auraient pu suffire à<lb/>combattre efficacement le mal sans recourir à ces moyens extrê¬<lb/>mes qui, en supprimant quelques périls, en créent bien souvent</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>sances qui ont concouru au traité de Vienne, d'intervenir dans les<lb/>délibérations et les décisions dont la république de Cracovie pou¬<lb/>vait être l’objet. M. le prince de Metternich dit, dans sa dépêche<lb/>du 6 novembre, que les trois cours avaient créé, à elles seules, le<lb/>3 mai 1815, le petit Etat de Cracovie, et qu’elles avaient ensuite<lb/>«présenté au Congrès de Vienne, pour enregistrement, la con¬<lb/>vention passée entre elles. » Le gouvernement du roi ne saurait<lb/>admettre une assertion si étrangère aux principes et même au<lb/>langage des grandes transactions qui constituent le droit public<lb/>européen. Des puissances indépendantes, qui traitent sur un pied<lb/>de parfaite égalité et délibèrent sur des intérêts communs, ne sont<lb/>amais appelées à enregistrer des déterminations et des actes<lb/>adoptés sans. leur participation. En ce qui touche Cracovie et la<lb/>Pologne, les souvenirs et les documens publics attestent que des<lb/>incertitudes prolongées, de longues discussions entre les repré¬<lb/>sentans de toutes les puissances au congrès de Vienne, ont précé-<lb/>dé la conclusion de ce traité spécial du 3 mai, qui a réglé, dit-on<lb/>aujourd'hui, les intérêts des trois puissances copartageantes de la<lb/>Polognc, sans aucun concours des autres puissances de l'Europe</p>
+        <p rend="labelled"><lb/>a Pologne a été réglé par une délibération curopéenne. C'est de<lb/>la Pologne que ce traité s’occupe d’abord, comme de la plus im-<lb/>portante des questions générales sur lesquelles il doit statuer. Les<lb/>articles 1,2,3, 4 et 5 déterminent la part de chacune des trois<lb/>puissances co-partageantes dans le territoire du grand-duché de<lb/>Varsovie. Les articles 6, 7, 8 et 9 instituent la république de Cra¬<lb/>covie. Il n’y a pas la moindre différence entre ces articles et ceux<lb/>qui donnent à la Prusse une partie des Etats du roi de Saxe. La<lb/>fondation de la république de Cracovie est placée au même rang<lb/>que les stipulations qui ont formé d’autres Etats, institué des<lb/>royaumes, reconnu les villes libres de l’Allemagne, créé la con¬<lb/>fédération germanique. Deux articles seulement du traité spécial<lb/>du 9 juin, les articles 10 et 118, font mention du traité spécial<lb/>conclu le 3 mai entre les trois puissances, et ils déclarent que les<lb/>dispositions contenues dans ce traité auront « la même force et<lb/>valeur que si elles étaient textuellement insérées dans l’acte gé-<lb/>néral. » A coup sûr, bien loin de rendre l’existence de la répu¬<lb/>blique de Cracovie plus précaire, ces paroles, adoptées et signées<lb/>par toute l'Europe, ont eu pour objet de lui donner de plus fortes</p>
+        <p rend="labelled"><lb/>dent, et, en même temps, il accomplit un devoir impérieux en<lb/>protestant solennellement contre la suppression de la république<lb/>de Cracovie, acte positivement contraire à la lettre comme au<lb/>sens du traité de Vienne du 9 juin 1815. Après de longues et re-<lb/>doutables agitations qui ont si profondément ébranlé l'Europe,<lb/>c’est par le respect des traités et de tous les droits qu’ils consa-<lb/>crent, que l'ordre européen s’est fondé et se maintient. Aucune<lb/><lb/>puissance ne peut s’en affranchir sans en affranchir en même temps<lb/>les autres. La France n’a point donné l'exemple d’une semblable<lb/>atteinte à la politique de conservation et de paix. La France n'a<lb/>point oublié. quels douloureux sacrifices lui ont imposé les traités<lb/>de 1815. Elle pourrait se réjouir d’un acte qui l’autoriserait, par<lb/>une juste réciprocité, à ne consulter désormais que le calcul pré¬<lb/>voyant de ses intérêts. Et c’est elle qui rappelle à l'observation<lb/>fidèle de ces traités les puissances qui en ont recueilli les princi¬<lb/>paux avantages! C’est elle qui se préoccupe surtout du maintien</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>deux tiers de cette somme s’élevant à 50,000 fr., et sollici¬<lb/>te de M. le ministre l'allocation de l'autre tiers de 25,000 f.</p>
+        <p><lb/>dispensable nécessité, de l'exécution des travaux de curage<lb/>et de canalisation du lit de Suzon, mentionnés sous le no<lb/>12, ont été depuis long-temps reconnus par le conseil mu¬<lb/>nicipal qui, en 1834, s’est particulièrement déterminé à<lb/>amener dans la ville, à grands frais, les eaux abondantes<lb/>de la source du Rosoir pour procurer les moyens de laver<lb/>et d'assainir le vaste cloaque formé par ce lit privé d’eau<lb/>courante pendant les deux tiers de l’année et sous les voû¬<lb/>tes presque continues duquel se sont accumulées, depuis<lb/>des siècles, les immondices entraînés par les eaux pluviales<lb/>des rues ou déversees par plus de 160 lieux d’aisances et</p>
+        <p><lb/>ports, éminemment favorable à ce genre de travail, ajour-</p>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>né d'année en année à raison de la dépense considérable Suisse. Il est douteux que le radicalisme entreprenne</ab>
+        <p><lb/>cette année, est la seule saison pendant laquelle on puisse<lb/>l’entreprendre sans danger pour la santé publique, à cau¬<lb/>se des miasmes infects et délétères que développeraient en<lb/>êté la fouille et le transport des matières animales et végé¬<lb/>tales en putréfaction qui composent les fonds et les atté¬</p>
+        <p ana="#zabanshenas_viva-1235_0.7"><lb/>promptitude, exige un grand nombre de bras que l’on ob¬</p>
+        <p><lb/>toute son étendue, recouvert par des voûtes sous lesquel¬<lb/>les le froid ne pénètre pas, les ouvriers chassés par la nei¬<lb/>ge et la gelée des chantiers en plein air pourront s’y réfu¬<lb/>gier et trouver une occupation que la rigueur de la saison,<lb/>loin d’interrompre, facilitera, au contraire, en empêchant</p>
+        <p><lb/>convenable de venir au secours de la classe indigente, ré¬<lb/>duite à un état de gêne affligeant par la cherté des subsis¬<lb/>tances et par la rigueur de la saison, est de lui procurer<lb/>des travaux qui l’occupent et lui fournissent les moyens de</p>
+        <p><lb/>nes pour qu’elles puissent participer à la distribution du</p>
+        <p><lb/>sée par l'administration sont utiles et de nature à occuper<lb/>un grand nombre d’individus, qu’ils ont ainsi le caractère</p>
+        <p><lb/>tion du lit du souterrain de Suzon, reclamée depuis long¬<lb/>temps, ne saurait être exécutée dans des circonstances plus<lb/>favorables et qu’aucune autre entreprise ne présenterait</p>
+        <p><lb/>l'avaient fait ajourner, savoir: la dépense considérable de<lb/>main-d’œuvre et l’insuffisance des ressources de la ville<lb/>pour l'effectuer à elle seule, ce dernier est atténué par la<lb/>coopération de l'Etat, et le premier devient, au contraire,<lb/>déterminant pour l'entreprendre, aujourd'hui que l'on</p>
+        <p><lb/>amplement décrits dans les devis dressés par M. l'ingénieur<lb/>en chef Darcy et par l'agent-voyer des chemins vicinaux,<lb/>lesquels demeurent approuvés, seront exécutés pendant le<lb/>cours de l'hiver et du printemps, et particulièrement il sera<lb/>procédé au curage, à la canalisation du lit du torrent de</p>
+        <p><lb/>mais exécutés, selon leur nature, à la tâche ou à la jour¬<lb/>née, sous l'inspection et la surveillance de M. l'ingénieur<lb/>en chef du departement, ainsi que de l’architecte et de<lb/>l'agent-voyer de la ville, et que le prix en sera soldé sur<lb/>les memoires et décomptes arrêtés par ces fonctionnaires</p>
+        <p rend="labelled"><lb/>pense, une somme de 49,000 fr., déduction faite de 1,000<lb/>fr. déjà prélevée sur le fonds des dépenses imprévues de<lb/>l'exercice courant, en exécution de la délibération du 11<lb/>novembre dernier, demeure votée à prendre, savoir :<lb/>5,000 fr. sur les dépenses imprévues de l’exercice 1847, y<lb/>compris les 35,000 fr. alloués sur ce fonds par l'arrêté de<lb/>M. le prefet de la Côte-d'Or, en date du 7 décembre 1846,<lb/>et les 44,000 fr. restant par un crédit additionnel au bud-</p>
+        <p><lb/>moyen de l’allocation de la somme de 25,000 fr. que M. le<lb/>ministre de l'intérieur sera instamment prié de faire à la<lb/>ville de Dijon, sur le crédit de 4,000,000 ouvert à son dé¬<lb/>partement, pour travaux communaux de bienfaisance, par</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>devis y mentionnés, sera immédiatement transmise à M. le<lb/>préſet de la Côte-d’Or, avec prière de la transmettre sur¬<lb/>une nouvelle croisade entre les autres Etats de la ligue,<lb/>après avoir échoué contre le plus vulnérable de tous; car<lb/>Fribourg est défavorablement placé sous le rapport straté¬<lb/>gique, entouré qu’il est des cantons de Vaud et de Berne,</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>sieurs cantons; la disette et le paupérisme prennent de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p><lb/>parti radical a complètement échoué; ce parti s'attendait<lb/>à se voir seconder dans la ville, ce qui n’a pas eu lieu. La<lb/>colonne de Morat a d’ailleurs trouvé près de Fribourg une<lb/>batterie bien organisée et que l’on porte à 20 pièces de<lb/>canon ; sur cela, elle s’est retirée. Des corps-francs de<lb/>Payerne ont été rencontrés, dit-on, à moitié chemin par<lb/>une troupe de cavalerie fribourgeoise, qui les a enveloppés</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>il se trouve entre autres deux deputés parmi les personnes<lb/>arrêtées; d'autres personnes ont quitté leurs foyers par<lb/>prudence. Que de douleurs, de haines et de violences dans</p>
+        <p><lb/>très-catholiqae, était, comme son sait, le foyer du mou¬</p>
+        <p><lb/>paré, en célébrant le résultat et en conférant au conseil<lb/>d'Etat les pouvoirs extraordinaires les plus étendus. Le<lb/>pouvoir, qui se juge en pleine sécurité, a déjà congedié ses<lb/>Séſenseurs, notamment le landsturm du district allemand.</p>
+        <p><lb/>résultat un temps d'arrêt dans le mouvement radical en</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <figure type="decoration"/>
+        <p><lb/>nistration des contributions directes, du 8 novembre 1846,<lb/>fait rentrer dans les attributions des contrôleurs des con¬<lb/>tributions, à partir du 1er janvier 1847, la partie du<lb/>service des mutations, que la circulaire du 27 février 1841</p>
+        <p><lb/>dront, comme avant 1841, un cahier de notes qu’ils porte-<lb/>ront avec eux dans les communes, et sur lequel ils inscri¬<lb/>ront les déclarations de mutations qui leur seront faites<lb/>par les propriétaires, ainsi que les renseignemens divers<lb/>qui parviendront à leur connaissance touchant l’assiette des<lb/>contributions, notamment à l'égard des constructions nou¬<lb/></p>
+        <p><lb/>qui seront fournis par le directeur des contributions, et</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>beaucoup d’affaires; les acheteurs etaient nombreux. Une<lb/>partie des rues principales de la ville étaient occupées par<lb/>des marchands étrangers, ainsi que les halles; mais l'af-<lb/>fluence des marchands de blé était surtout remarquable.<lb/>Ils ont acheté dans les prix de 6 fr. 75 c. à 7 fr. le double<lb/>décalitre; cependant leurs achats ont été très-restreints et<lb/>ont été faits près de quelques propriétaires des campagnes.<lb/>Il y avait peu de blé a la halle; il était de médiocre qualité<lb/>et n’a pas dépassé 6 f. 50 c. le double décalitre. L’orge s’est<lb/>vendu 3 f. 50 c.; l’avoine, 2 fr. 20 c., et quelques mesures</p>
+        <p><lb/>cipalement 200 chevaux, dont plusieurs ont été vendus de<lb/>150 à 600 fr. la tête ; 25 paires de bœufs de belle espèce de<lb/>300 à 500 fr. la paire : peu ont été vendus; 150 vaches en<lb/>grande partie vendues de 100 à 230 fr. la tête; 900 mou¬</p>
+        <p><lb/>et disaient avoir beaucoup vendu en étoffes, mercerie, etc.</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>aucun vol n'a été commis, grace à l'active surveillance qui</p>
+        <p rend="labelled"><lb/>mois, 250 paires de bœufs gras qui ont été vendus de 850<lb/>à 900 fr. la paire; deux paires, entre autres, les plus bel-<lb/>les qui avaient été exposées, ont été vendues en bloc<lb/>2,109 fr. — 50 autres paires de bœufs n’ont point été ven¬<lb/>dues, à cause de leur extrême maigreur. Il y avait aussi<lb/>10 chevaux dont la vente a été presque nulle; 250 vaches,<lb/>tant maigres que grasses, les maigres se sont vendues 80 f.,<lb/>et les grasses de 150 à 160 fr. la tête; 500 moutons dont</p>
+        <p><lb/>qui y avaient été conduits, a été lavorisée par un temps</p>
+        <p><lb/>ment, le double décalitre, 6 f. 50 c., 6 f. 60 c., 6 f. 80 c. et<lb/>jusqu'à 7 f.; le méteil, de 5 f. à 5 f. 50 c.; l'orge, de 4 f. à<lb/>4 f. 40 c.; l’avoine vaut toujours, dans les campagnes,<lb/>2 f. 30 c. le double décalitre; on n’en amène point au mar¬<lb/></p>
+        <p rend="labelled"><lb/>ché de Nuits, le 11 du courant : froment, le double décali-<lb/>tre, 7 fr.: conceau, 5 f. 75 c.; seigle, 5 fr.; orge, 4 francs;</p>
+        <p><lb/>du blé est, à Nuits, de cinquante centimes par double déca¬</p>
+        <p rend="labelled"><lb/>Saône-et-Loire, récemment nommé sous-préfet à l’Argen-plus<lb/>tière, vient, sur sa demande, d'obtenir la sous-préfecture que</p>
+        <p rend="labelled"><lb/>par le conseil général des ponts et chaussées, relativement te du<lb/>à l’emplacement qu’occupera à Paris la gare du chemin pour<lb/>de fer de Lyon, n’a pas relevé le cours des actions de cette de fo<lb/>ligne, qui varie de 507 à 508 fr. à la Bourse. On parle me <lb/>d’entraves, de difficultés nouvelles suscitées à la compa-venu<lb/>gnie; on va même jusqu’à dire que l’affaire sera soumise somr<lb/>au conseil des ministres et très-probablement aux cham- tent;</p>
+        <p><lb/>Ces circonstances sont d’autant plus regrettables que tion<lb/>les ingénieurs sont en mesure de commencer les travaux mun<lb/>dans notre département. Ainsi, malgré la rigueur du froid à un<lb/>que nous avons éprouvé ces jours derniers, les opérations prim<lb/>de tracé et de nivellement n’ont pas cessé sur tout le par¬ préle</p>
+        <p><lb/>Nous savons, de plus, que M. Calmels, géomêtre en chel tout<lb/>du cadastre, a traité avec le conseil d'administration pour ains<lb/>livrer, dans un délai très-rapproché, les plans de toutes les bour<lb/>proprietés traversées par la ligne de fer. On aura une idée nuée<lb/>de l'étendue de ce travail, quand on saura que ces plans une<lb/>présenteront sur le papier une longueur de 650 mètres au de E<lb/>moins. Cette opération est déja commencée à Châlon et à cidé<lb/>Tournus; elle le sera incessamment sur d’autres points, bair</p>
+        <p><lb/>Le tracé définitif est aujourd'hui arrêté et piqueté depuis est<lb/>Châlon jusqu’à Villefranche. Pour mettre le rail-way au¬ban<lb/>viennent battre le pied des chaussées, on s’est tenu cons- pill<lb/>tamment à droite de l'étude primitive de M. Laval; ce qui het<lb/>fait que, dans la traversée de Mâcon, la ligne, ainsi que la<lb/>nous l’avons déjà dit, passant derrière l'Hopital et les La<lb/>maisons qui forment le côté ouest de la rue de l'Héritan, est<lb/>traverse en tunnels celles de l'Echarpe, du Pavillon, l'im-<lb/>passe de l'Héritan et la rue du faubourg de la Barre. Le de<lb/>débarcadère, au lieu de se trouver dans le jardin de M. le<lb/>Pontbichet, sera à l'ouest du chemin de Saint-Brice ou de agr<lb/>Saint-Clément, commençant à-peu-près à la rue du cime- son</p>
+        <p><lb/>Aussitôt que M. Calmels aura termine son travail, l'en- du<lb/>quête d’expropriation aura lieu d'après les formes prescri- gu</p>
+        <p><lb/>vra le rail-way sur le territoire de Mâcon, et il a été re-<lb/>connu que la nature du terrain ne présente point d’obsta- che</p>
+        <p rend="labelled"><lb/>qu'à partir du 1^er juillet 1847, il ne pourra plus être fait<lb/>partir de la même époque, l'emploi des papiers frappés des<lb/>anciens timbres, et destinés aux avis, affiches et journaux<lb/>sans l'apposition des nouveaux timbres, sera puni comme</p>
+        <p rend="labelled"><lb/>sur le territoire de la commune de Flacé-lès-Mâcon, un me<lb/>éléphant fossile, qui gisait à 4 mètres au-dessous du sol.<lb/>Malheureusement, les ouvriers ont brisé en partie ce sque¬<lb/>lette monstrueux. Des débris fort intéressans ont été con¬ bu<lb/>servés, et enrichiront le cabinet de minéralogie de Mâcon.<lb/>La longueur des défenses témoigne de l'énorme grosseur</p>
+        <p rend="labelled"><lb/>quelle cause attribuer cette élévation de prix que rien ne justifie<lb/>arriver dans notre département. Aussi, pensons-nous que cette<lb/>hausse, qui n’est que factice, ne sera pas de longue durée.»</p>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>pour la fermeture des cabarets, cafés et établissemens pu¬<lb/>blics, dont les propriétaires auront été condamnés pour<lb/>contravention aux arrêtés de police. Si cette mesure est<lb/><lb/>dans les limites légales, c’est assurément le mode de ré¬<lb/>pression le plus énergique contre des abus qu’on a si sou¬</p>
+        <p rend="labelled"><lb/>existant dans les ports de la mer Noire et de la mer d’Azow,<lb/>que lui a communiqué un voyageur qui a quitté Odessa</p>
+        <p rend="labelled"><lb/>blés tendres qu'en blés durs et en seigle, s'élevaient à trois mil-<lb/>litres d’avoine. 300 navires étaient dans le port en chargement, la<lb/>vires français; ce qui témoigne tristement de l’infériorité de notre</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>500,000 hectolitres de blé provenant de la récolte de 1845. Indé¬<lb/>pendamment de ces approvisionnemens, la récolte de 1846 existe<lb/>encore entière et intacte dans la Podolie, la Ciowie et la Volhynie.<lb/>et cette récolte a été magnifique. Dans la plupart des gouverne¬<lb/>mens de la Russie méridionale, le prix moyen d’un hectolitre de<lb/>bé ne s'éle e cuère, sur les lieux de production, au-dessus de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/>mique du théâtre, la Clochette merveilleuse ou le Diable<lb/>page, grand opéra comique féerie, à spectacle, décors et<lb/>costumes nouveaux; la Somnambule, vaudeville en deux<lb/>actes, par M. Scribe; le Capitaine de voleurs, vaudeville<lb/>nouveau en deux actes; grande parade intitulée Paillasse<lb/>et Frise-Poulet, scène et chansonnette comique, exécuté<lb/>à grand orchestre, avec décors et costumes analogues, par</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>chantera la chansonnette comique intitulée les Tribula¬<lb/>tions d’un choriste, et donnera, dans le fameux Suivez-moi</p>
+        <p rend="labelled"><lb/>sion qui représente MM. les souscripteurs au fonds de pré-<lb/>voyance, avaient été retardés par la difficulté des trans-<lb/>ports. Les premières voitures viennent d’arriver. Les au¬<lb/>tres ne sauraient se faire attendre plus d’un jour ou deux<lb/>Ces blés, en quantité d’environ 2,000 doubles-décalitres,<lb/>ont été provisoirement déposés dans la prison neuve. On</p>
+      </div>
+    </body>
+  </text>
+</TEI>

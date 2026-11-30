@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Petit troubadour</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k1337862r</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Petit troubadour : journal français-languedocien paraissant le dimanche</title>
+          <publisher>[s.n.] (Montpellier)</publisher>
+          <date when="1881-03-27">1881</date>
+          <idno type="ARK">bpt6k1337862r</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k1337862r</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>DIMANCHE 27 MARS 1881.</dateline>
+        <ab ana="#zabanshenas_fr_0.7"><milestone unit="column" n="3"/><lb/>Tontes les communications doivent être adres.Il sera rendu compte de toute œuvre littéraire<lb/>dont deux exemplaires nous auront éta<lb/>adressés.<lb/>Nontpolter.</ab>
+        <figure type="decoration"/>
+        <figure/>
+        <ab><lb/>ABONNEMENTS :<lb/>Un An, 5 fr.<lb/>Six Mois, 2 — 50</ab>
+        <figure type="table"/>
+        <ab><lb/>LES MANUECRITS<lb/>ne sont pas rendus.</ab>
+        <ab><milestone unit="column" n="2"/><lb/>Joseph LACROIX.</ab>
+        <ab><lb/>AnnOnCes 20 C. la lig. DIRECTEUR-GÉRANT RÉDACTEUR EN CHEF<lb/>Charles GROS.</ab>
+        <ab><milestone unit="column" n="1"/><lb/>UN NUNERO<lb/>10 Centimes.</ab>
+        <ab><lb/>Réclames 40 —</ab>
+        <figure type="decoration"/>
+        <p rend="structured"><lb/>Les articles des Abonnés sont reçus avec plais<lb/>et insérés s'il y a lieu.</p>
+        <p><lb/>sées à M. J. LACROIX, rue Saint-Denis, 8,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>AVIS</head>
+        <p ana="#zabanshenas_frp_0.6"><lb/>En presence de son succès croissant, le Petit Troubadour.<lb/>voulant donnersatisfaction à ses lecteurs et aux commerçants<lb/>qui désirent profiter de sa GRANDE PUBLICITÉ, se voit dans la<lb/>nécessité d'agrandir son format.</p>
+        <p><lb/>L'administration du Petit Troubadour prend donc d'ores<lb/>et déjà ses mesures pour pouvoir doubler prochainement le<lb/>nombre de ses pages.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <ab><lb/>62 poèmes ont été soumis au Comité d'examen<lb/>1er PRIX. Médaille de Vermeil. — Non décerné.<lb/>2me Prix Médaille d'Argent. — Aux fleurs, J. Fromont,<lb/>Scipion Daudé, Aigues-Vives.<lb/>Gabriel Nouven, Un Souvenir.—Joseph Puget, Toulouse,</ab>
+        <ab type="head"><lb/>CONCOURS DU PETIT TROUSADOUR</ab>
+        <ab type="head"><lb/>SOUS LA PRÉSIDENCE D'HONNEUR DE VICTOR HUGO</ab>
+        <ab type="head"><lb/>CONCOURS EN LANGUE FRANÇAISE</ab>
+        <p rend="labelled"><lb/>Toulouse.<lb/>3me Prix. Médaille Bronze. — Le règne de la Vérité J.<lb/>Bonnafous. Montpellier.</p>
+        <p rend="labelled"><lb/>1^e ACCESSIT. Un volume. – Méditation douloureuse,</p>
+        <p rend="labelled"><lb/>2me Accessit. Un volume. — Erato, J. Ganigal, Béziers.<lb/>3me Accessit. Un volume. — Murger et la Bohême, Louis<lb/>Pepratx, Montpellier.</p>
+        <ab type="head"><lb/>5 Mentions très-honorables.</ab>
+        <p><lb/>Georges Beaume, Pézenas, Une erreur de la Muse.—<lb/>Paulin Vaissades, Pézenas, Si tu voulais de moi.— Charles<lb/>Robert, Béziers, A un portrait. — Laurent, Nimes, Les<lb/>Métamorphoses.— Charles Baron, à Cette, A Mme XXX.</p>
+        <ab type="head"><lb/>5 Mentions honorables.</ab>
+        <p><lb/>Est-ce mal celà? — Marie-Louise B.. Prière du Christ.—</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <ab><lb/>brespic, Félix Boucher, Lodève.</ab>
+        <ab type="head"><lb/>CONCOURS EN LANGUE ROMANE.<lb/>François Marcel. Nimes, Le Gué. — Marcelin Rabier, à<lb/>Montpellier, L'Écolier Amoureux.</ab>
+        <p><lb/>12 poèmes ont été soumis au comité d'examen, 2 seulement<lb/>ont été reconnus dignes d'être couronnés.</p>
+        <p rend="structured"><lb/>3^me PaIx. Médaille Bronze, La Flou, Lou Ben et L'Aou¬</p>
+        <p rend="labelled"><lb/>1^er ACCESSIT. Un volume, La mort de Brizieux, Paul<lb/>Gourdou, Alzonne.<lb/></p>
+        <p><lb/>Nous avons tout lieu d'être satisfaits du résultat de notre<lb/>concours poétique, et certes, nous n’attendions pas davantage<lb/>pour notre promier essai. Notre œuvre progresse rapidement,<lb/>et nous sommes persuadés qu'à notre prochain appel Io<lb/>nombre des concurrents sera de beaucoup augmenté; nous<lb/>dirons donc à tous nos collaborateurs: Persévérance! Per-<lb/>sévérance à ceux qui ont réussi afin ¿de faire mieux encore;<lb/>persévérance à ceux qui ne sont point parmi les élus, afin<lb/>qu'ils obtiennent une éclatante revanche la prochaine<lb/>lois.</p>
+        <p><lb/>Les récompenses seront décernées en séance publique au<lb/>Théâtre Roman, dans l'après-midi du dimanche 10 avril<lb/>prochain. Les auteurs des œuvres couronnées sont invités à<lb/>venir les lire eux-mèmes et priés de nous informer au plutot<lb/>si nous devons compter sur leur présence.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_frp_0.8">
+        <head><lb/>ma malaoutié</head>
+        <p rend="styled"><lb/>(Suita.)</p>
+        <lg>
+          <l><lb/>Dous medecis venoun proun léou :</l>
+          <l><lb/>Un grand et l’aoutre court de taia,</l>
+          <l><lb/>Lou malaoute toujours s'esfraia</l>
+          <l><lb/>Quand entrevey aquel tabléou.</l>
+        </lg>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_fr_0.5">
+        <head><lb/>RIONS UN PEU</head>
+        <p rend="labelled"><lb/>— Calino a un travail de comptabilité très-long à faire<lb/>le soir. Il allume une bougie; puis, se ravisant: « Avec<lb/>une bougie, je n’en aurai peut-être pas pour assez long-<lb/>temps »; et il en allume immédiatement une deuxième.</p>
+        <p rend="labelled"><lb/>— Dans une escarmouche en 1870, un Cettois, entendant<lb/>le bruit de la fusillade et le sifflement des balles, s'écria</p>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Avant de fayre soun harengua,</l>
+          <l><lb/>Ami, dis lou nouvel vengut,</l>
+          <l><lb/>Pense que saves nostre but,</l>
+          <l><lb/>Menjan sourtisses vostra lengua,</l>
+          <l><lb/>Dessus lou hiech assetas-vous,</l>
+          <l><lb/>Metes vostres brasses en crous,</l>
+          <l><lb/>De courage n'ajes pas crenta,</l>
+          <l><lb/>Coumptas despioy un jusqua trenta.</l>
+          <l><lb/>— « Dins lou temps qué fasiey aco</l>
+          <l><lb/>— Soun aoureilla à plat sus l'esquina</l>
+          <l><lb/>— Aouzissié sé din lou coco,</l>
+          <l><lb/>— Quicon iè prénié pas racina.»</l>
+          <l><lb/>Lou maou iéra despioy longtemps.</l>
+          <l><lb/>Quand ajet finit soun mystery,</l>
+          <l><lb/>Ioi vous ou dise franquament</l>
+          <l><lb/>Avicy may poou d’aou cementery</l>
+          <l><lb/>Que de la ploja ou d'aou bèou temps.</l>
+          <l><lb/>Après toutes dous sembareroun</l>
+          <l><lb/>Dins une cambreta, aou coustat,</l>
+          <l><lb/>Qu'aou diable sap de que digueroun.</l>
+          <l><lb/>Ou save pas, mais counvongueroun,</l>
+          <l><lb/>Quand sourtigueroun d’aou sénat,</l>
+          <l><lb/>De mapégà dessus l’esquina</l>
+          <l><lb/>Dous sicatouéras aoutan grands</l>
+          <l><lb/>Couma dous amples sugamans.</l>
+          <l><lb/>Et pioy aprés sus ma pétrina</l>
+          <l><lb/>Des tapsias juqua ras daou col.</l>
+          <l><lb/>Dins la nioch sayque lous touquere,</l>
+          <l><lb/>Car lou prusi me rendié fol,</l>
+          <l><lb/>Et tout dourmiguen me gratere,</l>
+          <l><lb/>Braves amis,ounte savès ;</l>
+          <l><lb/>Mous dets erou remplis de cola,</l>
+          <l><lb/>De cola d'aqueles papies ;</l>
+          <l><lb/>Ia ! s'avias vits quantas boufiolas,</l>
+          <l><lb/>Bardot! qu'aco me prusicié!</l>
+          <l><lb/>Ho! tron dé miola, viella masqua,</l>
+          <l><lb/>Me gratabe, pioy m'escosié;</l>
+          <l><lb/>On aourié dich qu’aviey la rasqua;</l>
+          <l><lb/>Enlin creses mé, chers lectous</l>
+          <l><lb/>Me seriez trach dedins un pous;</l>
+          <l><lb/>Ce nere pas estat patraqua;</l>
+          <l><lb/>Res qu'en ne parlent me prusis</l>
+          <l><lb/>Et lou souvenir m'estoumaqua;</l>
+          <l><lb/>Que n'a pas vist aco n'a res vist.</l>
+        </lg>
+        <ab><lb/>Oн. Gros.</ab>
+        <p rend="styled"><lb/>(A segui.)</p>
+        <p><lb/>Dépurer le sang, fortifier les constitutions faibles ou affai-<lb/>blies, guérir les maladies aiguës ou chroniques: affections<lb/>de poitrine, d’estomac, maladies secrètes, des voies urinai-<lb/>res; cancers et tumeurs ; tels sont les effets obtenus par la<lb/>méthode dosimétrique de M. Pline, médecin-inventeur,<lb/>ex-interne des Hopitaux, etc. Paris, 20, rue des Martyrs.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <ab><milestone unit="column" n="2"/><lb/>-<lb/>—Ce pauvre Alexandre II! on l'a donc nettoyé.</ab>
+        <ab type="head"><lb/>THÉATRES ET CONCERTS</ab>
+        <ab type="head"><lb/>MONTPELLIER.</ab>
+        <p rend="labelled"><lb/>GRAND-THEATRE. — Aucune nouveauté à l'horizon. Les Dia-<lb/>mants de la Couronne, les Huguenots, l'Etoile du Nord et la<lb/>Fille du Tambour-major (intorminables succès) ont fait les frais<lb/>de la semaine.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>La représentation des Huguenots fut donnée au profit de notre,<lb/>sympathique forte chanteuse, Mlle de Géradon. La salle n'était<lb/>pas méme à demi-plein:, ce qui doit prouver une fous de plus,<lb/><lb/>aux artistes qui montent des bénéfices qu'ils doivent plutôt comp¬<lb/>ter sur l'attrait de la soirće qu'ils organisent que sur la sympathie<lb/>et la bonn grâce du public.</p>
+        <p><lb/>La reprósentation a été en so am excellente:elle ne péchait que<lb/>par le manque de nouveauté.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Nous n'avons pas si so vent l'occasion de féliciter notre troupe,<lb/>de drame pour nous per nettre de passer sous silence l'interpré-<lb/>tation du Courrier de Lyon, joue dimanche dernier. Tous les<lb/><lb/>interprètes se sont vaillunment comportés, et les nombreux<lb/>applaudissements qu'ils ont recueillis étaient bien mérités<lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>A quand donc du nouveau? Le public est impatient et les<lb/>chroniqueurs aussi.</p>
+        <p rend="labelled"><lb/>CASINO MUSICAL. — Toujours les mè nes chansonnettes avec<lb/>les mèmes soulignements de bras et de jambes ; les mèmes voix<lb/>impossibles; la même monotonie. Rien de nouveau non plus, sit<lb/>ce n’est la famille Faust,dont les cabrioles insensées font passer<lb/>un bon quart d’heure de distraction, mais qui n'ont rien de com¬<lb/>mun avec le chef-d’œuvre de Gounod.</p>
+        <p><lb/>Pauvre Casino! déjà le public oublie le chemin qui conduit à<lb/>lta porte! Le fait est que tu ne lui fais pas grandes calineries pour<lb/>fattirer, le public.</p>
+        <ab><lb/>FIGARO-CI.<lb/>tout à coup en gesticulant d'une façon désespérée: Eh! tidés<lb/>pas aîci que ya de mounde !</ab>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Un Cettois apprend que sa femme le trompe. Il surveille,<lb/>et voit son rival s’introduire dans le domicile conjugal.</p>
+        <p><lb/>Il le suit aussitôt, pénètre dans la chambre, et... ne trouve<lb/>que sa femme; l'amant s’était caché.</p>
+        <p><lb/>Le mari trompé, croyant avoir mal vu, se blâmait déjà de<lb/>ses injustes soupçons, lorsqu'il s’aperçoit que sa pendule,<lb/>ane pendule à l’ancienne mode, avec bahut, était arrêtée;<lb/>il ouvre le bahut, le séducteur était dedans : De que fasiès<lb/>aqui didins? lui demande-t-il d’un ton colère.</p>
+        <p rend="labelled"><lb/>– Bé, répond le coupable, me perménabe!!!</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>L'attentat des nihilistes sur l'empereur de Russie prouve<lb/>qu'ils ne sont pas des amis des Arts des tzars pour les<lb/>abrutis).</p>
+        <p><lb/>Entre gavrockes:</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>—Oui, et proprement; onil'a nettoyé au picrate de po-<lb/>tasse.</p>
+        <note>
+          <p rend="styled"><lb/>Le Propriétaire-Gérant: CH. GROS.</p>
+        </note>
+      </div>
+    </body>
+  </text>
+</TEI>

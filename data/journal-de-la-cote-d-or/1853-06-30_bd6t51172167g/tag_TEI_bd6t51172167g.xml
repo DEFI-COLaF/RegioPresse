@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51172167g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1853-06-30">1853</date>
+          <idno type="ARK">bd6t51172167g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51172167g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE,</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <head><lb/>CORRESPONDANCE PARTICULIERE.</head>
+        <p ana="#zabanshenas_fr_0.8"><lb/>n'avait pas des raisons sérienses de croire que le czar ne<lb/>soudra pas entamer une guerre avec la Turquie et se mel-<lb/>tre en même temps en lutte avec la France et l'Angleterre.<lb/>Le texte de l'ultimatum qui est arrivé le 9 juin à Constan-<lb/>tinople est pérempioire: il porte qu'à l'expiration du délai<lb/>de huit jours, si l'ultimatum est repoussé, les troupes rus-<lb/><lb/>ses traverseront les frontières, non pour faire la guerre,<lb/>mais pour obtenir du sultan les concessions qu'il aura refusé<lb/>maintenant par une dépêche de Constantinople du 16 juin,<lb/>que le sultan a refusé formellement d'accepter cet ultima-<lb/>tum. Le texte de ce document ne peut donc laisser aucun<lb/>doute sur les intentions de la Russie, et l'on peut dès à pré-<lb/>sent considérer Joccupation des provinces danubiennes<lb/>comme un fait accompli. Mais ce fait ne paraît pas devoir</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>faisant occuper ces provinces, la Russie ne prétend pas se<lb/>mettre en guerre avec la Turquie. Nous croyons que ce<lb/><lb/>n'est pas à l'empereur de Russie à décider si, en envahis-<lb/>sant une fraction du territoire ottoman, il déclare ouverte<lb/>ment la guerre à la Turquie. Il n'appartient qu'au sultan<lb/>seul de regarder ce fait comme une déclaration de guerre,<lb/>et les dernières lettres de Constantinople affirment qu'il ne<lb/>doit pas pousser les choses jusqu'à cette extrémité. Il évi-<lb/>tera, au contraire, avec soin de s'engager dans une lutte<lb/>armée sur cette question. Il se contentera de mettre les<lb/>fronlières du Danube en état de défense, et les officiers<lb/>supérieurs placés à la têté des corps d'armée auront l'ordre<lb/>d'éviter tout engagement avec les troupes russes et de se<lb/><lb/>tenir constamment sur la défensive. Mais il protestera, par<lb/>une note adressée aux cours de l'Europe, contre la viola-<lb/>tion du territoire ouoman, accomplie malgré la lettre et<lb/>l'esprit des traités qui lient la Porte et la Russie; il décla-<lb/>rera, en outre, que toute négociation est impossible, tant<lb/>qu'une partie du sol de la Turquie restera occupée par une</p>
+        <p><lb/>ra lieu a aucun conlit; mais comme la France et 'ansileterre<lb/>ne peuvent pas permettre que cette question traîne en lon-<lb/>gueur jusqu'à l'époque où la mer Noire n'est plus navi-<lb/>gable, les deux cabinets insisteront sans doute avec force<lb/><lb/>auprès du cabinet de Saint-Pétersbourg pour hâter la for-<lb/>mation d'un congrès, afin d'arranger à l'amiable le diflérend<lb/>turco-russe et de régler pour l'avenir les rapports des pro-<lb/>vinces danubiennes avec le sultan et avec le czar, de ma-<lb/>nière à empêeder que de nouveaux conflits du même genre</p>
+        <figure type="decoration"/>
+        <p><lb/>directeurs des correspondanees politiques des départements ont<lb/>été appelés ou ministère de l'intéricur. Il n'y a pos eu entre M. de<lb/>Persigny et les journalistes d'entrevue collective, mais tous ont</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>qui ont eu lieu entre d. de Persigay et le rédacteur de tel ou tel<lb/>M. le ministre de l'intérieur. Je crois qu'on peut augurer à partir<lb/>de ce jour que la presse aura des jours moins ditfieiles à traver-</p>
+        <p rend="labelled"><lb/>fluence de ce reviremont do la tempérstore s'est foit sentir immé-<lb/>diatement à. la halle aux blés, où les grains et farines ont éprouvé<lb/>hier une boisse sensible. Le mal produit par les pluies est assuré-<lb/>ment très-grave, mais on espère eneore qu'il n'est pas irréparable.<lb/>Dans tous les cas, la Fronce possède mointenont des ressources<lb/>qui n'existaient pas en 1847 pour lutter contro la cherté des<lb/>groins. La construction de nos chemins de fer a fait depuis cette<lb/>époque des progeès rapides, qui permettront de transporter à bas<lb/>prix les céréales dans les contrées qui en auront le plos besoin.<lb/>Les compagnies de chemins de for n'ignorent pas que de cette ques.<lb/>tion des subsistances dépend la prospérité financière et commer-<lb/>ciale, et peut étre la tronquillité politique, et elles seront les pre-<lb/>mières à baisser leurs tarifs pour le transport des farines et des</p>
+        <p rend="labelled"><lb/>lles cardinaux Donnet et Morlot devxes receroir le c<lb/>lequel les cardinaux Donnet et Morlot devront recevoir lo </p>
+        <p rend="labelled"><lb/>peré de part en part. l a 1,100 metres de longucur; il décrit<lb/>wagons y circulent déja trainés par deux chevaux. On a trouvé,<lb/>en perçent ce tunnel, des banes de glaise, du koolin on terre à<lb/>porcelaine, des sourees d'eau vive très-abondantes, et des bancs<lb/>de pierre à plâtre d'une grande richesse. L'entrée du tunnel a lieu<lb/>eu nord, vis-h̀-vis l'église de la Villette, dans les anciennes car-<lb/>Charonne, derrière le cimetière du Pere-Lachaise.</p>
+        <p rend="labelled"><lb/>s'ouvrir à Rome dans la salle conventuelle de Jésu, est composée<lb/>d'une cinquantaine de membres. La compagnie est partagée, si<lb/>nous ne nous trompons, en quinze provinces et deux demi-pro-<lb/>étève le nombre total à 52. La France compte dans cette assemblée<lb/>Toulouse, et l'assistant; c'est le cinquième du nombre total. L'é<lb/>lection a dù avoir lieu le 22 ou lo 25, de sorte que la vacanco du<lb/>général n'aura été que de six somaines, puisque lo R. P. Roothaan</p>
+        <p rend="labelled"><lb/>noncé le 25 courant devant l'académic des sciences morales et<lb/>politiques par M. Mignet, chargé de l'éloge de M. Jouffroy. Dans<lb/>les ie</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p rend="labelled"><lb/>n des quartiers les plus fréquentés de Nevers: « Doux bornfs<lb/>conduits au fouct par leur maitre, et revenant du champ de foire,<lb/>traversaient le bas de la ploce Saint-Sébastien : l'un d'cux, S'ar-<lb/>trer, et son camarade do le suivre sans plus de façon. Grand fo<lb/>l'étonnemont du bijoutier, dont les pratiques d'une nouvelle es¬<lb/>pèce soffisaient à elles deux pour emplir la boutique. Les chas-<lb/>ser de force cût été imprudent, les vitres des montres et ee qu'el-<lb/>les contenaient auraient pu voler en éclats ou devenir la litiere.<lb/>des deox visiteurs. Comment faire ? La retraite ne pouvait s'opé-<lb/>rer qu'à reculons, car la boutique était trop étroite pour laisser<lb/>faire aux bœofs l'évolution qui leur cût permis de reprendre la<lb/>avec toute la politesse qu'exigeait la circonstance critique dans<lb/>laquelle il se trouvait. Son succès a été complet: les deux ani¬<lb/>maux, convaincus par les insinuations du négociant, ct jugcant,<lb/>du reste, à l'inspection de la marchandise qu'ils ne trouveraient<lb/>rien à leur convenonce dans l'étable qu'ils avaient envahie, se<lb/>mouvement de retraite, qui s'effectua sans autre bris que celui</p>
+        <p rend="labelled"><lb/>lers et les fourchettes d'argent flanquées de bagues et de boucles<lb/>d'oreilles, le tout symétriquement rangé dans des armoires et de<lb/>hôtes, ne sachant pos trop comment cela finirait. Grands furent<lb/>donc les applondissements, quand on vit la boutique évacuée sans<lb/>plus de dommage, et les félicitations ne furent point épargaées<lb/></p>
+        <p rend="labelled"><lb/>de bienfaisance de Verdun et sur son administration : Les recettes<lb/>se sont élevées, pendant ce premier exereice, au chiffre de 18,336 f<lb/>20 c.; elles comprennent le produit des souscriptions, montanta<lb/>16,951 fr. 25 c.; les dons faits à Passociation, 585 fr.; le subside<lb/>est, par conséquent, d'environ 2,300 fr. Les principaux articles<lb/>de dépenses comprennent les pensions de 16 mendiants placés chez<lb/>des logeurs, los loyers de 16 autres mendiants, les légumes et<lb/>autres aliments qui leur ont été distribués. Le pain des indigents,<lb/>les étoffes pour le vestiaire, les matières premières pour le tra-<lb/>reau, etc. Faible et incertaine à son origine, l'association a fait<lb/>dès cette première année des progrès importants vers lo but<lb/>choses qui lui gorantit le succès définitif de l'ouvre. Le personnel<lb/>des familles indigentes est maintenant bien connu dans sa com-<lb/>raux et matériels; l'erreur n'est plus possible dons les apprécia-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

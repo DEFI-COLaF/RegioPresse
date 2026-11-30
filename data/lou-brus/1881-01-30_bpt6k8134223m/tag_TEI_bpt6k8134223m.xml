@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Brus</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8134223m</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Brus : journau poupulari de literaturo, d'istori e de scienci</title>
+          <publisher>Empremarié prouvençalo (Ais)</publisher>
+          <date when="1881-01-30">1881</date>
+          <idno type="ARK">bpt6k8134223m</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8134223m</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_glg_0.7"><catDesc>Langue « glg » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pap_0.7"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.4"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Dimenche, 30 de Janvié 18</fw>
+        <fw type="runningTitle"><lb/>Dous Sòu lou Numerò</fw>
+        <ab><milestone unit="column" n="3"/><lb/>La</ab>
+        <fw type="numbering" ana="#zabanshenas_glg_0.7">II Annado — No 53</fw>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>JOURNAU POUPULAPI DE LITERATURO, D’ISTORI E DE SCIENCI</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>PAREISSENT TOUTEI LBI DIMENCHE</p>
+        <ab><lb/>Abounamen :</ab>
+        <p rend="styled"><lb/>Depausitàri majourau pèr Marsiho: A la Librairie des Bons Feuilletons, 50, carriero de la Darso 50</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>SET franc pèr an per touto la Franço.</l>
+          <l><lb/>Fouero Franço, lou port en subre, co</l>
+          <l><lb/>que revèn à D fr.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.5">
+        <head><lb/>TAULETO</head>
+        <p rend="structured" ana="#swadesh-fr_poit-1241_0.7"><lb/>PASSO - TEMS. — Marti la farço - Marius Dumas<lb/>POUESIO. — Moun Album : Rosa Bordas -Louts<lb/>Astruc. – Lou Pouent-Rouian- Marius Bour-<lb/>relly. — L'antic Carcassouno : Le Troubadour<lb/>P. Gourdou.</p>
+        <p rend="structured"><lb/>REMEMBRANÇo. — Dóu 30 de Janvié au 5 de Fe-<lb/>brié —L. A. Gardaire.</p>
+        <p rend="structured"><lb/>CROUNICO. — Acamp de la Mantenènço - Uno<lb/>letro de J.-B. G. — Lou Cacho-flò.</p>
+        <p rend="structured"><lb/>REVIRAMEN — Florian en sounet: Lou miradou<lb/>de la verita - A. de Gagnaud.</p>
+        <p rend="structured"><lb/>TEATRE PROUVENÇAU. — Lou Sicilian - Marius<lb/>Bourrelly</p>
+        <p rend="labelled"><lb/>FUEIETOUN. — Pèire de Prouvènço e la bello Ma-<lb/>galouno.</p>
+        <p rend="styled"><lb/>Tout ço que toco lou journau dèu<lb/>èstre manda afranqui à l'Empremarié<lb/>Prouvençalo, 15, carrièro dóu Grand-<lb/>Relògi, à-z-Ais.</p>
+        <p rend="styled" ana="#zabanshenas_pica-1241_0.6"><lb/>Les annonces, réclames et faits di-<lb/>vers sont reçus exclusivement à la<lb/>Société Anonyme de publicité, 52 rue<lb/>d'Aboukir, fermière de la publicité.<lb/>cas d'el. E dempièi en parlant de quàucus sens<lb/>impourtenço on dis : Es pas mai regarda qu’un<lb/>Sai dins Bouseno. A dès lègos à l’entour ausirès<lb/>aquele dicho.</p>
+        <p><lb/>Un jour que lou paure Sai per asard se trou-<lb/>vavo au café, (ie anavo quand avié quauquessous<lb/>mes se trouvavo pas souven dins aquel cas) ve-<lb/>non ie dire que soun oustau flambavo; el sens<lb/>mai se derenja: De bo? s’hou fai, tant miel alors<lb/>que tambe vouièi lou faire naussa. E sens s'in-<lb/>teressa de mai, acabo sa partido e sa boutéio.</p>
+        <p><lb/>Quand Sai toumbèt malaute de la malautié que<lb/>devié l'emmena (èro pamens encaro pas ben viel<lb/>pecaire) un medeci d’Anduzo, Moussu Mourgue,<lb/>ome fosso caritable, veguet lou vèire de tèms en<lb/>tèms, e coumo savié que travaiavo pèr lou rèi de<lb/>Prusso, ie dounavo sous souens gratis.</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>A mesuro que l'estat dóu paure Sai s'agravavo,<lb/>Moussu Mourgue faguet veni près d’el soun pus<lb/>proche vesi que ie disien « Marti la farço ». Aquel<lb/>Marti èro un viel jouine-ome, mita couqui, mita<lb/>necias, qu'avié passa 'n pau pertout dins la coun-<lb/>trado e pertout ounte avié passa se parlavo d'el<lb/>per las baudragos que metiéu sus soun comte .<lb/>aco ie avié vougut lousubre-noum de : La Farço.</p>
+        <p><lb/>Coumo vesès, lou sujet éro pas res de rare<lb/>pèr souegna 'n malaute; mès Moussu Mourgue<lb/>dèuguèt s’en countenta car lou pagavo pas e soun<lb/>ben rares lous omes que travaiou pèr pas res.</p>
+        <p><lb/>Coumo èro d'un mau long que lou malaute èro<lb/>ataqua, menaçavo senso espèr de garisou, d'es-<lb/>tre aqui sus lous bras pèr quauque tèms mès</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.9">
+        <head><lb/>PASSO-TEMS</head>
+        <head><lb/>MARTI LA FARÇO</head>
+        <p><lb/>Tout près de la vilo d'Anduzo s'atrovo lou<lb/>vilage de Tourna coumpausa de masados same-<lb/>nados sus dous serres giganto. La principalo<lb/>d'aquelos masados es Bouseno que conto a peno<lb/>uno cinquanteno d’oustaus, es la mai couneis-<lb/>sudo : anas vèire d'ounte ie vèn soun renoum.</p>
+        <p><lb/>Ie a pas longtemps encaro que vivié dins Bou-<lb/>seno un ome que ie disièn Sai. Aquel paure Sai,<lb/>que fasié pamens tort en res, embe l'endeco de<lb/>la misèro, avié uno talo doso d'insoucianço qu'à<lb/>la fi èro mau vist de toutes e dingus fasié pus<fw type="digitisation-artefact"><lb/>a. bnf.fr/Bibliothèques<lb/><lb/>allie<lb/></fw></p>
+        <pb facs="0008.xml"/>
+        <milestone unit="page" n="124"/>
+        <fw type="runningTitle"><lb/>LOU BRUSC</fw>
+        <ab><milestone unit="column" n="1"/><lb/>SOUT PREISSO<lb/>Lou SICILIAN<lb/>de<lb/>MOLIERE<lb/>Coumèdi farcejado en 1 ate<lb/>en vers prouvènçau<lb/>per<lb/>Marius Bourrelly</ab>
+        <p rend="heading"><lb/>VEN DE PARÈISSE</p>
+        <p rend="heading"><lb/>ANFOS</p>
+        <p rend="heading"><lb/>DRAME PATRIOUTIQUE</p>
+        <lg ana="#zabanshenas_pap_0.7">
+          <l><lb/>en un ate e en berses languedocien</l>
+          <l><lb/>pèr Pau Gourdou d’Alzouno</l>
+          <l><lb/>ambe un cor final, musico dal meme</l>
+          <l><lb/>pèço courounado à Mountpellier</l>
+        </lg>
+        <figure type="decoration"/>
+        <p><lb/>près: 0.60 centimes pèr lei souscrivèire<lb/>e 0.75 centimes pèr la posto o encò dei libraire</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><lb/>paris</ab>
+        <ab type="head"><lb/>FLOURETOS DE MOUNTAGNO</ab>
+        <ab><lb/>MELQUIOR BAuTHEs<lb/>FELIBRE MANTENEIRE<lb/>Grande fouert voulume, emé traducien francese<lb/>E prefaci en vers prouvençau de Marius Bourrelly<lb/>Près : 5 fr. encò de l'autour, à Sant-Pouens<lb/>(Eraut).</ab>
+        <ab type="head"><lb/>PER</ab>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Annoncer une nouvelle création de Jules Klein, l'auteur<lb/>de ce chef-d'œuvre de sentiment qui a nom « Fraises au<lb/>Champagne, » est toujours une bonne fortune pour nous.</p>
+        <p rend="labelled"><lb/>« Coup de Canif! » Polka-Mondaine, dont le titre cons-<lb/>titue une originalité si piquante, est une œuvre éteince¬<lb/>lante de « brio » et d'esprit parisien du meilleur aloi; « Au<lb/>pays bleu », sa dernière valse, page exquise s'il en fût,<lb/>vous transporte au pays des mélodies éthérées et des rèves<lb/>harmonieux : nous les recommandons chaleureusement à<lb/>nos lecteurs.</p>
+        <p><lb/>D'ailleurs, les longues soirées ont recommencé; c'est<lb/>donc le moment d'interprêter le répertoire si riche et si<lb/>varié de Jules Klein, depuis les valses « Neige et Volcan,<lb/><lb/>Péché Rêvé, Cuir de Russie, Pazza d'Amore, Mlle Prin-<lb/>temps, Cerises Pompadour, Larmes de Crocodile, Lèvres<lb/>de Feu, Patte de Velours, Pommes des Voisines, Petits<lb/>Soupers, » jusqu'aux polkas étourdissantes : «Cœur d'Arti-<lb/>chaut, Peau de Satin, Truite aux Perles et Tête de Linotte»<lb/>sans oublier la mazurka « Radis Roses»<lb/></p>
+        <p><lb/>Prix de chaque œeuvre : Piano seul, 2 fr. 50 c. ; à 4 m, 3 f.<lb/>valses chantées (Fraises au Champagne. Pazza. etc). 2 fr.<lb/><lb/>50 c.; mélodies, 1 fr. 70 c.. Envoi franco contre timbres-<lb/>posté adressés à COLOMBIER, éditeur, rue Vivienne, 6, à</p>
+        <ab><lb/>Ais, — Emp. Prouv. carriero dóu grand-Relògi 45<lb/>LOu direitour-gerènt: F. GUITTON-TALAMEL.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.4">
+        <head><lb/>PUBLICACIEN PRETOUCANT LOU MIEJOUR</head>
+        <p><lb/>L'ideio de decentralisacien literàri, que desem-<lb/>pièi quauque tèms a coungreia un pau pertout e<lb/>majimen dins lou Miejour de revisto, de journau<lb/>qu’an pèr toco lou reviscoulimen de nouesteis us,<lb/>de nouestei tradicien, fa mai que mai soun ca-<lb/>min. Sian urous de faire plaço à nouestei gai<lb/>counfraire, de li sarra la man en li fasènt la<lb/>benvengudo e poudèn rèn faire de mies que de<lb/>n’en douna eicito la tiero qu'aloungaren tant que<lb/>sara nècite.</p>
+        <p><lb/>Venès bravei luchaire. Longo-mai agrandis-<lb/>sèn lou round !</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.7"><lb/>Gazette des méridionaux à Paris;<lb/>LA FARANDOLE Revue Mensuelle illustrée — Diree-<lb/>veur Jules Rouquette, rue des Noyers, 37. — 6 fr. par an.<lb/><lb/>LE FEU-FOLLET Francis Maratuech à Tulle —10<lb/>Revue Mensuelle. — Directeur<lb/><lb/>fr. par an.<lb/>BULLETIN DES MUSES SANTONES pa<lb/>2<lb/>par mois — 10 fr. par an. — Victor Billaud, à Royan (cha-<lb/>rente-inférieure).<lb/>Bi-Mensuelle—<lb/>L'ALLOUETTE DAUPHINOISE Becé M¬<lb/>rice Viel — 7 fr. 50 par an, à Montélimart (Drồme)<lb/>organe de l'Académie des Lettres de<lb/>LA PROVINCE la Province, rédigée par Lucien Duc:<lb/>Mensuelle, 32 pages — 9 francs par an — 5, rue Bonnefoy, à<lb/>Lyon.<lb/><lb/>Rédacteur en chef Jean Rameau,<lb/>LETROUBADOUR Mensuel : 12 pages —6 fr. par<lb/>an — Bureaux : 59, rue de l'Intendance, à Bordeaux.<lb/>Revue Mensuelle littéraire et artistique—<lb/>LEPRISME 5 fr. par an — 10, place Voltaire. à Is-<lb/>soudun (Indre)</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <head><lb/>LA</head>
+        <ab><lb/>JOURNAL HORTICOLE ET AGRICOLE ILLUSTRÉ<lb/>DES CHATEAUX, DES VILLAS<lb/>des petites et des grandes propriétés rurales<lb/>Dirigée par M. E. LE FORT<lb/>paraissant 2 fois par mois en livraisons de 16 p.<lb/>grand in-4<lb/>Prix : 18 francs<lb/>12 aquarelles par an détachées du texte<lb/>Bureaux d'abonnement :<lb/>233, rue du Faubourg Saint Honoré, Paris</ab>
+        <ab type="head"><lb/>MAISON DE CAMPAGNE</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_frp_0.5">
+        <head><lb/>EN PREPARACIEN:</head>
+        <ab><lb/>LA GARBO D’OR<lb/>Acamp de Pèço, Pouèmo, etc., et<lb/>Reedicien d'Obro requisto<lb/>PER<lb/>Uno souco de Felibre<fw type="digitisation-artefact"><lb/>/<lb/></fw></ab>
+      </div>
+    </body>
+  </text>
+</TEI>

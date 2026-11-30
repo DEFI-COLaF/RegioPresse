@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283333f</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1848-06-10">1848</date>
+          <idno type="ARK">bpt6k7283333f</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283333f</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>FEUILLE D'ANNONCES.</ab>
+        <ab><milestone unit="column" n="1"/><lb/> Ce Sournal publle tes Ventes, les Annonces judiciaires, adminiatrativeCoe, industriellen,<lb/>naricoles, et les Avis divera.</ab>
+        <ab><lb/>'Tcha parait le samedi de chaque semsine.<lb/>rei etre sdresses france, au hutesis an Jour<lb/>rue detre-Dame-des Victoites, 46 (Place de la hourtr, emree<lb/> la e g<lb/></ab>
+        <ab><milestone unit="column" n="3"/><lb/>On s'abenne, à Pari. à l'ogée rorrezoneanre de Mentieure<lb/>lon reqoit les annonces pour l'hehe; dans les departemenis, ehra les lihraires et</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><lb/>Sur les moyens à employer pour donner de l'el</ab>
+        <ab type="head"><lb/>Opinion du citoyen H. QUERREI ,</ab>
+        <p><lb/>à l'Agriculture bretonne, et du travail utile et<lb/><lb/>productif à la classe ouvrière des campagnes.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p rend="labelled"><lb/>(voir les feulles des 27 mai es a juin.)</p>
+        <ab type="head"><lb/>SII. — DÉPARTEMENT DU VINISTERE.</ab>
+        <p><lb/>Le département du Finistère, quoique assez arrondi,<lb/>quolque sous l'influenee d'une temperature a peu pres<lb/>uniforme, quoique les deux tiers de son pourtour<lb/>soient bordes par la mer, et que cette mer offre partont<lb/>de grandes ressourees en engrais et en amendements,<lb/>est loin d'être uniformément cultive, Aussi les besoins<lb/>de l'agriculture ne sont pas les mêmes par tout le<lb/>pays : il y a chez nous des localites ou, pour être juste<lb/>et equitable, il faudra plus faire que pour d'autres,<lb/>si l'on veut que chacun profite également du bénefice<lb/>que doit produire une culture perfectionnée ; mais ce<lb/>qui peut procurer partout et de suite, dans le dépar-<lb/>tement, un travalt utile a la classe ouvrière des champs,<lb/>c'est d'abord l'étan que doit donner a l'agriculture en<lb/>général une loi d'organisation de cette industrie,<lb/>ensuite, la confection et l'amélioration des commu-<lb/>nicntions rurales, et enfin, peut-être, la création de</p>
+        <ab type="head"><lb/>De l'organisation de l'Agriculture en France.</ab>
+        <p><lb/>Nous ne saurions trop le répèter, pour donner de<lb/>l'élan à l'agriculture, pour que chacun s'en occupe<lb/>selon ses facultés et son intelligenee, pour que chaque<lb/>depense porte fruit, il faut se hâter de donner une<lb/>organisation regulière à notre première industrie. La<lb/>proclamation d'une loi sur cet important sujet mettrait<lb/>tout de suite à l'œeuvre tous les cultivateurs éclairès,<lb/>éveillerait l'emulation des propriétaires fonciers; l'ap-<lb/>pat d'un bénèfice bien établi exciterait les uns, celui<lb/>d'un encouragement ferait marcher les autres, e<lb/>bientôt il y aurait du travail pour tout le monde; donner<lb/>d'abord de l'argent pour créer et améliorer les commu-<lb/>nications rurales, pour fonder quelques colonies<lb/>agricoles dans le Finistère, ce sera fort bien sans doute,<lb/>parce que cela occupera utilement bien des pauvres,<lb/>mais il faudra beaucoup d'ateliers de ce genre pour<lb/>faire face aux besoins présents de la classe ouvrière et<lb/>malheureuse des campagnes ; il faudra pour les ali-<lb/>menter, beaucoup d'argent, et diffiellement, selon<lb/>nous, le Gouvernement de la République, le départe-<lb/>ment du Finistère et les communes de son ressort pour-<lb/>voiront-ils à ses besoins, donneront-ils de l'ouvrage<lb/>à tous ceux qui en manquent, si l'agrieulture elle-<lb/>même n'en emplole une bonne partie, ce qui n'arrivera<lb/>que lorsque nous aurons une bonne loi sur l'organisa-</p>
+        <p><lb/>Dans le département du Finistère, les chemins vici-<lb/>naux et communaux sont loin d'être suffisants pour<lb/>les besoins actuels de l'agriculture ; et si l'on fait des<lb/>défrichements, si l'on fonde des colonies agricoles, il<lb/>y aura une quantité considérable de communications<lb/>utiles à établir. Nul doute que la création et l'amélio-<lb/>ration des chemins ruraux sont la base, le principe de<lb/><lb/>toutes améliorations en agriculture, et nous en avons<lb/>une grande preuve dans l'arrondissement de Morlaix:<lb/>l'ouverture seule de la route qui conduit de notre chef-<lb/>ommpuolé la valeur des proprietés qui<lb/>sont au pled des montagnes d'Arrès, dans la commune<lb/>de Plouneour Ménez, et partont dans l'intérieur ou<lb/>l'engrais marin pent être conduit, la même prosperite<lb/>eaiste : faisons done des chemins , faisons-en beau-<lb/>coup, voila de l'ouvrage pour les malheureux, voila<lb/>une souree reelle et coanue de progres en agrienlture.</p>
+        <p><lb/>Mais pour faire des chemins de communications ru-<lb/>rales, nous n'avons eu jusqu'ici que la prestation en<lb/><lb/>pature, et, pour certaines localités, quelques miaimes<lb/>subventions prises sur le budget du département et<lb/>des communes : ces moyens sont aujourd hui insuffi-<lb/><lb/>sants. D'abord, la prestation en nature est plutôt une<lb/>charge pour le pauvre que pour le riche (1), et le tra-<lb/>vail fait par elle n'est pas en raison du temps que l'on<lb/>doit : avec cela, il faut le dire, l'emploi que l'on fait<lb/>de cette prestation et des fonds accordés a la vicinalité<lb/>ne s'est pas toujours appliqué jusqu'iei aux chemins<lb/>les plus utiles et les plus frèquentes ; dans certaines<lb/><lb/>communes, ce sont ceux qui conduisent aux proprietés<lb/>des hommes influents qui sont les seuls bien entre-</p>
+        <p><lb/>Si l'on veut que le travail si utlle et si désiré à faire<lb/>sur les communications rurales donne de suite de l'oc-<lb/>cupation aux pauvres, il faut transformer la prestation<lb/>en nature en une rétribution en argent, et pour que<lb/><lb/>es propriétaires fonciers et les gros fermiers seuls sup-<lb/>portent cette charge, il faut que sur les 45 centimes<lb/><lb/>de supplement d'impôts on en prenne une partie pour<lb/>les communications rurales, et qu'elle soit versée<lb/>comme l'octroi dans les caisses communales ; mais il<lb/>faut que tous les cultivateurs d'une même commune<lb/>qui ont des chevaux et des charrettes soient contraints<lb/>de fournir ces vehieules moyennant salaire convenable,<lb/>toutes les fois que l'autorité locale aura à faire des<lb/><lb/>charrois pour la confection et l'entretien des chemins<lb/></p>
+        <p><lb/>La création, l'amelioration, l'entretien des commu-<lb/>nications rurales ont étè laissés (pour ainsi dire) jus-<lb/>qu'iei a la discrétion des maires et des conseillers<lb/>municipaux de chaque commune; de la l'inconvénient<lb/><lb/>que nous venons de signaler plus haut, de la il arrive<lb/>qu'une partie de commune est favorisée, tandis que<lb/><lb/>l'autre reste arrierée faute de facilité de transport.<lb/>Voila une grande faute en economie rurale. Eh bien !<lb/>rien n'est plus facite que d'y porter remede, et noue<lb/>trouvons encore ce remede dans la loi sur l'organisa-</p>
+        <p><lb/>Quand 1i y aura une organisation agricole régulière,<lb/>il y aura dans chaque département un agent du mi-<lb/>nistre de l'agriculture qui aura dans ses attributions<lb/>la surveillance de la creation et de l'amélioration des<lb/>communications rurales (2). Les portions de communes<lb/>qui seraient privées de ces communications ou qui en<lb/>auraient de mauvaises pourraient s'adresser a cet<lb/>agent, et son intervention feralt rendre justice la ou</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.9">
+        <p><lb/>journées de travail qu'un riche propriétaire qui paie 60 fr. d'un<lb/>pareil impôt : ainsi, le premier, qui est pauvre, est vingt fois plus<lb/>snications rurales que le second, qui est<lb/>riche : cependant les bons chemins ruraux profitent plus aux pu<lb/>pie pir fne s qupr pores, pusquils donnent de suite</p>
+        <p rend="styled"><lb/>(2) Dans un projet de loi sur l'organisation de l'agriculture en<lb/>France, que nous avons fait et adressé sux représentants du<lb/>nome dépariemenlar</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><lb/>coup de bras inactits dans chaque localité.</ab>
+        <ab type="head"><lb/>AVIS ET FAITS DIVERS.</ab>
+        <p rend="labelled"><lb/> Dans l'état de crise ou nous nous trou vons depuis<lb/>trop longtemps, bien des publicntions ont été faites<lb/>pour présenter des moyens de ramener la conflance, le</p>
+        <p><lb/>Parmi tous ces écrits il en est un surtont qui nous<lb/>semble devoir appeler les méditations de tous les<lb/>hommes spéciaux ; c'es celui qui a pour titre:</p>
+        <p><lb/>« Socièté centrale pour la création par l'Etat, d'une<lb/>« organisation hypothécaire qui prendrait le nom de<lb/>« Banque nationale immobillère de France, ayant pour<lb/>« objet de faire cesser la erise financière.</p>
+        <p><lb/>Rien de tout ce que nous avons vu jusqu'à présent<lb/>ne nous a paru mieux répondre aux besoins de notre,<lb/>époque, que la création d'une banque de la nature de<lb/></p>
+        <p><lb/>En peu de mots, les auteurs de ce projet exposent<lb/>tout le parti qu'on pourrait retirer de l'application d'un<lb/>systéme qui ne tendrait à rien moins qu'a mettre<lb/>en cirentation la contre-valeur de toute la propriété<lb/>territoriale de la République, par la création de billets<lb/>mande de chaque propriétaire, et garantis par la pro¬<lb/><lb/>prièté sur laquelle ils seraient hypothéqués. La durée</p>
+        <p><lb/>L'emprunteur ne paierait à l'Etat qu'un intérêt an-<lb/>Cet intérêt ne serait exigible que dans le mois qui</p>
+        <p><lb/>suit celui des paiements des loyers et fermages, selon</p>
+        <p><lb/>Les emprunteurs pourraient rembourser le capital<lb/>emprunté, à volonté et par fractions d'au moins 200 fr.</p>
+        <p><lb/>L'esprit est immédiatement frappé de l'importance<lb/>de cette combinaison et des services immenses qu'elle</p>
+        <p><lb/>Et, en effet, l'agriculteur propriétaire qui aujour-<lb/>d'hui ne peut se procurer les fonds nécessaires a l'ex-<lb/>ploitation de sa propriété qu'a des conditions fort oné¬</p>
+        <p><lb/>Nous avons démontré, en eitant ce qui existe, que<lb/>ce serait une faute de taisser l'administration entiere<lb/>des chemins de communications rurales au libre arbitre<lb/>des maires et des conselllets municipaux. Sans vou-<lb/>loir priver les municipalites d'une direction qui leur<lb/>revient de droit, nous pensons que l'on ferait cesser<lb/>les abus en établissant dans chaque commune un co-<lb/>mité de vieinalité compose de quatre ou cinq cultiva-<lb/>teurs nommes par élection dans chaque section de<lb/><lb/>commune, lequel comité repartirait les travaux à faire<lb/>sur fes chemins ruraux, en raison de l'argent que l'od<lb/>aurait a dépenser, et le maire de la commune n'aurait<lb/></p>
+        <p><lb/>En résumé, travailler de suite aux chemins ruraux<lb/>pour occuper les malheureux, remplaeer la prestation.<lb/>en pature par un impôt en argent, mettre les com-<lb/>munications rurales sous la surveillance d'un agent<lb/>spécial institue par la loi de l'organisation de l'agri-<lb/>culture, confier la distribution des travauv à faire<lb/>pour établir, améliorer et entretenir ces communica-<lb/>tions, à un comité composé d'agriculteurs choisis dans<lb/>chaque section de commune, et la direction de ces<lb/>travaux aux maires desdites communes, voila, selon<lb/>nous, un premier moyen d'employer utilement beau-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab><lb/>source gallican.fr/Bibliothèque nationere de ane</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

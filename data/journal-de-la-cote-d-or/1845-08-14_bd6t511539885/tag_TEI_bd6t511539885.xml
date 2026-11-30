@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511539885</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1845-08-14">1845</date>
+          <idno type="ARK">bd6t511539885</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511539885</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_kok_0.9"><catDesc>Langue « kok » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>FEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET NDUSTRUEELE.</head>
+        <ab><milestone unit="column" n="5"/><lb/>Paraissant les Mardis, Jeudis et Samedis.</ab>
+        <ab><milestone unit="column" n="3"/><lb/>24 FRANCS PAR AN, 12 francs pour 6 mois, 6 francs pour 3 mois.</ab>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="1"/><lb/>s'abonne à Dijon, au bureau, place d'Armes, 4. – Tout ce qui concerne la rédaction doit être adressé directement au Rédacteur en chef;<lb/>tout le reste doit être remis au Gérant. - Le Rédacteur en chef ainsi que le Gérant ne recoivent que des lettres affranchies.</p>
+        <ab><milestone unit="column" n="2"/><lb/>rampes. Il est facile de démontrer que la ligne de Cha- peut se diro de pus sensé sur la situation intérieure</ab>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="4"/><lb/>NOTA. Le bureau d'abonnement est ouvert de 9 heures du matin à 5 peures du soir.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><lb/>utession non interompue de pentes et de</ab>
+        <p><lb/>le prépare en ce moment, dans les départemens<lb/>is, à propos des chemins de fer de Lyon à Be¬<lb/>on, une lutte à laquelle nous ne pouvons rester<lb/>ngers. Nous nous proposons donc depublier bien¬<lb/>uelques observations sur ce sujet, tant dans l'in¬<lb/>général que dans l'intérêt particulier de quelques<lb/>lités. En attendant, nous reproduisons comme<lb/>pduction le résumé suivant, fait par le Journal de<lb/>me-et-Loire, non parce que nous approuverions les<lb/>clusions, que nous voulons au contraire contre-<lb/>sur certains points, mais parce qu’il renferme<lb/>données qu’il peut être utile de mettre sous les</p>
+        <p><lb/>.le sous-préfet de Châlon vient de donner lecture,<lb/>résence du conseil d’arrondissement, d'un rapport<lb/>projet du chemin de fer de Dôle à Châlon; pro-<lb/>i’accompagnent les vœux de toute la population<lb/>pnnaise, dont le gouvernement vient d’autoriser<lb/>de, et sur l'importance duquel nous nous som¬</p>
+        <p><lb/>'auteur appelle l'attention du conseil sur cet em-<lb/>chement, en l'invitant à donner un avis motivé<lb/>réclamer l'intervention de l’administration dé¬<lb/>mentale et du conseil général Il s’attache à dé-<lb/>trer que l'intérêt de Besançon, de Mulhouse et<lb/>out l'Est de la France exige que l'on préfère le<lb/>on de Dôle à Châlon au tracé par Dijon, qui don¬<lb/>par Lons-le-Saunier et Bourg, qui nécessite¬<lb/>la dépense d'un chemin à construire en entier<lb/>in ni l'autre de ces derniers tracés ne peuvent<lb/>r l'économie de dépense, la brièveté de parcours,<lb/>s les autres avantages que présente l'embran¬</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>ntrant dans les détails de comparaison des divers<lb/><lb/>s, M. Dubessey établit que la ligne de Lyona<lb/>nçon par Châlon et Dôle comprend une longueur<lb/>29 kilom., et que celle de Besançon à Lyon par<lb/>-le-Saunier et Bourg offre la même distance<lb/>qu'un point essentiel à observer, c’est la facilité<lb/>travaux à exécuter entre Châlon et Dôle, tandis<lb/><lb/>de Besançon à Lons-le-Saunier, la nature du<lb/>tourmenté occasionnera des contours qui don¬<lb/>nt nécessairement des différences de calculs tout<lb/>avantage de la ligne de Châlon. Donc, cette ligne,<lb/>sous le rapport de l'économie des travaux, soit<lb/>celui de l'importance des localités à desservir<lb/>uant aux́ dépenses de premier établissement et</p>
+        <p><lb/><lb/>annuels d’exploitation, on trouve que, dans la<lb/>le de Châlon à Dôle, le kilomètre de chemin de<lb/>oûtera au plus 100,000 fr., le terrain étant uni,<lb/><lb/>à travailler, et n’exigeant, en fait de grands<lb/>aux d'art, qu’un pont sur la Saône et un sur<lb/>ubs; que, au contraire, la ligne de Besançon.<lb/>ance et quelques autres cours d'eau, et grand<lb/>re de tranchées profondes pour franchir les con¬<lb/>ports des monts jurassiens. Ainsi la dépense totale<lb/>remier établissement de l’embranchement de Dôle<lb/>halon, y compris le matériel de transport et des<lb/>ns du rail-way, calculée à 150,000 fr. par kilo-<lb/>même dépense s'éléverait à 65, 100,000 fr. pour<lb/>considérer, en outre, que les inconvéniens de ce<lb/>er tracé sont tels qu’une compagnie n’entre-<lb/>drait la construction qu’à des conditions très<lb/>uses pour le public et pour l'Etat; de telle sorte<lb/>le chemin le plus dispendieux à construire serait</p>
+        <p><lb/>et au commerce des avantages considérables. La<lb/>une longueur de 123 kilométres, sera régie par<lb/>tarifs fort réduits pour soutenir la concurrence<lb/>bateaux de la Saône ; et même voyageurs et mar-<lb/>lises pourraient, au besoin, emprunter la voie<lb/>vaient une économie ; enfin, par la raison que<lb/>ernier tracé sera presque horizontal, les convois<lb/>parcourront avec une vitesse plus grande que celui<lb/>épartement de l'Ain, qui ne se composerait que<lb/>lon à Dôle desservirait des intérêts bien plus impor¬<lb/>tans que la ligne rivale. Elle offre au commerce le<lb/>moyen d'opter entre un rail-way et une admirable<lb/>voie d'eau, suivant qu’il aura besoin de rapidité ou<lb/>d'économie. Les villes du Jura et de l’Ain n’ont point<lb/>entre elles de rapports assez considérables pour jus¬<lb/>tifiier l'établissement d’une voie de fer, car leurs pro-<lb/>duits consistent surtout, pour le Jura, en sels et en<lb/><lb/>vins, qui n’ont aucun écoulement vers le Midi, et en<lb/>objets de tournerie de St.-Claude, seuls suceptibles<lb/>d’être exportés dans un rayon assez étendu; pour<lb/>celui de l’Ain, en céréales, pierres de Villebois, sa¬<lb/>pins, qui s’ecoulent en Suisse, en Savoie et sur Lyon,<lb/>par la Saône ou la rivière de l'Ain. Tout le commerce<lb/>de l’Est est, au contraire, puissamment attiré vers la<lb/>Saône par le bassin houiller de Blanzy, par les vins<lb/>les produits du Creuzot qu’il en exporte, et par les<lb/>fontes, fers, bois, cuirs, etc., qu’il vient y vendre.<lb/>Déjà Châlon est le lieu de transit de presque tous les<lb/>produits que l'Est dirige sur le Midi-, et ce transit<lb/>s’accroîtrait encore par la construction de la voie de<lb/>fer dont il s’agit, qui s’emparerait d’une partie des<lb/>transports présentement effectués par la Saône et le<lb/>canal du Rhône au Rhin, de tous ceux qui ont lieu<lb/>sur essieu par la route royale 83 bis, évaluée à 65,000<lb/>tonnes, et de tous les envois d'urgenee ou d’articles<lb/>légers ou précieux. On peut croire sans exagération<lb/>que la portion des marchandises que la grande ligne<lb/>entèvera à la voie d’eau, évaluée par M. Dufaure à<lb/>178, s’élèvera au moins à 176, par l’effet de l’em¬<lb/>branchement de Châlon à Dôle, points entre lesquels la<lb/><lb/>navigation est moins rapide et plus coûteuse. Enfin,<lb/>cet embranchement, déja si important par lui-même,<lb/>le deviendrait plus encore par le fait de l'établisse-<lb/>Gray, adopté par la commission, sans parler du pro¬<lb/>jet, dont il a été question, de le prolonger jusqu'en<lb/>Belgique, à travers un pays riche et industriel.</p>
+        <p><lb/>On doit prendre en grande considération que l’a¬<lb/>doption de l'embranchement par Lons-le-Saunier et<lb/>Bourg, par préférence à celui de Dôle à Châlon, oc-<lb/>casionnerait un déplacement du courant commercial,<lb/>inconvénient que les chambres, le gouvernement et<lb/>la commission supérieure des chemins de fer ont cons¬<lb/>tamment voulu éviter. On se rappelle que c’est par<lb/>respect pour ce principe que, dans la question du<lb/>chemin de fer de Dijon à Mulhouse, on a préféré la<lb/>vallée de Doubs à la direction de la Haute-Saône.</p>
+        <p><lb/>Il importe de ne pas négliger les raisons stratégi¬<lb/>ques, bien qu’il soit à desirer que rarement on ait<lb/>à profiter des précautions prises sous ce rapport. Tou¬<lb/>tefois, il est impossible de ne pas être frappé de l'uti¬<lb/>lité qu’il y aurait à posséder un chemin de fer qui<lb/>mettrait en communication rapide les places de Stras¬<lb/>bourg, Béfort, Besançon, Auxonne et Lyon. La ligne<lb/>par le Jura et l’Ain, n’étant protégée par aucune pla¬<lb/>ce forte importante, pourrait être, le cas échéant<lb/>prise ou tournée contre nous par l'ennemi. On n'ou¬<lb/>bliera pas que c’est par les frontières de la Suisse que<lb/>la France a été envahie en 1814 et 1815, et que l'ar¬<lb/>mée autrichienne n'a trouvé de résistance que sur</p>
+        <p><lb/>Si on résume toutes les considérations qui militent<lb/>pour l’embranchement de Châlon sur Dôle, on trouvera<lb/>qu’il épargne un détour de 54 kilomètres sur la ligne<lb/>passant par Dijon; qu’il aura, en y comprenant les<lb/>emprunts qu’il fait aux autres lignes, une longueur<lb/>égale au tracé rival par Lons-le-Saunier et Bourg;<lb/>qu’il présente, sur ce dernier, une économie de plus<lb/>de 50 millions, sous le rapport des frais d’établisse-<lb/>ment; qu’il l’emporte par la vitesse plus grande et les<lb/>frais moindres d'exploitation; qu'il nécessitera.<lb/>l'égard de la compagnie, une durée de concession<lb/>incomparablement plus courte; qu’il permet au com¬<lb/>merce de choisir entre la voie de fer et la voie d’eau;<lb/>qu’il n’occasionnera aucun déplacement commercial;<lb/>qu'il se relie d'une manière fort avantageuse à l'em¬<lb/>branchement projeté de Dôle à Gray; enſin que les<lb/>considérations stratégiques s’unissent à l’intérêt du<lb/>commerce et des voyageurs pour en recommander</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <figure type="decoration"/>
+        <p><lb/>M. Thiers a cité, dans le quatrième volume de<lb/>l'histoire du Consulat et de l'Empire, qui vient de pa¬<lb/>raître, le discours adressé aux députés Suisses par<lb/>le premier consul, lorsqu’il donna à ce pays, en<lb/>1802, l'Acte de Médiation. Cette appréciation, qui<lb/>rêvèle un coup d’œil politique plein de perspicacite<lb/>et de prévoyance, faite dans un langage plein de<lb/>sens et de profondeur, est encore aujourd'hui ce qui</p>
+        <p rend="labelled"><milestone unit="column" n="6"/><lb/>nature vous a faits, eest -à- dire une reunion de petits Etats con¬<lb/>attachés les uns aux autres par un simple lien fédéral, lien q<lb/>oit ni gênant ni coûteux. Il faut anssi faire cesser les dominations<lb/>sujette d'une autre classe. Ce sont là des barbaries du moyen àge<lb/>tout territoire, que tout citoyen, soit l'égal des autres, en</p>
+        <p rend="labelled"><lb/>ternement sans impôts. La démocratie pure, au contraire, serait<lb/>deux cents, que feriez-vous avec quinze ou vingt mille hommes</p>
+        <p rend="labelled"><lb/>fondre avec le grand peuple, participer à ses charges pour par-<lb/> pas non plus. L’intérêt de l'Europe commande des résolutions<lb/>amnerentes.V<lb/>entral; car il réside partout, dans chaque partie de la<lb/>ides sont une force respectable par les sentimens et par le</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>dans ses montagnes, voilà votre véritable grandeur morale.<lb/>fût réuni tout entier quelque part. A celui-la je dirais: Faite<lb/>et Guernesey sont à la Bretagne et à la Vendée. Elle ne le doit</p>
+        <p rend="labelled"><lb/>ne parle ici que de votre Constitution générale; là s'ar-</p>
+        <p rend="labelled"><lb/>os Constitutions cantonales, c'est à vous à m<lb/>haître vos besoins. Je vous écoutera, et<lb/>qu’il vous faut un gouvernement juste, digne d'un siècle élairé,<lb/>ember, l'Europe dirait ou que je l'ai voulu ainsi pour m'emparer<lb/>plus lui laisser le droit de douter de ma bonne foi que de mol</p>
+        <p><lb/>Il était impossible de penser avec plus de force, de justesse<lb/>hauteur. On mit sur-le-champ la main à l’œuvre. La constitution<lb/>fédérale fut discutée dans la réunion de tous les députés suisses<lb/>de chaque canton, et revisées en assemblée générale. Lorse<lb/> d'un peuple est facile à faire, car il s'agit d'écrire quelques<lb/>mais leurs députés réunis à Paris étaient dejà plus calmes.<lb/>nent, la présence d’une autorité supérieure, bienveillante,<lb/>ses, qui doivent subsister seules, après que les orages des passions</p>
+        <p><lb/>Ce fut alors que l'acte de mediation prit naissance et proura</p>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <ab><milestone unit="column" n="1"/><lb/>1</ab>
+        <figure type="decoration"/>
+        <p><lb/>voicila lettre que nous avons annoncée dans notre<lb/>der mer numéro :</p>
+        <p><lb/>don, une note remplie d'erreurs materielles et d'insinuations de<lb/>la plus insigne mauvaise foi, qui ne peut évidemment provenir<lb/> d'une personne se cachant dans l'ombre, dont l'influence<lb/></p>
+        <p rend="labelled"><lb/>espérer de votre impartialité que vous m'aiderez à dissi-<lb/>per les nuages que pourrait élever sur ma conduite cette<lb/>d'autant plus perfide qu'elle vient au moment où la Cour</p>
+        <p><lb/>ci les faits dans toute leur exactitude, et tels qu'ils résul-</p>
+        <p><lb/>dans<lb/>miers de Gourdon avaient trouvé, les 23 mars et 20 avril, dans<lb/>après avoir pris auprés de M. le juge de paix du Mont-Saint-Vin-<lb/>ent et de M. Rozier, notaire au même lieu, des renseignemens<lb/>ils l'avaient fait à M. le juge de paix, que six pièces d'or; sur mes<lb/>tit vase en or, dont je les engageai à faire une déclarat<lb/>plémentaire à ce magistrat. Les objets me furent remis contre un</p>
+        <p><lb/>fermiers, de me déclarer toute la vérité, lui disant que j'avais<lb/>Après plusieurs tergiversations, il m’en remit 30 nouvelle<lb/>mon retour, un récépissé que je ne pouvais faire à l'instant, cra<lb/>nant de manquer la voiture, et que je lui ai effectivement adres-</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>encore à plusieurs autres personnes, et, après les avoir fait pese<lb/>mains de M. Rossignol, conservateur des archives du départe-<lb/>valle pendant lequel ils ont été vus par une infinité de personnes,<lb/>méro du 6 mai, une notice sur cette découverte. Le 1^er mai,<lb/>yant rencontré un étudiant en droit, originaire de Gourdo<lb/>demeure sa mère, je lui fis part de la decouverte, en lui détail-<lb/>kaire au Mont-Saint-vincent, fils du juge de paix qui avait rec</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Le 10 mai, j'écrivis à MM. Rozier, notaire, et Fêvre, de Col¬<lb/>pour les prier de faire de nouvelles démarches à l’effet d<lb/>fermiers. Le même jour, j'adressai par écrit de nouvelles<lb/>sollicitations dans le même sens au sieur Bertrand, l'un d'eux, et<lb/>par le même courrier le sieur Forêt reçut de moi la lettre?<lb/>toutes parts on me dit que M. Darras (l'autre fermier), fait grane<lb/>partie du trésor que cette demoiselle et une petite cam<lb/>é, à ce qu’on m'a dit, dans un champ qui m'appartient<lb/>pour nous faire restituer ce qui nous appartient: nos intérêts</p>
+        <p><lb/>Et c'est, Monsieur, d'après ces faits tous établis à l'audience du<lb/>tribunal de Chàlon, que l’auteur de la note à laquelle je réponds,<lb/>n'annonçant que j'ai été renvoyé de la plainte dirigée contre<lb/>mes fermiers et contre moi, ne craint pas d'écrire les passages sui-</p>
+        <p rend="labelled"><lb/>Le père de Louise (Forêt) voulut ensuite s'entendre avec<lb/>entendu avec ses deux fermiers ; il avoua seulement qu’on avait<lb/>grand nombre. M. T..., avoua ensuite avoir 40 pièces, puis 104,</p>
+        <p><lb/>Les pièces avaient été partagées par tiers ede<lb/>siétaire avait en</p>
+        <p><lb/>droits n, faisant par la allusion à la prétention élevée alors p<lb/>personnellement une partie du trésor, et qu'en conséquence ils y</p>
+        <p><lb/>Non, le sieur Forêt père n'a point cherché à s'entes are c<lb/>moi qui lui ai écrit dans notre intérêt com-</p>
+        <p><lb/>n'ai pas nie la découverte du trésor, et n'en ai pas ensuite<lb/>récépissé du plateau, du vase et des 6 pièces, les seuls objets <lb/>30 pièces qui m'avaient été remises en dernier lieu, seulement au</p>
+        <p><lb/>   p, i rec is q </p>
+        <p><lb/>our même de mon arrivée à Dijon, le 30 avril, je les ai montrés<lb/>leposés aux archives du département; puisque le lendemain</p>
+        <p><lb/>us deprue la que a ocon d a pert que po ces ermeren de<lb/>and co be ourrase fut acheve le Fremier con appela les</p>
+        <p><lb/>ateurs qui avaient présidé à tout le travail (MM. Barthelem<lb/>cution, leur recommanda l'union, la modération, l'impartia-<lb/>onduite, en un mot, qu'il tenait lui-même en France, et</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>Comité central d'agriculture de la Côte-d'Or.<lb/>MM. les agriculteurs sont prévenus, pour éviter toute<lb/>erreur, que le concours du bétail aura lieu le<lb/>août, et que la distribution des primes se fera le lende¬</p>
+        <p rend="labelled"><lb/>MM. les évêques de Dijon, de Troyes et de Bel-<lb/>ley sont en ce moment réunis au grand-séminaire de<lb/>Brou. M. l’évêque de Troyes doit se rendre à Nantua,<lb/>son ancienne paroisse, pour y officier le jour de l’As¬<lb/></p>
+        <p rend="labelled"><lb/>Nous lisons les lignes suivantes dans la Revue de<lb/>la Côte-d'Or: «Depuis quelques jours, le bruit s'est<lb/>répandu dans notre ville que deux personnes, attein¬<lb/>tes d'hydrophobie, étaient entrées cette semaine a<lb/>l’hôpital. Si nous sommes bien informés, une seule<lb/>personne, mordue à la main gauche, par un chien<lb/>méchant, mais non malade, à ce qu'on croit, est entrée</p>
+        <p rend="labelled"><lb/>-Une jeune fille du faubourg de la Barre, à Mâcon,<lb/>s’était, dimanche dernier, attardée au bal, et à sa ren¬<lb/>trée dans la maison paternelle, son père, qui lui avait<lb/>à plusieurs reprises défendu de fréquenter ces lieux<lb/>de réunion, la reprimanda, la frappa même avec une<lb/>grande violence. La pauvre enfant, exaspérée, s’em¬<lb/>poisonna avec du vitriol. On l’a emportée à l'hôpital,<lb/>Par arrêté de M. le ministre de l'instruction pu-</p>
+        <p rend="labelled"><lb/>peur-genéral des études, spécialement attaché aux fa-<lb/>cultés de droit, est nommé président du concours qui<lb/>doit s’ouvrir, le 4 novembre 1845, devant la faculté<lb/>de droit d’Aix, pour une chaire de Code civil vacante<lb/>dans ladite faculté. Sont nommés juges du concours<lb/>MM. Emmanuel Poulle, premier président de la cour<lb/>royale; Bessalier, premier avocat général; Castellan,</p>
+        <p rend="labelled"><lb/>Il résulte d'une circulaire de M. le directeur-gé¬<lb/>néral au département de l'agriculture et du commer¬<lb/>ce que l’administration attache beaucoup de prix à ce<lb/>que les brigadiers et les gardes forestiers exécutent<lb/><lb/>des travaux d’amélioration, et principalement des se-<lb/>mis et des plantations : aussi accorde-t-elle chaque<lb/>année des gratifications spéciales à ceux d’entre eux<lb/><lb/>qui se sont le plus distingués par des travaux de cette<lb/>nature. Les gratifications ne sont accordées que pour<lb/>les semis et les plantations exécutés depuis trois ans<lb/>au moins et cinq ans au plus, et dont le succès est as-<lb/>Odard, membre de plusieurs sociétés savantes, à Tou<lb/>Marliens. — Duret, botaniste, membre du conseil genéral<lb/>mbre du conseil général, à Angers. — Talbot (E.), subst<lb/>Perraudin, membre du comice, à Tonnerre. — Berthier de<lb/>Marey (Félix), négociant à Nuits. — Chevillard, membre du</p>
+        <figure type="decoration"/>
+        <p><lb/>ee e e ee, eae, e</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <p rend="labelled"><lb/>dimanche 10 août, de 119 déposans, dont 21 nou¬</p>
+        <p><lb/>Les remboursemens demandés se sont élevés à la</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8">
+        <ab><milestone unit="column" n="2"/><lb/>n'est pas vrai que la jeune Forêt ait déclaré qu'il y avait plu-</ab>
+        <p rend="styled"><lb/>Des adhérens à la quatrième session du Congrés des vigne¬<lb/>as français et étrangers, et dont l'ouverture aura lieu<lb/>i Dijon le 20 aout 1845, sous la présidence de M. NAU DE</p>
+        <p><lb/>MM. Mutcau, députe, à Dijon. - Nasson, receveur particulier<lb/>Poulet-Denuis, négociant à Beaune. — Magnin-Philippon, me<lb/>d, membre du conseil général, à Gilly.— Guillory, président<lb/>naire à Is-sur-Tille. — Truchetet, propriétaire à Gevrey.<lb/>priétaire à Salins. — Genret-Perrotte, juge de paix à Gevrey<lb/>du Congrès des vigne-<lb/>De Lostende, maréae<lb/><lb/>Descolombiers, président de la Société d’agriculture de l’Allier<lb/>ciété agricole de Bordeaux. — Ysarn, de la Société des sciene<lb/><lb/>eces qu'ils avaien jusque-la dissimulées à la justice, bien<lb/>r agir contre eux; puisque j'ai donué à toute cette affaire la<lb/>de la localité et le mandataire de la partie intéressée, et le fils</p>
+        <p><lb/>us exac-</p>
+        <p><lb/>la quantité de piéces 1 mait répondu il y en a gros</p>
+        <p><lb/>n'est pas vrai que les médailles soient de Julien l'apostat.</p>
+        <p><lb/>es, aient affirmé que les objets trouvés avaient une valeur qui</p>
+        <p ana="#zabanshenas_kok_0.9"><lb/>em 'aperçois que m</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p rend="labelled"><lb/>S. A. R. Mme. la princesse de Saxe-Cobourg-<lb/>tha est accouchée heureusement d'un prince, au ch<lb/>teau d'Eu, le 9 août, à onze heures et demie du </p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>Un journal dit que le pape a adressé aux évêqu<lb/>français une encyclique à l’effet de leur recomr<lb/>der une opposition plus modérée au gouvernement</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>statues de personnages qui ont illustré le grand<lb/>d'Hippocrate. Elles doivent être placées dans le Mus</p>
+        <p rend="labelled"><lb/>assises le 14 de ce mois, sous la présidence de<lb/>Soullier; l’accusé sera défendu par M^o Paillet, avoc<lb/>assité de Me Glandaz, avoué; l’accusation sera sou<lb/>nue par M. l’avocat général Mognier qui avait <lb/>fait le rapport de l'affaire devant la Chambre de mi</p>
+        <p rend="labelled"><lb/>cond fils du prince jerôme, qui se trouve en ce<lb/>ment à Paris, doit épouser une comtesse russe</p>
+        <p rend="labelled"><lb/>Mar. le duc de Montpensier, en quittant l'Algérie<lb/>laissé à M. le commandant supérieur de l'artille<lb/>une somme de 6,000 fr., destinée à fonder une bour<lb/>se ou deux demi-bourses au collége d’Alger, pour!<lb/>fils des sous-officiers et employés d’artillerie quis</p>
+        <p rend="labelled"><lb/>—Halle-aux-Blés de Paris, 8 et 9 août. – VENDR<lb/>DI: Les avis qui nous sont parvenus hier et aujou<lb/>d’hui nous annoncent généralement que les pluies<lb/>cessent de tomber et qu’elles entretiennent, con<lb/>quemment, de sérieuses inquiétudes sur les récolte<lb/>Partout, on s’accorde à le reconnaître maintenant,<lb/>blés produiront beaucoup moins qu’on l'avait es<lb/>d’abord et les qualités laisseront à désirer. — Ce con<lb/>cours de circonstances a fait subir aux blés vieuxu<lb/>nouvelle et assez forte hausse sur presque tous<lb/>marchés de la France. — Ici nous sommes sous l<lb/>fluence d’une pareille température; le soleil se <lb/>tre par intervalles, mais son apparition est de tu<lb/>courte durée et les vents sont toujours très-mal te<lb/>nés. Aussi règne-t il sur place une grande activi<lb/>dans les affaires et une nouvelle augmentations</p>
+        <p><lb/>SAMEDI: Depuis jeudi les farines ont subi une n<lb/>velle augmentation de 2 fr. par sac de 157 kilogra<lb/>mes et les affaires ont eu encore beacuoup d'activ<lb/>aussi bien à la halle qu’en direction.— Les prem<lb/>marques disponibles sont tenues aujourd'hui de <lb/>64 fr. les 157 kilogrammes, et même 65 f. Les deusi</p>
+        <p rend="labelled"><lb/>Montigny, lieutenant-colonel du 2^e régiment dinfa<lb/>terie de marine, en garnison à Brest. M. de Montig<lb/>se rendait, dans sa voiture, à la caserne de Ponta<lb/>zen, accompagné de son domestique. Parvenu<lb/>descente assez rapide de Messidou, connue sous le<lb/>de la Vierge, sa jument, jeune bête de trois ans,t<lb/>fringante, se mit tout-à-coup à ruer avec violen<lb/>brisant à coups de pieds l’avant-train et le branc<lb/>de droite de la voiture. Cette jument, surexcitée en<lb/>re par une blessure qu'elle se fit à la cuisse, s'empo</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Préoccupé du danger qu'il courait, l'infortuné<lb/>lonel, blessé aux jambes ainsi que son domestiq<lb/>saisit ce dernier à bras le corps, et lui dit :<lb/>ami, nous sommes perdus. » Prenant alors un pa<lb/>désespéré, il s'élança à terre; mais, soit que ses</p>
+      </div>
+    </body>
+  </text>
+</TEI>

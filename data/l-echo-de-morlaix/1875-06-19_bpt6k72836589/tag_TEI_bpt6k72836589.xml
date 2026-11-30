@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72836589</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-06-19">1875</date>
+          <idno type="ARK">bpt6k72836589</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72836589</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>37e Année. — No 48.</fw>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <dateline><lb/>19 Juin 1875</dateline>
+        <p rend="heading" ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_pica-1241_0.6"><milestone unit="column" n="1"/><lb/>UN NUMÉRO 10 CENTIMES<lb/>ch<lb/>LorlaIx</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>JOURNAL POLITIQUE</p>
+        <p rend="styled"><lb/>Tout ce qui concerne la Rédaction du Journal<lb/>doit être adressé à M. L.XJX.EN., Rédacteur en chef,</p>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p rend="styled"><milestone unit="column" n="3"/><lb/>Tout ce qui concerne l'Administration du Journal<lb/>doit être adressé à M. MYASLÉ, directeur-Géran</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.8"><lb/>L'abonnement fini, le détant de renvoi de deux numéros<lb/>suivants, équivandra à un RENOUVALLEMEXT.</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.</p>
+        <p rend="styled"><lb/>on ent peie dede ln puliention du jour pui tard la vellle</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <head><lb/>Moriaix. le 19 Juin 1873</head>
+        <p><lb/>eministre de l'Instruction publique<lb/>M. Wallon, est assez malmené, en ce mo-<lb/>ment, et par la presse légitimiste et par la<lb/>presse républicaine. Son manque de déci-<lb/>sion et de fermeté dans la question de la<lb/>collation des grades en est la cause. Il<lb/>voulu menager la chevre et les choux,<lb/>comme on dit communement, et contenter<lb/>tout le monde, et, comme il arrive géné-<lb/>ralement en pareil cas, il n'a contenté per-<lb/>sonne. Le regime des commissions mixtes<lb/>qui a prévalu, a une assez faible majorité<lb/>du reste, gràce à son ralliement à l'amen-<lb/>dement Paris, auquel Mgr Dupanloup lui-<lb/>même avait souserit, nous semble une fà-<lb/>cheuse erreur et il ne nous reste qu'à sou-<lb/>haiter que la Chambre ne la sanctionne pas<lb/>définitivement, à la troisième lecture du</p>
+        <p><lb/>Fcontez la France nouvelle:</p>
+        <p><lb/>«M. Wallon, qui répudie, comme le Pré¬<lb/>lat, les doctrines athées et matérialistes,<lb/>s'est donné le tort de vonloir défendre l'U.<lb/>niversité; il a oublié que, s'il est grand<lb/>maitre de l'Université, il est aussi ministre<lb/>de l'instruction publique, et que ce n'est<lb/>pas l'Université, mais l'enseignement tout<lb/>entier qu'il est chargé d'encourager et de<lb/>relever. Un homme d'Etat doit savoir s'é-<lb/>lever plus haut: se borner au rôle d'avocat<lb/>d'une mauvaise canse, c'est se montrer in-</p>
+        <p><lb/>Pour un homme religieux, pour un<lb/>homme qui ssit que l'idée de Dieu et les<lb/>doctrines spiritualistes sont les hases essen-<lb/>tielles de toute societé civilisée, l'Université</p>
+        <p><lb/>La preuve, c'est que ceux qui la défen-<lb/>dent avec le plus de chaleur, aujourd'hui,<lb/>c'est le Siecie, c'est l'Opinion nationale,<lb/>c'est le Rappet, c'est le XIX Siecte, c'est la<lb/>République française, c'est-à-dire tous les<lb/>journaux qui, directement ou indirectement,<lb/>prèchent chaque jour les doctrines athées,<lb/>matérialistes, revolutionnaires.</p>
+        <p><lb/>Et voila toute l'Université convaineue de<lb/>matérialisme et d'atheisme, avec tous les<lb/>journaux qui la défendent, et condamnee<lb/>et enterrée à tout jamais. s'il en faut croire<lb/>ces messieurs, Pauvre Université! Il est<lb/>bien vrai qu'on lui fait subir de dures<lb/>épreuves; mais elle en a vu bien d'autres<lb/>et nous croyons qu'elle pe mourra pas en-<lb/>core du coup. bien que le ministre de l'ias-<lb/>truction publique la défende assez molle¬</p>
+        <p><lb/>De leur côté, les journaux républicains<lb/>msnt pas contents non plus, et ils disent :</p>
+        <p rend="labelled"><lb/>Jamais l'Assemblée n'a présenté un<lb/>spectacle aussi triste que celuide mardi: elle<lb/>a vu le ministre de l'instruction publique,<lb/>le grand-maltre de l'Universite, abandonner<lb/>les droits de l'Etat, et admettre sur le prin¬<lb/>cipe de la collation des grades la plus dan-<lb/>gereuse des transactions. Les professeurs<lb/>des Universités libres concourront avec<lb/>ceux de l'Etat à conferer les grades, dus-<lb/>sent ces professeurs libres être membres<lb/>de congregations non reconnues par l'Etat,<lb/>ce qui équivant à la reconnaissance desdites<lb/>congrégations, puisqu'on leur confie une<lb/>partie de la puissance publique. Jamais la<lb/>France ne s'est trouvée en une parcille</p>
+        <p rend="labelled"><lb/>remaquable<lb/>discours qu'il a prononcé au commenee-<lb/>ment des débats sur le projet de loi, cite<lb/>un rapport de M. Leon Lefort, qui avait<lb/>été chargé, il y a quelques temps, par la<lb/>faculté de médeciné de Paris, d'examiner<lb/>ce qu'a produit aux Etat-Unis cette liberté<lb/>sans contrôle de l'Etat, et il en détache l'a-<lb/>necdote suivante, que nos honorables au-<lb/>raient du méditer plus mûrement, avant de</p>
+        <p rend="labelled"><lb/>«Au mois de décembre 1871, un de nos<lb/>confrères, M. le docteur Duvivier, me re¬<lb/>mit une lettre qui avait eté adressée à sou<lb/>concierge, lequel exereait en outre la pro-<lb/>fession de maseur. Cette lettre était ainsi</p>
+        <p rend="labelled"><lb/>«Monsieur, si vous désirez obtenir d'une<lb/>» Université célebre d'Amérique le grade<lb/>« et le diplôme de docteur en medecine,<lb/>* veuillez me le faire savoir, et je vous<lb/>«indiquerai mes conditions. (Exclamations</p>
+        <p rend="labelled"><lb/>En attendant votre réponse, etc.</p>
+        <p rend="dateline"><lb/>King street; à dersey.</p>
+        <p rend="labelled"><lb/>Cette lettre était accompagnée d'une<lb/>annonce découpée dans un journal de Jer¬<lb/>sey et ainsi concue: Promotion aux degrés<lb/>unicersitaires, sans déplacement. – Occasion<lb/>unique. a (Nouveaux rires.)</p>
+        <p rend="labelled"><lb/>« Les personnes désireuses d'obtenir les<lb/>» titres de docteur, bachelier et maltre<lb/>» dans les differeutes facultés qui font par-<lb/>« tie de l'enseignement supérieur, peuvent<lb/> s'adresser à Médicus, rue du Roi, 16.<lb/>» Jersey. (Angleterre), par lettre affranchie,<lb/>«qui donnera gratuitement toutes les in¬<lb/> formations nécessaires»</p>
+        <p rend="labelled"><lb/>«Je crus d'abord à une mystification<lb/>mais ayant sequis la prenve que cette lettre<lb/>était un prospectus sérieux, je l'insérai<lb/>avee quelques reflexions dans la Ga-<lb/>zette hebdomadaire. En même temps,<lb/>M. le docteur Dechambre chargea son<lb/>domestique de se mettre en rapport, par<lb/>lettre, avec « Medicus. « Il reçut en<lb/>réponse une lettre du docteur Van Yver,<lb/>se disant délégué de l'Universite de Phila-<lb/>deiphie et lui offrant, pour la somme de<lb/>600 franes, le diplôme de docteur de cette<lb/>laiversite. Après quelques objections faites<lb/>dans le but d'acquerir une certitude com-<lb/>ptête de cet incroyabde trafie, la somme fut</p>
+        <p rend="labelled"><lb/>G<lb/>hebdomadaire ayant attiré l'attention aux<lb/>Etats-Unis, un procès fut intenté à l'Uni¬<lb/>versité par le grand juge, en janvier 1874 ;<lb/>mais le jury, si ee que les journaux ont pu-<lb/>blié est exact, trouvant sans doute que<lb/>mettre fin à ce négoce, c'était porter at-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <head><lb/>Les Bureaux de la Chambre</head>
+        <figure type="table"/>
+        <p><lb/>Ces nominations sont mauvaises. Parmi<lb/>présidents élus, 10 appartiennnent à la<lb/>droite ou au centre droit, et cinq à la gauche<lb/>au centre gauche. D'ordinaire la gauche<lb/><lb/>Pemportait dans sept ou huit bureaux.<lb/> a quelques mois, eu fave<lb/></p>
+        <p><lb/> Le Phare de la<lb/>Loire affirme « avoir sous les yeux un<lb/>17 t ctortcontient l'anonce sigée<lb/>par L qourt contient l'unnonce sigue</p>
+        <p><lb/>Et c'est au moment où les autres nations<lb/>reconnaissant ce qu'à de désastreux la<lb/>coliation des grades par des corporations<lb/>libres, veulent y renoncer, — c'est préci-<lb/>sément à ce moment-là, que nous semblons<lb/>vouloir nous lancer dans des aventures si<lb/>périlleuses Cest vraiment triste !</p>
+        <ab><lb/>urce geeque nationale e Franc</ab>
+      </div>
+      <div type="article-multicol">
+        <p><lb/>FEUILLENON DE l'Écho de Morlaix.</p>
+        <p rend="heading"><lb/>PIERRE<lb/>rola, pretendant que la<lb/><lb/></p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>pas moi qui devais mourir!</p>
+        <p><lb/>el conservant jus¬<lb/></p>
+        <p rend="labelled"><lb/>i le frere de ma femme, soll le</p>
+        <p rend="styled"><lb/>La muite u pr</p>
+      </div>
+    </body>
+  </text>
+</TEI>

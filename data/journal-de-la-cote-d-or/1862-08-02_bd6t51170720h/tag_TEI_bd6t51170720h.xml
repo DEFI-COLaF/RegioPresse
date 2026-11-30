@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170720h</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-08-02">1862</date>
+          <idno type="ARK">bd6t51170720h</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170720h</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.2"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_wln_0.2"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Journal<lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</head>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <p><milestone unit="column" n="1"/><lb/>Hors du dépariement, 1 fr. de plus par tnmcstré.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Les Bureaux sont ouserte tous la jours de 8 a 5 <lb/>Tout ce qui concerne l'Administrotion et la Rédaction doi étre adressé franco à M. Charles NOELLAT.<lb/>lettes. Tandis que l'Angleterre et l'Autri-<lb/>l'intégrité de l'empire oltoman, la France<lb/>et la Russie, soutenues par la Prusse et l'I-<lb/>talie, imistent, avant tout, sur la nécessité<lb/>de son bon vouloir et cherche à obtenir le<lb/>maintien du stata quo. Mais la question</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>tisfaisante le sort des Polonais. Le 15 juillet<lb/>quatre-vingt- trois personnes seulement! Si<lb/>sie à la Pologue, il est à espérer qu'un jour se<lb/>lèvera bientot qui verra le réveil de cette</p>
+        <p><lb/>blic entre les cabinets de Paris et de Saint-<lb/>Pétersbourg, en vue de la reconnaissanoc<lb/>des Btais confédérés de l'Amérique, et de<lb/>négociations que les deux gouvernements<lb/>auraient entamées avec l'Angleterre, pour<lb/>déterminer cette puissance à faire cause</p>
+        <p><lb/>nansance préalable des Etats esclavagistes,<lb/>doit étre envisagée à un autre point de vuc.<lb/>il y a tout lieu de le supposer, les cabinets<lb/>ne scraient-ils pas entrainés à l'adoption de<lb/></p>
+        <p><lb/>ce belge est moins rassurée, et elle craint<lb/>qu'en entrant dans cette vole, on ne finis;<lb/><lb/>se par ajouter aux désastres d'unc guerre<lb/>civile, les désastres d'une lutte maritime</p>
+        <p><lb/>Mazères, Fabre-Lamourelle et Roze; cina</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>le suffrage universel aux élections futures<lb/>ans son ami personnel. Voici les passages<lb/>les plus saillants de la lettre adressée par</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>contro celui qui est depuis trente axs oq</p>
+        <p><lb/>rent ces circonstances, la nourelle d'uno brusque</p>
+        <p><lb/>est un enscignement; elle prouve que l'ad;<lb/>élections, et que les maires sont tenus de<lb/>voter et de faire voter pour les candidats</p>
+        <p><lb/>nations dans la Légion d'honneur, accordée<lb/>a des marins des expéditions du Mexique,<lb/><lb/>devrait renoncer à la parolc, car il porte<lb/>un sort avec lui; partout ou il passe le sol<lb/>brûle, et sitôt qu'il met la main à une<lb/>œuvre, cette cuvre meurt ou doit mourir.»</p>
+        <p><lb/>pression de différentes feuilles auxquelles</p>
+        <p rend="labelled"><lb/>nations, à la recherche d'un instrument de<lb/>trahi par l'infortune, qu'une planche de sa-<lb/>lut : la brochure au jour le jour et au ha-<lb/>sard de l'événement. C'était son dernier<lb/>droit à la parole, et il peut bien aussi l'a-<lb/>vouer sans rougir, c'était la rançon de l'an-</p>
+        <p><lb/>l'intention de publier diſférentes brochures<lb/>cielle veut bien lui apprendre charitable-<lb/>ment qu'un seul écrivain n'a pas le droit</p>
+        <p><lb/>nement l'injure de croire une minute qu'il<lb/>ait voulu descendre de la région screine<lb/>et de la majesté impersonnelle de la puis-<lb/>sance, pour aller heurter de tout le poids<lb/>de la forco accumulée en lui un brin de<lb/>mille, un homme enfin de paix et d'étude.<lb/>matiquement à partie, quelque part qu'il<lb/>aille, quelque œuvre qu'il tente, comme<lb/>pour lui marchander l'existence et lui re-<lb/>fuser l'eau et le sel. Co ne peut étre évi-<lb/>demment qu'unc étourderie de plus de cette</p>
+        <p><lb/>étre la nôtre. Notre avoir. c'est noire<lb/>droit d'écrire, comme l'a très bien dit<lb/>Eugène Pelletan, c'est la rançon de l'an¬<lb/>goisre quofidienne du ménage. Nous eussions<lb/>manqué à notre devoir, si nous n'avions<lb/>signalé la lettre adressée au Phare de la<lb/>Loire. La presse tout entière, sans accep<lb/>tion de parti, doit avoir le courage de ve-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.2">
+        <p><lb/>tesse que nous avons lu dans le Phare dela</p>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="3"/><lb/>o/̀</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.2">
+        <p><lb/>nationals annonce officiellement le départ<lb/>de Garibaldi pour une destination incon-<lb/>nue; M. Guéroult est, dit on, à Turin, il y<lb/>a donc double motif pour voir dans ce télé-<lb/>gramme une confirmation sérieuse des ru-<lb/>meurs qui circulent. Le départ du patriote<lb/>est donc admis à peu près généralement,<lb/>mais le but de sa mystérieuse expédition<lb/>est encore un secret pour nous. L'aspect<lb/>de notre monde politique a été très singu-<lb/>lier pendant ces deux derniers jours, et il<lb/>aux solutions les plus invraisemblables. II<lb/>parait certain que les débais au Parlement<lb/>de Turin et surtout l'impression qu'ils ont<lb/>produite dans le pays, a modifié les appré-<lb/>ciations de bien des gens. M. Ratazzi n'est<lb/>réellement pas de force à lutter longtemps<lb/>contre l'entrainement national, il a été si<lb/>complètement battu par Crispi et Mordini,<lb/>et les populations ont si passionnément com¬<lb/>menté cette victoire morale, qu'on dit le roi<lb/>galant-homme très peu disposé à pousser<lb/>rait sa popularité, et il aimerait mieux<lb/>Novarre une couronne qu'il a toujours ré¬<lb/>rée plus gloricuse et plus indépendante. Il<lb/>faut donc, de ce côté, nous attendre à quel¬<lb/>elle assez tôt pour que nous ayons dans nos<lb/>alliés de Solferino d'utiles et dévoués auxi-<lb/>liaires quand éclatera la crise d'Orient, qui<lb/>se réveille si menaçante? Il parait que la<lb/>troisième séance des conférences de Cons-<lb/>tantinople est ajournée à une date non fixée.<lb/>tant le désaccord a été vif et profond à la<lb/>seconde. Les représentants de l'Angleterre<lb/>et de la Russie auraient eu, à propos de Bel-<lb/>grade et de la Servie, des explications d'une</p>
+        <ab><lb/>. N<lb/>eit le malheur de ces deux êtres<lb/>qu'il chérissait et pour lesquels il aurait</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>supporter la pensée que Prosper vivra mal¬<lb/>heureux, loin d'Auberive, à cause de moi.<lb/>Et Clarisse? lorsque je la verrai pleurer,<lb/>le regretter, penser à lui... Prosper, mon<lb/>rival, lui que j'appelais mon frère! Oh! il<lb/>faut bien que ce soit lui, pour que je lui<lb/>pardonne de l'aimer, pour ne pas la mau-<lb/>dire. Cependant, elle est ma femme, conti-<lb/>nuait il, j'ai des droits à son amour! et c'est</p>
+        <p><lb/>troilles, et il courait comme un insensé à</p>
+        <p><lb/>pensées plus confor-<lb/>mes à son caractère, il s'accusait lui- même.</p>
+        <p rend="labelled"><lb/>s'aimaient? C'est moi qui ai forcé Clarisse<lb/>à se marier. Je me suis jeté au milieu de<lb/>lcur bonheur, je les ai séparés! Ah! mal¬</p>
+        <p><lb/>comme nous l'avons dit plus haut, rentra à<lb/>la ferme. Elle avait été sur le point de se<lb/>trahir, et elle s'applaudissait du courage,<lb/>qu'elle venait de montrer en laissant par-<lb/>tir Prosper sans lui avoir laissé deviner.<lb/>qu'elle ne l'avait point oublié et qu'elle<lb/>l'aimait toujours. Mais sa force n'était que<lb/>de noisetiers : c'était François. De loin, il<lb/>avait eru reconnaitre Prosper ; il s'était di¬<lb/>rigé vers lui et il allait lui adresser la pa¬<lb/>rolc, lorsque le militaire entra dans le jar-<lb/>din. En le voyant tomber aux genoux de<lb/>sa femme, sa surprise fut telle, que toutes</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.6">
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/><lb/>vous l'ai-je pas promis</p>
+        <p rend="labelled"><lb/>continua Prosper, lorsqu'il fut revenu de sa<lb/>stupeur; il était digne de vous et il vous<lb/>aimait, Clarisse. Je comprends que vous<lb/>m'ayez oublié. Rendez-le heureux ; donnez-<lb/>lui tout le bonheur que j'avais espéré et qui</p>
+        <p><lb/>tout entendu ; il venait enfin de découvrir<lb/>le secret de la tristesse et des pleurs fré-<lb/>quents de sa femme ; découverte affreuse<lb/>qui lai enlevait pour toujours sa tranquil¬</p>
+        <p><lb/>puis longtemps, son humeur sombre, à une<lb/>époque déjà reculée, venait de la. S'il avait<lb/>quitté volontairement Auberive, c'était done<lb/>pour lui abandonner Clarisse. Il sc rappela<lb/>quelques converxations dans lesquelles Pros.<lb/>per, faisant abnégation de lui-mé̂me, lui<lb/>parlait de Clarisse en l'encourageant à l'ai-<lb/>mer. Tous ces petits incidents qu'il n'avait<lb/>jamais remarqués, il se les expliquait main¬<lb/>tenant. Sa première pensée en voyant Pros-<lb/>per s'éloigner dans les champs, fut de courir<lb/>après lui et de le forcer à revenir. Mais que<lb/>lui aurait-il dit? Quels moyens pouvait-il<lb/>employer pour le retenir? Aucun. Il le lais-<lb/>sa donc partir. Clarisse était rentrée à la<lb/>ferme, il sortit du jardin et se mit à marcher<lb/>sans but dans la campagne. Il fit plusieurs<lb/>comparaisons entre lui et son cousin, et<lb/>l'avantage resta toujours à Prosper, à Pros-<lb/>per qui s'était sacrifié tant de fois pour lui.<lb/>Il est vroi qu'alors il ignoroit son amour<lb/>pour Clarisse ; mais, aujourd'hui qu'il sa-<lb/>vait tout, devait-il accepter le dévouement<lb/>de son cousin? Clarisse et Prosper s'ai-<lb/>qu'elle retenait depuis longtemps coulèrent maient, et tous deux souftraient pour lui. factice ; sì Prosper fût rest́ quelques ins-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>vous, Clarisse, continua Prosper. C'est ma<lb/>faute si je me suis trompé en croyant que<lb/>vous aviez gardé le souvenir de vos paroles.<lb/><lb/>Oui, c'est ma faute ; je ne vous ui pas écrit,<lb/>vous avez dù croire que je ne vous aimais</p>
+        <p rend="labelled"><lb/>Clariste, mais cette fois c'est pour toujours.</p>
+        <p><lb/>personne ne m'a vu. N'en dites rien, cela<lb/>pourrait surprendre François, et son bon-<lb/>heur doit étre pur. Adicu! Clarisse, ajon¬<lb/>ta-t-il, adieu! Pensez quelquefois à l'exilé.</p>
+        <p><lb/>le retenir. Elle aurait pu lui dire, car elle</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>retomba affaissée sur le banc, et les larmes</p>
+      </div>
+    </body>
+  </text>
+</TEI>

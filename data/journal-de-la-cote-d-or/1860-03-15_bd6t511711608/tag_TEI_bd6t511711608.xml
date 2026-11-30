@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511711608</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1860-03-15">1860</date>
+          <idno type="ARK">bd6t511711608</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511711608</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_hat_0.8"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.5"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="1"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</ab>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><lb/>aux travaux qui seront exécutés en vertu de la pré- autres crimes contre les personnes et les propriétés, no<lb/>portions de terrains aliénées en vertu des articles qui contre les propriétés, durant ces 33 années, a porté</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>empeché d'approuver et d'accepter cet impor- terrains améliorés, opérés par lots, s'il y a lieu.</p>
+        <p><lb/>core fixé pour le vote de<lb/>ennexion de la Savoie et de Nice pour la sécu-</p>
+        <p><lb/>cultes appartenant aux communes, et dont la mise<lb/></p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Art. 2. Un décret impérial, rnt réglera rexée<lb/>arera l'utilité des travaux et en régtera l'eréc,</p>
+        <p><lb/>pune ee et a ne den-<lb/></p>
+        <p><lb/>communes de procéder à l'exécution de ces travaux,<lb/>sera des sommes par lui dépensées, en principal et in-</p>
+        <p><lb/>s'exonérer de toute répétition de la part de l'Etat, en<lb/>faisant l'abandon de la moitié des terrains mis en va-</p>
+        <p><lb/>ui délaissés, dans la forme déterminée par l'article</p>
+        <p><lb/>l'Etat pour l'exécution des travaux prescrits par la pré-<lb/>tente loi ne pourra dépasser en principal la somme de</p>
+        <p><lb/>Art. 7. Un réglement d'administration publique dé- dans la dépravation des mœeures</p>
+        <p rend="labelled"><lb/>l'Etat, les mesures proprès à assurer le rembourse¬<lb/>ment en principal et intérèts, et les règles à suivre</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <ab><lb/>ement des eaux provenant du drainage, est applicable période de 33 ans, qui a vu diminuer presque tous les<lb/>Durant la même période, le nombre des accusés de témoigner à M. Dupanloup, en leur nom et au nom<lb/>Caucase, quand un bon vent, souflant da fleuve, l'a.</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>tration de la justice criminelle en France pendan<lb/>l'onnée 1838, présenté à l'Empereur par le ministre</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>d'assises a continué de décroitre en 1858. Il n'a été.<lb/>pendant cette dernière année, que de 4,302, au lieu de<lb/>4,399 en 1887, de 4,535 en 1856, et de 5,238, année</p>
+        <p><lb/>espèces de crimes contre les personnes, tandis que les<lb/>tinué de diminuer. Cette tendance inverse s'était déja<lb/>Art. 3. Les travaux seront exécutés aux frais de la manifestée en 1857, mais dans des proportion</p>
+        <p><lb/>contre les personnes. pour une certaine part du moins,<lb/>il y sera pourvu aux frais de l'Etat, qui se rembour¬ à l'abondance de la récolte en vin, succédant en 1837<lb/> la disette des années antérieures. Le compte de 1858<lb/>téréts, au moyen de la vente publique d'une partie des semble confirmer ces conjectares de la manière la la répression de ces grani's crimes<lb/>plus incontestable ; et, pour ne parler que d'une espèce<lb/>Art. 3. Les communes pourront dans tous les cas de crimes, le nombre des meurtres commis dans le<lb/>rixes de cabaret ou par des gens ivres s'est éleré à 73 tenu de la clémence impériale la commutation de leur<lb/>en 1858, après avoir varié de 23 a 38 pendant les peine en celle des travaux forcés à perpétuité<lb/>Cet abandon sera fait, sous peine de déchéance, dans moyenne annuelle avait été de 54, et de 85 de 1846 vaux forcés à perpétuité ou à temps et la réclusion,</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Toutefois il est une espèce de crimes dont cette<lb/>cause ne saurait expliquer l'accroissement extraordi¬<lb/>insire en 1858, ce sont les attentats à la pudeur, avec<lb/>ou sans violence sur les enfants. Il en a été jugé 784<lb/>en 1858. aullieu de 617 en 1857, et de 650 en 1856. La<lb/>noyenne des années 1851 á 1855 était de 592. De 1826<lb/>à 1831, on en comptait seulement 136. L'augmentation<lb/>extraordinaire de cette espèce de crimes pendant une<lb/>saurait étre attribuée qu'à un progrès bien affligeant</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Les 4,302 accusations jugées en 1858 comprensient<lb/>4o Les règles à obserrer pour l'exécution et la con- 5,375 accusés : 2,280 étaient poursoivis pour des<lb/>crimes contre les personnes, et 3.095 pour des crimes<lb/>2. Le mode de constatation des avances faites par contre les propriétés. De 1826 à 1858, le nombre de<lb/>ces derniers a diminué de 42 pour 100. Le total des<lb/>accusés de crimes contre les personnes aurait diminué<lb/>nour l'abandon de terrains que le premier paragraphe de 12 pour 100. si on laissait en dehors les accusés contrairo, multiplié les coups et blessures, les rébel-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>La diminution du nombre des accusés de crimes<lb/>presque exclusivement sur les accusés de vols quali-<lb/>4e Toutes les autres dispositions nécessaires á l'exé- flés. Il y en avait eu 4,514, année moyenne, de 1826<lb/>1830; en 1838, il n'y en a plus que 2,074. Comme, du¬<lb/>simples a teiplé, puisqu’il est de 37,243 en 1858, au<lb/>lieu de 12.576, année moyenne, de 1826 à 1830, on sc-<lb/>rait tenté de chercher l'onique cause de la diminutior<lb/>u nombre des accusés de vols qualifiés dans la ten¬<lb/>dance des parquets et des juges d'instruction à écarter<lb/>les circonstances aggravantes qui ne sont pas parfaite<lb/>ment établies, afin de saisir les tribunaux correction-<lb/>nels de la connaissance de vols qui autrefois étaient<lb/>soumis aux cours d'assises. Cette tendance est incon-<lb/>testable, et il y a lieu d'y applaudir comme à une<lb/>preuve de la prudente réserve des magistrais; mais il<lb/>parait hors de doute aussi que le nombre des vols com<lb/>mis avec violences ou à l'aide d'escalade et d'effraction<lb/>tend à diminuer, par suite de la grande facilité que<lb/>troure aujourd'hui la cupidité à se satisfaire sans re-</p>
+        <p><lb/>faux s'est élevé de 403, de 1826 À 1830, à 476, en 1858<lb/>d'un tiers en 1838; et cependant le nombre des accu-<lb/>e ministre attribue cette augmentation des crimes sés des crimes graves auxquels cette peine est appli-<lb/>quée, l'assassinat, l'empoisonnement, le parricide,<lb/>l'infanticide, a été un peu plus éleré qu'en 1857. Le<lb/>jury semble donc avoir montré moins de fermeté dans</p>
+        <p><lb/>La peino capitale a été exécutée à l'égard de 23 des<lb/>38 condamnés à mort de 1858; les 15 autres ont ob-</p>
+        <p><lb/>Les autres peines afflictives et infamantes, les tra-<lb/>ont été prononcées, en 1838, en même nombre à peu<lb/>près qu'en 1857, malgré la réduction du nombre des<lb/>accusés traduits devant le jury. La peine d'emprison¬<lb/>nement a été appliquée à près des deux cinquièmes<lb/>des accusés (372 sur 1,000), grace à la déclaration des<lb/>circonstances atténuantes par le jury et à l'abaisse-<lb/>ment par la cour jusqu'à l'extrême limite de la peine<lb/>édictée par la loi. Les sept dixièmes des accusés recon-<lb/>nus coupables de crimes reçoivent chaque année l'ap-</p>
+        <p><lb/>Devant la police correctionnelle comme devant les<lb/>cours d'assises, il y a eu en général, pendant les deux<lb/>dernières années, diminution du nombre des infractions<lb/>aux lois qui sauvegardent la propriété, et augmenta¬<lb/>tion du nombre des crimes et des délits contre les<lb/>personnes et l'ordre public. L'abondance de récolté en<lb/>céréales en diminuant la misère a amené la diminu-<lb/>tion des crimes et des délits qu'elle inspire, des vols<lb/>notamment. L'abondance de la récolte en vins a, a<lb/>lions, les outrages et violences envers les fonctionnaires<lb/>et agents de la force publique, les délits politiques, etc.<lb/>Les délits contre les mœurs ont aussi continué d'aug¬<lb/>menter en 1857 et en 1838, même dans une plus larga</p>
+        <p><lb/>Le nombre des suicides signalés au ministère pu-<lb/>blic a été le même en 1858 qu'en 1857, à 64 près en<lb/>moins: 3,903 pendant la première, et 3,967 pendant<lb/>la seconde année. Il y en avait eu 4,180 en 1856. On ne¬<lb/>comptait, en 1858, que 853 femmes parmi les suicides:<lb/>22 sur 100. En 1857 et en 1850, la proportion était de</p>
+        <p><lb/>Le département de la Seine a fourni 602 suicides en<lb/>1858; près d'un sixième (154 sur 1,000) du nombre<lb/>total. Les départements qui en offrent le plus après la<lb/>Seine sont: Scine-et-Oise, 150; la Marne, 124; le Nord,<lb/>148; la Seine-Inférieure, 112; POise et Seine-et-Marne,</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Ceux qui en présentent le moins sont: la Cone<lb/>l'Ariège, la Lozère, les Hautes-Pyrénées, 5; l'Aveyron,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>que plusicurs avocats du barreau d'Orléans sont allés<lb/>d'un grand nombre de leurs confrères, toutes les pro¬<lb/>fondes sympathies dont ils entourent sa personne dans</p>
+        <pb facs="0002.xml"/>
+        <ab ana="#zabanshenas_fr_0.6"><milestone unit="column" n="1"/><lb/>du second ordre, au nombre de douze au plus, sont titre de 900/000, continueront à avoir cours légal.<lb/>résidé aux actes du gouvernement du roi auraient du avons signalé la triste exhibition du portrait d'un as<lb/>tique, d'Italie et les Ordres étrangere en hurmonle avee auquel vous unissent les liens d'une affection séculaire,<lb/>donnés dans la dernière guerre, a tant de titres à nos qui la menace (della tremenda sventura che le sevrasta)<lb/>Pie IX a répondu à Victor-Emmanuel assez briève. étant votée en Toscane, le roi de Piémiont accepterai<lb/>« Le Pape trouve que la lettre du roi n'est pas saine Le malutien de nos troupes en Italie est une char,<lb/>« Dimanche, 11 mars, à onze heures du matin, dans deux mois la somme d'un million de francs. Cet ét</ab>
+        <p><lb/>M Quinton, batonnier de P'Ondre, et Mo Robert de<lb/>Massy, ancien bátonnier et membre du conseil de l'Or-<lb/>dre, de vouloir bien se joindre à Me Berryer et Dufaure</p>
+        <p rend="labelled"><lb/>bacs est séparée de l'administration des douanes et des<lb/>contributions indirectes Elle formera une direction<lb/>générale dont les attributions seront les niềmes que<lb/>celles qui avaient été déterminées par l'ordonnance du physique agréable et de mours honnêtes.</p>
+        <p><lb/>l'exercice 1860, un crédit extraordinaire de 2 millions<lb/>pour subventions aux travaux d'utilité commonale et<lb/>aux distributions de secours par les bureaux de bien¬</p>
+        <p rend="labelled"><lb/>la présidence de M. Boudet, sur de nouveaux pourvois<lb/>d'officiers légionnaires et médaillés, a persisté dans<lb/>son interprétation des décrets des 16 mars et 24 no<lb/>vembre 1852 sur la discipline de la Légion d'honneur,<lb/></p>
+        <p><lb/>mants, le conseil, sur le rappórt de M. le maltre des<lb/>requètes Pascalis, et les conclusions conformes de M.<lb/>Baroche, commissaire du gouvernenient, a décidé : 1º<lb/>que ies décrets impériaux qui prononcent la suspension<lb/>aes droits, truitement et prérogatives d'officiers légion¬<lb/>naires ou leur exclusion de la Légion, ne sont pas de<lb/>simples actes disciplinaires contre le quels aucun re-<lb/>cours contentieux ne soit recerable ; 2o que l'officier de<lb/>terre ou de mer, membre de la Légion d'honneur, mis<lb/>en retrait d'emploi, lorsque cette mesure ne lui a pa;<lb/>été appliquéé par suite de mise en réforne, sur l'avis<lb/>d'un conseil d'enquête, aux termes de l'article 12 de tro anxiété sur l'avenir de votre noble patrie.<lb/>la loi du 19 mai 1834 ou en retrait d'emploi, par ap¬<lb/>plication des articles 6 et 27 de ladite los, après con-<lb/>damnation par jugement à un emprisonnement de plus<lb/>de six mois, ne peut, sans excès de pouvoir, êtro privé<lb/>des droits, prérogatives et traitement attachés à la qua¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>vient d'approuver, mettent ainsi les décrets discipli¬<lb/>paires sur la Légion d'honneur, la médaille militaire<lb/>les médailles de Sainte-Hétène, de Crimée, de la Bal-</p>
+        <p rend="labelled"><lb/>préfet du Mont.-Blanc, capitale Chombéry, et M. Léon<lb/>Pillet, préfet des Alpes-Maritimes dont Nice serait le</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>que un type curicux, crlui de la lorette avare qui tient<lb/><lb/>en partie double la comptabilité de son boudoir. Voici<lb/>un autre trait de niœurs contemporaines qui nous est<lb/>révélé par les tribunaux, celui de la lorette usutière,<lb/>Léonie Lévèque n'a que 23 ans ; elle est jolie, et elle<lb/>prète à usure et sur gages à des nobles ruinés ou à<lb/>des fils de famille. Elle avait pour intermédiaire un<lb/>ex-officier de la garde royale, homme très-ingénieux.<lb/>Il avait trouvé moyen de louer des bagues en diamants<lb/>à raison de 28 fr. pur mois, pour qu'on puisse les faire primés d'une manière pacifique et régulière.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>qui devait plaider pour le Sicle, aurait décliné cete<lb/><lb/></p>
+        <p rend="labelled"><lb/>Suivant la Patrie, rélection au Corps<lb/>vient d'avoir lieu dans les Deux-Serres a une gran<lb/>u gouerne en</p>
+        <p><lb/>chacune pour chacun, une somme de 2,000 fr. Un<lb/>bon ménige récompenserait les bienfaittices de leut</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>30 c., portant la figure de l'fleloetia et frappées ac<lb/>placer successivement, et ces pièces nouvelles ne se<lb/>ront plus qu'au titre de 800/000, quoique le volume<lb/>des pièces reste le méme. Cette nouvelle monnaie d'ar<lb/>gent sera facile à reconnaltre. Au lieu de la figure de<lb/>ronne de chène et autant d'étoiles que la Confédération Victor-Emmanuel oublie que son âme se trouve frap</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>est principalement destinée á la circulation intérieure<lb/>du pays, et n'aura probablement guère cours au de<lb/>hors, en raison de la différence qui existera entre la<lb/>valeur intrinsèque des pièces de monnaie d'argent<lb/>l'effigie de la croix, comparatirement à celle des pièces</p>
+        <p rend="labelled"><lb/>tée dans des documents oficiels, pouvait justifier vo¬</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>vous allez être vous-mêmes les arbitres de vos desti-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>et la nation qui, par les rapports d'intérêts que crée le</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>douter un seul instant que vous n'apportiez dans cet<lb/>acte solennel cet esprit d'ordre et de modération dont<lb/>rous avez déjà donné tant de preuves dans d'autres<lb/>circonstances. Si l'élément le plus piécieux de tonte<lb/>délibération est la liberté, l'ordre est une condi-<lb/>tion non moins essentielle de toute votation popu¬</p>
+        <p rend="labelled"><lb/>séparer des provinces qui ont été le berceau gloricux<lb/>de la monarchie que par déférence á leurs désirs ex-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Rien ne l'afligerait plus que des troubles qu<lb/>pécheraient de connatre quelle est réellement 4</p>
+        <p rend="labelled"><lb/>s'est mis à tourner ce nouvel instrument de mort jus</p>
+        <p rend="labelled"><lb/>respondances échangées entre le Pape et Victor Em-</p>
+        <p><lb/>son concours au rétablissement de l'antori:é pontificalé<lb/>dans les Romagnes, et le roi Victor Emmanuel enga<lb/>geait le Pape à renoncer entiorement au pouvoir tem-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>(textuel), qu'elle est sortie d'une tête troublée, d'un ossez lourde pour le budget, outre qu'il devient inutis<lb/>pouvoir temporel, ni à aucun de ses domaines, Le roi<lb/>Emmanuel semble se méprendre sur la gravité d'ur<lb/>danger que le Saint-Pèrea la douleur de lui faire pres-<lb/>sentir; ce danger consiste dans une censure terrible,<lb/>laquelle Victor-Emmanuel s'exposerait in ailliblement<lb/>s'il persistait dans la politique pernicieuse qu'il a adop¬chelin, président du comité révolutionnaire de Nante</p>
+        <p rend="labelled"><lb/>à Paris pour s'entend́re avec le gouvernement français</p>
+        <p rend="labelled"><lb/>vre de la Sainte-Enfance, instituée en France, comn<lb/>vous ne pourez l'ignorer, pour le bapième des petit¬<lb/>Chinois. Le gouvernement, en notiflant le décret à la<lb/>société. s'est abstenu de le rendre public. Sur les priè¬<lb/>res de la société, M. le comte de Mosbourg a fait en¬<lb/>tendie au gouvernement toscan des réclamations; M. de</p>
+        <p rend="labelled"><lb/>sassin (Orsini) dans la librairie d'un Italien. Mainte-<lb/>nant, on annonce pour dimanche prochain une maní<lb/>festation que le parti italien se proposerait de fair;<lb/>sous le prétexte d'une cérémonie religicuse. Voici le<lb/>sexte d'une invitation imprimée qui nous a été com-</p>
+        <p rend="labelled"><lb/>tiste, il sera célébré une messe pour obtenir que Diet<lb/>délivre notre chère patrie de la terrible catastropho</p>
+        <p rend="labelled"><lb/>tient dans ses mains les destinées des peuples et des</p>
+        <p rend="labelled"><lb/> Calme et modération, mais foi, courage et nades, tous les autres produits présentent dans<lb/></p>
+        <p rend="labelled"><lb/>(Eparane, Scigueur, épargne le peuple de Nice<lb/>et éloigne de lui les fléaux do ta colère. Ainsi¬</p>
+        <p ana="#zabanshenas_hat_0.8"><lb/>Génes et autres villes d'italie sont carrivés à Nice pou<lb/>grossir l'agitation. Le désondte et la guerre civile son<lb/>provocations les plus furibondes sont publiquemen<lb/>pebitées avec la tolérance du gouvernement. Lanar<lb/>chie est à l'ordre du jour du parti italien, la police est<lb/>de la complicité. Il est ćependunt étrange de voir les<lb/>hauts fonctionnaires traiter, de puissance à puissance,<lb/>avec dos chefs de Lande et des entrepreneurs dé.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>- Le Courrier du Dinanche publie l'analyse des cor¬ très-nécontente de l'agitation factice qui, depuis ces<lb/>derniers temps, trocble notre ville. On nous assun<lb/>que, dans ces dernières circonstances, le consul de<lb/>tion peut dono se tranquilliser et attendre des jour</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>d'Italie allaient rentrer en Prance et qu'elles avaient<lb/>l'ordre de somettre en marche le jour où, l'annexioe<lb/>ce résultat. Cette nouvelle a été accueillie avec faveur,<lb/>si l'on peut considérer comme sincère la promesse<lb/>faite par le gouvernement qu'il ne veut jas intervenis</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>quelques jours, un homme tristement célèbre dans<lb/>les fastes sanglants de la révolution, ouvrier vannier<lb/>dans sa jeunesse, Jean Lazaretz, ancien secrétaire de<lb/>Carrier, qui de complicité avec Jean-Marguerite B.<lb/>cédé à l'âge de 97 ans, en tombant d'épilepsie dans un<lb/>l'hospitalité par une des froides soirées de la semain<lb/>Trablis-le-Barbu, n'avait d'autre profession avoué</p>
+        <p rend="labelled"><lb/>sons répand la stagnation dans tous nos centres d'in<lb/>frappant avec cette situation d'expectative. Onsignale<lb/>en effet unc activité remarquable dans toutes les mano<lb/>périté sans exemple: ou n'évalue pas á moins de 2<lb/>florissant n'est pas particulier à la capitaledu Lancas</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>Me voilà tellement changé que je ne me reconnais l'esprit après avoir interrogé le cœeur. Sais-tu lire?<lb/>L'exclamation fut bien vite répétée en chœeur par de la mer, ni la chaine électrique qu'on envoie d'un<lb/>Deux autres valets se présentèrent, ayant de riches figure, tondue pour la circonstance, s'encadrait d'un</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>veillé de tout ce qui lui arrivait depuis la prédiction</p>
+        <p><lb/>commençait à ouvrir ses yeux, réjouis par un doux<lb/>sommeil, l'enfant aperçut tout près de son chevet un</p>
+        <p rend="labelled"><lb/>Hier, au moment où je t'ai recueilli, quand tu en<lb/>étais réduit à coucher à la belle étoile, tu n'étais qu'un<lb/>petit vagabond, abandonné à la froide pitié des pas.<lb/>sants; tu vas é̂tre bientôt le plus choyé des enfants, ur<lb/>page, presque un prince. Mais si tu veux arriver à ce<lb/>degré de bonheur, ne t'avise pas de vouloir contrarier<lb/>la destinée; obéir, c'est tout ce qu'il y a à faire.</p>
+        <p rend="labelled"><lb/>J'obéirai, monsieur, répondit l'enfant.</p>
+        <p><lb/>rapportèrent dans la chambre qu'au bout d'une heure,<lb/>c'est-à-dire après qu'il eut pris un bain administré à</p>
+        <p><lb/>mis des bas de soie de la Chine, des guêtres en cuir du<lb/>Maroc, des babouches de Bagdad, un pantalon bouf-<lb/>fant, un caftan vert, rehaussé d'arabesques en or, un<lb/>turban de cachemire, surmonté d'une aigrette, et une<lb/>ceinture rouge à laquelle pendait un petit cimeterre</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>importante pour une grande dame de la fin du xviIi</p>
+        <p><lb/>le, faisant leur en, ue gen</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>l'honneur de présenter à la princesse le page qui suc-</p>
+        <p><lb/>voir sous le costume d'Orient; sa fraiche et naîve<lb/>adoruble façon dans le turban du Caucase, et, á̀ l'ait<lb/>— Qu'est-ce que ceux là veuleni? demanda l'enfant. qu'il avait en touchant son cimeterre, on aurait pu ai¬<lb/>sément supposer qu'il était né sous la tente de quel-</p>
+        <p><lb/>nait de perdre causait une vire joie à la princesse. Il ne<lb/>lui manquait plus que de savoir s'il était vif, sûr, in-</p>
+        <p rend="labelled"><lb/>s pe de</p>
+        <p rend="labelled"><lb/> es n le e</p>
+        <p rend="labelled"><lb/>t'enseignera la musique, la danse, l'escrime, et, en ui</p>
+        <p rend="labelled"><lb/>diant, vous savez qu'on n'épargneru rien pour qu'il ri¬ pas le moins noble, d'un pécheor de thon</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>vague qui s'enroule en plis onduleux sur les plaines</p>
+        <p><lb/>Le temps est le marcheur le ai le <lb/>qu'il ne s'arrête jamais, ni la nuit, ni le </p>
+        <p><lb/>plus heureux enfant qu'il y eût dans la ville des coup-d'oil sur son passé d'hier, elle n'ignore p</p>
+        <p><lb/>Un certain luxe et sa bonne mine aidant, il était le droit ni le ridicule de se montrer difficile sur</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Au bout de la seconde année, les gens du palais venu de travers</p>
+        <p><lb/>e e e, eus<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>personnago, parce qu'il était le fils d'un ou</p>
+      </div>
+      <div type="article-continued" ana="#zabanshenas_wln_0.7">
+        <pb facs="0003.xml"/>
+        <p><lb/>one<lb/> nous sommes dé</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>ussez considérables; sinsi, en mars 1839 on a observé pìce; ld., 3 c., amenés. 150, vendus, 100, de 100 à 150<lb/>vade, les sacrifices que réclamerait véritablement Cetto situntion est certes loin d'être rassurante pour<lb/>trambert, 127 fr. 50 c. — Soint-Etienne, 150 fr. £5 c. Rive-<lb/>Pour extrait: J..B.-Is. Vinceu.<lb/>tribunaux de l'empire ; 4' un projet de loi ayant pour Bourgogne ne redoutent, lorsqu'ils sont bien faits, ne<lb/>pléter, en 1860, la subrention de l'Etat dans ces dé- de 1842 en retour de Kiakta (Chine). A ces spécimens<lb/>blir l'incompatibilité entre les fonctions de députés et vives chaleurs, le jury reconnut à l'unanimité que les<lb/>tôt l'annexion votée et réalisée, se proposait d'attaquer en cave. Il était seulement arrivé aux premiers ce qui<lb/>nue que le Piémont se risque à attaquer seul un en¬ s'assurer par eux-ménies si leurs vins possédaient la</ab>
+        <p><lb/>bleaux. M. Rouvière remplira le rôle de Hamlet. qu'it<lb/>a crée ì Paris : Le Nouveau Seigneur du Village, opérs-</p>
+        <p rend="labelled"><lb/>léfinitivement laissé derrière sol les frimas de l'hiver,<lb/>Mais à ce temps agréable succèdent des jours de froid<lb/>des gelées blanches abondantes qui détruisent les bour¬<lb/>rigueurs de le saison se font sentir..Lorsque, au com-<lb/>rersé à chaque instant par de gros nuages qui produi¬<lb/>sent en passant de fortes averses, de peu de durés, et<lb/>cesse pas de briller. Ce sont les giboulées qui ont lieu<lb/>a la fin de mars, ou même quelquefois au commence-</p>
+        <p><lb/>les venis du nord-ouesi, sont très-importonts. « Mars<lb/>duit famine, « Ce qu'on a le plus à redouter, c'est la<lb/>rançon de roi. a Il arrive souvent que de violents orages<lb/>normal est un certain nombre de jours de froid, ac¬<lb/>compagnés d'unc période de temps humide, à tempé-<lb/>rature assez élevée, mais pourtant pas assez pour que</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>m., est, le 31, de 12 b. 47 m. L'augmentation est très-<lb/>mn., dont i h. 4̀ m. pour le matin, et 48 m. pour le soir.<lb/>Les rayons du solcil sont plus chauds, et l'accroisse-<lb/>ment du jour leur permet d'échauffer la terre, et par<lb/>ponséquent de rendre les nuits un peu moins froides.<lb/>Pourtant il arrive parfois qu'on a à signaler des froids</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>calaire en date du 1e février dernier: 1^o que les quit-<lb/>tances de permis de chasse demeureront valables pour</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>plus avoir lieu désormais que dans le cas où le permis</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>sont plus frappées de déchéance, comme elles l'étaient<lb/>le paragraphe 2, les droits versés resteront définitive-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>tion qui donne lieu souvent à de vives contestati</p>
+        <p><lb/>ce principe qu'un riverain ne peut opérer de dériva-<lb/>tions sur un cours d'eau qui baigne ou traverse sa pro¬<lb/>autre riverain. La cour a jugé, dans l'espèce, qu'un<lb/>propriétaire avait outrepassé ses droits en élevant,<lb/>avait suspendu le mouvement d'une usine située sui<lb/>e même cours. Le droit que tout le monde possède do<lb/>e servir des caux e leur passage n'est pas tellement<lb/>absolu qu'il doive s'exercer sans considération aucune<lb/>pour les pertes et dommages occasionnés chez autrui.</p>
+        <p rend="labelled"><lb/>simple police de Chalon.sur-Saóne a condamné à l'a.<lb/>mende plusieurs enfants au-dessous de 15 ans pour<lb/>avoir joué dans les rues ou sur les places publiques</p>
+        <p><lb/>ce genre est constatée, les parents sont toujours cités<lb/>comme civilement responsables, et ce sont cux en dé-</p>
+        <p><lb/>police à passer de temps en temps sur la place des Cor-<lb/>deliers. Lá, ils pourraient faire d'amples razzias d'en-<lb/>fants que laissent vagabonder les parents, et dont les<lb/>jeux et les cris sont un sujet de trouble permanent</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>one, c'est ce que l'opinion répugnerait à com- demoiselle Faudon, mercière, demeurant rue Breton-<lb/>nière, a été, dans la soiréc de samedi, attaquée, dans<lb/>son arrièro-boutique, par un individu étranger à la lo<lb/>calité, et qui, probablement pour voler, a essayé d'é-<lb/>tourdir cette femme en lui assénant de violents coups<lb/>de poing sor la tête, et en lui serrant la gorge au point<lb/>de la renverser. Cependant cet individu s'est enfui,<lb/>sans accomplir ses projets, effrayé, dit-on, par des al-<lb/>lées et des venues qui lui firent supposer qu'on avait</p>
+        <p rend="labelled"><lb/>r s d eren d́ ré</p>
+        <p><lb/>Examen critique des doctrines de la religion chrétienne et<lb/>de non-lien du 12 janvier dernier, et qui est visé dans<lb/>j'aurais donné à la destruction des exemplaires suisis.<lb/>Ceci exige une explication qui importe à ma dignité<lb/>soixantaine d'exemplaires que l'on refusait de rendre<lb/>de rétractation ni d'abandon de principes relixieux que<lb/>je maintiendrai toujours fermes et entiers : il m'a été</p>
+        <p><lb/>dès le lendemain que les exemplaires saisis fussent,<lb/>(n'est heureusement plus de notre temps), mais ren-<lb/>voyés aux éditeurs belges. J'ajoute qu'en donnant le<lb/>consentement susdit, j'épargnais à un honnête libraire<lb/>le Paris, qui était alors impliqué avec moi dans l'af-<lb/>faire, les chances d'un procès pouvant aboutir à une<lb/>condamnation. Pour ce qui me regardait personnelle¬<lb/>paique, calme, digne et toujours muitresse d'elle-<lb/>même, autant je suis ennemi du bruit inutile et du<lb/>scandale. Prêt à subir sans crainte, comme sans bra-<lb/>l'intérêt de la cause à laquelle je me suis roué, je ne<lb/>ridicule, tant il est devenu facile à l'époque où nous</p>
+        <p><lb/>pas, Monsieur le Rédscteur, accueillir cette lottre dan</p>
+        <p><lb/>rier de Chálon, une foire, qui, paralt-il, a été fort ani-</p>
+        <p><lb/>kil.: bœcuf de trait; amenés, 130, vendus, 60, de 450 5<lb/>700 fr. la paire; vaches grasses, amenées, 40, reodues.<lb/>vendues, 110, de 150 à 200 f. la tète; veaux, amenés.<lb/>40, vendus, 40, à 90 f. les 00 kil.; chevaux de trait,<lb/>à 100 fr. les 010 kil.: id., 2º q.. amenés. 130, vendus,<lb/>120, á 90 f. les 00 kIl.; id., 3* q., amenés, 40. vendus<lb/>40, à 80 f. les 00́ kil.; nourrains, amenés, 800, vendus,<lb/>il leur sera attribué une large part duns le prodoit net<lb/>Le journal le Siècle a reçu hier un premier avertis. droits d'entrée sur les cafés et dans les droits d'accises<lb/>sur les vins et spiritueux indigènes, sur les bières, les</p>
+        <p><lb/>sor par ces attributions imputées aux communes, les<lb/>droits d'accises sur les vins et les spiritueux étrangers<lb/>seront augmentés dans unc proportion égalé au droit<lb/>d'octroi moyen réparti sur la consommation génécale</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>moins populaire qu'en Belgique. Cette question parait<lb/>digne de fixer les préoccupations de nos économistes</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>nous apportent on grand nombre de dépêches, est de<lb/>plus en plus favorable à l'annexion pure et simple. On<lb/>le sait dejà a Vienne, et ce résultat, si désagréable q̀<lb/>chiens à la pratique du suffrage universel; la Gasette<lb/>da Danube définit ce mode de voter: la faculté accor-<lb/>dée au peuple de faire ce que le parti donioant lai</p>
+        <p><lb/>—L'Autriche continue ses préparatifs militaires sur le<lb/>mincio; et de son côté, la Sardalgne fait de gigantes-<lb/>ques efforts pour mettre en ligne une imposante armée<lb/>et fortifier ses pluces de guerre. Ces deux Etits sont<lb/>dans l'attitude de deux adversaires qui se croient, cha-<lb/>cun de son côté, á̀ la veitte d'une attaque. De part et<lb/>d'autre on se surveille avec méfiance; il ne s'opèra pas<lb/>le plus petit mouvement de troupes, il ne se remue<lb/>pas un canon qui ne soit le motif d'une fausse alerte.<lb/>l'italie : un danger n'est jamais plus prôt de so pro-<lb/>duire que lorsqu'on ne croit pas pouvoir l'éviter, et à<lb/>force de s'épier, de se suspecter, il arrive un moment</p>
+        <p rend="labelled"><lb/>fcuille, imprimée à Tétuan, en langue espagnole, se<lb/>disttibue gratuitement, paralt quand cela est possib<lb/>et ne reçoit pas d'abonnements. Elle porte le nom<lb/>l'Echo de Tetia; elle est publiée arco le concours du<lb/>duc de Tétuan, du général Garcia et de don Carlos Na-<lb/>varro, directeur de l'imprimorie volante, qui ont mis<lb/>à sa disposition le matériel de l'imprimerie de campa¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>lescription. Les commodités qu'elle présente et l'abon¬<lb/>dance de toutes choses y rendent, dit-il, la vie fort</p>
+        <p rend="labelled"><lb/>ins. — Paris à Lyon et ledt.. 296 fr. 2 6. — Panderies.<lb/>Nanine et chemins de fer, 415 fr. — Pourchambault, 195 ts'</p>
+        <p rend="labelled"><lb/>tébouchés qui s'ouvrent à nos vins donne un sérieux<lb/>logique et viticole de la Bourgagne. Le but de ce travail<lb/>est de rectifier l'opinion, assez généralement accréditée<lb/>que les vins de Bourgogne supportent difficitement les<lb/>longues traversées et les climats excessifs ; d'où il re<lb/>sulterait naturellement qu'ils ne pourront profiter<lb/>autant que les vins du midi de la France, des facilités<lb/>offertes à l'exportation de nos produits viticoles, sans<lb/>rivaux dans le monde, par leur variété et leur mérite.</p>
+        <p><lb/>que. bien loin d'être destinés à se consommer exclusi-<lb/>rement dans un rayon assez citconscrit, les vins de<lb/>les voyages, ni les plus grandes variations de la tempé¬<lb/>rature. A l'appui de sa thèse, il commence par citer le<lb/>rapport de la commission de dégustateurs du dernier<lb/>concours régional de Dijon (1856). Trois spécimens de<lb/>vins de Bourgogne avaient été présentés à l'apprécia-</p>
+        <p><lb/>1842 en retour de Calcutta; du Vol-<lb/>nay de 1845 en retour de Bahia; de la Romanée-Conti<lb/>étaient joints trois lots de vins similaires, restés dans</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>fois la ligne, le second deux fois, et que le troisieme<lb/>expédié d'abord par mer à Saint-Pétersbourg, eût fait<lb/>et la Sibérie, et eût été exposé, dans le cours de cet<lb/>vins voyageurs n'offraient aucune différence, quant au<lb/>n bruit circule. On dit que M. de Cavour, aussi. cachet et aux qualités essentielles, avec les vins restés<lb/>arrive aux vins les plus robustes: ils se montraient<lb/>plus dépouillés, plus vieillis, que ceux qui n'avaient<lb/>pas bougé de place. Cette épreuve solennelle et publi-<lb/>que, entourée de toutes les garanties qui peuvent cons¬<lb/>tater l'authenticité d'un fait, n'est pas la scule sur la-<lb/>quelle l'auteur s'appuie. Ii affirme que la plupart des<lb/>propriétaires des grands crus de la Bourgogne ont voulu<lb/>fermeté nécessaire pour braver les fatigues d'une lon¬<lb/>gue navigation et l'action prolongée de l'intense cha-<lb/>leur qui règne dans la calo des bá̂timents naviguant<lb/>sur les mers tropicales. Ils ont donc maintes fois co»<lb/>fé des caisses de vins à des officiers de marine se ren-<lb/>dant aux Indes, et cos vins revenaient en Rurope, après<lb/>des campagnes de six mois a un an, dans un parfait</p>
+        <p><lb/>objet de lever la prohibition de sortie des écorces?<lb/>tan, des bois à brûler, des charbons de bois, des chè¬<lb/>nevottes et des perches, et d'autoriser l'exportation de<lb/>ces produits en francbise do droits; 5' un projet de<lb/>l'Etat dans les dépenses relatives à la police munici-<lb/>pale de Paris, et d'ouvrir au ministre de l'intérieur un</p>
+        <p rend="labelled"><lb/>seront les conséquences. Il n'est pas bien sûr que les<lb/>troupes françaises soient immédiatement rappelées de<lb/>Lombardie; on ne sait pas si la France ratifiera l'an¬ route ensuite, aller et retour, par la Russie d'Europ</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>n parle d'un projet de</p>
+        <p rend="labelled"><lb/>a Vénétie. Si cette nouvelle était vraie, de grands<lb/>malheurs fondralent sur l'Italic. Ce bruit est sans<lb/>doute venu de ce que, le 1e avril, toute l'armée pié<lb/>montaise doit se trouver sur le pied de guerre. Le dé¬<lb/>cret royal qui provoque ce recensement n'implique pa¬<lb/>a pensée d'une attaque sur le Mincio; les Italiens<lb/>pourront se compter; mais l'heure n'est pos encore ve¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>la chambre des représentants un projet de loi d'une<lb/>très grande importance, portant la suppression totale<lb/>des octrois communaux. L'assemblée a applaudi ce<lb/>projet par une triple salve d'applaudissements, dé-<lb/>monstration qui indique éloquemment toute l'impo¬<lb/>pularité de l'institution. Pour indemniser les commu¬<lb/>nes de la perte que leur causera l'abolition des octrois,</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545087583</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1887-10-02">1887</date>
+          <idno type="ARK">bd6t545087583</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545087583</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.3"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.8"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>(Numéro 271. (6me Année)</fw>
+        <fw type="runningTitle"><lb/>Un Numéro : 10 Centimes.</fw>
+        <fw type="runningTitle"><lb/>DIMANCHE 2 OCTOBRE 1887</fw>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <ab><milestone unit="column" n="2"/><lb/>Jules WATTEEUW, rue Desurmont, 43.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_pica-1241_0.9">
+        <head><lb/>L'RINTRÉE</head>
+        <p ana="#zabanshenas_nrm_0.7"><lb/> peut dire que ch'est l'momint de<lb/>antrée; v'la les 28 jours qui donn'tent<lb/>gnl<lb/></p>
+        <p ana="#zabanshenas_hat_0.8"><lb/>abè, t'nez, juste au momint qu’in rinte<lb/>Peun'terres vin les caves pou les<lb/>server, y ara 57 ans l'27 de c'mos<lb/>de lrintrée des boulets vin l'ville<lb/>Anvers, in Bergique.</p>
+        <p><lb/>Comme ch'est l'anniversaire de l'rin-<lb/>des Français à Berlin, 1792 et à<lb/>lentz, in 1794, l'23 d’octobe.</p>
+        <p><lb/>ut in chaqu'in rinte. Yara lommint,<lb/>nmint, que sti qui a rintré in Amé-<lb/>E,l12 de c’mos chi, in 1472, y n’a<lb/>usma à ses dints, (Christophe Colomb).<lb/>omme in peut s'rappelé, aussi, tchi<lb/>a éte inne mioche écolé, que ch'est,<lb/>deux chint et d'z'années comme<lb/>teur que Louis XIV a rintré à<lb/>asbourg et que 6 ans après, 1698,<lb/><lb/>a fait nou rintrée comme Français.<lb/>a ooux qui z'ont tapé sus leu</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>L’Armenaque du Brout-<lb/>teux, illustré d’gravures,<lb/>infermant in choix d’gar-<lb/>louzettes, fabes, chansons,<lb/>etc., va paraître prochaine-<lb/>ment.</p>
+        <p><lb/>Les commerçants qui vo-<lb/>rottent y mette inne annon-<lb/>e, sont priés de l'faire l'pus<lb/>ot possibe; y n'a pus ſoque,<lb/>inne paire de paches à rim-<lb/><lb/>bouque, cha été l'z’Autrichiens, qui<lb/>pinsottent faire leu rintrée vin Lille, in<lb/>1772.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.6">
+        <p><lb/>Cha ch'est inne pipe qui z'ont là feu-<lb/>mée.</p>
+        <p><lb/>Cha a duré du 24 septimbe au 8 octo-<lb/>be 1792. soixante mille boulets rouches et<lb/>noirs y z’ont lanchis sus Lille, et l'z'Au-<lb/><lb/>-<lb/>trichiens, à l'plache de faire leu rintrée<lb/>vin Lille, y battotent in ertraite vin l’nut<lb/>du dimanche au lundi 8 octobe.</p>
+        <p><lb/>Vlà l'jeu.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Et l'14 d'octobe, 1806, Napoléon 1r<lb/>faijot s’rintrée sus l’champ d’batalle<lb/>d'léna, du qui s’a proclamé vaintcheur.</p>
+        <p><lb/>Rintrées sus rintrées. D't'à l’heure,<lb/>ch'étra l'rintrée des tribunals qu'in<lb/>appelle, et l'rintrée des théïâtes; dra-<lb/>mes d'in côté, comédies d'l'aute.</p>
+        <p><lb/>Par après, ch'étra les députés qui<lb/>vont s'mette in route pou muchi vin<lb/>Stchampe et discuter sus la politique,<lb/>la diplomatique et tout la boutique.</p>
+        <p><lb/>Ch’est l'rintrée des militaires vin leus;<lb/>foyers. Le v'là, l'momint tant désiré, les<lb/>v'là passés les jours qu’in a compté étant<lb/>d’la classe! in a même fini pa compter<lb/>les heures et les ménutes pou rintrer à<lb/>l'majon paternelle.</p>
+        <p><lb/>Hureux, tchan qu'cheulle rintrée<lb/>tant aspirée, apporte l'consolation à les<lb/>vis parints.</p>
+        <p><lb/>Mais chin qui fait l'bonheur d'in côté,<lb/>ch'est justemint l’momint que l'z'autes<lb/>conscrits vont faire leu rintrée au régi¬<lb/>mint, la classe qui rinte vin ses foyers<lb/>donne l'signal aux jommes de s'préparer<lb/>au départ.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Allons, y faut tchitter sin pays natif,<lb/>et aller servir la patrie. L'sort vous a<lb/>destiné, garchons.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Allez vous grouper à l'intour du<lb/>drapeau d'vou régimint, qu'vous trez<lb/>firs in jour d’avoir servi, si vous êtes<lb/>raisonnabes et qu’vous peurdez à tchœur<lb/>vou serviche militaire.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>An parlant d'rintrée, j'vos justemint<lb/><lb/>que la lune entre dans son premier quar¬<lb/>tiei.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Inne boinne fête que j'li souhaite.</p>
+        <p><lb/>Mais inne rintrée qui fait jubiler les<lb/>ma mères, ch’est l'rintrée des classes;<lb/>le v'là arrivé c'jour benhureux. Allons,<lb/>ben vite, préparons les malles et les<lb/>patchets.</p>
+        <p><lb/>Jour de bénédiction! vous v'là arrivè.</p>
+        <p><lb/>Ebé, bé, bé, y dittent les ma mères<lb/>in élevant leus is et leus bras au Para-<lb/>dis, tcheu bonheur que ch'est l’rintrée,<lb/>y n’ont pus d'maronnes ni d’sorlets<lb/>tout intirs, à forche d’courir, et y nous<lb/>soul'tent d'toudis passer et rapasser.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.6"><lb/>Allons, fiettes, y vous faudra rintrer<lb/>à l'pinsion, ervir vous companes de<lb/>l'année passée. Tcheus contes que vous<lb/>allez tous rinconter, comme vous p'tités<lb/>landjettes vont aller!</p>
+        <p><lb/>Allons, garchonnals, à vou tour de<lb/>rintrer à l'école, ben apprinte vous<lb/>l'çons, pou v'nir in jour des savants, des<lb/>hommes, quo.</p>
+        <p><lb/>Ah! ch'est l'bon temps, mes p'tits<lb/>afants, vous n’trez jomais pus hureux<lb/>qu’euch’teur; profitez pindant qui<lb/><lb/>donne belle, vous parints n'ont beut-<lb/>ête po eu l'bonheur que vous avez.</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <p><lb/>Matousse, que j'vos chi inne femme<lb/>qu’ill'tcheur in veuc in p'tit cabas d’tchur<lb/>à s’main. Quo qui arot ben? Saclé vingt<lb/>noms de quisse, ch'est jour d’échéance,<lb/>ch'est l'rintrée des fonds.</p>
+        <p><lb/>Ah! ie!</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.3 #zabanshenas_fr_0.4">
+        <ab><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL<lb/>DE LA BROUETTE<lb/>Agence à raques.</ab>
+        <p rend="styled"><lb/>Lille, le 29 septembre 1887.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>In erchot inne dépêche essin :</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Le parquet de Lille est saisi de l'af-<lb/>faire des saucissons de Fâches!!</p>
+        <p><lb/>In peut dire qui sont toudis saisis<lb/>pour inne saquo.</p>
+        <ab><lb/>MADDEVINTE</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>MAm'ZELLE CROUPION</p>
+        <p rend="heading"><lb/>(Suite).</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9">
+        <head><lb/>MONSI DISSECATUM.</head>
+        <p rend="styled"><lb/>Mam'zelle Croupion, illrinte vin in<lb/>1<lb/>boutique du qui a d'z'ojeux, des cats, des<lb/>serpints impayis, à l'fernête, y est récrit<lb/>ar l'porte:</p>
+        <ab type="head"><lb/>DISSECA TUM.</ab>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_wln_0.6">
+          <l><lb/>Professeur, fourreur, préparateur,</l>
+          <l><lb/>naturaliste des jardins zoologiques</l>
+          <l><lb/>départementaux et provinciaux.</l>
+          <l><lb/>Prépare les animaux.</l>
+        </lg>
+        <ab type="head"><lb/>MAMZELLE CROUPION.</ab>
+        <ab type="head"><lb/>Monsieur Dissécatum, y est là?</ab>
+        <ab type="head"><lb/>MONSIEUR DISSECATUM.</ab>
+        <p><lb/>C'est moi-même en personne, Mada-<lb/>me, quel motif vous amène?</p>
+        <ab type="head"><lb/>MAM'ZELLE CROUPION (ill' braie).</ab>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Ce n'est pas un motif, Monsieur, c'est<lb/>une douleur, c’est un coup mortel qui<lb/>me frappe en la personne de mon adoré.</p>
+        <ab type="head"><lb/>MONSIEUR DISSÉCATUM.</ab>
+        <p><lb/>Je vous ferai observer, Madame, que<lb/>vous êtes en ce moment dans le cabinet<lb/>du savant Dissècatum, qui prépare<lb/>l'espéce animal, mais qui ne peut appor-<lb/>ter aucun remède à l'espèce humaine.<lb/>Je respecte votre douleur humanitaire,<lb/>Madame. mais qu’y puis-je?</p>
+        <ab type="head"><lb/>MAM'ZELLE CROUPION (il'braie acor</ab>
+        <ab type="head"><lb/>pus fort).<lb/>sin châle). Gardez, si ce n'est pas mal-<lb/>heureux de perdre un modèle pareil...<lb/>si sache! si bon! si caressant ! si gen-<lb/>tille!... si doux!... si pur! si sur!</ab>
+        <p><lb/>Je comprends votre douleur! quelle<lb/>pose voulez-vous que je lui imprime?</p>
+        <ab type="head"><lb/>MAM'ZELLE CROUPION.</ab>
+        <p><lb/>Une pose vivante, Monsieur, une pose<lb/>comme ça, tenez, (ill' avanche s'tête et<lb/>fait inne pelite risette et tout d'inne ill<lb/>éboule in brayant à caudes larmes).</p>
+        <ab type="head"><lb/>MONSIEUR DISSÉCATUM.</ab>
+        <p><lb/>Oui, je comprends, Voulez-vous que<lb/>je le représente jappant.... s’élançant<lb/>joyeux, vers sa dame la queue flottante,<lb/>je puis lui donner les ondulations, les<lb/>impulsions désirées.</p>
+        <ab type="head"><lb/>MAM'ZELLE CROUPION,</ab>
+        <p><lb/>Faites-le qui vit... Monsieur, je vous<lb/>en prie, (ill' erqueminche à braire) faite-<lb/>le qui vit. Vous me sauverez la vie.</p>
+        <ab type="head"><lb/>MONSIEUR DISSÉCATUM.</ab>
+        <p><lb/>Oui, Madame, je vous la rendrai à<lb/>tous deux.</p>
+        <ab type="head"><lb/>MAM'ZELLE CROUPION.</ab>
+        <p><lb/>Dans combien de temps?</p>
+        <ab type="head"><lb/>MONSIEUR DISSECATUM,</ab>
+        <p><lb/>Dans une quinzaine, Madame. Absor-<lb/>bé par mes nombreux travaux prépa-<lb/>ratoires, je ne puis vous promettre<lb/>avant ce délai la réussite complète de<lb/>mon œeuvre.</p>
+        <ab type="head"><lb/>MAMZELLE CROUPION.</ab>
+        <p><lb/>Merci.... Monsieur Dusec a tonnes...<lb/>(ill' ervint sus ses pas), faites-le qui rit...<lb/>qui rit... qui rit...</p>
+        <ab type="head"><lb/>MONSIEUR DISSÉCATUM.</ab>
+        <p><lb/>Oh! qui rit!! je le ferai qui vit. c'est<lb/>déjà bien joli... ce me semble. Vous le<lb/>ferez rire apres, si possible.</p>
+        <ab><lb/>(A suirre).</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.4">
+        <ab><milestone unit="column" n="2"/><lb/>Le v'la, (ill tire sin tchin quervé d' sous In marchand d'lait qui avot promis à inne</ab>
+        <ab type="head"><lb/>BROUETTE LOCALE</ab>
+        <figure/>
+        <p><lb/>In a perdu : In p'tit manteau d'afant<lb/>blanc et in p'tit tchin marron et noir.</p>
+        <p><lb/>In a treuvé: Deux liffes de classse et inne<lb/>clachoire.</p>
+        <figure/>
+        <p><lb/>Y n'a pus d'soris vin l'rue d'Lille, allez.<lb/>criente d'li porter in jomme de cat si<lb/>d'allot fin fir, ses charlets d’in côté et <lb/>p'tit quertin inveuc l'cat d'vin à l'aute ma</p>
+        <p><lb/>Arrivé à l'majon y sonne et y déposes<lb/>quertin à terre pindant qui va servir si<lb/>lait vis-à-vis. Y ervint au d'but d'dem<lb/>minutes et fin fir, y rinte vin l'majon,<lb/>dijant à l'metchenne qui apportot i'jom<lb/>de cat qu'in avot d'mandé! In élèffe l'cou<lb/>verture du quertin et vous n’savez P<lb/>Sus ltemps qui portot sin lait in face, <lb/>farceu avot pris leat et mis inne brique<lb/>lplache.</p>
+        <p><lb/>Cha ch'est d'z"s qui a lat l'marchande<lb/>d'lalt.</p>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Pourmenate au Salon</p>
+        <p rend="heading"><lb/>(Suite).</p>
+        <p><lb/>Boinne nouvelle!!</p>
+        <p><lb/>La Baronne Nathalie de Roschild il<lb/><lb/>donne au Salon pourête tirée à l’toms<lb/>inne aquarelle esplendiffe et signée de<lb/>s'main prope, cha ch'est beau!</p>
+        <p><lb/>Tchi qui gagnera in tableu essin, y pori<lb/>s’vanter d'avoir dubonheur, savez.</p>
+        <p><lb/>Tchi qui veut vir de l'belle et boinne<lb/>peinture qui wette l'Judith d’Humber<lb/>(201), ill' n'a po l'air tinre, ill' devot por<lb/>ter les maronnes inne créature essim<lb/>Ch'n'est po comme l'jeune fille Thébaing<lb/>de Rochegrosse (410), in v'là d’inne risette<lb/>qu'ill' fait... mais qn'ill'a l'air douche?</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Ah! v'là l'tableu d'Charles Roussel<lb/>marate, tes personnaches sont ben grou<lb/>pés, ben campés, ch'est ben l'temps gris<lb/>des bords de la mer à certaines époques<lb/>ch’est in beu tableu. Comme sti d'Desplan<lb/>ques d’où qu'tous les personnaches som<lb/>ben in famille (115̈), comme y dit l'tite, en)<lb/>in peut dire tertus à l'ovrache, y n'a<lb/>qu’au pus p’tit qui œuſfe inveuc des buset-<lb/>tes à s’main. Yvont ben les Tourtchégnos.<lb/>t'nez, wetti l'tableau d'Fouan (154), ins<lb/>truments d’musique, si l'élèfe peut éte <lb/>de sin maite, Monsi Jacquet, qui exposs<lb/>inne Idylle (206), finemint détaillée, l'mafte<lb/>dot ête contint aussi de s'n'élèfe.</p>
+        <p><lb/>V'là les Roubaignos qui moutent d'z'o<lb/>vraches au limereu in, Krabansky inveua<lb/>des tableux d’genre ben vivants, (211 e)<lb/>215). Meurisse qui a inne charmante jeune<lb/><lb/>fille au papillon (275). Cooghe nous mo<lb/><lb/>Vaincu (69 et Armistice (70), qui font arre.)<lb/>ter les visiteurs par d'vant ses deux bons<lb/>hommes si ben indormis, pindant que lpi<lb/>chon y danse l'polka à l'intour de l'lign<lb/>et que l'tchin du cacheu y dort inveuc si<lb/>museu conte l'gite du lapin.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Delescluse a invoï in p'tit vigneron ine<lb/>touré d'accessoires sognis in peut dire, vi<lb/>tous les détails.</p>
+        <p><lb/>Weertz y vint in tete des portraits inveud<lb/>deux p’tits bijoux, manifiques, (395 et 390.<lb/>comme ch’est finemint ovré!</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8"><lb/>Allons, les ceux qui veuttent proftet<lb/>des chefs-d'œufs qui vont êtes mis m<lb/><lb/>tombola qui s'dépêch'tent à printe<lb/>biets pindant qui donne belle.</p>
+        <ab><lb/>(A ouiero)</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170789h</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1863-01-10">1863</date>
+          <idno type="ARK">bd6t51170789h</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170789h</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_lin_0.1"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Samedi 10 Janvier 1863.</dateline>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Conmerciale et Industrielle</p>
+        <ab><lb/>PARAISSANT LES MIS, LCIS EI SAMEDIS.</ab>
+        <p rend="labelled"><milestone unit="column" n="1"/><lb/>Prix des abonnements (payables d'avance):<lb/>d ́e te</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Administration et Rédaction, placedu Palais, 2, à Dijon.<lb/>PROPRIÉTAIRE ET REOAGTECA EN CMEF, ChrleS NOELLAT,<lb/>pés comme nous du pcu de succès obtenu<lb/>par la souscription ouverte au profit des<lb/>ouvriers sans travail, MM. Percire au-<lb/>raient écrit à l'empereur, dit l'indépendance<lb/>belge, pour lui faire part de leurs senti¬<lb/>d'assistance plus efficace et plus moral. Ces<lb/>messieurs voudraient qu'on fit aux ouvriers<lb/>sans travail un prêt de 45 millions de<lb/>francs, à des conditions très douces et<lb/>comme intérét et comme faculté de rem-<lb/>boursement. Dans un pays riche cómme la<lb/>France, on doit trouver facilement une</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>reté u janvier. préscnte des diterences<lb/>importantes sur le mois précédent : dimi¬<lb/>nution du numéraire. 51,000,000 fr.; du<lb/>Trésor, 13.400.000 fr.: augmentation du<lb/>portefeuille. 84.000.000 fr.; des billets,<lb/>43.800.000 fr.; des comptes particuliers.<lb/>15.500,000 fr.; des avances, 20,665,000 f.<lb/>la diminution de l'encaisse, on le voit<lb/>trouve largement sa contre-partie dans<lb/>l'augmentation du portefeuille, qui est<lb/>après tout le vrai chapitre intéressant,<lb/>puisqu'il témoigne de l'activité commer¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ment pour une nouvelle lettre de M. Pré.</p>
+        <p><lb/>du temps. et on lance des décrets pour mo-<lb/>biliser 200 bataillons de la garde natio<lb/>nale: à Rome, on promet des réformes qui<lb/>sont encore à venir ; à Naples. la réaction,<lb/>fomentée par l'or bourbonnien, s'agite et<lb/>Seploie dans ses journaux une licence ex-</p>
+        <p><lb/>niátreié elily est encouragé par les fculles<lb/>réactionnaires. La Gazette de la Croix, or¬<lb/>gane du parti féodal et du droit divin, re-<lb/>garde la victoire de la réaction comme cer.<lb/>taine; elle félicite le roi d'entreprendre en<lb/>1863 une sainte croisade contre la démo-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>par le cabinet des Tuileries; car si le mi¬<lb/>ne tomberait probablement si aux mains du<lb/>M. Bermudez de Castro, nais aux mains<lb/>des personnages que le gouvernement doit</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>confédérés de l'Amérique de venir en An¬<lb/>que le gouvernement français aurait fait de¬<lb/>glais aurait répondu que ses sentiments<lb/>étaient toujours les mêmes, et qu'il restait<lb/>décidé à respecter le principe de non inter</p>
+        <p><lb/>Toulon, à Alger et à Oran et qui formentun<lb/>voir pris la mer du 40 au 15 de ce mois.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_lin_0.1">
+        <p><lb/>ele de M. colo n <lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p><lb/>par la mairie de Dijon, nous nous sommes<lb/>frères de la presse parisienne et départe-<lb/>mentale n'ont pas cru devoir otserver la<lb/>mème réserve. Nous plaçons sous les yeux<lb/>de nos lecteurs les réflexions que leur ont<lb/>suggérées les rigueurs dont nous avons éte</p>
+        <p><lb/>recevoir les monces judieisires que 'on faro-<lb/>Côte- d'Or. n'ayant point reçu des documents<lb/>curiale, a porté ses réclamations dans les bu-<lb/>cune communicntion, à partir de ce jour, ne se¬<lb/>dance facheuse contre laquelle lopinion doit</p>
+        <p><lb/>frère consacre un article spécial à la me-<lb/>sure qui nous a frappés; puis, après avoir<lb/>dit que cette exclusion fournira un nouvel<lb/><lb/>pui de sa théorie de l'impuissance de la</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>tré des insertions légales au profit de son con-<lb/>frère le Honiteur qui les possédait par droit an¬<lb/>ticipé de naissance, se plaignait d'éire égale-<lb/>ment exclu du bénéfice des communications<lb/>municipales faites aux deux autres joprnaux de<lb/>ses réclamoltions contre ces deux mesures éga<lb/>lement peu équitables; quel en est cependant<lb/>le résultat qu'obtient le rédacteur de cette feuil¬<lb/>le? De la préfecture, rien, et de la mairie<lb/>moins encore. Le buresu de l'état civil refuse<lb/>halle, le cours autbentique des grains; le tout<lb/>en vertu d'un ordré spécial, afin quil n'y ait</p>
+        <p><lb/>Prette, et elle sura beau jeu. Abus d'notorité!<lb/>noire coté, et l'on nous fei á nous aussi le</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>accomplit un devoir en ne cessant pas de ré-<lb/>quelle qu'en soit l'inutilité, que celui de l'ad<lb/>ministration quand elle ne prouve sa puissance</p>
+        <p><lb/>frères sur la mesure prise à l'égard du Jouraa;<lb/>de la Cóte d'Or. Y a-t-il une loi d'exception<lb/>cés au bon de l'opinion publique? Les commu¬<lb/>nications intéressant les citoyens ne sont-elles</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>le ministre de l'intérieur sur ces procédés;<lb/>l'égard de certains journaux. Comment pourra-<lb/>t-on dire désormais que la presse est libré en<lb/>France, si MM. les maires s'efforcent de ren¬<lb/>dre ces journaux impossibles en leur soppri-<lb/>mant des communications dont on gratifiera<lb/>ceux de leurs confrères qui jouissent de la pro-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

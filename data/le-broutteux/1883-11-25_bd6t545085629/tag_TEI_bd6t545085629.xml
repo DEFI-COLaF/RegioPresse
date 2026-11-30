@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545085629</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1883-11-25">1883</date>
+          <idno type="ARK">bd6t545085629</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545085629</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_hat_0.8"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Numéro 70. (2me ANNÉE).</fw>
+        <ab><milestone unit="column" n="2"/><lb/>Un Numéro: 10 centimes</ab>
+        <ab><milestone unit="column" n="3"/><lb/>DIMANCHE 25 NOVEMBRE 1883.</ab>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="1"/><lb/><lb/><lb/>AONEE<lb/>« y a des betises<lb/>payables d'avance<lb/>qu'un homme d'esprit<lb/>3mois fr1-50<lb/>acheterait"<lb/>3-0<lb/></p>
+        <figure/>
+        <p rend="heading"><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="styled"><lb/>Administration : FRÈRE-GLORIEUX, Imprimeur, rue de Lille, 18. — Rédaction : Jules WATTEEUW, Grand' Place, 19</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.9">
+        <ab><lb/>Mais pus tard, l'jeune fille dev'nue ma- la, ou ben l'histoire de l'patronne des </ab>
+        <ab type="head"><lb/>STE CATHERINE</ab>
+        <figure/>
+        <p><lb/>Inne boinne fête, bellés Mamzelles!<lb/>Pusque ch'est Ste Catherine, y n'a po<lb/>d'misère de tchanter inveuc l'Tournai-<lb/>sien:</p>
+        <lg>
+          <l><lb/>Ste Catherine ill' est acor la</l>
+          <l><lb/>Qu'ill' s'exerce, qu'ill' s'exerce,</l>
+          <l><lb/>Ste Cathorine ill' est acor la</l>
+          <l><lb/>Qu'ill' s'oxerce à danser la polka.</l>
+        </lg>
+        <p><lb/>Matousse! que les filles y vont faire<lb/>des bellés mennes, cheull' semaine chi, y<lb/>vont fronchi leu bouques pou faire des<lb/><lb/>p’tités risettes et faire d'z’is aussi dou-<lb/>hes que du péninke! Y n'd’a nune de<lb/><lb/>mache à des momints essin.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Aussi, y busitent d’jà, gramint, à chin<lb/>qu'in va leu donner pou cadeau ou ben à<lb/>chin qui vont d'mander!</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Les magasins, d'leu côté, y font des<lb/>tours de forche à tchi qui fera l’pus beu<lb/>étalage, y vont à l’invie l’in sus l’aute.</p>
+        <p><lb/>Les jeunes filles y pass'tent d’vant, in<lb/>wettant et in dijant : mindemêche quo-<lb/>qu'j'arai? et les Mamans, y wettent in<lb/>faijant in greu soupir et in dijant, in eusses<lb/>mêmes : du qui est l’temps!</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Ch'est drôle tout d’même la vie du<lb/>monde, hein? In passe la mitan de s’vie,<lb/>ben souvint, à invier l'aute demitan.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Ch' n’est po la vérité?</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Veyi inne fos : inne jeune fille pour¬<lb/>mener inveuc s'maman, est ce qu'ill' n'est<lb/>po hureuse? Si fait, mais.... y faut<lb/>s'marier, s'faire inne position, et cha<lb/>s’comprind ch'est la vie du monde, essin.<lb/>man, n’busiera po à sin jeune temps,<lb/>sans laichi tcher in p'tit soupir de s'po-<lb/>traine.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>J'dis cha, j'n'in sais po, mais j’pinsse<lb/>que cha dot ête essin.... à vou motte?</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>Allons, allons, Broutteux ch’n’est po<lb/>l’quart d’heure de busï à tout cha.</p>
+        <p><lb/>Ch'est la vérité.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Ebé, essin, crions tertus insonne. Vive<lb/>Ste Catherine!</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>Mais, ch'est qui vont ête fires, cheull'<lb/>semaine,tchan qui vont attinteles serena¬<lb/>des pindant l’nut... les musiciens et les<lb/>chorisses qui vont taper in air in leur<lb/>honneur!</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Et pus, après cha, les boutchets, les<lb/>cadeaux, les tartes!!</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.8"><lb/>Saclé vingt-non de quisse! tcheu<lb/>ducasse.</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Ch'est drôle, c' nom de Catherine, in<lb/>dirot qu’ch’est in nom qui est passé<lb/>d'mode, et d’têfos, y n'est nin pus drôle<lb/>qu'in aute. Par attinte dire, y n'd'a eu<lb/>des fameuses vin l'temps passé :<lb/></p>
+        <p><lb/>Catherine de Médicis, reine de France,<lb/>née en 1519;</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Catherine Mansdotter, reine de Suède,<lb/>en 1549, ch'étot l'fille d’un caporal de la<lb/>garde, ill' a marié l'roi d'Suède Erick<lb/>XIV. Catherine de Bragance, épouse de<lb/><lb/>Charles II ro d’Ingueulterre, in 1661.<lb/>Mais les deux pus arses, cha été Cathe-<lb/>rine Ier impératrice de Russie, femme de<lb/>Pierre-le-Grand et pus Catherine II sur-<lb/>lommée l'Grande. Cheull' chille, che<lb/>n'd’étot inne raite, ill' avot inne tête<lb/>carrée comme in dit, ch'est elle qui a inne<lb/>fos dit : En entrant en Russie je m’étais<lb/>dit: Je régnerai seule ici.</p>
+        <p><lb/>Mais des femmes essin, hureusemint<lb/>qui n'd'a po gramint des parelles. Tcheu<lb/>differince de lire l’histoire d’ches femmes<lb/>jeunes filles, Ste Catherine. Je n’peux po<lb/>chi, rinconter les pus beaux passages,<lb/>mais j’sais toudis qu' les artisses, les pus<lb/>célèbres du monde, les pus grands pein-<lb/>tres, ont volu ertracer l'z'évènemints les<lb/>pus connus de l’lègende de l’Sainte<lb/>Rubens, le Titien, Carrache, Paul Véro-<lb/>nëse, Le Corrége, Léonard de Vinci,<lb/><lb/>Vandyck, etc., ont tertus erprésinté<lb/><lb/>l'Sainte vin leus toiles les pus ermaquabes.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Mais, chin qu’in dit alfos in parlant de<lb/>l'Sainte et qui n'fait po toudis plaiji à les<lb/>filles, ch'est d’coiffer Ste Catherine.</p>
+        <p><lb/>Y n'd'a gramint, qui saittent chin<lb/>qu’cha veut dire, mais qui n’connoittent<lb/>po, du qu’ill' vint cheull' parole. Eh bé,<lb/>accoutez, v’la chin qu' j'ai lu vin in vi<lb/>liffe tout musi :</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Vin l'temps, ch'étot l'usage, tchan<lb/>qu’inne jeune fille s’mariot, d'faire arringi<lb/>ses ch’veux, l’jour de sin mariage, par<lb/>inne de ses amisses, qui désirot in faire<lb/>autant, pasqu’in dijot: que cha portot<lb/>bonheur et qu’in étot seur de marier peu<lb/>d’temps après.</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Ch'est pou cha, qu'in dit qu'inne fille<lb/>qu'ill' attend, pou marier, d'coiffer Ste<lb/><lb/>Catherine ill' attindra lommint, pusque<lb/><lb/>l'Sainte ill' est morte d'pus des siècles in<lb/>éternum.</p>
+        <p rend="styled"><lb/>Vus coperdez, cha la?</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Allons, d’vant s’in d’aller, l'Broutteux<lb/>n'peut quasimint po faire autermint que<lb/>d'tirer sin p'tit complumint à les p'tités<lb/>Mamzelles, ené?</p>
+        <p><lb/>Ebé, accoutez:</p>
+        <lg ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7">
+          <l><lb/>D'une risette sur la mine,</l>
+          <l><lb/>D'un maintion simple et gracieux</l>
+          <l><lb/>De mon regard le plus soyeux.</l>
+          <l><lb/>Je souhaite Sainte Cath'rine,</l>
+          <l><lb/>In’ai ni boutchet ni fieur,</l>
+          <l><lb/>Mais jo l'souhaite d' tout min tcheur.</l>
+        </lg>
+        <ab><lb/>JULES WATTEEUW,</ab>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>A<lb/></ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.7">
+        <ab><milestone unit="column" n="1"/><lb/>Paris, 24 novembre 1883.<lb/>.</ab>
+        <ab type="head"><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL</ab>
+        <ab type="head"><lb/>DU BROUTTEUX.</ab>
+        <figure/>
+        <p><lb/>In erchot d'Pater Note, qui estin voyage<lb/>à Paris, cheull' dépêche:</p>
+        <p ana="#zabanshenas_hat_0.8"><lb/>A l'occasion de l'Ste Catherine, l'minisse<lb/>de la djerre rinvo pou huit jours, à leu<lb/>majon, tous les soldats militaires in<lb/>France et vin les colonies.</p>
+        <p><lb/>Mais qui sont benêches!</p>
+        <ab><lb/>Pater Note.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.6">
+        <head><lb/>IN VOYACHE A PARIS.</head>
+        <head><lb/>Souvenir de l'Exposition.</head>
+        <p rend="labelled"><lb/>(Suite).</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>V'la l'train qui s'in va, tcheu bonheur !...<lb/>in va beteu ête à Tourco. Vive la France!<lb/>Gaston, fais inne mioche attintion; te<lb/>frottes tout l' temps tes pids à min pata¬<lb/>o.</p>
+        <ab type="head"><lb/>GASTON</ab>
+        <p ana="#zabanshenas_wln_0.7"><lb/>De quoi donc.... tu es malade? hein?<lb/>Dis donc Rigaubert. J’ai des bons cigares,<lb/>si tu veux nous allons en griller un, (y<lb/>prind in patchet d'chugares de s'poche).</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Quoqu'ché? te vas feumer, ti, ron¬<lb/>gneux? T'n'as po peur de t'laichi aller vin<lb/>tes marronnes?... Ch’est qu’ichi te n’pora<lb/>po déchinde, saite copagnon!</p>
+        <ab type="head"><lb/>GASTON</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7"><lb/>Allons, donc, j'en ai déjà fumer pus<lb/>d'cinquante, est ce que vous m'prenez<lb/>pour un enfant? (y allume in chugare).</p>
+        <ab type="head"><lb/>IN MONCI (a Rigaubert).</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Ne laissez donc pas fumer cet enfant, il<lb/>va se rendre malade.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Je l'sais ben, Monci, je l'sais ben, y va<lb/>gomir, y est seûr de gomir.... mais vous<lb/>pinsez qui n'a qu’a?... inveuc in oti essin...<lb/>y a alfos j'té des bourlettes de pain vin<lb/>m' n’assitte, pindant in dîner tout intir, à<lb/>l'majon d’sin mon père... in n’a po povu<lb/>faire l'finir. Ch'trot min frère, j'l'ecafotte.</p>
+        <ab type="head"><lb/>L'MONCI</ab>
+        <p><lb/>Je n'compronds pas.... quel singulier<lb/>langage!</p>
+        <ab type="head"><lb/>GASTON</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9"><lb/>Vous ne voyez donc pas qu’c’est un<lb/>Peau Rouge, il parle indien, (y ratire vin<lb/>sin chugare et in loot tchangi d' couleur.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.3">
+        <ab><lb/>doute?</ab>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Te queminches jolimint à printe des<lb/>machés couleurs, saite copagnon.... fais<lb/>attintion à ti; à m'motte que d't'a l'heure y<lb/>va arriver in drôle de spectaque vin tes<lb/>marronnes.</p>
+        <ab type="head"><lb/>GaStON</ab>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.8"><lb/>Allons donc.... c’est... c’est.... rien, ça<lb/>se passera (y met s'tête à l'portire).</p>
+        <ab type="head"><lb/>L'MONCI</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6"><lb/>Voyez vous? le voilà malade et bien<lb/>malade.... est ce votre fils?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Non.</p>
+        <ab type="head"><lb/>L' MONCI</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6"><lb/>C'estun enfant qu'on vous a confié, sans</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Ouais, qu'a Chantilly.</p>
+        <ab type="head"><lb/>L'MONCI</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Et, c'est de cette manière que vous en<lb/>prenez soin? Heureusement que nous<lb/>sommes bientôt arrivés.</p>
+        <ab type="head"><lb/>INNE VISSE MADAME</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Oh! le monstre! on devrait les mettre<lb/>en prison des cruautés pareilles.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Quoqu’y veutent tous ces gins?... J’in<lb/>peux, mi?</p>
+        <ab type="head"><lb/>GASTON</ab>
+        <p><lb/>Ouack !... houp!...rrouack!!</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Te vos, ben, cha?... qu’ te gomis.<lb/>J' l'avos dit qu’cha allot arriver.... Tant<lb/>mi, il ira mi après. Ah ! copagnon, qu'te<lb/>j' tos des bourlettes vin m'n'assitte, j' t'ai<lb/>euch’teur, hein? (y prind Gaston pa<lb/>l'z'orelles et y li met l'tête à l'portire).<lb/>Tin, vas tin train.... p’tit garchonnal.</p>
+        <ab type="head"><lb/>IN IMPLOYI</ab>
+        <p><lb/>Chantilly.... Chantilly....</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Ah! in est arrivé? tcheu bonheur! (y<lb/>déchind, y attrape Gaston pa l'peau du deu<lb/>et y tcheur vin l'gare in criant: sin mon<lb/>onque? du qui est sin mon onque?</p>
+        <ab type="head"><lb/>IN MONCI</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Gaston, mon neveu Gaston, dans quel<lb/>étati</p>
+        <ab type="head"><lb/>GASTON</ab>
+        <p><lb/>Ouack!.... rrouack!</p>
+        <ab type="head"><lb/>RIGAUCERT</ab>
+        <p><lb/>T'nez, v'la vou n'veu... faites attintion<lb/>pasqu’y gomi... j’sus fin contint de n'd'éte<lb/>débarassé... (Et Rigaubert tcheur invo et<lb/>monte vin in aute compartimint).</p>
+        <ab><lb/>(A suivre.)</ab>
+        <p rend="heading"><lb/>BROUETTE LOCALE.</p>
+        <p><lb/>In a perdu : in portemonnaie qui avot d'vin<lb/>puque dix francs, inne douzaine de mouchos<lb/>et in beau tchin d'terre-neuve, noir. Bonne<lb/>récompinse à tchi qui l'racondura.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>In a trouvé : inne brouette, in p’tit porte¬<lb/>monnaie qui avot d'vin inne petite clef, in<lb/>p'tit franc et des p'tités piches.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>In a volé au qu'min des Mottes,</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.7"><lb/>Ya eu bal à quate cotés, y a quate femmes<lb/>qui s'sont plaints d'avoir eu l'danse à leu<lb/>z’hommes.<lb/></p>
+        <p><lb/>Proficiat!</p>
+        <p rend="heading"><lb/>t</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Lundi, au soir, tout l’Rouche-Crox étot in<lb/>ameur, in dijot qu’in avot tué in homme!<lb/>L'police, l'gindarmerie et l'médechin y ont<lb/>couru, et y z'ont trouvé in hommé rétindu sur<lb/>inne paillasse. Apres l'avoir ben tourné et<lb/>ratourné y ont constaté... qui n’avot rin<lb/>ad tut.</p>
+        <p><lb/>Y vaut mi essin, in sait ben.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>L'semaine passée l'Mont-à-Leux étot in fete,<lb/>in faijot l'installation du nouveau tchuré.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>In a jomais vu autant d'gins vin l'endrot, y<lb/>avot gramint d’sociétés d'venues, mais in a<lb/>surtout ermartchi l'musique du Mont-à-Leux<lb/>dirigé par in jeune chef M. Verhelle,qu'in<lb/>peut dire qui a condut cha au fi d'so, ch'est à<lb/>li à faire.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>In a acor erchu cheull' semaine pou les<lb/>malhureuses victimes de Roubaix, inne somme<lb/>de 5 fr. 20 d’un alonyme E. F., et 1 fr. d'un<lb/>braffe soldat, Louis Sandraps, au 75o de ligne<lb/>à Briançon.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>L'Broutteux l'z'ermercie d'tout sin tcheur.</p>
+        <p rend="heading"><lb/>te</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><lb/>»Ce champignon n'était pas vénéneux</ab>
+        <p><lb/>Acore l'z'armenaques:</p>
+        <p rend="labelled"><lb/>« On a trouvé dans une foret de Firming un<lb/>» champignon d’une grosseur monstrueuse.Il<lb/>» pesait de 50 à à 60 kilogrammes, il pouvait<lb/>» abriter une voiture attelée de deux che¬<lb/>» vaux.</p>
+        <p><lb/><lb/>» toute la commune en a mangé, pendant un<lb/>» mois, sans inconvénient. »</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>A vou motte que ch'n'est po inne carome<lb/>cha?</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_pica-1241_0.8">
+        <ab><lb/>A l’Ste Catherine,</ab>
+        <ab type="head"><lb/>VIEUX DICTONS TOURQUENNOIS</ab>
+        <lg>
+          <l><lb/>L'bos prind rachinne.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_wln_0.8"><lb/>Vas toudis, in n'te craint po.</p>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Y faut toudis tourner s'lanque</l>
+          <l><lb/>Sept fos, vin s’bouque, d’vant parler.</l>
+        </lg>
+        <ab><lb/>(A Bve).</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

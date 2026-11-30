@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170798g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1863-01-31">1863</date>
+          <idno type="ARK">bd6t51170798g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170798g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_roa-tara_0.7"><catDesc>Langue « roa-tara » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Samedi 31 Janvier 1863.</dateline>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <ab><lb/>PARAISSANT LES MARDIS, CLeB EI Siols.</ab>
+        <ab><milestone unit="column" n="1"/><lb/>Prix des abonnements (payables d'avance)<lb/><lb/><lb/></ab>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Administration et Rédaction, place du Palais, 2, à Dijon.<lb/>PROPSIETAIRE ET RÉMACTECR EN CHEF, CharleS NOELLAT.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>Chambre des députés de Berlin a voté l'a-<lb/>Le télégraphe nous apprend que le roi refu-<lb/>sera l'adresse. Il faut donc s'attendre à une</p>
+        <p><lb/>déclarée constitué. Elle va nommer un<lb/>président pour un mois, et on pense que la<lb/>najorité des suffrages se portera sur M.</p>
+        <p><lb/>N'ayant pas d'enfants, il aurait choisi pour<lb/>héritier du tròne son neveu. le prioce de<lb/>Coburg, Carary. g ebraeral, roba-<lb/></p>
+        <p><lb/>bellans en Egypte pour remettre au nou-<lb/>veau vice-roi le firman d'investiture. Les<lb/>rapports entre Constantinople et le Caire<lb/>sont très intimes. Le gouvernement turc a<lb/>el de faire de nouveaux enretements.</p>
+        <p><lb/>pand et du Kentucky (deux des Etats oú<lb/>l'esclavage n'est pas aboli) ont refusé, de-<lb/>puis le 4er janvier, de travailler sons sa-<lb/><lb/>laire, prétendant étre libres en vertu de la<lb/>proclamation du président Lincoln. Les<lb/>maitres craignent un sonlèvement et n'osent</p>
+        <p><lb/>position de médiation de M. Drouyn de<lb/>Lhuys: il la regarde comme prématurée<lb/>ucepte. Cest ai notre opinon<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>er au Senat. M. le baron Dopin a dinge<lb/><lb/>roi Guillaume la révolte ameutée à sa portes<lb/><lb/>les monarques protestants et catholiques,<lb/>témoigonge. le clairon qui sonne la charge</p>
+        <p><lb/>ieterre de 1863 ne differe en rien de l'An¬</p>
+        <p><lb/>prétendues réformes élaborées par la cour<lb/>sage le plus carac-</p>
+        <p><lb/>bute, je n'admeis pas et n'ai jamais<lb/><lb/>eles Italiens le droit de réclamer</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>M. Thouvenel a exprimé, en terminans<lb/>l'opinion que le temps parait étre venu de</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Jn orateur s'est levé pour combattre<lb/><lb/>lein qui a poussé le zèle jusqu'a invoquer<lb/>les Pères de l'Eglise, lorsqu'il est avéré</p>
+        <p><lb/>comme ces deux intéréts sont en lutte, il</p>
+        <p><lb/>oté les sepi premiers paragraphes de l'A-<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <p ana="#zabanshenas_roa-tara_0.7"><lb/>Sonnè lectare du projet d'adrese</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>direction des affaires du pays, pour la conserver<lb/>régularité est la plus grande preuve de la sa-<lb/>ecsn pur forpublles et le signe le plus</p>
+        <p rend="labelled"><lb/>associant, tous les gronds traits de voire politi-<lb/>que. Caractérisée au dehors par une loyanté<lb/>lottes civiles, de créer la prospérité par les<lb/>grands travaux publics, de fortifier les insti-<lb/>tutions par la liberté et d'assurer l'économie<lb/>dans les finances par l'abandon spontané de<lb/>l'une de vos prérogatives. Vous nous accordez<lb/>ainsi un reflet de votre popularité et une por</p>
+        <p rend="labelled"><lb/>du Mexique avec deux grandes puissonces dont<lb/>ele de diminuer les elfrts de ls France. Res-<lb/>té seul à poursuivre une stifaction nécessaire,<lb/>Corps législatif n'hésiterait pas à vous secon-<lb/>de cette goerre dons laquelle notre armé et<lb/>notre marine donnent de nouvelles preuves de</p>
+        <p rend="labelled"><lb/>veillante et désintéressée n'oit pas été écoutée<lb/>par les grandes puissances, et nous faisons des<lb/>Ni'eux-mémes devant les maux qu'ils causent.<lb/>Nous ne sourions désirer l'époisement d'un<lb/>pays qui avait su jusqu'ici user de la liberté au</p>
+        <p rend="labelled"><lb/>dune moin ferme la balance egale entre les<lb/>révolution ; vous n'avez pas cessé de protéger<lb/>lai adresser de respectueux conseils. Persévé-<lb/>rez, sire, dans la mème politique qui a déjà<lb/>produit un beureux apsisement dans les esprits</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>cation est toujours l'objet des besoins et des<lb/>rœeux andents du pays. Nous espérons que des<lb/>excedonis de receltes et des économies opérées</p>
+        <p rend="labelled"><lb/>tre Majesté la réforme de certains excès de ré-<lb/>glementation qui paralysent trop souvent lini-<lb/>prit d'association. Les admirubles paroles que<lb/>rous avez récemment prononcées à ce sujel ne<lb/>de ces entraves ne doit pos conduire à un sys-<lb/>réctamions même en fareur des a puie<lb/>des compagnes, si modestes et si dévouées.<lb/>res, de développer la ribilité, de créer ou de<lb/>réparer les edifices communaux, des efforts</p>
+      </div>
+    </body>
+  </text>
+</TEI>

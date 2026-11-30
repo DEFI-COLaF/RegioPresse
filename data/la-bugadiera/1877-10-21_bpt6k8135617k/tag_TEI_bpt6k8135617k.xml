@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Bugadiera</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135617k</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Bugadiera : giournal critic e satiric en lingua nissarda ["puis" giournal nassional nissart]</title>
+          <publisher>[s.n.] (Nice)</publisher>
+          <date when="1877-10-21">1877</date>
+          <idno type="ARK">bpt6k8135617k</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135617k</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_vep_0.7"><catDesc>Langue « vep » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#zabanshenas_vep_0.7"><lb/>Dimeneghe 21 Ottobre 1877.</fw>
+        <fw type="runningTitle"><lb/>6ma Annada — No 105.</fw>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>Tiournal</ab>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Nassional</p>
+        <p><lb/>Pareisse cada Dimenaghe.</p>
+        <p rend="dateline"><lb/>Pareisse cada Dimeneghe.</p>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Sieu SEGURANA — antica Bugadiera,</l>
+          <l><lb/>Sieu la terrour — dai Turc e Musulman;</l>
+          <l><lb/>Viva tougiou — la Nissarda Bandiera;</l>
+          <l><lb/>E per lu trait — hai la massola en man.</l>
+        </lg>
+        <ab><lb/>NICAENA AMAZON<lb/>IRRVENTIBUS TVRCIS OCCVRRIT<lb/>EREPTOQUE<lb/>VEXILLO TRIUMPHUM MERUIT<lb/>NDXLII</ab>
+        <p rend="heading"><lb/>UN NUMERO 10 SENTIMA<milestone unit="column" n="2"/><lb/>PER L'ABOUNAMEN E LA REDASSION<lb/>s'adressar Dess nta de la Caserna, No 1.</p>
+        <p rend="heading"><lb/>UN NUMERO 10 SENTIMA</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.9">
+        <head><lb/>Balletin Politico</head>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>iESSiUS DECAZES E SAINT-CYR</ab>
+        <figure type="decoration"/>
+        <p><lb/>Dimars passat, en la nouostra absensa,<lb/>an--zouave pontifical, De Saint-Cyr, es<lb/>mgut, a l'oura de miégiou, nen menassar<lb/>fun prossés davan lou Tribunal Sivil<lb/> lu article giustamen meritat ch’aven<lb/>ugut l'ounour e lou courage de li adres-<lb/>er; n’ha menassat, en la nouostra<lb/>écensa, de cessar per l'avenir tout attac<lb/>a sieu persouna car n'auria poursuivit,<lb/> ec.</p>
+        <p><lb/>Aven asperat, en van, una segounda<lb/>sita per li dire che non cregnavan nul-<lb/>men la sieu piciouna persounalità.<lb/>spì che l'aven mes a baila non aven<lb/>saugut l'avantage de lou veire e si<lb/>gnan magnificamen de li sieu menassa e<lb/>a sieu billa; se non es estat elut a la<lb/>putassion, es perché lu eletour doù<lb/>fuget-Theniers l'han cresut incapable<lb/>acheu mandat.</p>
+        <p><lb/>D'autra part emparan che moussù De<lb/>aint-Cyr fa courre la vous che moussù<lb/>u duca Decazes non serà validat ; che<lb/>a, per conseghensa, remandat a un<lb/>ouveu tour de scrutin. En achella ma-<lb/>era, l'ex-zou-zou prepara degià lou<lb/> per una segounda lutta che non<lb/>aurà luec. Poù remersiar li vierge de la<lb/>Saletta e de Lourda che non n'aghe trou-<lb/>vat, car l'aurian mes bouonamen a la<lb/>pouorta en li dien :</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>A l'alarga l'ennemic de l'unità Italiana,<lb/>a l'allarga ou zouave pontifical.</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Lou Progrès des Alpes-Maritimes,<lb/>dou 16 courent, ha publicat su d’acheu<lb/>persounage lou lonc article suivent, che<lb/>reproduise 1 sensa crènta, ni gènae ni poû.</p>
+        <ab><lb/>J. B.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>L'ÉLECTION DE PUGET-TAÉNIERS</head>
+        <p><lb/>M. le due D'cizes est élu dans la quatr éma<lb/>circonscripiion d's Alpes-Maritimes et M. de<lb/>Si-Cyr. que le ph ire la Littorel a choisi impru-<lb/>d'nuim ut pour disputer le tercun à ee colo se<lb/>officiel. est battu. Ce succes mo nentané de la<lb/>teartion nous contriste, mais ne nous abat point<lb/>Nous l avions prèvu.</p>
+        <p><lb/>Nous croyo is avoir suffisamment expliqué<lb/>pourquoi nous av us repoussé la candidature de<lb/>M d S.-Cyr-t pourquai nous étions d avis que<lb/>les répub icains pur suite de circonstances dont<lb/>nons ne somes nullement resjuns bles de-<lb/>vairnt se resiguer à une abstention absolue.<lb/>Vamtenant que tonte interpiêt tion p rfile de<lb/>nos intentions est ipossible. nous allons dou-<lb/>ner de notre attitude. que nous ne regrettons<lb/>point. la raison inébranlable.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Nous avous repoussé M. de St-Cyr, non point<lb/>parce qu'il est le plus insigu fiant, le plus inca¬<lb/>pable, le plus nul des candidats; non point.<lb/>parca que le plus humble des travailteurs a au-<lb/>tant de mérite que lui pour faire part e de la re-<lb/>présentation nationale ; non point parce qu'il est<lb/>un fruit sec, complétement sec, de Sorrèze ; non<lb/>point, parce que ses opinions républicaines<lb/>v'ont germé qu au lendemain de la dissolution<lb/>de la Chambre et ne sont qu'un passeport des-<lb/><lb/>tiné a conduire à Versallles sa chétive personne;<lb/>non point, parce que nouveau Rissard de Bellet,<lb/>même plus mèdiocre que ce deraier, i n' urait<lb/>pu dans l'exercice de son mandat, rendre aucua<lb/>service à ses électeurs ; non point parce que<lb/>nous avous assez de députés muets, ralicul s<lb/>qui jouent dans l'issemblèe et les commissins<lb/>le rôte de harengs saurs : non point. en un mot,<lb/>pirce que M de S.-Cyr est un creve de trente<lb/>ans, qui a mis tout simplement ses opinions<lb/>socoo de légitimista à l. mule du jour pouraller<lb/>faire le beau dans les couloirs de Versailles —<lb/>c'en serait vingt fois trop pour avoir en dégont<lb/>sa randidature — mons LAVOVS REPOUSSÉ<lb/>avant tout parce qu'il était CLERICAL.. parce<lb/>que, ses votes à la futuee chambre d vien être<lb/>un appoint de la mnorité réactionnaire dans sa<lb/>guerre à nos libettès civiles</p>
+        <p><lb/>M da St-Cyr vnterait il le retrait da la loi<lb/>cléricale, quia mis los grades littéraires et scien-<lb/>tfiques à la disposiion des facultés des jésuites?</p>
+        <p rend="labelled"><lb/>- NON.</p>
+        <p><lb/>M. de Si-Cyr vot r.i.-il le retrait de la loi<lb/>cléricale sur les amônieis militaires? — NON.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>M. de St-Cyr accorderait il les honneurs d'u-<lb/>sage aux braves, aux savants, morts en libres-<lb/>puseurs ?NON.</p>
+        <p><lb/>Voilà pourquoi nous avons REPOUSSE M. de<lb/>St-Cyr, qui n'a poi t brù é, que nou. sachions,<fw type="digitisation-artefact"><lb/>urce gallica.bnf.fr / Bibliothèques de Marse</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

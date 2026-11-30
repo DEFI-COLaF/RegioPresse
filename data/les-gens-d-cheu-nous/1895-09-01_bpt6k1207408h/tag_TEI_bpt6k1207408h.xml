@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Les Gens d'cheu nous</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k1207408h</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Les Gens d'cheu nous : croquis de J.-E. Sorgel</title>
+          <publisher>[s.n.] (Montendre)</publisher>
+          <date when="1895-09-01">1895</date>
+          <idno type="ARK">bpt6k1207408h</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k1207408h</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Montendre, 1^e Septembre 1895</dateline>
+        <fw type="numbering">Le Numero 20c</fw>
+        <p rend="heading"><lb/>Croquis de J-E. SORGEL</p>
+        <p rend="heading"><lb/>SOUVENIR DES ELECTIONS DU 28 JUILLET 1895</p>
+        <p rend="heading"><lb/>REVERS DE LA MÉDAILLE</p>
+        <figure/>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Fils de g.... olé tout farmé, qu’étou, qu’olé, qu’oya ?, arrive-j'y trop tard<lb/>peur tieu fameux punch ?.... ou bin étou qui z'auriant été battus ?. Oné<lb/><lb/>jamais possibe, y m’aviant dit qui comptiant sur 300 voix de mais qu’o<lb/>fandrait!</p>
+        <p><lb/>Si jamais y m'avant fait v'nit d'si loin peur réun, bin sur qui m'zou<lb/>airant</p>
+        <pb facs="0002.xml"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>NOTRE CONSEILLER D'ARRONDISSEMENT</p>
+        <figure/>
+        <p><lb/>Ole tieu la, qui y a foutu ine piumée au<lb/>grou médecin... et ine rude !!</p>
+        <p rend="heading"><lb/>UN VIEUX DE LA VIELLE</p>
+        <figure/>
+        <p rend="dateline"><lb/>La justice C.M. R.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>UN QUI N'A PAS FROID AUX YEUX</head>
+        <figure/>
+        <p><milestone unit="column" n="2"/><lb/>Homme intègre et loyal, fils de la libre<lb/>pensée, défenseur ardent de la République<lb/>républicaine... tel est le citoyen LEonos</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <dateline><lb/>UNE VICTIME DE ROUMAGE</dateline>
+        <figure>
+          <head><lb/>GRANDEUR ET DÉCADENCE</head>
+        </figure>
+        <p ana="#zabanshenas_fr_0.7"><milestone unit="column" n="3"/><lb/>Vieux lutteur, qui combattrait encore,<lb/>si mais.</p>
+        <figure>
+          <p><lb/>Tonjours jeune de tête et de cœeur.<fw type="digitisation-artefact"><lb/><lb/>que na</fw></p>
+        </figure>
+      </div>
+    </body>
+  </text>
+</TEI>

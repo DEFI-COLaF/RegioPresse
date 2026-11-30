@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511536335</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1847-04-20">1847</date>
+          <idno type="ARK">bd6t511536335</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511536335</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_lat_0.6"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.1"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</ab>
+        <ab><milestone unit="column" n="3"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <ab ana="#zabanshenas_fr_0.7"><milestone unit="column" n="1"/><lb/>La Prusse doit donner en ce moment un singulier spec-</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <p><lb/>tre autel, d'opposer les méthodes aux méthodes, les écoles aux</p>
+        <p><lb/>pour leurs enfans en-<lb/>sins, toutes le<lb/>ous les systèmes, tous les établissemens, toutes e</p>
+        <p><lb/>L'épiscopat maintenu l'unique dépositaire du recrutement de<lb/>instruction du sacerdoce, et secondé par l'Etat, dans cette m</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>erté ne puisse s'exercer que sous la surveillance et la di-<lb/>ortante question. L'averse a commencé et il n'est pas<lb/>abiles maîtres sont plus forts en théorie qu'en pratique.<lb/>les oisifs vont avoir loccasion de lire de bien curieuses</p>
+        <p rend="labelled"><lb/>chambre des députés dans sa séance du 12 avril, porte<lb/>ever en minimum, dans la 3^e classe, à 600 fr.; dans la 2e,</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_frp_0.7"><lb/>la chambre des députés a voté, à une forte majorité, le<lb/>elle qu'elle est, elle rendra d'utiles services non-seulement<lb/>u commerce, mais encore à tous, en attendant qu'on ar-<lb/>rive à la mesure désirée, c'est-à-dire à la réduction de bil-<lb/>ets de 100 fr., alors que le privilége de la banque de Fran¬</p>
+        <p><lb/>iscussion le projet de loi relatif à l'établissement d'un ser-</p>
+        <p><lb/>ositions, la dernière surtout, ont été vivement combat-<lb/><lb/>nes. M. le ministre des finances s'est prononcé pour le<lb/>pnd de la proposition de M. E. de Girardin, que cepen¬</p>
+        <p><lb/>edéfenseurs. La majorité de la commission est défavo-<lb/>out, Guyet-Desfontaines, Edmond Blanc, Debelleyme, Paul<lb/>eGasparin, de la Vallette, Vayson, Hochet et Durand de</p>
+        <p><lb/>ur les douanes ; M. Thiers, entre autres, l'a vivement<lb/>11 voix données à M. Beudin, et 4 à M. Fould. MM. Mar¬<lb/>uis et Calmont ont eu chacun une voix. Les autres com¬<lb/>nissaires nommés sont: dans le 1^er bureau, M. Kœchlin,<lb/>protectioniste modéré, par 20 voix, contre M. Bineau, li¬<lb/>pre-échangiste, et 4 à M. Grandin, prohibitioniste. Dans le<lb/>né contre M. Clapier (de Marseille) libre-échangiste. Dans<lb/> 3. as le 6, M. de Espée contr M. Guthir de</p>
+        <p><lb/>Il parait certain que M. de Broglie est nommé ambassa-<lb/>deur de France à Londres. Nous n'avons pas besoin de dire<lb/>l'importance d'un pareil choix. M. le duc de Broglie est un<lb/>des hommes politiques les plus justement renommés dans<lb/>l'Europe entière. S'il n'a pas l'esprit de ruse qui distin-<lb/>guait à un degré si éminent feu le prince de Talleyrand, il<lb/>a peut être plus de savoir comme homme d'Etat. Le duc de<lb/>Broglie jouit en outre d'une réputation de loyauté qui a<lb/>bien sa valeur, même en diplomatie. Si les bons rapports<lb/>entre la France et l'Angleterre peuvent être renoués, ils le<lb/>seront nécessairement par le successeur de M. de Saint¬<lb/>Aulaire. Nous devons ajouter que M. de Broglie, qui a dé¬<lb/>ja rempli plusieurs missions à Londres, y jouit de la plus<lb/>grande considération parmi les hommes des deux cham¬<lb/>bres, dont un grand nombre compte parmi ses amis dé-</p>
+        <p><lb/>Voici des nouvelles qui, si elles sont vraies, appellent<lb/>toute l'attention et la surveillance du pouvoir. On lit dans</p>
+        <p rend="labelled"><lb/>un complot contre la sûreté de l'Etat aurait été ourdi, dès 1840,<lb/><lb/>dans notre département, aux environs de Condé-sur-Noireau, et<lb/>ses chefs, après s'être ménagé des intelligences dans les départe-<lb/>mens de la Mayenne et de la Sarthe, auraient établi dans ces der¬<lb/>hiers temps, près de Domfront, leur quartier général. Le but de<lb/>cette machination, aussi absurde que coupable, aurait été d'ex¬<lb/>ploiter, au profit de la branche aînée des Bourbons, les crises po¬<lb/>litiques ou sociales que peut amener l’avenir, et de préparer in¬<lb/>cessamment, et dans l'ombre, le retour des membres de cette<lb/>famille. Des émissaires auraient acheté des armes, auraient offert<lb/>et parfois fait accepter à de pauvres ouvriers des rétributions<lb/>mensuelles de 8 ou de 10 fr., en exigeant d’eux la promesse qu’au<lb/>jour fixé, ils feraient cause commune avec la révolte. On dit même<lb/>que, pour compter leurs forces, ces émissaires auraient passé en<lb/>revue leurs affiliés dans des auberges de diverses localités. Ce qui<lb/>paraît certain, c'est que la police a dû surveiller ces manœuvres,<lb/>et qu’il est résulté de ses investigations l’arrestation de quatorze<lb/>individus qui sont aujourd'hui déposés dans la prison de Dom-</p>
+        <p><lb/>Le Journal de Falaise nous apporte, de son côté,<lb/>quelques détails sur ces menées; nous les luj emprun-</p>
+        <p rend="labelled"><lb/>Il n'est question dans Falaise que d'une prétendue conspira-<lb/>tion contre la sûreté de l'Etat qui viendrait d'être découverte aux<lb/>portes de notre arrondissement, et dans laquelle seraient compro¬<lb/>primitivement organisée à Condé et dans ses environs, cette ma¬<lb/>chination se serait hasardée par delà la rivière de l'Orne, et qu'elle<lb/>aurait définitivement établi son quartier général dans un point de<lb/>l'arrondissement de Domfront. Là, dit-on, se poursuit une en-<lb/>quête active et se font journellement de nombreuses perquisitions<lb/>domiciliaires. Déjà même un certain nombre d'arrestations au-</p>
+        <p rend="labelled"><lb/>sieurs jours l'attention publique, quand la nouvelle se répandit<lb/>que la justice était partie de très-grand matin. Les imaginations,<lb/>on le pense bien, ne tardèrent point à rattacher ce départ aux<lb/>bruits qui avaient circulé ; comme cela est d'usage, elles dépassè-<lb/>rent promptement toutes les limites du vraisemblable, et elles s'é¬<lb/>garèrent à ce point que notre plume se refuse à retracer toutes los<lb/>inventions ou les absurdités qui ont été depuis lors colportées.<lb/>Nous laisserons donc de côté ces ridicules ou malveillantes ru¬<lb/>meurs, et toutefois nous dirons que ce soi-disant complot dont<lb/>nous avons parlé semblerait n'être point sans quelque fondement,<lb/>et qu'une opération y relative aurait motivé le déplacement des</p>
+        <p><lb/>On rapporte aussi qu'à propos de certaine soupe qui se<lb/>distribue, dit-on, à Dijon, a certains nécessiteux, on ajoute<lb/>le don d'une brochure à l'éloge du comte de Chambord.<lb/>Cette innocente brochure, dont on recommande vivement<lb/>la lecture, et qui engage d’espérer dans un avenir prochain,<lb/>accuse la dynastie de juillet de l'assassinat du duc de Berry<lb/>par Louvel. — On peut juger du reste par cette infâme<lb/><milestone unit="column" n="4"/><lb/>Rumilly. Dans le 7^e, M. Oger, prohibitioniste, nommé par</p>
+        <figure type="decoration"/>
+        <p><lb/>Il est très-certain aujourd'hui que l'exécution des con-<lb/>damnés de Buzançais avait été prématurément annoncée;<lb/>elle n'a eu lieu que le 16 avril, et non pas le 12, ains<lb/>qu'on l'avait dit. On comprend que nous n'ayons aucun</p>
+        <p><lb/>Baptiste Bienvenu, François Velluet et Louis Michaud à<lb/>monter sur l'échafaud, quand on songe que ces hommes<lb/>ont montré avec préméditation et à plusieurs reprises les<lb/>instincts les plus sanguinaires et qu'ils ont prononcé des<lb/>paroles comme on en entendait en 93 aux portes de la pri-<lb/>son de la Force, lorsqu'on élargissait les aristocrates, on<lb/>ne peut s'empêcher de reconnaître qu'en vue de la sécurité<lb/>générale si outrageusement compromise par la glorification<lb/>de tels actes et de telles doctrines, un exemple sévère était</p>
+        <p><lb/>La diète est ouverte, et l'on connaît maintenant le dis¬<lb/>cours qu'a prononcé le roi de Prusse à l'ouverture de cette<lb/>première session de la diète réunie. Tous les journaux de ce<lb/>jour sont remplis de ce document étendu et remarquable<lb/>sous plus d'un rapport. Ce discours, dit la Presse, paraîtra<lb/>étrange à côté des documens de même nature qui éma-<lb/>nent chaque anuée des trônes constitutionnels de l'Europe.<lb/>Mais il n'en pouvait être autrement. Ici, ce n'est plus le<lb/>membre d'une souveraineté multiple qui vient exposer en<lb/>termes concis, aux pouvoirs co-souverains, les questions<lb/>qui doivent occuper les travaux de leur session annuelle;<lb/>c'est un souverain absolu, ou du moins se croyant tel, au<lb/>moment même où il fait en hésitant un premier pas dans<lb/><lb/>la voie des institutions modernes, c'est un roi législateur<lb/>qui parle, sans l'intermédiaire ou le cortége de ministres<lb/>responsables, à ses sujets, qu'il vient de réunir auprès de<lb/>lui pour le conseiller sur des points déterminés de son gou-<lb/>vernement. Là cù, dans les vieux pays constitutionnels,<lb/>n'apparaît que la fonction, l'homme-roi apparaît tout en¬<lb/>tier. Il parle en son nom, pour lui. Il expose les vues qu'il<lb/>veut imposer à ses auditeurs. Il défend ses théories et dé-<lb/>clare franchement qu'il n'admettra pas qu'on les conteste,<lb/>ni qu'on essaie de faire prévaloir les doctrines opposées.<lb/>Il condamne les idées modernes; il loue avec enthousiasme<lb/>cette vieille constitution anglaise, qu'il paraît avoir prise<lb/>pour modèle, et n'attribue le calme dont nous jouissons<lb/>nous-mêmes, et la paix que nous maintenons en Europe<lb/><lb/>sous l'empire d'une charte constitutionnelle, qu'à la haute<lb/>sagesse du monarque qui préside à nos destinées. Certes,<lb/>c'est un fait remarquable que cette admiration pour le roi<lb/>des Français, si vivement sentie et si vivement exprimée<lb/>par Frédéric-Guillaume IV à l'ouverture de la diète réunie,<lb/>et nul passage de ce long discours ne fait mieux ressortir<lb/>la situation toute spéciale de l'orateur royal qui l'a pro¬</p>
+        <p><lb/>dernes et les chartes écrites, le discours d'ouverture de la<lb/>diete réunie atteste de la part du roi Frédéric Guillaume la<lb/>sollicitude la plus vive et la plus éclairée pour le bien de<lb/>ses Etats. Peut-être eût-il mieux valu ne pas dévoiler les<lb/>inquiétudes que cause au fondateur de l'assemhlée des Etats<lb/><lb/>prussiens, l'opposition que ses idées rencontrent dans l'es-<lb/>prit d'une partie de ses peuples. Il a voulu, sans doute,<lb/>qu'on ne pût s'y tromper et que l'assemblée qui lui doit<lb/>l'existence sût bien qu'il est décidé à ne rien abandonner<lb/>de ses prérogatives. — Ce discours, souvent éloquent, at¬<lb/>teste des préoccupations vives. On sent, en lisant avec un<lb/>intérêt continu, que le roi redoute trop les conséquences<lb/>de la grande œuvre qu'il a entreprise. Peut-être aussi a-t-<lb/>il voulu, par ses énergiques déclarations contre toute con¬<lb/>cession faite aux idées modernes, donner une garantie aux<lb/>susceptibilités de l'Autriche, qui n'a pas vu sans inquiétu-<lb/>troub etrson imiobilite sr adititntielse retentissantes venir</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p rend="labelled"><lb/>Le Recueil des Actes administratifs, n^o 12, contient la<lb/>circulaire suivante adressée à MM. les maires des commu-</p>
+        <p rend="labelled"><lb/>Messieurs, la France célébrera dans quelques jours la fête du<lb/>roi. Le retour de cette solennité nationale rappelle plus vivement<lb/>notre mémoire ce que S. M.. a fait depuis son avénement au<lb/>trône, pour assurer à la fois les avantages de la paix, le repos in¬<lb/>térieur et la sécurité de tous les intérêts. Sa haule sagesse a main<lb/>tenu intact, au milieu des difficultés que nous avons traversées, Ie</p>
+        <p><lb/>in ce moment, Messieurs, une de ces épreuves qu’il est au¬<lb/>dessus de la puissance humaine de prévoir et de conjurer, la<lb/>cherté des subsistances, rend pénible l'existence d'une partie de<lb/>la population. Le cœur du roi en est profondément ému; ce sera<lb/>répondre à ses intentions expresses que de célébrer la fête du 1e<lb/>mai par des actes de bienfaisance et de charité. Tous les frais aux-<lb/>quels auraient pu donner lieu les réjouissances publiques devront</p>
+        <p><lb/>mune, les crédits ouverts pour cette solennité soient affectésà<lb/>des distributions faites en nature aux familles dont les besoins</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Veuillez vous concerter avec l'autorité ecclésiastique en ce qui<lb/>Je recevrai avec un grand intérêt les renseignemens que vous</p>
+        <p><lb/>ez donnée à mes instrac<lb/>adresserez sur la suite que vous aut</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Ce même recueil contient une autre circulaire de M. le<lb/>préfet concernant l'établissement des crêches; elle est ainsi</p>
+        <p rend="labelled"><lb/>«Messieurs les maires, par ma circulaire du 25 septembre 1845,<lb/>insérée au n^o 27, page 166, du Recueil des Actes administratifs,<lb/>j'ai appelé votre attention sur l'utile institution des crêches, et<lb/>vous ai transmis les premiers renseignemens nécessaires pour</p>
+        <p><lb/>même Recueil, vous a annoncé le dépôt à la préfecture et dans<lb/>nombreux documens relatifs à cette institution., qui contient de</p>
+        <pb facs="0002.xml"/>
+        <p><lb/>Je vois avec regret qu’aucune crêche n’est encore établie dans<lb/>la Côte-d'Or, lorsque déjà il en existe dans un certain nombre de<lb/>départemens. J’appelle toute votre sollicitude à cet égard, et<lb/>vous prie d’examiner, de concert avec votre conseil municipal,<lb/>que je vous autoriserais, au besoin, à convoquer à cet effet, et de<lb/>me faire connaître les mesures que vous pourriez prendre pour</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <head><lb/>Mouvement de la population de la ville de Dijon, pour</head>
+        <p><lb/>NAISSANCES : 394 garçons et 356 filles : total 750. Sur</p>
+        <p><lb/>DÉCÉS : 375 hommes et 357 femmes : total, 732. nombre</p>
+        <p><lb/>MARIAGES : 227, dont (1) entre garçons et filles; entre<lb/>garçons et veuves; entre veufs et filles, et entre veufs</p>
+        <p><lb/>MORTS ACCIDENTELLES : 6 , dont 4 hommes et 2 femmeS.</p>
+        <p><lb/>Voici le programme du concert que donneront M. et<lb/>Mme Théodore Hustache, le samedi 24 avril, à 8 heures du</p>
+        <p ana="#zabanshenas_lat_0.6"><lb/>e Hustache et M. Her</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>3. Concerto à grand orchestre, exécuté par M. Théodore Hus-</p>
+        <p rend="labelled"><lb/>exécu-</p>
+        <p><lb/>. vaM. Husache per et M. Théodore Hustache (Mas</p>
+        <p><lb/>On peut s'en procurer à l'avance chez MM. Décailly, libraire<lb/>David, marchand de musique, et chez le bénéficiaire, rue des</p>
+        <p><lb/>Un moyen assez ingénieux de faire la charité, et qui,<lb/>par sa rareté, merite d'être cité, était employé dernière-</p>
+        <p><lb/>Deux poules ayant été tuées ou estropiè́es par M.+*<lb/>dans son jardin, celui-ci les remit au garde-champêtre,<lb/>afin qu’il cherchât à découvrir les propriétaires des délin¬<lb/>quantes. Soit crainte d’un procès, soit amour-propre, mal¬<lb/>gré l'activité du garde, personne ne voulut reconnaître</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>dont les recherches avaient été inutiles, crut devoir les<lb/>faire remettre à M. le maire pour en disposer en faveur</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Ce magistrat, après s'être concerté avec quelques-uns<lb/>des plus notables habitans, décida que la vente en serait<lb/>annoncée à son de caisse, et qu'elle aurait lieu sur la place</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Mais pour que cette vente cût un but vraiment chari-<lb/>table, ces messieurs se cotisèrent chacun pour une somme<lb/>de 35 centimes, et convinrent de surenchérir et d’acheter<lb/>ces poules, pour, après la vente, les donner aux indigens.<lb/>plus, le montant de la cotisation qui fut convertie en bons</p>
+        <p><lb/>Les poules furent aussitôt distribuées aux deux plus<lb/>matheureux indigens de la commune, qui les reçurent,<lb/>en désirant que sa chasse aux poules se renouvelle sou-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>M. le préfet informe MM. les maires des communes<lb/>du département qu’il a fait déposer au bureau de l'admi¬<lb/>nistration générale de la préfecture, dans chaque sous-pré¬<lb/>fecture et aux mairies de Dijon et d'Auxonne, le prospec-<lb/>tus du collége royal militaire de la Flèche pour 1847. Il<lb/>les prie de donner la plus grande publicité à cette instruc-</p>
+        <p><lb/>Les places gratuites ou demi-gratuites seront réservées<lb/>aux familles les plus dénuées de ressources. Les demandes<lb/>de cette nature, accompagnées des pièces désignées dans<lb/>le prospectus, devront lui parvenir avant le 1er août pro¬<lb/>chain, terme de rigueur; mais le certificat d'aptitude devra<lb/>être établi au mois de juillet et renvoye directement, à cette<lb/>époque, par les familles, à M. le ministre de la guerre. Ce<lb/>certificat ne sera delivré que pour les enfans qui possede-<lb/>ront réellement les connaissances exigées en raison de leur<lb/>àge; autrement l’examen qu’ils subiraient à la Flèche, en<lb/>cas de nomination, ferait reconnaître leur défaut d'instruc-<lb/>tion, et les parens auraient fait alors les dépenses d'un</p>
+        <p><lb/>Toute demande de bourse, qui serait adressée directe-<lb/>ment à M. le ministre de la guerre, serait renvoyée à l'au¬<lb/>torité civile ou militaire, selon qu’elle serait formée par<lb/>des personnes appartenant à l'armée ou qui lui seraient</p>
+        <p><lb/>Les assises de la Côte-d'Or s’ouvriront le lundi 3 mai<lb/>prochain, sous la présidence de M. Grasset, conseiller à la<lb/>Cour royale de Dijon, assisté de MM. Jourdheuil et Du-</p>
+        <p rend="labelled"><lb/>vant la faculté de droit de Paris. Nous voyons figurer parmi<lb/>les juges adjoints de ce concours M. de Latournelle, pre¬<lb/>mier président de la cour royale de Dijon et membre de la<lb/>chambre des députés, et M. Serrigny, professeur à la fa¬</p>
+        <p rend="labelled"><lb/>ment celui de la Chasse, arrangé par Henri Bohlman-<lb/>Sauzeau, sur des fanfares excessivement jolies, et d'un effet<lb/>entraînant. Aussi, quand il est accompagné par les deux<lb/>pistons, ce quadrille est irrésistible, et ferait danser les</p>
+        <p rend="labelled"><lb/>« Une neige abondante, poussée par un vent très¬<lb/>vif, n'a cessé de tomber, à Semur, pendant la nuit et une<lb/>partie de la journée du 15 du courant; aussi, à la foire<lb/>de cette ville, qui se tenait le 16, était il venu moins de<lb/>monde et moins de marchandises que de coutume. Cepen¬<lb/>dant les chevaux mis en vente étaient assez nombreux; ou<lb/>en comptait environ 300 dont le prix a varié de 100 fr. à<lb/>650 fr. Il y avait egalement 30 paires de bœufs de trait de<lb/>400 f. à 500 fr. la paire ; 65 vaches de médiocre espèce, de<lb/>90 f. à 140 f. la tête; 50 moutons et brebis restés invendus,<lb/>ainsi que 3 pores gras. Très-peu de pores maigres ont éte<lb/>vendus; il y en avait 90 du prix de 10 francs à 20 francs</p>
+        <p><lb/>On avait amené aux halles 70 doubles décalitres de ble<lb/>à 7 fr. 65 c. le double decalitre, et 36 doubles décalitres<lb/>d'orge vendus à 4 fr. 50 c. Il n'y avait pas d'autres grains.</p>
+        <p><lb/>Le blé, depuis quelque temps, a éprouvé une legère baisse<lb/>ce qui, joint à la belle apparence des récoltes prochaines.<lb/>rassure complétement les classes laborieuses de notre ar-<lb/>rondissement. Que les beaux jours succèdent au mauvais<lb/>temps qui tient avec une persistance désolante, et une bais-</p>
+        <p><lb/>Ce mauvais temps, qui donne des craintes pour la ré¬<lb/>colte des vins, a, depuis trois semaines environ, fait éle-<lb/>ver les prix aux vignerons de notre canton. Espérons en-<lb/>core qu'une série de beaux jours viendra bientôt démen-</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>passablement d'affaires à la foire de Saint-Seine du 15 do<lb/>ce mois, et les marchands étrangers, qui s'y trouvaient en<lb/>assez grand nombre, ont dû être satisfaits de leurs ventes.<lb/>On y avait amené 34 chevaux de trait de 200 fr. à 700 fr<lb/>la tête; 40 jumens de 225 fr. à 650 fr. la tête ; 33 paires de<lb/>bœufs de 200 fr. à 450 fr. la paire; 76 vaches de 75 fr.<lb/>55 fr. la tête ; 35 moutons de 12 à 20 fr. la tête, et 160<lb/>porcs maigres de 12 à 35 fr. Il n'y avait pas de céréales.</p>
+        <p rend="labelled"><lb/>France, préfet de la Côte-d'Or, a accordé une gratification<lb/>de 25 francs aux sieurs Claude Clair, charpentier; Denis<lb/>Guillemard, salarié, qui se sont particulièrement distin¬<lb/>gués dans l'incendie qui a eu lieu, le 24 fevrier dernier, à</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>Lazare Raby, demeurant à Gigny, département de l'Yonne<lb/>a disparu de son domicile depuis le 2 fevrier dernier. MM.<lb/>les maires sont priès de la faire rechercher, et, en cas de<lb/>découverte, de nous en donner avis. Voici le signalement<lb/>de cette femme: Agée de 54 ans, taille moyenne, cheveux<lb/>blonds, bouche enfoncée et sans dents, menton long. Ello<lb/>est vètue d'une robe bleue, mouchoir blanc chiné avec des<lb/>fleurs en bordure, un tablier bleu à carreaux, un béguin</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Le nomme Charles Couvant, demeurant à Darois, a dis¬<lb/>paru du domicite de son père le 4 mars dernier. MM. les<lb/>maires sont pries de le faire rechercher, et, en cas de de-<lb/>couverte, de le faire conduire devant M. le maire de cette<lb/></p>
+        <p><lb/>Voici son signalement: Agé de 14 ans, taille d'un mètre<lb/>20 centimètres, cheveux bionds, sourcils châtains, yeux<lb/>noirs, bouche moyenne, menton rond, visage rond (mar-<lb/>que de petite vérole). Il porte une veste de drap noir, un<lb/>pantalon d'été à raies blanches, une casquette de drap noir</p>
+        <p><lb/>Le nommé Pierre Prévôt, terrassier à Saussy, a disparu<lb/>de son domicile depuis le 18 février dernier. MM. les mai¬<lb/>res sont priés de le faire rechercher, et, en cas de décou-</p>
+        <p><lb/>Voici le signalement de cet individu: Agé de 65 ans, taille<lb/>d’un mètre 85 centimètres, cheveux gris, sourcils châtains,<lb/>front large, nez épaté, bouche grande, menton et figure<lb/>ovales. Marques particulières Il louche et il a un doigt<lb/>coupé à la main gauche, il était vêtu d'un gilet en laine<lb/>raies rouges, un pantalon de droguet bleu, un bonnet de<lb/>coton, un tablier de toile blanche, et il portait des sabots</p>
+        <p rend="labelled"><lb/>de 6 à 8 fr. le double décalitre; le seigle de 3 fr. 50 à 4 fr.</p>
+        <p rend="labelled"><lb/>blées auprès d’une diligence des messageries générales ar<lb/>rêtée devant l’hôtel de la Côte-d'Or, à Semur. Une femme<lb/>inanimée, que l'on venait de descendre de cette voiture,<lb/>était la cause de cette réunion. Cette femme, âgée de 30<lb/>ans, nommée Marie Secrétan, se rendait, accompagnee de<lb/>son frère et de son père, charpentier à Arinthod (Jura)<lb/>dans cette ville, lieu de sa naissance. Atteinte depuis huit<lb/>mois environ d’une maladie de poitrine, elle avait quitté<lb/>Paris dans un état très-alarmant, et, succombant aux fa-<lb/>ligues d’un aussi long voyage, elle était morte dans la</p>
+        <p rend="labelled"><lb/>—On a arrêté à Semur, le 16 de ce mois, un individu se<lb/>disant commis marchand, au moment où il cherchait à ven¬<lb/>dre chez un orfèvre les débris d’un saint-ciboire et de<lb/>chandeliers argentés, ainsi qu’uné bague en or. Le vol,<lb/>commis tout récemment dans l’église de Chailly, où des<lb/>objets semblables ont été enlevés, fait peser de graves soup-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>les bateaux chargés de blés et de farines en destinatio<lb/>pour le commerce de cette ville, seront à port. Ils étaie<lb/>retenus par le débordement de la Saône. Ce renfort d'<lb/>provisionnement ne peut manquer d'entretenir dans les<lb/>faires le calme dont nous jouissons depuis deux semair</p>
+        <p><lb/>pas preneurs. Farines 1re, 88 fr.; 2e, 85; 3^e, 77 à 78;</p>
+        <p><lb/>chargé de 600 pièces de vin destinées au commerce de </p>
+        <p rend="labelled"><lb/>de Verdun, un cadavre qui, malgré son état de décom<lb/>sition très avancée, a été reconnu pour être celui<lb/>nommé Poulet, voiturier, né dans le département de<lb/>Côte-d'Or, et qui s'est accidentellement noyé, le 28 oct</p>
+        <p rend="labelled"><lb/>-Par ordonnance royale du 8 avril courant, M.<lb/>daire, ingénieur en chef, directeur des ponts-et-cha,</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><milestone unit="column" n="1"/><lb/>manquent maintenant dans l'e</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>merce pour entrer dans les habitudes du pays, pour entrer d<lb/>connaissant pas le crédit, jetteraient l’alarme et amèneraient<lb/>crise dans un moment donné. Les circonstances que nous ven<lb/>épreuve à laquelle nous ne devons pas nous exposer de nouves<lb/>est simple: c'est que le papier ne peut circuler qu'à l'intérie<lb/>peut rendre ce service. On prétend que l'emploi des petites c<lb/>feuilles anglaises. Savez-vous ce qu’elles disent? elles publient<lb/>cette mesure, je leur dis : il me serait impossible d’approuver<lb/>qui rendrait mortel l'accès suivant. Je demande pardon à la char<lb/>tante du projet étant celle du chiffre de la coupure, il était<lb/>mon devoir de faire connaitre sur ce point l'opinion du gouverm</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>M. de Rémusat, considérant que la discussion actuelle se pre<lb/>et que rien n’annonce qu’elle doive bientôt se clore, demanu</p>
+        <p><lb/>les plus petites ont été adoptées à l'étranger, et l'on ne compre<lb/>drait pas que ce qui réussit en Angleterre et en Allemagne</p>
+        <p rend="labelled"><lb/>d'abaisser à cent francs la moindre coupure de billets de la ban</p>
+        <p rend="labelled"><lb/>parole pour et contre l'amendement qui</p>
+        <p><lb/>a consenti le gouvernement, et dont voici le texte : — Arti<lb/>France et ses comptoirs, soit pour les banques autorisées da</p>
+        <p><lb/>Cet article est adopté, sauf les mots : « soit pour les bib<lb/>torisées dans les départemens, » sur lesquels M. Lestanquois</p>
+        <p><lb/>Résultat du scrutin de division sur le projet de loi<lb/>banque de France : 260 votans.—Pour, 243.—Contre,</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.1">
+        <p><lb/>M. Émele de Girardin dépose le rapport de la co<lb/>cargée de lexmen de la proposition de M. Glais- co</p>
+      </div>
+    </body>
+  </text>
+</TEI>

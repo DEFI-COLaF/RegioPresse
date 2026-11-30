@@ -1,0 +1,298 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Luzer</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t53902803c</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Luzer</title>
+          <publisher>[s.n.] (Nîmes)</publisher>
+          <date when="1920-04-24">1920</date>
+          <idno type="ARK">bd6t53902803c</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t53902803c</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">français</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.4"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_cat_0.9"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.3"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nci_0.9"><catDesc>Langue « nci » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_vep_0.4"><catDesc>Langue « vep » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_yor_0.3"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0003.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>SYRINX ET MIRLITONS<lb/><lb/>Je t'aime au gai printemps quand je viens, matinal.<lb/>Près de la source claire où l'insecte bourdonne...<lb/>Je t'aime à l'heure triste où le cœur s'abandonne,<lb/>Sous les pourpres clartés d'un coucher automnal.</ab>
+        <figure/>
+        <lg>
+          <l><lb/>J'adore le sentier qui monte et s'échelonne</l>
+          <l><lb/>A travers les grands pins ployés par le mistral,</l>
+          <l><lb/>Jusqu’au sommet du mont où, vestige ancestral,</l>
+          <l><lb/>Découpant le ciel bleu, la Tourmagne rayonne.</l>
+        </lg>
+        <lg ana="#zabanshenas_pica-1241_0.7">
+          <l><lb/>Dans l'endroit familier où j'ai souvent rêvé,</l>
+          <l><lb/>Calme et peu soucieux de risquer un déboire,</l>
+          <l><lb/>Je n'ai jamais conçu de vain projet de gloire....</l>
+        </lg>
+        <p rend="labelled"><lb/>... Philosophe flàneur, de soleil abreuvé,<lb/>Je voudrais, dans la foi d’une âme humble et sereine,<lb/>Renaitre en un lézard et vivre à la Fontaine.</p>
+        <p rend="heading"><lb/>AVTOVR DE</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <figure/>
+        <dateline><lb/>Contre la concurrence.</dateline>
+        <p><lb/>A l'occasion d'une érection de monuments aux mili-<lb/>tants de l'Action française morts en cours de guerre, le<lb/>Cardinal de Cabrières est venu, dimanche dernier, offi-<lb/>cier dans notre ville.</p>
+        <p><lb/>L’annonce de cette visite avait mis en fureur quel-<lb/>ques purs du parti révolutionnaire. Pensez donc ! la<lb/>robe rouge d'un cardinal se promenant dans les rues de<lb/>Nimes, c'était une concurrence déloyale aux emblèmes<lb/>de l'Internationale..</p>
+        <p><lb/>Aussi, des ordres du jour retentissants furent élabo¬<lb/>rés et des invitations faites « à tous les partis de gauche»<lb/>pour manifester contre la présence des amis du roy.»</p>
+        <p><lb/>Que serait-il advenu si la robe rouge du prélat mont<lb/>pelliérain avait fait, au clair soleil, le trajet de la cathé-<lb/>drale au cimetière ? le sang, à son tour, n’aurait-il pas<lb/>rougi les pavés?</p>
+        <p><lb/>Mais il plut dans la matinée de dimanche, et le car-<lb/>dinal fit le trajet en voiture. Il n’y eut donc aucune<lb/>concurrence manifeste aux promenades flambloyantes<lb/><lb/>du mois de mai dernier, et tout ce passa dans le plus<lb/>grand calme</p>
+        <p><lb/>Mais, tout de même, s’il n'avait pas plu si opportuné-<lb/>ment, que n'aurions-nous pas vu ! On peut frémir en y<lb/>songeant.....</p>
+        <p rend="styled"><milestone unit="column" n="2"/><lb/>A la Fontaine.</p>
+        <ab><lb/>JEHAN D'AVRAY.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <head><lb/>Commerce et Industrie</head>
+        <head><lb/>la gazette du lVzer</head>
+        <p><lb/>Une dame allait un de ces jours, place de la Salamandre,<lb/>demander à un dentiste de la séparer d'une molaire qui la<lb/>faisait cruellement souffrir</p>
+        <p><lb/>Au moment d'entrer, elle s'arrêta devant cette inscription<lb/>bizarre placardée sur la porte:</p>
+        <p rend="styled"><lb/>Dents artificielles pour nourrissons.</p>
+        <p><lb/>Comment ! les bambins en bourrelets, en langes, au ber-<lb/><lb/>ceau, ont recours à l'imposture du râtelier postiche — et<lb/>ces petites bouches roses mentent déjà ! Il serait donc<lb/>vrai qu’il n’y a plus d’enfants ?</p>
+        <p><lb/>La dame ne pouvait en croire ses yeux. — Elle entra,<lb/>demanda des explications:</p>
+        <p rend="labelled"><lb/>— C'est très simple, lui répondit le dentiste, avec un<lb/>accent alsacien. Ne savez-vous pas qu'à la première dent de<lb/>Senfant, les parents ont l'habitude de faire un cadeau à la<lb/>nourrice ?</p>
+        <p rend="labelled"><lb/>— Oui, répondit la dame.</p>
+        <p rend="labelled"><lb/>— Eh bien, il y a des bambins chez qui la dentition est<lb/>lente. Pour suppléer aux dents qui se tont attendre — à la<lb/>demande générale des nourrices — j'ai imaginé des dents<lb/>artificielles, dit avec orgueil le dentiste à barbe blanche. En<lb/>voici. Je les ai faites mobiles et à crochets ; — c'est le der-<lb/>nier perfectionnement. — Ainsi, quand une nourrice a trois<lb/>ou quatre nourrissons, — la mème dent peut servir à tous.</p>
+        <ab type="head" ana="#zabanshenas_cat_0.9"><lb/>La voix de la Tour de Constance</ab>
+        <p><lb/>Evoquant le souvenir d'une « Société d’études documen-<lb/>taires et historiques » qui, désireuse de voir clair dans les<lb/>épaisses ténèbres où nous fûmes plongés pendant cinq ans,<lb/>se réunissait, pour frotter des allumettes, à l’hôtel des Socié¬<lb/>tés savantes de la rue Danton, et qui fut dissoute par<lb/>ordre du ministère Briand, dans des conditions inexplicables,<lb/>M. Emile Buré, notre confrère de l'Eclair de Paris, généra-<lb/>lement mieux inspiré, s'est oublié jusqu'à la taxer de bochi-<lb/>philie.</p>
+        <p><lb/>Séverine donne sur son compte de meilleurs renseigne-<lb/>ments dans le dernier numéro des Hommes du Jour.</p>
+        <p><lb/>Ecoutons son éloquente voix avec une particuliére atten-<lb/>tion, quand elle nous parle d'un de nos plus éminents<lb/>compatriotes qui appartint à ce groupement:</p>
+        <p><lb/>« Mais s'il suffisait d’un juste, aux temps bibliques, pour,<lb/>racheter une cité, M. Charles Gide fut ce juste, science<lb/>qu'étaie la plus haute conscience. Sans doute se souvenait-il<lb/>du mot gravé par les oiseaux sur la margelle du puits d’aéra-<lb/>tion de la Tour des Femmes, à Aigues-Mortes : « Résister !».<lb/>Ici comme là bas, jadis, aux temps des Dragonnades, c'était<lb/>dêtendre, contre le dogme, la liberté de libre examen ».</p>
+        <p rend="labelled"><lb/>Né à Uzès, longtemps professeur d'économie politique à<lb/>la Faculté de Droit de Montpellier, M. Charles Gide est<lb/>le fondateur d'une école de coopérateurs qui, dans le monde<lb/>entier, est connue sous le nom d'« Ecole de Nimes».<lb/></p>
+        <ab><lb/>Signalement<lb/></ab>
+        <p><lb/>Dimanche, dans l'après-midi, un notable espagnol, de<lb/>passage dans notre ville, s’en fut au siège de l'Union tau¬<lb/>rine pour demander l'adresse du Senor Audry, célèbre dans<lb/>toute la Péninsule par son titre de Président de la Fédéra-<lb/>tion des Sociétés taurines de France, Navarre et Roussillon.</p>
+        <p rend="labelled"><lb/>— Audry, lui répondit aimablement un ami du Luzer qui,<lb/>par aventure, se trouvait là, il est certainement au Café de la<lb/>Poste de ces heures-ci ; vous le reconnaitrez facilement :<lb/>c'est un grand, maigre, sec...</p>
+        <ab ana="#zabanshenas_nci_0.9"><lb/>TUTTI QUANTI.<fw type="digitisation-artefact"><lb/>urce gallian./Biblotèue</fw></ab>
+        <pb facs="0004.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>HuRLuBERLurETTES</head>
+        <figure/>
+        <p rend="styled"><lb/>Chez les Croquants.</p>
+        <p><lb/>Ils empoisonnaient le bon peuple de France, les<lb/>Empereurs de la Bistrouille : c'était un vomissement<lb/>général.</p>
+        <p><lb/>Même à 4 francs l'hectolitre, on n'en voulait plus de<lb/>leur mixture!</p>
+        <p><lb/>Ils criaient comme des putois, les bras levés au cièl,<lb/>et pleuraient leur misère.</p>
+        <p><lb/>Alors surgit Marcellin Albert!</p>
+        <p><lb/>Ce Pierre l'Ermite d'une nouvelle croisade, luttait<lb/><lb/>pour les petits propriétaires honnêtes, les seuls intéres-<lb/>sants : ce furent les gros fraudeurs, toujours malins,<lb/>qui profitèrent du mouvement.</p>
+        <p><lb/>Plus haut que les autres, ils clamaient : «Sus aux<lb/>fraudeurs ! » et processionnèrent, dans toutes les gran¬<lb/><lb/>des cités vinicoles, des croustets piqués au haut d'une<lb/>perche, en guise de Labarum.</p>
+        <p><lb/>Ceei se passait en juin 1907: c'était lamentable et<lb/>grotesque.</p>
+        <p><lb/>Le gouvernement s'émut, le Tigre ricana et la comé-<lb/>die finit en tragédie, à Narbonne, par une fusillade.</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>C'est de l'histoire locale et, malheureusement vécue.</p>
+        <p><lb/>A la suite de ces évènements habilement exploités,<lb/>la faveur publique, cette càtin, consolidait et consacrait<lb/>la fortune d'un politicien et le pauvre Marcellin Albert<lb/>etait jeté dans les oubliettes par ceux là même qu’i<lb/>avait enrichis.</p>
+        <p><lb/>Qu'’est-il deyenu ? Je n’en sais rien.</p>
+        <p><lb/>Il méritait, cependant, un tout autre traitement le<lb/>Rédempteur, car lui, du moins, fut de bonne foi.</p>
+        <p rend="styled"><lb/>..</p>
+        <p><lb/>Je revivais cette époque l'autre lundi, jour de Bourse,<lb/>au milieu de cette foule bourdonnante et combien<lb/>encombrante des pauvres bougres d'autrefois, mués<lb/>aujourd'hui, en gens d’affaires très habiles et très cossus.</p>
+        <p><lb/>Jugez donc ! Ils vendent 120 francs un hectolitre qui<lb/>leur revient à 50 francs. Ils appellent ça: «Faire du<lb/>commerce ».</p>
+        <p><lb/>Et maintenant, les pauvres hères, devenus insolents<lb/>comme des parvenus, vous écrasent de leur suffisance<lb/>et de leurs prétentions, quand ce n'est pas avec leur<lb/>automobile.</p>
+        <p><lb/>Ils nous font payer le pinard 32 sous le litre, les<lb/>malheureux!</p>
+        <p><lb/>Tout de même ce m'est une satisfaction de dire,<lb/>en buvant de l'eau : (l'Eau pure pour tous ! o Bauquier!)<lb/>ils sont devenus riches ; mais ils sont bien restés<lb/>croquants.</p>
+        <ab><milestone unit="column" n="1"/><lb/>тока</ab>
+        <ab><milestone unit="column" n="2"/><lb/>LUZER-CINÉMA</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.4 #zabanshenas_frp_0.6">
+        <p><lb/>ILES RAYONS DANS LA NUIT"<lb/>Cinécrttuque en 52 épisodes<lb/>1" Episode : LE DOCMENT</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>Quelques savants en us ont déjà parlé du rôle social<lb/>important que le Cinéma pourrait jouer tant au point<lb/>de vue de l'instruction que de la moralisatiou des masses.</p>
+        <p><lb/>Nous ne discuterons pas. Nous n’avons, au Luzer,<lb/>ni les grosses bésicles, ni la barbe chenue, ni le cràne<lb/>ivoirin qu'il convient d'arborer dans une controverse<lb/>aussi grave.</p>
+        <p><lb/>Nous nous bornons à faire une constatation curieuse:</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Les films dits documentaires, qu'ils représentent la<lb/>vie amoureuse des céphalopodes, la culture de la mor¬<lb/>tadelle, la fabrication des vases de nuit dans le Caucase<lb/>ou un voyage en funiculaire dans les sapins de l’Hel-<lb/>vétie, passent, toujours, en lever du rideau ! C'est le<lb/>moment où, dans les ténèbres de la salle, les specta-<lb/>teurs cherchent leurs places, à tàtons... Brouhaha.<lb/>Petits cris :« Faites entention, grand bête ! » — Aïe !..<lb/>mes pieds !.. — « On n'a pas idée d'être si gros ! »—<lb/>Assis !... Assis !... » Quelques noms d'oiseaux, par-<lb/>fois quelques giffles... Ça y est ! Tout le monde est<lb/>casé. . et la lumière se rallume! Le premier film est<lb/>fini et personne n'a rien vu!</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Tenez, un jour, on donnait: «Petits métiers parisiens:<lb/>les faux-monnayeurs. » A part quelques frisés de la<lb/>Consolation, qui ouvraient sur l'écran des yeux ronds<lb/>comme des hublots et achevaient leur éducation tech-<lb/>nique, personne, dans la foule bruyante qui s'installait,<lb/>ne regardait le carré de toile blanche. On y donnait<lb/>pourtant le moyen de reconnaitre une bonne pièce<lb/>d'une mauvaise... Personne n'aura profité de la lumi-<lb/>neuse explication. Il est vrai que, gràce aux si artisti-<lb/>ques et si séduisantes coupures de la Chambre de<lb/>Commerce, la question ne préoccupe plus guère les<lb/>Nimois!</p>
+        <p><lb/>Je fis part, tout de même, de mes réflexions, au direc-<lb/>teur de l'Etablissement. « Pourquoi donc, insinuai-je,<lb/>au lieu de passer les films documentaires au début de la<lb/>séance, ne les passez-vous pas en fin de programme ?»</p>
+        <p rend="labelled"><lb/>— « Vous êtes malin, vous ! me répondit aimable-<lb/>ment l'impresario, en m'envoyant en plein visage une<lb/>bouffée bleuàtre de son éternel brésil .. Je n'aurais<lb/>que ca à faire pour que tout le monde fiche le camp !»</p>
+        <p><lb/>Depuis, je suis fixé sur la faveur dont jouissent, au-<lb/>près des masses, les films documentaires et instructifs.</p>
+        <ab><lb/>Fin du Premier épisode.</ab>
+        <p rend="styled"><lb/>(Lire la suite dans le LUZER de la semaine prochaine)</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.7 #zabanshenas_vep_0.4">
+        <ab>
+          <stamp><lb/>nnnnnnnenen<lb/>BONSOIR<lb/>N'oubliez pas vos cannes,<lb/>parapiuies, corsets,<lb/>chaussettes, etc.<lb/></stamp>
+        </ab>
+        <pb facs="0005.xml"/>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <head><lb/>Les LETTRES et les</head>
+        <p rend="styled"><lb/>A propos du Concours pour le Monument<lb/>aux Morts de la grande guerre</p>
+        <p><lb/>Les essais d'embellissement d'une villé vont, d'ordinaire.<lb/>à l'encontre du but poursuivi : Bernard Lazare, Révoil et<lb/>le famreux ilot des cygnes me dispensent d'insister.</p>
+        <p><lb/>Aussi ne vois-je pas bien la place du futur monument aux<lb/>morts.</p>
+        <p><lb/>La Fontaine sera épargnée et cette assurance vaut bien<lb/>quelque chose ; mais il ne faudrait cependant pas le ficher,<lb/>comme certains le proposent, sur le Serre du Diable. Cet<lb/>éloignèment est, au premier chef, irrespectueux: il ne man-<lb/><lb/>querait plus qu'un funiculaire.</p>
+        <p><lb/>Il est plus lacile de critiquer, j'en conviens, que de trouver<lb/>l'emplacement convenable, mais ne pourrait-on pas laisser<lb/>ce soin aux concurrents ? A moins de le faire en carton<lb/>pâte et démontable pour contenter tout le monde.<lb/></p>
+        <p><lb/>Ces préoccupations ne sont pas seules à solliciter l'atten-<lb/>tion des membres du Comité ; leurs nuits sont peuplées de<lb/>visions esthétiques : certains souhaitent un obélisque, d’au¬<lb/>tres un are-de-triomphe : le plus grand nombre rève d'une<lb/>transposition colonniforme de nos monuments romains, et<lb/>notre adjoint-poete évoque, avec des trémolos dans la voix,<lb/>une silhouette antique sur le fond empourpré du soleil<lb/>couchant.</p>
+        <p><lb/>Ainsi, sur toutes ces questions, l'accord est loin d'être<lb/>fait ; mais il s'est trouvé, en revanche, une majorité impo¬<lb/>sante pour museler, dès le début, tous les efforts de pensée<lb/>des candidats : je veux parler de l'obligation d'inscrire sur<lb/><lb/>une des parties du monument. 2300 noms. Ce chiffre respec-<lb/>table nécessite une surface d'environ 250 mètres carrés.</p>
+        <p><lb/>Si j'étais membre influent du Comité, j'essaierais de faire<lb/>disparaitre du règlement une telle clause qui range le con¬<lb/>cours dans la catégorie des entreprises de lettes gravées et<lb/>si j'arrivais à convaincre mes collègues, je les prierais de<lb/>signer avec moi la lettre suivante:</p>
+        <quote><lb/>« Monsieur Bartholomé, sculpteur.</quote>
+        <p rend="labelled"><lb/>«Votre talent noble et recueilli nous parait convenir par¬<lb/>» ticulièrement pour la sculpture funéraire.</p>
+        <p rend="labelled"><lb/>» Nous disposons de 250,000 francs pour élever un<lb/>» monument à la mémoire des enfants de Nimes morts<lb/>» pour la France.</p>
+        <p><lb/>» Vous chargeriez-vous de son exécution?</p>
+        <p rend="labelled"><lb/>» Nous attendons très impatiemment votre réponse,<lb/>» etc., etc...»</p>
+        <p><lb/>Mais si le désir des familles de nos héros, désir très légi-<lb/>time de voir figurer leurs noms sur d'immenses stèles triom<lb/>phait. Je proposerais alors de limiter le concours aux seuls<lb/>artistes nimois, car, dès que l'on abandonne les hautes visées<lb/>artistiques, le risque étant léger, il est naturel d'encourager<lb/>ses concitoyens.</p>
+        <p><lb/>Comme compensation, si l'œuvre était vraiement mauvaise,<lb/>nous aurions le plaisir d'avoir son auteur sous la main pour<lb/>lui faire de quotidiens et amers reproches.</p>
+        <ab><lb/>Le Peintre Roybet.</ab>
+        <p><lb/>Le peintre Roybet, qui vient de mourir à Paris, à l'âge<lb/>honorable de 80 ans, avait jadis vu le jour dans notre dépar-<lb/>tement, à Uzès, nous assure le Larousse.</p>
+        <p><lb/>Mais combien peu, parmi nos concitoyens, connaissent ce<lb/>détail. Roybet ne faisait jamais état de son origine méridio-<lb/>nale, ne revenait plus dans son pays d’origine, auquel, du<lb/>reste, il n'a fait aucune place dans son œeuvre.</p>
+        <p><milestone unit="column" n="1"/><lb/>Un jour, des Méridionaux, installés à Paris, curent connais-<lb/>sance des origines uzétiennes de Roybet et voulurent, à ce titre,<lb/>Qui offrir la présidence d'un des diners traditionnels de la<lb/>Brandade.</p>
+        <p><lb/>Notre confrère Maurice Gaussorgues fut chargé de l'invita-<lb/>tation.</p>
+        <p rend="labelled"><lb/>— « Mais je n'ai aucun titre pour présider votre banquet»,<lb/>se récria d'abord Roybet.</p>
+        <p rend="labelled"><lb/>— Pardon, maitre, insista Gaussorgues, vous comptez par-<lb/>mi nos concitoyens illustres ; vous êtes né à Uzès, la plus<lb/>pittoresque des sous-préfectures du Gard.</p>
+        <p rend="labelled"><lb/>—. Ma foi! c'est peut-être vrai, reprit Roybet en souriant,<lb/>mais il y a si longtemps que je ne m'en souviens plus ».</p>
+        <p><lb/>Malgré cette irrévérencieuse boutade, le peintre céda aux<lb/>sollicitations des «brandadiers », présida leur banquet et com-<lb/>posa mème un dessin pour le menu.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <figure/>
+        <p rend="heading"><lb/>Bulletin Galant</p>
+        <p rend="heading" ana="#zabanshenas_nrm_0.9"><lb/>Du temps que les calvinlstes</p>
+        <p rend="labelled"><lb/>«Les Mémoires de Mme du Noyer », délurée huguenote du<lb/>dix-huitième siècle, qui viennent de paraitre à la librairie<lb/>Fontmoing, inspirent, dans le dernier numéro du « Mercure<lb/>de France », à un homonyme du député du Gard, M. Emile<lb/>Magne, ces savoureuses réflexions<lb/></p>
+        <p rend="heading"><lb/>et leurs progénitures étaient folastres.</p>
+        <p rend="labelled"><lb/>« Mme du Noyer (Marguerite Petit) fut une aimable et<lb/>charmante femme. Elle naquit à Nimes, vers l'an 1663, d’une<lb/>famille protestante honorable. Le soleil du Midi parait lui<lb/>avoir communiqué une gaieté durable et on ne sait quelle<lb/>pente à la folie. Claustrée par les sbires de Louis XIV dans<lb/>un couvent, elle abjura par surprise et dut, par force, épou-<lb/>ser M. du Noyer, capitaine au régiment de Toulouse. Elle<lb/>ne s'accorda point avec ce dernier qu'elle abandonna, après<lb/>quelques années de mariage, lui laissant ses biens restitués<lb/>par le roi et emmienant, dans sa course vagabonde, ses deux<lb/>filles Anne-Marguerite et Olympe. Après avoir parcouru la<lb/>Suisse, l'Angleterre, la Belgique, la Hollande, elle se fixa à<lb/><lb/>La Haye où, pour subsister, elle publia divers journaux sa-<lb/>tiriques dont Le Lardon et La Quintescence et des Lettres<lb/>historiques et galantes.</p>
+        <p rend="labelled"><lb/>« Mme du Noyer narre l'interminable histoire des mariages<lb/>de ses filles. La première, Anne-Marguerite, épousa une sorte<lb/>d'aigrefin, licutenant de cavalerie, nommé Constantin, lequel<lb/><lb/>vécut aux crochets de sa belle-mère et lassa rapidement la<lb/>patience de sa trépidante épouse. La seconde, Olympe, ou<lb/>plus familièrement Pimpette, à quinze ans, s’amouracha de<lb/>Jean Cavalier, chef des camisards, ancien mitron, venu en<lb/>Hollande pour y chercher quelques dupes. C'était, au dire<lb/>de Mme du Noyer, un filou qui, promettant sans cesse le<lb/><lb/>mariage, jouissait de la fille et ruinait la mère. Entre temps<lb/>Pimpette, dont le tempérament était chaleureux, s'accorda<lb/>la douceur d'aimer le jeune Voltaire, qui voyageait en Hollan¬<lb/>de ».</p>
+        <p><lb/>Nous n'avons rien à ajouter, sinon qu'à souhaiter que les<lb/>administrateurs du musée Jean Cavalier souscrivent l'achat<lb/>d'un exemplaire des « Mémoires de Mme du Noyer » pour<lb/>l'édification des visiteurs.</p>
+        <ab><milestone unit="column" n="2"/><lb/>LABROSSE.<fw type="digitisation-artefact"><lb/>me<lb/>r/</fw></ab>
+        <pb facs="0006.xml"/>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>RIDEAV<lb/>LE TROV</p>
+        <figure/>
+        <ab><lb/>.</ab>
+        <p rend="heading"><lb/>L'Association des Concerts populaires</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le précieux Fais ce qui te plaît, de Rabelais, est une<lb/>invite charmante en méme temps que le meilleur prin¬<lb/>cipe du journalisme. La rédaction du Luzer a adopté<lb/>ce dictamen et s'en trouve bien. Les lecteurs du Luser<lb/>aussi, car ils sont assurés de lire des articles qu'on a<lb/>pris plaisir à écrire. C’est un grand point.</p>
+        <p><lb/>Grâce à quoi j'ai pu revendiquer le privilège de par¬<lb/>ler de - l'Association des Concerts populaires » et do<lb/>sa séance musicale de samedi dernier.</p>
+        <p><lb/>On appelle ces sortes d'articles des comptes-rendus.<lb/>Or, le mot et la chose qu’il signifie ne m’ont jamais plu.<lb/>Je n'ai pas du tout l'intention de commenter, avec<lb/>approbations de convenance et remarques techniques<lb/>appropriées, chaque numéro du programme. Je souhaite<lb/>simplement parler de cette manifestation musicale de<lb/>telle façon qu'on regrette de n'y avoir pas assisté et<lb/>qu'on s'en promette le plaisir pour le jour où elle se<lb/>renouvellera.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les organisateurs, MM. Reille et Gilly, sont parvenus<lb/>à mettre sur pied la chose la plus utile et la plus<lb/>aimable qui soit : Une association d'artistes de profes-<lb/>sion et d'artistes de sentiment,capables et heureux de<lb/>consacrer leurs loisirs à la belle musique. C'est un<lb/>résultat si remarquable et, il fant bien le dire, telle-<lb/>ment inattendu, que ma première impression est un<lb/>étonnement charmé.</p>
+        <p><lb/>Nous voilà donc riches d’un instrument de joies<lb/>artistiques, établi non pas pour quelques dilettanti,<lb/>jaloux de leurs connaissances spéciales, mais pour tout<lb/>le monde. Cette richesse, je l’aflirme, est inappréciable.<lb/>Je citais en public il y a quelques jours, une phase de<lb/>Taine ; « L'art manifeste ce qu’il y á de supérieur et<lb/>le manifeste à tous ». Il n’est pas bon de s'éloigner<lb/>de cette vérité et voilà trop longtemps qu'on s'en éloi-<lb/>gne de parti-pris, si bien que le public de moyenne<lb/><lb/>culture artistique a fini par faire son deuil de ce qu'on<lb/>appelle l'art élevé et s'en tient aux vulgarités musica-<lb/>les que, sur la foi d'un préjugé, il estime à sa portée.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Or,le beau sous toutes ses formes, est à la portée de<lb/>tous. Mais pour l'atteindre, il ne faut pas s’ingénier à le<lb/>fuir. Et pour qu'on se décide à ne pas le fuir, il faut<lb/>que des gens courageux s'imposent la tàche de le réa¬<lb/>liser et celle, plus ardue encore, d’y appeler tout le<lb/>monde en l’offrant en nombre pour un prix très<lb/>minime. Il y a là une part de dévouement et de fer-<lb/>veur qu’il est honorable et juste de signaler.</p>
+        <p><lb/>Je sais bien qu’au début, certains numéros du pro¬<lb/>gramme, et probablement les plus beaux, provoqueront<lb/><lb/>des baillements, parce que ceux qu’on appelle les non¬<lb/>nitiés n'ont pas encore le courage de s'intéresser à ce<lb/>qu'ils ont l'air d'écouter. Prenons la « sonate à Kreut-<lb/>zer », par exemple, si savamment interprétée et avec<lb/>tant d'âme par M. et Mlle Bourrély. Si je disais qu'elle<lb/><lb/>a profondément touché tous les auditeurs, on m'accu-<lb/>serait à bon droit de parler pour ne rien dire. Mais<lb/><lb/><lb/>l'éducation collective ne se fait pas en une soirée. Il en<lb/>faudra bien d'autres avant que tout l'auditoire tressaille<lb/>d'admiration émue, en écoutant de grandes pages musi¬<lb/><lb/>cales jouées comme elles le furent samedi. Je ne doute<lb/>pas de la patience, de l'opiniâtreté et du courage de<lb/>« l'Association des Concerts populaires». Mais ces sortes<lb/>d'entreprises supérieures ne peuvent vivre que de<lb/>l’attention, de la sympathie et du concours pécuniaire<lb/>de tous. Et je pense que les grands organisateurs<lb/>publics et privés seraient bien inspirés en soutenant de<lb/>subventions occasionnelles et périodiques l'effort qui<lb/>vient d’être si superbement tenté. Pour mieux dire, ils<lb/>le doivent.</p>
+        <p><lb/>Aux concerts de « l'Association des Concerts popu¬<lb/>laires », si l'on est artiste par quelque côté, on se sent<lb/>chez soi, à cause du choix très noble des chefs-d’œuvre,<lb/>à cause du respect qu’on y sent de la pensée des mai¬<lb/>tres et du scrupule de l'exécution ; à cause surtout du<lb/><lb/>soin qu'on y prend d'éviter l'effet et de tout donner à<lb/>l’émotion véritable, à la sincérité.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>M. Reille, et je l’en félicite, prend la précaution de<lb/>commenter à l'avance,très clairement, les œuvres jouées.<lb/>Il n’y a pas de meilleure méthode d’enseignement<lb/>populaire, puisque,à l'audition, le public sait pourquoi,<lb/>dans quel sentiment, les beaux ensembles vocaux<lb/>comme ceux des - matelots », du « Ruisseau » et du</p>
+        <p><lb/>« Madrigal » de Fauré, le séduisent.</p>
+        <p><lb/>Tous les bons ouvriers d'une telle entreprise sont<lb/>à citer et je regrette de ne pouvoir le faire. Cependant<lb/>je considèrerais cet article comme fâcheusement incom-<lb/>plet si je ne donnais, à côté des noms de M. et Mlle<lb/>Bourrély, celui de Mlle L. Fabrègue, dont le timbre<lb/>vocal et le sens du style sont à signaler, celui aussi de<lb/>Mme Teyssèdre qu'on est assuré d'avoir à écrire chaque<lb/>fois qu'il s'agit d'une belle manifestation musicale.</p>
+        <ab><lb/>A. ELOY-VINCENT.</ab>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>ET DES MAINS</head>
+        <head><lb/>La pluie arrête le sport.</head>
+        <p><lb/>Les dieux lares, irrités probablement par son attitude<lb/>dans une affaire récente, ont infligé dimanche dernier<lb/>au Sporting Club sa première défaite atmosphérique de<lb/><lb/>la saison.</p>
+        <p><lb/>Sur le terrain, mué en patinoire de la rue Jeu de Mail,<lb/>aucune rencontre n'a pu avoir lieu. Et, chose qu'on<lb/>n’avait, depuis octobre, jamais vue, le trésorier a du<lb/>ouvrir sa caisse dimanche soir, non pour y enfermer la<lb/>belle recette coutumière, mais pour y puiser le mon¬<lb/>tant de l'indemnité promise aux énigmatiques Sports<lb/><lb/>Athlétiques Provençaux.<lb/></p>
+        <p><lb/>Quels regrets douloureux d’être allé chercher ces<lb/>Marseillais qu'il a fallu payer très cher pour un voyage<lb/>à l'œil quand on avait sous la main un club qui ne<lb/>demandait aucune indemnité</p>
+        <p><lb/>Les éléments seraient-ils plus raisonnables que les<lb/>gens?</p>
+        <ab><lb/>La galerie des pontifes.</ab>
+        <p><lb/>Pour avoir, comme secrétaire de la commission<lb/>d’association de son club, mis sur pied le brillant ca¬<lb/>lendrier de football que tout le monde a pu voir se dé-<lb/>rouler cet hiver, le voilà promu à de plus hautes fonc-<lb/>tions, et c’est avec une évidente satisfaction que ceux<lb/>qui se contentent d’un superficiel examen des choses<lb/>l'ont vu ajouter le qualificatif de général à son ancien<lb/>titre.</p>
+        <p><lb/>Mais les esprits chagrins sont moins satisfaits. Ils lui<lb/>reprochent d'avoir une tendance caractérisée à bourrer</p>
+        <pb facs="0007.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/><lb/>Le Gérant: F. TRASSY</ab>
+        <p><milestone unit="column" n="2"/><lb/>Finalement les jeunes l'ont emporté Et ceci montre.<lb/>irréfutablement, le caractère novateur du sport, puisque<lb/>dans les milieux sportifs, l'intransigeance, qu'en d'au¬<lb/>tres catégories sociales on prète aux « vieilles barbes »<lb/>est devenue l'apanage des jeunes cerveaux</p>
+        <ab><lb/>IDÉAL–TAILLEUR<lb/>Rue Général-Perrier<lb/>NIMES</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.3">
+        <ab><lb/>Dépôts de Titres et location</ab>
+        <ab type="head"><lb/>Tennis double ou tennis simples.</ab>
+        <ab type="head"><lb/>SOCIÉté MaRSEILLAISE</ab>
+        <ab><lb/>de Crédit industriel et commercial et de dépôs an cavital de 75.000.000</ab>
+        <ab><lb/>AGENCE DE NIMES</ab>
+        <ab><lb/>23 Boulevard Victor-Hugo<lb/>(ancien Hôtel Manivet)</ab>
+        <ab><lb/>TOUTES OPÉRATIONS DE BANQUES ET DE BOURSE</ab>
+        <ab><lb/> compartiments de Coffres-Forts<lb/>le crâne des spectateurs qu’à grand renfort de battage<lb/>ses communiqués appellent à la rue Jeu de Mail. On<lb/>prouve également qu’il affecte des tons par trop tran¬<lb/><lb/>chants envers ceux qui, par leurs qualités athlétiques,<lb/>firent l'incroyable fortune de son club.</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Est-ce parce que, sous le costume civil, subsiste la<lb/>défroque du « juteux " qu’il fut vers la fin de la guerre ?</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les méchantes langues vous diront qu’il fut cause<lb/>de maintes défections de joueurs au cours de la « tem-<lb/>porada » qui finit.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>N'en croyez rien et attendez le calendrier de la pro-<lb/>chaine campagne, Vous verrez si, avec un pareil orga¬<lb/>nisatcur, il se posera un peu là !</p>
+        <p rend="dateline"><lb/>La question des tennis.</p>
+        <p><lb/>La prospérité n’engendre pas forcément la tranquil-<lb/>lité, le Sporting en sait quelque chose.</p>
+        <p><lb/>Notre grand Club vient, en effet, avec la question<lb/>des tennis, de traverser une crise comparable à celle<lb/>où la question d'Orient finit par plonger l’Europe en<lb/>1914.</p>
+        <p><lb/>Ah ! on s’en souviendra, au Club qui siège boulevard<lb/>Gambetta, des interminables palabres, des discussions<lb/>enflammées, des flots de paroles violentes, dans les-<lb/>quels faillit sombrer la concorde, qui permit la triom-<lb/>phale campagne de l’hiver dernier...</p>
+        <p><lb/>Finalement, après des enquêtes innombrables, des<lb/>conférences sans fin, près desquelles celles de San-Re-<lb/>mo et autres lieux ne sont que de la petite bière, des<lb/>esprits conciliants et pondérés trouvèrent la formule qui<lb/>mit tout le monde d'accord.</p>
+        <p><lb/>Et l'on respira dans les milieux que l'angoisse oppri-<lb/>mait.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Il s'agissait de savoir si, sur un emplacement désigné,<lb/>on pouvait construire un tennis double ou deux tennis<lb/>simples.</p>
+        <p><lb/>La jeunesse, ayant à sa tête le capitaine de l'équipe<lb/>4 A d'association, voulait le tennis double, tandis que<lb/>les ainés, à la suite du Président, soutenaient la cause<lb/>des deux tennis simples.</p>
+        <p><lb/>La place était strictement limitée. Une enquête dé-<lb/>montra qu’une branche des beaux cèdres de l’allée cen¬<lb/><lb/>trale, s’opposait à la construction du tennis double,</p>
+        <p><lb/>Hasard ou malveillance ! Mystère. Mais, un matin, la<lb/>branche gênante avait disparu......</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_yor_0.3">
+        <head><lb/>BULLETIN FINANCIER</head>
+        <figure/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>La semair<lb/>quen par une certa ne hésitation. Ralentissement sense dans<lb/>affaires et manque d'ampleur dans les transactions</p>
+        <p><lb/>Fluctuatio s diverses dans les changes. Londres cloture le 20 à<lb/>53.17 en lègère dětente New-York á̀ 15 93. Espagne à 277</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Le marchè de nos rentes est calme. Fléchissement du 3 0jo à<lb/>57. Meilleure tenue du 5 oo à 88 60. Le nouvel emprunt s'è-<lb/>change : les titres liberés á 100.50 et à 101.10 les coupures de non<lb/>hibére.</p>
+        <p><lb/><lb/>pas de la taveur des acheteurs, aussi les rares cours cotés, indi¬<lb/>quent-ils une te dance à la baisse. Par comre, les transports<lb/>maritimes manifestent une certaine activité. Messageries à 500.<lb/>Transatlantique à 617, font montre de beaucoup de fermeté.</p>
+        <p><lb/>Les fonds Russes n'ont qu'un marché restreint.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Le groupe bancaire est le compartiment sur lequel se porte de<lb/>prèfèrence et à juste raison, les achereurs qui font confiance aux<lb/>Etablissement- de crèdits Par suite du développement continue<lb/>des affalres un mouvement de hausse peut être entrevu : mouva-<lb/>ment peut-être lent, mais certain</p>
+        <p><lb/>Mines d'or et de cuivre stationnaires dans l'ensemble. Trés en<lb/>laveur se trouve la part de la Telègraphie sans fil qui fait l'objel<lb/>de g'osses demandes et s'échange couramment à 805 cnviron</p>
+        <p><lb/>Les Pétrolifères se maintiennent. exception faite de Roval-Due<lb/>qui. par suite de la détente des changes, se tasse le 20 à 61 <lb/>pour l'action entière. et 6.143 pour le dixième</p>
+        <p><lb/>La Banque Régionale du Gard, Chareire et Cie, 4. rue Deyron<lb/>se charge de toutes les opérations de banque et de boursè e<lb/>souscriptions sans frais à toutes les émissions ; il est rèpondu<lb/>gratuitement à toutes les demandes de renseignements.</p>
+        <note>
+          <p><lb/>Imprimerie Coopérative L'OUVRIÈRE, 4, rue Grizot, Nimes.</p>
+        </note>
+        <ab><lb/>sort des Presses de<lb/>L'OUVRIERE<lb/>QUI SE RECOMMANDE PAR SES TRAVAUX SOIGNÉS<lb/>4. RUE GRIZOT —<lb/>NINES</ab>
+        <p rend="heading"><lb/>Lov LVZer</p>
+        <lg ana="#zabanshenas_pica-1241_0.7">
+          <l><lb/>Ah ! mon Dieu ! depuis qu'on me leurre</l>
+          <l><lb/>Je ne puis trouver du bon beurre</l>
+          <l><lb/>Hélas ! je suis au désespoir..</l>
+          <l><lb/>Pour ma cervelle au beurre noir,</l>
+          <l><lb/>— Tout à coup, Madame m’appelle</l>
+          <l><lb/>Et me dit : « Tête sans cervelle</l>
+          <l><lb/>Trève de récrimination</l>
+          <l><lb/>— Courrez « Docks d'Alimentation.</l>
+        </lg>
+        <ab><lb/>La BAnQue RégiOnaLe du Gard<lb/>(CHAREIRE et C)<lb/>4, Rue Deyron, 4 — NIMES<lb/>Fait toutes opérations de Banque et de Titres<lb/>Escompte et Recouvrements<lb/>LOCATION DE COFFRE -FORTS</ab>
+        <pb facs="0008.xml"/>
+        <ab><lb/>DE NONEAUTÉS<lb/>MAISON<lb/><lb/><lb/>Rue des Marchands. NIMES<lb/>Specialité de Robes et Confections<lb/>-<lb/>pour Dames.<lb/><lb/><lb/><lb/><lb/><lb/>—<lb/><lb/><lb/></ab>
+        <p rend="heading"><lb/>GRANDS MAGASINS</p>
+        <figure/>
+        <note type="handwritten"><lb/>ה</note>
+        <ab><lb/>Tout plus élégant et meilleur<lb/>marché qu’ailleurs<fw type="digitisation-artefact"><lb/>ce gallica.bnf.fr / Bibliothèque Carré d'a</fw></ab>
+      </div>
+    </body>
+  </text>
+</TEI>

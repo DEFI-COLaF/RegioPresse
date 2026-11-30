@@ -1,0 +1,576 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Vaclette</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54503036j</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Vaclette : journal humoristique, drôlatique, excentrique, non politique, rédigé en patois de Lille</title>
+          <publisher>[s.n.] (Lille)</publisher>
+          <date when="1891-12-06">1891</date>
+          <idno type="ARK">bd6t54503036j</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54503036j</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_gasc-1240_0.1"><catDesc>Langue « gasc-1240 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.1"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_ina_0.6"><catDesc>Langue « ina » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-20" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div ana="#swadesh-fr_fr_0.9">
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>LE NUMERO: CENTIMES.</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>Première année.<lb/>No 18.</fw>
+        <dateline><lb/>Dimanche 6 Décembre 1831.</dateline>
+        <ab><milestone unit="column" n="2"/><lb/> 15. rue Léon Gambotta, ou au gérant, J. NOLLAIN.<lb/>ne Constantine, 21 b<lb/></ab>
+        <figure/>
+        <ab><milestone unit="column" n="3"/><lb/>ABONNEMENTS (Lille et départements linitrophes):<lb/>Un An : 2 fr. 50 — 6 mois 1 fr. 25 — 3 mois 0 fr. 75<lb/>Autres départements, port en sus.</ab>
+        <ab><lb/>ADMINISTRATION<lb/>LILLE — 15, rue Léon Gambetta — LILLE<lb/>Pour les Annonces et Réclames, on traite à forfait.</ab>
+        <p><milestone unit="column" n="1"/><lb/>Aucun manuscrit immoral ou politique ne sera inséré.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.4">
+        <head ana="#swadesh-fr_fr_0.8"><lb/>ur « Fil téléphonique de «L' Vaclette»</head>
+        <ab ana="#swadesh-fr_fr_0.9 #zabanshenas_ina_0.6"><lb/>Lille, le 1"e Déc. 91.</ab>
+        <ab type="head"><lb/>L'HOMME ET L' FEMME IN BRIQUES</ab>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>'ant' jour, d'visant avec sin maite,<lb/>l'-pourpoint : Vous si fort et si<lb/>point, dins les briques. r'connaite<lb/>ne et l' femme, ou putôt l' masculin, l' feminin"<lb/>j' donn' chinq francs à boire,<lb/>fai jamais su chi<lb/>t bonne et vrai<lb/><lb/>tiendrai min pari bon<lb/>fin mot de m'n histoire<lb/>tapez là-d'dins.<lb/>fenaae en dit cun' brique, et pour l'homme un copon.</p>
+        <ab><lb/>BOUT D' FIL.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.8">
+        <head><lb/>L' SAINTE CÉCILE</head>
+        <p rend="labelled"><lb/>(suTrE)</p>
+        <p><lb/>s'ai raconté l' semaine passée d'queull' façon qu'<lb/>vos eu un bouquet d' Sainte-Cécile. Si, mi, je n'<lb/>ai été contint, n'y-a un aute homme qui n’a point<lb/>satisfait: ch'est l' chef de musique de cheull'<lb/>société.</p>
+        <p><lb/>L' brave homme étot rintré à s' mason à huit heu¬<lb/>es, comptant qu' vers neuf heures il arot eu s' séré-<lb/>ate et, dins ch' l'intintion, il avot dit à s' femme d'<lb/>put préparer pour bien r'chevoir chés canteux ;<lb/>femme avot été querre quèqu's boutelles de vin à<lb/>uinze sous et avot in puque, préparé un grand ma¬<lb/>about d' café.</p>
+        <p><lb/>I's attindott'nt ainsi d'puis longtemps et personne<lb/>farrivot. Ch'étot, dins l' mason, un silence d' mort.<lb/>omme si un grand évèn'mint allot s' passer ; on ne<lb/>muot point, peur de n' point intinde l' sonnette. L'<lb/>at, qui roupillot sur eun' cayère, in dijant ses<lb/>aters, comme on dit, étot des tros, l' biête qui fai¬<lb/>l' pus d' bruit après l'horloche de l'incien temps.</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>infermée dins eun' caisse — qui garnichot l' pus<lb/>leill' pièche de l' mason.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>L'homme, inquiet, étot assis in face de l' table ronde,<lb/>omptant les tic-tac de l'horloche et se r'tournant à<lb/>ous moumints pour vir l'heure au cadran, in mou-<lb/>tant des signes d'impatience. S' femme, n'osant riéu<lb/>ire, r'vettiot tout l' temps, ses six boutelles de vin<lb/>stallées su' l' table et les verres d' toutes sortes<lb/>u'elle avot pu réunir, grầce à ses voisines.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Et l'heure marchot toudis, personne n'arrivot.<lb/>Pourtant vers dij heures et demie, on intind tout<lb/>an cop, comme des voisses qui cantent un morciau;<lb/>femme aussitôt s'écrie: Les v'là ! — Attintion, dit<lb/>omme, prépare tes verres, verse même tout d'<lb/>fite, cha prouv'ra qu'on les attindot. Et l' bonne<lb/>mme s' dépèche à rimplir tous ses verres.</p>
+        <p><lb/>Au dehors, on cantot toudis. Après un morciau,<lb/>aute, puis incore un aute, mais cheull' fos, par<lb/>n' seule voisse.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Ch'est un solo, dijot l' chef de musique. Sitôt<lb/>l a fini, va ouvrir, femme, et fais-les intrer.</p>
+        <p><lb/>Sitôt l' morciau fini, l'femme va ouvrir s' porte.<lb/>-avot personne dins l'rue. Ch'est drôle, qu'elle se<lb/>intind, dins l' cabaret à côté, ûch' qu’on criot bis,<lb/>canter l' dernier couplet. Alors, elle r tourne dins sin<lb/>salon et dit à s'n homme : Figur te qu'i' sont rintrés<lb/>au Pot d'Etain, on l’s intind canter.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>T'as été ouvrir trop tard, répond l'homme et i<lb/>nous ont fait l'affront d'aller au cabaret. Faut réparer<lb/>cha, femme, vas-t-in leu' dire que j' les attinds.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Alors, cheull' femme s'in va à l'estaminet, vot à<lb/>eun' table eun' quinzaine d' personnes et leu' dit :<lb/>Arrivez done, min homme vons attind. l' vin est ver-<lb/>sé. Escusez que j' n'ai point ouvert pus tôt.<lb/></p>
+        <p><lb/>L' société qui s' trouvot là n'étot point du tout eun<lb/>société d' canteux, ch'étot simpelmint des parents et<lb/>d's amis faijant l'conduite à Zidore Decobecq qui<lb/>partot au service in dénonçant l'appel.</p>
+        <p><lb/>Euss', croyant qu' chétot un honneur qu'on faijot<lb/>au garchon, l'garchon, crovant qu'on faijot cha pour<lb/>ses connaissances, sont tertons partis à l' mason du<lb/>chef de musique qui ne r'connaichant point du tout<lb/>an seul de ses canteux, et n' veyant point d' bouquet,<lb/>n' compernot rien du tout à ch' l'avinture.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Les verres étant versés, i' l's ont bu, puis un de l'<lb/>conduite s'a chargé d' verser jusqu'à ch' qu'i n'y-a<lb/>pus rien eu dins les boutelles. Infin, l' conscrit, in<lb/>garchon bien élevé, dit, tout d’un cop, in s'adreschant<lb/>au chef de musique: Monsieur, je n' vous connai¬<lb/>chos point, mais chin qu' vous avez fait pour mi, je<lb/>n' l'oblierai jamais. Je m'in vas d'main au 4e zouaves.<lb/>A r'voir, portez-vous bien.</p>
+        <p><lb/>Et tertous sont partis in serrant l' main du chef de<lb/>musique qui n' compernot rien du tout à tout cha.<lb/>Infin, pou l' houquet, l' dernier de l' société li dit :<lb/>Monsieur, vous êtes un homme généreux, et je m'<lb/>permets d' vous d'mander un' n' séquoi pou' l'cons-<lb/>crit qui s'in va dins les zouaves.</p>
+        <p><lb/>Ch' pauvre homme n'a point osu faire autermint<lb/>que d' donner vingt sous.</p>
+        <p><lb/>Que bouquet, m’s amis!</p>
+        <ab><lb/>J. BABENNE.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.5">
+        <head><lb/>A No’ GRAND PAPA « L'ÉCHO DU NORD</head>
+        <head ana="#swadesh-fr_fr_0.9"><lb/>Au sympathique directeur écrivain<lb/>Hippolyte VERLY.</head>
+        <p rend="labelled"><lb/>« Vo' pus jeune fille, Joséphine Vactette, alant<lb/>appris par sin mon père, JEAN BABENNE, tout l' bien<lb/>qu vous avit's dit d'elle à s' naissance, n' vous<lb/>laiche point partir de l' mason ùch' que vous étites<lb/>l'ame in même temps que l' directeur, sans vous<lb/>souhaiter, dans vo' position nouvielle (que j' vodros<lb/>bien avoir pus tard), du bonheur tout plein, eun'<lb/>longue vie et eun' bonne santé.</p>
+        <p rend="labelled"><lb/>« Si tous les journalisses d' Lille, sans distinction<lb/>d' couleurs et d'opinions, vous tindent les mains et<lb/>vous exprim'nt si bien leu' r'grets pour vo départ<lb/>d' la Presse; ch'est (j'in sus fier pour vous), parc<lb/>que vous n'avez jamais mis les pieds in dehors du<lb/>qu'min d' l'honneur, de l' courtoisie et de l' loyauté,<lb/>et qu' si vous n'avez point toudis r'vettié l' jour pa<lb/>tet au moumint qu'elle allot r'fermer s' porte, elle l'même leunette qu'euss, i' n'in est point moins</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>Wattecamp- et sin Quien</head>
+        <p><lb/>Vous connaichez teurtous ch' fameux comique et<lb/>vous sa vez bien aussi qu’il est ventriloque</p>
+        <p><lb/>Eh ben! j' vas vous raconter chin qui li est<lb/>arrivé eun' fos avé sin quien.</p>
+        <p><lb/>Par un lundi, étant in pourmenate dins l' rue des<lb/>Prêtres, l’idée li vient d’intrer dins un restaurant.<lb/>I prind l' carte et après l'avoir examinée, fait assir<lb/>sin p'tit quien à côté d' li su' l' banc.</p>
+        <p rend="labelled"><lb/>Que désire Monsieur? d'mande l' garçhon?</p>
+        <p rend="labelled"><lb/>Donnez-me pou' qu'mincher, eu n' omelette.</p>
+        <p rend="labelled"><lb/>Et à mi aussi, dit l' quien, sans bouger de<lb/>plache</p>
+        <p><lb/>C'garchon r'vette d'un air biête.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Wattecamps mainge ses œues, in ayant soin d’in<lb/>donner chaque fos un morciaux à sin compagnon<lb/>sidèle.<lb/></p>
+        <p><lb/>Ch' plat terminé, il appelle l' garchon.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.8"><lb/>– Garchon ! j' vodros bien avoir eun' portion d'<lb/>tiête d' viau.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Et à mi aussi, répond incore l' quien.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>L'garchon vous fait eun' bouque et des yeux à<lb/>faire peur, tell'mint qu' cha l'étonne, mais ch'<lb/>farceux d'Wattecamps n' bronche point, on ne l' f'rot<lb/>point rir' pour un gambon.</p>
+        <p><lb/>A l' tabe voisine, un homme étot in admiration<lb/>d'sus cheull' biète d'puis qu'il étot arrivé.S'adressant<lb/>à sin malte, i' li dit</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Vous avez dù vous donner une peine incroya-<lb/>ble pour apprendre ce chien à parler?</p>
+        <p rend="labelled"><lb/>Point d' trop.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Voudriez-vous me le vendre?</p>
+        <p rend="labelled"><lb/> Point pour chint francs.</p>
+        <p rend="labelled"><lb/>Ne m' vinds point, min maite, dit l'quien d'un<lb/>ton suppliant.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Si je vous offrais deux cents francs, accepteriez-<lb/>vous</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>—Deux chints cinquante, il est à vous.</p>
+        <p><lb/>Ch'est intindu, l' bonhomme li donne l' somme in<lb/>question et prind l' quien, mais à peine dins ses<lb/>bras et à l' première caresse, l' quien s'écrie, in<lb/>r'vettiant sin maite, qui justemint s’ disposot à<lb/>partir.</p>
+        <p rend="labelled"><lb/>- Puisque te m'as vindu, je m' ving'rai, je n<lb/>parlerai pus.</p>
+        <p><lb/>Que finard hein ?</p>
+        <p rend="labelled"><lb/>Authentic-que-toc.</p>
+        <p rend="styled"><lb/>FÉLCIEN DRUMEZ.<lb/>vrai qu' vous êt's resté l'ami d' tertous par vo' façon<lb/>d'écrire et surtout d'vous définte!<lb/></p>
+        <p rend="labelled"><lb/>« Là-d'sus, j' vous imbrasse d'amitié in conser-<lb/>vant l'espoir de lire incore d' timps in temps vo'<lb/>bonnes et biell's lettes ; cha n' porra qu' faire du<lb/>bien à vo' p'tite fille respectueusse,</p>
+        <ab><lb/>«JOSÉPHINE VACLEITE.»</ab>
+        <ab><lb/>Le S'crétaire d'la Raide Action,</ab>
+        <ab><lb/>BOUT-D-FIL..</ab>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9">
+        <head><lb/>Une réponse inattendue</head>
+        <lg>
+          <l><lb/>cros qu'on porrot compter par mille,</l>
+          <l><lb/>Cheuss' qui ont r'ehu d' l'éducation</l>
+          <l><lb/>Avec leu première instruction,</l>
+          <l><lb/>N'y a pus d' vingtans, chéunas</l>
+          <l><lb/>Ou' vous porrez faell'mint r'conpaité;</l>
+          <l><lb/>Si vous avez, par chi, par là,</l>
+          <l><lb/>intindu dir l'histoir que vlá.</l>
+          <l><lb/>Que j' vous garantis véridique</l>
+          <l><lb/>Tont in étant fort drólatiqu</l>
+          <l><lb/>Un jour, l' bon vieux maite in question,</l>
+          <l><lb/>Faijot faire cun' composition</l>
+          <l><lb/>A tous les gurchons de s'n école,</l>
+          <l><lb/>L's interrogeant à tour de rôle,</l>
+          <l><lb/>Depuis l' pus p'tit jusqu'au pus </l>
+          <l><lb/>L' malin aussi bien qu' l'ignora</l>
+          <l><lb/>Cha n'étot point l' philosophie</l>
+          <l><lb/>Mais simpelmint l'géographie</l>
+          <l><lb/>Qui faijot l'objet du concour</l>
+          <l><lb/>Des ćcoliers formant sin cours.</l>
+          <l><lb/>Qui, veyant sin tour, vite s' leve.</l>
+          <l><lb/>Sin mait li dit : « Dis-moi, garçon,</l>
+          <l><lb/>i Toi qui sais toujours ta lecon</l>
+          <l><lb/>La rivière qui passe à Lille?</l>
+          <l><lb/>Sans avoir gramint réſléchi</l>
+          <l><lb/>«L' nom de l' rivièr qui passe ichi, »</l>
+          <l><lb/>Répond l'infant, d'un air bénae</l>
+          <l><lb/>« Je l'aais, Monsieur, ch'est l'Grand Rívache!»</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>VIEILLES CROYANCES</head>
+        <head><lb/>BRUISSEMENT DANS L'OREILLE.</head>
+        <figure type="decoration"/>
+        <p><lb/>Est-ch' qu'i' n'vous a jamais arrivé d'avoir un<lb/>bruannemint dins eune orelle?</p>
+        <p><lb/>Bien sur que si ; cha arrive à tout l' monde: si<lb/>ch'est dins l'orelle droite, ch'est qu'on dit du bien<lb/>d' vous ; dins l'orelle gauche, ch'est l' contraire.</p>
+        <p><lb/>Si ch'est dins les deux in même temps, cha n'</p>
+        <p><lb/>Si on s' trouve quéqu' part et qu’on intind là<lb/>parler in bon ou mauvais d'eun' personne, on<lb/>intindra sur'mint quéqu’un dire que s'n orelle dot<lb/>chitfler un bon cop.</p>
+        <p><lb/>Chin qui m'étonne, ch'est qu’on vot tant d' gins<lb/>sourds de l'orelle droite, attindu qu'on dit pus sou-<lb/>vint du ma qu' du bien.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.6"><lb/>Ch'est si facite ! Et, cha fait tant d' plaisi d'dire<lb/>du ma! Et puis, aprés tout, à quoi servirott'nt les<lb/>mauvaises lanques?</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Mais, j'allos oblier d' vous dire qu'i' n'y-a un<lb/>r'mède à cha: quand vous intindrez vo' n'orelle<lb/>gauche chifder, mettez vo' p'tit dogt dins vo' bouque.<lb/>inter vos dints et l' personne qui dit du ma d' vous<lb/>mordra s' lanque. Cha s'ra bien fait.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <head><lb/>VOCATION RATÉE</head>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Vous n' vous douteriez point du motif qui fait que<lb/> préfère les grands verres de chez Gobert, l' mar-<lb/>chand d' toubac de l' rue Gambetta, aux alexandrins<lb/>d' n'importe quelle poésie?</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>I' n'y-a d' cha dix-siept ou dij-huit ans, j'avos,<lb/>pou l' fiête d' Saint-Nicolas, écrit l' quatrain suivant<lb/>su' l' mur des commodités de m'n école :</p>
+        <lg ana="#zabanshenas_nrm_0.9">
+          <l><lb/>is, pour ti, grand Colas.</l>
+          <l><lb/>—</l>
+          <l><lb/>Pou l' dir que l' n'es qu'eun biête.</l>
+        </lg>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>J' l'avos dédié à un grand niq'doulle avec qui j'<lb/>n'étos point d'accord.</p>
+        <p><lb/>L' matte d'école, informé d' l'affaire, m'avot mis<lb/>in r'tenue et avot invoyé un billet à m' mason, dijant<lb/>qu' j'étos puni pour avoir fait des vers dins les lieux</p>
+        <p><lb/>Min père, à cheull' nouvielle, avot répondu : « Ch'<lb/>n'étot point nécessaire de punir min garchon pour<lb/>cha, si i' fait des viers, on l' f'ra purger.»</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Aussi, quand j' sus r'venu chez mes parints, on<lb/>m'a mis coucher tout d' suite in m' donnant eun<lb/>jatte d' tisane, et l' lind'main, qui étot un jendi, on<lb/>m'a fait avaler eun' drogue qu'on avot été querre chez<lb/>l'herborisse et qui d'vot, soi dijant, faire partir tous<lb/>les viers que j'avos dins l' vinte.</p>
+        <p><lb/>Cheull' méd'cine n'a réussi qu'à m' donner des<lb/>coliques et à m' rinte tell'mint malade que, quand<lb/>j'intinds parler d' vers, j'in sus incore tout saisi !</p>
+        <p><lb/>Et dire que sans ch' l'avinture, j'aros p't-ête fait<lb/>un Bout d' Fil ou un Fournier, un Babenne ou, qui<lb/>sait, p’t-ête un Victor Hugo !!!</p>
+        <ab ana="#zabanshenas_nrm_0.8"><milestone unit="column" n="2"/><lb/> infants de<lb/><lb/>in faijant pour euss' un soubait<lb/>Ch'est qu' leu' flête s'passe in famil<lb/>undi matin, i" verront tout in rose<lb/>Et l' soir, hélas! les noirs devenn'ront gu<lb/>Mardi, chaeun dira gaimint : J' me rpo<lb/>Et mercredi, on s'ra tout-à-fait r'mis<lb/>Pou' qu'mincher eun hien p'tit'semain<lb/>point d' plaisi sans peine</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_wln_0.6">
+        <head><lb/>CONCOURS DE VÉLOS</head>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>s'êtot bien promis d'arriver in premier.</l>
+          <l><lb/>Et sin vélo filot, sous ses mollets d'acier</l>
+          <l><lb/>uand á l' barrière l' passe,</l>
+          <l><lb/>in faijant résonner sin chifllet dins l'espa¬</l>
+          <l><lb/>in le r'vettiant, et tous ses concurrents</l>
+          <l><lb/>Nolottent s'avouer à la fin impuissants,</l>
+          <l><lb/>Et li laichant d'bon corur cheull' piste sans in</l>
+          <l><lb/>laicher seul triompher comme triomphe un fare</l>
+          <l><lb/>Et l' devinant trop bien, li, souriot de</l>
+          <l><lb/>Par malheur, v'là que l' destin cangea.</l>
+          <l><lb/>n courant d' mieux in mieux, contre cun' gross' pierre i' butte,</l>
+          <l><lb/>St sans dire un seul mot, l' malheureux i' culbute!</l>
+          <l><lb/>Et ch' l'écuyer, tantôt, par sin bonheur grisé,</l>
+          <l><lb/>Apercot tristement sin biau vélo brise</l>
+          <l><lb/>l'n' porra pus latter, puisque l' chance l'aban</l>
+          <l><lb/>Pour d'autres, du succès, l'étendard glorieux,</l>
+          <l><lb/>Li, confus et peteux, s'aperçot, furieux</l>
+          <l><lb/>Sin patalon findu laichot vir... sin dee</l>
+          <l><lb/>Sin patalon findu laichot vir... sin dere</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>VIVE SAINT-ELOI!</p>
+        <figure/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.1 #zabanshenas_pica-1241_0.9">
+        <head><lb/>Charles DECOTTIGNIES</head>
+        <p rend="styled"><lb/>Par suite d'l'autorisation qui nous a a<lb/>accordée pa' l' famille du r' gretté</p>
+        <p rend="styled"><lb/>nous publierons. chague semaine, à partir<lb/>janvier 1892, eune œuvre du spirituel ca<lb/>chonnier. Cha s'ra, nous in sommes certain<lb/>un régal pou' nos amis.</p>
+        <p rend="styled"><lb/>Cha s'ra in même temps un hommage rind<lb/>au talent d'un d' nos pus quers Lillos.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>PTITE FARCE</head>
+        <lg>
+          <l><lb/>garchonnal à l' bonn figur</l>
+          <l><lb/>avanch' près de l' marchande</l>
+          <l><lb/>Ankiosque, in t'nant s' casquette,</l>
+          <l><lb/>In faijant cheull' demande :</l>
+          <l><lb/>Oui. mon ami, répond l' bray femme,</l>
+          <l><lb/>vlá-la, pernez-le vous-meme</l>
+          <l><lb/>Merci! répond l' garchon grattant à s' tiête,</l>
+          <l><lb/>Ch'est eune avec du fu qui faut pou m' cigarette.</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.9">
+        <head><lb/>Un perruquer soileu!</head>
+        <p><lb/>Je n' vodros point vous dire sin nom, pare'<lb/>ch'est un brave homme et qu' cha n' li arrive jama<lb/>qu'eun' fos chaque fos, mais je n' porros point min<lb/>pêcher d' yous raconter s'n avinture d'i n'y-a hu<lb/>jours, ch'est pus fort que mi.</p>
+        <p><lb/>J' venos d' faire eun' baisse à m' bielle-mère (eu<lb/>fos n'est point contume, j' devos le r'mercier d'e<lb/>pièche d' chinq franes qu'elle m'avot donnée l'<lb/>d'avant comme avanche d'héritance), quand<lb/>d’vant mi, au bout de l' rue d’Alger, eun' voiture<lb/>marchand d' lait arrêtée (point li, s' carrette) te</p>
+        <p><lb/>Sans rien dire de s'n honneur, l' rinçot un chan<lb/>soi-dijant pour impêcher l' suriçache, mais a<lb/>mote tout d' même qu'i' laichot un p'tit fond du<lb/>pour vir si l' n' fuirot point dia rrette pruas</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <ab><milestone unit="column" n="1"/><lb/>PIECE EN TROIS ACTES<lb/>Et mi, que j'n'ai point incore été alleumer min</ab>
+        <p rend="heading"><lb/>FEUILLETON DE LA VACLETTE.</p>
+        <p rend="heading"><lb/>UN CRIME</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>L'action se passe sur la placette aux Oignons, vers 1860).</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Mais alors? 1l'n'y a point d'feumée sans fu, comme</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>chés gins l' bielle affaire que t'lanque a fait faire.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>N'y-a point d'm'taute. L' pus coupable ch'est l'<lb/>crochu Tintin qui affirmot avoir vu mette un cher-<lb/>cueil dins l' fosse ; si j'aros été là, dins s' cambre,<lb/>mi, j’aros bien vu tout de suite chin qui n’y-avot,<lb/>et on n'arot point fait courir les bruits qui ont couru<lb/>d'puis deux jours sur chés braves gins de l' rue</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Et on n' s'arot point mal mis avé l' préfet de l'<lb/>plachette. Et on n’arot point un jour eu occasion<lb/>d' faire eun comédie sur nous.</p>
+        <p><lb/>Infin, mon père, ch'est fait, ch'est fait, n'y-a pu' à<lb/>y rev'nir. Eune aut' fos, on s'ra pu malin.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.6"><lb/>Mais, avec tout cha, nous n' savons point chin</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.8"><lb/>Dépêchez-vous, m' mason elle est fermée.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>fu et que m'n homme va r'venir dinner. J' li dirai<lb/>tout d' même qu' j'ai eu du ma à mes dints.</p>
+        <p><lb/>Allons, dépêchez-vous, à nous dire quoi; mi j<lb/>sus comme cheull' femme, j'n'ai point d'fu non<lb/>pus ; seul'mint, je n'dirai point à m'n homme qu'</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>V'là l'histoire : On a bien, comme l'a dit Tintin<lb/>mis eun' caisse dins un tro fait au bout du gardin,</p>
+        <p><lb/>les magistrats l'ont fait r'tirer et on l' l'a<lb/>d'vant nous tertous.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Et quoich' qu'l' n'y avot ?</p>
+        <p><lb/>Un gros quien d'chasse, crevé d'puis quèque</p>
+        <p><lb/>V'là pourquoi qu' l'aute il aboyot toudis.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Awi! un quien. Je n'louerai point incore che<lb/>fos ichi mes ferniettes pour vir guillottiner<lb/>assazin su l' plachette ; comme j' comptos, j'<lb/>in r'tirer soixante francs.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Tiens!... ch'est eune idée... Awi ch'est malh<lb/>reux que ch' crime..., car infin on dot toudis pi<lb/>ter d' l'occasion pour gaigner des doupes.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>In attindant, n'dit's pus qu' les femmes<lb/>bavardes, car dins tout cha, ch'est les hommes<lb/>ont mis tout in train. Hein ! Bertine?</p>
+      </div>
+      <div type="article-continued" ana="#zabanshenas_pica-1241_0.8">
+        <pb facs="0003.xml"/>
+        <p rend="labelled"><lb/>" Figure-te qu'on juot Lohengr'in, pou' l' deuxième<lb/>ou troisième fos, mais qu' nous n'avimes point pu<lb/>avoir des cachets, chin qui t'étonnera, ti qui n'<lb/>connos qu' les théâtres d' Lille.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>» Donc, on n' povot point assister à l' représenta-<lb/>tion, quand l'Chinois qui m'accompagnot, m' dit<lb/>comme cha, au mitan de l' rue : Dis donc, Henri,<lb/>si on allot s'imbaucher à l'Opéra</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— A l'Opéra, que j' réponds, je n' sais point<lb/>canter,</p>
+        <p rend="labelled"><lb/>Te cros qu'on nous r' chev'ra? ajoute sèrieu-<lb/>s'mint l'ami... D'siré, pour les Dames</p>
+        <p rend="labelled"><lb/>— Cha ! répond l' Chinois ; j' te l' promets. Su'<lb/>chés mots, nous v'là partis dins un p'tit tapis, der-<lb/>rière l'Opéra, ûch' que nous sommes imbauchés à<lb/>40 sous chacun, pou' l' représentation du soir.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>» Nous vidons quéqu's goblets, on va dinner, et à<lb/>huit heures, nous étimes réunis tous les tros au ves-</p>
+        <p rend="labelled"><lb/>» On nous habille in guerriers avec eun' cotte de<lb/>maille, on nous colle un casque et un bouclier ; tout<lb/>cha pesot trinte-chinq kilos et, dins ch' l'apparat,<lb/>nous v'là partis su' la scène.</p>
+        <p rend="labelled"><lb/>» Queull' scène, mes amis!</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>» Mi ! j'étos à droite, l' Chinois étot à gauche,<lb/>juste in face. J' souffros comme un martyr, avec<lb/>mes trinte-cinq kilos que j' devos porter et je<lb/>r'grettos, j' t'assure, min fauteul habituel des</p>
+        <p rend="labelled"><lb/>» Mais v'là-t-i' point que ch' sacré Chinois, à qui<lb/>il arrive toudis d's avintures, in intindant l' mu-<lb/>sique d' Wagner, s'indort et laiche querre tout d’un<lb/>cop sin bouclier; malheureus'mint, i' veut<lb/>rattraper et sin casque bourle à sin tour. D'vant<lb/>nous, n’y avot des figurantes : saisies croyant qu’<lb/><lb/>ch'étot un décor qui' s' détachot, ell's se sauv'nt in<lb/>criant au s'cours. Cha a été un pèle-mêle général.<lb/>Heureus'mint, l'acte finichot et l' public ara supposé,<lb/>comme à l' comédie Franços, qu' cha d'vot s' passer</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.9"><lb/>» L^e Chinois étot blessé ; dins l' panique, on avot</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>» D'siré et mi, nous avons rigolé d' bon cœur<lb/>Au deuxième acte, on d'vot défiler su la scène,</p>
+        <p rend="labelled"><lb/>ch'est mi qui a l' pus souffert ; comme te l' sais, j'ai l'<lb/>vue basse, et je ne vas jamais sans min lorgnon,<lb/>mais comme jen' povos point l' mette in étant<lb/>habillé in guerrier, je n' veyos point à deux pas<lb/>d'vant mi ; j'ai donc tout d'un cop été m' jeter su<lb/>ch'ti qui m' précédot, et nous avons bourlé à trós<lb/>du même cop in rinversant un décor.</p>
+        <p rend="labelled"><lb/>» Que plaisi !... mon cher, qu'avot l' Chinois; il</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>» Comme te l' présumes, on nous a mis à l' porte<lb/>aprés ch' l'acte là, sans nous payer, comme de jusse.</p>
+        <p rend="labelled"><lb/>»Surtout, n'in dis point un mot dins l'Vaclette,<lb/>car on rigol'rot d' mi chez Becker ou aux Variétés</p>
+        <ab><lb/>HENRI GOLL' TOUDIS.</ab>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>ant marcher in bertonnant derrière mi, je<lb/>m' tiête et quoich' que j' vos, min soileu d'<lb/></p>
+        <p><lb/>e qu'il avot quitté l' fil de ses rasoirs, i' n'avot<lb/>ut à fait perdu l'fil de ses idées, et in veyant<lb/>mand à s’n affaire, i' s' met à li dire<lb/>rien d' toupet, te sais, l'ami, de t' faire du<lb/>vé d' l'iau, t'as point peur des gardes-police,<lb/> vas l' crier dins tout l' quartier.</p>
+        <p><lb/>parlot tout seu je m' dis in mi-même i'</p>
+        <p><lb/>homme l' se r'tourne, alant d'jà r'connu<lb/>se voisse d' min tondeu d' gins, et li dit in</p>
+        <p><lb/>L'avos mis, dins ch' que t'as bu, un p'tit peu<lb/>ou d' lait battu, te n' viendros point ichi,<lb/>rvé, débiner l' truc de min métier. A m' mote<lb/>e f'ros mieux, grainneux, d' monter dins m'<lb/>tte sans rien dire, car dins l'état que j' te vos<lb/>n' te cros pus capable d' reconnatte l' rue<lb/>que t'es perruquer-maite.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>véiant cloer l' biec d'eun' si bielle façon, m'n<lb/>s'étot fait vite un raisonn mint, et suivant <lb/>le s'n ami, essayot d' mette eun' gampe su<lb/>hepied, mais ses croches in cherques d' ton¬<lb/>volott'nt pus faire leu' service.</p>
+        <p><lb/>allu que ch marchand grimpe in premier,<lb/>'agripper in d'zous des bras, pindant qu'eun'</p>
+        <p><lb/>l' poussot pa' l' fond de s' marronne.<lb/>n route pou l' rue..... tout près de l' grand'</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>ai laiché dire que ch' copen d'barbe n'a point<lb/>d' raser sin cocher tout l' long de l' route, et<lb/>a fait eun' conférence (ch'est assez s’n habi-<lb/>u' les «microbes et les crobes » d' l'iau, et<lb/><lb/>danger de s' servir de ch' liquide pour allonger<lb/>it: P' n' parlot de rien moins qu' d'y mette l'iaut</p>
+        <p><lb/>o' mote, chin qu' ch'est d'un homme in bu !<lb/>st question, dins l' rédaction, d' faire eun' lette<lb/>nisse pour faire avoir l'décoration du.....Mérite<lb/>ple de min soileu, pou' s' bielle découverte.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.8">
+        <head><lb/>Tros Lillos à l'Opéra.</head>
+        <p><lb/>t'ai invoyé eun' dépêche, v'là bien six<lb/>nes t'annonçant qu' tros Lillos étott'nt imbau-<lb/> l'Opéra. Chin qui m'étonnot, ch'est que<lb/>de r'chevoir tin journal de sam'di passé ùch'<lb/>n'in parles que seul'mint ; j' m'ai adressé au<lb/>graphe et j'ai appris que m' dépêche avot parti<lb/>mérique, uch' qu’i' n'y-a eun' ville qui s'appelle<lb/>ene, et que m' lette avot suivi m' dépèche dins</p>
+        <p><lb/>après chin que j' vos, l' dépêche a été r'trouvée,<lb/>P'lette a été perdue ; j'in écris eun' aut'e.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8">
+        <p rend="styled"><lb/>⟦INE (chantant sur l'air de la Betle Parfumeuse)</p>
+        <lg>
+          <l><lb/>N' me parlez point des hommes,</l>
+          <l><lb/>Car che n' sont qu' des capons.</l>
+        </lg>
+        <lg>
+          <l><lb/>N' me parlez point des hommes,</l>
+          <l><lb/>Car che n' sont que des capons.</l>
+        </lg>
+        <p rend="labelled"><lb/>(Les hommes reprenant):</p>
+        <lg ana="#zabanshenas_wln_0.8">
+          <l><lb/>Non, n' croyez point les femmes,</l>
+          <l><lb/>Qui nous appell'nt capons.</l>
+        </lg>
+        <ab><milestone unit="column" n="1"/><lb/>semaine prochaine, nous allons qu'min-<lb/>in feuilleton, eun' nouvielle scène lil¬<lb/>STIEN &amp; S' BIELL'-MÊRE<lb/>par Jean BABENNE.</ab>
+        <p><lb/>On trouve incore des limèros 1 à 18 de<lb/>VAOLETTTE, rue Léon Gambetta, 15.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.3 #zabanshenas_pica-1241_0.9">
+        <ab><milestone unit="column" n="2"/><lb/>AIa: Ma ooisine Rose (BROUTIN).<lb/>J'in buvos à l' boutelte.</ab>
+        <ab type="head"><lb/>MA BOUTEILLE</ab>
+        <lg>
+          <l><lb/>J'ai intindu, pa' m' tant' Françoisse,</l>
+          <l><lb/>Ch'est l' premier vicair de m' paroisse,</l>
+          <l><lb/>Qu' su' m' lanque il avot mis trop d' sé.</l>
+          <l><lb/>Et ving Ave du lait boutelle.</l>
+        </lg>
+        <lg>
+          <l><lb/>uatre ans, n'étant pus un mioche,</l>
+          <l><lb/>couros avé ch' bib'ron dins m' poche,</l>
+          <l><lb/>Mais un peu pus tard, je m' rappelle,</l>
+          <l><lb/>Quand j'allos querre un p'tit tarin</l>
+        </lg>
+        <lg>
+          <l><lb/>In grandichant, ch est bien ant</l>
+          <l><lb/>Pou' n' point avoir min gosier se</l>
+          <l><lb/>L' lind'main tout aussí bien qu' la velle</l>
+          <l><lb/>Quana) vides cun' boutene.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>FIÈTE D' SAINT-ÉLOI.</head>
+        <p><lb/>Eun MESSE d' Saint-Eloi s'ra célébrée dins l'é-<lb/>gliche d' Saint-Michel, lundi, 7 décembre, à dij<lb/>heures. On y intindra MM. Degrave, Montfort et</p>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Et quand j' me sus mis in ménache</l>
+          <l><lb/>n'y a point eu gramint d' cang'mint</l>
+          <l><lb/>Pour ouvrer j'étos plein d' corac</l>
+          <l><lb/>Et quand ' poussos la péronnelle,</l>
+          <l><lb/>Chacun dijot, in me r'vettiant</l>
+          <l><lb/>P a bu pus d'eun' boutelle.</l>
+        </lg>
+        <lg>
+          <l><lb/>Plein d'précautions, jamais rien n' manque,</l>
+          <l><lb/>J'ai toudis d' quoi pou' m' rassasier</l>
+          <l><lb/>Car j'aros peur d'avaler m' lanque</l>
+          <l><lb/>Boire un bon verr", cha vous révelle,</l>
+          <l><lb/>Vivons bien et nous mourrons gras</l>
+          <l><lb/>Amusons-nbus,n qun sntd trepas.</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.7">
+          <l><lb/>Mais, chin que j trouve un p'tit peu raite,</l>
+          <l><lb/>Quoiqu'altéré j' n'ai point bu d'Piau</l>
+          <l><lb/>Ch'est qu' min vinte il d'vient à porette,</l>
+          <l><lb/>Et prind tout l' forme d'un tonniau</l>
+          <l><lb/>Quand j' pass'rai sous l' voûte éternelle,</l>
+          <l><lb/>fa burant ona boutolle</l>
+        </lg>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.9">
+        <head><lb/>LES DAUPHINS LILLOS</head>
+        <p><lb/>L' Club des Dauphins Lillos offrot dimanche<lb/>passé à ses nombreux amis, un concert à la Scala,</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Nos félicitations à chés brav's infants d' Lille,<lb/>qui ont inscrit su' leu' bannière les mots : Humanite<lb/>Dévouemint, on peut l' dire, car presque tous ont</p>
+        <p><lb/>su' l' poitraine eun' médalle qui indique qu'i' font<lb/>peu d'cas d' leur existence quand i' s'agit d' sauver</p>
+        <p><lb/>Mais rev'nons au Concert.</p>
+        <p><lb/>On y a d'abord applaudi Les Intimes, dirigés par<lb/>un chef à la hauteur, M. Carbonnel ; M. Labbe, un<lb/>ténor, auteur de ses morciaux ; Degorge, toudis si<lb/>bons dins ses monologues ; Bossuyt, impayable dins<lb/>ses récits d'électeur de Poperinghe</p>
+        <p><lb/>Les Sans-Soucis, comme toudis, ont jué avec<lb/>talent l'Intrée de l' Mason d' not' ami Grimonprez.</p>
+        <p><lb/>Grand succès aussi pou' les Balyeux, d'Auguste<lb/>Labbe. Ch'est eun scène des mieux réussies et qui a</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Nous n' povons résister au plaisi d' donner ichi<lb/>l' marche des Balyeux qui a été tant applaudie.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.7">
+        <ab><milestone unit="column" n="3"/><lb/>Nous sommes des balyeux d' Lille.<lb/>Pou' bien s' réveiller on feume,<lb/>On chuche sin p'tit bout d' copon,<lb/>Cua, hest un noubien</ab>
+        <ab type="head"><lb/>MARCHE DES BALYEUX</ab>
+        <ab type="head"><lb/>Paroles de A. LASOE. Musique de E. CANsONNEL</ab>
+        <lg>
+          <l><lb/>Pou nettiyer not' grand' ville,</l>
+          <l><lb/>Ch'est chacun sin p'tit mêtier</l>
+        </lg>
+        <lg ana="#zabanshenas_pica-1241_0.7">
+          <l><lb/>Et toudis l' cœur à l'ouvrache,</l>
+        </lg>
+        <lg>
+          <l><lb/>Sitat qu' deux heuré et d'mi' sonne</l>
+          <l><lb/>Pou dormir n'y-a pus personne,</l>
+        </lg>
+        <lg>
+          <l><lb/>Quand nous d'vons pa' l'grand' frodure,</l>
+          <l><lb/>Ramasser les monts d'ordures,</l>
+          <l><lb/>Mais malgré cha rien n'arrête</l>
+          <l><lb/>Mais quand s'n ouvrache elle est faite,</l>
+        </lg>
+        <pb facs="0004.xml"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>Le Directeur-Géra</ab>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Puis, quand vient l'fin de l' semaine,</l>
+          <l><lb/>petit gra</l>
+          <l><lb/>rafralcht</l>
+        </lg>
+        <lg>
+          <l><lb/>d vint.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.8">
+          <l><lb/>nEaAN: Bien souvint, on eritique.</l>
+          <l><lb/>raouver mieux</l>
+          <l><lb/>Que l' métier de balyene.</l>
+        </lg>
+        <p><lb/>Infin, l'canchon des Dauphins, d'Hollain, a valu<lb/>à s'n auteur eun' grande ovation.</p>
+        <p rend="dateline"><lb/>XAVIER d'Vazemmes.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>AUX ORPHÉONISTES avot lieu, lundi, eun'<lb/>soirée bachique ; comme i' nous reste peu d' plache<lb/>dins ch' liméro, nous in rindrons compte dins ch'ti<lb/>d' sam'di prochain.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <ab><lb/>DE l'ALPHABET (1)<lb/>Aru: P' bertonne toudis.<lb/>Lette d' l'alphabet,</ab>
+        <ab type="head"><lb/>La Dix-Septième Lettre</ab>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>J viens d'composer l' canchonnette</l>
+          <l><lb/>m'in vas canter</l>
+          <l><lb/>Homm, femm' garchon ou fillette,</l>
+          <l><lb/>'nez tous m'acconter</l>
+          <l><lb/>J'ai été longtempe tout d' mème</l>
+          <l><lb/>InfLeuted caipt</l>
+          <l><lb/>Lette d'l'alphabet</l>
+        </lg>
+        <lg>
+          <l><lb/>J' venos d'sortir de m' boutique,</l>
+          <l><lb/>huit heur du soir</l>
+          <l><lb/>S' marchos, parlant politique.</l>
+          <l><lb/>su' l' bord du trotton</l>
+          <l><lb/>Tout d'un cop, dins l' ru d' Wazemmes,</l>
+          <l><lb/>Min pied a glich</l>
+          <l><lb/>Sette d' l'alphabet.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>D' Virgini, r flle a Victoire</l>
+          <l><lb/>f'étos l'amoureux</l>
+          <l><lb/>J' plaijos point à l' mèr", faut croire.</l>
+          <l><lb/>Nous veyant à deux</l>
+          <l><lb/>Ell' m'a invoye, cheull femme.</l>
+          <l><lb/>Un fameux cop d'</l>
+          <l><lb/>Au milieu de m' dix-septième</l>
+          <l><lb/>Lette d' P'alphabef.</l>
+        </lg>
+        <lg>
+          <l><lb/>J' buvos dimançhe euu' canette</l>
+          <l><lb/>Dins in cabaret;</l>
+          <l><lb/>Un d'mes voisins, eun' grand' biête</l>
+          <l><lb/>v'nu m'imbête</l>
+          <l><lb/>J li ai dit: Grand-Nicodème,</l>
+          <l><lb/>Na-t-in pourmene</l>
+          <l><lb/>ex-septieme</l>
+          <l><lb/>Lette d'l'alphabet</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.9">
+          <l><lb/>J'ai vu souvint eun' bonn' mère.</l>
+          <l><lb/>Comm, tout l' monde l' sait,</l>
+          <l><lb/>Qui n' sait pus quoi dir, ni faire</l>
+          <l><lb/>Lorsque s'n infant brait,</l>
+          <l><lb/>Si vo' garchon brait bonn' femme,</l>
+          <l><lb/>1faut li donner</l>
+          <l><lb/>Eun bonn' cliqu' suts dix-septième</l>
+          <l><lb/>Lette d' l'alphabet.</l>
+        </lg>
+        <lg>
+          <l><lb/>m'in vas pourmener</l>
+          <l><lb/>Avec eun' nouviell culotte.</l>
+          <l><lb/>EIl' s'a arraché,</l>
+          <l><lb/>A ch' moumint, un groupe d'femmes</l>
+          <l><lb/>Prés d' mi a pass</l>
+          <l><lb/>Lette d' P'alphabet.</l>
+        </lg>
+        <lg>
+          <l><lb/>Du temps d'm' gramer Chrisien</l>
+          <l><lb/>a bien longtemps d' gg</l>
+          <l><lb/>Les femm's portott'nt crinoline:</l>
+          <l><lb/>On n'in fait pud' cas.</l>
+          <l><lb/>A ch' t'heur, chés fill's et chés femmes</l>
+          <l><lb/>Quand i' vont prom'ner</l>
+          <l><lb/>Lettes d' l'alphabet.</l>
+        </lg>
+        <lg>
+          <l><lb/>J vas finir chentl' canchonnette</l>
+          <l><lb/>in dijant chés mot</l>
+          <l><lb/>» Trouvez-le biell' ou bien biette,</l>
+          <l><lb/>Dit's blanc, dits noir, ch'est tout l' méme,</l>
+          <l><lb/>Trouvez m' sache ou sot</l>
+          <l><lb/>fai fini d' cantet</l>
+        </lg>
+        <ab><lb/>HENRI L'INOLAIS.</ab>
+        <note>
+          <p rend="labelled"><lb/>ee r</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <ab><milestone unit="column" n="2"/><lb/>Solution du dernier Passe Temps:<lb/>Le comble de la sensibilité, cest de s'attendrir sur los gémisse-<lb/>ments du vent</ab>
+        <ab type="head"><lb/>PASSE-TEMES<lb/>o o o o <lb/>o o o o o<lb/>o o o o o<lb/>o o o o o o<lb/>Effacer six zéros et que toutes les lignes soiont paires.</ab>
+        <p rend="labelled"><lb/>Ont deviné: Un Caennais, G. Chopé l truc.</p>
+        <p rend="labelled"><lb/>AVIS.— Le premier concours de passe-tomps finissant aujour-<lb/>d'hui, je publierai dans le prochain numéro, la liste des<lb/>réats. Le deuxième concours s'ouvrira en janvier, Je profiterai<lb/>de l'intervalle existant entre ces deux concours pour publier<lb/>divers passe-temps de nos aimables devineurs..<lb/>aujourd'hui par un spirituel casse-tôte de l'ami Bout- d^'- F</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>PETITE CORRESPONDANCE</head>
+        <p rend="labelled"><lb/>ZEnan vivoIs. — Vous n'avez deviné que sept fois; veuillez<lb/>verifier si cela est vra</p>
+        <p rend="labelled"><lb/>M. A. BANTEaNIE. — Priére de vouloir bien m'envoyer votre<lb/>énigme, passera prochain numéro<lb/>La semaine prochaine, charade en patois. P. I</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.9"><lb/>Ux VIECX MINTEUX. — L'affaire passera un de ces jouis ; c'est<lb/>malheureux que ce soit si long pour un sujet si ordinaire</p>
+        <p rend="labelled"><lb/>.Y.Z.— Dictionnaire de P. Legrand. Vocabulaire de Louis<lb/>Nermesse, ces deux ouvrages<lb/>ples cherche depuis longtemps<lb/>en outre le Glossaire de Debuire du Buc, rare aussi et le<lb/>vocabulaire de Desrousseaux, 4* volume de ses chansons.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>P. Carré.— Votre histoire est bonne mais ne pout trouver, à<lb/>cause de son sujet, place dans le journal<lb/>NancissE.— Voyez le numéro cinq. première page. J. H.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.1 #zabanshenas_frp_0.7">
+        <ab><lb/>A la Botte Imperméable<lb/>"DESCARPENTRIES<lb/>52, Rue Manuel — LILLE<lb/>Ne pas confondre. - Angle de la rue de Bône<lb/>CHAUSSTRES COUSUES, CLOUEES &amp; VISSÉES EN TOUS GENRES<lb/>PRIX MODERÉS. — RÉPARATIONS</ab>
+        <ab><lb/>Plus. Pétrol<lb/>ÉCLAIREZ-VOUS AU GAZ!<lb/>EN DEMANDANT AUX COMPAONIES DU GAZ UNE<lb/>INSTALLATION GRATUITE<lb/>Vous aurez tout à la fois<lb/>Economie, Sécurité, Facilité, Propreté<lb/>S'ADRESSER:<lb/>A La compaGnie contineNTaLe du Gaz<lb/>79, Rue Esquermoise, Lille<lb/>A La Societé du gaz de wazemmes<lb/>61, boulevard Montebello, Lilte</ab>
+        <figure/>
+        <figure type="decoration"/>
+        <ab><lb/>le Produits Alimentaires remndés atre<lb/>OBESITE DYSPEPSIE Miltats prompts ei certains<lb/>isparaitrek suer<lb/>DIABETE<lb/>done fiçsa rapide et sûre<lb/> gare à partir de (fr.<lb/>DAN,<lb/>L. TAILLIEZ.</ab>
+        <figure/>
+        <ab><milestone unit="column" n="3"/><lb/>Transmissions et Mouvements mée<lb/>Distilleries, Raffineries, Brasseries et M.<lb/>SPÉCIALITÉ POUR FILATURES<lb/>Machines à Vapeur de tous sys<lb/>CALOIN, MARC &amp; DE No<lb/>Constructeurs-Mécaniciens<lb/>LILLE, 37, Rue d'Arcole, 37,<lb/>Constructeurs concessionnaires<lb/>LAMPE A GAZ INTanS<lb/>Ber CHAMPION</ab>
+        <p rend="heading"><lb/>BRASSERIE des</p>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>dallle dargen<lb/>IICE 1890, Médaille d'Or<lb/>LISBONNE 1890,<lb/>Dipiômes d'Hlons<lb/>PARIS 1800<lb/>On prend les commandes</ab>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Bière uniquement fabriquée avec des</l>
+          <l><lb/>blons de premier choix et garan</l>
+          <l><lb/>Rous produits chimiques</l>
+        </lg>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>1. A la Brasserie, chez M. Corman-Van<lb/>35 et 37, rue d’Arras.</p>
+        <p rend="labelled"><lb/>Chez. M. Henri Delerue, 73. rue Colber</p>
+        <p rend="heading" ana="#swadesh-fr_fr_0.8"><lb/>Eclairage, Cuisine et Chauffage au Ga</p>
+        <ab><lb/>Ancienne Maison FRANÇOIS, sucer de M<lb/>Désiré<lb/>Rue de Douai, 1b, LIL<lb/>FOURNITURES ET POSE D'APPAREILS ET DE TU<lb/>POUR LE GAZ ET LES EAUX DE LA VILLE<lb/>POMPES A BIÈRES ET ACCESSOIRES<lb/>LUSTRES, SUSPENSIONS, GIRANDOLES, ETC., E</ab>
+        <ab><lb/>THÉATRE-CONCERT DE WAL<lb/>SCALA DE LILLE<lb/>261 et 263, rue Léon Gambetta, 261 et<lb/>Tous les Dimanches et Fêtes, à 3 he<lb/>CONCERT DE FAM<lb/>à 8 heures du soir<lb/>Grand Bal de<lb/>Une tenue irréprochable est de<lb/>CONFECTIONS POUR HOMMES<lb/>CHEMISES<lb/>MORREN-BASS<lb/>18, Place Nouvelle-Aventur,<lb/>elours, Draperie, Mérinos, Toile,<lb/>MAISON DE CONFIANCE</ab>
+        <ab><lb/>GUÉRISON<lb/>des Maladies Secrètes<lb/>ET DES MALADIES DE LA<lb/>Dartres. Eczémas, Ulcéres variqu<lb/>Traitement rationel par M.VANDENDRIE<lb/>Médecin-consultant spécialiste<lb/><lb/>BLE, 6, Rue Prébla, 6. <lb/>et par Correspondance</ab>
+        <note>
+          <p rend="labelled"><lb/>Imp. — Ed. MARTIN-LEGRAND. r. Leon du</p>
+        </note>
+      </div>
+    </body>
+  </text>
+</TEI>

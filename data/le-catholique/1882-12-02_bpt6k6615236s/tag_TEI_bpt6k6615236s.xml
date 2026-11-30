@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Catholique</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k6615236s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Catholique</title>
+          <publisher>[s.n.] (Dijon)</publisher>
+          <date when="1882-12-02">1882</date>
+          <idno type="ARK">bpt6k6615236s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k6615236s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.2"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.6"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_na"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_srd_0.7"><catDesc>Langue « srd » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.1"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Sixième Année. — Numéro 48</fw>
+        <dateline><lb/>Samedi 2 Décembre 1882</dateline>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="3"/><lb/>L'ABONNEMENT EST PAYABLE D'AVANCE</ab>
+        <figure/>
+        <figure type="table"/>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>les-Mines. Il est donc de toute évidence même temps qu'il lui ouvrait tant de<lb/>mal grâce au pétrole, à la dynamite, à rables. Et voilà que pour sanctionner ce</ab>
+        <p><lb/>pressentiments. Le ciel semble s'unir a<lb/>la terre pour s'écrier : Où allons-nous?<lb/>et les mille échos de répondre: Aux<lb/>abimes 11! La tète tourne, le vertige vous<lb/>prend rien qu'à sonder la profondeur de<lb/>celui qui vient de se révéler à Montceau¬<lb/>que grâce au progrès de la science... du cœeurs compatissants et de mains secou¬<lb/>mille engins destructeurs vomis, ce sem¬ nouvel évangile il fait jouer le pétrole e<lb/>ble du puitsde l'abime, les barbares des la dynamite. Terribles seront vos ven<lb/>nouvelles conches, n’attendent qu'un si¬ geances, Seigneur, Dieu des armées!<lb/>gnal pour se ruer sur la socièté tout en<lb/>tière et promener d'un bout dela France Combattez pour retarder, ne fut ce que<lb/>à l'autre l'incendie, la dévastation, la d'un instant, cette catastrophe, hélas! trop</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Et qui pourrait les arrêter au cours moins, en abrège la durée.<lb/>de leurs revendications sociales! La<lb/><lb/>crainte de Dieu pour eux elle n'est plus<lb/>qu'un vain mot. La justice des hommes?<lb/>Ils l'ont en tel mépris qu'ils ne doutent<lb/>même pas de la rendre muette d'effroi<lb/><lb/>devant leur attitude et leurs menaces</p>
+        <p><lb/>péril les sentinelles prèposées à la garde<lb/>de la République, voulant sans doute, le<lb/>conjurer plus efficacement semblent n'a<lb/>voir d'autre mot d'ordre que d'agiter le<lb/>spectre clérical et de crier : Guerre à<lb/><lb/>Dien, guerre à l'Eglise, guerre au pré-<lb/>tre, au religieux, au frère de la doctrine<lb/>chrétienne, à la sœur de charité, guerre<lb/>à tout ce qui porte les livrées du Christ<lb/>à tout ce qui s'abrite sous l'étendard de<lb/>la croix. Car le maitre l'a dit : « Le clé-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>nemi qui vous donne de bien autres<lb/>soucis, nonobstant les liens de parenté<lb/>quil'unissent à vous et aux vôtres. Vous<lb/>n'êtes que des bâtards, tandis que lui, il<lb/>est le fils légitime de la Révolution. Il se<lb/>croit le droit d'en recueillir les derniers<lb/>fruits. Aussi voyez comme il porte fière-<lb/>ment écrite sur son drapeau la devise<lb/>« ni Dieu ni maitre, et comme corrol¬<lb/>laire indéniable: ni patron, ni capitaliste, publique. Malgré les démentis des inté¬<lb/>ni bourgeois: plus de drap fin, plus<lb/>de main gantée, plus de bouche inu-<lb/>tile, plus de ventre opportuniste, en-<lb/>graissé des sueurs du peuple. Brisons.<lb/>L'heure présente est aux plus noirs brisons lapart des privilégiéset s'ille faut<lb/>que dans la misère, du moins, règne</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.9"><lb/>vrier. Il n'en connalt plus d'autre depuis<lb/>que vous lui avez ravi celui qui le con<lb/>solait par d'immortelles espérances en</p>
+        <p><lb/>prochaine, Priez afin que Dieu, du</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_na">
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <ab><milestone unit="column" n="2"/><lb/>ieua lEgise de la Trinite sa paroisse. foisdrore et minsa cante cette lettre</ab>
+        <p><lb/>beua. Ses our naux annoncent qu'en mae<lb/>ui a percé la main. D'autres versions<lb/>circulent sur les quelles nous croyons de-<lb/>poir garder le silence. Cinq médecins ont<lb/>ses pour eviter une complication. pri-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>tiste ayant pour objet de porter le Géné-<lb/>ral Campenon à la Présidence de la Ré¬<lb/>ressés, il reste acquis que M. Gambetta<lb/>avait imagié ce procédé pour préparer</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/> a </p>
+        <figure type="decoration"/>
+        <p><lb/>Le F.. Thevenot l'un des plus hauts blicain.<lb/>crétaire Général du Grand-Orient de Fran-<lb/>re est mort mardisoir d'une courte ma-<lb/>ladie. Le F.:. Thevenot a demandé un</p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_poit-1241_0.6 #zabanshenas_fr_0.7"><lb/>Grazia avec le rol Nakoko. La naute<lb/>M. Xavier Bane nont pas même sub</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>la Compagnie do Josus le R. P. Letexre<lb/>navaent pas os xpulser. dR.F.</p>
+        <figure type="decoration"/>
+        <p><lb/>été voté sans incident. On ne prévoit de<lb/>discussionsérieuse que pour les nouveaux<lb/>crédits du ministére de l'Instruction pu-<lb/>blique relatifs à la construction de mai¬<lb/>sons d'écoles. Ces écoles sans éléves coù-<lb/>professeurs de l'Université et les péda-<lb/>temps, l'industrie nationale languit, l'a-<lb/>combiu - l dupt.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_srd_0.7"><lb/>e eiu Dimanche depute de a</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6">
+        <p><lb/>M. Ossian Pic, rédacteur en cha</p>
+        <p rend="styled"><lb/>Cabinet du maire</p>
+        <p><lb/>Votre fille Louise s'étant absenté <lb/>sans justification admise par la com<lb/>sion scolaire, de l'école dirigée par mes<lb/>dames les scurs dela Providence pendant<lb/>quatre demi-journées de classe, dans le<lb/>courant du mois d'octobre, je vous re-<lb/>commande de veiller à ce que sa fréquen-</p>
+        <p><lb/>obligée de vous inviter à comparaitre<lb/>devant elle comformíment a l'article 12</p>
+        <p><lb/>La lettre que vous avez bien vous<lb/>m'adresser, á la date du 15 novembre<lb/>dernier, contient une admonestation qui<lb/>me surprend et unemenace qui m'effraye.<lb/>Je prévois, hélas! que ma fille Louise,<lb/>âgée de six ans et quatre mois, me cau-<lb/>Circonscription de Vervins, grâce à l'ap¬<lb/>point des voix du parti conservateur. Le<lb/>Journal de Vorvim explique cette altitude,<lb/>des conservateurs par la nécessité d'évin¬<lb/>cer le candidat jacobin, et surtout par les<lb/>engagement qu'à pris M. Sandrique en<lb/>faveur de la liberté religieuse. Nous sou¬<lb/>haitons que notre confrère n'ait pas fait<lb/>un marché de dupe en acceptant pour<lb/>parole d'évangile la promesse d'un répu-</p>
+        <figure type="decoration"/>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>d'un prix inestimable au point de vue penser à lui. » Aujourd'hui il vient d'être<lb/>adressé au ministre des beaux arts une Il se trouve doublement et richement<lb/>ieu la rentrée solennelle des Facultés démocratique, et pour le peuple il n'est<lb/>catholiques. Le matin, à 9 heures, le pas de fonctions bien rétribuées qu'on<lb/>évèque d'Autun, Fava, évéque de Gre-lomètres delongueur, comprend 7 stations</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>Dans la Gironde il parait que des ecclé¬<lb/>siastiques ont flétri en chaire, plus ou<lb/>moins ouvertement, la loi athée. Il y<lb/>dans le Code un article qui réprime<lb/>les censures dirigées dans le ministère<lb/>pastoral contre les actes de l'autorité pu-<lb/>olique. Le Gouvernement aurait pu en<lb/>.<lb/>provoquer l'application, mais recourir à<lb/>la justice, à une poursuite dans les for¬<lb/>mes règullères, quelles lenteurs, quelles<lb/>incertitudes! Il est bien plus simple de<lb/>priver arbitrairement les prêtres sus<lb/>pects de l'indemnité qui leur est due. Et<lb/>les desservants de Soulignac, de Maziou et<lb/>d'Anglade ont vu suspendre leur traite-<lb/>ment par ce procêdé tyrannique que Mgr<lb/>Freppel, MM. de Baudry d'Asson et de<lb/>Larochefoueauld ont si énergiquement<lb/>caractérisè à la Chambre il y a quinze</p>
+        <ab><milestone unit="column" n="1"/><lb/>votre père, elle est votre tutrice patrioti- Le Tellier. Processiton du T.S. Rosarre,<lb/>que je commencaia garder le lit. Les soins qu<lb/> Balfort s esctún fatguo e dons d<lb/>l'impression défavorable que l'inconduite<lb/>de ma fille a du produire, je m'empresse<lb/>de déposer au pied de votre tribunal le<lb/>excuses qui paraissent atténuer les torts</ab>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>bruléla langue en portant a la bouche son<lb/>chocolat trop chaud, malgré les avertis¬<lb/>sements de sa bonne, ses cris ont empli la<lb/>maison, et sa mère a dù la garder une Les Jacobins n'ont pas changé.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>que sa poupée Sophie avait passé une<lb/>mauvaisenuit, nous n'avons pu l'arracher<lb/>du berceau de la malade; ça lui a fait</p>
+        <p rend="labelled"><lb/>doigts dans le nez de son jeune frére, on<lb/>la cru devoir la sequestrer pendant quatre<lb/>heures pour lui faire perdre cette vilaine<lb/></p>
+        <p><lb/>sident, que de tels faits ne se reprodui-<lb/><lb/>ront plus chez moi, sans que la commis¬</p>
+        <p><lb/>En bon père de famille, je dis tous les<lb/>jours à mes enfants : « Au dessus de vous<lb/>et de moi, il y a l'autorité souveraine de<lb/>la commission scolaire; je ne suis que<lb/>que; vous ne pouvez vous dispenser de<lb/>rester hors de la classe une demifjournée<lb/>sans justification admise ou rejetée pa<lb/>cette commission, dont vous né sauriez<lb/>trop redouter la justice. »J'espère que ces<lb/>lecons réitérées porteront leurs fruits, et<lb/>que mes enfants n'infligeront plus à leur<lb/>père l'humiliation d'avouer à la commis-<lb/>sion scolaire qu'ils ont fait pipi dans leurs<lb/><lb/>peut nuire à vos adversaires, qu'impor</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><lb/>de la paroisse : Réunion mensuelle des archovèque de Chambéry, Perraud,<lb/>naculée Conception, réunion des Mères venait bien à son heure, au moment ou<lb/>commandations, messe auxintentions des ritè, appelle autour d'elle ses enfants,<lb/>et demi, dans l'église Saint Michel. Elle la Foi et la nécessitè d'un enseignement<lb/>Alichel, le Dimanche 17 décembre pro¬ mis à la séance présidée par Monseigneur<lb/>cham, á une heure de l'après-midi, un le cardinal, assisté de quatorze évèques<lb/>sermon de charité pour lesquvres locales et d'un nombreux clergé. Mgr Guiol,<lb/>le ministre de l'intérieur fera dono bien cienne, explore les caveaux de Saint-De<lb/>d'en user. Oui le moyen est bon, puisqu'ilnis avec sa baguette pour y chercher des<lb/>tent la légalité, la justice et l'humanité? la sacristie d'autres trésors plus réels et<lb/>tétes et que la Convention déportait et nes anciennes, des reliquaires, des vases<lb/>massacrait les prêtres, le moyen était et des objets d'orfèvrerie d'une valeur<lb/>bon aussi et bien plus eflicace encore. intrinsèque de 40 à 50 mille francs, mais</ab>
+        <ab type="head"><lb/>NOUVELLES RELIGIEUSES</ab>
+        <p><lb/>été norésous doyen pour le doyen<lb/>er le doyen</p>
+        <p><lb/>auy en Auxes pouoyne de<lb/>Pouilly-en-Auxois. doyenné de</p>
+        <p><lb/>confrères du Rosaire. Avis et recomman<lb/>dations aux prières, sermon par le R. P.<lb/>suivie de la bénédiction du T.S. Sacre-</p>
+        <p><lb/>heures, messe pour les assoeies a 1cu¬<lb/>la messe, instruction et bénédiction du</p>
+        <p><lb/>Chrétiennes. A huit heures et demie re<lb/>associées, instruction et bénédiction du</p>
+        <p><lb/>vrira le lundi li décembre. à trois heures</p>
+        <p><lb/>°Messe à neuf heures, suivie de l'ins-</p>
+        <list>
+          <item>2^ instruction à trois heures et demie.</item>
+        </list>
+        <p><lb/>On nous annonce que le R. P. Fristot,<lb/>qui a laissé de si sympathiques souvenirs<lb/>Dijon viendra prêcher en l'église Saint-<lb/>a la magi<lb/>trésors, des malfaiteurs ont trouvé dans<lb/>Quand Marat demandait cent mille ont volé à l'aide d'effraction des couron<lb/>de l'art et de l'histoire. Le chapitre a<lb/>lettre dans laquelle il fait ressortir la<lb/>responsabilité de celui-ci à raison de cs<lb/>qu'avec son autorisation et pour seconder<lb/>Mme Cailhava dans ses fouilles, nombre<lb/>temps le libre acces dans la basilique.</p>
+        <p rend="labelled"><lb/>Lron. — Mercredi 15 novembre a eu<lb/>sacrifice a été célébré, à la Primatiale,<lb/>par Son Eminence le cardinal archevé-</p>
+        <p><lb/><lb/>Eglise Saint-Jean.— Après les Vépres Forcade, archevèque d'Aix, Leuilieux,<lb/>noble, Soubiranne, évèque de Belley,<lb/>Isoard, évéque d'Annecy, Pagis, évèque<lb/>de Tarentaise, Marpot, évèque de Saint-<lb/>Claude, de Cabrières, évèque de Mont¬<lb/>pellier, Bonnet, évèque de Viviers, Vi.<lb/>gue, évèque de Digne, Jacquenet, évè<lb/>que de Gap, Robert, évéque de Marsellle,<lb/>les professeurs et les étudiants de l'E<lb/>cole supérieure de théologie, des Facul¬<lb/>Sacrement. – Indulgence plénière aux tès de Droit, des Lettres et des Sciences</p>
+        <p><lb/>Une foule nombreuse et recueillie se</p>
+        <p><lb/>impressionnée par le chant du Credo.<lb/>Cette énergique protestation de notre foi,<lb/>Paroisse Notre-Dame.— Fête de l'im- entonnée par ces mâles voix d'hommes<lb/>l'Eglise catholique, gardienne de la vé<lb/>pour leur demander d'opposer aux ef-<lb/>S. Sacrement. - Indulgence plénière forts de l'impiêtè, la manifestation de<lb/></p>
+        <p><lb/>Sa Grandeur Mgr Fava est ensuité<lb/><lb/>a retraite annuelle des Dames s'ou¬ montée en chaire et, dans un magnifi<lb/>que sermon, a démontré les bienfaits de<lb/>religieux, démontrée par les erreurs et</p>
+        <p><lb/>Le salut solennel du Très-Saint Sa-<lb/>crement a clôturé cette belle cérémonie.<lb/>Le soir, à deux heures, la grande salle<lb/>des Pas-Perdus à l'Archevèché était trop<lb/>étroite pour contenir le publie d'élite ad-<lb/>recteur des Facultés, le R. P. Dumas,<lb/>doyen de l'Ecole de théologie, M. Brac<lb/>de la Perrière, doyen de la Faculté de<lb/>Droit, M. Liotard, doyen de la Faculté<lb/>des Lettres, et M. Valson, doyen de la<lb/> par ecrit que je jouixaais d'une santé par Paculté des Sciences, ont prononcé tour<lb/>à tour des discours fort applaudis, puis<lb/>clamé le résultat des concours de fin</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>leux, archevêque de Chambéry, a pro-<lb/>noncé un discours de félicitations et<lb/>d'encouragements à l'adresse des mal-<lb/>tres et des élèves, et la bénédiction don-<lb/>née aux assistants par Nosseigneurs les<lb/>gnement cette interes ante seance.</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>— Le congrès catholique qui vient de<lb/>se tenir à Lille avec un plein succès<lb/>s'est terminé le 26 novembre par une<lb/>séance solennelle où l'on a entendu Mgr<lb/>Duquesnay, archevèque de Cambrai<lb/>Mgr Cartuyvels, recteur de l'Universite<lb/>de Louvain, M. Amédée de Margerie, M.<lb/>l'abbé Baunard et d'autres orateurs dis-</p>
+        <lg>
+          <l><lb/>doration parpetuelle</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.2 #zabanshenas_wln_0.1">
+        <ab><lb/>Marie Jośphino Laro</ab>
+        <p><lb/>  de </p>
+        <p rend="styled"><lb/>racotte lottre se trouvo fointe la corti</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>M. Mazeau, sénateur, avait énergique<lb/>ment dèmeniti au mois de septembre l'as¬<lb/>sertion de certains journaux prétendant<lb/><lb/>« qu'après avoir casé les autres, il allait<lb/>nommé conseiller à la Cour de cassation.<lb/>casé tout à la fois comme sénateur et<lb/>comme membre de la première de nos.</p>
+        <p><lb/>M. Magnin est sénateur et gouverneur</p>
+        <p><lb/>M. Lévéque, député, est sous gouver¬</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Tout pour le peuple! c'est la devise</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p><lb/>La Compagnie de l'Est ouvrira à x<lb/>ploitation le 9 décembre courant le che<lb/>sur-Tille. Cette nouvelle ligne, de 70 ki-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_frp_0.5">
+        <p rend="labelled"><lb/>Mardi 28. — 3r. Eugène Cornier, 16 ans, évadé de</p>
+        <p rend="labelled"><lb/><lb/>[<lb/>ois de prisoo la pudeur. l est condamné á 18</p>
+        <p><lb/>au nos de fevrier derier comme dome</p>
+      </div>
+    </body>
+  </text>
+</TEI>

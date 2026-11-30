@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511707386</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-09-13">1862</date>
+          <idno type="ARK">bd6t511707386</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511707386</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_bcl_0.8"><catDesc>Langue « bcl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62e année. — No 110</fw>
+        <fw type="runningTitle"><lb/>18 BRANCS PAR AN.</fw>
+        <dateline ana="#zabanshenas_bcl_0.8"><lb/>Samedi 13 Septembre 1862.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <ab><lb/>ement, 1fr. de put <lb/>Hors du département, 1 fr. de plus par trimene</ab>
+        <figure type="table"/>
+        <p rend="heading" ana="#zabanshenas_fr_0.8"><lb/>et Bureaux sont ouverts tout les jurs de 8 d5 heure</p>
+        <p rend="styled"><lb/>Tout ce qui concerne l'Administration et la Rédaction doit étre adressé franco à M. Charles NOELLAT.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>mais ils ont craint l'action de la police baso de l'indépendance de la Contédération</ab>
+        <p><lb/>hostiles du pays, le gouvernement de Turin<lb/>a hésité à tenter les hasards d'une lutte<lb/>judiciaire, dans laquelle d'accusé Garibaldi<lb/>pouvait devenir accusateur. Le glorieux<lb/>vaincu d'Aspromonte fait peur à ses vain<lb/>queurs, et on cherche tous les moyens pour</p>
+        <p><lb/>tique du grand patriote. Peut on admettre<lb/>qu'il veuille accepter l'amnistie dans de<lb/>telles conditions, de la part d'un gouver-<lb/>nement auquel il a donné une couronne et<lb/>à l'égard duquel, son seul crime est d'avoir<lb/>voulu achever son œeuvre? Il y a de ces<lb/>abimes profonds que rien ne peut com-<lb/>bler. Un pareil abime s'ouvrirait entre</p>
+        <p><lb/>cable à la situation actuelle que de laisser<lb/>Garibaldi se retirer et de donner Rome à</p>
+        <p><lb/>budget militaire, s'est ouverte à Berlin. Le<lb/>ministre des finances a ouvert la discussion<lb/>par une déclaration qui est une mise en<lb/>demeure pour la Chambre. La dernière<lb/>tion nationale la responsabilité des consé-<lb/>quences qui peuvent se produire, peut faire<lb/>qui se trouvait le 10 à Bade pour assister<lb/>aux courses, était attendu hier à Postdam.</p>
+        <p><lb/>faires d'Amérique est admise par le Neto¬<lb/>York-Times comme possible, à certaines<lb/>terre, la France et la Russie offraient leur<lb/>fisient retcir à l'Union, le gouvernement<lb/>du président Lincoln consentirait, à des<lb/>conditions compatibles avec l'honneur na-<lb/>tional et la protection des droits des Etats<lb/>du Sud serait considérée comme un acte<lb/>d'hostilité ouverte. Nous doutons qu'une<lb/>interviltios fde ce genre puiste plaire à</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_frp_0.7"><lb/>dances d'oOrizaba, la Patrie, que tes rela-<lb/>tions officieuses mettent à même de pou¬<lb/>voir connaltre beaucoup de détails ignorés<lb/>du vulgaire, croit pouvoir affirmer l'exis-<lb/>par le président Juarez. Dans eette lettre.<lb/>nement fort et stablé, précisément parce<lb/>qu'il a contre lui l'expédition française. I<lb/>insiste, en consóquenco, pour un arrange<lb/>ment qui séparerait les troupes françaises<lb/>du parti qui s'est rallié à la cause de la<lb/>France et établirait entre les troupes et ce<lb/>qu'il appelle le parti national une entente</p>
+        <p><lb/>bon accuil aux offres de Juarez, elles<lb/>nous sembleraient de nature à simplifier la<lb/>situation. Ce n'est pas par une simple opé-<lb/>ration du suffrage universel quo l'on arri<lb/>vera à régénérer le Mexique. Il faut des ré-<lb/>le scul qui puisse les réaliser, le parti clé-<lb/>rical ayant prouvé depuis longtemps son<lb/>impuissance à rendre ce pays au progrès et</p>
+        <p><lb/>sident Juarez eccueillies ici. Il paraitrait<lb/>que nous nous préparons à une occupation<lb/>qui sera de longue durée. On trouvera une<lb/>preuve péremptoire de cette résolution<lb/>dans le fait du départ de Paris d'un ingé¬<lb/>nieur chargé de fairo construire un chemin</p>
+        <p><lb/>rieuse de toutes, celle des élections. Toutes<lb/>les feuilles parisiennes annoncent, ce matin,<lb/>que les élections auront lieu à la fin d'octo-<lb/>bre. En rapportant ces rumeurs dont nous<lb/>ne garantissons pas cependant l'exactitude.<lb/>nous conseillons aux électeurs de se tenir<lb/>prêts à toute éventualité. Il ne faut pas, en<lb/>attendant au dernier moment, être pris au</p>
+        <p><lb/>Cour impériale de Hennes qui, réformant<lb/>un jugement de première instance, déclare<lb/>que la loi du 27 juillet 1849 n'a jamais eu<lb/>pour but d'interdire aux citoyens la faculté<lb/>de distribuer eux-mêmes les écrits qu'ils<lb/>ont le droit de publier, et qu'elle ne place<lb/>pas au nombre des colporteurs assujettis à<lb/>l'autorisation préalable l'individu qui se<lb/>fait accidentellement distributeur. Cest<lb/>une interprétation de la loi du colportage<lb/>dans un sons tout opposé à la récente déci¬<lb/>sion du tribunal de Douai, qui tout dernière<lb/>ment condamnait M. Mirès, pour avoir dis.<lb/>tribué une brochure dont il était l'autcur.</p>
+        <p rend="labelled"><lb/>question, nous espérons que les chambres<lb/>réunies repousseront la jurisprudence de<lb/>Rennes a une forie mojorité.</p>
+        <p><lb/>ons, compes partcues, 3 ralns</p>
+        <p><lb/>quer que co bitan était favorable à la rente,<lb/>mais que le rest était stationaire ou plus</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>trompe pas sur la portée de son facile<lb/>triomphel Le cri de Rome où la mort ! ré¬<lb/>résume bien les aspirations de la nation<lb/>italienne. Garibaldi, avant de le pousser<lb/>sur la plage sonore de Palerme, l'avait<lb/>cueilli sur les lèvres de l'Italie. Victor-Em-<lb/>manuel en désarmant l'illustre patriote, a<lb/>pris l'engagement de réaliser lui-mème ce<lb/>programme : s'il manquait à cet engage¬<lb/>ment solennel, il perdrait en un seul jour<lb/>le prix de trois années de patience et de<lb/>sacrifices, et son abdication serait la consé-<lb/>quenee naturelle de sa défaillance. Seule-<lb/>nent. que le jour ou il entrera dans Romo</p>
+        <ab><milestone unit="column" n="3"/><lb/>ource gallica.bnf.fr/ Bibliothèque nationa<lb/>ua<lb/>en a ouvert les portes, et qu'il n'oublie pas<lb/>de réserver unc place à ses cotés au captif<lb/>de la Spezzia, sur le char de triomphe qui</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>soit le bon ou le mauvais vouloir des gou-<lb/>vernements de l'Europe, quelle que soit la<lb/>résistance de la papauté, quelle que soit<lb/><lb/>l'exaspération de la réaction frémissante et<lb/>vaincue, le fruit est mur, comme disait<lb/>il va se détacher de lui-même. Chaque<lb/>siècle apporte son contingent au progrès ;<lb/>chaque époque voit tomber une des bar¬<lb/>rières opposées à la marche mystéricuse et<lb/>ascendante de l'humanité. Les quinzième<lb/>et scizième siècles ont vu naltre et grandir<lb/>la liberté religieuse; le dix huitième siècte,<lb/>la vu disparaltre la féodalité ; le dix-neu-<lb/>vième siècle continuateur du mouvement,<lb/>est destiné à voir crouler, au souffle de la</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p ana="#zabanshenas_frp_0.6"><lb/>condanee de Paris, á la date du 12 rept. :</p>
+        <p><lb/>l'instant méme de Turin, l'Italie, la vraie<lb/>Italie serait menacée d'un deuil lamentable.<lb/>Garibaldi est dans un état désespérant, sa<lb/>blessure s'est envenimée à ce point, qu'on<lb/>doit renoncer á l'espoir de reconnaitre par<lb/>le moyen ordinaire de la sonde, si le plomb<lb/>est demeuré ou non dans la blessure. Je<lb/>ne trouve pas le courage de m'appesantir sur<lb/>ce fait navrant, et qui ferait si cruellement<lb/>expier à toute une nation les fautes d'un</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>ecuell ee brut. La Bouse aujourdhoi<lb/><lb/>en était pleine. Cette Bourse stupide, sans<lb/>intelligence, sans logique, sans cœcur, ne<lb/>savait trop que penser, et si elle devait<lb/>hausser ou baisser sur ce désastre. Mais<lb/>dans le groupe des banquiers bien infor-<lb/>més, chacun l'excomptait d'avance à sx</p>
+      </div>
+    </body>
+  </text>
+</TEI>

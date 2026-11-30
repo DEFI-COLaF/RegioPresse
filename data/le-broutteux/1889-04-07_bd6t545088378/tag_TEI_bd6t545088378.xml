@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545088378</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1889-04-07">1889</date>
+          <idno type="ARK">bd6t545088378</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545088378</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.9"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_kok_0.9"><catDesc>Langue « kok » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nci_0.8"><catDesc>Langue « nci » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_viva-1235_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>DIMANCHE 7 AVRIL 1889</fw>
+        <fw type="runningTitle" ana="#zabanshenas_nci_0.8"><lb/>Un Numero : 10 Centimes.</fw>
+        <fw type="runningTitle"><lb/>Numero 350. (8m Anné«)</fw>
+        <ab><lb/>Jules WATTEKUW, rue Desurmont, 43.</ab>
+        <ab><lb/><lb/>BO<lb/>ABONNEMENTS<lb/>UE<lb/>payables d'avance<lb/>Un an...... 6.00<lb/>6mois.... 3.00<lb/>Elranger, port en sus</ab>
+        <figure/>
+        <p rend="heading"><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <figure type="decoration"/>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <head><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL<lb/>DE LA BROUETTE</head>
+        <figure/>
+        <dateline><lb/>Paris, le 3 Avril 1889.</dateline>
+        <p rend="styled"><lb/>Vœu émis par un dépulé.</p>
+        <p rend="styled" ana="#zabanshenas_frp_0.7"><lb/>» Depuis que l’usage du tabac s’est in-<lb/>troduit dans nos mœurs, que d'accidents.<lb/>A qui n’est-il pasarrivé de se lrouver sous<lb/>le vent d un priseur au moment où il aspi¬<lb/>rait sa prise, et de recevoir dans les yeux<lb/>une partie de la poudre destinée à ses na¬<lb/>rines? Emet le vœu suivant :<lb/></p>
+        <p rend="styled"><lb/>» Article rer. — Défense de priser dans<lb/>les rues.</p>
+        <p rend="styled"><lb/>» 2e Quand il fait du vent.</p>
+        <ab><lb/>COOKTEBOS.</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>T'as été porte pa les milords anglais,<lb/>aussi ben qu’pa les domestiques de<lb/>riches qui sertent à leu taffe, rhabïs<lb/>comme leus maîtes, in habit a tcheue<lb/>d'molue.</p>
+        <p><lb/>T'as été porté; d'pus les minisses, les<lb/>députés, l'z'ambassadeurs, l’président<lb/>d'la République, même, qu'au pauffe<lb/>Broutteux, vin les concerts, qui fait acor<lb/>sin crâne inveuc tchan qui rinconte ses<lb/>garlouzettes.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Habit à tcheue d'molue, in veut t'faire<lb/>disparaite!</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Bé, si jomais l'caponne de mode ver-<lb/>nerot à t'rinte riditchule, min comarate,<lb/>vi témon d’mes succès, ch'est vin m gar¬<lb/>de-rope, précieusemint, quej te mettrai.<lb/>Et là, j'répèterai acor invenc plain:</p>
+        <lg>
+          <l><lb/>Sois-moi fidèle, ó pauvre habit que j'aime</l>
+          <l><lb/>Ensemble nons deviendrons vieux,</l>
+          <l><lb/>Depuis 20 ans, je tè brosse moi-même.</l>
+        </lg>
+        <p ana="#swadesh-fr_pica-1241_0.9 #zabanshenas_pica-1241_0.9"><lb/>Cha, ch'est des jeux!</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>VILLE DE TOURCOING</head>
+        <head><lb/>Grande Fête de Gymlastique</head>
+        <head><lb/>DIMANCHE 14 AVRIL 1889</head>
+        <p><lb/>Y va avoir inne fête comme y n’a po<lb/>acor eu.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Pis: vingt sociétés ont répondu à<lb/>l’appel et vont rintrer inveuc la musique<lb/>l'Harmonie Tourquennoise, in tète.</p>
+        <p><lb/>Après avoir pourmené vin les princi¬<lb/>palés rues de l'ville v z'iront boire les<lb/>blancs vins d’hon neur à la commune.</p>
+        <p><lb/>Après dîner, à 3 heures, grande fête<lb/>sus l’grand marché.</p>
+        <p><lb/>Y paraitrot qu’leu chef, M. Boucherie,<lb/>n’est po l’premi v'nu, et qu’in poudra<lb/>cri bravo.</p>
+        <p><lb/>A l'semaine in donnera l'programme.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.6">
+        <ab><milestone unit="column" n="2"/><lb/>[francs sus l'gris.<lb/>saute...,.<lb/>Wetti, y fronche s'bouq.. craq'ses dints l'in conte<lb/>Mais, mais, cha ch'est bousser! ébé, n'in v'la des cris<lb/>P'aute.<lb/>Ch'es des nouveaux coq’leux, in r'doubell' les paris<lb/>L'armeu in manch'de qu'miche, au mitan du vacarme<lb/>Y juch' les cœups frod'mint..... tout comme in vrai<lb/>[maît' d'arme</ab>
+        <ab type="head"><lb/>COMBAT DE COQS<lb/>Tableau de Rémy Cogghe</ab>
+        <p rend="styled"><lb/>Salon de Paris 1889</p>
+        <ab type="head" ana="#zabanshenas_kok_0.9"><lb/>A mon ami Remy Gogghe</ab>
+        <ab type="head"><lb/>Bravo, Rémy; ch est ben, cha, comarate<lb/>Professial!</ab>
+        <p rend="styled"><lb/>In peut tchanter, pou l'joute à l'espassate<lb/>In beau vivat!</p>
+        <lg>
+          <l><lb/>L'quart d'heure est arrivé... ch'est grand jour de</l>
+          <l><lb/>battache</l>
+          <l><lb/>In va connoit' les mait'; ch'est l'partie d'décidache.</l>
+          <l><lb/>Vous veyi tus chés gins? ébé, ch'est des coq’leux</l>
+          <l><lb/>In bucne, in castenette, in capotte, in sareux....</l>
+          <l><lb/>Pa momints, pou wetti, vous arriv tent d'z'escousses,</l>
+          <l><lb/>Que i'nn pal'tot d'Sedau fait iouiach' vin les blousses;</l>
+          <l><lb/>Riche et pauffe amateur, in prein' fintchi d’toubac,</l>
+          <l><lb/>S'intass tent en in moncheu, appois conte l’parc....,</l>
+          <l><lb/>Ah! laie... inn' méchante joute... les coq’leux font</l>
+        </lg>
+        <lg>
+          <l><lb/>des mennes</l>
+          <l><lb/>Comm' si qu'in infonc'rotvininn' séchu d'z'épeines</l>
+          <l><lb/>Mais l'cœup est évité... v'la qu'in attind des cris :</l>
+          <l><lb/>Mi, j'fais chonq francs sus l'rouch'.., mi, j'fais dix</l>
+        </lg>
+        <lg>
+          <l><lb/>Ccoq'leu chi, in l'saigneioi, in n'arot po inn' goutte,</l>
+          <l><lb/>Sin sangestarrêté... ichan qu'sin keu tape inn' joute</l>
+          <l><lb/>Serr' ses bras sus sin vinte in faijant hon!... héon!</l>
+          <l><lb/>Y s'ersèq' et s'infel' comme in accordéon!</l>
+          <l><lb/>Et m'nhomm', là, au côté, y-a des momints qui</l>
+        </lg>
+        <lg>
+          <l><lb/>Bé, quo qu'ch'est par derrire, y a là deux tros otis</l>
+          <l><lb/>Qui bouss'tent les premis qui sont tous époutis?</l>
+          <l><lb/>Mais y n'sont pus du mont'; vous avez bel à dire</l>
+          <l><lb/>Astusés à leus jout', ch'est po pour in impire</l>
+        </lg>
+        <list>
+          <item ana="#swadesh-fr_fr_0.9">Que vous tri in état</item>
+        </list>
+        <lg>
+          <l><lb/>D’leu fair' tchitter l’combat.</l>
+          <l><lb/>Jomais, même à l'époq' des garchons Mou Horace</l>
+          <l><lb/>Qui z'ont batli, insonn' conte les frèr' Curiace,</l>
+          <l><lb/>Qu’in a vu, véritabelmint,</l>
+          <l><lb/>In parel acharnemint.</l>
+        </lg>
+        <lg>
+          <l><lb/>Aussi, les combattants ch'est d'inn' roilale espèce</l>
+          <l><lb/>Tout chin qui a d'pus pur; cha vint tout drot d'In-</l>
+          <l><lb/>glaisse</l>
+        </lg>
+        <lg>
+          <l><lb/>Leus mon pèr', pusqu'vingt fos, au combat in l'z'a vus</l>
+          <l><lb/>A pein' rintrés au parc, soufler nette l'z'autes jus.</l>
+          <l><lb/>Wetti l’z'afants, tcheus arses bêtes !</l>
+          <l><lb/>Leus pleum' jusqu'au coupet d’leus têtes,</l>
+          <l><lb/>Derchant comm' des piq' de nich'rons!</l>
+          <l><lb/>Aussi roitt' que leus éporons</l>
+          <l><lb/>Des is in fu..., rimplis d’colère,</l>
+          <l><lb/>D'l’étcheum', du sang qui coule à terre,</l>
+          <l><lb/>Leus armes, sec..., comme d'z'ersorts</l>
+          <l><lb/>Much’tent tout oute d’vin leus corps</l>
+          <l><lb/>L'z'ail' in battant tout d’inne y claq'tent</l>
+          <l><lb/>In crot attinte l'z’och' qui craq'tent</l>
+          <l><lb/>Ch'est à la vie ou à la mort!</l>
+          <l><lb/>A m'mott' que l'rouche y tra l'pus fort</l>
+          <l><lb/>In vérité; l'mâtin sait batte</l>
+          <l><lb/>Ch'est qui connot l’cœup d’l'espasate</l>
+          <l><lb/>Oinq', cha y est n’joutt' vin les blanc,</l>
+          <l><lb/>Et v'la sin copagnon sus l'flanc !</l>
+        </lg>
+        <lg>
+          <l><lb/>Et ch'est essin!</l>
+          <l><lb/>Pindant qu'les glain' y font codaque</l>
+          <l><lb/>L'z'aut' y vont s'fair' trouer l'casaque...</l>
+          <l><lb/>Cha n'fait po d’ben!!</l>
+          <l><lb/>L'perjant, rintrant, l'soir du battache</l>
+          <l><lb/>Y s'attintt' dir, pa s'femme in mâche</l>
+          <l><lb/>e ch'est mâlin !1</l>
+        </lg>
+        <ab><lb/>J. WATTEEUW.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>BROUETTE LOCALE</head>
+        <figure/>
+        <p><lb/>In a perdu : In beau tchin terre neuve,<lb/>blanc et noir, qui répond tchan qu’in dit :<lb/>Mastoc.</p>
+        <p><lb/>In a treuvé: Samedi, in live de messe,<lb/>place Charles Roussel. Tchi qui l'a perdu,<lb/>peut l'erclamer au Broutteux ; pou récom-<lb/>pinse, y paiera inne chope au Café Duforest,<lb/>rue St-Jacques, ch'est li qui l'a ramassé.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.4">
+        <head><lb/>JUBILE</head>
+        <figure/>
+        <p><lb/>Sti chi, qui va faire sin Jubilé, est l'mon<lb/>frère de Maréchal, l'roïal tireu à l'arc qui<lb/>a fait sin jubilé l'année passée.</p>
+        <p><lb/>Dimanche, ch'est au tour d'Edouard<lb/>Maréchal, qui a porté l'hallebarde pindant<lb/>30 ans, à Noter-Dame, vu qui a été lommé<lb/>lpremi d'avril 1859.</p>
+        <p><lb/>Ch'est l'pus beau des certificats, in ser-<lb/>vice parel de suisse. Aussi, les chantres,<lb/>ses copagnons, que ch'est des ziques, vont<lb/>li faire honneur, Dimanche 7 avril, après<lb/>dîner, à sin domicile, rue des Coulons.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Professiat que l’Broutteux souhaite.</p>
+        <p><lb/>Espérons qui pora acor tchanter lom-<lb/>mint l'couplet du chansonnier Lillos.</p>
+        <lg>
+          <l><lb/>Les grands jours avé m'n'hall'barde,</l>
+          <l><lb/>Je m'ten'rai rot comme du fier,</l>
+          <l><lb/>Jamais, soldat de l'vieille garde,</l>
+          <l><lb/>N'ara eu l'air aussi fier.</l>
+          <l><lb/>In m'veyant, tout l'monde dira:</l>
+          <l><lb/>« Que biau général que v'la. »</l>
+        </lg>
+        <p><lb/>Euch teur, in attindant d'faire vin deux<lb/>années l'jubilé d’Audjuse Hennion, chante<lb/>à Noter-Dame, d’pus 48 ans.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>5. L'cras surtout te fuiras<lb/>Toudis avec empressement<lb/>T'in payi sans inconvénient<lb/>A les impôts lugubrement<lb/>9. Bien maigre argent te manieras<lb/>40. Ainsi vivras et passeras<lb/>Nuit et jour carêmement.</ab>
+        <figure/>
+        <p ana="#zabanshenas_hat_0.6"><lb/>In hamme s'a amusé à faire les comman-<lb/>d'mints du carême pou li passersin temps.</p>
+        <p><lb/>Ch'est la mitan français la mitan patos<lb/>pou les ceux qui n’comprinn’tent po.</p>
+        <list>
+          <item>1. D'ab ord, tin vinte t'rimpliras</item>
+        </list>
+        <list>
+          <item>Qu’inveuc du maigre seulement</item>
+        </list>
+        <list>
+          <item>2. Croupettes, navets, mangeras</item>
+        </list>
+        <list>
+          <item>Et guernattes pareillement</item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_wln_0.8">3. D'z’épinards, mingi, te poudras Inveuc des œufs tchus durement</item>
+        </list>
+        <list>
+          <item>4. Des gendarmes te grilleras Et ming'ras salés.... diablement</item>
+        </list>
+        <list>
+          <item>6. Tchan qu’au pichon te poudras</item>
+        </list>
+        <list>
+          <item>7. Pou pénitence te serras</item>
+        </list>
+        <list>
+          <item ana="#swadesh-fr_poit-1241_0.9">L'blouq' de t'maronne assez souvent</item>
+        </list>
+        <list>
+          <item>8, Soir et matin te busiras</item>
+        </list>
+        <list>
+          <item ana="#swadesh-fr_fr_0.9">Sans te montrer trop mécontent</item>
+        </list>
+      </div>
+    </body>
+  </text>
+</TEI>

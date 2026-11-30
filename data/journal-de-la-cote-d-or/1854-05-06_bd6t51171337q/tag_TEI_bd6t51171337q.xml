@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171337q</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1854-05-06">1854</date>
+          <idno type="ARK">bd6t51171337q</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171337q</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lin_0.9"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.2"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>nus par l'intermédisire des autorités russes. Ils sont d'ait-</ab>
+        <p><lb/>sérieux el déciaie de ta latte qui s'ouvre en Borope, il suf<lb/>firait, pour nieurelde côté toute incermitude, d'observer<lb/>quelques-unes des conditions dans lesquelles cetie lutte<lb/>S'engage. La lenteur même avec laquelle les événements se<lb/>sont développés, les scissions et les rapprochements dont<lb/>ils ont été l'occasion, la péine visible qu'ont eue les puissan¬<lb/>ces allemandes àise détacher d'une vieille alliance nouée<lb/>sous d'autres auspices, l'immensité des préparatifs militaires<lb/>et jusqu'à l'attitude de circonspection silencieuse que con¬<lb/>servent encore les forces déjà en présence, — tout n'indi-<lb/>question qui met plus d'une année à prendre toutes ses pro-<lb/>grands empires, après avoir été inutilement débattue dans<lb/>les conseils de l'Europe, cette question n'est point certes<lb/>d'une portée secondaire, et il faut ajouter qu'elle ne saurait<lb/>étre tranchée en un jour par un coup de main heureux,<lb/>Aussi n'est-il point surprenant que les faits ne viennent pas<lb/>répondre aussi vite qu'on aurait pu le croire à l'impatience<lb/>publique, et comme il faut que cette impatience trouve une<lb/>satisfaction, elle la cherche dans tous les bruits que les cir-</p>
+        <p><lb/>rieuse depuis le passage du Danube et l'occupation de la<lb/>Dobrudscha; le mouvement le plus caractéristique est l'é-<lb/>vacuation de la petite Valachie, probablement accomplie<lb/>dans l'espoir de désarmer l'Autriche. De son côté, l'amiral<lb/>Napier, dans la Baltique, s'est borné jusqu'ici à la capture<lb/>de quelques navires de commerce russes. Le bombardement<lb/><lb/>d'Odessa a vengé l'inqualiflable réception faite au pavillon</p>
+        <p><lb/>détails; le point supérieur et essentiel, c'est l'état général<lb/>qui se dessine de plus en plus en Burope, c'est la situa-<lb/>tion réciproque que les événements font aux diverses puis-</p>
+        <p><lb/>leurs intérets au premier rang dans cete question, n'ont fait<lb/>que tirer les conséquences de principes sanctionnés en Eu-<lb/>rope dans la conférence de Vienne, et c'est la le côté le plus<lb/>sérieux de la situation actuelle, puisqu'il touche à la politi-<lb/>que qui prévaudra définitivement en Allemagne. Le dernier<lb/>acteaccompli par l'Autriche et la Prusse, de concert avec la<lb/>Prance et l'Angleterre, est, comme on salt, le protocole du<lb/>9 avril, et ce protocole maintient toutes les bases précé-<lb/></p>
+        <p rend="labelled"><lb/>communiqué au parlement anglais ; il accompagne cette</p>
+        <p rend="labelled"><lb/>terre ont jugé que leurs intéréts, non moins que leur digni¬<lb/>té, les forçaient à renoncer à des négociations captleuses,<lb/>n'a fait que se fortifier. L'Autriche et la Prusse déclares,<lb/>solennellement que la démarche accomplie auprès du cabi-<lb/>net de Si-Pétersbourg par les puissances maritimes, pour le<lb/><lb/>lachie, était fondée en droit, et que l'évacuation de ces<lb/>principautés demeure la condition indispensable du réta-<lb/></p>
+        <p rend="labelled"><lb/>sauvegarder l'empire ottoman et d'entourer son existence<lb/>de garanties efficaces : cela veut dire que l'Autriche et la<lb/>nécessité d'imposer à la Russie des conditions qui la mei-</p>
+        <p rend="labelled"><lb/>traité de Berlin est postérieur au protocole de Vienne dont<lb/>le texte précède, pour établir qu'il tend au même but et re-<lb/>leurs en contradiction avec d'autres dépêches qui préten-<lb/>dent que les grands bâtiments des escadres, et par consé-<lb/>quent les frégates, n'auraient pas pu s'approcher du port,<lb/>attendu qu'il n'y avait que 5 à 6 mètres d'eau jusqu'à une<lb/>grande distance. On aurait été obligé de faire bombarder<lb/>le port par les bâtiments à vapeur qui n'auraient pas même<lb/>eu assez d'eau pour s'avancer de manière à endommager<lb/>beaucoup la ville. Chacune de ces versions porte évidem¬<lb/>ment l'empreinte russe, et nous devons attendre des ren-<lb/>seignements officiels qui nous fassent connaitre exactement</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>blances des dépeches télégraphiques, il est certain : 10 que<lb/>les floites anglo-françaises sont allées à Odessa redeman-<lb/>der raison d'une violation flagrante du droit des gens en-<lb/>vers un pavillon de pariementaire; 20 qu'Odessa a été<lb/>bombardée pendant un temps plus ou moins prolongé; 30<lb/>que les escadres combinées n'ont pu se retirer de devant<lb/>cette ville qu'après avoir obtenu satisfaction et atteint le<lb/>but que l'expédition se proposait. Or, le départ des flottes<lb/>ayant eu lieu le 26 avril, on doit en conclure que l'injure<lb/>faite au parlémentaire anglais avait été vengée ou répa-<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>acse 1853, sur les fonie comenli</p>
+        <p><lb/>plication sur le bombardement d'Odess, et les dépêches<lb/>privées sont si contradictoires qu'il n'est guère possible d'en<lb/>démêler l'exacte vérité, et de savoir au juste ce qui s'est<lb/>passé. Ainsi, on a vu, d'après une de ces dépêches, que d<lb/>frégates des flottes combinées auraient été fortement en-<lb/>dommagées, et qu'une tentative de débarquement de 1,800<lb/>hommes auroitéchoué. Ces rapporis sont évidemment ve-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <head><lb/>CORRESPONDANCE PARTICULIERE.</head>
+        <p><lb/>Dépot po M Nobel, su non de M. Beimotet, dun raport</p>
+        <p><lb/>Préscntation d'un projet de loi rclatif a la cession pat se de<lb/>la ville de Paris, de terrains provcnant de l'ancien domaine u</p>
+        <p><lb/>de la peine des travaox forcés. Diseussion à laquelle prennent<lb/>part MM. Mestro, commissaire du gouvernement. Lélui, de Bean-<lb/>verger, Guyard Delalain, Perret, le baron de Montreuil, Granier<lb/>de Cosagnae, Dumiral, rapporteur, et Rouber, vice président du</p>
+        <lg>
+          <l><lb/>Prolongation de congé à M. Bocher de Chauvigg</l>
+        </lg>
+        <p><lb/>Delibération sur le priet de lei coc. al, et M.toure<lb/>Discossion à laquelle prennent part M. Julinal, et M. Stouro</p>
+        <p><lb/>sur leur demande, les déportements du Loiret, de la Corse, de<lb/>le Fontenay-le-Comte, Lisicux, Périgueux, Castres, Turcoing,<lb/>Saint-Quentin, Laon, Colmar, Mulhouse, Avronches et Laval,<lb/><lb/>à s’imposer des contimes spéciaux, ou à contracter des em-</p>
+        <p><lb/>s déts de a co ds</p>
+        <p><lb/>heures l'hôtel des Monnaies. Leurs mojestés ont été rȩues pau<lb/>S. Exc. le ministre des finances, les membres de la commission<lb/>des monnaies et médailles, et le directeur de la Monnaie de Pa-<lb/>ris. Après avoir parcouru les salles qui conticanent la précicuse<lb/>collection du musée monétoire, leurs majestés se sont rendues<lb/>dans les ateliers de fabrication, où elles ont été accueillies par les<lb/>nombreux ouvriere ovec un sympa hique enthousiasme et par de<lb/>vives acclamations. Les diverses opérations de la fabrication des<lb/>monnaies, la fonte, le laminage, le découpage, l'empreinte, ont<lb/>été successivement accomplis cn présence de leurs mojestés, qui<lb/>ont vu fabriquer tootes les pic̀oes de monnaie d'or, d'argent et<lb/>de bronze, ainsi qu'une médaille destinéo à coosacrer le souveni<lb/>de leur visite. L'empereur a décerné la croix de commanieur de<lb/>la Légion d'honneur à N. Pelouze, président de la commission des<lb/>monnaies, et la croix d'officier à M. Marcotte, commissaire géné-</p>
+        <p><lb/>ont remarque la rapidité, Fordre, la prénion aree leiqeels ils<lb/>s'exécutent; elles se sont retirées laissant une somme considéra.</p>
+        <p><lb/>Alenes, 28 acril. Le prince Napoléon, arrivé le 25 à Syra, en<lb/>est reparti unc heure après, se rendant à Constantinople. M.<lb/>Jean Soulzo, sccrétaire de la légation de Grèco en Russie, a appor¬<lb/>né 200,000 fr. de Saint-Pétersbourg. Oa attend 500,000 fr. de</p>
+        <p><lb/>triche et la Prosse ont été écbangées ce matin à Berlin. — Les in-<lb/>surgés hellènes ont éprouvéune défaite importante entre Pròvésa<lb/>nins; ils ont perdu 100 morts, 120 prisonniers et quatre ca-<lb/>nons. Dans un second combat, ò dictzovo, ils ont été également<lb/>refontés par les Tures. La désunion règne catreles chefs grees, et</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>Le moi, jour anniversaire de la mort de l'emp<lb/>léon ier, une messe commémorative sera celébrée, á mi</p>
+        <p rend="labelled"><lb/>le conseil de lo banque d'Angleterre ne se décide dans sa séance<lb/>d'aujourd'hui à élever le taux de son escompte. Les exportationz<lb/>do métaux précieux dépassent considéroblement depois un mois</p>
+        <p rend="labelled"><lb/>honce que des commisions d'officiers étaient envoyéos sur les dif-<lb/>férents points du théire de la guerre. Rustan-Pacha, gouver-<lb/>neor d'Andrinople, etait allé à Radosto, avec les officiors chargés<lb/>par le général Canrobert d'étudier la question de l'établissement</p>
+        <p><lb/>des dernières nouvelles, quitté Schumla pour visiter les Balkans<lb/>Le colonel Desaint, chef du service topographique, venoit de par<lb/>air pour étudier la route stratégique de Gallipolli à Andrinople)</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>naux elichés de M. Delamarte; il disparoit por suite de roicon<lb/>purement administratives, et se fosionno avec la Vérité. L'Echó<lb/>du Nord, autre journal de Lille, annonce que la cessation do<lb/>Nord donne licu à deux affaires importantes qui doivent ètre ap¬<lb/>pelées la semaine prochaine devant le tribunal de commeree do<lb/>cette ville : l'une de M. Danel, imprimeor, contre M. Delomarre,<lb/>ancien banquier et membre du corps législatif, et l'autre de M.<lb/>Conailhac, rédacteur en chef du Nord, contre le mèmne M. Dela</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.8"><lb/>ques, à la bourse d'hier 5 mai, sur la nouvelle que l'emprunt né¬<lb/>On sait, par dés dépèches de Vicane, que Silistria résistait en-<lb/>core à la date du 27 avril. Mais on craignait que la forteresse ne<lb/>fût bientot foreéc de se rendre. Une grande partie de la ville<lb/>avait été détruite par les bombes des Russes. Ce qui rendra la<lb/>défense de la forteresse difficile, c'est quo la garnison est peu<lb/>pourvue de munitions et de vivres, et que les commonications</p>
+        <p rend="labelled"><lb/>bles de la Grèce, qui se sont étendus de tous cotés aux provinces<lb/>limitrophes de l'Autriche. Cette circonstance a proboblement<lb/>fait disparoitre les dernières irrésolutions de la politique autri¬<lb/>chienne, et lui a fait voir la nécessité de s'unir activement<lb/>avec la France et l'Angleterre; mois l'Autriche semble vouloir<lb/>donner pour le moment sa coopération aox provinces turques en<lb/>insorrection, et l'on annonce positivement que des troupes ou<lb/>trichiennes vont occuper le Monténégro et la Servie. Il sérait<lb/>mème question de leur faire occuper la petite Valachie, où il<lb/>remplaceraient les troupes turques à Kalafat. Il scrait diſficile,<lb/>après cette dernière démarche, de maintenir plus longtempsl</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>provinces polonaises, il fat conduit dans une ville où Pon man¬<lb/>quait de cssernes pour les troupes de la garnison. Le ezar voulut<lb/>voir loi-mème comment il serait possible de pourvoir à ce be¬<lb/><lb/>soin, et il parcourut la ville pour trouver un local convenoble.<lb/>Arrivé devant une maison d'assez voste apparence, il demande<lb/>a qui elle appartenait et quelle était sa destination. On lui répo<lb/>dit que c'était un couvent catholique. « El bien, dit-il, nous lo¬<lb/>dcrons silleurs ces moines; qu'on me prépare an décret pod<lb/>affecter lear maison au logement de mes troupes. » Quelque<lb/>jours après, on lui présenta le décret; mais an lieu d'an seul cou<lb/>vent, on en avait porté vingt-cinq, c'est-á-dire presque tou<lb/>œeux de la province. Comme le droit était le mème, et qu'il n'e<lb/>tait pas plus difficile, mais bien plos avantageux d'en confisquel<lb/>vingt-cinq que d'en confisquer un seul, l'empereur accorda sz<lb/>gracicose et souveraine approbation. C'est ainsi que ce grand<lb/>de entier respecte le bien d'autrui, et qu'il applique les princi-<lb/>pes d'ordre et de conservation dont on avsit eu pendant longe</p>
+        <p rend="labelled"><lb/>administrations des hospices ont été invitees á faire connoitre<lb/>au miuistère de la marine quels sont les enfants trouvés, éleve.<lb/>par les hospices, qui sont actuellement en état d'ètre employés an</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>chef-lieu d'arrondissement un comité qui sera chargé des<lb/>opérations préliminaires à cette exposition. Ces comités éli<lb/>ront eux-mêmes leur président, leur rapporteur et leur se</p>
+        <p><lb/>nieur en chef des ponts et chaussées ; d'Ambly, ingénieur<lb/>des mines; Marion, président de la chambre de commerce,<lb/>Détourbet, vice-président de la chambre d'agriculture; Louis<lb/>Tardy, secrétairo de cette chambre ; Perrey, professeur à la<lb/>faculté dessciences de Dijon; Adolphe Bonnet, proproe<lb/>à Champmoron; Gaulin, ancien élève de lécole polytecho,<lb/>que; Suisse, architecte du département, Paul Thoureau, </p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>reil, négociant à Beaune; Charles Serre, négociant à Meur<lb/>sault; Leroux d'Arcet, fabricant de fécule à Bcaune; Perdi-<lb/>nand Coste-Caumartin, maltre de forges à Lacanche; Drou¬<lb/>hin, fabricant de ciment romain à Pouilly-en-Auxois;<lb/>Cordelier, mattre de forges à Seurre; Cellard, id.; Duret;<lb/>maire de Nuits; Dromard, maire de Franxault; Edouard-Mi-</p>
+        <p rend="labelled"><lb/>bre du corps législatif, à Chátillon; Couvreux, chimiste à<lb/>Chatillon, gérant de la société des forges; Louis Bordet, pro-<lb/><lb/>priétaire à Sainte-Colombe, gérant de la socioté des forges;<lb/>Landel, gérant de la société des forges; Moret, ancien colonel<lb/>du génie; Lemonnier- Jully, mécanicien; Regnard, physicien;<lb/>Jules Baudoin, géologue agriculteur; Achille Maitre, culti-</p>
+        <p><lb/>veau, membre du conseil général, à Thoisy; Humbert,<lb/>membre du conseil général, à Quincy ; Raymond de Mont-<lb/>golfier, fabricant de papier à Fontenay ; Marlio, propriétai-<lb/>re à Verrey-sous-Salmaise; Rasse, négociant à Saulicu,<lb/>Laureau de Corrombles, cultivateur; Cortot, cultivateur,<lb/>Lucenay-lez-Bierre; Bizard, artiste, professeur de dessin à<lb/>Semur; Donet, membre du conseil général, à Rouvray; Bru-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>la fois; il joue mème avce une certaine coquetterie, une certaine<lb/>afféterie, qu'il veuille bien nous passer ces mots, car c'est là un<lb/>côté original de son talent, qui révèlent son individualité, son<lb/>caractère artistique, en trabissant sa nationalité. C'est vraiment</p>
+        <p><lb/>mème originalité. Dans son morceau intitulé le Départ, cet ar-<lb/>tiste nous associe eux intimités de son cœeur. Quitter sa patrir,<lb/>c'est laisser une mère, unc fiancée, sa joie et son bonhenr, sùr le<lb/>ol que l'on abandonoe. Ces paroles entrecoupées, ces larmes,<lb/>ces sanglots de l'adicu ont été heureusemaent exprimés par</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>arme, élégio touchante sortie de<lb/>P'ame navrée de l'artiste, toute lo donlourcuse et constante pen-<lb/>sée du proserit s'est fait jour. M. Scxepanowski n'a pas chonté sur<lb/>son instrument; il a pleuré, il a gémi d'une manière vraiment<lb/>saisissante. Les notes, tantót abondontes, tantot rarcs et perlées,<lb/>tombaient de P'archet de l'artiste comme des pleurs amers que<lb/>sortis du coour de P'artiste, vensient inonder celui de l'auditeur.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>nowski, que cet artiste e montré le caractère original de son ta-<lb/>lent frappé au cachet national. C'était comme un écho des chants<lb/>de la Pologne, quelque chose de vif et de hardi, mèlé cependant<lb/>de gràce et de sentiment, et cadencé sur ce rhythme heureux pro-<lb/>polkas, mozurkas et scottiches, dont nous sommes inondés: c'étoit<lb/>pour nous une nouvcauté remplie de coractère et d'originalité,<lb/>qui nous montrait sous son vrai jour un des cotés saillants de<lb/>P'art musical en Pologae. Emerveillé, tous les souvenirs, tous les<lb/>récits que j'avais entendus et lus sur la Pologne mo sopt revenus<lb/>en foule, éclairés tout à coup d'ons façon fécrique, et s'onimant<lb/>pour ainsi dirc soos mes ycux. Nous connaissons mal, je crois,<lb/>en France, la Pologne dans ses mœcurs, ses gouts et ses arts. Le<lb/>cour des Polonsis présents à cette matinée musieale a du tres-<lb/>saillir de joic, et ce n'est pas sans ploisir que j'ai remarqué les<lb/>félicitstions qu'ils adressaient à leur compairiote avec une véri-</p>
+        <p><lb/>veaux artistes, MM. Richert et Chanat, qui paraisssient pour la<lb/>première fois dans un concert public à Dijon. M. Richert est non-<lb/>seulement un accompagnateur intelligent; il est compositeur et<lb/>exécutant babile tont à la fois. Cet artiste a joué une mazurka et<lb/>une valse de sa composition, qui ont fait vraiment plaisir etlui ont<lb/>vola de séricox applaudissements. M. Chanat, à son tour, a joué<lb/>une fantaisie de Vicuxtemps, quiluia attiré des témoignages d'in.<lb/>térèt de la part de plosicurs personnes de Dijon, bien conuues pour</p>
+        <p><lb/>C'était donc une bonne matinće musicale. Genéralement elle<lb/>a fait plaisir. Plaise à Dieu qu'elle toit le pronostie d'un reton<lb/>prochain à la vic artistique! On parie beaucoup de ce concert,<lb/>qui a mis en émoi les artistes de Dijon. Nous augurons bien de<lb/>cette agitation qui, nous l'espérons, amèncra l'afflaence au con-</p>
+        <p><lb/>on. M. de Soull.</p>
+        <p rend="labelled"><lb/>pipe, à Fain-lez-Montbard. Renaud, à Bussy-le-Grand. Gar-</p>
+        <p><lb/>cent vingt francs, sera imputé sur le crédit. ouvert au sous-<lb/>chapitre 19, art. 8, du budget départemental, cxercice<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/>leurs récépissés de versements contre des certificats déffni-<lb/>tifs d'emprunt, sont priés de se présenter immédiatement</p>
+        <p><lb/>termes sont priés de les déposer à la recelte générale, à<lb/>partir du 10 mai, pour quiil leur soit délivré des inscrip-</p>
+        <p><lb/>vingt francs à chacun des instituteurs ci-après dénommés,</p>
+        <p rend="labelled"><lb/>villier, à Heuilley. Morcau, à Gliguy-le-Scc. Loque</p>
+        <p rend="labelled"><lb/>Sand. Moline, à</p>
+        <p rend="labelled"><lb/><lb/>4</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <ab><milestone unit="column" n="2"/><lb/>Perrot dar</ab>
+        <p rend="labelled"><lb/>par les Jurys médicaux étrangers à la Côte-d'Or, demandent<lb/>à s'établir ou s'établissent, en effet, dans ce département</p>
+        <p><lb/>ciers de Santé ne peurent exercer leur profession que dans</p>
+        <p><lb/>çues, de mème que les Officiers de santé, par le Jury médical<lb/>du département où elles doivent s'établir, et les motifs qui<lb/>font exiger un noureau diplòme pour ces derniers, existent,<lb/>là plus forte raison, pour elles. Il résulte, d'ailleurs, du deu-<lb/>xième numéro de P'article 34 de la loi dont il s'agit, que les<lb/><lb/>Préfets et les Procureurs impériaux ne peuvent respective-<lb/>ment inscrire sur les listes dont la rédaction est pour cux<lb/>lobligatoire, d'autres Sages-Pemmes que celles qui ont été<lb/>spécialement reçues pour le département qu'ils adminis-<lb/>rent, ou dans lequel se trouve le tribunal auquel ils ap-</p>
+        <p><lb/>leur profession à toutes les Sages-Pemmes qui ne scraient<lb/>pas munies d'un diplôme délivré par le Jury médical de la</p>
+        <p><lb/>heures du soir, qu'aura lieu le concert de M. Hustache, dans<lb/>la salle phitharmonique. Voici le programme de ce con-</p>
+        <p><lb/>  orchestre, par </p>
+        <p><lb/>cuté ̀ grand orchestre, par M les artistes et omateurs</p>
+        <p rend="labelled"><lb/>Roing Gnet, o</p>
+        <list>
+          <item>no; orgue, exóutée pa AM.J. Mercier,nt, </item>
+        </list>
+        <list>
+          <item>io</item>
+        </list>
+        <p rend="labelled"><lb/>pfix du billet : Premières, 5 fr.; scondes, 2 fr.; tribenes,<lb/><lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.2">
+        <ab><lb/>dite, t a detrul comapléiement cete habition. La tem-</ab>
+        <p rend="labelled"><lb/>représatstion de MN. DAUBRAY e TISSEER, artste<lb/>du Théâtre national : La Barrière Clichy, épisode de la<lb/>M. DAUBRAY remplira le roie de Napoléon; M. TISSIBR,</p>
+        <p rend="labelled"><lb/>des dernières gelées sont contradictoires sur plusieurs<lb/>points, mais malheureusement, sur d'autres, le mal n'esi<lb/>que trop constaté. Dans le midi et dans l'ouest de la Fran-<lb/>ce, la perte éprouvée par les vignobles n'a pas été aussi<lb/>considérable qu'on le craignait tout d'abord. Il n'en est pas<lb/>de même dans les contrées du centre. dans la Bourgogne,<lb/>le Lyennais et la Bresse. Dans les localités du Cher, de<lb/>l'Allier, de l'Ain, du Jura, de l'Isère, du Rhòne et de Saô-<lb/>ne-et-Loire, les vignes sont endommagées. En général, les<lb/>blés, les seigles et les avoines sont sauvés et offrent mé-<lb/>me une assez belle apparence. La pluie survenue après de<lb/>si longues sécheresses a fait le plus grand bien aux prai-</p>
+        <p rend="labelled"><lb/><lb/>près Gevrey, un cordonnier ambulant, qui était dans un<lb/>état d'ivresse, a tellement frappé le sieur Lhuillier, cabare-<lb/>tier à Fénay, que ce dernier est mort, deux jours après, des<lb/>coups qu'il avait reçus. Le coupable a élé arrêté et conduit</p>
+        <p rend="labelled"><lb/>Dijon. Le nommé Bourcerel, d'Ahuy, était occupé à extrai¬<lb/>re de la pierre; il venait de charger une mine, lorsque,<lb/>surpris de ce qu'elle ne partait pas, il crut pouvoir s'en ap-<lb/>procher; mais au moment où il arrivait le coup partit, et il<lb/>reçut toute la charge aux mains, dans la poitrine et au visa-<lb/>ge. Il a, dit-on, un œeil perdu et un doigt emporté. Il a été</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>individus qui, depuis quelque temps, commettalent des<lb/>vols de blé, de pommes de terre et d'effets mobiliers dans</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>di dernier, à 10 heures du soir, un incendie a éclaté à Bus-<lb/>seaut, dans la maison du sieur Louis Chainey, bûcheron au<lb/>me Chainey, dont le mari travaillant dans les bois se tron.<lb/>vait absent, surprise par les flammes, a pu à peine less<lb/>échapper. Tous les secours qu'ont pu donner les voisins et<lb/>les habitanis de ce village n'ont pu arrêter les progrès de<lb/>Piacendie: bâtiments, mobilier et bestiaux ont été la proie<lb/>des flammes. Rien n'était assuré, et la perte est évaluée à</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>les vignes de Semur et des environs ont été ravagées par<lb/>une forte gelée. On évalue la perte aux trois quarts. Daos</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>en 1817, 1822, 1843 et 1846, a réparé considérablement les<lb/><lb/>dégâts occasionnés dans les vignes par de fortes gelées. Ce<lb/>procédé consiste tout simplement à tailler, à un centimètre<lb/>au-dessus du vieux bois, les pampres gelés. Cette opéra-<lb/>tion eut un grand succès en 1822 et 1843, par suite du re-<lb/>tour en ascension de la sève, lequel fut provoqué par une<lb/>pluie douce arrivée à la suité de cette taille. Ce travail dou<lb/>le faire avec le plus de hâte possible ; mais il peut se pro-<lb/>songer jusqu’au 8 mai. Bn 1843, on a obtenu de bons ré.</p>
+        <p rend="labelled"><lb/>à Dijon, rue de la Liberté, 88. Cet artiste pédicure, par sa<lb/>méthode nouvelle et sa manière d'opérer les cors, peut ren-<lb/><lb/>dre le plus grand service aux personnes auteintes de ce mal.<lb/>tions tous les jours de 8h. á 10 b., et de 1t à 5 b.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p ana="#zabanshenas_lin_0.9"><lb/>Le général de division, M. Regoauit de Saint-Jean-d'Angelya<lb/>ete nommé au commandement de la garde impériale</p>
+        <p><lb/>oe mojen des cibetas</p>
+        <p><lb/>ses liberoteurs, partlenierement du rapur Brandaog, qu u ar<lb/>va tomber sans connaissance en téte du travail; ce sspeur, a-<lb/>phyxié pendant deux heures, est hors de danger. Girand étit<lb/>dons un étet très-satisfaisant à neof́ heures du matin; il a bicn</p>
+        <p rend="labelled"><lb/>chef l'escadre de la mer Noire a reçu la notification officiche<lb/>de l'état do guerre enire la France et l'Angleterre d'une part<lb/>avec l'amiral Dundas, a signolé ce nouvel état de choses aur<lb/>vaisscoux de l'escadre, et a fait saluer ce signal de trois cris de<lb/>Vive lEmpereim! por les équipages debout sur les vergues. L'ami¬<lb/>sant que le spectacle de ces 20,000 marins faisant retentir l'ar<lb/>tous, est celle de la justice et de l'indépendance des nationalitis</p>
+        <p><lb/>sion, et il a été singulièrement accru encore dans ces deroie<lb/>exclure la France de toute intervention dans les destinées dels</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.6"><lb/>tion, dans la province de Brescis, d'un certain Giuseppe Grioli, &amp;<lb/>Mantoue, agent révolutionnaire, muni de lettres et de prodant<lb/>tions autographes de Mazzini et de Kossuth. Une d'elles étoit e<lb/>date, à Londres, du 7 mars 1854, et l'autre contenait cettesinpk</p>
+        <p rend="labelled"><lb/>très-probablement accessible à la fin de ce mois. L'approche de<lb/>prend des mesures en vue de dangers que l'on appréhende pe<lb/>resse a été expédiée, il y a huit jours, á Moscon. A partir du 2,</p>
+        <p rend="labelled"><lb/>s'est avancé, le 18 ou le 19 avril, vers la Dobrudscha, et uacy-<lb/>Pendant la nait, Omer-Pacha avait détaché une division dass<lb/>ternation inouics. Le génóral Luders s'est retiré vers la Tscher-<lb/>Pest avance juiqu'à Kalarasch, où a eu licu pendant queiques<lb/><lb/>heures on combal achorné. Les Tures ont combattu comm</p>
+      </div>
+    </body>
+  </text>
+</TEI>

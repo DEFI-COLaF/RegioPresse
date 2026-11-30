@@ -1,0 +1,797 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Mon subiet</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k895319v</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Mon subiet</title>
+          <publisher>[s.n.] (Jonzac)</publisher>
+          <date when="1908-04-18">1908</date>
+          <idno type="ARK">bpt6k895319v</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k895319v</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.1"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_bret-1244_0.7"><catDesc>Langue « bret-1244 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_kaa_0.8"><catDesc>Langue « kaa » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.4"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nrm_0.4"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.5"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.2"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_yor_0.9"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Première Année — 2.</fw>
+        <fw type="runningTitle"><lb/>10 CENTIMES</fw>
+        <dateline ana="#zabanshenas_kaa_0.8"><lb/>Samedi 18 [Avril 1908</dateline>
+        <ab>
+          <stamp><lb/>C<lb/></stamp>
+        </ab>
+        <figure>
+          <p><lb/>REDACTION ET ADMINISTRATION<lb/>Ad resser tout ce qui concerne la Rédaction, les Abonnemenis<lb/>et Annonces, à M. le Directeur de MON SUBIET,<lb/>ON: (nC - 26, Place du Marche-Courest, 26 - 1ONZAC</p>
+          <p><lb/>ABONAEAWENTS<lb/>Chan wislnfér et limitrophes Six mois, Sur. ; Un an, S fr.<lb/><lb/>A to épartexaents : Six mois, a fr 30; Un an, 6 fr.<lb/>Les adonnements au pitient d'arance.</p>
+        </figure>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="1"/><lb/>Chaqu' d’in sé gouts.</ab>
+        <figure>
+          <p><lb/>— Drolésse dau Dhiâbe! moué thi l'avis enmeunée ithi, dans m' n'enquios neú,<lb/>— « Ah!stelle, moué jh'aime point lè tabatoux et chez nous velant point d'in ghende<lb/>thi pipisse!»</p>
+        </figure>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>LA FRANCE ET LA PETITE GIRONDE<lb/>avec lesquels nous avons passé un traité<lb/>assurant une vente réguliére,</ab>
+        <figure type="decoration"/>
+        <ab ana="#zabanshenas_pica-1241_0.6"><milestone unit="column" n="1"/><lb/>Charente-Inférieure<lb/>chez tous les dépositaires des Journaux</ab>
+        <p rend="heading"><lb/>MON SUBIET</p>
+        <p rend="heading" ana="#zabanshenas_nrm_0.7"><lb/>Jhornau de Saintonghe, d'Auni et d'peurtout</p>
+        <figure type="decoration"/>
+        <p><lb/>Dès maintenant, nous sommes en<lb/>mesure de faire connaître à nos<lb/>lecteurs, que tous les dessins qui<lb/>paraîtront dans MON SUBIET,<lb/>dans le cours de la première année,<lb/>formeront un magnifique album,<lb/>qui sera mis en vente en avril</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><lb/>dernières, puisque j'ai fait insérer dans deux rentrit, sans cougner dans la chambe de sa</ab>
+        <ab type="head"><lb/>LETTRE OUVERTE</ab>
+        <ab type="head" ana="#zabanshenas_yor_0.9"><lb/>à M. Octave DAVIAUD</ab>
+        <p rend="styled"><lb/>Ex-Directeur du journal LE SUBIET</p>
+        <p rend="styled"><lb/>Imprimeur à Saint-Jean-d'Angély</p>
+        <p rend="labelled"><lb/>(Pour M. X..., nouveau Directeur).</p>
+        <p><lb/>Dans le temps... vous imprimiez le journal<lb/>Le Subiet, journal auquel j'ai eu l’honneur<lb/>de collaborer sous les pseudonymes PIARRE<lb/>SUBVET et JEHAN MARRY</p>
+        <p><lb/>Laissez-moi vous dire dès le commencement<lb/>de cette lettre, que je vous écrit après un<lb/>averiissement aux anciens lecteurs du Subiet,<lb/>de vous, paru dans le journal le Bloc Répu-<lb/>blicain, que vous imprimez, numéro du samedi<lb/>11 écoulé. et après une lettre, presque inju-<lb/>rieuse que vous m'avez adressée.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>D’abord, vous remarquerez que je suis obligé<lb/>de répondre à votre personne, ne m’ayant<lb/>point fait connaître, sur votre lettre, le nom du<lb/>nouveau Directeur (cela ne vous regarde plus<lb/>me dites-vous ; je vous fais remarquer en pas-<lb/>sant qu’on ne le dirait pas).<lb/></p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>lo Si le Subiet existe toujours — je veux<lb/>bien le croire — d’aprés moi et plusieurs au-<lb/>tres collaborateurs, vous l’avez bel et bien<lb/>lâché il y a bientôt deux ans.</p>
+        <p><lb/>La plupart de ceux qui m'écrivent le nom-</p>
+        <p rend="labelled"><lb/>2o Petit cousin dau défint Subiet veut bien<lb/>dire parenté très éloignée, et n’ai nullement<lb/>voulu insinuer par ces mots que Mon Subiet</p>
+        <p><lb/>3o Le format n’est plus le même; la façon<lb/>de présenter le titre et le titre lui-même sont<lb/>différents ; la date de mise en vente, n'est</p>
+        <p><lb/>Pas de confusions côté acheteurs.</p>
+        <p><lb/>4° J’ai là plusieurs lettres émanant de colla-<lb/>borateurs et acheteurs qui libellent leur</p>
+        <ab type="head"><lb/>MON SUBIET, JONZAC</ab>
+        <p><lb/>Pas de confusion côté collaborateurs.</p>
+        <p><lb/>Ensuite s’il y a Mon Subiet, et s'il y aura<lb/>Le Subict, il y a également: La Famille et<lb/>En Famille ; des revues de toutes couleurs ;<lb/>Le Journal et le Petit Journal ; Mon Diman-<lb/>che et les Dimanches, etc., etc.</p>
+        <p><lb/>Enfin, qui me dit à moi, ayant un journal qui<lb/>parait, que le vôtre paraîtra au 3 mai ? vos<lb/>annonces? ce n'est pas suffisant.</p>
+        <p><lb/>Thieu l'home thi-est merchand d'vins,<lb/>maleisie, et vouéyit thiette deurniere se faisant<lb/>veurluter et jhotter à piéne goule pour in p'tit<lb/>sôtras, que n’on noume dans thieu l'endret :<lb/>Brin d’aillet ; sais pas la razon de thieu</p>
+        <p><lb/>Quant y z’ou vouéyit thieu... cothiut — lé<lb/>mots sont peur sarvit, m’en doute — répounit<lb/>dan in moument de min-me;</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>— Malhureuse ! sti, et si o l'avait été mon¬<lb/>cieu Chapiâ, tu voué d'ithi thieu tapaghe !</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Bin sur que n’on peut point dire qu’in home<lb/>Ne min-me seye méchant, mais bin sur que s'il<lb/>est pas thieu il eit aut-chouse...</p>
+        <p><lb/>In de piu, in de min, n'on s'en apeurçoué</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>A Jhonzat — thieu paur Jhonzat — encouère<lb/>ine histouère. Thieu cot, ol’est in pouésson<lb/>d’avrille. Peur dire que thieu tour eit intelli-<lb/>ghent, faurait n’en queneûte le peurquoué. Le<lb/><lb/>queneût point mais sais que n'on at envoyé à<lb/><lb/>ine jholie boune d’ithi, in paquet lavour o<lb/>avait ine poupée qhi n’en tindait ine aute. Ine<lb/>meman et son quenaille m'en doute.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Y disant otout que thielle jholie drôlesse<lb/>avait mangé des patates, d'autes disant dau</p>
+        <p><lb/>Peur moué — ol' est vrai quo faut me mette<lb/>lé poins sû lés I — jhe vouet point c’qu’o peut<lb/>y’avouère, peur z'ou comparaiser, ente in bou-<lb/>éssià de patates ob' de béspagne, et thieu<lb/>quenaye tindu peur ine poupée.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Et in promier d'avrille ! Ol'est à creire qu'ol'<lb/>est pas vrai, c'qui disant.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>A c'qui parait, thieu eit peur la jhénesse,<lb/>qu'in home intellighent a treuvé thieu :</p>
+        <p><lb/>Quant n'on danse ine quadriye n'on fait ine<lb/>demie-yeue; ine varse mille et deux cent mètes;<lb/>ine mazurqua, in kilomète; ine porcka neuf</p>
+        <p><lb/>Que n'en disé-vous, bitons de Saintonghe?</p>
+        <p><lb/>Moué, jhe carcule qu’in de vous, dés meil¬<lb/>lours, beun entendut, a fasut dèpeux thenze<lb/>ans jusqu'à vint-cint, coume thi dérait le tour<lb/>de France, et sans qu’o neuze, le tour des<lb/>drôlesses, et envec le tour de thies drôlesses, le<lb/>tour dau monde, pour le min.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Faut otout que vous raconte tandis que jh’y<lb/>seûs, une histouère bin veille, mais bin jholie</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Ol' était thieu, oy'a bintout bin mais de troué-<lb/>cent-ans. Dans thieu moument, thié-lé qu’avant<lb/>été en quiâsse z'ou queneussant, dans thieu<lb/>moument o y'avait dé signeurs.</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Et thié lé signeurs veliant pende in paure<lb/>pésan de Saintonghe, qa'avait, boun'ghens,<lb/>reun fait peur thieu, s’ol eit th'il avait jhotté la<lb/>féye d'in de thiellés signeurs.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Peur thieu, lé signeurs de thielle contrée<lb/>aviant évité tous les signeurs et leû fames<lb/>— dé signeuses m’en doute — dau Pouétou,<lb/>d’Auní, d'Angoumoué et jusque de Bourdiâ.</p>
+        <p><lb/>O l’avait in poteau pianté au bau mitan de la<lb/>piace anvec ine boune corde de chanve. La<lb/>piace était piéne de thié-lé signeurs et de thié-lé</p>
+        <p><lb/>N'on ameunit thieu pauv'malhureux, n'on li<lb/>attachit thielle corde à l’entour dau cagouet et<lb/>n’on li demandit: « avant voute mort, que</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Sti, thi répounit, je veuris beun que n’on<lb/>braillerait thieuques Te Domes, ob' thieuques<lb/>cantiques peur le repous d'moune âme.</p>
+        <p rend="labelled"><lb/>— Vous-ais jh’y dit qu’ol était en hivar? No?<lb/>Dhié beun, ol’était en hivar. —</p>
+        <p ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_nrm_0.7"><lb/>Sitout dit, o fut fait: vouèla tous thiés-lé</p>
+        <p rend="labelled"><lb/>5o A propos, je n'ai pas «profité» de ces<lb/>numéros de la Petite Gironde et dans un de<lb/>la France, en tête de la Chronique Régionale,<lb/>une annonce ainsi conçue :</p>
+        <p rend="labelled"><lb/>«Vendredi 10 et vendredis suivants, chez<lb/>tous les dépositaires de la Petite Gironde et<lb/>de la France MON SUBIET, Jhorneau de<lb/>Saintonghe, d’Auni et d’peurtout, 10 centimes».</p>
+        <p><lb/>Ai-je profité des vôtres, bien modestes, lo-<lb/>gées dans quelques numéros de journaux</p>
+        <p><lb/>6º Ceci pour répondre à une insinuation:</p>
+        <p><lb/>A un certain moment, oui, j'avais l’intention<lb/>d'éditer une brochure ; quatre jours après,<lb/>non, après avoir recu votre lettre.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>7o Les adresses des anciens collaborateurs<lb/>du Subiet qui écrivent sur MON SUBIET,<lb/>est-ce vous qui me les avez données? Si je<lb/>vous en ai demandé pour ma brochure — qui<lb/>paraîtra sur MON SUBIET — c’est que je ne</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>Mais, Pétras Zoufit, J. René, Valh-Erick du<lb/>Rhan, J.-D. Couillarda, Mag de l’Etang, Piâr-<lb/>rette, Racine de Goret, in pésan d’tapin nègre,<lb/>Agricole Deschamps, in jhobrou d’Nieul, E.<lb/>Ruis, in pésan dau Marais, Thiophile K-Yon,<lb/>Gaston Gamin, etc., tous anciens collabora-<lb/>teurs du Subiet, croyez-vous m’avoir donné</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Pour la vente, vous voyez que je n'ai pas<lb/>besoin de vos dépositaires....</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Vous voulez rééditer la polémique du Subiet,<lb/>contre et réciproquement, le Cot de Subiet de<lb/>ce malheureux Lexis Chabouessà? qui méri-<lb/>tait mieux que cela, certes. Moi je vous aver<lb/>tis à l'avance que je vous répondrais pas.</p>
+        <p><lb/>Aux collaborateurs que j'ai nommé ; à ceux<lb/>que je ne connais pas encore, aux lecteurs, de<lb/>juger et de faire connaître lequel est le journal<lb/>de notre Saintonge : du Subiet qui ne parait<lb/>plus et qui reparaitra, dites-vous, ou de MON<lb/>SUBIET qui parait. A ceux que « noute par-<lb/>langhe » plait de marquer leur confiance pour<lb/>celui qui est tombé ou pour celui qui vient de</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Pour moi, je suis dans mon droit, on me<lb/>l'affirme, ceci d'après les raisons ci-dessus</p>
+        <p><lb/>Toutefois je ne suis point homme de loi;<lb/>c’est tout au plus si je puis être votre peu<lb/>soumis mais respectueux,</p>
+        <ab><lb/>A. SIVIER-BERTHÉAS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.1 #zabanshenas_pica-1241_0.6">
+        <ab ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8"><lb/>N'on raconte peurtout dans lé villaghes dés<lb/>sa fame thi n'en devint bête.</ab>
+        <ab type="head"><lb/>D'IN BORD</ab>
+        <ab type="head"><lb/>Et d' L'AUTE</ab>
+        <p><lb/>alentours d'Archiat qu'oy'at dans thieu l'endret<lb/>in’houme qu’a peur sa fame des étençions<lb/>d'hobreau peur ine pijhoune ; thieu grand<lb/>couvi, à la minde dé chouse que le déjhuné eit<lb/>freit in p'tit. si tant seurment a l'éye l’air de<lb/>z'y dire qu’ol' est pas d’sa faute à lé, moué<lb/>dont ! o chet coume fait ine branle de sounerie<lb/>alectrique, outant d’cots d’an-ine minuite,<lb/>coume o y a d’segonde. Emprès, y la jhotte,<lb/>y la luche... Si in homo de min-me était pas<lb/>cothiu, o s'rait bin sur in malheur. Ine si jholie<lb/>fame et la batte. Heu ! grand chétit.</p>
+        <p><lb/>Si j'n'en avis ine, moué...</p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Peur faire pendant à thieu conte, apeurné<lb/>dont thiellé thi z'ou savant pas, qu'emprès de<lb/>Rouéyan, o y'at in' home li, thié si bon peur</p>
+        <pb facs="0003.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_nrm_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>C'que jh'ai lisut su lés-autes:</ab>
+        <p rend="labelled"><lb/>— Dis dont meman, jhe veudri dans m' n’eû<lb/>d'Pâques in atelier de cherpentier, coume thieu<lb/>la de Jhustin, le fi de Monsieur Bout.</p>
+        <p rend="labelled"><lb/>— Mais mon bon fi, thieu l'ateulier tindrait</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7"><lb/>Alors thieu pésan, qu'était beun in vrai sain-<lb/>tongheais, apeurcevant in de sés émits à son</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.8"><lb/>— Sti, tu déras à mé ghens que si jhe seus<lb/>bâzit à l’enbout d’ine corde coume in maufa-<lb/>sant et si jhe leû fais pas d’honneur, qui séyant<lb/>content quant min-me! Coume tu voué, jh’ai<lb/>fait in miraquye j'hai fait chanter les coucous<lb/>— asteur n'on dit cothius — en hivar!</p>
+        <lg>
+          <l><lb/>« Voute cult'» que n'on d'mandait à Bireau:</l>
+          <l><lb/>— Cult...ivateûr, qui répounit.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Aprepous de Pâques — ol'est l'moument:</p>
+        <p rend="labelled"><lb/>—Dhié boun, tu faur'ras l'eû dans l'ateulier!</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_pica-1241_0.3">
+        <ab><lb/>Tant qu'à c'qu'eit dei neuts d'noce, o vaut bein mieux<lb/>Au matin, jl'sons pú bians, ol'eit que creut et bosse:</ab>
+        <ab type="head"><lb/>La Chanson des Banlins</ab>
+        <lg>
+          <l><lb/>Jhe sons lei banlins b'llancs, d'grouss' teile ou d'coton fin,</l>
+          <l><lb/>Couduts tout groussièr'ment ou bordés de denteille.</l>
+          <l><lb/>Sentant la bounn' bujhée ou la fior de perfin,</l>
+          <l><lb/>Jhe sons lei banlins b'llancs, d'coton fin ou d'grouss teile !</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.9">
+          <l><lb/>Jhe sons les banlins b'llancs, qu'on saque en tous lei lits,</l>
+          <l><lb/>Dans l'châtiàs d'au richard coume en la paur' barraque.</l>
+          <l><lb/>Chag' d'in at d'bezoin d'nous: jhein' ou vieux, grands ou</l>
+          <l><lb/>Jhe sons les banlins b'llancs, qu'en tous les lits n'on saque.</l>
+        </lg>
+        <lg>
+          <l><lb/>Cque jh'en vouéyons dei chouz'. Ah !si jh'étions méchants!..</l>
+          <l><lb/>Mais jh'dezons jhamais reun, et qui qu'o souet qui r'pouze</l>
+          <l><lb/>Ent' nous aut ol' eit s'gret... et jh'y gagnons autant !</l>
+          <l><lb/>Mais si jh'étions meichants, c'que jh'en dérions dei chouze !</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Lei tout petits quenaye, emprès avouer teté</l>
+          <l><lb/>Nous salissant d'affronts ; en tieu temps leu goul' braye</l>
+          <l><lb/>Il avant in bon fonds thié lei petit' sal'tés,</l>
+          <l><lb/>Emprès avouer teté, lei tout petits quenaye.</l>
+        </lg>
+        <lg>
+          <l><lb/>Quant y l'avant mais d'öjhe, ol éit encor pu pis:</l>
+          <l><lb/>Y bramant, y jhibant, ol eit in vrai carnajhe.</l>
+          <l><lb/>Y nous dérollant tout, en r'muant leu z'abatis:</l>
+          <l><lb/>Ol' eit encor pu pis, quant y l'avant mais d'ajhe!</l>
+        </lg>
+        <lg>
+          <l><lb/>Ol' eit ine aute histouère à dizuit ou vingt ans:</l>
+          <l><lb/>La fill' se gratt... portout; al'at des z'envi !... d'bouére</l>
+          <l><lb/>Et l'jhein gas, l'oil en feut, n’en fait fouquette autant:</l>
+          <l><lb/>Vers dizuit à vingt ans, ol' est in’... sale histouère.</l>
+        </lg>
+        <lg>
+          <l><lb/>Saumier, paillass' mariés, ol' eit tont esquinté...</l>
+          <l><lb/>Mais vaut bein mieux s'taizer, tant qu'a c'queit dei neuts</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.8">
+          <l><lb/>Ah! si jhe veulions dir' ce tout ce que jh'avons vut</l>
+          <l><lb/>Dans l'ombe our jhe vivons, jhe vous ferions bein rire :...</l>
+          <l><lb/>Mais laissons thied d'coûté quoué qu'o séjhe ad' venut</l>
+          <l><lb/>Jh'avons vu fair' des corn' mais veulons pas zou dire!</l>
+        </lg>
+        <lg>
+          <l><lb/>O l'at qu'su la veilless' qu'avons in p'tit d'repous :</l>
+          <l><lb/>dn cot au lit on s'torn', la ch'miz' bein su les feisses ;</l>
+          <l><lb/>N'on lâche tieuques vents,... et peu n'on buff' sei choux.</l>
+          <l><lb/>Jh'avons in p'tit d'repous, mais reinq' su la vieillesse !</l>
+        </lg>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <ab><lb/>signeurs et thié-lé signeuses à jhucher coume menis à la fouère de Bourdd, quand tout d'in cot</ab>
+        <ab type="head"><lb/>Deux bounes Lessons</ab>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Jhènes Saintonghouèses ó mes émies, o-l-eit à voute<lb/>glouère que jh'écris, car bin sur, toute pézanes que<lb/>jhe son, jhe serion pouint si âcries que thièllés deux<lb/>féyes dont jhe veu vous conter l'histouère.</p>
+        <p rend="labelled"><lb/>O y a thieuque jhours, in dimanche, jhe me pro-<lb/>jh'apeurçut ine boune fame thi devait étre de vers<lb/>ché nous, parce qu'alle avait in caraco à noute mode,<lb/>in devanteau de cachumire et surtout bin d'apiont sû<lb/>son cala, in bià bounet de linghe avec des biàs rubans</p>
+        <p><lb/>Ah! moué don! mon paure thieur fut tout éba-<lb/>rouit: Jhe créyis d'in cot vouèr devant mes euils<lb/>pertoutes mes joués de quenaille, ma Saintonghe bé-<lb/>nite et ses prés teurluzant au soulcuil, voure jh'aimi<lb/>tant à thiullir des magarites et des boutons d'or ;<lb/>les biàs champs de byé ob' de patates, les veugnes de<lb/>la Guadebourse, les palisses voure jh'allis picoter les<lb/>moures, tout enfin, tout ce thi me tint au thieur peur<lb/>toute ma vie !... Et sans songher á reun, jhe me met-<lb/>tis à ségre thielle saintonghouèse thi se promenait à</p>
+        <p><lb/>A un moument douné ó passit à couté de nous<lb/>autes, deux fèyes de la Ghironde, (pas de Bourda,<lb/>boune ghen, o se voyait de reste, mais de la campa-</p>
+        <p><lb/>En vovant thielle fame de ché nous, vela que leu<lb/>calà d’au yabe foutit leu losse en branle, et le se<lb/>mettiant á se foutre de meitresse Beurnard (o-l-eit le<lb/>nom de la saintonghouèse, jh'ou ai soyut dépeu).</p>
+        <p rend="labelled"><lb/>« — O sto ine, thieu que jh’aime le meû o-l-eit le<lb/>coup dau devanteau. Quelle mode! venit à la fouére</p>
+        <p rend="labelled"><lb/>— Moué sto l'aute veurit heun in bià chapià coume</p>
+        <p><lb/>Oui! répounit la promière, mé alle est coquette,<lb/>la véye, mire thiés bias rubans nègres thi s'étalant sù</p>
+        <p><lb/>Tout thieu était dit — et comb' de chouzes aveuc —<lb/>à jhaute voué et à riont, à riont ! fallait vouer.</p>
+        <p><lb/>A la fin des fins meitresse Beurnard n'en fut agacée<lb/>à se revirit tout d'un randon vers thiés deux féyes et<lb/>leur décit en se piantant en lace de z'elles :</p>
+        <p rend="labelled"><lb/>« — Ajhah ! foutues acries ! eit-ó pas bintout fini<lb/>thiellés manigances, jh'en ai ma piène échine moué!<lb/>Vous vous foutez de mon devantau, mé vous éte pouint<lb/>foutues, jhe parie, de trouver dans toute votre mai-<lb/>sounée autant d'arghent bian qu’y n'en tint dans sa<lb/>poche. Vous éte bin piche, de vous foute de moué;<lb/>créyez-vous don avouér tant d'inlégance qu’on se<lb/><lb/>figure que vous éte des féyes de ville? Vous étes<lb/>pouint assez beun éduquées peur thieu, et peu regar-<lb/>dez-vous don in p’tit, vou goules et vou mains sont<lb/>nègres coume des taupats, Qu'eit-ó don thi vous rend<lb/>si fière? Ah ! jhe z'y seu ! D'hazard serait-ó pas thiellés<lb/>bias chapiàs su vous tétes, et qui sont tout garnis de<lb/>piumes? O n'eit pouint la péne. Mon jhau n'en at tout<lb/>in paquet de pareilles au thiu et y n’eit pouint si<lb/>minprisant que vous autes. Créyez-me, couéſfez-vou<lb/>don aveuc in mouche-nez, coume o-l-eit la mode ché<lb/>vous et o vous érat bin meù. Quant à in bounet coume<lb/>le min, jh'auris bin trop de jhonte de le vouer su des<lb/>calà aussi maufasants que les voutes !»<lb/></p>
+        <p><lb/>Mes fêyes saviont pu où se saquer, et vous parlez<lb/>si jh' avons ri à noute tour de leur goule, o y avait là<lb/>Nout un pilot de monde, et o fut à grande peine que<lb/>mes deux âcries se faufiliant et fouyiant bin vite et al-</p>
+        <p><lb/>Moué jhe me proumenis encore in p'tit mais jhe les<lb/>apeurçut pu. Coume o couminçait à faire nègre jhe<lb/>pensis à m'en aller, me vela don partie, jhe passis<lb/>peur les quais, traveursis le pont de piarre et tout<lb/>d'in cot jhe me rappelis que jh'étis invitée à souper à<lb/>Lormont. Jhe m'arrêtis don au bout dau pont peur<lb/>attende le tram thi va de thiellés bords, car mes pau-</p>
+        <p><lb/>Le tram arrivit, jhe gravis dedans et devinez in<lb/>p'tit thi y moutit étout?... mes deux acries de la<lb/>fouère, voué bin sur o-l-était z'elles. A r'torniont</p>
+        <p><lb/>Se souvenant pá de la lesson d'au tantout, où se<lb/>figurant parce qu'alle étiont dans les faubourgs qu'o<lb/>se queneutrait pas qu’alle étiont des pézannes, vela<lb/>mes feyes parties à faire des manigances, et des jas-<lb/><lb/>sons de toute sorte et o leu z'allait jhe vous fous mon<lb/>villet : coume in ghilet à la treue goretière de Rehié</p>
+        <p><lb/>Jh'étis, et z'elles étout, sú la piate-forme darrière<lb/>le tram, et dedans o y avait deu belle madame Bourdá<lb/>bin habillées aveuc goût et qu'y causiant aveuc in si<lb/>jholit accent que jhe n'en auris presque chet de ghe-<lb/>neuil, o-l-était thieu l'accent qu'avons les ghens thi<lb/>sont pu au nord de nous autres d'au couté de la Seine<lb/>et Ouèse jhe cré ou teurjou vers là. Jhe queneussis<lb/>point thiéllées madames mé jh'étis bin contente de</p>
+        <p><lb/>Quand o-l-eit que jh'arrivions á ine station appeulié<lb/>cité Martin -Videau, o y avait Moncieu Lag... thi at-<lb/>tendait peur montait dans le tram. — M. L. o-l-eit un<lb/>homme bin riche thi emploué boune ghen tout ine ra-<lb/>battée d'houmes peur faire des batiàs, mais o-l'eit in<lb/>Moncieu thi eit bon coume le bon pain et point mé-<lb/>prisant peur in yard. Aveuc thieu d'ine poulitesse bin<lb/>envers teurtous, même envers le paure monde. Tout</p>
+        <p><lb/>Coume y montait dans le tram, lé deux madames<lb/>en descendiont, en le vouéyant à li faziont in jholi sou-<lb/>rire, li dissiont adieu et aveuc teurjou thieu si jholit<lb/>accent, ajhoutiont — Tiens! tu montes et nous des-<lb/>cendons! Ou vas-tu donc? — A Lormont, qu’y dit,<lb/>prendre l'apéritif, et je reviens. Et le tram partit.<lb/>Monciea L. s'arrétit li tout su la piate-forme et causit<lb/>aveuc in jéne homme de sa queneussance thi y était<lb/>dépeu in moument et jh'entendis Moncieu L. thi di-<lb/>sait : Jhe seu bin content que mes socurs séyant ve-<lb/>nues me vouer, jhe passerai ine boune sérée. Jhe<lb/>compris que les deux madames étiant ses sours.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Mais vela-t-o pas que les deux acries de la fouère<lb/>se mettiont à se foute de thiellés deux Madame thi<lb/>aviont descendu et alle essayont de contrefère leuto<lb/>voué en disant bin jhaut : Tu montes? Nous descen-<lb/>dons ! Et à chaque cot à se torsiont de rire.</p>
+        <p><lb/>Moncieu L. à in monment douné sentit le roughe<lb/>z'y monté tant o-l-était vexant peur li. Mais restant<lb/>calme, tout en bavassant y tirit de sa poche ine ciga-<lb/>Zette, l'allumit, et se mettit à piper coume n'ine lo-<lb/>coumotive, peu quand y veulit envoueyer la fumée,<lb/>sans avouer l'air de zou faire à l'exprès,y se virit vers<lb/>les deux jhénes fèyes et v'lan ! leu foutit tout dans la</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>A s'y attendion pouint boune ghens! Vous parlez<lb/>qu'o les fit tousser et cracher, vous dis que thieu.<lb/>Alle étiont in p'tit remises quand Moncieu L. se revirit<lb/>encouère de leu couté et leu foutit dans les œuil in<lb/>paquet de fumée capab'ye d’exphyxier in réghiment<lb/>tout entier. O durit de minme in p'tit moument et<lb/>mes deux féyes jhe vous assure n'avions pouint le<lb/>temps de se foute de peursoune, alle étiont assez oc-<lb/>cupées à tousser, cracher, se moucher, leurs ouils en</p>
+        <p><lb/>Su thiellés entrefaites jh'arrivions à Lormont, le<lb/>tram s'arrétit, Moncieu L. jetit sa cigalette et se tor¬<lb/><lb/>nant en riyant vers les deux jhènes fèyes leu dicit :<lb/>«Jhe regrette qu'ine chouse, grandes moquandières,<lb/>o-l-eit que jh'arrivons à Lormont avant la fin de ma<lb/>cigalette; et souvenez-vous in p'tit qu’à groussier,<lb/>groussier et demi. » Y leu tirit après thieu, ine rivé-<lb/>rance et s'en allit au café en riyant de tout son sou.<lb/>Mes deux fèyes partissiont d’au couté de la Baran-<lb/>qunie, la téte bin basse ; et moué m'en allit vitement<lb/>souper en me disant: «S'en rappeuleront-elle, thieu</p>
+        <p><lb/>Au dessart, jhe racontis l'histouére et vous parlez<lb/>que jhe n'en avons pouint pieuré, au contraire.</p>
+        <pb facs="0004.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_nrm_0.6">
+        <head><lb/>La Jhénesse d'aneut</head>
+        <p rend="styled"><lb/>A mon amie L. M. — Affectueusement.</p>
+        <p><lb/>Créyez-vous p't'têt' mes paur's amis qu'les<lb/>drôles d'aneut savant s'amuser ; nô !...</p>
+        <p><lb/>Vour passant-y zeu temps les dimanches ?<lb/>Queu grand malheu ; l'sont toute ine jhornée<lb/>au café, le prenant leû z’apélitife, qui zeu<lb/><lb/>queurve l'estoumat. Vouéyait-on thieu dans<lb/>nout'temps? Au yeu de chétis drôles queum<lb/>on vouè peurtout,o y avait dau gàs qui s’por¬<lb/>tiant beun, allez, et qui faisiant piaisit à</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7"><lb/>Et pi anvec les drolesses folait nous vouér<lb/>étou. Ah ! ol était le bon temps.</p>
+        <p><lb/>M'souvindrais teurjhou d'ine foué, et dame<lb/>ol a beun été le pû biâ jhour de ma vie.</p>
+        <p><lb/>Thieu s’passait in dimanche, (boune ghens<lb/>à thielle époque o y avait pas queume asteur<lb/>l'repos ebdromadaire); y allait don m'né mes<lb/>ignás dans l'renfermis d'la mère Bouzique,<lb/>quand peur m’en rev’nit y passit peur le<lb/>ch’min dau z'Ecruches. Tot d'in cot jh'aper-<lb/>cevit la grousse Norine qui gardait ses vaches<lb/>dans la praye au père Ghendrut.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>A thiette vue mon thieur teursautit à n'en<lb/>peter. Dépeu més de six moués jh’avais<lb/>sentit thieuque chouse là-dedans qui battait<lb/>peur ielle et jhe ghiettais teurjhous le mou-<lb/>sent de z'y faire queneutre thieu. Ol était<lb/><lb/>l'moument ou jhamais pus.</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Jh'm’apeurchit dont chá p'tit et sans qu’à<lb/>m'vouéyisse ni m'entendisse jh'arrivis au ras</p>
+        <p><lb/>Jhe contempyiais ses cheveux qu'a t'vous a<lb/>si biâs, ses bras qu'a t'vous a si longs. Enfin<lb/>jh'me décidit et m'asseyit d'cont'yelle, amprès<lb/>avonèr d'mandé l'portement d'teurtout chez<lb/>elle et dau goret.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Queu biâ parlanghe qu’elle avait : Jh'caus-<lb/>sions longtemps dau semailles et dau temps :<lb/>O fazait pas biá hier, que jh’décit. — Non, o<lb/>fazait pas biâ hier, qu’a décit. — O fait pû<lb/>biâ anit que jh'décit. — O voui, ô fait pû bia<lb/>anit qu’à décit. — Mais ô f'ra pû biá d'main<lb/>que jh'décit en z'y p'rnant les mains. — P'têt'<lb/>beun qu'ô f'ra pú biâ d'main, qu'à m'répounit<lb/>en m'p'rrzentant les mains.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Qu’ment v'lez-vous qu’ô vous r’mue pas<lb/>l'thieur, dô z'aveux d'minme. Pi ol était pas<lb/>seurement la convarsation qu’était sentimen-<lb/>touère, ol était l’air qu’à z'y poussait. Son<lb/>cheun qu’etait ras d'yelle, jhapait à chaque<lb/>foué qu'a l’ouvrait la goule. Ol était thiette<lb/>pià anvec qu'était si douce, queume ine piâ<lb/>de sapin.<lb/>Eh! beun, vous zou crérez, si vous v'lez,<lb/></p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>mais ma déquiaration li a pas seuffit, pisque<lb/>jh'vous dit, les femmes a sont teurjhous trom-<lb/>pouses, alle a t'été s’accoubyer anvec in jhène<lb/>gas d'la ville. tant meu peur yelle s'alle est<lb/>bein tombée, ol é vrai qu l'a ine boune piace,<lb/>l'disant qu'lé piongheur dans in caboulot de<lb/><lb/>vers thiau long.</p>
+        <p><lb/>Peur en r'venit à c'que jh'vous disait en<lb/>coumoinçant, v'voueyait bein qu’on était dé-<lb/>gourdit cheux nous, en v'la ine preuve. Peur<lb/>moué à moun âghe asteur jh'ai pû reun à<lb/>attendre pour c'qu’ol ét d'thieu, mais à la<lb/>jhénesse qui m'enviroune, jhe souhaite de<lb/>queneutre le bounheur queume moué dans<lb/>thieu jhour, si biâ, qu'ollé m'n'arconsolation</p>
+        <ab><lb/>Jhean Noré</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.9">
+        <head><lb/>Au ViLLAGHE</head>
+        <head><lb/>Le via Relojhe</head>
+        <lg>
+          <l><lb/>Dêpeux mais de centans qh'il est dans la famille,</l>
+          <l><lb/>Le relojhe à bouétier</l>
+          <l><lb/>Sans déceisse brandille-</l>
+          <l><lb/>Son qhit de balancior.</l>
+        </lg>
+        <lg>
+          <l><lb/>Il a vu mais d'un gars sôrtant de l'embousille</l>
+          <l><lb/>De sa mère brailler</l>
+          <l><lb/>Il at vu reivasser otout mais d'ine fille</l>
+          <l><lb/>Qui velait se marier.</l>
+        </lg>
+        <lg>
+          <l><lb/>Il at vu rigoler à la feite de noce¬</l>
+          <l><lb/>En s'emplhissant la bosse</l>
+          <l><lb/>Tot in tas de gormands.</l>
+        </lg>
+        <lg ana="#zabanshenas_bret-1244_0.7">
+          <l><lb/>Y m'a vu grandezi, moué, menaillon de gosse</l>
+          <l><lb/>Veillezi mes parents et avaller leu losse</l>
+          <l><lb/>A combe de mes jhens.</l>
+        </lg>
+        <lg>
+          <l><lb/>Asteur le paure ôtil se détraque, y radotte,</l>
+          <l><lb/>Y borboune pu cliar</l>
+          <l><lb/>Lorsque son maillet cotte</l>
+          <l><lb/>Sû sa clioche de far.</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.7">
+          <l><lb/>Soun aguye en virant, à son cadran s'accotte,</l>
+          <l><lb/>Trejhoux en quauque part</l>
+          <l><lb/>A châ moument à frotte</l>
+          <l><lb/>Et cause dau retard.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Sa bouète est décrollée, a s'en vat chère en bafte.</l>
+          <l><lb/>Vouéyez comme a dégotte:</l>
+          <l><lb/>Al est tout de jhingouin.</l>
+        </lg>
+        <lg>
+          <l><lb/>Moué-tout, comme thieu meub'ye</l>
+          <l><lb/>Jhe sens que jhe m'affeub'ye,</l>
+          <l><lb/>Jhe vaut cazi pu rin.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.9">
+          <l><lb/>Li, le relojhe, encouére</l>
+          <l><lb/>O peurait bin se feire</l>
+          <l><lb/>Qu'on vinjhe l'arranjhier</l>
+          <l><lb/>Et le rabistoqhier.</l>
+        </lg>
+        <lg ana="#zabanshenas_pica-1241_0.9">
+          <l><lb/>O seuffirait d'in brin de colle à la portière</l>
+          <l><lb/>In p'tit d’heule au martia peu graisser la char-</l>
+          <l><lb/>In cot à soun aguye enfin de l'ardresser</l>
+          <l><lb/>N'on le vouérait marcher</l>
+          <l><lb/>Meis moué, pre me remettre à l'aplomb ma</l>
+          <l><lb/>[guibole</l>
+          <l><lb/>Qhi sous mon.... poué jhinjhole</l>
+          <l><lb/>Ol arait de bézoin d'in famoux ouverrier.</l>
+        </lg>
+        <lg ana="#zabanshenas_pica-1241_0.9">
+          <l><lb/>Peur arranger mon rouajhe</l>
+          <l><lb/>Qu'est deramé por l'âjhe,</l>
+          <l><lb/>Fadrait eite cent foués piu fin qh'in relojhier.</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.4">
+        <head><lb/>LE RÉVEIL DAU PÉTRAS</head>
+        <lg>
+          <l><lb/>Dés le patron Jhaqhiet les pétras s'éboujheant</l>
+          <l><lb/>Avant soulail levé les gars décanijheant</l>
+          <l><lb/>O faut qh'y s'émaillant de panser le beitière</l>
+          <l><lb/>Les oueilles beilinant appenlant la brejhière.</l>
+        </lg>
+        <lg>
+          <l><lb/>Les gorets qu'avant faim, dans leux tets s'éghieulant,</l>
+          <l><lb/>Les canets, les perots, les pirons s'ébraillant</l>
+          <l><lb/>Le jhau dans le ballet fait peter la gorjhière,</l>
+          <l><lb/>Et le vià veut super le remeuil de sa mére.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.8">
+          <l><lb/>A troués heûres l'été, dés six heures l'hivar</l>
+          <l><lb/>O fani qhitter la veure. — On se fait poin de lard</l>
+          <l><lb/>Vouéyez-ve, vars cheux nous, ni mâles, ni fumelles.</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.8">
+          <l><lb/>Dans les champs les pézans portant pas de fliannelles</l>
+          <l><lb/>Y se rendant au tail oussitout le tue-var.</l>
+          <l><lb/>Et s'y manjheant dau pain, y le gagnant, d'hazard.</l>
+        </lg>
+        <lg>
+          <l><lb/>Au lieur de berdeqhins y chausse dé groûs bots</l>
+          <l><lb/>O vaut meux fontiqhiette.</l>
+        </lg>
+        <lg>
+          <l><lb/>Sultout quand o li fant déssoutrer les beitiaux,</l>
+          <l><lb/>Carcan, goret et brette,</l>
+          <l><lb/>Et que, sous ses arpions le jhus des fremojheaux</l>
+          <l><lb/>Réjhaillant en cliaquette.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.7">
+          <l><lb/>Bon pre les orgueilloux</l>
+          <l><lb/>Et lés moncieux lagnoux</l>
+          <l><lb/>De teni l'étighiette.</l>
+        </lg>
+        <lg>
+          <l><lb/>Jh'aime meux la touélette,</l>
+          <l><lb/>Des bon gars travailleùrs de cheux nous</l>
+          <l><lb/>Que thielle des feignants de ville en reqhinpette.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>EN TOUS LES JHORS</ab>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Tous les jhors le pézan se met pas su le dos</l>
+          <l><lb/>Ine belle liqhiette,</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_nrm_0.5">
+        <head><lb/>LES REPAS</head>
+        <lg>
+          <l><lb/>Faut norri le beitiau si n'ont veut qh'y travaille.</l>
+          <l><lb/>Sitout décanijhé, le bon pézan manjheaille</l>
+          <l><lb/> se cope dau pain au chanteau peur tue-var,</l>
+          <l><lb/>Z'ou frotte de fortin et de couene de lard.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Y bouet in cot dessûs et s'y n'est pas goraille</l>
+          <l><lb/>Vat s'embaucher aux champs, leste coume ine caille..</l>
+          <l><lb/>A labôrer, faucher, sejher, semer, le gàr</l>
+          <l><lb/>Sait que peur seun euvrajhe o faut point de retard.</l>
+        </lg>
+        <lg>
+          <l><lb/>Neuv' heures, ol est temps d'aller manjher la soupe-</l>
+          <l><lb/>A midit, n'on revint pre le grand déjhuner,</l>
+          <l><lb/>Troués heures, les bitons douévant marandouner.</l>
+        </lg>
+        <lg>
+          <l><lb/>Sous in âbre, à khiu pliat y s'assistant en troupe.</l>
+          <l><lb/>Quand la neut chet, tretou retornant au Keurnon</l>
+          <l><lb/>Souper, le travailleùr goujhe son petonton.</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.2">
+        <head><lb/>le grANd DÉJHUNER</head>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Quand, dépeu le matin n'on piarde dans les champs,</l>
+          <l><lb/>Su le cot de midit, m'est avis qu'ol est temps¬</l>
+          <l><lb/>De s'en aller feire in tor à la kienzine</l>
+          <l><lb/>Peur se greisser in pu'it le bet et la babine.</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.8">
+          <l><lb/>La soupe est sù la tab'ye avec les choux fumants</l>
+          <l><lb/>Les fayaux et le lard attendant tous nous jhens,</l>
+          <l><lb/>Chaquedin, en godaille avalle ine chopine,</l>
+          <l><lb/>O n'at rin coume thieu pre bailler de la mine.</l>
+        </lg>
+        <lg ana="#zabanshenas_pica-1241_0.8">
+          <l><lb/>Pis au chanteau copant ine lèche de pain.</l>
+          <l><lb/>De deux pouzes d'épais, vouéla les gars en train;.</l>
+          <l><lb/>Ol est in vrai pliaizi de vouer mâcher les drilles.</l>
+        </lg>
+        <lg>
+          <l><lb/>Jhe ve fous mon billet qh'y s’en acquittant bin,</l>
+          <l><lb/>Ol est çà des cadets, qbi qhittant pas d'escilles</l>
+          <l><lb/>Y fôrnissant pretout au four coume aus môlin.</l>
+        </lg>
+        <ab><lb/>Arricol DESCHAMS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_nrm_0.3">
+        <head ana="#swadesh-fr_fr_0.9"><lb/>Le Jhalet et la Cocotte</head>
+        <p rend="styled"><lb/>requeneutrant.</p>
+        <p rend="labelled"><lb/>(Fabye sounette)</p>
+        <figure type="decoration"/>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>A meime in fremojheau,</l>
+          <l><lb/>D'arrache, in jhéne jhau</l>
+          <l><lb/>Grattait envec sa potte</l>
+          <l><lb/>Pre treuvé des achets qhi grouillant dans la crotte.</l>
+          <l><lb/>En sein que le nigaud</l>
+          <l><lb/>N'en tirait dau bouzeau,</l>
+          <l><lb/>Gormande ine cocotte</l>
+          <l><lb/>Li ripant, n'en fazait ine boune ribotte.</l>
+        </lg>
+        <lg>
+          <l><lb/>Thieu manéghe deurit</l>
+          <l><lb/>Tant que le jhôr leuzit,</l>
+          <l><lb/>Sans qh'il oyut seurment avallé deux lumasses</l>
+          <l><lb/>Et quant chéyit la neut, jhabot vide il allit</l>
+          <l><lb/>Se jhouquer abramit.</l>
+        </lg>
+        <ab type="head"><lb/>Moraleté:</ab>
+        <lg>
+          <l><lb/>Le galant est trejhou la dupe des pouffiasses.</l>
+        </lg>
+        <ab><lb/>Jhean de ia GRATOUERE,</ab>
+        <pb facs="0005.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_viva-1235_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>(Parant sa moque).<lb/>Ob a va s'évezer.</ab>
+        <ab type="head"><lb/>PORMIÈRE JHABRAILLÉE</ab>
+        <ab><lb/>LE MAUSOUFFRANT<lb/>Parsonnajhes: CORONIOLE, pézan bourru.<lb/>FRANCILE, sa fumelle, boune comme dau<lb/>In dozaine de Pétras qhi n'avant rin à débagouler.<lb/>Découration: Ine khieuzine et son forniment.</ab>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>(Farce en deux jhabraillées)</p>
+        <ab type="head"><lb/>CORGNOLE entrant</ab>
+        <lg>
+          <l><lb/>Vour est thielle pouézon? ol est midi souné,</l>
+          <l><lb/>Jhe paris qu'a n'at pas khieut noute déjheuné,</l>
+          <l><lb/>Cré carougne! a veustille,</l>
+          <l><lb/>Nijhassoune, vrenille</l>
+          <l><lb/>Et jhamês rin n’est fait</l>
+          <l><lb/>Quand ol est qu'o fadrait.</l>
+          <l><lb/>(Y Thuche)</l>
+        </lg>
+        <lg>
+          <l><lb/>Hé ! Francille, Ho ! Francille,</l>
+          <l><lb/>Arrive donc, chenille.</l>
+        </lg>
+        <lg>
+          <l><lb/>Me vouélà, boun amit,</l>
+          <l><lb/>Jhavis été te q'ri</l>
+          <l><lb/>Des eûs pre l'amelette;</l>
+          <l><lb/>A vat eîte tôt prête.</l>
+        </lg>
+        <ab type="head"><lb/>FRANCILLE, s'amenant au galop)</ab>
+        <lg>
+          <l><lb/>[moument].</l>
+          <l><lb/>T'aras thieu pliat fumant.</l>
+        </lg>
+        <p rend="styled"><lb/>(A met la soupière sur la tab'ye)</p>
+        <lg ana="#zabanshenas_pica-1241_0.9">
+          <l><lb/>T'as qu'a manjher ta soupe et dans n'in p'tit</l>
+        </lg>
+        <ab type="head"><lb/>CORGNIOLE</ab>
+        <lg>
+          <l><lb/>Que le ghiab'ye te galle !</l>
+          <l><lb/>Thielle tab'ye est bin sale.</l>
+          <l><lb/>Passe z'y le torchon,</l>
+        </lg>
+        <list>
+          <item>Aspece de souillon.</item>
+        </list>
+        <p rend="styled" ana="#zabanshenas_wln_0.8"><lb/>(A z'ou fremojhe et li sart la soupe).<lb/>Li d'in air dégouté:</p>
+        <lg ana="#zabanshenas_frp_0.7">
+          <l><lb/>Thieu bouillon est bin pâle,</l>
+          <l><lb/>Il at goût de graillon</l>
+          <l><lb/>Pre sur qu'à pliène pâle (crachant)</l>
+          <l><lb/>T'as f...ichu de la sau</l>
+          <l><lb/>La gorjhière m’en grâle.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Remplhis me thieu godeau</l>
+          <l><lb/>Ras bords que jhe l'avalle !</l>
+        </lg>
+        <p rend="styled"><lb/>(A prend ine bouteille entoumée).</p>
+        <p rend="styled"><lb/>Li rechignant:</p>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Tu me gardes trejhou</l>
+          <l><lb/>Le fond de la bouteille</l>
+          <l><lb/>Qhi reste de la veille.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.6">
+          <l><lb/>Baille me le chanteau.</l>
+          <l><lb/>(L'argardant).</l>
+          <l><lb/>Thielle entoumure est veille,</l>
+          <l><lb/>Manjhe la si tu voux, cré f.nichu grand</l>
+          <l><lb/>[chameau!]</l>
+        </lg>
+        <p rend="styled"><lb/>(Grougnon).</p>
+        <ab type="head"><lb/>FRANCILLE</ab>
+        <lg>
+          <l><lb/>Fais pardon, mon mignon, tu l'as mise en trem-</l>
+          <l><lb/>A matin, pre tù-var, avec ine chopine</l>
+          <l><lb/>De vin blianc bin seûcré.</l>
+        </lg>
+        <ab type="head"><lb/>CORGNIOLE</ab>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Et quand meime o serait,était-ou pas mon</l>
+        </lg>
+        <ab type="head" ana="#swadesh-fr_fr_0.9"><lb/>Tout le temps jhe m'échine</ab>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>A travailler aux champs dés le patron Jhaqhiet,</l>
+          <l><lb/>Pendant qu’à la kieuzine</l>
+          <l><lb/>Tu te chauffes le bet.</l>
+        </lg>
+        <p rend="styled"><lb/>(Impatienté)</p>
+        <lg>
+          <l><lb/>Assez cauzé, matine;</l>
+          <l><lb/>Ta tambouille rouzine,</l>
+          <l><lb/>Saus la sans mais tarzer,</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_frp_0.5">
+        <ab><lb/>Jhe pense que Corgniole arat rin à redhire,<lb/>Et que pre thieu gala<lb/>O ne faute pas çà.<lb/>Et j'hai tiré dau vin viux qu'est à raffraichí.<lb/>Tout est prêt, à prézent mes j'hens peuvant<lb/>Oh ! là moué? Thié salope<lb/>De poule a fait dau propre!<lb/>Jh'ai pu le temps asteur<lb/>De chanjherthieu linceu pre parerau malheur,<lb/>Ma compagnie arrive.<lb/>Seus pu môrte que vive.<lb/>Le pouesson et aprés la millque en dessart.<lb/>Al est toutjhusse à point, a n'est pas gremil-<lb/>Manjhe là tôte chaude.<lb/>Ol est in vrai chausson<lb/>Cré coye! Tu n'as pas prou graissé ton pouélon,<lb/>A n’a goût ni gounasse.<lb/>Te mets pas en petrasse,</ab>
+        <ab type="head" ana="#zabanshenas_wln_0.9"><lb/>FRANCINE li dounant l'amelette.</ab>
+        <ab type="head"><lb/>DEUZIEME JHABRAILLÉE</ab>
+        <p rend="styled" ana="#swadesh-fr_fr_0.8"><lb/>Découration.– Ine aire avec ine tab'ye sous<lb/>in abre, le cóvart est mis, ol at ine dozaine,<lb/>de chaizes devant.</p>
+        <p rend="styled"><lb/>FRANCILLE (virounant et espectant le sarvice).</p>
+        <lg ana="#zabanshenas_pica-1241_0.6">
+          <l><lb/>(à fait claquer soun ong'ye)</l>
+          <l><lb/>A l'esprès, jhai mis frire</l>
+          <l><lb/>In bià mourcia de pire,</l>
+          <l><lb/>Pre la broch', jhai tué noute pu grous perot ;</l>
+          <l><lb/>Jh'ai fait in cort bouillon d'anghille et de</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.8">
+          <l><lb/>Jh'ai de la soupe grasse,</l>
+          <l><lb/>In tourtià de millasse</l>
+        </lg>
+        <p rend="styled" ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.9"><lb/>(A se frotte les mains).</p>
+        <p rend="styled" ana="#zabanshenas_nrm_0.7"><lb/>(A thicu moument ine poule saute sù la tab'ye<lb/>et z'y pouze une crotte. La Francile, ~ou<lb/>beuille, estoumaquée).</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>(Al empoigne in tas de vaisselle et cuvre le<lb/>bouzeau.)</p>
+        <lg ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.9">
+          <l><lb/>Tant pire, au p'tit bounheur,</l>
+          <l><lb/>Jhe vas sous thiélés pliats, abrier thielle flieur.</l>
+          <l><lb/>Hureuzement qu’ol est tout au bout de la tab'ye</l>
+          <l><lb/>Presoune s’y mettrat, o serait bin le ghiab'ye</l>
+          <l><lb/>Si quauqhin s’émaillait ne veni brasser ça.</l>
+        </lg>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Les évités entrant a leu fait la révérence.</p>
+        <lg ana="#zabanshenas_wln_0.6">
+          <l><lb/>Bonsouer, mes chers amis, si ve z'êtes tous là</l>
+          <l><lb/>Jhe m'en vas ve sarvir, oussitôt la godaille,</l>
+          <l><lb/>Le ragout, la volaille,</l>
+        </lg>
+        <ab><lb/>(A son marit).</ab>
+        <ab type="head"><lb/>CORONIOLE fazant la grimace.</ab>
+        <ab type="head"><lb/>FRANCILLE</ab>
+        <lg ana="#zabanshenas_pica-1241_0.6">
+          <l><lb/>Jhe vas coper dedans in mourcià de jhambon,</l>
+          <l><lb/>De meime a s'rat pu grasse.</l>
+        </lg>
+        <ab type="head"><lb/>CORGNIOLE rionnant.</ab>
+        <lg ana="#swadesh-fr_fr_0.8">
+          <l><lb/>Goraille ! et porqoué pas otout le cochon,</l>
+          <l><lb/>T'aris vîtement fait de rouiner la maizon</l>
+          <l><lb/>Si jhe ne veillis pas à l'orde de la pliace</l>
+          <l><lb/>Tu dis que jhe grougnasse</l>
+          <l><lb/>O n’est poin sans razon,</l>
+          <l><lb/>Tu n’es qh'ine bredasso.</l>
+          <l><lb/>Qhi jhamés à mes goûts ne porte d'́tencion.</l>
+        </lg>
+        <p rend="styled"><lb/>(Imperioux)</p>
+        <lg>
+          <l><lb/>Demain, jhe t'avartis que jhai, pre la frérie</l>
+          <l><lb/>Dau villajhe, évité tôte ma coterie</l>
+          <l><lb/>Tâche de porparer in suparbe fastin</l>
+          <l><lb/>Et qu’o n’y manque rin</l>
+          <l><lb/>Suivant ma fantaizie</l>
+          <l><lb/>T'as compris, malaizio?</l>
+          <l><lb/>Jhe m'en vas tout comptant</l>
+          <l><lb/>M'en okhiuper, en fin que tu souéyo content.</l>
+        </lg>
+        <ab type="head"><lb/>FRANCILLE humb'yement.</ab>
+        <p rend="styled"><lb/>Le ridia chet.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6">
+        <ab><milestone unit="column" n="2"/><lb/>Dau fiant.</ab>
+        <ab type="head"><lb/>FRANCILE, dévirant la pile d'assiettes.</ab>
+        <ab type="head"><lb/>Le Chauffeur de treue Mobile</ab>
+        <p><lb/>Dimanche au tantout, coume y était entrain<lb/>de prendre moun impératif au cafét y jettit in<lb/>cot d'œeil sus in jornau qu'était sus la tab'lle et<lb/>vouéyit: On demande un chauffeur de treue<lb/>mobile, s’adeurser a Monsieu Moteur à Sour-<lb/>gères. Et, coume mouet y aime bein rire y<lb/>pensis faura qui dise thieu au drole de Paten-<lb/>lair le fia l'épicier (qui chaiche ine piace qui<lb/>sait pouet ce que faire de sa pià.</p>
+        <p><lb/>Le lendemain y le voueyit qu’était entrain<lb/>de feurmogèe sa jument : dis-dint qui li dit y<lb/>sait l'avour o la ine piace si tu veux y aller!</p>
+        <p rend="labelled"><lb/>— Dame; lavour étuot ;</p>
+        <p rend="labelled"><lb/>— O l'eit chez mossieu Moteur pur cinduire<lb/>sa treue mobile.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>— Ah creit bein qui f'rais thieu faura qu'alle<lb/>le vouer per la fouère. V'la dint le matin de la<lb/>fouère min gas prenit ses biâs bots sa pus belle<lb/>b'louse et partit. En arrivant; bonjhour qui dit<lb/>en rentrant.</p>
+        <p rend="labelled"><lb/>— Bonjour min garçon qu'atan per voute</p>
+        <p rend="labelled"><lb/>— Bein monsieu s'en v'nut per la piace !</p>
+        <p rend="labelled"><lb/>— Ah en infet, per la piace de chauffur; et<lb/>bein, peurez-vous me cinduire thiette treue<lb/>mobile coume o faut?</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Oh! voué Monsieu, vous peuvez éte sûr pus<lb/>quol'eit mouet cheu nous qui conduisait la<lb/>jement nègre et, y peut vous dire qu’ai cheut<lb/>qu'ine foué dans le foussié de la route !..</p>
+        <p><lb/>O l'eit pas qu'o me ferait bein piasit si vous<lb/>me faziez renveurser; et per chauffer connais-<lb/>sez-vous bein voute affaire?</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>— Oh! Monsieu, per thieu faut pas vous<lb/>mette en peine, y o f'rait bein pus qu'ol'eit<lb/>moué cheu nous otout qui chauffait la machine<lb/>a grillée le cafét.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Quant le monsieu voueyit thieu le le foutit à</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Bein qu'o dissit le drole a sin retour, y ma<lb/>foutu à la porte pas qu’y disait qui me foutait<lb/>de li; o douet pouet être un bin vivant thieu l'a.</p>
+        <ab><lb/>Jean-Denis Couillarda.</ab>
+        <p rend="styled"><lb/>Pe le Mo</p>
+        <lg>
+          <l><lb/>Eh bin, mon viux chenard,</l>
+          <l><lb/>Te va-t-ou thié ripaille?</l>
+          <l><lb/>En a-t-ou seuffizant?</l>
+          <l><lb/>Que te faut ou de mais, dhis zou, mon bon.</l>
+        </lg>
+        <p rend="styled"><lb/>CORONIOLE.</p>
+        <lg>
+          <l><lb/>N'en vouélà cher amit, sous thieu pilot d’assiettes</l>
+          <l><lb/>Que j'hai mis à l'exprés en cas que tu n'en</l>
+        </lg>
+        <ab><lb/>En as-tu proue gôrmand.</ab>
+        <ab><lb/>Le ridia chet pre de bon.</ab>
+        <ab><lb/>Pétras Zoufit.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.1 #zabanshenas_frp_0.8">
+        <head><lb/>Les Pignés de St-Savin</head>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Aux bitons de mon pays.</ab>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_viva-1235_0.6">
+          <l><lb/>Y en at qu'avant chanté des pays de Coucagne,</l>
+          <l><lb/>Les produts dau Blayais, dau Mendot d'la Champagne.</l>
+          <l><lb/>Moué jh'vas bounement, ma foué si vous voulez,</l>
+          <l><lb/>Vous amusé in p'tit et chanter les pignés.</l>
+        </lg>
+        <pb facs="0006.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>(Patois des environs de Blaye)</ab>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Que n'on séy' de Saugon, ou bin de Générat,<lb/>Saint-Savin, Bourdillas, Veurdot ou Dounezat,<lb/>Tout outant que je sons avons nous point connut<lb/>Tié les landes tout' pleines de grands pignés barbuts?<lb/>Pour moué j'en seus, et peux je m'en fais glouère,<lb/>(Tieu pays, mes amis n'est point tieu là des pouères!)</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>— Je me rappeul' teurjous qu'au temps de moun enfance<lb/>Quand le vieux mait' d'écol' me parlait de la France,<lb/>Je songheais bin putoût à queuq'nid encruché<lb/>De gaille ou bin d'ajhasse en haut d'in grand pigné<lb/>Et peus in p'tit pus tard quand le balot négrit<lb/>Et qu'à la minme époque la brande refleurit,<lb/>Quand enfin en un mot les moustaches naissant<lb/>Faisant vouère que l'homme a remplacé l'enfant<lb/>N'est-o point arrivé à vous qui richougné<lb/>D'avouer connut l'amour aù pié d'in grous pigné?</p>
+        <lg ana="#zabanshenas_pica-1241_0.7">
+          <l><lb/>— In p'tit pus tard encore quand vous aurez des dróles</l>
+          <l><lb/>Qu'érant l'dimanch' tautoût, conter des fariboles</l>
+          <l><lb/>A l’essemau grouillant de tié les jhènes daunes</l>
+          <l><lb/>Et des oueill' qu'a gardant auprès des ajhones jhaunes,</l>
+          <l><lb/>Serez-vous point benaise au brut d'au vent beurcés</l>
+          <l><lb/>De dormit mariennée á l'ombragh' d'in pigné?</l>
+        </lg>
+        <p rend="labelled"><lb/>— Et si quenqu'in vous d'mande à quoué bon tiell'<lb/>Répondez-y bin vite et sans faire de façon [chanson<lb/>Qu'un enfant dau pays (pas la peini de cheurcher)<lb/>Vous z'a conté coum' ça : o l'est le fi d'Anghé.</p>
+        <ab><lb/>Jean de la Saintonge.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.4">
+        <head><lb/>Théâtres - Concerts</head>
+        <head><lb/>DIVERTISSEMENTS</head>
+        <p rend="styled"><lb/>Nous prions, ceux que cette rubri¬<lb/>que intéresserait, ou qui pourrait leur<lb/>être de quelque utilité au point de<lb/>oue de la publicité de leurs informa-<lb/>tions, de bien vouloir nous faire par-<lb/>venir leurs communications que nous<lb/>insèrerons au plus prochain numéro et<lb/>ceci avec le plus grand plaisir. Des<lb/>rédacteurs spéciaux sont demandés<lb/>dans chaque ville.</p>
+        <p rend="labelled"><lb/>Mosnac-sur-Seugne. — Fète locale du lundi de</p>
+        <p rend="labelled"><lb/>Lundi 20 avril premiè́re journée. — A 6 heures, salves<lb/>d'artillerie. A 7 heures, distribution de pain et de viande<lb/>aux indigents. A 2 heures, grandes courses de bicyclettes;</p>
+        <p><lb/>Communale: premier prix, 6 fr. ; deuxième prix, 4 fr.;</p>
+        <p rend="labelled"><lb/>Régionale: premier prix, 15 fr.; deuxième prix, 6 fr.;</p>
+        <p rend="labelled"><lb/>Internationale: premier prix, 20 fr.; deuxième prix,<lb/>8 fr.; troisième prix, 5 fr ; prix de consolation, unique,</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Un droit d'inscription de 1 franc sera exigé pour les<lb/>engagements aux Courses régionale et internationale.</p>
+        <p><lb/>Mardi 21 avril deuxième journée. — A 2 heures, courses</p>
+        <p><lb/>Premier prix, 8 fr.; deuxième prix, a fr.; troisième<lb/>prix 2 fr. A 3 heures, courses à pied, divers prix à distri-<lb/>buer. A 9 heures, grand feu d'artifice de la maison<lb/>William Lacaze de Bordeaux.</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>Pendant toute la durée des fètes, nombreux divertisse-<lb/>ments, grands bals, loteries, tirs, chevaux de bois.</p>
+        <p><lb/>Le train 113 qui passe à Mosnac à 1 heure du matin,<lb/>s'arrètera exceptionnellement dans la nuit du 20 au 21 avril<lb/>pour le service dos voyageurs se diririgeant sur Bordeaux.</p>
+        <p><lb/>Angoulême. — Le dimanche de Pàques, ouverture<lb/>de la saison d'opéra avec « Faust».</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Voici le programme que nous promet la Direction Illy.</p>
+        <p><lb/>OPÉRAS Er OPÉRAS-COMOUES : Carmen, le Chalet, les<lb/>Dragons de Villars, La Favorite, La Fille du Régiment,<lb/>Lackmé, Le Maitre de Chapelle, Manon, Mireille, Les<lb/>Noces de Jeannette, Rigoletto, La Traviata, Werther.</p>
+        <p><lb/>Reprises intéressantes : La Dame Blanche, La Navarraise.<lb/>Noureautés : Griselidis, La Tosca, Maitre Wiolfram.<lb/>Opérettes : La Poupée, Rip-Rip et Boccace.</p>
+        <p><lb/>Nouveantés: La Petite Bohème, La Girouette et Chon-</p>
+        <p><lb/>Abonnements pour 18 représentations:</p>
+        <p><lb/>Fauteuils d'orchestre; 50 fr.<lb/></p>
+        <p><lb/>Parterre et baignoires de coté; 30 fr</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>L'abonnement est payable d'avance; il est rigoureuse-<lb/>ment personnel et se contracte pour 18 représentations.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/>Les communications doivent nous parvenir le<lb/>lundi matin pour être insérées dans le nu-<lb/>méro du samedi suivant.</head>
+        <figure type="decoration"/>
+        <p><lb/>Rochefort. — En l'honneur de son cinquième anni-<lb/>versaire, la Société chorale L'UNISSON, offre un grand<lb/>bal, le samedi 18 courant, à 9 heures 112 du soir, dans les<lb/>salons de l'ancien Hôtel de l'Ouest.</p>
+        <p><lb/>Aiguillon-sur-Mer (Vendée). — Une fête des<lb/>fleurs se prépare à Aiguillon. pour le dimanche 24 mai. A<lb/>ce sujet, la Société musicale verrait avec plaisir les proprié-<lb/>taires de chevaux, voitures ou bicyclettes, envoyer dès<lb/>aujourd'hui leur adhésion. Les dames et les jeunes filles<lb/>sont admises à prendre part aux concours pour bicyclettes</p>
+        <p><lb/>Sitôt après la bataille des fleurs, les membres du jury<lb/>décerneront des prix à tous les participants, suivant leur<lb/>mérite. Un grand prix d'honneur, comprenant un magnifi-<lb/>que objet d'art, sera offert au propriétaire de la voiture ou<lb/>de la bicyclette la mieux décorée. Les voitures et bicyclettes<lb/>fleuries auront leur entrée gratuite dans l'entrée réservée à<lb/>la bataille des fleurs. Pour la fête de nuit, toutes les per-<lb/>sonnes ayant pris part à la fête de jour auront aussi leur</p>
+        <p><lb/>La Société musicale espère pouvoir annoncer sous peu<lb/>une nouvelle sensationnelle qui serait de nature à rehausser</p>
+        <p><lb/>Pour les engagements, s'adresser à MM. Favarol et<lb/>Andrieu, Président et Directeur de la Société musicale,<lb/>ainsi qu'à M. G. Lamarque, propriétaire du Café Russe.</p>
+        <p><lb/>Jonzac. — Il paraitrait que plusieurs jeunes gens de<lb/>notre ville auraient l'intention de monter une revue:<lb/>Cest beau ... . Jonsac. (Sous toutes réser es).</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><milestone unit="column" n="2"/><lb/>Nont peut trouver in loue au mitan dau pormier</ab>
+        <ab type="head"><lb/>DEVINETTES</ab>
+        <ab type="head"><lb/>Charades, Rébus, etc.</ab>
+        <p><lb/>Sous ce titre, chaque semaine, nous don-<lb/>nons en concours à nos « lisouses et lisours »<lb/>ce que d'aimables correspondants veulont bien<lb/>nous faire parvenir (français ou patois).</p>
+        <p><lb/>A l'avance, nous adressons aux uns nos<lb/>félicitations, aux autres nos remerciements.</p>
+        <p><lb/>Le présent concours se composera de quatre<lb/>séries, de trois devinettes chaque série. Les<lb/>solutions pourront nous parvenir chaque semaine<lb/>ou en bloc avant la date de clôture fixée au<lb/>vendredi 1e mai 1908.</p>
+        <p><lb/>Les solutions devront être contenues dans<lb/>une enveloppe fermée, ayant comme suscrip-<lb/>tion le pseudonyme que l'on aura choisi et le<lb/>numéro du concours. Ces indications seront<lb/>reportées sur une seconde enveloppe renfer-<lb/>mant les noms et adresse du concurrent — ou<lb/>de la concurrente, pardon!</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Au cas où plusieurs concurrents auraient<lb/>trouvé un même nombre de solutions justes,<lb/>les prix attribués soront tirés au sort.</p>
+        <p><lb/>Toutes les communications relatives aux<lb/>concours doivent étre adressées au Directeur<lb/>de MON SUBIET, Jonzae (Charente-Inférieure).</p>
+        <lg ana="#zabanshenas_pica-1241_0.7">
+          <l><lb/>Mon pormier dans les creux de gabot se ragouille</l>
+          <l><lb/>Ob'encouère pendille aux dets d'in inlégant;</l>
+          <l><lb/>N'on vouet souvent mon tout au repas d'in pézan.</l>
+          <l><lb/>Mon tout vat à l'aubarghe et sans payer s'arsouille :</l>
+          <l><lb/>Veillé su voute bourse, y prendrait voute arghent.</l>
+        </lg>
+        <p><lb/>Peur emplhi le second, faut quate foués l'entier.</p>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>On se sart dau pormier en pliace d'escayer</l>
+          <l><lb/>Peur monter mon segond dans la thiuve á vendange,</l>
+          <l><lb/>Et le perfin qhi sort en pelant moun entier</l>
+          <l><lb/>Fiatte outant le pézan que thieulá d'ine ouranghe.</l>
+        </lg>
+        <p rend="styled" ana="#zabanshenas_wln_0.6"><lb/>(ne jhointée de d'vinailles, peur Pétras Zoufil).</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <head><lb/>LISTE DES PRIX</head>
+        <p rend="labelled"><lb/>1er — (un seul, pour toutes solutions justes)<lb/>un superbe encrier de bureau.</p>
+        <p rend="labelled"><lb/>2me — (deux prix, pour dix solutions justes)<lb/>un bon donnant droit au magnifique album des<lb/>dessins de MON SUBIET parus dans l'année<lb/>(voir en deuxième page).</p>
+        <p rend="labelled"><lb/>3m — (trois prix, pour huit solutions justes)<lb/>un abonnement d’un an à MON SUBIET.</p>
+        <p rend="labelled"><lb/>4me — (quatre prix, pour six solutions justes)<lb/>un abonnement de six mois à MON SUBIET.</p>
+        <ab><lb/>Soit au total, DIX PRIX.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <ab><milestone unit="column" n="3"/><lb/>«Suivis d'un cortège de joyeux papillons»</ab>
+        <ab type="head"><lb/>Petite Correspondance</ab>
+        <p rend="labelled"><lb/>Valh-Erich-du-Rhan. — Dhié beun', grand<lb/>chétit, asteur vat-o pu avec voute maleisie que<lb/>jhe n'arçoué pu reun. Faudra que j'halle vous<lb/>Thiophile K. Yon.— Très bien au contraire</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>votre genre, vous excellez comme poète patoi¬<lb/>sant, et connaissant votre talent depuis long-<lb/>temps, c'est une raison de plus pour vous re-<lb/>mercier d’être venu à Mon Subiet. Envoyez,<lb/>tout sera bien accueilli, venant de vous, à bien-<lb/>tôt une lettre. Allez, 2, rue Chaudrier, de-<lb/>mandez M. Le Sausse, parlez-lui de Mon Su-<lb/>biet. Serais en effet très heureux de connaître<lb/>ces adresses, et plus heureux encore de les<lb/>voir venir à nous. Cordiale poignée de main.</p>
+        <p rend="labelled"><lb/>Mag de l'Etang. — Serais heureux de rece-<lb/>voir de vos nouvelles.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>Pétras Zoufit. — Ai tout reçu et tout pas¬<lb/>sera. Grand merci mon vieil ami « et fasé<lb/>coume le nègre... » Meilleurs vœcux pour votre</p>
+        <p><lb/>Marcel Goguet, Surgères. — Revoyez Vio-<lb/>lons et Violettes, ce serait très bien, mais il y<lb/>a de très nombreuses fautes de versification,</p>
+        <p rend="labelled"><lb/>Et: «Afin que nes heures d'amour soient complètes»</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Mauvaises césures ; soient ou tous mots sem-<lb/>blables ne doivent se mettre qu’à la fin d’un<lb/>vers, car il forment soi-ent, très mauvais pour<lb/>l'oreille. Vous pouvez mieux faire.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>Jhean Noré.— Très bien, Jhénesse d'Aneut<lb/>c’est un genre que je vous engage à continuer.<lb/>Pourrez envoyer chroniques théàtrales. Rece-<lb/>vrez alors carte pressé.</p>
+        <p rend="labelled"><lb/>Ridecachette. — Merci pour dépositaire,<lb/>tout en regrettant de ne pouvoir l'utiliser, ne<lb/>vous arrêtez pas à Ine boune Réfiexion.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>Jean de la Saintonge. — Les Pignés pas-<lb/>sent avec quelques légères retouches. Trés<lb/>vien traitó ; en vous priant de ne pas vous ar-<lb/>rêtez à ces Pignés quoi que très beaux.</p>
+        <p><lb/>Landrevie.— Vous remercie de votre bonne<lb/>lettre. Envoyez-moi ce que vous me proposez si<lb/>aimablement — prose française — et vous ren-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,321 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k96079380</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1936-05-01">1936</date>
+          <idno type="ARK">bpt6k96079380</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k96079380</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_na"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lin_0.1"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_yor_0.6"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+      <div>
+        <pb facs="0002.xml"/>
+        <milestone unit="page" n="66"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>Le Souvenir de Marc Lafargue</head>
+        <p><lb/>Les « Toulousains de Toulouse » qui ont participé à l’hom¬<lb/>mage rendu le 7 mai dernier, à la mémoire de Marc Lafargue,<lb/>tiennent à saluer dans son souvenir le grand poète et le grand<lb/>citoyen.</p>
+        <p><lb/>Ils n’oublieront jamais l'aide que Marc Lafargue leur a appor-<lb/>tée dans leur campagne pour sauver le Pont-Neuf et l’Hôtel-Dieu<lb/>menacés, ni les pages magnifiques — qui comptent parmi les plus<lb/>belles qu’il ait écrites — que L’Auta publia de lui à cette occasion.<lb/>Vibrantes du patriotisme le plus lucide et d’amour de la beauté,<lb/>elles sont l’honneur de notre revue.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Aujourd’hui, grâce à la sympathie que Mme Louise Lafargue<lb/>veut bien nous témoigner, nous sommes heureux et fiers de pou¬<lb/>voir faire entendre encore cette grande voix sous la forme de deux<lb/>poèmes, inachevés mais inédits.</p>
+        <p><lb/>Le premier, qui a précisément l’Hôtel-Dieu comme cadre,<lb/>évoque la fin foudroyante du grand écrivain Jules Tellier qui vint<lb/>y mourir, le 29 mai 1889, au retour d’un voyage en Espagne<lb/>accompli en compagnie de son ami le poète Raymond de la Tail¬<lb/>hède, fondateur, avec Jean Moréas et Charles Maurras, de « l’Ecole<lb/>Remane » ; quant au second poème, on dirait vraiment qu’il a<lb/>été écrit pour justifier l'action de notre Société.</p>
+        <ab type="head"><lb/>1</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>L’Hôpital de Toulouse</head>
+        <p rend="labelled"><lb/>A la mémoire de TELLIER.</p>
+        <lg>
+          <l><lb/>O jeune homme portant un goût mélancolique</l>
+          <l><lb/>C'est, dans cet hôpital, que tu vins pour mourir</l>
+          <l><lb/>Et que tes yeux profonds sous ton front magnifique</l>
+          <l><lb/>Sentirent le soleil à jamais s'assombrir</l>
+        </lg>
+        <lg>
+          <l><lb/>Vraiment, cœur isolé, tout épris de mystère.</l>
+          <l><lb/>Quel beau lieu pour atteindre enfin à ce repos</l>
+          <l><lb/>Où tendait chaque jour ton esprit solitaire</l>
+          <l><lb/>Que ce grand hôpital qui plonge dans les eaux!</l>
+        </lg>
+        <pb facs="0003.xml"/>
+        <ab><lb/>Le départ est fixé à 7 h. du matin place de la Trinité.<lb/>Il reste quelques places disponibles.</ab>
+        <p rend="heading"><lb/>Supplément à L’AUTA de Mai 1932</p>
+        <p rend="heading" ana="#zabanshenas_yor_0.6"><lb/>Excursion à Saint-Antonin</p>
+        <p><lb/>Nous rappelons que la Société organise pour le 5 juin une ex-<lb/>cursion en auto-car à Saint-Antonin par la Grésigne et Penne, sous<lb/>la conduite de M. Donat, de l’Académie des Sciences, Inscriptions<lb/>et Belles Lettres et membre de la Société Archéologique.</p>
+        <p><lb/>Le prix complet de l’excusion (auto-car et déjeuner) est fixé<lb/>à 65 francs par personne. Les sociétaires qui viendraient avec leur<lb/>automobile sont priés de s’inscrire pour le déjeuner (25 francs).</p>
+        <p><lb/>S’adresser sans tarder à M. Stiéber, trésorier, 6, rue des Prê-<lb/>tres, c. c. p. 13167, Toulouse.</p>
+        <p><lb/>Lui écrire ou se présenter chez lui le matin, de onze heures à<lb/>midi.</p>
+        <figure type="decoration"/>
+        <p><lb/>SAMEDI 4 JUIN à 21 heures, au siège social, 6, rue Saint-Jean,<lb/>conférence de M. Donat:</p>
+        <p rend="heading"><lb/>De Toulouse à Saint-Antonin-de-Rouergue</p>
+        <p><lb/>Cette conférence, préparatoire à l'excursion du lendemain, se-<lb/>ra ilustrée de projections.</p>
+        <pb facs="0004.xml"/>
+        <ab><lb/>a</ab>
+        <pb facs="0005.xml"/>
+        <milestone unit="page" n="67"/>
+        <ab ana="#zabanshenas_fr_0.8"><lb/>Combien de ces logis avec leur vigne vierge<lb/>Et leur puits dans la cour<lb/>Et leur petit donjon qui vers le ciel émerge<lb/>Sont perdus pour toujours !</ab>
+        <lg>
+          <l><lb/>Tu n’avais pas trouvé, même en pleine Gérone,</l>
+          <l><lb/>Un palais espagnol plus grave et somptueux</l>
+          <l><lb/>Que ces murs reflétés par la sombre Garonne</l>
+          <l><lb/>Où, revenant du sud, tu vins fermer tes yeux.</l>
+        </lg>
+        <lg ana="#zabanshenas_fr_0.6">
+          <l><lb/>Vis-tu, les derniers jours, par les grandes croisées,</l>
+          <l><lb/>Le spectacle si beau de la ville, le soir.</l>
+          <l><lb/>Avec ses vieilles tours de soleil embrasées,</l>
+          <l><lb/>Tandis que ton ami n'avait plus un espoir?</l>
+        </lg>
+        <lg>
+          <l><lb/>Vis-tu, sur l'horizon, ces splendeurs écroulées,</l>
+          <l><lb/>Ces cieux qui te plaisaient dans mon pays natal,</l>
+          <l><lb/>Ces nuages mouvants, ces trous dans les nuées</l>
+          <l><lb/>Et ces jours fatigués comme ton cœur royal ?</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_pica-1241_0.7">
+          <l><lb/>Bien que, quand tu mourus, je fusse jeune encore,</l>
+          <l><lb/>Je crois t'avoir connu car, souvent, j'ai relu</l>
+          <l><lb/>Ces vers où ton ami dit que, quand vint l'aurore</l>
+          <l><lb/>Malgré son affection, il ne te retint plus.</l>
+        </lg>
+        <p rend="heading"><lb/>Plainte sur Toulouse</p>
+        <lg>
+          <l><lb/>Ah ! si j’ai bien souvent un sujet de tristesse</l>
+          <l><lb/>C'est quand je ne vois plus</l>
+          <l><lb/>Ces maisons que j'aimais, ces hôtels de noblesse</l>
+          <l><lb/>Dans les quartiers perdus.</l>
+        </lg>
+        <lg>
+          <l><lb/>Soyez maudits, 6 vous qui détruisez la France</l>
+          <l><lb/>Et ses plus beaux trésors</l>
+          <l><lb/>Si vous ne savez plus avoir que défiance</l>
+          <l><lb/>Pour les palais des morts.</l>
+        </lg>
+        <lg>
+          <l><lb/>Marc MAFARGUn,</l>
+        </lg>
+        <pb facs="0006.xml"/>
+        <milestone unit="page" n="68"/>
+        <p rend="heading" ana="#zabanshenas_nrm_0.8"><lb/>A propos du Château d’Ampouillac</p>
+        <p><lb/>Ancienne possession de l’Abbaye de Boulbonne, près Cintegabelle</p>
+        <p rend="labelled"><lb/>L’Association amicale des anciens élèves de l’Ecole Centrale<lb/>des Arts et Manufactures possède dans la commune de Cintegabelle<lb/>la propriété d’Ampouillac.</p>
+        <p><lb/>Elle doit cette libéralité à M. Cauvet, ancien directeur de<lb/>l’Ecole, qui en a été le fondateur, et M. Pons, le donateur.<lb/>Sur le premier palier de l’escalier du château se trouve une<lb/>plaque de marbre portant le texte suivant qui contient plusieurs<lb/>inexactitudes</p>
+        <ab><lb/>CET ÉDIFICE, ANCIEN MONASTÈRE<lb/>FONDÉ EN 971</ab>
+        <ab><lb/>ASSIÉGÉ ET RUINÉ A LA FIN<lb/>DU 16e SIÈCLE<lb/>ET DÉLAISSÉ DEPUIS<lb/>FUT ACQUIS EN 1791<lb/>PAR JEAN PAUL LAFONT<lb/>DU CARLA RENTIER</ab>
+        <ab><lb/>IL VIENT D’ÊTRE EN CES<lb/>DERNIÈRES ANNÉES RELEVÉ DE<lb/>SES RUINES PAR LES SOINS<lb/>DE MARIE L. ÉPOUSE G. SA<lb/>PETITE FILLE<fw type="digitisation-artefact"><lb/>ciat</fw></ab>
+        <lg>
+          <l><lb/>SIMON DE MONTFORT</l>
+          <l><lb/>A COMMUNIÉ DANS CES</l>
+          <l><lb/>MURS EN L’AN 1213</l>
+          <l><lb/>ET JACQUES FOURNIER</l>
+          <l><lb/>JEUNE BERGER DU VOISINAGE</l>
+          <l><lb/>QUI PUT LE PAPE BENOIT XII</l>
+          <l><lb/>EN 1334 Y REÇUT LES</l>
+          <l><lb/>PREMIÈRES NOTIONS DE</l>
+          <l><lb/>L'ALPHABET</l>
+          <l><lb/>CETTE INSCRIPTION A ÉTÉ FAITE</l>
+          <l><lb/>EN 1868</l>
+        </lg>
+        <pb facs="0007.xml"/>
+        <milestone unit="page" n="69"/>
+        <ab><lb/>« Ceux-ci interdirent d’une façon formelle à Boulbonne de<lb/>« construire une grange à Ampouillac. Mais afin que ces posses-<lb/>« sions du monastère ne fussent pas privées de culture, ils permi-<lb/>« rent à l’abbé d’y tenir les animaux nécessaires à l’exploitation,<lb/>« d’y bâtir une étable à bœufs, et d’avoir des frères bouviers. »</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>L’auteur aura confondu la date de fondation du prieuré de<lb/>Tramesaygues en 971 (et par suite d’Ampouillac qui en faisait<lb/>partie) avec celle de la première abbaye de Boulbonne en 1150,<lb/>ce qui lui fait appliquer à Ampouillac l’historique de Beulbonne à<lb/>propos de Simon de Montfort et du pape Benoit XII.</p>
+        <p><lb/>En l’année 971, pas plus qu’en 1213, il n’existait aucune<lb/>habitation à Ampouillac, comme le prouve l’acte écrit de la main<lb/>de Guillaume Cappelarii, moine de Boulbonne, qui fut passé au<lb/>mois de décembre 1230 (collection Doat, vol. 84) et dont ci-après<lb/>le résumé historique:</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>« Une querelle divisait les abbés de Boulbonne et de Calers<lb/>« au sujet du lieu d’Ampouillac où les religieux de Boulbonne<lb/>« prétendaient avoir le droit de construire une grange, ce qui leur<lb/>« était contesté par ceux de Calers.</p>
+        <p><lb/>« Le chapitre général de l’Ordre désigna les abbés de l’Escale<lb/>« Dieu et de Fontfroide afin de trancher la difficulté.</p>
+        <p><lb/>Le château actuel d’Ampouillac est bâti sur des fondations<lb/>antérieures au XVIIe siècle, puisque c’est à Ampouillac que quel¬<lb/>ques religieux s’étaient installés, en attendant la construction de la<lb/>deuxième abbaye, si l’on en juge par la lettre de l'abbé général<lb/>de Citeaux du 29 juillet 1665 adressée à Dom de Ponts, Prieur<lb/>de l’Abbaye de Boulbonne, Vicaire Général au ressort du Parle-<lb/>ment de Toulouse à Ampouillac.</p>
+        <p><lb/>Le domaine d’Ampouillac qui faisait partie des biens de l’ab-<lb/>baye de Boulbonne fut vendu le 12 juin 1791 au sieur Lafont.<lb/>Il fut acheté en 1868 par M. de la Tombelle qui y fut assas-<lb/>siné en 1872 par Mitron et Lasserre.<lb/>Il passa ensuite entre les mains de M. Cauvet, qui en fit<lb/>donation à l’Association des anciens élèves de l’Ecole Centrale.</p>
+        <ab><lb/>Antonin BRUSSON.</ab>
+        <figure type="decoration"/>
+        <pb facs="0008.xml"/>
+        <milestone unit="page" n="70"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_fr_na">
+        <head><lb/>Un Centenaire Languedocien</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <head><lb/>Le Carya magalonensis</head>
+        <p><lb/>En 1836 une publication qui eut son heure de célébrité<lb/>voyait le jour ; quoique les événements signalés dans cette œuvre<lb/>ne se déroulent ni à Toulouse ni dans la région toulousaine, elle<lb/>offre cenpendant un certain intérêt pour nous puisqu’elle naquit<lb/>dans notre cité.</p>
+        <p><lb/>Un professeur de la Faculté des Sciences: Horace, Bénédict,<lb/>Alfred Moquin-Tandon qui avait exploré les archives de Mont-<lb/>Pelié et des environs avant d’occuper la chaire d’histoire naturelle<lb/>à Toulouse découvrit à Ganges un manuscrit en langue d’oc fai¬<lb/>sant connaître certains aspects de la vie du chapitre de Maguelone<lb/>à la fin du XIIIe siècle et dans les premières années du XIVe.</p>
+        <p><lb/>Cette chronique, écrite dans la langue de l’époque, résume à<lb/>grands traits la vie à Maguelone ; elle est d’autant plus précieuse<lb/>qu’elle donne des détails jusqu'alors inconnus sur les usages<lb/>capitulaires et se trouve sur d’autres points en parfaite concor¬<lb/>dance avec les documents d’archives conservés dans les dépôts<lb/>publies.</p>
+        <p><lb/>Le Carya magalonensis, alias Noyer de Maguelone, dénomina-<lb/>tion gréco-latine, par conséquent hybride, est on ne peut mieux<lb/>adaptée à ce pays de vignobles qu’est le golfe du Lion. La publi¬<lb/>cation vint au monde sur les presses du maître imprimeur tou-<lb/>lousain Lavergne, qui en tira cinquante exemplaires numérotés<lb/>hors commerce.</p>
+        <p><lb/>Une reproduction lithographique de la première page du na¬<lb/>nuscrit précède le texte ; la miniature initiale ainsi que les let¬<lb/>trines ornées de cette reproduction furent coloriées à l’aquarelle<lb/>par Moquin Tandon lui-même.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Les voyages du Pape Clément V à Mont-Pelié, la condamna-<lb/>tion d’Hugues Géraud, évêque de Cahors, qui s’était livré à<lb/>des pratiques d’envoûtement contre le Pape Jean XXII, son bien-<lb/>faiteur, le régime alimentaire des chanoines, un service solenner<lb/>pour le repos de l’âme de Sanche, roi de Majorque et seigneur<lb/>de Mont-Pelié, l’oraison funèbre de ce souverain, une poésie en¬</p>
+        <pb facs="0009.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>— 71 —<lb/>voyée par un chanoine de Maguelone au premier concours du<lb/>Gai Savoir, à Toulouse, en 1323, une vie abrégée de saint Roch,<lb/>patron de Mont-Pelié ; voilà quelques-uns des sujets traités dans<lb/>cette chronique dont la publication eut un grand retentissement<lb/>et que Raynouard appréciait hautement, puisqu’il écrivit à son<lb/>éditeur, qu’il y avait trouvé des mots et des expressions jusqu’alors<lb/>inconnus et qu’il se disposait à les insérer dans son lexique ro¬<lb/>man alors en préparation.</ab>
+        <p><lb/>Encouragé par les éloges qu’il recevait de toutes parts, Mo¬<lb/>quin-Tandon entreprit une seconde publication du Carya maga-<lb/>lonensis et les plus enthousiastes à louer cette œuvre s’aperçurent<lb/>à leur détriment que toute médaille a son revers.</p>
+        <p><lb/>Dans cette seconde édition, parue à Toulouse et à Mont-<lb/>Pelié, en 1844, avec une préface que l’auteur fit signer par For-<lb/>toul, alors professeur à la Faculté des Lettres de notre ville,<lb/>Moquin-Tandon levait le voile, déclarait le Carya magalonensis<lb/>pièce apocryphe et s’avouait l’unique auteur de cette mystifica-<lb/>tion, qu’il avait conçue lorsqu’il compulsait les archives des dé¬<lb/>pôts publics à Mont-Pelié.</p>
+        <p><lb/>Si le Carya magalonensis avait paru de nos jours, il n’au¬<lb/>rait certainement pas connu les succès de 1836, car à cette époque<lb/>les travaux d’érudition n’avaient pas acquis les développements<lb/>scientifiques de ces dernières années. Cependant, avec un peu de<lb/>sagacité on aurait pu découvrir la supercherie. Le naturaliste se<lb/>révèle, en effet, non seulement dans les titres des chapitres qui<lb/>sont empruntés aux diverses parties de l’arbre : tronc, fleur,<lb/>moelle, feuille, etc., mais le botaniste se décèle on ne peut plus<lb/>ouvertement dans le chapitre folia, qui signale les vertus curati¬<lb/>ves de certaines plantes récoltées sur le toit de la cathédrale de<lb/>Maguelone.</p>
+        <p><lb/>Cette œuvre de courte haleine, établie sur un bon plan, fait<lb/>plusieurs fois allusion à des événements historiques pour lesquels<lb/>l’auteur indique les sources où il a puisé ; elle est écrite dans<lb/>une langue qui, tout en étant très correcte, n’offre pas de diffi-<lb/>cultés de compréhension et dans laquelle on trouve parfois des<lb/>termes particuliers au dialecte clapassié.</p>
+        <p><lb/>Le Carya magalonensis n’est pas l’unique œuvre littéraire<lb/>de Moquin-Tandon. Il est l’auteur de nombreuses poésies de<lb/>longueur variable dispersées dans divers recueils ou restées à<lb/>l’état de manuscrit. Il est on ne peut plus regrettable, qu’on<lb/>ne les ait pas réunies en un volume, car on aurait eu ainsi l’œu-<lb/>vre complète d’un précurseur des félibres, dont les connaissances<lb/>en matière d’érudition égalaient ou peu s’en faut ses connaissan¬<lb/>ces en sciences naturelles.</p>
+        <pb facs="0010.xml"/>
+        <milestone unit="page" n="72"/>
+        <p><lb/>Sous le pseudonyme transparent, Frédol de Magalouna, il<lb/>collabora jusqu’à sa mort à L’Armana prouvençau, auquel il en¬<lb/>voyait soit des colloques populaires condensés en quelques vers<lb/>bien frappés, soit des épigrammes.</p>
+        <p><lb/>L’une de ses meilleures pièces est un Noël, dans lequel se<lb/>révèle le naturaliste. Une petite bête à Bon Dieu (catarineta) pé-<lb/>nètre dans l’étable de Bethléem et adore l’Enfant Jésus à sa façon<lb/>(en se promenant respectueusement sur sa figure), d’où jalousie<lb/>du bœuf et de l’âne ; mais la Sainte Vierge prend la défense de<lb/>la bestiole et, pour la remercier de son acte d’adoration, la revêt<lb/>d’une superbe robe rouge :</p>
+        <lg>
+          <l><lb/>La Santa Vierja s'avancet</l>
+          <l><lb/>Chout soun fichut me rescoundet</l>
+          <l><lb/>T'aime beucop Catarineta</l>
+          <l><lb/>Te fau present d’una raubeta</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.7">
+          <l><lb/>Raubeta coulou de coural</l>
+          <l><lb/>E que lusis coume un miral</l>
+          <l><lb/>De set poumetas es ournada</l>
+          <l><lb/>leu touta soula l'ai broudada</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>Tant que la pourtaras sus tus</l>
+          <l><lb/>N’auras pas crenta de degus</l>
+          <l><lb/>N'oublides pas jamai ma fitha</l>
+          <l><lb/>L’Enfant Jesus, fil de Maria</l>
+        </lg>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Pioi me metet dessus sa man</l>
+          <l><lb/>Lève las alas, prene van...</l>
+          <l><lb/>Bufet sus ieu, e soui rintrada</l>
+          <l><lb/>Dins moun oustau, tout encantada.</l>
+        </lg>
+        <ab><lb/>L. SAINT-RAYMOND.</ab>
+        <pb facs="0014.xml"/>
+        <milestone unit="page" n="76"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>La promenade du 21 Juin</head>
+        <p><lb/>La prochaine sortie qui aura lieu le 21 juin, se propose, sans<lb/>s’écarter de la région toulousaine, de faire visiter un ensemble im¬<lb/>portant de villages, d’abbayes, d’églises et de châteaux qui méri-<lb/>tent d’être plus connus qu’ils ne le sont.</p>
+        <p><lb/>Voici le programme arrêté en principe : Abbaye d’Eaunes,<lb/>Saint-Sulpice-sur-Lèze (rues et église du xv), Lézat (église an-<lb/>cienne), Saint-Ybars (clocher de style toulousain en pierre), Gaillac-<lb/>Toulza (église ancienne à portail romano-gothique), Calers (res-<lb/>ridiction auquel notre ministère nous impose si spécialement le<lb/>devoir de veiller, sont les motifs des conclusions que nous avons<lb/>cru devoir prendre, et que nous laissons à la Cour par écrit sur<lb/>le Bureau.</p>
+        <p><lb/>Et ce sont lesdits Gens du Roi retirés:<lb/>Eux retirés :</p>
+        <p><lb/>Eue délibération.</p>
+        <p><lb/>LA COUR fait inhibitions et défenses aux Officiers de la<lb/>Monnoie, de faire procéder à l’Exécution dont il s’agit sur la<lb/>Place du Palais, sauf à eux à la faire sur la Place du Salin sui¬<lb/>vant l’usage : Ordonne que le présent Arrêt sera imprimé, lu,<lb/>publié et affiché partout cù besoin sera. Prononcé à Toulouse,<lb/>en Parlement, le 17 Août, l’an de grâce 1785. Collationné, Bas-<lb/>soua. Monsieur DE BOYER-DRUDAS, Doyen, Rapporteur. Contrôlé,<lb/>Verlhac.</p>
+        <p><lb/>A Toulouse, de l’imprimerie de Noble J. A. II. M. B. Pijon,<lb/>Avocat, seul imprimeur du Roi et de la Cour, Place Royale. »</p>
+        <p><lb/>L’an de grâce 1785 ! On savourera l’ironie de la formule.<lb/>Nous ignorons quel était le crime de Barthélemy-Albert et d’Anne<lb/>Darbas sa femme, mais, de ce qui précède, nous pouvons présu¬<lb/>mer que leur exécution dut être faite dans les règles. A cette<lb/>époque là, on se faisait un devoir d’être méticuleux et formaliste<lb/>en tout, ce qui n’était, en somme, que l’expression de l’applica-<lb/>tion et de la conscience qui régnait dans tous les corps de mêtier,<lb/>de la haute magistrature au plus humble artisan.</p>
+        <ab><lb/>P. M.<milestone unit="column" n="1"/><lb/>tes de l’abbaye), Saverdun (déjeuner), Terraqueuse (château), Tra-<lb/>mezaygues (église), abbaye de Boulbonne, Cintegabelle (église).</ab>
+        <pb facs="0015.xml"/>
+        <milestone unit="page" n="17"/>
+        <p><lb/>M. Damien Garrigue et M. Antonin Brusson, membres de la<lb/>Socitété d’Archéologie ont bien voulu accepter de nous conduire<lb/>dans cette région qu’ils ont particulièrement étudiée. Sous leur<lb/>savante direction nous parcourrons les richesses monumentales de<lb/>la pittoresque vallée de la Lèze et nous ferons le pèlerinage des<lb/>restes éparpillés de l’abbaye de Boulbonne que couronnera la<lb/>visite de ses magnifiques bâtiments.</p>
+        <p><lb/>Prix de l’excursion (autobus et repas), 45 francs.</p>
+        <p><lb/>Départ place Rouaix à 7 heures du matin.</p>
+        <p><lb/>S’inscrire dès aujourd’hui chez M. Stieber, 6, rue des<lb/>Prêtres, le matin de onze heures à midi (compte de chèques<lb/>postaux 13.167, Toulouse).</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Les personnes qui viendront avec leur voiture sont priées de<lb/>s’inscrire également pour le repas (25 francs).</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.6">
+        <head><lb/>La Vie de la Société</head>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>Visites et Promenades</ab>
+        <p><lb/>Dans l’après-midi du 25 avril, la Société a visité le Centre<lb/>Régional Anti-cancéreux, établi à l’Hospice de la Grave, où elle<lb/>a été reçue par le Professeur Ducuing, directeur du Centre Ré¬<lb/>gional.</p>
+        <p><lb/>L’éminent professeur, assisté de ses collaborateurs, a mon¬<lb/>tré en détail, à ses visiteurs, l’installation du Centre, dans les<lb/>sous-sol duquel est établi une véritable usine, avec transformateur<lb/>électrique, destiné à actionner les appareils avec lesquels les soins<lb/>sont donnés aux malades. Ces appareils à très haute tension et<lb/>utilisant l’action du radium sont d’une manipulation très dange-<lb/>reuse. Ils sont installés dans des locaux offrant le maximum de<lb/>garantie.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Dans l’amphithéâtre, orné d’une fresque de Marc Saint-Saëns,<lb/>datée de 1935, M. le Professeur Ducuing présenta des portraits<lb/>des maîtres qui se sont illustrés dans l’étude du cancer.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Attirant l’attention des visiteurs sur les résultats pratiques<milestone unit="column" n="1"/><lb/>obtenus par le Centre, il signale que dans la seule année 1935,<lb/>953 malades ont été traités, que sur ce nombre, 817 sont sortis<lb/>après traitement, 30 sont décédés au cours de leur traitement, 48<lb/>restaient en traitement au 31 décembre. C’est dire l’ampleur des<lb/>résultats obtenus à l’égard d’une maladie longtemps considérée<lb/>comme incurable ; mais, il importe d’ajouter qu’elle doit être<lb/>soignée énergiquement, sans perte de temps et qu’il convient sur-<lb/>tout de se méfier de l’intervention des charlatans. Contre ces der-<lb/>niers, le Centre poursuit une campagne de salubrité publique,<lb/>dans laquelle il souhaite d’être aidé par tous les bons esprits.</p>
+        <pb facs="0016.xml"/>
+        <milestone unit="page" n="78"/>
+        <p><lb/>Nous renonçons, en ces lignes si brèves, à rapporter ici les<lb/>savantés explications de M. le Professeur Ducuing, qui ont été<lb/>écoutées par tous avec le plus vif intérêt. Notre président, M. J.-R.<lb/>de Brousse, s’est fait d’ailleurs l’interprète de la Société, pour le<lb/>remercier d’avoir bien voulu nous sacrifier une heure de son<lb/>temps, que nous savons accaparé par de multiples travaux et pour<lb/>le féliciter de l’admirable institution, aux destinées de laquelle<lb/>il préside avec une autorité indiscutée et qui est — peut-on dire —<lb/>son œuvre.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>Bibliographie</head>
+        <p><lb/>Raymond CORRAZE. — Les Lopez, ancêtres maternels de Michel de</p>
+        <ab type="head"><lb/>Montaigne. Paris, Imprimerie Nationale, 1935.</ab>
+        <p><lb/>C’est une bien précieuse contribution à l’histoire de Montai¬<lb/>gne et de son ascendance maternelle toulousaine que M. l’abbê<lb/>Corraze vient de nous donner en quelques pages denses et précises.<lb/>Nous savions que la mère de Montaigne était toulousaine et que le<lb/>futur auteur des Essais était venu suivre à Toulouse les cours de<lb/>quelques-uns des maîtres éminents de son Université. En 1929,<lb/>un de nos amis les plus distingués, M. Henry Puget, maître des<lb/>requêtes au Conseil d’Etat, a publié, dans l'Auta même, une<lb/>importante communication sur Montaigne à Toulouse. Mais si le<lb/>rapprochement avec les Lopes, ou Louppes, avait été fait, on igno¬<lb/>rait le degré exact de parenté qui unissait Antoinette de Louppes<lb/>(mariée à Pierre Eyquem, d’où Montaigne), à ces nombreux<lb/>Lopes et Louppes qu’on trouve à Toulouse, alliés aux meilleures<lb/>familles, dans une situation de grands négociants, et dont l’un,<lb/>Pierre de Lopez, fut capitoul en 1542. Nous savons dorénavant que<lb/>ce dernier était l’oncle direct de Montaigne, étant le frère de sa<lb/>mère, qu’il avait un frère et deux autres sœurs, que son père qui<lb/>s’appelait comme lui Pierre de Lopez, venu de Saragosse pour<lb/>faire du commerce en France, s’était installé à Toulouse où il<lb/>n’avait pas tardé à prendre rang parmi la haute bourgeoisie. Il<lb/>avait épousé une brave gasconne, Honorette du Puy, fille d’un<lb/>riche marchand d’Auch.</p>
+        <pb facs="0017.xml"/>
+        <milestone unit="page" n="79"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p><lb/>Ce Pierre Lopez était venu de Saragosse avec son frère An-<lb/>toine Lopez qui, lui, s’était installé et avait fait souche à Bordeaux.<lb/>Il est probable que cet Antoine Lopez a été à l’origine du mariage<lb/>entre sa nièce toulousaine Antoinette et le bordelais Pierre Eyquem.</p>
+        <p><lb/>De tout cela, il résulte que, du côté maternel du moins, l’as-<lb/>cendance de Montaigne est assez complexe, mêlée de sang espagnol<lb/>et gascon. Voilà de quoi faire discuter à l’infini les passionnés de<lb/>recherches sur l’hérédité.</p>
+        <ab><lb/>P. M.</ab>
+        <figure type="decoration"/>
+        <p><milestone unit="column" n="1"/><lb/>Nous apprenons avec plaisir que Sa Majesté le Roi des Belges,<lb/>vient de conférer à notre ami Gustaves Serres, l’Ordre de Léo-<lb/>pold II.</p>
+        <p><lb/>Félicitations à notre ami qui compte parmi nos membres les<lb/>plus anciens et les plus dévoués.</p>
+        <p><lb/>ااه</p>
+        <list>
+          <item>1643. — M. le docteur Jules MARTIN, 19, rue Saint-Etienne, pré¬ senté par Mme Joly et Mne Christophe.</item>
+        </list>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Distinction</p>
+        <p rend="heading"><lb/>Nouveaux adhérents</p>
+        <pb facs="0018.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>(Fondée le 17 Décembre 1904)<lb/>M. STIEBER, Trésorier, 6, rue des Prêtres</ab>
+        <ab type="head"><lb/>Les Toulousains de Toulouse</ab>
+        <ab type="head"><lb/>SOCIETE POUR LA PROTECTION DU VIEUX TOULOUSE</ab>
+        <p><lb/>Reconnue d'utilité publique par décret du 10 juin 1927<lb/>Siège Social et Musée : 6, RUE SAINT-JEAN (près les Carmes)</p>
+        <figure type="table"/>
+        <ab type="head"><lb/>— Administration : 3, RUE LAPEYROUSE –</ab>
+        <p rend="styled"><lb/>Compte de Chèques Postaux : 13.167 TOULOUSE</p>
+        <p><lb/>Membres d'honneur : M. le Duc de Trévise, président de la Sauvegarde de<lb/>l'Art français ; M. Henry Puget, maître des requêtes au Conseil d’Etat.</p>
+        <p rend="styled"><lb/>Président : J. Rozès de Brousse. — Vice-Présidents : Dr Escat, Albert Morel.<lb/>— Secrétaire général : Paul Mesplé. — Secrétaire adjoint : André Laurent. —<lb/>Trésorier : M. Fernand Stieber. — Trésorier adjoint : Jean Berniès. — Archiviste<lb/>et Bibliothécaire: Louis Saint-Raymond. — Conservateur du Musée: Ernest Giscaro.</p>
+        <p rend="styled"><lb/>Conservateur honoraire : A. Biscons.</p>
+        <p><lb/>Conseil d’Administration : MM. le Comte Bégouen, A. Ducap, Paul Dupuy,<lb/>Paul Feuga, Camille Forgues, Damien Carrigues, F. de Gélis, Pierre de Gorsse,<lb/>Marius Ollier, Auguste Puis, Th. Puntous, J.-L. de Sevin.</p>
+        <p rend="styled"><lb/>Membres honoraires du Conseil d’Administration : Colonel Delort, Antoine<lb/>Gantier.</p>
+        <p><lb/>La Société des Toulousains de Toulouse a pour objet de grouper tous ceux<lb/>qu’intéresse la beauté de notre ville, ancienne ou moderne, qui veulent la conserver<lb/>et l’accroître. Elle s’est toujours tenue au-dessus des partis politiques, bien résolue<lb/>à ne réunir ses adhérents que sur le terrain des intérêts toulousains.</p>
+        <p><lb/>Afin de faire connaître notre ville et ses environs, la Société organise des<lb/>conférences, des promenades, des excursions. Elle collabore avec les diverses<lb/>sociétés locales, pour la défense de notre patrimoine commun : elle intervient<lb/>auprès des administrations publiques afin de le sauvegarder.</p>
+        <p><lb/>Elle possède un Musée, inspiré du Museon Arlaten.</p>
+        <p><lb/>Ouverte à tous, la Société des Toulousains de Toulouse adresse un appel<lb/>permanent à tous ses compatriotes, afin qu'ils se groupent nombreux, dans l'intérêt<lb/>commun.</p>
+        <p rend="labelled"><lb/>— Conditions d’admission dans la Société des Toulousains de Toulouse : Etre<lb/>présenté par deux membres; verser une cotisation minimum de 12 francs par an.</p>
+        <p rend="labelled"><lb/>— La cotisation annuelle peut être rachetée par un versement de deux cents<lb/>francs (membres donateurs) ou de cinq cents francs (membres bienfaiteurs).</p>
+        <quote><lb/>— Les adhérents reçoivent gratuitement l’Auta.</quote>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le Musée est ouvert gratuitement au public le premier dimanche de chaque<lb/>mois, de 14 à 16 heures.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.1">
+        <note>
+          <p rend="labelled"><lb/>IMPRIMERIE DU SUD-OUEST. 6, Rue Sainte-Ursule.</p>
+          <p rend="styled"><milestone unit="column" n="2"/><lb/>Le Gérant : P. MESTLE.</p>
+        </note>
+      </div>
+    </body>
+  </text>
+</TEI>

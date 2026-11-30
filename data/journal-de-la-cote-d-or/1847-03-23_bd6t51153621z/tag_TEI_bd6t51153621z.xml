@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153621z</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1847-03-23">1847</date>
+          <idno type="ARK">bd6t51153621z</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153621z</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wol_0.6"><catDesc>Langue « wol » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>les bureaux de la chambre des députés ont examiné le<lb/>résumé, les recettes de cette année se trouvent fixées<lb/>milliard 323 millions 312,174 fr., et les dépenses pour<lb/>services ordinaires sont portées à 1 milliard 287 millions<lb/>8,117 fr., ce qui donne un excédant final de recette de<lb/>1846 en décroissement de ses ressources. L’avance du<lb/>42 est fixée définitivement, pour l'année 1845, à la som-<lb/>de 100 millions 480,587 fr. Le gouvernement propose<lb/>charge de la dette flottante jusqu’à ce que ses ressources</p>
+        <p><lb/>mann, Edmond Blanc, Lacoudrais, Duprat, Lescot de</p>
+        <p><lb/>On annonce que quelques députés doivent, sous peu</p>
+        <p><lb/>deleine. Quatre mille hommes de toutes armes formaient<lb/>la chancellerie, venaient une députation de la chambre<lb/>pairs, la chambre des députés presque entière, la cour<lb/><lb/>Paris a donné l’absoute. M. Barthe, ancien ministre de<lb/>ce le discours sur la tombe de son anciepacoltegue et<lb/>cesseur. Les cours et tribunaux de Paris avaient sus-<lb/>ndu leurs audiences, sauf la cour d’assises et les cham¬<lb/>h de rendre un dernier devoir à leur compatriote en as¬</p>
+        <p><lb/>it elle est propriétaire. Le 27 février dernier, l’empe-<lb/>se rendre auprès de M. le ministre des affaires étrangères.<lb/>érir les inscriptions de rentes françaises dont la ban-<lb/>Vr de la proposition (11 mars, présent mois), et jusqu’à<lb/>ncurrence de 50 millions de francs en capital. Cette som-<lb/>serait mise, en numéraire, à Saint-Pètersbourg, à la<lb/>position de la banque de France. M. le ministre des<lb/>aires étrangères a immédiatement mis M. le chargé d'af-<lb/>res de Russie en rapport avec M. le ministre des finances<lb/>M. le gouverneur de la banque. Les propositions trans¬<lb/>re M. le gouverneur de la Banque et M. le chargé d’af-</p>
+        <p><lb/>Cette convention a été approuvée par le conseil général</p>
+        <p><lb/>Diverses dépenses ont été autorisées, depuis l'entrée<lb/>lhiver, pour des travaux extraordinaires dans les forêts,<lb/>nces que la rigueur de la saison et les circonstances leur<lb/>at éprouver. Ces dépenses, dans le domaine privé, ne s'élè-<lb/>tre de nombreuses tolérances sur ses propriétés, des se-<lb/>urs en argent à divers établissemens de charité publique<lb/><lb/>er des travaux dans leurs localités, soit à soutenir les</p>
+        <p><lb/>stravaux ordonnés, soit par la liste civile, soit par le<lb/>maine privé, est de 656 mille francs. Nous ne mention¬<lb/>as pas les dons de Sa Majesté et de la famille royale pour<lb/>victimes des inondations, ni les secours distribués jour¬<lb/>lement partout où une plainte s'adresse à la bonté du</p>
+        <p rend="labelled"><lb/>—A Châtillon, le 13 mars, le blé se vendait 7 fr. 90 c. à<lb/>8 fr. 50 c. le double décalitre; et l'orge, 4 fr. 50 à 4 fr.</p>
+        <p rend="labelled"><lb/>décalitre; le conceau, a 6 fr. 24 .; le seigle, à6 fr. 41 e.;</p>
+        <p rend="labelled"><lb/>—On nous écrit de Gray, 20 mars: Nous avons été cette<lb/>semaine sous l'influence d'une hausse qui s'est fait sentir<lb/>particulièrement sur les farines, dont le prix s'est élevé de<lb/>3 à 4 fr. par sac. On demande, en gros, des premières, 94 f.;</p>
+        <p><lb/>Dans ce moment arrive l'Accéléré de la Haute-Saône avec<lb/>environ 1,500 sacs farine du Midi, dont le prix s’établira<lb/>d'après la qualité reconnue. Cette partie est du poids de</p>
+        <p><lb/>Il est également arrivé quelques centaines de sacs de blé<lb/>exotique pour le commerce, au cours de 54 fr. et 54 fr. 50,<lb/>sans preneur. Le blé du pays, à 55 et 56 fr., et sans de-</p>
+        <p ana="#zabanshenas_wol_0.6"><lb/>Orges, 4 fr. 60 à 4 fr. 75 le double-décalitre. — Avoines,<lb/>toujours à la hausse, 0/0 kil., 28 fr. et 28 fr. 25; à l’hect.,<lb/>N2 fr. à 12 fr. 60. — Farines, à la boulangerie, 93 et 95 fr.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>—Environ 1,600 hectolitres de froment étaient en vente<lb/>vendredi, à la halle de Besançon. Les trois quarts de cette<lb/>masse de grains sont restés invendus. Sur les 386 hectoli¬<lb/>tres 40 litres qui ont trouvé des acheteurs, 169 hectolitres<lb/>40 ont été livrés à 42 fr. 95 c. l’un; 65 hectolitres 40 à 41<lb/>fr. 95 c., et 150 hectolitres 60 à 41 fr. 55 c.; prix moyen,<lb/>42 fr. 10, avec hausse de 75 c. ou 15 c. par double décali¬<lb/><lb/>tre, sur la mercuriale précédente. Les ventes ont eu lieu</p>
+        <p rend="labelled"><lb/>— Le marché de Lyon du 13 mars était faiblement ap¬<lb/>provisionné; les affaires se sont faites avec une légère<lb/>tendance à la hausse, en raison de la difficulté des arri-</p>
+        <p><lb/>Les blés du Dauphiné ont valu 51 fr. les 100 kil., et<lb/>ceux de Pologne de 51 à 53 fr. Les seigles, un peu plus de-<lb/>mandés, se maintiennent au prix de 25 fr. l'hectolitre<lb/>ceux du Dauphiné, et à 26 fr. ceux de l'étranger. Les or¬<lb/>ges, peu offertes et un plus demandées par la brasserie,<lb/>ont été achetées en hausse, dans les prix de 24 à 24 f. 50<lb/>l'hectolitre. Les avoines ont éprouvé une légère hausse;<lb/>on peut les coter à 12 fr. l'hectolitre des qualités médio-<lb/></p>
+        <p><lb/>Les farines ont un débit actif; on les placerait à 34 fr.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>versent la ville de Lyon depuis quelque temps. Qu’on se<lb/>figure une procession de charrettes chargées de farines et<lb/>de blés, commençant le matin et continuant presque sans<lb/>intervalle jusqu'à la nuit close. Tout cela monte par les<lb/>routes de Bourgogne et de Franche-Comté ; et on ne peut<lb/>s'empêcher de dire en soi-même: si le pain est cher, au</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>—Le marché des grains de Marseille reste à peu près<lb/>stationnaire. Le blé de Pologne était côté par hectoli-</p>
+        <figure type="table"/>
+        <p><lb/>La ferme est déserte, la charrue est mise en terre, tous<lb/>les bras sont au travail, les dernières plantations s’opè¬<lb/>rent, la fauvette chante au soleil, voilà les nouvelles de la<lb/>campagne. Les semailles du printemps vont être livrées à<lb/>un terrain que les gelées de l’hiver ont merveilleusement<lb/></p>
+        <p><lb/>Les travaux de construction auxquels se rattachent<lb/>presque tous les corps d’état vont aussi reprendre leur ac-<lb/>tivité. Ceux des routes, les ateliers de charité sur les che¬<lb/>mins vicinaux emploient les bras que tant d’élémens d’oc-<lb/>cupation laisseraient libres. Le temps des souffrances les<lb/>plus grandes est donc passé et le travail pourra mettre le</p>
+        <p><lb/>Le meilleur moyen de secours, celui dont on n'abuse pas,<lb/>est le travail; et le devoir des pouvoirs publics en pareil<lb/>cas est nettement tracé: maintenir le travail, le travail<lb/>utile, le travail règulier, et ouvrir des travaux extraordi¬<lb/>naires en faveur des bras que la crise même a déplacés.<lb/>C'est la ce que nous avons toujours conseillé. Les secours<lb/>qui sont donnés en rémunération de travaux n’appauvris¬<lb/>sent aucunement la société, dès qu’il s’agit de travaux op¬<lb/>portuns, qui auraient dú être exécutès en tout cas dans<lb/>un bref délai, et pourvu que de bonnes règles d’adminis¬<lb/>tration président à l’exécution. Ils n’excluent point les ef-<lb/>forts de la charité privée, dont, au contraire, on ne sau-<lb/>forme à l'esprit de notre temps, que nous nous sommes<lb/>permis d’appeler l’attention. Aujourd’hui, l’exemple vient<lb/>de haut, et l’on peut dire qu’il est suivi par le pays tout</p>
+        <p><lb/>La Patrie annonce que le ministère éprouve des dif-<lb/>ficultés dans le remplacement de M. Hébert au parquet de<lb/>Paris, que M. de la Tournelle, qui avait d’abord accepté<lb/>la succession du nouveau garde des sceaux, a annoncé à<lb/>ses amis, à la chambre des députés, qu’il avait fait agréer<lb/>son refus, et qu’il restait premier président de la cour<lb/>royale de Dijon. D'après le Libéral du Nord, c'est M. Bou-<lb/>land, procureur général à Douai, qui passe à Paris en<lb/>la même qualité, et M. Danel, ami de M. Hébert, resterait<lb/>L'Allemagoefait des Brogrès rapides dans la construc-</p>
+        <p><lb/>tion des chemins de fer, et si nous n’y prenons garde, la<lb/>grande communication entre l’Angleterre, l’Egypte et l’Inde<lb/>sera, à notre détriment, définitivement tracée à travers<lb/>l’Allemagne. Une grande communication par chemins de<lb/>fer vient de s’établir, tout le parcours entre Vienne et Ham¬<lb/><lb/>bourg sera fait en 44 heures, et celui de Vienne à Stettin<lb/>en 42 heures. Enfin, tout le trajet de Londres à Trieste, y<lb/>compris les temps d’arrêt, pourra se faire, d’après la Ga¬<lb/>zette du Weser, en 77 heures, c’est-à-dire en moins de temps<lb/>que n'exige le trajet de Marseille à Boulogne, tant que les<lb/>lignes de Paris à Lyon et de Lyon à Avignon ne seront</p>
+        <p><lb/>On voit, par ce calcul, de quelle importance il est de<lb/>presser la construction de ces dernières lignes, et de con¬<lb/>centrer tous les efforts sur l’exécution de la grande voie à</p>
+        <p><lb/>L'arrivée à Pise (Toscane) de l'archiduc Ferdinand d'Este,<lb/>parent de l'empereur, qui, lors des événemens de Gal¬<lb/>lici, l’année dernière, était gouverneur civil et militaire<lb/><lb/>de cette province, a donné lieu à des démonstrations peu<lb/>honorables pour lui. Dans la journée, des groupes nom-<lb/>breux se sont réunis devant le palais qu’il habite, dans<lb/>l'intention de lui donner un charivari au moment où il pa-<lb/>raîtrait en public. Les autorités ont dispersé les rassem-<lb/>blemens. Mais, à minuit, une forte détonation a produit une<lb/>vive émotion dans la ville. Les perturbateurs avaient réussi<lb/>à placer sous la voûte même du palais un pétard auquel ils<lb/>ont mis le feu. La commotion causée par l'explosion du pé-<lb/>tard a été très-grande et a brisé les vitres du palais et des<lb/>maisons voisines. Les esprits sont agités à Pise; on trouve<lb/>tous les jours des écrits affichés contre les Autrichiens.</p>
+        <p><lb/>L'état de détresse de l'Irlande devient chaque jour<lb/>plus horrible. Des bandes hâves et amaigries parcourent<lb/>les campagnes, tandis que des femmes, des enfans, des<lb/>vieillards expirent, dans de sales chaumières, de maladie<lb/>et d’inanition. La population industrielle des villes ne se<lb/>trouve pas dans une situation plus favorable. On n’entend<lb/>que bruits de troubles à l’occasion de la cherté des subsis¬<lb/>tances. Sur ces contrées désolées règnent la famine et l'e-</p>
+        <p><lb/>La reine d’Angleterre a ordonné un jeûne général à<lb/>loccasion de la famne qui dee 'rlande. Ce jeune aura</p>
+        <figure type="decoration"/>
+        <p><lb/>La réunion de la commission des chants religieux et<lb/>historiques et du jury d’examen du concours musical ins¬<lb/>titué par M. le ministre de l’instruction publique vient d’a¬<lb/>voir lieu. M. le comte de Salvandy présidait la séance,<lb/>dans laquelle on a proclamé les résultats de ce concours.<lb/>Plus de 500 concurrens avaient adressé 1,750 partitions.<lb/>Sur 287 morceaux réservés par la commission, et qui ont<lb/>été exécutés par les élèves du Conservatoire, 6 ont été ju-<lb/>gés dignes d’obtenir un premier prix (600 fr.), 10 un se-<lb/>cond prix (300 fr.) et 17 une mention honorable. Les mor¬<lb/>ceaux qui ont obtenu des prix deviennent ainsi la proprié¬<lb/>té du gouvernement, et la commission pense qu'ils peuvent<lb/>etre utilement publiés. Le mode et le jour de la distribu¬<lb/>Non des prix seront fixés par conseil royal de l'Université.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>On prépare en ce moment dans les bureaux de l'inté-<lb/>rieur et de l’agriculture un travail par suite duquel un re-<lb/>censement général des céréales serait immédiatement opéré<lb/>dans toute la France. Cette mesure serait présentée sous<lb/>peu de jours aux chambres et mise aussitôt à exécution.</p>
+        <p><lb/>Le recensement des céréales serait fait par l’administra-<lb/>tion municipale de chaque commune, assistée d’un ou deux<lb/>délégués nommés par le préfet. On pense que cette opéra¬<lb/>tion pourrait être terminée entièrement en moins de 15</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>M. le ministre de l'agriculture et du commerce vient<lb/>d'instituer un prix de 3,000 fr. pour encourager la propa-<lb/>gation des pommes- de -turre par sems, et les essais à tenter</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <ab><milestone unit="column" n="6"/><lb/>endu compte de la siuation génerale de rentreprise. Sou</ab>
+        <p><lb/>L'assemblée générale des actionnaires du chemin de<lb/>fer de Paris à Lyon aura lieu le 17 avril prochain. Il y sera</p>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>M. le maire donne connaissance d'une pétion adressée<lb/>par MM. les négocians de Dijon, et demandant la création<lb/>d'une chambre de commerce départementale, dont le siège</p>
+        <p><lb/>Le conseil renvoie cette pétition à une commission com-<lb/>posée de MM. Hernoux, Delacuisine, Gaulin et Forgeot-<lb/>Debias, et qui demeure chargée de donner son avis motivé</p>
+        <p rend="labelled"><lb/>M. le président expose que des divers travaux dont<lb/>l'exécution a été prescrite par la délibération du conseil<lb/>municipal du 31 décembre dernier, à l'effet d'occuper la<lb/>classe indigente pendant l'hiver et de lui procurer ainsi un<lb/>allégement à sa position, ceux sous les onze premiers nu¬<lb/>méros de la proposition sont, ou entièrement achevés, ou</p>
+        <p><lb/>Qu'’il en est autrement de celui du curage et de la cana¬<lb/>lisation du bras du torrent de Suzon traversant la ville,<lb/>mentionné sous le n° 12 de ladite delibération; que bien<lb/>qu'entrepris le 4 janvier et continué depuis sans interrup¬<lb/>tion, il est loin d'être achevé; que l’enlèvement de la pre¬<lb/>mièré couche d'immondices n’est point encore opéré, et que<lb/>l'on n’a atteint la profondeur voulue pour commencer la<lb/>maçonnerie que sur une faible étendue au levant de la</p>
+        <p><lb/>Que cependant, et malgré l'importance des ouvrages<lb/>encore à faire, et malgré l’ouverture simultanée de sept<lb/>chantiers : sur le Pont-Arnot, aux deux angles de la place<lb/><lb/>du Morimont, au n° 40 de la rue Berbisey, à la rue Dau¬<lb/>phine, à la rue du Lacet et à la rue Quantin, il est impos¬<lb/>sible, à raison du peu de largeur des voûtes, d’employer en<lb/><lb/>même temps plus de 120 à 130 ouvriers, non compris les<lb/></p>
+        <p><lb/>Que le nombre des individus demandant de l'ouvrage<lb/>s’accroissant chaque jour proportionnellement à l'épuise¬<lb/>ment des ressources individuelles et à l’augmentation tou¬<lb/>jours progressive du prix du pain et des autres subsistan-<lb/>ces, il y a nécessité pour la ville de procurer de nouveaux<lb/>travaux, d’autant plus que ceux de l’établissement du dé¬<lb/>barcadère du chemin de fer de Paris, sur lesquels on a<lb/>compté d'abord, ne paraissent pas pouvoir être entrepris</p>
+        <p><lb/>Qu'après avoir recherché les ouvrages qui seraient de<lb/>nature à être exécutés sur-le-champ, qui présenteraient<lb/>en définitive quelques résultats utiles, et qui, surtout, oc¬<lb/>cuperaient le plus de bras possibles, l’administration mu¬<lb/>le rapport des travaux, elle est très-satisfaisante: la durée<lb/>du beau temps, l’année dernière, a permis de fonder com¬<lb/>—<lb/>plètement tous les ouvrages d’art et de les mettre à l'abri<lb/><lb/>des eaux ; on va les reprendre aussitôt que la température</p>
+        <p><lb/>Le grand souterrain de Blaisy, entre Aisy et Dijon, sur<lb/>le percement duquel on avait conçu des craintes à l’origine,<lb/>s’effectue dans de très-bonnes conditions. Deux mille ou¬<lb/>vriers y sont employés. La petite galerie est ouverte sur<lb/>2,300m de longueur; les maçonneries de la grande galerie</p>
+        <p><lb/>La question de l'emplacement de la gare dans Paris, déci¬<lb/>dée seulement il y a un mois, n’a pas permis jusqu’ici l’ou-<lb/>verture des ateliers sur ce point; mais les dispositions sont<lb/>prises pour commencer les travaux, aussitôt que l’on aura<lb/>L'energique impulsion donnée à l'exécution de ce che-</p>
+        <p><lb/>min et le degré d’avancement auquel il est arrivé permet-<lb/>tent de se faire, sur l’ensemble des dépenses, une idée plus<lb/>juste que celle résultant des devis officiels et des documens<lb/>présentés aux chambres. L'importance des ouvrages d'art,<lb/>le renchérissement considérable de tous les objets qui en¬<lb/>trent dans la confection d’un chemin de fer : bois, rails,<lb/>coussinets, machines; les exigences de la sécurité publi¬<lb/>que, qui ont fait porter le poids des rails à 38 kilog. par<lb/>mètre courant; le haut prix de la main-d’œuvre, celui des<lb/>terrains, qui dépasse de beaucoup les évaluations portées au<lb/>devis du gouvernement; toutes ces circonstances font pré¬<lb/>voir, dès-à-présent, que le capital auquel la compagnie<lb/>s’est constituée, d’après les calculs législatifs, sera insuffi-<lb/>sant, et qu’il faudra recourir á un emprunt pour solder<lb/>l'achèvement des travaux, comme l'ont fait les compagnies<lb/>d'Orléans, de Rouen, du Havre, de Saint Germain, de Ver-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>La circulaire suivante vient d’être adressée par M. le<lb/>sous-préfet de Châtillon à MM. les maires de l’arrondisse-</p>
+        <p rend="labelled"><lb/>urs de ma tournée de tirage, j'a<lb/>eu l'honneur de vous inviter le plus instamment qu’il m’a été pos-<lb/>sible à aviser, de concert avec votre conseil municipal, aux<lb/>moyens de consacrer temporairement et immédiatement à la cul¬<lb/>ture des pommes-de-terre ou d’autres récoltes hâtives, des por¬<lb/>tions de terrain communal libres, et qui seraient propres à cette<lb/>culture. Je n’ai pas besoin de vous rappeler tous les motifs d’ur-<lb/>gence et d’utilité qui recommandent en ce moment une pareille<lb/>mesure; je me bornerai à vous supplier de nouveau de donner la<lb/>plus prompte suite, et aussi la plus attentive et la plus sérieuse, à</p>
+        <p rend="labelled"><lb/>a délibération devra indiquer la quantité de terrain qui rece¬<lb/>vrait la destination dont il s’agit. Quant au mode d’exploitation, le<lb/><lb/>plus simple comme le plus économique serait sans doute de divi¬<lb/>ser le terrain par feux, et de tirer publiquement les lots au sort<lb/>entre les habitans, à la seule charge pour chacun de cultiver son lot,<lb/>comme il est dit plus haut. Seulement, le conseil municipal de-<lb/>vrait voter en outre une somme suffisante pour acheter les semen¬<lb/>ces, dont la commune ferait l'avance aux habitans les moins aisés;<lb/>sans quoi l’abandon temporaire du terrain pourrait ne servir de<lb/>rien, précisément aux habitans qu'il est le plus urgent de secourir</p>
+        <p rend="labelled"><lb/>rez donnée à cette lettre.</p>
+        <p><lb/>Nous parlions dans notre dernier numéro des incen-<lb/>dies nombreux qui avaient lieu dans les forêts. Ainsi,<lb/>on écrit de Seurre qu’un incendie a éclaté dans la forêt de<lb/>Pourlans. Un autre incendie a eu lieu dans le bois de Blaisy,<lb/>propriété de M. Thoureau. Un troisième incendie s’est dé¬<lb/>claré dans un bois appartenant à M. Dugon, près de Vit-</p>
+        <p rend="labelled"><lb/>Un incendie s’est déclaré dimanche dernier, entre<lb/>deux et trois heures de l’après-midi, dans les bois de Nou¬<lb/>lot, territoire de Buncey. Aux premières nouvelles de ce<lb/>sinistre, les habitans des communes voisines ont accouru<lb/>et se sont rendus maîtres du feu qui n’avait pas encore<lb/>pris un grand développement. Le désastre pouvait être<lb/>considérable, car la vaste étendue des forêts situées sur ce<lb/>point aurait pu s’y prêter d’une manière effrayante. On ne<lb/>sait si l’on doit attribuer ce sinistre à la malveillance; il y</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>— Un homme de Pothières s’est suicidé dernièrement à</p>
+        <p rend="labelled"><lb/>Le nommé Pimet, de Diancey (Côte-d’Or, après s’être<lb/>approprié un sac contenant deux doubles décalitres de blé,<lb/>au marché d’Autun de vendredi dernier, se disposait à le<lb/>vendre, quand il fut surpris en flagrant délit par le proprié¬<lb/>vers rapports, que ceux ayant pour but la réalisation d’un<lb/>projet conçu il y a plusieurs années, et consistant à ouvrir<lb/><lb/>un nouveau lit au bras du torrent de Suzon qui coule au<lb/>bas des murs de la ville autour du bastion Saint-Nicolas;</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <head><lb/>CORRESPONDANCE PARTICULIERE.</head>
+        <p><lb/>M. le ministre de l'intérieur dépose divers projets de loi d'in-<lb/>térêt local, plus un projet de loi portant demande d’un crédit de<lb/>2 millions pour secours aux bureaux de bienfaisance, hospices,<lb/>etc. Renvoi à la commission des crédits supplémentaires<lb/></p>
+        <p rend="labelled"><lb/>M. de Torcy presse la présentation des projets de loi d'intérêt</p>
+        <p rend="labelled"><lb/>M. le ministre de l'intérieur: Rien n'est négligé pour activer</p>
+        <p><lb/>Discussion du projet de loi avant pour objet l'établissement</p>
+        <p><lb/>L'archevé̀que de Paris vient d'ordonner une diocése de Parate<lb/>nérir en faveur du diocèse de Paris</p>
+        <p rend="labelled"><lb/>Nous touchons au moment où, par suite des généreux efforts<lb/>de la charité publique et par le concours des circonstances favo¬<lb/>ots<lb/>rables, la crise alimentaire qui afflige le pays est sur le point de<lb/>ſinir. L’affaire conclue entre l’empereur de Russie et la banque de<lb/>France a donné une salutaire impulsion. Déjà les détenteurs de<lb/>grains et de farines prennent l’alarme et les prix ont baissé d’un<lb/>franc. Ils baisseront encore aujourd’d’hui. Les journaux du Hâ-<lb/>vre annoncent une baisse sur cette place, ainsi que sur celle de<lb/>Liverpool où des arrivages considérables avaient eu lieu. La pro¬<lb/>est aussi de nature à effrayer ceux qui font la hausse sur les grait<lb/>La providence, de son côté, nous donne des consolations et deses<lb/>pérances. Le temps est magnifique, et, après l’hiver o<lb/>avons eu, la récolte ne peut manquer de ressentir les influer<lb/>de ce soleil printanier qui réveille de toute part la végétation.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <figure type="table">
+          <head><lb/>Mercuriales de Beaune et de Seurre, du 13 mars.</head>
+        </figure>
+        <p rend="labelled"><lb/>On assure que M. Lammenais va entreprendre le voyage</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>diciaire, composé de trois membres éminens du barreau et de<lb/>magistrature. On dit qu’il s’agissait de l’examen de plu<lb/>questions importantes relatives à des biens indivis situés en Fra</p>
+        <p rend="labelled"><lb/>faire le catalogue de sa bibliothèque. En même temps, elle aco<lb/>sacré une somme pour l’acquisition d’une collection d’histoires<lb/>différentes villes de France. Cette collection comprendra les M<lb/>moires et les livres de tous genres nécessaires à la connaissa</p>
+        <p rend="labelled"><lb/>On dit que M. de Chateaubriand vient de se décider à é<lb/>re deux volumes d’essais historiques sur la révolution françai</p>
+        <p rend="labelled"><lb/>allions dire trois mille badauds, ont visité par un temps supe<lb/>le fameux marronnier du 20 mars, au jardin des Tuileries. Le<lb/>ronnier n'a pas manqué à l'appel; il a de jolies petites feuilles,<lb/>que tout autour de lui soit à l'état d’imperceptible bourgeon</p>
+        <p rend="labelled"><lb/>saisi d'une proposition faite par M. de Rothschild à M. le minis</p>
+        <p><lb/>, de Rothschild propose d'ouvrir un crédit de 5 millions de<lb/>tinés à acheter des grains sur les marchés étrangers, pour conco<lb/>rir à l’approvisionnement du marché de la capitale. Il dema<lb/>que le gouvernement nomme une commission pour surveiller<lb/>engagemens qu’il offre de prendre, et qui consisteraient à ven<lb/>les blés sur le marché au prix courant d eleur jour d’arrivée.<lb/>l’opération présentait des pertes, M. de Rothschild les suppor<lb/>rait seul; si elle donnait des bénéfices, ceux-ci seraient convert</p>
+        <p rend="labelled"><lb/>Londres, 18 mars. — Consolidés pour compte, ouvert</p>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="table"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_frp_0.4">
+        <p rend="labelled"><lb/>Décés. — Du 19 mars, Louis-Auguste Morelle, ancier<lb/>marchand de blé et propriétaire, rue de la Liberté, no 87<lb/>65 ans. — Suzanne Mignard, femme de Philippe Bresson,<lb/>ancien tisserand, rue Saint-Nicolas, n° 33, 78 ans.<lb/>Louise Rabuteau, domestique, célibataire, place Saint-Mi-<lb/>chel, no 3, 22 ans. — Jeanne Lallemand, ouvrière, céliba<lb/><lb/>taire, rue des Godrans, no 98, 22 ans. — Du 20, Margue<lb/>rite-Etiennette Sirdey, rue Franklin, no 3, veuve de Jean<lb/>Marie-Claude Michel, propriétaire, 78 ans. – Claudine<lb/>Leguay, rue de Suzon, no 2, veuve de Charles-Alexis Mo¬<lb/>niot, marchand épicier, 76 ans. — Pierre Delavolaine, an<lb/>cien entrepreneur des transports de dépêches et proprie¬<lb/>taire, rue Mably, no 1, 63 ans. — Du 21, Antoinette Pail-<lb/><lb/>let, rue de la Préfecture, cour du Mouton, veuve Peltret,</p>
+      </div>
+    </body>
+  </text>
+</TEI>

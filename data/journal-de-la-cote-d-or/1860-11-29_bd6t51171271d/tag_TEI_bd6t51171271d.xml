@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171271d</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1860-11-29">1860</date>
+          <idno type="ARK">bd6t51171271d</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171271d</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.3"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div ana="#zabanshenas_lin_0.6">
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</head>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, OLCL BI SAMEDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>dobanes et des contribuuen dire ces, est nommé tion comme pour l'histoire: monastères, abbayes.<lb/>altions qui seront ultérieurement adoptées pour lorga l'une des deux minutes du procès-verbal de ses sían<lb/>voyés au-devant des alliés, et qui devaient arriver avec culid̀res existant en France, do toutes les pièces relatives<lb/>nois, et que plusicurs officiers curopéens avaient été d'acheter. De 1810 á 1812, Napoléon l" ajouta aux<lb/>ce bruit à cause de la consistance qu'il avait prise à gistres prorenant du Vaticon, 12,049 venant du Pié¬<lb/>M. de Porcade la Roquette, directeur général des sortes de collections si importantes pour l'administra<lb/>objets les plus précieux et notamment l'acte constitu¬ majorité des cardinaux blamerait la politique du car-<lb/>local des assembléos législatives. En 1808, on décida Gaête n'ont quitté cotto ville pour so rendre à Rome<lb/>capables de mettre en ordre les pièces contenues à avec tous les minisires, da Moniteur ofliciel, des com-<lb/>chesses du trésor des archives en faisant dépouiller et Londres pour rester à la présidence du corps législatif.</ab>
+        <p rend="labelled"><lb/>général de l'Algéric, les services du ministèro de l'Al-<lb/>Chasseloup-Laubat, ministre de la marine et des colo-<lb/>nies, conserrera la signature pour l'expédition des af-</p>
+        <p><lb/>Le conseiller d'Etat secrétaire général, ainsi que les thèque royale<lb/>directeurs de l'ancien ministère do l'Algérie et des co¬<lb/>lonies, feront, sous l'autorité du minisire, la réparti-<lb/>tion et la remise des serviees conformément aux dispo¬</p>
+        <p rend="labelled"><lb/>On lit dans la Patrie : On assure que les rensci¬<lb/></p>
+        <p rend="labelled"><lb/>Aux dernières dates, l'armie alliés était cams<lb/>Khing-foo, à 32 kilomètres de Pékin et à 12 kilomètres<lb/><lb/>de Tchang-tchéou. Un frère de l'empereur était arrivé<lb/>dans cette dernière ville porteur des insiractions les<lb/>plus pacifiques. Il attendait les deux négociateurs en-</p>
+        <p rend="labelled"><lb/>une forte etcorte au derant du fere de l'empereur, et<lb/>devaient précéder de deux ou trois jours l'armée alliée<lb/>a Tchang-tchéon. Les nouvelles s'arrétent là, mais de<lb/>puis le bruit s'est répandu à Sang-llai que les troupes<lb/>envoyées en avant avalent été attaquées par les Chi¬<lb/>faits prisonniers par ces derniers. Nous mentionnons</p>
+        <p rend="labelled"><lb/>avancent rapidement. Le mur du côté de la rue des<lb/>Quatre-Fils est presque entièrement reconstruit, et<lb/>l'on termine la belle grille qui doit mettre ce mur en</p>
+        <p><lb/>du premier dépôt de documents rclatifs à l'histoire de<lb/>France. En 813, ce monarque ordonna que les origi-<lb/>naux des réglements faits par les conciles seraient<lb/>conservés dans lo Palais-Impérial. Cette mesure eut<lb/>guerre avec lui les archives. Surpris en 1104 à Belle-<lb/>foge, par Richard Cœur de Lion, Philippe-Auguste se<lb/>sauva, et, dans sa foite, perdit les archives, le sceau<lb/>royal et le reste. Pour prévenir toute perte de ce genre,<lb/>Garin, chancelier de France, fut chargé, en 1220, de<lb/>1195, et de les copier, par ordre de matière, sur des<lb/>M. Billault, ministre de l'intérieur, est nommé mi- registres. Telle est l'origine du Trésor des Chartes.<lb/>Plus tard, tout le monde comprit la nécessité de ces<lb/>s et des complacment de M. Magne, églises, châteaux, communes, corporations, conser-remplacé en 1816 par Delarue; en 1830, Daunou repri</p>
+        <p><lb/>cées au Temple ; depuis ce prince, elle restèrent à la<lb/>2.o M. Billault, ministre sans portefeuille, est chargé Sainte-Chapelle, où il les avait fait transporter. En<lb/>1782, Il y avalt en France 1,223 dépôts d'archives que<lb/>depuis 1763, on s'occupait à dépoulller. Secondan<lb/>l'impulsion de beaucoup d'hommes sérieux vers le.<lb/>études historiques, le gouvernement avait chargé plu¬<lb/>vait servir à l'histoire de France. Co travail produisi.<lb/>entiron 50,000 pièces quí furent déposéos à la Biblio¬</p>
+        <p><lb/>qu'il y aurait un dépôt où l'on placerait tous ses pa-<lb/>piers, les pièces originales qui lui seraient remises et<lb/>ces. Le 12 septembre 1789, le décret fut sanctionné par<lb/>Louis XVI. En 1700, la Constituante ordonna le dépó<lb/>nes de l'Académio des sciences, etc.; elle décida que<lb/>l'on construirait une armoiro de for pour enfermer les</p>
+        <p><lb/>faice de ce dépot le centre de toutes les archives parti-<lb/>a l'bistoire nationale, à l'administration et à la justice.<lb/>On supprima les dépôts particuliers et on les fit venir<lb/>à Paris où, comme ceux de cotte ville, ils furent réu-</p>
+        <p><lb/>qu'on les déposerait à l'hôtel Soubise que l'Etat vena?<lb/>archives françaises 102,636 liasses, volumes ou re¬<lb/>mont, 35,239 enlerés á l'Allomagne, et'une partie des<lb/>archives de Simancas. On allait apporter celles de<lb/>Hollande, Genes, Parme, Pise, Piaisance, Sienne,<lb/>Spolète, Pérouse, Genève, etc., lorsque survinrent irs</p>
+        <p><lb/>pièces relatives à leur histoire, et aux émigrés une<lb/>partie des papiers relatifs à leur famille. Les minis-<lb/>tères, l'Université, reprirent plusieurs collections. Eu<lb/>1821, Louis XVIII, comprenant enfin l'atilité d'un.<lb/>finstitution qu'il avait été sur le point de détruire, créa<lb/>l'école des Chartes, destinée à former des hommes</p>
+        <p><lb/>ployés à confectionner des gargousses pour l'artillerie.<lb/>Le dépôt des archives renferme aujourd'hui plus de<lb/>300,000 cartons, classés avec un ordre admirable et<lb/>dans lesquels on peut puiser tous les renseignement<lb/>que l'on désire. Le premior directeur des archives fu<lb/>Camus, mort en 1804; il cut pour suecesseur Daunou,<lb/>«a place et l'occupa jusqu'à son décòs. Ensuite est<lb/>renu M. de Chabrier qui a accompli d'utites amélio-<lb/>rations et qui a contribué à établir la méthode qui<lb/>régit aujourd'hui cetto immense et inestimable collec.</p>
+        <p rend="labelled"><lb/>tendant a disiser l'Etat en régions distincres a été dis-<lb/>cuté et adopté en principa par le conseil des ministres<lb/>de Turin. Le projet sera soumis incessamment au</p>
+        <p><lb/>roi de Sardaigne ne serait pas retardéo par des consi-<lb/>dérations diplomatiques, mais à cause du respect du<lb/>au Parlement, á qui le ministère veut réserver le droi</p>
+        <p rend="labelled"><lb/>source officielle que M. le comte de Flahault est défi-<lb/>nitivement nommé ambassadeur de Prance à Lon-</p>
+        <p rend="labelled"><lb/>communiquée aux journaux par l'agence Reuter, la<lb/>dinal Antonelli; il existerait un grand désaccord en-<lb/>tre le cardinal Antonelli et M. de Mérodo. Le ministre<lb/>d'Espagne serait seul resté à Gaête, pendant que les<lb/>autres membres du corps diplomatique se sont reti-<lb/>rés á Rome, et le Pape, mécontent du départ de son<lb/>représentant, en enverrait un autre à Gaête. Enfin si le<lb/>roi François quittait Gaete, il serait attendu à Rome,</p>
+        <p><lb/>Jusqu'alors les archives avalent été placées dans lo des puissances qui avaient suivi le roi François II?<lb/>que sur le désir formel exprimé par le roi, qui n'a pis<lb/>roulu exposer le corps diplomatique à tous les incon¬</p>
+        <p rend="labelled"><lb/>portefcuille, ont un traitement chacun de 100,000 fr<lb/>et 50,000 fr. d'indemnité annuelle pour logement et</p>
+        <p><lb/>ricur la direction des lignes télégraphiques pour la<lb/>réunir au ministère d'Etat. Il parait que l'exécution de</p>
+        <p><lb/>bátiments civils, des théitres, des haras, des missions<lb/>littéraires et scientifiques, des relations de l'empereur</p>
+        <p rend="labelled"><lb/>de France en deux grands commandements maritimes<lb/>(côtes de l'Océan et de la Méditerranée). De même que<lb/>pour les grands commandements militaires, deux ami¬<lb/>raux, ayant rang de maréchaux de France, seraient<lb/>appelés à cotte haute mission. On désignait (mais ce</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>des avertissements et du renoncement à la dési-<lb/>gnation des candidatures officielles pour les élec-<lb/>tons législatives. Mais tout ceci n'est encore qu'un<lb/>bruit et mérite confirmation. En attendant, le<lb/>Moniteur publie de nouveaux décrets qui nom¬<lb/>ment M. le comte de Persigny ministre de l'inté<lb/>Forcade ministre des finances, en remplacement<lb/>de M. Mogne, et M. le comte de Flahault, ambas¬<lb/>sadeur à Londres, en remplacement de M. de<lb/>Persigny. MM. Billault et Magne sont nommés</p>
+        <p><lb/>es mouvements réactionnaires prennent de grands<lb/>développements. Ajoutez le désordre politique,<lb/>royaume, et vous jugerez par là si la domination<lb/>piémontaise doit étre populaire. Gaěte tient et<lb/>tiendra bon, et la citadelle de Messine est tou-<lb/>accorde une pension à la veuve du régicide Mi-<lb/>lano va étre rapporté; il aurait mieux valu sans</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>soulevées par l'élection abolitionniste de M. Lin-</p>
+        <p><lb/>chine. On parle d'un assaut contre Pékin et de<lb/>l'entrée prochaine des troupes alliées dans cette<lb/>capitale, que le chef du Céleste-Empire aurait</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.3">
+        <ab><lb/>de l'intérient, en remplacement de M. Billault, appelé rassembler toutes les chartes émanées du roi deonis</ab>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>ré, notre ambassadeur á Londres, est nommé ministre</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.6">
+        <ab><lb/>cœeur, et qu'il subrenait au train effréné qu'elle me¬ si tu consens à me servir en une circonstance où cela</ab>
+        <p><lb/>semblait l'isoler du monde entier; le vicomte, en proie<lb/>à un embarras au moins surprenant en un gentilhommo<lb/>de sa trempe, regardait les objets exposés dans les vi-<lb/>trines, mais sans les voir, et en détournant de temps</p>
+        <p><lb/>eût pu ressentir du manque d'attention dont il était</p>
+        <p><lb/>se demanda si cette réponse était aussi simple qu'elle<lb/>en avait l'air. Il poursuivit done, en se tenant sur ses</p>
+        <p rend="labelled"><lb/>moi</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>un botsecret, — l'espère qu'au moins tu n'a pas parlé</p>
+        <p><lb/>La-desus, sans plus de facon <lb/>s'assit non loin de Pinson, qui ne broncha</p>
+        <p rend="labelled"><lb/>-Tu n'es pas de cet avis ?... Je te trouve difficile. de ces sornettes à maitre Vital, ni à sa fille</p>
+        <p rend="labelled"><lb/>Ah çà! pourquoi me parles-tu toujours de la grand'chose de nouveau... Mais, j'en conviens, es</p>
+        <p rend="labelled"><lb/> Mattre Vital ét sa fille sont-ils sortis cnsemble ?</p>
+        <p rend="labelled"><lb/>Moi ?... fit Pinson en le regardant avec un étonne-porter par son dépit</p>
+        <p><lb/>tout étonné; le jeune gentilhomme réprima sa mau-</p>
+        <p rend="labelled"><lb/>— Tu travailles comme un orfee orer<lb/>d'an ton calin, pour flatter son laconique interloca<lb/></p>
+        <p rend="labelled"><lb/>— Gageons que tu me crois très-epris de cette com</p>
+        <p rend="labelled"><lb/>— Eh bien ! mon garçon, c'est ce qui te trompe, je ne m'avait pas été confié comme un mystère</p>
+        <p><lb/>commission, d'une confidence qui exigeit un silenca</p>
+        <p rend="labelled"><lb/>nent même où monsicur le vicomte venait rendre sa j'ajoutais que j'en aime une autre...</p>
+        <p rend="labelled"><lb/>Monsieur le vicomte reut s'égayeepens</p>
+        <p rend="labelled"><lb/>~Et si pour preure que je te perle series</p>
+        <p><lb/>Les traits de l'apprenti ne changèrent pas, mais l'é-<lb/>motion que lui ciusait cette ouverture évidemment at.<lb/>— Ah ! par exemple !... et pourquoi cola, s'il te tendue par lui se trahit par la contraction nerveuse,<lb/>presque fébrile, avec laquelle il étreignit le fer dont<lb/>il se serrait en ce moment. Bofin, il se décida a ré¬<lb/>pondre en contenant l'ogitation qui menaçait de se tra-</p>
+        <p rend="labelled"><lb/>osieur le</p>
+        <p><lb/>ce garçon obscur, auquel il daignait, lui, prendre garde<lb/>Je comprends, des pour-boirc... Tu aimes donc pour la première fois. Mais en y songeant un peu, il se<lb/>dit que rien n'était plus simple, et que Pinson, allant<lb/>porter des commandes chez la comédienne, avait pu re.<lb/>Tu me plais, fit le vicomte après une légère ré- cueillir ces détails des gens de l'actrice, sinon même<lb/>des siens. Il était, d'ailleurs, notoire par la ville que la<lb/>Descillets était depuis six mois en possession do son</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>son habitudo do la maiton lui avait fait distinguer<lb/>derrière la porte de la pièce du fond, et qui indiquait</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>vant à son but; ch bien ! je t'en donnerai des preuves</p>
+        <p rend="labelled"><lb/>echos pour </p>
+        <p rend="labelled"><lb/>que je paierai... largement... Tu aimes les pour-boire,<lb/>à ce que j'ai renarqué tiens, d'arance, prends ce de-</p>
+        <p rend="labelled"><lb/>avait pris pendant co dialoguo, et qui cachait assez mal</p>
+      </div>
+      <div type="article-continued">
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>ductives, et cela á l'époque cù tant d'hommes vont dans toutes les administrations publiques, relève au¬<lb/>prête contre toute attaque. La construction de nouvelles et enlever le collet, il s'était élancé sur lui. Morlot, s'é-<lb/>Muggia, donne de l'ouvrage à beaucoup de monde. On faitement reconnu et l'avait interpollé par son nom;<lb/>sterling, lesquelles, divisées entre 100,591 personnes, jour où ils avaient commencé la moisson sous sa direc¬<lb/>donnent à chacone 88 livres 7 shillings 10 pences seu¬ tion. Au nombre de ces témoins figurait les sieurs Durost<lb/>tuation dans les deux principautés danubiennes. Le claration non moins énergique du garde Repiquei, le<lb/>⟦bruit mérite confirmation) MM. les amiraux Romain-<lb/>Desfossés et Hamelin comme derant être mis à la tête<lb/>de ces commandements, qui comprendraient princi¬lement, ou 24 shillings par semaine.</ab>
+        <p rend="labelled"><lb/>avantages trouverait la France à occuper tous les en-<lb/>fants trouvés et abandonnés á la mise en culture de<lb/><lb/>7 a8 millions d'hectares de terres incultes que la statis-<lb/>tique reproche à la société actuello de laisser impro</p>
+        <p><lb/>draient des ouvriers habiles, laborieux, économes; de<lb/>ces étres déshérités on ferait mêmo d'heureux pro-<lb/>sol fertile qui no demande que des bras et des capi-</p>
+        <p rend="labelled"><lb/>bre statue Chryséléphantine de la Minerve du Par<lb/>thénon, due à Phydias et à Périctès, aurait été retrou¬</p>
+        <p rend="labelled"><lb/>de publier le ministère de l'Algérie et des colonies,<lb/>quel était lo chiffre de la population do nos colonies</p>
+        <p><lb/>17, 143; — Réunion, 161,321 (y compris 53,175 immi-<lb/>20,804; — établisements français de l'inde, 215,993</p>
+        <p><lb/>naires, les employés et leurs familles, les militaires<lb/><lb/>Indiens aborigènes, les immigrants de toute race (sauf</p>
+        <p><lb/>91,397,849 fr. en or et 80,643,108 fr. en argent. Bn<lb/>1869, on a fabriqué 55,225,846 fr. en er et seulemen<lb/><lb/>5,375,34 fr. en argent; ceci explique l'inondation de</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>du Danube : L'espoir que la paix ne sera pas troublée,<lb/>au moins jusqu'au printemps prochain, a beaucoup<lb/>sont suffisamment protégées contre toute tentative<lb/>garibaldienne, et le printomps trouvera l'Autriche<lb/>équipe complétement le vapour de guerre Griffon<lb/>Toutes les localités des environs ont reçu des garni¬</p>
+        <p rend="labelled"><lb/>Neio Zealand Gazette emprunte à des documents offi-<lb/>ciels la statistique soivante: De 1851 á 1859 inclusive¬ il était à une assez grando distance dans la commun<lb/>s'est élevée á 87,045,000 livres sterling. Les rapports<lb/>annuels constatent un décroissement dans la produc.<lb/>cheurs d'or ait augmenté et que les machines à rapeur</p>
+        <p><lb/>péens males, dont 9,035 mineurs proprement dits; en dé-<lb/>cembre 1859, il y avait 100,591 Européens, dont 16,342<lb/>mineurs. On estime à 9,122,702 livres sterling la va-<lb/>231, 184 livres, représentant l'intérét à 10010 du capi-<lb/>tal employé á l'outillago, etc., et 10 00 pour la dété¬<lb/>sioration, il reste un produit net de 8.891,528 livres</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>On lit dans le Journal d'Agriculture pratique: Quels fort préoccupé, dons nos cercles politiques, de la si<lb/>parti démocratique ardent, qui avait perdu beaucoup<lb/>l'autorité que le prince Couza s'est efforcé de rétablir<lb/>dacieusement la tête. On attribue cette attitude aux<lb/>encouragements qu'il reçoit du dehors de cette pha-<lb/>lange révolutionnaire cosmopolite dont l'action a re¬</p>
+        <p><lb/>chez différentes nations des contrées danubiennes, uno<lb/>grande république. On sait depuis longtemps les efforis<lb/>tentés par ce parti en vue d'affranchir les principautés<lb/>et les autres provinces suzeraines de la dépendance</p>
+        <p><lb/>tionnaire curopéen, et, sous prétexte d'affaires com-<lb/>merciales, des émissaires vont d'un pays à l'autre et</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <ab><lb/>donnée à M. l'avocat général pour dérelopper les sés sont rendus à la libert́. Ministere publie; M. Don-</ab>
+        <p><lb/>munc, surprit le sieur Alexis Morlot, à 7 heures 40<lb/>minutes du matin, su moment où il détendait un col-<lb/>contre 50 millions d'or envoyés par la Bonque d'Angle. let. Ce délinquant fut en conséquence cité, à la re¬<lb/>quête du ministère public, devant le tribunal correc-<lb/>tionnel de Dijon. à l'audienco du a août suivant, pour<lb/>avoir fait acte de chasse à l'aide d'engins prohibés.<lb/>dans les circonsfances mentionnées au procès-verbal.<lb/>Appolé comme témoin á la mômo audience, le garde<lb/>Repiquet confirma les d́nonciations du procès-verbal<lb/>rédigé et affirmé par lui le 22 juillet ; il entra dans le;<lb/>détails les plus précis ; il déclara que dans la matinée<lb/>dont il s'agit, il s'était placé sur le bord de la foret<lb/>servi à tranquilliser les esprits. Nos côtes et nos caux afin do surveiller des collets tendus dans un champ de<lb/>blé voisin; qu'il avait vuivenir le délinquant, et qu'au<lb/>moment où cedernier se mettait à genoux pour détendre<lb/>chaloupes canonnières, dont cinq ou six se font átant alors retourné pour prendre la fuite, il l'avait par-<lb/>ajoutait que Morlot, qu'il connaissait, avait alors des<lb/>moustaches, et qu'il les avait nécessairement coupées<lb/>sons et il en est résulté une grande activité dans le avant de se présenter devant le tribunal. Le prévenu<lb/>moustaches ; que le jour et à l'heure même où le garde<lb/>prétendait l'avoir surpris dans le bois de Foncegrivo,<lb/>ment, la production brute des champs d'or de Victoria d'Occey, chez le sieur Mariotte, propriétairé, qu'il était<lb/>employé à faire la moisson en compagnie de plu-<lb/>sicurs moissonneurs qu'il demandait à faire entendre<lb/>tion à partir de 1856, quoique le nombre des cher¬ comme témoins. Lo tribunal fit droit à sa demande, et<lb/>à l'audience du 10 août suivant, Morlot prodoisit se<lb/>ou autres employées á l'enlèvement du précieux métal témoins. Ils affirmorent que le prévenu les avait enga-<lb/>gés pour la moisson, et que, à partir do 19 du mème<lb/>mois, Ils avaient travaillé ensemble à la ferme de la<lb/>Saffotte pour le compte de Mariotte; que le 29 juil¬<lb/>let, pendant toute la matinée, depuis 5 heures, momen<lb/>où ils se sont lerés, jusqu'a 8 heures et même jusqu's<lb/>leur de l'or extrait l'année dernière. En déduisant 10 heures, Morlot ne les avait pas quittés et n'avait pas<lb/>cessé de travailler aveo cux ou dans la muison. Il<lb/>ajoutaient que l'inculpé n'avait pas alors do mousta-<lb/>ches et même qu'ils ne lui en avaient pas vu depuis le<lb/>et Mercier, cantonniers. Mariotte, chez qui ils étaient em¬<lb/>On écrit de Vienne: On se montre de nouveau ployés et logés, confirma leurs déclarations. En pré-<lb/>ience d'aflirmations aussi précises, et nonobstant la dé-<lb/>tribunal se vit dans la nécessité de ronvoyer, le prévenu</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ministration forestiere, qui avait fait des démarches<lb/>pour vérifier l'exactitude de l'offirmation du garde<lb/>dont parut résulter : 1o Que contrairement à la décla-<lb/>ration des six témoins entendus devant le tribunal cor¬<lb/>rectionnel, Morlot avait des moustaches le 22 juillet<lb/>1860, et conséquemment que ces témoins, parmi les-<lb/>quels étaient Mercier, Durot et Mariotte, avaient<lb/>menti dans le but de le soustraire à une juste condam-<lb/>nation: 2 que Moriot les avait subornés pour obtenir rées en justice par pure complaisance, au profit d'ur</p>
+        <p><lb/>requète du ministère publique et de ceux en nombre s</p>
+        <p><lb/>devés contre les accusés sont suffisamment prouvés et<lb/>bons antécédents de Mercier, Durot et Mariotte, leur<lb/>Morlot. il aurait causé leur faute en les subornant, et</p>
+        <p><lb/>prendre la parole. s'étonne qu'une accusation de su-<lb/>bornation ait été formulée contre son client dans un<lb/>procès où nul témoin, soit de l'information écrite, soit<lb/>de l'enquête orale, n'a déposé que celui-ci aurait sol¬<lb/>ministère public̨ induit qu'ils ont dù eirc proroqués<lb/>par Morlo!, soit, mais cette induction n'est que con-<lb/>lui-ci n'avait cessé de travailler avec cux de 3 heures<lb/>guage; ici donc, point de faax témoins, et partant</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ferme de la Saftte de 5 à9 heures du matin et ne<lb/>7 heures, le délit de braconnage que par crreur dans la<lb/>porsonne lui a imputé le garde Ropiquet, qu'im<lb/>n'ont rien pu affirmer de bien précis ; comment dire<lb/>La barbe croit plus vite aux uns qu'aux autres et moins<lb/>rapidement en hiver qu'en été; elle apparait davan¬<lb/>tage aussi chez les bruns quo chez les blonds, et sur<lb/>ce terrain inconsistant où l'accusation s'est placće,</p>
+        <p><lb/>des moyens déja plaidés pour Morloi, que ses deux<lb/>clients sont d'honnêtes cantonniers assermentés, appe¬<lb/>lés eux-mêmes à constater des contraventions, ayant<lb/>le sentiment de leurs devoirs, la conscience de la va¬<lb/>leur d'un serment en justice; — qu'on no sauraitdon<lb/>admettre qu'ils se scraient parjurés pour complaire a<lb/>dance duquel ils ne sont point placés; - s'ils ont<lb/>dressé contre vous procès-verbal... vous étiez arec<lb/>loyalement ils offraient de concourir á la réparation</p>
+        <p><lb/>térêt à trahir la vérité; il se demande pourquoi, de six<lb/>témoins qui ont unanimement affirmé l'alibi de Mor-<lb/>lot, trois sculement sont traduits aux assises comme<lb/>voulu éparguer les femmes ! mais n'est-ce point au<lb/>contraire qu'on redoutait l'effet de leurs protestations<lb/>d'innocence sur le jury, et qu'on ne croyait pas à la<lb/><lb/>honnêtes, désintéressées, indépendantes, dont deux<lb/>sont revètues d'un caractère public, se seraient parju-<lb/>tiers avec lequel elles n'avoient aucuns rapports inti-<lb/>mes et dont elles n'avaient rien à craindre, rien à es-</p>
+        <p><lb/>Sur réponses affirmatives du jury, tans admission de<lb/>circonstances atténuantes, la cour l'a condamné en</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>L'apprenti demcurait immobile, anéanti; il n'avait le parcourait, un éclair de joie perçait sous ses long<lb/>cils noirs, et son visage, s'imprégnait du coloris de la battements, tandis que les femmes éprouvent un sur-<lb/>Lorsque Henrictte cut fini sa lecture, elle plia la let. point là plutôt un de ces abimes impénétrables dont la<lb/>où brillait malgré elle un peu de vanité, pourquoi lache pour vous la remettre... Silence... roici votre</ab>
+        <p><lb/>Le vicomte lui tendit la pièce d'or, mais comme il<lb/>n'avançait pas la main pour la recevoir, il la posa sur<lb/>létabli. Pais, fouillant sous son gilet, il en tira une<lb/>lettre d'une apparence tout à fait galanto, pliée, ainsi<lb/><lb/>qu'on disait, en forme de poulet, et sur laquelle se li-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>il sentit le mouvement de son cocur suspendu; l'outil<lb/>dont il se servait s'échappa de sa main et roula par</p>
+        <p rend="labelled"><lb/>sité !... dit Marcel, en mettant sur le billet une nou-</p>
+        <p><lb/>pas proféré un mot, et son noble protecteur, inter<lb/>prétant ce silence dans un sens favorabie, mais vou<lb/>lant éviter le retour de quelque scrupule, l'avait laissó.</p>
+        <p><lb/>réveillant de sa stupcur, Pirson te leva vivement de<lb/>son tabouret, et voulut s'élancer sur ses traces. Mais<lb/>la porte du fond s'ouvrit non moins rapidement, et<lb/>Henriette apparut, l'œil inquiet, les traits agités, co</p>
+        <p><lb/>Et sa petite main impatiente s'apprêta à déplier les passer</p>
+        <p><lb/>Arrêtez, domolsele . est -il corenable qu'une fond des corurs, dans cete hablaion en apparence</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>le prendre, il saisit les deux pièces d'or restées sur sor<lb/>établi, et les lançant à pleine volée dans les cendres</p>
+        <p><lb/>c'est un double bonheur auquel il est si doux de s'a-<lb/>bandonner, quand cette protestation vient d'un objet<lb/>Argent maudit .. s'ócria -t-il, retourne au feu envient, et que l'on sent venir à soi en le détachans</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>arait délicatement ouvert le poulet, et pendant qu'elle</p>
+        <p><lb/>tre à huit ou dix reprises, et se mit à la déchirer en<lb/>morceaux imperceptibles, qui jonchèrent le carreau,<lb/>pprès quoi elle fixa sur le témoin de cette scène sa pru¬<lb/>Es-ta content? lul dit-elle; voilà ce que je fais passait chez Henrietté.</p>
+        <p rend="labelled"><lb/>sans répondre á cette observation. Mais enfin, il vaut<lb/>mieux que tout ceci reste entre nous... Tu n'en diras effort pour la dissiper.<lb/>es outils, il ne soupconna rien de ce qui venait de so taur pour sa besut́. Céat la premiere fois qu'elle re</p>
+        <p><lb/>dans nos mours ? Les hommes, dans notre societé,<lb/>font cas avant tout d'un cœour dont ils ont les premiers<lb/>croit de satisfaction et de gloiro à s'attacher celul<lb/>science des physiologistes et la pénétration des obser-</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>limpresssion produite par elle sur le jeune gentil¬<lb/>homme, et si elle n'avait fait aucuns frais pour l'ac-<lb/>croitre, il faut avouer aussi qu'elle n'avait tenté aucun insigniflantes paroles stimulaient chez lui un certs</p>
+        <p><lb/>Cela avait commencé, de la part de Marcel, par des différente de ses conquètes passées et actuelles. <lb/>kourires, par des mots aimables, par quelques-unes<lb/>Tu m'en voux de ne pas t'avoir montró cette let- de ces phrases vulgaires qui ne disent rien par elles-<lb/>mêmes, mais qui expriment beaucoup par l'accent<lb/>l'en veux à cet homme de m'avoir cru assez dont on les débite, par les regards dont on les ponc-</p>
+        <p ana="#swadesh-fr_poit-1241_0.7"><lb/>la politesse ou l'amabilis ordinairo des chalands,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.8">
+        <pb facs="0003.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>sujet. Le mécanisme indiquant les phases de la luno ral comte de Flahayit de la Billarderie, sénateur, es</ab>
+        <p><lb/>e un rapport du maire<lb/>d'Orléans au Conseil municipal. Il s'agit du pavage de<lb/>la ville, de la conduite des eaux du Loiret, etc. On<lb/>sait qu'à Orléans l'administration municipale a, de-<lb/>puis longtemps, décidé la publicité de ses séances.<lb/>rédigé par les soins du Conseil, est communiqué aux</p>
+        <p><lb/>En conséquence, Françoise Fontaine est accuséo intéresee</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>lintention bien arrùtée de sapprimer son enf́ant en l'é</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>pout admettre en su favour l'existence de circonstances</p>
+        <p><lb/>prémédité le meurtro ; seulement, à certoines heures<lb/>rir que d'être dévoué á la misère. Admettant donc que<lb/>volontairement elle l'eut homicidé, sa faute n'eut été<lb/>de ces impressions de désespoir qui déterminent un<lb/>état dedémence accidentelle fréquemment observé chez<lb/>les filles mères. au moment si douloureux de leur dé¬</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>elle lui aurait enlevé la vic, et réduirit le fait qui lui</p>
+        <p><lb/>atténuantes, Françoise Fontaine est condamnée à huit</p>
+        <p><lb/><lb/>(La suile au n^ prochaíne</p>
+        <p rend="labelled"><lb/>Caroline Charles, forte chanteuse: la Reíne de Chypre,<lb/>grand opéra en 5 actes ; le spectacle finirá par la Rose<lb/>de Saint-Plour, opérette en t acte, musique de M. Offen-</p>
+        <p rend="labelled"><lb/>jouir, aujourd'hui, de la réduction de la taxe des che-<lb/>mins de fer que sur la production d'one feuille de<lb/>route parfaltement en règle. Tout ondre do déplace¬<lb/>ment, toute permission ou tout congé même tempo<lb/>poraire nécessitant cette feuille de route, donnent<lb/>droit à cette réduction accordée par les Compagnies<lb/>jusqu'à ce jour trop rouvent dopes de l'astuce de cer-</p>
+        <p rend="labelled"><lb/>loge du beffroi, qui depuis longtemps marche d'une<lb/>manièro fort ierégulière, scrait remplacée par une<lb/>horloge neuve. Uoe somme nécessairo a été rotée à ce</p>
+        <p><lb/>dans T'apres midi, roe du Trarall. Le sieur lesn Da-<lb/>ral, ágé de 74 ans, et depuis longtemps perclus de<lb/>tous ses membres, est tombé dans le foyer de sa che-</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>moment où ils dévalisaient quelques-unes des bouti-<lb/>ques établies sur la place Saint-Pierre. La nuit précé-<lb/>dente, ces individus, dont deux ont déjà, l'été dernier,<lb/>subi des condamnations pour vol, avaient enlevé,<lb/>dans la barraque du tir, une carabine do salon, et s'é¬<lb/>mient payé la foire au détriment d'un marchand de</p>
+        <p rend="labelled"><lb/>sement conté la mort a son esfant noureau- cotreprendra bientôt le prolongement de ia voie ferrée<lb/>tre en capport direci avec tous les poinis de la Francc,<lb/>travaux concernant l'ombranchement de Lons-le -Sau- suixi par le tribunal correctionnel pour publicatio.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>allongée et qui rendent des sons aussi harmonieux que<lb/>phones ont été trouvées dans une cartière du Périgord;<lb/>quelques-unes sont des pétrifications antédiluviennes.<lb/>M. Bordos se place devant son clavier, et, avec deux<lb/>cailloux non sonores, il frappo les touches et exécute<lb/>des valses, des airs rustiques, des accompagnements<lb/>pleins d'originalité. Le litophone conserve le ton un<lb/>aura un grand suctès de curiosité cet hiver. Orphée se<lb/>bornait à attendrir les pierres, M. Bordas les fait</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>cassation, que les locataires d'un droit de chasse peu¬<lb/>propriétés roisines par les liòvres qui se trouvent dons<lb/>Nic̀vres sont entretenus et gardés pour le plaisir de la</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>ui faire gravure de modes faite spécialement pour elle par lè<lb/>dessinateur et les graveurs des Modes parisiennes, le</p>
+        <p><lb/>à la fin de décembre 1861. Autrement, l'abonnement</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>journal, tout abonné qui désire un autre patron peut<lb/>se le procurer en indiquant précisément ce qu'il désire,<lb/>et en envoyant 1 fr. 25 c. Il reçoit alors, franc de port,<lb/>le patron demandé. Ce patron est découpé et tout prèt</p>
+        <p><lb/>Adresser un bon de poste à M. Paios fils, 20, rue draient les remplacer</p>
+        <p rend="labelled"><lb/>in de ptae<lb/></p>
+        <p><lb/>Abou-Zacaria-Jabia. Première partie: De la planta-<lb/>tion de la Vigne. (Traduit par M. Charles Héricart de<lb/>Eugène des Hours-Farel.) — Rapport sur les travaux<lb/>France en 1859-60, par M. Payen. — Eoquète sur le<lb/>sucrago de la rendange. par M. Jacques Valserres. — Mé¬<lb/>thode de vinification de M. Abel Pétiot. — Comité d'a-<lb/>griculture de Beaune. — Exposition des vins de Bour-</p>
+        <p><lb/>Angleterre; enquête sur le sucragede la vendange, etc</p>
+        <p><lb/>768 pages, arec une carte et des gravures. Prix: bro- publié des dépèches de Shang-hai du à octobre anno<lb/>tracté dans un deroier écrit tous ses ouvrages en faveut<lb/>du communisme. Cette tardive réparation pourra dis<lb/>susder les futurs sectaires ; elle ne répare malheureu-<lb/>sement point l'infortune de euux qui ent écouté les</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>e fausses nouvelles, a été condamné à 300 fr. d'a-</p>
+        <p rend="labelled"><lb/>ent lours quies a irer eos<lb/></p>
+        <p rend="labelled"><lb/>des dépêches qui nous apprennent les faits suivants</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>partout en italie on prépare la guerre. Lo nombre des<lb/>successivoment porté à 110. Les soldats napolitains<lb/>scront incorporés dans les corps en formation. Au<lb/>Il vicnt d'ôtre décidé, par un arrêt de la cour de pourra mettre 300,000 hommes en ligne au mois de nouvelle que le fròre de l'empereur avait été chargé de</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>ayant la majorité dans le prochain parlement, doit, dit-<lb/>des, et de déclarer que la Vénétio fait partie des provin¬<lb/>on revendiquera la Vénétie, et on soutiendra au besoin</p>
+        <p><lb/>Dora, transport à vapeur piémontais, était arrivé le 2<lb/>très-prochainement commencer à bombarder la plac.</p>
+        <p rend="labelled"><lb/>des prédicateurs anglicans qui vont s'établir dans le<lb/>principales villes des Marches et de l'Ombrie; quan<lb/>aux Romagocs, elles en sont pourvues depuis long<lb/>cette ville posiède un prèche protestant et qu'il s'en</p>
+        <p rend="labelled"><lb/>blies autour du territoire de Rome fonctionneront seu<lb/>lement le 1ee décembre. On n'exigera que de faible,</p>
+        <p><lb/>comme accrédités pròs le souverain des Deux Siciles.</p>
+        <p rend="labelled"><lb/>portent qu'un détachement a été surpris par une masse<lb/>Les Français ont sauvé un régiment anglais qui étai</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>officiers et les soldats do l'ormée de l'Italie méridionale</p>
+        <p rend="labelled"><lb/>étaient tombés entre les mains des Chinois et que la</p>
+        <p><lb/>en avant, des officiers, des interprètes et des touristes<lb/>anglais qui accompagoaient cette colonne, poussés pal<lb/>— On annonce de Bruxelles une brochure de M. Pékin, où ils ont été retenus par les Chinois comm<lb/>mal, et on avait la conviction qu'ils scraient remis en<lb/>liberté aussitôt apròs la signature du traité de paix, qui</p>
+        <p><lb/>annoncent que parmi les prisonniers se trouvent plu-</p>
+        <p rend="labelled"><lb/>des cuisses d'or; le nerf de la guerre, comme l'on dit,</p>
+        <p rend="labelled"><lb/>sinc sera sommée de se rendre: en cas de refus, les<lb/>troupes italiennes qui se rendent en Sicile, bien pour¬<lb/>vues de matéricl desiége, recommenceront les hostilités</p>
+        <p rend="labelled"><lb/>dans les cercles militaires, la nouvelle publiée par le<lb/>II est fortement question depuis quelques job;<lb/>Vienne d'une lettre que le pape aurait écrite réce<lb/>quelte le Saiot-Père annoncerait son intention de ne<lb/>trave n'y scrait mise à l'exereice de son pouvoir spiri¬<lb/></p>
+        <p><lb/>de déléuer son auftorit́ s un aller ego, lui avait fait<lb/>offrir la résidence du château royal de Wurzbourg<lb/>mais il parait qu'sprès mùre réfiexion, on a trouré?<lb/>Rome que les lois de l'Eglise, conformes aux anciens<lb/>conciles, s'opposaient à la substitution do toute autre<lb/>personne au chef de l'Eglise catholique assis sur l<lb/>de la nouvelle variété de soie trône pontifical, quelle que fât la hauie dignité dont</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>qui ont été si désastreux pour la cause de la Chine, on<lb/>donnó à réfléchir à la diplomatie du Céteste-Empire.<lb/>Le parti de la guerre batto à Takoun, et mis en faite<lb/>sous les murs de Pékin, a d'ailleurs maintenant perdo<lb/>son chef, le terrible général Sang-ko-lin-sin, qui s'est<lb/>dit-on, suicidé. Les mandarins envoyés au-devant de<lb/>lord Elgin et du haron Gros sont venus leur porter la<lb/>se procurer jusque-là, sont maintenant fourois et<lb/>abondance par ordre des autorités chinoises, et on cher-<lb/>che à rejeter toute la responsabilitó des derniers évé-<lb/>nements sur un général qui, sanx aucun ordre, aurait</p>
+        <p><lb/>dant que dans une reconnaissanco dirigée par deux co-<lb/>lonels français, cos deux officiers et un intendant au-<lb/>raient été enlovés par les Chinois, au moment où ils<lb/>se rendaient aupròs du nouveau plénipotentiaire, l<lb/>frère de l'empereur Hieng-foo. Les généraux en chef<lb/>sont d'ailleurs très-irrités de la conduite des autorités<lb/>cnnemies, et ne pouvant obtenir encore la délivranc<lb/>des prisonniers, ils ont formellement déclaré aux man¬<lb/>darins que l'on exercerait de terribles représailles sur la</p>
+        <p><lb/>du 23 septembre ; l'armée alliée était campée à 4 mil-<lb/>les du Tung-chow et à 6 milles de Pékin; elle s'ap<lb/>puyait sur le grand Canal, qui va du Pol-ho à la capi¬<lb/>talc. Jamais armée curopéenne n'avait pénétré aussi</p>
+        <p rend="structured"><lb/>fr.— Creusot, 652 fr. 50. — Marine e chemins de fer, 520<lb/>oire. 147 fr. 50 — Montrambert, 125 fr. — Rive-de-Gierx<lb/>Pour extrait : J.-B.-Is. Vincent.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><milestone unit="column" n="2"/><lb/>Cette nuit, la police a surpris trois jeunes gens, au ministérielle, de recevoir une nouvelle organisation en</ab>
+        <p><lb/>nommé notre ambassadeur auprès de S. M. la reine du<lb/>royaume uni de la Grande-Bretagne et d'irlande, en une impatience plus naturelle que prudente, sont et</p>
+        <p rend="labelled"><lb/>rapport avec ses besoins et son importance. Beaucoup</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>qui le croirait? des lcariens en France. Ces jours der<lb/>niers, le groupo cubétisto de Paris suivait le corbillare<lb/>naturalisé Français sous la république de février<lb/>Ayant accompagné au Texas la première colonic ica-<lb/>ricnne, il y demeura après la mort de M. Cabet, et fut<lb/>témoin jusqu'au bout de cotte expérimentation d'un¬<lb/>doctrine insenséo qui a róduit à la misère tant de<lb/>braves ouvriers, tant d'honnêtes familles, dupes de leur</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="3"/><lb/>sicurs Français. Cette dernière nouvelle est compléte- tions de 500 fr. dans la Société des Magasins généraux</ab>
+        <p><lb/>de commerce et le conseil municipal de Dijon, le con-<lb/>seil général et la chambro de commerce de la Côte¬<lb/></p>
+        <p><lb/>socieea socité de fondation au capital de</p>
+        <p><lb/>Par actions de 500 fr., 4s 19 teptemore et 3 <lb/>e otior, notaire à Paris, les 19 septemre et 5 </p>
+        <p><lb/>cription intégrale des actions et le versement effec-</p>
+        <p><lb/>nistration composé de sept membres nommés par l'as<lb/>semblée générale des actionnaires, lequel déterminera</p>
+        <p><lb/>tif social et dans le partage des bénéfices à une part<lb/>proportionnelle au nombre des actions émises, indé-</p>
+        <p><lb/>Les actionnaires ne seront engagés que jusqo o</p>
+        <p><lb/>ommés par le préident du tr aal de commerce<lb/>nommés par le président du tribunal de commere </p>
+        <p><lb/>qui seront ultériourement indiquées, qu'un mois après<lb/>la souscription intégralo des actions et l'annonce qui</p>
+        <p><lb/>sion, demeure), déclare couscrire pour (nombre) ac¬<lb/>de Bourgogne, instituée suivant actes passés devant<lb/>— Le général Bosco est arrivé à Gabte. On y a reçu Mo Potier, notairo à Paris, les 19 septembre et 5 octobro</p>
+        <p><lb/>par la poste au directeur fondateur de la Compagnie des<lb/>Magasins généraux de Bourgogne, au siège social à Dijon.</p>
+        <p><lb/>que temps, lisons-nous dans le Dingier's polytechnisches<lb/>journal, on emploie pour la fabrication de prusieurs</p>
+      </div>
+    </body>
+  </text>
+</TEI>

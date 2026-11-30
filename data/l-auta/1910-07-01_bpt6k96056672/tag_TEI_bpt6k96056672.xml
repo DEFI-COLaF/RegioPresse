@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k96056672</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1910-07-01">1910</date>
+          <idno type="ARK">bpt6k96056672</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k96056672</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_ido_0.6"><catDesc>Langue « ido » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pap_0.9"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>O Toulouso! Ciutat Maïralo</fw>
+        <fw type="runningTitle"><lb/>CINQUIEMO ANNADO. — No 18</fw>
+        <dateline><lb/>JUILLET 1910</dateline>
+        <ab ana="#zabanshenas_ido_0.6"><milestone unit="column" n="2"/><lb/>per dintra en vilo ; toutis les oustals soun de cent cinquanto, e encaro se refuset fosso</ab>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#zabanshenas_pap_0.9"><lb/>Que bufo un cop eado mes</p>
+        <ab><milestone unit="column" n="3"/><lb/>SECRÉTAIRE de la RÉDACTION :<lb/>RAMOUN de la BOLHO<lb/>ADMINISTRATEUR:<lb/>Pau ROUCOLLE</ab>
+        <ab><lb/>ORGANEe<lb/>DE LA SOCIÉTÉ<lb/>Les Toulousains de Toulouse</ab>
+        <ab><milestone unit="column" n="1"/><lb/>RÉDACTION et ADMINISTRATION<lb/>22, Rue Montardy, 22</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <head><lb/>avis</head>
+        <p rend="styled"><lb/>Les Toulousains de Toulouse sont informés<lb/>que les réunions mensuelles, qui ont lieu tous<lb/>les mois. sont suspendues pendant les mois de<lb/>juillet, août et septembre; elles reprendront<lb/>régulierement en octobre et mois suivants et se<lb/>tiendront toujours le troisième samedi de cha-<lb/>que mois.</p>
+        <p><lb/>Le Bureau et le conseit d'administration con-<lb/>tinieront à tenir teurs réunions mensuelles au<lb/>siège sociat, le deuxième dimanche de chaque<lb/>mois, par conséquent :</p>
+        <p><lb/>Juillet: dimanche 10 juillet.</p>
+        <p><lb/>AoÛt: dimanche 14 août.</p>
+        <p><lb/>Septembre: Dimanche 11 septembre.</p>
+        <p rend="styled"><lb/>Ces jours-là le Musée sera ouvert pour tous<lb/>lez visiteurs de 10 heures à midi plage de la<lb/>Daurade, ancienne cuserne de la Mission.<lb/>dique ! Quel bon esprit n’en serait satisfait?<lb/>Mais l'on ne pourra jamais assez louer la<lb/>discrétion dont ces messieurs font preuve.<lb/>Et quoi? 450.000 fonctionnaires seulement!<lb/>Une médiocre augmentation de 150 !<lb/>Pour moi, je pensais que la moitié de la<lb/>France émargeait au budget national, 11<lb/>fonctionnaires 1/2 pour 1.000 habitants. Ce<lb/>n'est rien. Et il se trouve encore des per-<lb/>sonnages de Courteline assez mal informés<lb/>et assez iniques pour se plaindre des len-<lb/>teurs de l'administration ! Les lenteurs<lb/>n'ont rien qui surprenne avec un effectif si<lb/>dérisoirement réduit.<lb/>floucats, toutos las carrièros plenos de dra-<lb/>pèus, tout es negre de mounde, n'i-a un<lb/>fum, n’i-a partout, sus balcouns, sus arbres,<lb/>e so que i-a de bel e de toucant dins la<lb/>recepciu que nous es faito, es que pas un<lb/>ome, pas un moussu, e que siosquem deforo<lb/>ou dins les oustals à las finestros, as bal-<lb/>couns, que n'enlève soun capel e nous salude<lb/>quouro passan, las damos tabes saludon de<lb/>las mas, toutis nous fan festo. Arribam à la<lb/>Coumuno, es dins la grando salo del Coun¬<lb/>selh que nous receben, es touto enguirlan¬<lb/>dado e flourido, an metut un bel bufet tout<lb/>claufit de cocos, de coupos de Champagno,<lb/>n'i-a à rajol ; aqui s’escambion fosso coum-<lb/>plimens de benvengudo.</p>
+        <p ana="#zabanshenas_viva-1235_0.9"><lb/>A quatre ouros, se tenen les Jocs flourals,<lb/>l'avesque, M. Carsalado du Pont, aribo dins<lb/>la salo e prend plasso al burèu, taleù se<lb/>legis le raport, se disen calquos poulidos<lb/>pouesios, e enfin se dounet as urouses<lb/>pouetos courounats, de belos e artisticos<lb/>flous d’or e d’argent, dins la serado i-auguet<lb/>un superbe councert dounat per la musico<lb/>de la Garda Republicano.</p>
+        <p><lb/>Le dimenje maitis, l'avesque de Perpi-<lb/>gna, diguet à la gleiso catédralo, uno messo<lb/>pes felibres e miedjournals venguts per las<lb/>festos ; uno cobla, musico loucalo ame les<lb/>vielhs tambourinaires catalans, ero al pè de<lb/>l’auta e mentre l’oufici jouguet les airès<lb/>ancians del pais catalans. La gleiso, super-<lb/>bomen ournado e floucado, eró claufido de<lb/>pople; tout davans des sietis eron reservats<lb/>per toutis nous autris, e davans nostros<lb/>cadièros, dus fautuls per las dos reinos ;<lb/>Mllo de Baroncelli e dono Filadelfo de Gerdo.<lb/>Le capela decan prediquet en catalan e tabes<lb/>l'avesque, mountet à la cadièro predicatoro,<lb/>e en catalan nous diguet coumo ero urous<lb/>de recebre les felibres que travalhon e luton<lb/>per la patrio, per apara sous drets de pople,<lb/>salva sa lengo, garda sous us, sas coustu-<lb/>mos; apei se cantet un cantico en catalan<lb/>que tout le pople reprenio en cor.</p>
+        <p><lb/>A miedjoun se fasquet le festenal de<lb/>Santo-Estello ; eron aqui numerouses, mai</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Une plaie nationale</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le ciel soit loué! Voici une statistique<lb/>consolante. Un rapport récemment pré-<lb/>senté à la Société d'économie sociale, et<lb/>dont tous les journaux ont reproduit les<lb/>conclusions avec une compassion de com-<lb/>mande, nous apprend que si, en 1846, par<lb/>1.000 habitants il y avait en France 5 lonc-<lb/>tionnaires 1/3, en 1904, il y en a 11 1/2 ;<lb/>que si, en 1846, il y avait 16 fonctionnai-<lb/>res en regard de 100 patentés, il y en avait<lb/>en 1863 plus de 18, en 1873, plus de 21, en<lb/>1886, 28 1/2 et en 1904, 30 ; enfin que si<lb/>« le progrès des carrières commerciales<lb/>n’est pas considérable depuis cinquante<lb/>années » (1), du moins, les fonctionnaires<lb/>ont vu leur nombre s’élever de 150 %. En<lb/>1846, il y avait 188.000 personnes inscrites<lb/>comme fonctionnaires sur les tableaux de<lb/>situation des retraites de l'Etat ; en 1904, il<lb/>y en avait un peu plus de 450.000. Ces<lb/>chiffre d'apparence aride m'ont rafraîchi<lb/>l'âme ; et c'est peu de dire de la statistique<lb/>qu’elle est complaisante et instructive, elle<lb/>est délicieuse aussi.</p>
+        <p><lb/>Une progression si constante et si métho-</p>
+        <p><lb/>1(1) 15%/; 38,8 de patentes sur 1.000 habitants au lieu<lb/>de 33,3 en 1816.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.4">
+        <head><lb/>La Santo Estello à Perpigna</head>
+        <p><lb/>Partisquebem numerouses, les Toulou-<lb/>sans, per ana à Perpigna, fraireja ame toutis<lb/>les braves miedjournals venguts de Beziès,<lb/>Ceto, Mountpelhé, Arles, Avignoun, Mar-<lb/>selho, enfin d’un pauc pertout per se trouba<lb/>dins aquesto festo del Miedjoun, ame les<lb/>fraires Catalans venguts de Barcelouno,<lb/>Gerôna e de touto la Catalougno.</p>
+        <p><lb/>Nostro Soucietat erò aqui grandomen<lb/>representado, e ame nostre président, eron<lb/>venguts : Mmo e M. Labedan ; M. Anglade,<lb/>proufessou à la Facultat de las Letros de<lb/>Toulouso ; MM. Ch. e Bert. Doat ; Mm^ee M.<lb/>Marius Bely, Mue G. Bely; M. de Combettes<lb/>de Caumon ; M. Pierre Larrieu ; M. le<lb/>Douctour Boyer.</p>
+        <p ana="#zabanshenas_viva-1235_0.9"><lb/>Es a dos ouros, del dissate 4 de junh,<lb/>que dintram a Perpigna ; a la garo touto la<lb/>municipalitat es aqui per nous recebre, e<lb/>des musicos, e des drapèus, e des flous, joun-<lb/>cados e ramados pertout, tout es en festo ;<lb/>e partem per la Coumuno, oun nous espe-<lb/>ron per nons douna la benvengudo e nous<lb/>oufri le vi d’aunou ; e a peds, une cobla,<lb/>musico loucalo ame d'instrumens del pais,<lb/>davan, rengats dus per dus, la reino, en testo,<lb/>al brasde M. de Rigaudi, président del Com¬<lb/>nitat de las festos, nous metem en routo</p>
+      </div>
+    </body>
+  </text>
+</TEI>

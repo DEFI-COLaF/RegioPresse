@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72836730</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-08-11">1875</date>
+          <idno type="ARK">bpt6k72836730</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72836730</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.1"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>37º Année. — N° 63.</fw>
+        <fw type="runningTitle"><lb/>Le Journal paraît le Mercredi et le Samedi.</fw>
+        <dateline><lb/>11 Août 1875</dateline>
+        <ab><milestone unit="column" n="3"/><lb/>Les Abonuements partent des 1e et 15 de chaque mois. — On reçoit les Annonces chez MM. DoNGSEL et BOLLIXA, Place de la Bourse, 35, Rue Vivienne.<lb/></ab>
+        <p rend="heading" ana="#swadesh-fr_pica-1241_0.5"><milestone unit="column" n="1"/><lb/>UN NUMÉRO 10 CENTIMES<lb/>-ch<lb/>Moriai</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>JOURNAL POLITIQUE</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>fout ce qui concerne la Rédaction du Journal<lb/>doit être adressé à ME. M.XIZEL., Rédacteur en chef,</p>
+        <ab><lb/>Annonces judiciaires..c<lb/>Réclames............ 30<lb/>dn journat. tard ln veilte</ab>
+        <p rend="styled"><lb/>Tout ce qui concerne l'Administration du Jouraal<lb/>doit être adressé à M. HASE.E, directeur-Gérant<lb/>L'abonnement fini, le défaut de renvoi de deux numéros<lb/>suivants, équivandra à un RENOUVELLXMENT.</p>
+        <p rend="styled"><lb/>les articles déposés et non publiés, ne sont pas rendus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>Morlaix, le 11 AoDt 187N<lb/>CHRONIQUE POLITIQUE</head>
+        <p><lb/>Un million six cent vingt mille franes!<lb/>soit dix-huit mile francs par jour, à eux<lb/>Rous, ou bien encore, deux mille deux cent<lb/>cinquante francs par tête, pour les quatre¬<lb/>vingt dix jours qu'ils vont employer à dor¬<lb/>mir au soleil, a humer l'air pur, à contem-<lb/>pler la lune, à jouir de l'onde claire, du<lb/>chant des oiseaux, du parfum des fleurs.<lb/>de l'espace et du mouvement, voire mé̂me<lb/>pour d'aucuns, à coltiver les capucines et<lb/>arroser sur teurs croisees le modeste roma-<lb/>rin et le démocratique basilic!</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Eh bien! à la bonne heure! voila, du<lb/>moins, ce qui s'appelle ne pas se gèner.</p>
+        <p><lb/>Mais, la Constituante de 48, de labo-<lb/>rieuse et douloureuse mémoire, que serait-<lb/>elle devenue, la pauvre vieille, si l'envie<lb/>lui eût pris de s'en aller rustiqner une se-<lb/>maine seulement aux frais de l'Etat?</p>
+        <p><lb/>Aurait on assez crié : « Les voyer-vous,<lb/>les anarchistes, les démagogues, les fui-<lb/>néants, les bons à rien, s'accroupir dans la<lb/>paresse, ronftier sur l'herbe, se vautrer dans<lb/>l'orgie et dévorer lâchement, su nez et à la<lb/>barbe du peuple, les vingt-cinq francs par<lb/>jour qu'ils se sont attribués, les misérables!<lb/>Vingt-cinq francs par jour pour ne rien<lb/>faire! Fi donc, vous n'avez pas de ver-<lb/>gogne! A bas les sangsues! A bas les gru-<lb/>geurs! Plus de vingt-einq francs!</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>ion, il n'y aurait pas eu dans la langue<lb/>française, que dis-je! dans tous les idiòmes<lb/>réunis, assez d'épithètes, de quolibets, d'é-<lb/>pigrammes, de sarcasmes, de flétrissures et<lb/>dinjures pour les constituants qui auraient<lb/>eu la singulière pretention de courir les<lb/>champs en compagnie de leur indemnité.</p>
+        <p><lb/>Mais quand il s'agit de gentilshommes<lb/>qui ont des rentes, c'est différent! Si Ma¬<lb/>lartre leur dit : Que desirez-vous, Mes-</p>
+        <p rend="labelled"><lb/>Un mois de congé, avec solde entière,</p>
+        <p rend="labelled"><lb/>— Eh bien! deux mois.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>— Vous plaisantex! Il vous faut au moins<lb/>trois mois pour vous délasser de vos tra-<lb/>vaux et rétablir vos chères petites santés,<lb/>altérées de toutes les insomnies, de toutes<lb/>les fatigues que vous a occasionnées votre<lb/>amour dévorant pour le pays. Pauvres<lb/>amis, comme vous voilà exténués! Voyez<lb/>plutôt les figures des chevau-légers,<lb/>comme elles se ressentent du labeur<lb/>acharné de la nuit et de l'odeur de la<lb/>lampe! Ces freles créatures ont tant et<lb/>tant médité, reflechi, étudié, légiféré, voté<lb/>et revoté qu'ils n'ont plus que la peau et<lb/>les os... Trois mois de repos et de villégia-</p>
+        <p rend="labelled"><lb/>-Convenu.. Mais, Dieu nous pardonne,<lb/>on murmure à gauche... Voulez-vous bien<lb/>aller vous concher, sanvages! Et dire que ces<lb/>brutes appartiennent à une société civilisée<lb/>Une civilisation sans vacances parlemen-<lb/>taires!... A Pordre, la gauche! et votons!</p>
+        <p><lb/>Et ils sont là 445 contre 145 qui se grati-<lb/>fient mutoellement de trois mois de loisirs<lb/>cham pètres, avec accompagnement d'un<lb/>peu plus d'un louis par jour.</p>
+        <p><lb/>Au foit, pour être député, on n'en est<lb/>pas moins père de famille, et c'est du moins<lb/>une espérance pour l'avenir. Puis les cam-<lb/>pagnes fleuries, les moissons dorées, les<lb/>nerbes qui frissonnent sous les baisers de<lb/>la brize, les ruisseaux où gazouille une<lb/>onde limpide portent à la réverie, à la poe-<lb/>sie, et sans doute M. X l'illustre député<lb/>- poëte, noes rapportera une nouvelle<lb/>élegie en vers de treize piedst!</p>
+        <p><lb/>Une élégie lorgerilienne c'est, si rare,<lb/>que nous ne saurions la payer trop cher!</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>VINE LA REPUBLIQUE</head>
+        <p><lb/>Nous voici entrés, comme disent les ge<lb/><lb/>pour peu de temps. L'heure du repos n'est<lb/>la doixe sonner jumnis dans la vi<lb/>d'un peuple soucieux de <lb/>pane commence dons lasmbie cm</p>
+        <p><lb/>Nos députés, es si séparant ont pouss<lb/>grand cri d'espoir et de conflance: Vive<lb/>la République ll faut que ce cri-là soit et<lb/>tendu de toute la France, non pour le plaisir<lb/>d'une acctamation bruyante et vaine, mais<lb/>afin que le pays sache bien cette fois qu'il y a<lb/>pour lui la loi, la force, le présent, les pré<lb/>somptions de l'avenir, et que ceux qui disent<lb/>le contraire sont des perturbateurs</p>
+        <p><lb/>cette manifeatation dos députés rúpublicains.<lb/>Natureliement ce sont les mèmes qui criaient<lb/>jadis, à l'issue de toutes les solennités<lb/>nationales: Vive lempereur! ou: vive le roi<lb/>Ce cri-la parait -il, n'était point puéril du tout;<lb/>seul le cri de : Vive la républiqe<lb/>cri enfantin, tout à fait oiseux. La République<lb/>a pas besoin d'être acclamée ni prociam<lb/>les acclamations ne la feront pas vivre si elle<lb/>est condamnée à périr de mort vioiente,<lb/>mème qu'elle se passera fort bien d'être pr<lb/>⟦inent et durable-</p>
+        <p><lb/>Ainsi raisonnent les philosophes, les sages<lb/>nous ne voudrions point leur causer d'ennu<lb/>Nous ne prétendons pas que le cri de : Vire<lb/>la République ! ait en soi une vertumagique<lb/>pas une formule de sorcellerie noire, blanche<lb/>ou même rouge, et nous<lb/>notre part, à nous passer de ce cri-là, si no<lb/>linterdire. mttns mois ce èe<lb/>pouvernement légal d'anjoun d'hui ait le droit<lb/>été les différents régimes qui lont précédé.<lb/>Il faut qu'on sache en Franc<lb/>de crier: Vive la épublique comme il le<lb/>pour celmpuun perit, de crier: vive e roi</p>
+        <p><lb/>'our notre part dans le cas actuel, sans<lb/>répablicains. Elle nous sidera<lb/>appera id dn des e e pla</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.1">
+        <head><lb/>ASSBVDLŔE NATIONALR</head>
+        <p><lb/>cance est ouverte à 2 h. 35.<lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>vire des Travaux publies trouve qu'il</p>
+        <p rend="labelled"><lb/>aemblee ne proru</p>
+        <p><lb/> se sépare aux eris de : Vive la</p>
+        <p><lb/>La eéance est levée à 4 heures 50</p>
+        <p rend="heading"><lb/>CHRONIQUE LOCALE &amp; DEPARTEMENTALE</p>
+        <p><lb/>Par décision ministérielle, M. Brondel,<lb/>sous-inspecteur du service des enfants as<lb/>sistés dans le Finistère, est nommé inspec-<lb/>Mur dquete Mordian, en remplacemont de</p>
+        <p><lb/>Par arrêté du 4 sout, de M. le directeur<lb/>-</p>
+        <p><lb/>rommis de fa<lb/>-</p>
+        <p><lb/>M. Grelliet, commis de 3me clusse au Mans<lb/>commis le 3e classe à la recette des postes<lb/>de Quimper, en remplacement de M. Rous-<fw type="digitisation-artefact"><lb/>u .q </fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

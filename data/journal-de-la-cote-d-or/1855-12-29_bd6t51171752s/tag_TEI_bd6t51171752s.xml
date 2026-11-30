@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171752s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1855-12-29">1855</date>
+          <idno type="ARK">bd6t51171752s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171752s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lin_0.8"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle.<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <ab ana="#zabanshenas_lin_0.8"><milestone unit="column" n="1"/><lb/>imposa à lennemi et lempécha, malgrésa supériorit́ nú-</ab>
+        <p rend="labelled"><lb/>signée par un homme d'Rtat et iotitolée : Nécesit́ d'un<lb/>preinte d'un caractère paciſique qui a bien son importance,<lb/>mais qui ne prouve pas encore la possibilité de régler les<lb/>conditions du congrès. Cette brochure est ou peut étre con¬<lb/>sidérée comme le développement de l'appel fait à l'Allema-<lb/>gne dans le discours prononcé lors de la clòture de l'expo</p>
+        <p><lb/>surtout pour base, ainsique nous venons de le dire, le discours<lb/><lb/>Les pensées exprimées dans cet écrit ont une tendance mar-<lb/><lb/>quée vers la conciliation ; le langage en est bienveillant el<lb/>frès-caressant pour la Russie; on y repousse toute pensée<lb/>d'humiliation à infliger au czar, on y donne même à entendre<lb/>que, si la Russie réclamait sa part de protectorat collectif<lb/>sur les sujeis chrétiens du sultan, cette part ne serait pas<lb/>refusée. Le but de la brochure, ainsi que le titre l'indique,<lb/>est la nécessité de préluder par un armistice à un congrès<lb/>de souverains qui probablement serait tenu à Paris. Bien<lb/>des personnes, après avoir lu cette brochure, sentiront<lb/>Heurs espérances de paix redoubler. La brochure cherche<lb/><lb/>à démontrer que la politique de la Russie du temps de<lb/>Pierre le Grand ne saurait être celle de la Russie actuelle.<lb/>La politique du testament de Pierre le Grand est aussi<lb/>vieille et anormale que le serait pour la France la politique<lb/>des croisades du temps de saint Louis. On remarque ce pas-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>« gleterre ont assurément droit de proclamer qu'en faisant<lb/>» aujourd'hui le sacrifice d'une politique incompatible avec<lb/> la paix du monde, la Russie ne déchoit pas ; qu'elle<lb/>« grandit au contraire dans la confiance et l'estime de l'Eu¬<lb/> rope, et se prépare peut-être pour un avenir prochain</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>» sa formation est en germe depuis l'appel de Napoléon III<lb/>» les cœeurs, et la proposition officielle qui en sera faite ne<lb/> rencontrera ni un adversaire ni un indifférent, le jour<lb/>de nous déborder parleur gauche et de descendre dans la<lb/>plaine entre Baga et Savatka, afin de nous couper la retraite<lb/></p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>lonel Lacretelle, du 19e de ligne, commandant la ligne des<lb/><lb/>avant-postes, était établi sur ce point aveccinq compagnies<lb/>de chasseurs d'Afrique. Il prit aussitòt l'offensive, et dirigea<lb/>immédiatement, sous les ordres du chef de bataillon Mau-<lb/>rice, commandan le 7e bataillon, deux compagnies de<lb/>chasseurs de ce bataillon sur un petit plateau situé en a-<lb/>vant et à droite d'Orkousta, et d'où ces compagnies mena-<lb/>çaient la droite des Russes. Ce mouvement, exécuté très-ré-<lb/>solument, donna de l'inquiétude et de l'hésitation à l'enne-<lb/>mi, qui ralentit d'abord, puis arrêta sa marche. A la vue de<lb/>cette indécision, la charge fut sonnée sur toute la ligne, et<lb/>de Baga comme d'Orkousta nos troupes s'élancèrent sur<lb/>l'ennemi, qui fut forcé de battre en retraite et fut poursuivi<lb/>à travers les bois jusque près des crêtes qui couronnent</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>kousta, 200 fantassins et 150 Cosaques environ tentaient,<lb/>en descendant par le chemin de Caden-Oiar, une diver-<lb/>sion sur la gauche d'Orkousta. Mais ils trouvèrent deux<lb/>rent le passage et ne tardèrent pas, après plusicurs charges<lb/>à la baionnette, à leur faire faire demi-tour. Le capitaine<lb/><lb/>Pichon, qui commandait ces compagnieś, et qui a tué trois<lb/>Russes de sa main, a déployé, dans cette circonstance, sa</p>
+        <p><lb/>envoyé le général Niel avec deux batailions et un escadron<lb/>pour renforcer la ligne attaquée. Mais à l'arrivée de ces<lb/>réserves sur le lieu de l'action, l'ennemi était déjà en plei-</p>
+        <p><lb/>prenant les douze hommes du petit poste qui ont été entos<lb/>rés, et quatre chasseurs d'Afrique qui ont été enlevés entre<lb/>Baga et Orkonsta, sont beaucoup plus faibles que celles de<lb/>P'ennemi. Nous n'avons cu que 2 hommes tués, et 11 bles-<lb/>sés, dont un officier. Nous devons cet heureux résultat à la</p>
+        <p rend="styled"><lb/>ELISSIEN</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><lb/>oe é, rere coeee s</ab>
+        <p><lb/>8 de ce mois, l'insuceès des Russes dans P'ataque qu'ils<lb/>ont tentée, le méme jour au matin, contre les avant-postes<lb/>de la division d'Autemarre dans la vollée de Bailor. Comme<lb/>Voire Excellence le sait, ces avant-postes forment, à 3,000<lb/>mètres en avant de la position du général d'áutemarre, sur<lb/>la Tehernala supérieure, une demi-circonférence passant<lb/>par Eski-Arman, Orkousto, Baga et Savaika. Ces villages,<lb/>placés au pied des hauteurs boisées qui séparent la vallée<lb/>de Bal̈dar du haut Belbeck et du Choulion, observent les<lb/>passages par lesquels on peut déboucher dans cette vallée,</p>
+        <p><lb/>res vraisemblablement, la pensée d'enlever une ou plu-</p>
+        <p><lb/>postées d̀ lénisala, à Pok-Sala et Argul furent brusquement<lb/>mises en mouvement. Le régiment de Cosaques du colonel<lb/>Zololoroff étail en téte; 500 hommes armés de carabines e<lb/>tirés des rangs le suivaient; enfin, trois bataillons du régi-<lb/>ment de Smolensk, colonel Oglobchff, formaicht le gros de<lb/>celte colonne, forte environ de 2,500 fantassios et de 4 à</p>
+        <p><lb/>Caden-Otar, cernèrent pendant la nuit, qui était sombre et<lb/>pluvieuse, el enlevèreni, malgré sa vigoureuse résistance, un<lb/>petit poste avancé de 12 hommes placé à la jonction des che-<lb/>mins de Baga et d'Orkousta; puis ils altaquèren, avec la ma-<lb/>jeure partie de leor monde, vers 5 heures et demie do matin,<lb/>les villages d'Orkousta et del Baga, en faisant particulière-</p>
+        <p><lb/>section du 7e bataillon de chasseurs à pied, de trois compa¬<lb/>guies du deuxième bataillon du 26e de ligne et d'un pelo-<lb/>ton du le de chasseurs d'Afrique, commandé par le chef<lb/>de bataillon de Richebourg, du 26e. Cet officier supérieur,<lb/>restant en position, se laissa approcher, el n'ouvrit le feu qu'a</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>il est publié; car il est dressé d'après les mercuriales de la<lb/>semaines du mois courant. Ainsi, par exemple, le tableau<lb/>qui est publié au Moniteur échappe à l'influence des<lb/>étaient partout en voie de baisse. Le tableau régulateur<lb/>ressort avec une hausse nolable sur le mois précédent. Le<lb/>tandis qu'il ne s'élevait, le mois dernier, qu'à 32 fr. 08 c.<lb/>C'est par conséquent une hausse de 1 fr. 40 c. par hecto-<lb/>litre. La séction du rayon de Paris est la seule qui soit en<lb/>baisse. Il est vrai que ses prix sont ancore de beaucoup<lb/>supérieurs à ceux de tous les autres rayons, et de nom-<lb/>breux marchands de la province, attirés par cet avantage,<lb/>sont venus offrir leurs grains et leurs farines à la halte aux<lb/>blés de Paris. Le plus bas prix de l'hectolitre de froment<lb/>pendant la deuxième semaine de décembre est établi, à<lb/>40 fr. 65 c. : d'où il résulte une différence de 10 fr. 53 c.<lb/>par hectolitre entre ces deux marchés. Un écart aussi con-<lb/>sidérable indiqué suffisamment que les communications<lb/>entre les diverses parties de la France sont encore bien ar-<lb/>riérées, puisqu'elles permettent de vendre la même mar-<lb/>chandise à des prix sí différenis. Voici quels sont les chan-<lb/>gements survenus depuis un mois dans les classes et sec-<lb/></p>
+        <p rend="labelled"><lb/>Bard T, n,</p>
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>ce soit la paix, que ce soit la guerre, les faits qui doivent<lb/>s'accomplir ne s'en accompliront pas moins. La marche de<lb/>l'humanité est comme la marche du soleil, dont les rayons<lb/>sont parfois vollés par les nuages, neutralisés par la pluic,<lb/>par les vents, par les tempêtes; l'asire u'en poursuit pas<lb/><lb/>moins sa carrière.Un peu plus tôi, un peu plus tard, les<lb/>fruits et les récoltes n'en mûrissent pas moins. Depuis 60<lb/>ans nous avons eu des révolutions, des changements de dy.<lb/>nastie, des constitutions à l'avenant; nous avons vingt fois<lb/>fait tout ce qu'il était possible de faire pour détraquer la<lb/><lb/>machine, interrompre le progrès de la civilisation et le<lb/>mouvement ascendant du commerce, de l'industrie, de la ri¬<lb/>chesse publique. Voyez cependant ce qui est sorti des rui¬<lb/>nes que nous avons entassées. Après chacune de nos révo-<lb/>lutions, nous avons fait un pas dans le mieux, et la dernière<lb/>exposition, en dépit des esprits moroses, a prouvé que nous<lb/>n'étions pas en décadence. Ainsi donc, paix ou guerre, je</p>
+        <p><lb/>qu'elle soit bien informée, parait apporter en faveur de la<lb/>paix un argument qui n'est pas sans valeur. A P'entendre,<lb/>les propositions dont le comie Esterhazy est porteur ne sont<lb/>pas celles dont le Morning-Post avait parlé. Elles ont pour<lb/>base le statu quo. Nous ne garderons pas un pouce de terre<lb/>en Crimée. Nous n'exigerons pas même que les forteresses<lb/>russes soient rasées. Nous nous bornerons à demander qu'il<lb/>n'g ait pas de navires de guerre russes dans la mer Noire,<lb/>et que des consuls soient accrédités dans les villes où les<lb/>puissances crairont avoir intérêt à exercer une légitime<lb/>surveillance. Celles-ci n'ont pas oublié que, grâce à l'usage<lb/>antérieurement adopté par la Russie d'exclure les consuls<lb/>étrangers, nous en étions à ignorer avant la guerre l'im-<lb/>chienne voit la une base de négociation qui n'a rien d'hu-<lb/>miliant pour la Russie : elle croit, elle espère qu'elle l'ac-<lb/>ceptera. Bn cas de refus, celte feullle, qui n'est pas sans<lb/>crédit à Vienne. se croit autorisée à déclarer que l'Autriche<lb/>forcera la Russie à accepter la paix, même en lui faisant<lb/>la guerre. On a dit, d'un autre còié, que le roi de Prusse<lb/>insistait irès-sérieusement pour que son neveu consentit à<lb/>rendre la paix à l'Borope. La reine donsirière des Pays-<lb/>Bas, sœur du feu czar, qui est en ce moment à Saini-Pé-<lb/>tersbourg, parle dans le même sens que le roi de Prusse, et<lb/>le Journal de Dresde, Hioniteur de la Saxe, assure que<lb/>déjà l'empereur de Russie a accepté la base de la neutra¬</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>ponse. Le comte Esterhazy est arrivé à Saint-Pétersbourg<lb/>depuis le 22; il a du avoir plusieurs entretiens avec Pem-<lb/>pereur, car nous voici au 27. Or, si les propositions dont<lb/>P'ambassadeur d'Autriche est porteur n'ont pas été repous-<lb/>sées à la première lecture qui en a été faite, dest que le<lb/>czar a pensé qu'il y avait lieu d'en délibérer. Et soit que<lb/>P'empereur de Russie ait répondu dans ce sens à M. Bs-<lb/>terhazy, soit que l'ambassadeur soit sorti de l'audience im-<lb/>périale seulement avec une impression favorable, il est fa-<lb/>cile de comprendre que les fils du télégraphe ont pu trans-<lb/>mettre à Vienne, à Dresde, à Paris, à Loudres, ces pre-<lb/>miers résultats. Depuis quelques jours, on peut remarquer<lb/>dans la presse anglaise une réserve et un silence assez si-<lb/>goificatifs. Ba Allemagoe et à Paris, la fond des discussions<lb/>dans la presse est imprégué d'espérances pacifiques. Je<lb/>parledes journaux qui passent pour avoir l'oreille du gon-<lb/>vernemen. Je crois done que les chances pacifiques tien-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_wln_0.9"><lb/> e f'oelesuivanl, que stous les cs-</p>
+        <p rend="labelled"><lb/>bourg pour présenter au gouvernement russe les proposi-<lb/>tions respectivement modificatives des quatre poiuts de ga-<lb/>rantie de l'Autriche. Le Morning-Post les a spéciflées<lb/>d'une manière très-précise. Cependant il est permis de sup-<lb/>poser que celte forme par trop précise est due à une ré-<lb/>daction par trop britannique; car nous ne croyons pas que<lb/>le cabinet de Vienne veuille empêcher la Russie d'entrer<lb/>dans la voie des négociations, mais nous croyons plusót<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

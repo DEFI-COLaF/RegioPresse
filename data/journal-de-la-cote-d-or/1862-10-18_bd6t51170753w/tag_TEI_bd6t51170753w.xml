@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170753w</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-10-18">1862</date>
+          <idno type="ARK">bd6t51170753w</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170753w</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62e année. — No 125.</fw>
+        <fw type="runningTitle"><lb/>Samedi 18 Octobre 1862.</fw>
+        <head><lb/>ournal de la<lb/>Feuille Politique, Littéraire, Commerciale et Industrielle<lb/>PARAISSANT LES MARDI, SEIS.</head>
+        <ab><milestone unit="column" n="2"/><lb/>Tout ce qui concerne l'Administration et la Rédsction doit étre adressé franco à M. Charles NOELXAT.</ab>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="1"/><lb/>partement, tafra de plus pas nt<lb/>Hors du département, t fr. de plos par rimene</ab>
+        <p rend="styled"><lb/>ADMINISTRATION ET AḰDACTION, PLACE DU PALAIS<lb/>es Burcaux sont outeris tous les jours de 8 è 5 heure</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>«tique qui arrive à maturité, et qui est<lb/>«représentée par M. Drouyn de Lhuys.»</p>
+        <p><lb/>de M. Thouvenel comme un échée pour la<lb/>politique qu'elle représente et la joie des<lb/>feuilles légiimistes et cléricales lui fait</p>
+        <p><lb/>merston, s'expeime en ces termes : a Nous<lb/>« aurions vu avec plaisir dans tout autre<lb/>« moment le retour de M. Drouyn de Lhuys<lb/>x au minſstère des affaires étrangères<lb/>« nous regrettons d'avoir à le considérer<lb/>ex aujourd'hui comme un triomphe des idées</p>
+        <p><lb/>apporteront sans doute les diverses appré-<lb/>ciations que provoquera dans la presse tu¬</p>
+        <p><lb/>Quoi qu'il en soit, ce qu'il y a de plus si-<lb/>gnificatif encore que la démission de M.<lb/>Thouvenel, c'est le nom de son successeur,<lb/>qui depuis longtemps était mis en avant<lb/>par les correspondances cléricales comme<lb/>le plus souhaitabte dans la situation pré-</p>
+        <p><lb/>presque pour un partian du droit divin.<lb/>Cependant, dans les années qui précédè.<lb/>rent la révolution de 1858, il appartenait à<lb/>l'opposition la plus avancée ; il fit avec elle<lb/>très vigoureusement la campagne réfor¬<lb/>miste, et au 24 février il signa la mise en<lb/>accusation du ministère Guizot. La ques¬<lb/>tion italienne formant la base de la politi-<lb/>que étrangère actuelle, on laisse dans l'om-<lb/>bre le libéralisme passé de M. Drouyn de<lb/>Lbuys, parce qu'on sait qu'il veut la con¬</p>
+        <p><lb/>Des élections municipales ont eu lieu les<lb/>12 et 13 octobre à Grenoble. Sur 8.244<lb/>électeurs inscrits, il y a cu 5,453 absten-<lb/>tions. Tous les candidats de l'administration<lb/>ont été élus. En face de ce résultat. la<lb/>Presse dit « qu'on ne saurait assez déplorer<lb/>une torpeur qui va jusqu'au mépris du de-<lb/>voir. » C'est aussi notre avis. C'est l'im-<lb/>compréhensible incurie des électeurs qui<lb/>fait le succes des candidais de l'adminis<lb/>tration et les rend maitres de la situation.<lb/>On ne saurait donc s'élever avec trop de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>ous leurs youx les pasages suivants d'une<lb/>lettre adressée au directeur du Progrès de<lb/>Lyon par M. Eugène Pelletan. La plume<lb/>vigoureuse de ce brillant écrivain fait jus.<lb/>tice de cette politique de chauvinisme qui<lb/>consiste à exalter le sentiment national<lb/>en lui montrant les frontières du Rhin et<lb/>une descente en Angieterre, pour micux<lb/>distraire la France de sa situation intérien.<lb/>re et l'empécher de faire son examen de</p>
+        <p><lb/>Comment ne pas comprendre que plus la Prance<lb/>ire, déborde sur le vole court eus me<lb/>es elle en cour elle<lb/></p>
+        <p><lb/>a coliloa de tous les antres Risis mences<lb/>dans leur ia dépendance, et alors c'est la guerre.</p>
+        <p><lb/>S'il faut en croire la Patrie, journal of-<lb/>ficieux, généralement bien informé, les<lb/>élections du Corps législatif n'auraient lieu<lb/>qu'au terme de la session ordinaire. C'est<lb/>là une nouvelle qui ne nous cause pas de<lb/>déplaisir. Les électeurs auront au moins le<lb/>temps de se préparer plus complètement<lb/>à la lutte, et la question soulevée par le di-<lb/>recteur du Siecle pourra d'ici la, avec l'ap-<lb/>pui fa presse libéralc. reccvoir une so-</p>
+        <p><lb/>viennent detre invités par M. le minisire<lb/>du commerce et des travaux publies et par<lb/>M. le garde des sceaux à donner leur avis<lb/>sur le projet de loi élaboré au mois de mai<lb/>dernier par le conscil d'Etat touchant les<lb/>sociétés à responsabilité limitée. Si les corps<lb/>consulaires répondent comme il convient à<lb/>cet appel, c'est-à dire dans le sens le plus<lb/>libéral, de grands résultats ne peuvent<lb/>manquer de s'en suivre pour la grande<lb/>cause de l'affranchissement industricl et</p>
+        <p><lb/>sur nos correspondances de Paris et sur<lb/>nos nouvelles politiques, que l'on trouvera</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>au règue de Louis XIV et ou regne de Napoléon</p>
+        <p><lb/>grès la politique du dix neuvième siècle, du siècle<lb/>da libee échange, des chemins de fer et du téle<lb/>graphe électrique. La Prance occupe assez de<lb/>lace sur la carte pour n'avoir plus besoin d'en</p>
+        <p><lb/>pent sut lEuropo l'unique suprématie désirable<lb/>car au lieu de faire de tous les pouples des riraux</p>
+        <p><lb/>pribune libre, et dès co jour elle fera l'Euro;<lb/>par le perceptour: elle la fora française de sen¬</p>
+        <p><lb/>derx. a sourerslecte anocsle partont aplique<lb/>nais elles ne formeront plus entre elles qu'unc</p>
+        <p><lb/>plus l'ouvre du sabre dioninue, parce que do m</p>
+        <p><lb/>pas aree notre temps que la glofire a change de<lb/>elté. qu'elle doit briller désormsis sur le champ</p>
+        <p><lb/><lb/>gie du véritable paioiem<lb/>éritable patriotism<lb/>échange de la libetté. La gloire? je l'aime, je la<lb/>einchiec, rs comper la roe qui pend su</p>
+        <p><lb/>per de nous memes, de nos propres affaires, de<lb/>chemins de fer, de nos iadostries, de nos fiaan¬<lb/>pour la prospérité et la digulté du peuple fran-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>plus graves qui courent et circulent à la fois, je<lb/>se crise ministérielle, on assure que M. de Per¬<lb/>effoires. Las conséquences de ce changement a</p>
+        <p><lb/>la politique impériale pour croire que le nouveau<lb/>de Lhuys fera probablement une circulaire desti¬<lb/>M. Thouvenel. La réponse préparée par l'ex-mi<lb/>racdo. Mais soyez bien certain que daos la pre¬<lb/>risle A la théorie dune réconciliaticn détirable<lb/>sux résitances, aux réformes nécessoires, etc<lb/>etc. Oa dira que c'est pour arriver à tout cela qu<lb/>l'ombre du coogrès futur. Il me parait bien dit<lb/>don du nouveau ministre, qu'en l'état des choses</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>et M. Benedeti, l'une et loutre, dit-on, doirent</p>
+        <p><lb/>lantaisie, elle ne veut d'armée que juste ce qu'il<lb/>peosera el agira comme la Prusse, elle pourra<lb/>ene <lb/>ente reul</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

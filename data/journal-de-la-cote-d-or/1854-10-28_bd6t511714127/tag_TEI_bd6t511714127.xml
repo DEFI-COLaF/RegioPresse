@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511714127</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1854-10-28">1854</date>
+          <idno type="ARK">bd6t511714127</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511714127</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.5"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.4"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.1"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>trique, on regarde comme positif que le feu a été ouvert le<lb/>17 contro Sébastopol. Le gouvernement publie lui-même<lb/>au Moniteur la dépêche d'originé russe qui constate ce fait,<lb/>et les dépèches offlcielles de Sébastopol qui allaient jus-<lb/>qu'au 15, et qui annonçalent qu'en effet l'attaque aurait<lb/>nieu le 17. Les officiers de génie peuvent dès-lors savoir<lb/><lb/>presque mathématiquement combien de jours la ville pour¬<lb/>ra résister, et Pon voit, d'apres une dépéche de notre char-<lb/>gé d'aflaires à Thérapia que l'on comptait sur une prompte<lb/>reddition de la place. "Cette dépêche porte que les deux<lb/>flottes pourraient prêter leur concours aux troupes de terre<lb/>et êire employées utilement sur un point important. Il sem-<lb/>blerait, d'après la dépêche russe, que ce point était le fort<lb/>mort, était le comman-dant de cette forteresse. Ainsi, P'atta-<lb/>que aurait eu lieu du coié du midi par les troupes de terre,<lb/>et les flottes suraient fait diversion en bombardam, du cò-<lb/>té de la er, le fort Constan, j se truie ant nord de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p rend="labelled"><lb/>, 15 octobre. Nons avons on.<lb/>blait pas nous attendre sur ee puiut, n'a pas inquiité ce travail,<lb/><lb/>que nous poursuirons ectivement. J'espère que nous aurons, a-<lb/>près-demoin 15, solxante-six pièces en batteric. Depuis le 10 ou<lb/>mais sans aucun succès. Nos pertes sont à peu près nulles. Lex<lb/>travoux de l'armée anglaise marchent parallèlement avee les nò-<lb/><lb/></p>
+        <p><lb/>donne une consistance officielle et historique à un bruit<lb/>ment où fut résolue l'expédition de Crimée, on disait que<lb/>les officiers supérieurs chargés de diriger et d'exécuter cette<lb/>ditficite opération n'étaient pas d'accord, et on ajontait qu'un<lb/>ordre parti de Paris avait fait cesser tontes les irrésolu-<lb/>tions. L'empereur qualifie de timides avis ceux qui tendaient<lb/>a l'ajournement. Cela prouve qu'il ne s'y associait pas.<lb/><lb/><lb/>Avouons que jusqu'à présent la facilité avec laquelle s'est<lb/>ópéré le débarquemenf, la victoire d'Alma et les commen-</p>
+        <p><lb/>contre les neutres, et particulièrement contre la Prusse. La<lb/>France et l'Angleterre ont mis en mer des flottes nombreu-<lb/>ses pour bloquer la Russie dans tous ses ports et paralyser<lb/><lb/>son commerce maritime; mais la Russie élade le blocus en<lb/>russe écoule ses marchandises et ses produits par les ports<lb/>prussiens de Mémel et de Stettin. Le Tines relève aujour-<lb/>d'hui à son tour le dommage que nous cause le transit prus-<lb/>ci quelques-unes des réflexions du Times: « Tant que la<lb/>» minents services. Les mesures à prendre scraient des ac-<lb/>» litiques très-graves. Nous ne savons ce qu'on fera ; mais<lb/>« dans quelques mois, dans quelques semaines peut-être, la</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.4">
+        <ab><milestone unit="column" n="2"/><lb/>-</ab>
+        <p rend="labelled"><lb/>dans l'ordre impérial de la Légion d'honneur parmi les militaires</p>
+        <p rend="labelled"><lb/>pense de</p>
+        <p rend="labelled"><lb/>ces jours derniers sur la sitoation du siége de Sébostopol. On par-<lb/>lsit de sorties désespèrées faites par les assiègcants et de pertes<lb/>considérables essuyees tantôt par les Françai, et tantot par les<lb/>Anglais. Il est inutile d'entrer dons des détails sur ces bruite, qui<lb/>sont hearcusement démentis de la manière la plus cotégorique<lb/>par la dépéche de M. lo générol Cantobert, qui annonce que les<lb/>efforts des assiégés ont produit peu d'effot, et n'ont pas empéché</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>fotte ungfo françstsex commence une reconnsisanee le long des<lb/>côtes, au sud d'Odessa, et a bombardé tous les camps etlestrou¬<lb/>pes russes qu'il a pu apercevoir, de manière que les renforts<lb/>russes qui se rendent en Crimée ont été obligés, de quitter le¬<lb/>routes du bord de la mer pour passer sur les chemins plos diffi¬<lb/>oiles de l'intéricur. Cette nouvelle a one grando importance; cat<lb/>une arméc ne marchant ni sans vivres, ni sons artillerie, ni sans<lb/>bagages, la rejeter sur de mauvaises routes, c'est lni porter le</p>
+        <p rend="labelled"><lb/>conclure avec MM. Emile Pereire, etc., consiste, lo dans la con-<lb/>cession du chemin de fer du Nord ou de Bohéme, de la frontière<lb/>de Saxe par Prague à Brunn et à Ollmũtz; 20 du chemin de fer<lb/>du Sud-Est au chemin de fer central de la Ilongrie; 3o du che¬<lb/>min de fer d'Oravieza à Baressh ou des mines de houille du Banat<lb/>a Danube. Ces concessions sont faites pour 93 ans. Ces chemins<lb/>sont exploités en ce moment sur uno longueur de 980 kilomèties,<lb/>et en construction sur 112 kilomètres seulement. Pour opérer la<lb/>janetion de Temeswar au Danubo, il y aure 83 kilomèties à cons<lb/>truire par la compaznic, ce qui complêtera un cn emble de ligues</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>dehoufle de Beandeiseh, en exploition, á quelques Kilomeires<lb/>de Bohéme et de Prague : plus une mine de ligoite ; 20 une su-<lb/>perficie de 30 à 40 kilomètres de Boléme et de Pragoe, de 30 á̀<lb/>40 kilométres carrés, à cholir dans le bassin houiller de Funſkir¬<lb/>chen; 30 les propelétes infiist ielles et do maniales de l'Eiat dans<lb/>la province du banat de Temeswar, comprenant un bassin honil-<lb/>ler en aotivité, et refièes au Danube par le chemin d'Oraviezaa<lb/>Barcash ; une usiae à fer et d'importantes annexes, ateliers de<lb/>constraction de machinies, fonderie de canons prodnisant acturl-<lb/>jement 5 à 6,000 tonnes de fer; enfin 120,000 hectares de forets<lb/>et de tercains propres à la culture. Le prix de l'achat est fixé à<lb/>200 millions. Le gouvertement garantit un minimuin d'intèt et<lb/>de 5 pour cent pendant toute la dorée de la concession. Le com¬<lb/>pagnic est exempte de tout impot sur les mines, usines et proprié-<lb/>tés poudant 30 ans, des droits de donanes sor les tails étrangers<lb/>qu'elle introduira pesdant cinq années pour son usagé, et des<lb/>droits de donane sur unc valcur déterminće du matériel d'explos-<lb/>ration. Le prix d'acquisition est payable en trois années sans io-</p>
+        <p rend="labelled"><lb/>Paris d'eutres dépéches que la dépéché annoncent l'ouverture du<lb/>fen contre Sébostopol. C'est dans la nuit du 16 sú 17 que le lou<lb/>de toutes les batteries aurait commencé contre la pla ec. Mais, le<lb/>15, il ávait été fait des essais de tir par l'escadre alliée et par les<lb/>batteries anglaises, essais qui avoient bieniot été interrompus<lb/>pour ouvrir un fcu simultané. On ossure qu'il resofte des rop-<lb/>ports de P'artillerie et du génio qu'ils comptoi ent raier en &amp; jours</p>
+        <p rend="labelled"><lb/>vous le savéz, la douleur qui vous oppresse. Le moréchul s'étai<lb/><lb/>associé à ma cause du jour où, quittont l'Afrique pour prendre<lb/>le portefeuille de la guerre, il concouroit à rétablir Pordre et<lb/>P'antorité dans ce pays. fl a associé son nom aux gloires militoires<lb/>le jour ou, se décidont à mettre le pied en Crimée après de timi-<lb/>des avis, ll gagnait, avec lord Raglan, la botaille de l'Alma, et<lb/>frayait à noire rmée le ce</p>
+        <p><lb/>des considérables de Tariares se sont réunies en Crimée;<lb/>elles saccagent et détruisent les maisons de campagne rus-<lb/><lb/>ses. Les Russes avouent que la popuiation tartare leur est<lb/>tellement hostile, qu'ls ont été obligés d'arrêter 2,000 per-</p>
+        <p><lb/>a été ordonné aux antorités de Cadix de former une co-<lb/>lonne volante destinée à rétablir l'ordre dans diffétentes<lb/><lb/>populations de cette province, et à y organiser la milice na-</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>sont pas satisfaisantes, et qu'il y a eu dans quelques-unes<lb/>des désordres plus ou moins graves. J.-B.-Is. Vincent.<lb/>eu lui un smi dovoué dans les épreuves dilfienes, comme la Prance<lb/>perdu en lul un soldat toujours prét à la servir au monient du<lb/>dangér. Sans doute tant de titres à la reconnsissance publique<lb/>et à la mienne sont impuissants à adoueir une douleur comme la<lb/>rôtre, et je me borne à vous sssurer que jo reporté sur tous et<lb/>sur la famille du muaréchal les sontiments qu'il m'avoit inspirés.</p>
+        <p><lb/>Le conseil d'Etat vient d'étre saisi par ordre de l'empereur d'un<lb/><lb/>projet de loi qui accorde à madame la maréchale de Ssint-<lb/>Arnaud une ponsion de 20,000 francs à titre de recompense fa¬</p>
+        <p rend="styled"><lb/>Le chargé d'affoires de France à S. Exc. le ministre des affaires</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>l'autre anglais, arrivent de Constantinople venant de Crimée; ils<lb/>apportent des nouvelles de Sébastopol du 15. Il paroissait certain<lb/>que le fen de toutes nos batteries serait ouvert le 17; les deux<lb/>floutes devaient prétor leur concours aux troupes de terre, et il<lb/>y avait tout licu de croire que les vaisacaux pourraient étre em¬<lb/>ployés utilement sur un point important. On ne doutait pas que<lb/>la place ne fût promptement réduite par la puissance de notre<lb/>actillerie. La situation générale étoit très-satisfaisante, et l'état</p>
+        <p rend="labelled"><lb/>Kénitsch á la lésation runse de vienne, daté de varsovie du 24,</p>
+        <p rend="labelled"><lb/>Les alliés ont ouvert le feu pa, L'amiral Kornitoff est<lb/>brc. Les Russes ont perdu 500 emmes. Lamiral Koroiloll e </p>
+        <p><lb/>ambassades de France et d'Angleterre à Constantinople, la Porte<lb/>pris des mesures pour mettre on terme au commeree des es¬<lb/>claves dans la mee Noire. Deux firmans émanés de l'antorité sou-<lb/><lb/>veraine prescrivent de ne négliger sucun effort pour atteindre<lb/>mandant en chef de l'armée de Batouni pour lui enjoindre de sé-<lb/>vir énergiquement contre quiconque se livrerait, en Georgie et</p>
+        <p><lb/>noupes ottomanes ò Ibroils, sous les ordres de Sadyk-Pacha,s<lb/>composait, le 16 de ce mois, de neuf bataillons d'infanterie, troix<lb/>batteries d'artillerie et treize escadrons de cavaletie, en tout;<lb/>7,000 hommes et 24 canons. Les avant-postes russes sont ton¬<lb/>jours á Matchin, Isatchka, Babadagh et Tultcha; la division Ou-<lb/>chakoff, avce quatre régiments de Gosaques, les généraux Luders<lb/>et Soutanof, avec une division d'infanterie et deox régiments de<lb/>cavalerie, occupent Ismail et Kilia. Lo générol Engehoit est éta-<lb/>bli à Reni et à Vadoul-Isoki, avec une division d'infanterie et un<lb/>régiment de hussords. Le général Dannenberg étoit à Belgrade.<lb/>prè, d'iemoil, arce 20,000 nommes du le corps. Le reste de cc<lb/>corps d'araiée est échelonné sur les hords do Pruth. En tout, il y<lb/>a en Beesarabie 65,000 hommes et 180 canons. Le quartier géné-</p>
+        <p rend="labelled"><lb/>police de Paris depuis plusieurs sic̀cles, esquisse rapidement l'or¬<lb/>ganisation des policemon de Londres, qui doivent servir à pen<lb/>près de type à nos 3,000 nouveaux sergents de ville. Dans un ar¬<lb/>tiele nécrologique sur Mgr Olvier, évèque d'Bxreux, le Journal<lb/>dez Débeis signale la baine du parti ultramontain et des adhé<lb/>rents de ce parti dans l'Bure. Gette haine se serait manifostée par<lb/>un éloignement systématique do chef́ du diocèse pendant tonte<lb/>sa maladie et mème à l'heure de se mort, à cause du gellicanis-<lb/>me de l'ancien curé de St-Roch, é ève de Mge Alfre, l'archevéque</p>
+        <p rend="labelled"><lb/>Camille Jordan, a jugé le 20 octobre huit prévenus de société se-<lb/>crète, ouvriers en soie, forgerof, tourneors ou cordonniers, qui,<lb/>pyant appartenu aux sociétés de la Chorbonnerie, des Droits de<lb/>l'homme et des Voraces, avaient réorganisé en septembre dei-</p>
+        <p><lb/>et devait se réunir entre l'lle-Barbé et Sathonay, dans fnie geotte<lb/>connue sous le nom de Grofte du Christ, le landi 17 septembre.<lb/>à la tombóe de la nuit. La police, exactement informée des rén¬<lb/>nions, avait porté aux alentours un inspecteur de police et deux<lb/>agente. Plusicurs de ces individue furent arrètés. Sur l'au d'eux.<lb/>nommé Ollier, qui étoit considéré commo le chef, on trouva : 10<lb/>uno écharpe rouge et noire, portant: d bas le gouvernement du<lb/>traitre! Vioc la république européennet 20 trois doubles boutons<lb/>rouges en cuivre, avce faveur rouge et noire, adoptés comme si-</p>
+        <p><lb/>. mende sclee</p>
+        <p rend="labelled"><lb/>palais de l'Insſitot, sous la présidence re M. Combes, la séance<lb/>solcanelle et annuelle des cinq scadémies de l'Institot de France,<lb/>en présence d'un auditoire nombreux. Ontre le rapport du pré¬<lb/>sident, oua entendu une lectore de M. Charle, Lenormand sur la<lb/>découverte d'un cimetière mérovingien à Chapelle-Saint-Bloi, dé-<lb/>partement del'Eure; une notire par M. Franck sur Thomas Morus,<lb/>savio et sesdoetrines; noc épttre à Clio, en vers, par M. Vioanét;</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>grande partie parie déportement de l'Ain, et sont destinées aux</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>»Le premier aurait pour olijet le dogone important du péco</p>
+        <p rend="labelled"><lb/>i, anjourd etsociles du rationlisms bumaoirc</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>la mère de Dicu, scule entre tous les enfants d'adam, a été pré¬<lb/>servéo du péché d'origine. Quelsera l'objet précis de ce sccond<lb/>décret? Scra-co de définir comme article de foi la croyance laissé<lb/>jusqu'ici à la piété des fideles, on sentement de déclorer que cette<lb/>croyanco est un point de lo doctrino de l'Eglise. Nos informatian»<lb/>ne nous disent rien d'assez positif à eet égard pourque nous nous</p>
+        <p rend="labelled"><lb/>d'Alma ni sigles ni drapesux. Unc honne raison de ceite singula¬<lb/>rité, c'est quelles Russes n'avaient ni étcadards ni signes de ral¬<lb/>liement quelconques à cetto bataille. Chaque régiment des trou¬<lb/>pes alliées avait, oupcontrairo, son drapeau porté vaillamment<lb/>au plus fort de la melés, et qui trop souvent servoit de point de<lb/>mire aux meilleurs tircurs de P'ennemi. Un scul régiment an¬<lb/><lb/>glais, le 250; n'a pas eu moins de vingt sous-officiers tués ou</p>
+        <p rend="labelled"><lb/>Noire, faire voir Athènes à tous ses soldats, et montrer, en méme<lb/>remps, tous ses soldits à Athènes. Lo 9 octobre, la brigade entiè-<lb/>re, aveo son ortilleric, ses bagages, outils et effets do campement,<lb/>réunie au régiment anglais, a fait une marche vers athènes. Tou-<lb/>tes ces troupes, dans le meilleur ordre, dans la plus belle ténue,<lb/>musique et drapcoux en tète, ont foit lè tour do la ville, passé<lb/>devant le palais du roi, et fait une halte de deux heures sur le<lb/>platcau où se trouve le potit templé de Thésée. Touto la popula¬<lb/>tion de la ville était dans la rue ou aux fenétres. Nos troupes ont<lb/>été accueillies partout avec sympathie, et aussi avre étonnement:<lb/><lb/>Les imaginations grecques, qui vont très-vite, veulent que notre<lb/>corps expéditionnnire représente huit ou dix mille hommes; mo-<lb/></p>
+        <p rend="labelled"><lb/>certaines du sort de sir Jobn Branklin et de ses compagnons ;<lb/>elles ne laissent plus aucun donte quant à la fin malheureuse ee</p>
+        <p><lb/>laisser de doute sur le sort des malheureox navigaicors de l'Ere-<lb/>bus et du Terror. Les débris des équip ges paraissent avoir suc-<lb/><lb/>combé aux souffrances de la faim après la destruction de lours na-<lb/>vires, dans le printemps de 1850, sur la côte américainr. On<lb/>acquis des B'quimaux divers objets qui ont incontestoblenrent</p>
+        <p><lb/>gravés ces mots : a Sir John Franklin, &amp; et plusieurs cuilleres <lb/>fourchettes portant les initiales de divers officiers des navires</p>
+        <p rend="labelled"><lb/>se tenir prét à morchier 48 heures après en oroir requ lordre.<lb/>Après-demain tout le reste de l'armee autrichienne sera mis sur</p>
+        <p rend="labelled"><lb/>Le Messager du Nidra reçu de texte do pocamation au<lb/>gene Cnrober, lorsqull is son comm ent. Voici c</p>
+        <p rend="labelled"><lb/>honneur d'étre votre général en chef augmenteraient pour moi le<lb/>poids de cette tache, si le concours dévoué de tous ne m'était as-</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>torique que nous accomplissons sur eette terre lointaine, vous y<lb/>apporterez, chacun dans votre sphère, et aveo le dévonement le<lb/>pue abssu, la part d'oction qui mest indispensable pourto mener</p>
+        <p rend="labelled"><lb/>ulovord menţant duvate</p>
+        <p rend="labelled"><lb/>qui vous attendent; mais n'oubliez pos que l'intrépide maréchal<lb/>qui fut notre général on chef les a préparés par sa persévérance<lb/>à organiser la geande opérotion que nous exécutons, et parila</p>
+        <p><lb/>ment du Loi, à quelques lienes du village qui donna lejour a<lb/>Murat. Il entra à l'école de Saint-Cyr au mois de novembre 1826, et<lb/>en sortit Hons l'un des premiors rauge, après deux années d'étu-<lb/>des laboricuses. Il a pasté en Afrique, en 1855, et s'y ett distingué</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>sulte des rapporis de la police qu'il existe à Dijon des éta-<lb/>blisse pents de jeux de quilles, dont quelques-uns, très-fré-<lb/>que les, sont ouveris tous les jours à des gens qui vont y<lb/>pe dre le fruit de leur travail, au détriment de leurs familles,<lb/>et qu'il n'est pas sans exemple que des repris de justice y</p>
+        <p><lb/>ces jeux, qui détournent les ouvriers de leurs travaux de<lb/>sont u<lb/>la semaine, et qui, au lieu d'être un délassement, sont ane</p>
+        <p><lb/>1837, srticles 10 et 11; et Particle 471 no 15 du Code</p>
+        <p rend="labelled"><lb/>Art. tor. Il est défendu aux maitres d'étabes de<lb/>jeux de quilles existants à Dijon d'y faire jouer les je</p>
+        <p><lb/>nera lieu au retrait des autorisations accordées à ceux qui<lb/>tienuent ces jeux sans débiter de boissons, et à la fermetu-<lb/>ssements de ceux qui les liennent et sont en mé-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>riate de l'exposition universelle nous<lb/></p>
+        <p><lb/>«Au moment où va commencer le trovoil le plus important des<lb/>comités départementaux, — l'examen, c'est-à-dire l'admission ou<lb/>le rejet des artieles présentés pour l'exposition universelle, — je<lb/>crois utile de vous rappoler les dispositions essentielles adoptées<lb/>à es sujet par la commission impériale, et les principes généraux<lb/>qui doirent diriger les comites dans l'accomplissement de leurs</p>
+        <p><lb/>trie française a obtenu à l'exposition universelle de Londres, en<lb/>1851, de brillants sueeès et peu de mécomptes, c'est : io parce<lb/>qu'elle était genéralement représentée par l'élite de ses fabriconts;<lb/>20 parco que le jury central d'admission avait procédé avee ri-<lb/>gueur, et n'avait admis que des objets capobles de latter avec<lb/>curs similaires étrangera; do enfin, parco que la place restreinte<lb/>occupée par la Prance avait readu nécossaire un second choix</p>
+        <p><lb/>mité, ovoit permis à ses comités locaux d'accepter avec facilité<lb/>les produits présentés; de là est résultée une moyenne générale</p>
+        <p><lb/>changer, si les comités départementaox n'apportaicnt pas la plus<lb/>grande sévérité dans leur examen. Ils y seront d'ailleurs forcés<lb/>par l'impossibilité où se trouve la commission impériale d'accor¬<lb/>der plus du tiers environ de l'espace demandé par les exposants</p>
+        <p><lb/>sensation, so própare aveo la plus grando activité à rép</p>
+        <p><lb/>gique, la Hollande, les Etats.Unis, tous les pays enfin avec les-<lb/>teurs les plus renommés à venir les représenter dignement au</p>
+        <p><lb/>garde de s'offaiblir en admettant sù concours des candidats trop<lb/>nombreux et plus hardis qu'hobiles. C'est aux comités département<lb/>naux qu'il appartient de souvegarder l'intérét national, en usant<lb/>avec fermeté de leur droit de rejeter et d'admettre. L'espace ré¬<lb/>servé aux exposants français sera bien suffisant, si les comités éli-<lb/>minent avec soin tout ce qui ne mérite pas d'y figurer, c'est-à-<lb/>dire ce qui ne se distingue pas par une qualité essenticile, com-</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>l'onvrier; unc utilité évidente; unc nouvcauté d'invention ou<lb/>d'application d'une mutière première, ou d'un principe déja con-<lb/>nu; la supériorité de gout et d'exéention; l'importonce de la fa-<lb/>brication; en un mot un progrès quelconque de la science ou de</p>
+        <p><lb/>que les fabricants, les prodacteurs et les invonteurs, Après avoir<lb/>l'exomen des produits. Ils évinceront avec sévérité ce qui aurait<lb/>le caractère d'un assortiment. Ainsi, pour juger d'unc étoffe, d'un</p>
+        <p><lb/>sent trouver place à l'exposition universelle, sont les collections<lb/><lb/>de modèles, d'instruments, d'ontils, de procédés, d'échantillons<lb/>de produits, de matières, d'étoffes présentant au publie l'histori.<lb/>que instructif et complet d'une industrie ou d'un commerce. Je<lb/>citerai, commo le epécimen le plus remarquable en ce genre,<lb/>l'exposition faite à Londres, par la ville de Liverpool, d'anc col¬<lb/>lection d'échanillons des prodoits et des morchandises qu'elle re-</p>
+        <p><lb/>ares, ca 1851, par les expositions collectives de plusicurs bran¬<lb/>ches de l'industrie française et étrangère, notamment par les fa-<lb/>briques de Lyon, de Mulhouse, par les armuriers de Paris, por<lb/>les fabriques de rubaos de Balc, et de soieries do Zurich, etc. Je<lb/>vous cagage ò recommander ce mode d'exposition aox fobricanis<lb/>de votre localité exerçant la mème industrie : d'est le plus con¬<lb/>venable sous tous les rapports. Il est plus attrayant pour les visi-<lb/>teurs, plus pratique et plus commode pour l'appréciation et lo<lb/>jugement des jurés; il évite beaucoup de doubles emplois, écono-<lb/>vidustité, il grandit l'effet de l'ensemble, et augmente ainsi lc-</p>
+        <p><lb/>saires au rapport que la commission vous a chargé de lui trans-<lb/><lb/>mettre, pour lui sigoaler les scrvices rendus à l'agriculture età<lb/>uirie pordesces poa, des contremares, des<lb/>me temps débitanis de boissons, sans préjudice des autres</p>
+        <p><lb/>la stricte exécution du présent arrêté, qui, contenant règle-<lb/>ment permanent, sera soumis á l'approbation de M. le<lb/>préfet de la Cote-d'Or, et ensuite imprimé, publié et affiché<lb/>dans les lieux accoutumés de la ville, afin qu'il ne puisse en</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_hat_0.5">
+        <p><lb/>e rons foire pat dobo resareture do hesire de role vile,<lb/>qui sura licu, sous ma direction, à partir de dimanche prochafal</p>
+        <p><lb/>comique), je ne me sois pas dixsimulé les difficultés que je pour¬<lb/>rais rencontrer à uno époque aussi tardive. J'espère cependant a-<lb/>voir réussi à composer unc troupe digne de vous étre présentee,</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>compris, et que l'on me tiendra compte des obstacles sans nom-</p>
+        <p><lb/>ne pas vous laisser aporcevoir la briéveté du temps qui m'étoit<lb/>accordé, et j'ai l'avantage d'étre connu de vous depuis trop d'an-<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.1">
+        <p rend="labelled"><lb/>éziscur génerol. Guertin, régisour parlant au public. Devilĺ,<lb/>bibliothécaire. Moogin, second régissceur. Leppel, inspecteur char-<lb/>gé des abonnements. Pertuy, buraliste. Prochot et Boucher, pein-<lb/>tres décorateurs. Jossot, comptable. Moe Rousscau, contròleuse<lb/>en chef. Theuret, costumier. Crouen, souffleur. Barrié, chef́ ma-<lb/>chiniste. Carelet et Debillemont, coiffeurs. Joseph, contròleur.</p>
+        <p><lb/>ténor. Lemercier, des Philippe. Nellat, première base. Vilhel, ba-<lb/>conde basse, première au besoin. Devillé, Laruette. Constant<lb/>Guyot, jeune Trial. Lambert-Dunoyer, des Moreau-Sainti, troi¬<lb/>sième ténor. Denizol, des ténors comiques. Lemay, coryphée té-<lb/>nor. Cardarelli, idem. Mougin, des troisièmes basses et grand co-<lb/>ryphec. Won-Hall, coryphéo bosse. Arbelot, chef d'attoque, taille.</p>
+        <p><lb/>mière Dugazon, jeune chanteuse. Victorine Arelle, deuxième chan¬<lb/>teuse, jeune mère Dugazon. Cullerre, première duègne. Devillé,<lb/>seconde duègne. Valdeiron, seconde Dugazon. Godefroy, idem.<lb/>Alexandriae, ròles de convenancc. Marie Thibaut, Coryphéc. An-</p>
+        <p><lb/>jeune premier, jeuno premier role. Lambert-Dunoyer, second et<lb/>premier amoureux. Guerrin, gronds raisonneurs et troisièmes<lb/><lb/>ôles. Tourillon, premier comique. Devillé, comique marqué et<lb/>los financiers. Constant Guyot, jeune comique. Denizot, des pre-<lb/>miers et seconds comiques. Vilhel, roles de convenance. Arbelot,<lb/>des seconds et troisièmes comiques. Mougin, grande utilité. Car¬<lb/>darelli, utilité. Lemay, utilité. Van-Hall, utilité —Mmes Victorine<lb/>Arelle, premiers rôles. Julis, jeunes premiers rôles, forte jeune<lb/>première. Faigle, jeune première et des Déjazet. Valdeiron,<lb/>amoureuses et soubrettes. Godefroy, ingénuité. Collerre, pre-<lb/>mière duègno, et des premiers roles marqués. Devillé, deuxième<lb/>duègne et des mères nobles. Morle, troisième amoureuse, jeunes</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>sion pour les examens de LICENCE mardi 7 novembre 1854,<lb/>matin. M. les candidats sont prévenus que le nouveau ta-<lb/>rif d'examens ne sera en vigueur, pour ce grade comme</p>
+        <p><lb/>en septembre, se fait sentir en octobre. Après de belles et<lb/>chaudes journées, nous subissons, depuis quelques jours,</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>manière suivante: M. Pissandier a succédé à M. de Sue<lb/>celle de rhétorique ; — M. Clavel à M. Moncourt à celle de<lb/>seconde; — et M. Soebnée à M. Lescœeur à celle de troi-<lb/>sième. — M. Russet jeune est nommé deuxième répétiteur</p>
+        <p rend="labelled"><lb/>Seurre, dans une maison appartenant à Mme veuve Remy.<lb/>De prompts secours ont heureusement arrêté le feu avant<lb/>qu'il n'ait gagné les granges remplies de paitle et de four</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_hat_0.6">
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_mwl_0.9"><lb/>éréales et de toute antre substence (oinense servant a<lb/>des córéales et do toute autro substance farincuse servant f</p>
+        <p rend="labelled"><lb/>de ſer, pavigation intéricure, mécanique appliquee, hydrau<lb/>ngricolo, géologie, droit administratif, économie politique. Le.</p>
+        <p rend="labelled"><lb/>cs roprése ets belzes sont conroqués pou le aorenire</p>
+      </div>
+    </body>
+  </text>
+</TEI>

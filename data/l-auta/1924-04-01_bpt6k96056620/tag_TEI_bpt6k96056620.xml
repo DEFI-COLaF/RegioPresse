@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k96056620</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1924-04-01">1924</date>
+          <idno type="ARK">bpt6k96056620</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k96056620</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.6"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pap_0.6"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_pap_0.6">
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_pap_0.6">
+        <div ana="#swadesh-fr_fr_0.9">
+          <pb facs="0001.xml"/>
+          <fw type="runningTitle"><lb/>NOUVELLE SÉRIE No 66</fw>
+          <dateline><lb/>AVRIL 1924</dateline>
+          <p rend="heading"><lb/>Que bufo un cop cado mes<lb/>ORGANE DE LA SOCIÉTÉ</p>
+          <p rend="heading"><lb/>LES TOULOUSAINS DE TOULOUSE</p>
+          <p><lb/>LA RÉUNION GÉNÉRALE MENSUELLE AURA LIEU LE SAMEDI 12 AVRIL<lb/>à 20 heures 45 au siège social. 6 rue Saint-Jean (Carmes)<lb/>Conférence de M. de GÉLIS, Mainteneur des Jeux-Floraux.</p>
+          <p rend="heading" ana="#zabanshenas_nrm_0.6"><lb/>Les Pyrénées dans la littérature française.</p>
+          <p ana="#swadesh-fr_poit-1241_0.6"><lb/>LE.DIMANCHE 13 AVRIL, VISite de l' EXPOSITION DE POUPÉES ORGA-<lb/>NISÉE PAR L’ORPHELINAT NATIONAL DES P. T. T., SOuS la direction<lb/>de M. J.-R. DE BROUSSE.</p>
+          <p><lb/>Rendez-vous à 10 heures du matin, au Palais des Arts, Quai de<lb/>la Daurade.</p>
+          <p rend="heading"><lb/>La Vie de la Société</p>
+          <p rend="heading"><lb/>RÉUNIONS</p>
+          <p rend="labelled"><lb/>15 mars 1924. – M. J.-R. de Brousse, fait une causerie sur</p>
+          <p><lb/>L'histoire anecdotique des Jeux-Floraux, d'Armand Praviel<lb/>Le conférencier donne un aperçu rapide de l’action générale<lb/>menée par M. Armand Praviel particulièrement sur le terrain lit-<lb/>téraire et régionaliste, action qui se trouve attestée par de longues<lb/>années de collaboration à des revues comme l'Ame Latine, Le Cor-<lb/>respondant, La Revue Hebdomadaire, etc. Tour à tour poète,<lb/>journaliste, romancier, il a donné des volumes de vers, des articles<lb/>de critique et des reconstitutions passionnantes de diverses affaires<fw type="digitisation-artefact"><lb/>allica.bnf.f/Assciation e Toulousans e Tou</fw></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

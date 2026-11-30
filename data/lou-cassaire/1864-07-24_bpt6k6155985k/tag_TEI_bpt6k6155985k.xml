@@ -1,0 +1,697 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Cassaïre</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k6155985k</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Cassaïre : eis bouèneis pèços prouvençalos et à tout escrit francès sur la Prouvençou / [dir. Marius Feraud]</title>
+          <publisher>M. Feraud (Marseille)</publisher>
+          <date when="1864-07-24">1864</date>
+          <idno type="ARK">bpt6k6155985k</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k6155985k</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_cat_0.9"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lat_0.9"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lin_0.8"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_yor_0.6"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0002.xml"/>
+        <milestone unit="page" n="650"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <lg>
+          <l><lb/>Li coupariaz la chiquo, et, s'an lou feou gastad</l>
+          <l><lb/>Saupriaz leou leis guarir de sa marridetat.»</l>
+          <l><lb/>Double ventre de moungeo à dounc que fau que fagui?</l>
+          <l><lb/>Li dieou, per m'en tirar, m'ounte fau que m'embragui ?</l>
+          <l><lb/>— M'ounte fau s'embraguar? mountaz, fez li de trin,</l>
+          <l><lb/>Creidaz, fez d'embaras, citaz chasque vesin,</l>
+          <l><lb/>Parlaz de Buou, de Bouc, de Luc, lou canissaire!</l>
+          <l><lb/>Mouralisaz Babeou, diguaz-li de mies faire!</l>
+          <l><lb/>Et soun home Candid, coumo un ciergi plantad</l>
+          <l><lb/>Vous gramaciera bon de vouestro hounestetat,</l>
+          <l><lb/>Car s'es en pauc vioulent, es emplid de judici,</l>
+          <l><lb/>Cooujissez, per acot, lou jour lou pus proupici.</l>
+          <l><lb/>M'escupi dins leis mans et li dious, cadenoun:</l>
+          <l><lb/>Bouèno mise Paquet cresi qu’avez resoun;</l>
+          <l><lb/>Devez estre quauqu’un quan siaz proupriétari,</l>
+          <l><lb/>Envers vouestreis rentiers siaz au mens Coumissari,</l>
+          <l><lb/>Poudez restablir l'ordre, et dins vouestre interest,</l>
+          <l><lb/>Couuvent de leis mandar d'Endoume à Bucharest...</l>
+          <l><lb/>Quan tont beou jus, à d'hau, lou bousin recoumenço,</l>
+          <l><lb/>Mounti leis escaliers, coumo un home que penso</l>
+          <l><lb/>A restablir la pax et rendre lou bouenhur,</l>
+          <l><lb/>A n'un couble neguad dins l'oundo dau malhur...</l>
+          <l><lb/>L'intri, li diou, l'ami, sabez que vouestro organo</l>
+          <l><lb/>Despueis de ben longs jours mi fa mandar la canno?</l>
+          <l><lb/>Leis vesins nen soun las, lou mounde dau quartier</l>
+          <l><lb/>Creidoun qu'anez campar sonto lou canoubier!</l>
+          <l><lb/>Avez tout espessad: lou mirau, la tarrailho,</l>
+          <l><lb/>Dins lou panier deis uous trobi plus que la paiiho;</l>
+          <l><lb/>La couet de vouestro fremo eme seis faus chevus</l>
+          <l><lb/>Va viou sus leis malouns trouès per trouès estendus:</l>
+          <l><lb/>Aquit sa crinolino, eilat sa pendelotto,</l>
+          <l><lb/>Sa poumado, soun fard, lon taloun d'uno botto!</l>
+          <l><lb/>Que vous soubro dau jour que feriaz tant de vent;</l>
+          <l><lb/>Deis mobles qu'aduguet l'ebenisto Vincent:</l>
+          <l><lb/>Leis avez fach passar per leis mans de Sylvestre,</l>
+          <l><lb/>La troumpeto a vendut per ren vouestre ben estre!</l>
+        </lg>
+      </div>
+      <div type="article-continued">
+        <ab rend="continued"><lb/>porta 30139 personnes dans la ville et 8976 dans la campagne, en<lb/>lout 39115. Mais un témoin auculaire, le médecin Bertrand, n’a¬<lb/>joute aucune foi à ce chiffre officiel qui, selon lui, est bien au¬<lb/>dessous de la vérité. Bertrand pense qu'il faut porter à 50 mille<lb/>le nombre des morts.</ab>
+        <p><lb/>Je crois, au contraire que le dénombrement ne s'écarte pas beau¬<lb/>coup de la vérité, car il fut fait avec le plus grand soin, de mai¬<lb/>son en maison, par les notables de chaque quartier et certifié par<lb/>Ne secrétaire-archiviste de la ville. Quand à Bertrand, il n’inspire<lb/>qu'une médiocre confiance. On lui a reproché bien des inexactitu¬<lb/>des el on a relevé chez lui bien des erreurs. J'estime, en faisant<lb/><lb/>la part de quelques omissions, que le chiffre des morts ne dé¬<lb/>passe pas quarante mille. Or, on lit partout et tout le monde s’ac¬<lb/>corde à dire que la peste de 1720 enleva la moitié des habitants<lb/>de Marseille. Le nombre de 80 mille me parait donc être celui de<lb/>sa population à cette époque.</p>
+        <p><lb/>Les vivants oublièrent bientôt les morts et les choses reprirent<lb/>teur cours ordinaire. Je ne sais trop quel phénomène la nature<lb/>opéra dans ces circonstances, mais il y eut un empressoment ex-<lb/>traordinaire à s’engager dans les liens du mariage. D'un autre côté<lb/>bien des étrangers vinrent remplir à Marseille les vides que les<lb/>ravages du fiéau y avaient faits et toutes les pertes de la popula¬<lb/>tion furent bientôt réparés.</p>
+        <p><lb/>Cette population bigarrée, réunie par le commerce et séparée<lb/>par la concurrence, formait là un bazar bruyant où régnait l'es¬<lb/>prit mercantile, où l'on parlait toutes les langues, où fermentaient<milestone unit="column" n="2"/><lb/>toutes los idées de spéculation et de lucre. En 1740, la muse fa-<lb/>cile de trois voyageurs spirituels esquissa ce tableau</p>
+        <lg>
+          <l><lb/>La fremo que piquaz es per vous la douçour,</l>
+          <l><lb/>Que l'aviaz pas proumes quan li fasiaz la cour?</l>
+          <l><lb/>Disiaz qu'à bord de mar auriaz uno campagno;</l>
+          <l><lb/>Un kiosko à Palama, de bens prochi d'Aubagno,</l>
+          <l><lb/>Uno fermo à Poucion, la vouaturo, un chivau</l>
+          <l><lb/>Et vous fasiaz frisar per courre à soun oustau...</l>
+        </lg>
+        <lg>
+          <l><lb/>. . . .</l>
+          <l><lb/>Quan tout d’un cooup la fremo... Oh ! mai qu'unto ar-</l>
+        </lg>
+        <lg>
+          <l><lb/>rouganto!</l>
+          <l><lb/>Mi mando un cooup de plat, per lou couele m'aganto,</l>
+          <l><lb/>En mi cridant: Bouzias, vieilh marchand d'avaries!</l>
+          <l><lb/>(Dins lou diapasoun deis gens deis pescaries),</l>
+          <l><lb/>Se venez dios l’oustau nous faire la mouralo,</l>
+          <l><lb/>Vous tarounaz pas mau ; nouestro unien conjugalo</l>
+          <l><lb/>Es per, souar et matin, nous dounar de foutrau.</l>
+          <l><lb/>Es lou soulet bouenhur que trouvant dins l'oustau!</l>
+          <l><lb/>Eh ! ben tè que li vouès au parvengud d'arleri !</l>
+          <l><lb/>Au grand moussur rouinat, richas plen de mysteri,</l>
+          <l><lb/>Banqueroutier, fripouns, dur coumo un caraman,</l>
+          <l><lb/>Qu'a fa mourir soun paire un souar en l'embrassan...</l>
+          <l><lb/>N'a pas fenit lou mot, que soun home m'arambo</l>
+          <l><lb/>Sus soun planchier pooussons toqui que d’uno cambo,</l>
+          <l><lb/>Ello eme lou trissoun mi piquo sus lou nas ;</l>
+          <l><lb/>Perque de soun oustau dis que troubli la pax,</l>
+          <l><lb/>Siou tout ensanglantad, leis enfans si nen meloun,</l>
+          <l><lb/>Dous gourinas fenids que la testo mi feloun ;</l>
+          <l><lb/>Per coumble de malhur, toumbi, piqui de cuou</l>
+          <l><lb/>Sus moun ouesse bertrand que mi fa faire l'uou ;</l>
+          <l><lb/>L'ooudour, leis cooups, lou sang mi fan virar la testo,</l>
+          <l><lb/>Dau paquet que teniou n'en aviou ben de resto,</l>
+          <l><lb/>Assagi de souartir, toumbi dins un chambroun,</l>
+          <l><lb/>Ounte mi persegnien à bei cooups de bastoun</l>
+          <l><lb/>Anfin souarli d’aquit zoubad per uno escoubo</l>
+          <l><lb/>Que teniet la femelo en mi fasent la loubo;</l>
+          <l><lb/>Sauti leis escaliers, durbi lou courradou....</l>
+        </lg>
+        <lg ana="#zabanshenas_fr_0.6">
+          <l><lb/>Telles jadis en souveraines</l>
+          <l><lb/>Occupaient le trône des mers,</l>
+          <l><lb/>Carthage et Tyr, puissantes reines</l>
+          <l><lb/>Du commerce de l'univers,</l>
+          <l><lb/>Marseille, leur digne rivale,</l>
+          <l><lb/>De toutes parts, à chaque instant,</l>
+          <l><lb/>Reçoit les tributs du Levant</l>
+          <l><lb/>Et de la rive orientale.</l>
+          <l><lb/>Vous y voyez chaque matin</l>
+          <l><lb/>Le Hollandais, le Levantin,</l>
+          <l><lb/>L'Anglais sor'ant de ses demeures</l>
+          <l><lb/>Où le laboureur, l'artisan</l>
+          <l><lb/>N'ont jamais vu qua re fois l'an...</l>
+          <l><lb/>Là tont esprit qui veut s’instruire</l>
+          <l><lb/>Prend de nouv.lles notions.</l>
+          <l><lb/>D'un coup d'œil on voit, on admire</l>
+          <l><lb/>Sous ce millier de pavillons,</l>
+          <l><lb/>Royaume, république, empire,</l>
+          <l><lb/>Et l'on dirait que l'on respire</l>
+          <l><lb/>L'air de toutes les nations.</l>
+        </lg>
+        <ab><lb/>La suite au prochain numero.</ab>
+        <ab><lb/>allia./Bibltèue<lb/>at<lb/>Helas! de meis malhurs n'en eri pas au bout:<lb/>A peno ai despassat lon lintau de la pouario,<lb/>Que mi senti bagnad d'uno audour fouesso fouarto.<lb/>Nen preni dous mouceous coulas sus moun habit,<lb/>Ero lou countengut d'en pissadou maudich!!<lb/>Qu creiriet que despueis qu'an reçut la coupio,<lb/>L'accord lou pus parfet regno dins la famio;<lb/>Mi devoun remerciar, mi creire soun bouen Diou,<lb/>Coumpreni qu'ai ben fach, mai plus li tournariou;</ab>
+        <pb facs="0003.xml"/>
+        <milestone unit="page" n="651"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><lb/>SIDI-MAHOMET-BEN-SEBAIOUN.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.6">
+        <head><lb/>Au brave Marius Bourelly.</head>
+        <lg>
+          <l><lb/>Paure Bourrelly, que mi dies</l>
+          <l><lb/>De toun ami Gaut que nous zoubo?</l>
+          <l><lb/>A soun tour aganto l'escoubo,</l>
+          <l><lb/>Piquo dau manche, coumo vies.</l>
+        </lg>
+        <lg>
+          <l><lb/>Dins seis responso, nous adoubo</l>
+          <l><lb/>En archipona; quicho lou pies</l>
+          <l><lb/>Eis Troubaires, li fa la loubo,</l>
+          <l><lb/>Mai leis amuso, eiço voou mies!</l>
+        </lg>
+        <lg ana="#zabanshenas_yor_0.6">
+          <l><lb/>Et ti vouas mai faire Felibre!.</l>
+          <l><lb/>Acò ti regardo, sies libre,</l>
+          <l><lb/>Per iou mi fa ni frech ni caud.</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>Entandooumen crebi dau rire,</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.7">
+          <l><lb/>Et m'empacharas pas de dire:</l>
+          <l><lb/>Un de mai que pito au musclau!</l>
+        </lg>
+        <ab><lb/>BARJOMAU.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>A M. J.-B. GAUT.</p>
+        <lg ana="#zabanshenas_hat_0.7">
+          <l><lb/>Ah! pouèdes li vénir eme ton tétar ſin</l>
+          <l><lb/>Per destouarnar l'aiguetto dau moulin,</l>
+          <l><lb/>Et dire eis Prouvençaus que v'hui sount touteis libres</l>
+          <l><lb/>D'escrieoure en vers, tout coumo leis Felibres.</l>
+          <l><lb/>Pitara pas, lou pei... Vai ! crei-vo, moun chier Gaut,</l>
+          <l><lb/>A Bourrelly, jamai, ta muso fara gau.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.7">
+        <ab><lb/>Mai vaqui qu'un jour, en passan</ab>
+        <ab type="head"><lb/>EPITRE</ab>
+        <ab type="head"><lb/>A Moussu Feraud.</ab>
+        <lg>
+          <l><lb/>Que n'en dises, monssu Feraud,</l>
+          <l><lb/>De noste hon felibre Gant?</l>
+          <l><lb/>Aqueu ei for per la rebrico</l>
+          <l><lb/>E vous l'a coupado, la chico.</l>
+          <l><lb/>Vous esperavia pa'n d'acò:</l>
+          <l><lb/>« Li Felibre ei tout de saco,</l>
+          <l><lb/>Vous disias dedin vost' ideio</l>
+          <l><lb/>E n'i'a pa qu'un qu'a fa Mireio.»</l>
+          <l><lb/>Vous encoucourdavias pa mau...</l>
+          <l><lb/>En frances coume en prouvençau,</l>
+          <l><lb/>Li Felibre an pa la voua fausso</l>
+          <l><lb/>E soun bon en touti li sauço.</l>
+          <l><lb/>Gaut vous a douna' no liçoun...</l>
+        </lg>
+        <lg>
+          <l><lb/>Aqueù n'en ei pa. d'Avignoun.</l>
+        </lg>
+        <lg>
+          <l><lb/>Fasie de ver à touto zurto,</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.7">
+          <l><lb/>Escrivie coume d'autri fan.</l>
+        </lg>
+        <ab><lb/>Source galliea.brn Bibotreque nadenare de Prarce</ab>
+        <ab><milestone unit="column" n="3"/><lb/>MM.</ab>
+      </div>
+      <div type="article-multicol">
+        <head><lb/>Petite Correspondance.</head>
+        <p><lb/>Décidément M. Gaut fait comme l'archevèque de Grenade ; il<lb/>baisse, il est à bout de forces; il a beau se battre les flancs, beau<lb/>leuilleter son dictionnaire pour y chercher des mots à défaut d'i¬<lb/>dées, il n'y trouve que des redites ; il se répète d'une manière dé-<lb/>plorable. Le voici remonté encore une fois sur un de ses dadas<lb/>favoris: Nous sommes, selon lui, un être anonyme; nous avons<lb/>beau signer avec toutes les lettres de notre nom, Marius Féraud,<lb/>gérant du Cassaire, M. Gaut ne croit pas en nous, et s’obstine<lb/>à nous prendre pour un chevalier de ténèbres, ce qui en vérité<lb/>n’est ni poli ni obligeant. Nous n'avions pas voulu jusqu'à présent.<lb/>faire attention à ce singulier moyen qui consiste à nier la person¬<lb/>nalité de son contradicteur et à refuser de lui répondre sous le<lb/>prétexte qu'il ne serait que l'éditeur responsable et non le vérita¬<lb/>ble auteur de ce qu'il écrit.</p>
+        <p><lb/>Mais chevalier lumineux, qui cherchez dans l'œil de votre voisin<lb/>une paille qui n'y est pas, comment n’apercevez-vous pas la poutre<lb/>qui vous éborgne? Si la distinction que vous prétendez faire<lb/>pouvait être admise, ne serions-nous pus bien plus que vous en<lb/>droit de démasquer derrière vous les inspirateurs de votre corres-<lb/>pondance? Oui, derrière vous, champion avoué d’une coterie à<lb/>laquelle vous appartenez, derrière vous qui vous plaignez de n’a¬<lb/>voir reçu que le 4er juillet notre numéro du 26 juin, alors que<lb/>nous vous l'avons envoyé très-exactement le jour du tirage, alors que<lb/>-vous pouviez, dans tous les cas, vous le procurer à Aix mème,<lb/>chez M. Makaire, libraire, où vous savez bien que nous avons un<lb/>dépôt? Ne pourrions-nous pas soutenir, avec la certitude d'être<lb/>dans le vrai, que ce n'ètait là qu'un prétexte maladroit pour vous<lb/>donner le temps de consulter vos seigneurs et maîtres et d'attendre<lb/>qu'ils vous eussent soufflé ce qu'il fallait dire ? Ne comprenez-<lb/>vous pas que vos finesses sont, comme l'on dit, cousues de li<lb/>blanc et que vos subterfuges pour refuser le déſi que nous vons!<lb/>avons posé, ne feront prendre le change à personne?</p>
+        <p><lb/>Le dithyrambe que vous entonnez à nouveau en l'honneur de<lb/>MM. les Félibres et conséquemment en votre propre honneur nous<lb/>est connu dès longtemps ; votre Almanach nous le rabache depuis<lb/><lb/>dix ans : Pierre et Jean sont d'illustres poètes, au dire de Jacques<lb/>et de Joseph, mais Pierre et Jean ne demeurent pas en reste et<lb/>Jacques comme Joseph sont, à leur avis, des poètes non moins<lb/>dignes d'admiration. C'est toujours le mème air: Passe-moi la<lb/>rhubarbe, je te passerai le séné. A vrai dire, ils se valent et sont<lb/>dignes les uns des autres.</p>
+        <p rend="styled" ana="#zabanshenas_lat_0.9"><lb/>Qui Bavium non odit, amet tua carmina Hlaeri.</p>
+        <p><lb/>C'est ềtre fou, selon vous, de ne pas partager ce fanatisme et<lb/>nous mériterions pour punition d'être mis à Anticyre au régime<lb/>de l'ellebore. Mais savez-vous qui fut mis à ce régime,? Un demi-<lb/><lb/>dieu, Hercule, ni plus ni moins. Merci du compliment, savant<lb/>mythologue, bien que nous ne le supposions pas prémédité de<lb/>votre part.</p>
+      </div>
+      <div>
+        <pb facs="0004.xml"/>
+        <milestone unit="page" n="652"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <figure type="decoration"/>
+        <p><milestone unit="column" n="1"/><lb/>Un moment nous avons cru, en lisant votre épître, que nos le-<lb/>çons avaient fructiflé et que vous alliez venir à résipiscence; vous<lb/>disiez ne renier ni Brueys, ni Jean de Cabannes, ni Diouloufet,<lb/>ni d’Astros; vous montriez de l'indulgence pour Coye, pour Ger-<lb/>main et pour Gros, voire mème pour nos poètes vivants. Cela pous<lb/>séduisait et nous étions sur le point de nous écrier à la félibren-<lb/>brenque : Sian touti d,ami, embrassons-nous et que cela finisse!</p>
+        <p><lb/>Mais votre bon mouvement n'a pas duré et nous sommes rede-<lb/>venu sous votre plume aussi peu gracieuse que féconde « des rhé-<lb/>« teurs boursonfflés de fausse érudition; nous cherchons à momi¬<lb/>» fier la sainte poésie sous les bandelettes étroites de nos mania-<lb/>ques paperasseries ; nous sommes des détracteurs podagres et<lb/>- cacochymes, des revenants aux perpétuelles nénies, des vampires<lb/>» qui voudraient placer un squelette décharné à la tête de notre<lb/>ridicule danse macabre, etc. »</p>
+        <p><lb/>Hélas ! qu'avez-vous donc fait aux dieux pour qu'ils vous aient<lb/>condamné à un pareil style? Au lieu de raisons bonnes ou mau-<lb/>vaises, vous nous donnez des figures de rhétorique pour lesquelles<lb/>un écolier de quatrième serait mis en pénitence. Vous enfilez dan,<lb/>une intention malveillante une kyrielie de mots qui ne démon-<lb/>trent que votre impuissance. — Quand même nous serions tout ce<lb/>que vous dites, podagre et cacochyme, revenant et vampire, cela<lb/>ne prouverait rien en faveur des Félibres.</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Vous devez connaître, d’ailleurs, ce mot de la sagesse des na-<lb/>tions: Qui se fâche a tort. Nous ne nous sommes jamais fâché,<lb/>nous. Nous avons peut-être un peu ri à vos dépens et c’est ce qui<milestone unit="column" n="2"/><lb/>vous met hors des gonds. Toutefois c’est en pure perte : Vos pro-<lb/>vocations n'altèreront pas notre sang-froid et ne nous feront pas<lb/>perdre la question de vue. Nous vous avons mis au déſl de citer<lb/>un auteur provençal qui ait jamais employé le baragouin de MM.<lb/>les Félibres; vous refusez de répondre. Quel que soit le prétexte<lb/>dont vous vous étayez, et il vous en fallait bien un, nous prenons<lb/>acte du refus.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Vous ne voulez plus discuter avec nous ; vous faites sagement,<lb/>car si chétif que nous soyons, vous n'êtes pas de taille à soutenir<lb/>la lutte ou, plutôt, c’est votre cause qui est mauvaise, si mauvaise<lb/>qu'il n’y a pas en Provence un homme désintéressé, s'occupant<lb/>ou s'étant occupé de notre vieille langue, qui ne hausse les épau¬<lb/>les au seul nom de cette bouffonnerie, disons mieux, de cette<lb/>mystification qu'on appelle le félibrige. Après M. le marquis de<lb/>Laincel, M Dupuis. M. Artaud, voici venir M. Damase Arbaud<lb/>dont nous avons annoncé l'ouvrage dans un précédent numéro.<lb/>Nous vous avons prévenu que la trinité contre laquelle vous vous<lb/>irritiez s'appelait Légion. Vous n'en douteriez plus si vous saviez<lb/>combien notre polémique nous a valu de félicitations.</p>
+        <p><lb/>Encore un mot avant de finir; nous sommes homme de parole<lb/>et nous avons pour habitude de maintenir et de prouver ce que<lb/>nous avançons. Nous avons écrit que de toutes les manières em¬<lb/>ployées par les auteurs pour orthographier le provençal, celle des<lb/>Félibres était la plus manvaise. Nous prenons l'engagement de le<lb/>démontrer, et lorsque le moment sera venu, nous ne ferons pas</p>
+        <ab><lb/>ource gallica.bnf.fr / Bibliothèque nationale</ab>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>LOU FELIBBE DE LA CAUSSANNO.<lb/>Dòu castèu de Petrarco (Fon de Vaucluso), lou 19 juillet 1864.</ab>
+        <lg>
+          <l><lb/>Davan nosto porto, ie turto</l>
+          <l><lb/>E nous di : V'autri 'scrives ben,</l>
+          <l><lb/>Me mette dedin vosti ren!</l>
+          <l><lb/>E lou recebeian Felibre !....</l>
+        </lg>
+        <lg>
+          <l><lb/>Gaut a 'scri per faire vint libre,</l>
+          <l><lb/>Ei eù que fai lou Memouriau</l>
+          <l><lb/>De z'Ai; si ver soun touti siau.</l>
+          <l><lb/>Ei di plus flame per la proso.</l>
+          <l><lb/>Mando de fioun à boni doso,</l>
+          <l><lb/>S'ei jamai leissa coùssiga</l>
+          <l><lb/>E sa plumo a fa boúfiga</l>
+          <l><lb/>De belleis fès, vosti Troubaire</l>
+          <l><lb/>Qu'a jougnigu din lou Cassaire.</l>
+          <l><lb/>O moun hom e, q’uti brigoun !...</l>
+          <l><lb/>Eu je vai pa à còp d'espaso,</l>
+          <l><lb/>A còp de fusieù. de canoun,</l>
+          <l><lb/>Mai quan lou fio sacra l'abraso</l>
+          <l><lb/>Sa plumo deven un bastoun!...</l>
+          <l><lb/>Prend sa forço din l’escritori.</l>
+        </lg>
+        <lg>
+          <l><lb/>Vole pa vous fa soun istori,</l>
+          <l><lb/>Mai a crea lon Gai sabé</l>
+          <l><lb/>Qu'ero pa de café d'abbè,</l>
+          <l><lb/>Ero pa 'n journau de traverso,</l>
+          <l><lb/>l'avie de ver de touto merço,</l>
+          <l><lb/>De proso eme... de quicon mai,</l>
+          <l><lb/>Aussi i'escriverian jamai...</l>
+          <l><lb/>A publica lou Roumavagi</l>
+          <l><lb/>Di Troubaire. Ei un flame oubragi</l>
+          <l><lb/>Ounte i'a' poundu ce qu'an fa</l>
+          <l><lb/>Li Felibre !... Que beù prefa !...</l>
+          <l><lb/>Eme li ver que legigueron</l>
+          <l><lb/>Tout aqueli que ie vengueron</l>
+          <l><lb/>Per lou Coungré. N'en voulé mai ?</l>
+          <l><lb/>Fague juga’u tiatre de z-Ai,</l>
+        </lg>
+        <lg>
+          <l><lb/>Uno coumedi à plèno feuio:</l>
+          <l><lb/>L'Amour dessous un parapleuio!</l>
+          <l><lb/>Denpiei vint an din li journau</l>
+          <l><lb/>Escrieù francès e prouvençau</l>
+          <l><lb/>E la counei la poulitesso,</l>
+          <l><lb/>Regardas eme q’uto adresso,</l>
+          <l><lb/>Eme que resserco de mot</l>
+          <l><lb/>Plan-planet vous esquio acò</l>
+          <l><lb/>Per que mettignés pa de caire</l>
+          <l><lb/>Sa lettro qu'ei din lou Cassaire!</l>
+        </lg>
+        <lg>
+          <l><lb/>O que Felibre que laqui!</l>
+          <l><lb/>Aqueù n’ei un de bon ami;</l>
+          <l><lb/>Aussi Mistrau e Roumanio,</l>
+          <l><lb/>Aubaneù, nosti-s-engenio</l>
+          <l><lb/>E li Felibre li plus fort</l>
+          <l><lb/>Lou porton touti din si cor,</l>
+          <l><lb/>E m'an di. Tu, de la Causanno,</l>
+          <l><lb/>Que sies pa tan de Pelissanno</l>
+          <l><lb/>Que Piquo-Pebre de Poucieù,</l>
+          <l><lb/>Que Barjomau; que barjes mieù</l>
+          <l><lb/>Que Cabridan-Pamparigousto,</l>
+          <l><lb/>Senso ie 'ntamena la crousto</l>
+          <l><lb/>En tout aqueli-s-escrivan</l>
+          <l><lb/>Que fan de bru coume 'n tavan,</l>
+          <l><lb/>Ie foù ficho 'no bono rousto;</l>
+          <l><lb/>Mai te serves pa dau conteù.</l>
+          <l><lb/>Quand i' auras ben tana la peù,</l>
+          <l><lb/>En signe de reconneissenço;</l>
+          <l><lb/>Davalaras de toun casteù,</l>
+          <l><lb/>Anaras à z-Ai-en-Prouvenço</l>
+          <l><lb/>Porta nosti remercimen</l>
+          <l><lb/>Au bon ami Gaut, que t'atten....</l>
+          <l><lb/>Ce qu'ai fa voulountier. Amen!</l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="0005.xml"/>
+        <milestone unit="page" n="653"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.5">
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <head><lb/>EN DOUARMEN....</head>
+        <lg>
+          <l><lb/>Un rei qu'ero persecuta</l>
+          <l><lb/>Per seis sujets de lout cousta,</l>
+          <l><lb/>Que de plaços li demandavount,</l>
+          <l><lb/>Qu per seis amis, qu per eù,</l>
+          <l><lb/>Un beù jour que si proumenavount</l>
+          <l><lb/>Ensèm, si nen desfaguet leù.</l>
+          <l><lb/>Rescountret dins sa proumenado</l>
+          <l><lb/>Un vieilh capelan que douarmiet</l>
+          <l><lb/>A l'oumbro d'uno baragnado</l>
+          <l><lb/>Tout en pantailhant, car risiet.</l>
+          <l><lb/>Lou rei si viro et dis tout d'uno:</l>
+          <l><lb/>— Degun de vautreis aura ren,</l>
+          <l><lb/>Et coumo dient que la fourtuno</l>
+          <l><lb/>Arribo toujours quand douarment,</l>
+          <l><lb/>Va douni tout à n'aqueù preire!</l>
+          <l><lb/>Aguerount pas l'er de lou creire,</l>
+          <l><lb/>Mais tonteis viguerount, au bout,</l>
+          <l><lb/>Que lou capelan aguet tout.</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Quand de Felibres boueneis-voios</l>
+          <l><lb/>Eu Apt ferount leis Juegs-Flouraus,</l>
+          <l><lb/>Leis gens disient : Es leis chivaus</l>
+          <l><lb/>Que vant courre aujourd'hui, leis joios ;</l>
+          <l><lb/>Ant touteis boueneis cambos, mais</l>
+          <l><lb/>Qu leis agantara?... leis ais!</l>
+        </lg>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>SOPHIE (Toulon).<lb/>somme M. Gaut, nous ne chercherons pas de faux-fuyant pour<lb/>eluder la discussion.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <head><lb/>Lou Mouvament de la Terro.<lb/>HISTOURIQUK.</head>
+        <lg>
+          <l><lb/>Arribo souvent, au menagi,</l>
+          <l><lb/>D'aver d'anchoyo per gousta.</l>
+        </lg>
+        <p><lb/>Sur ce, cher monsieur Gaut, rentrez sous votre tente et reposez-<lb/>vous, car vous devez être fatigué du rôle de plastron qu'on vous<lb/>a fait jouer. Vous avez fait personnellement ce que vous avez pu<lb/>et ce n'est pas votre faute si vous n’avez pas été vainqueur. Que<lb/>le felibrige vous soit léger!</p>
+        <ab><lb/>Le Gérant, FERAUD.</ab>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>P. S. — M. Gaut est verbeux, nos lecteurs le savent; la lettre<lb/>à laquelle nous venons de répliquer était enrichie de deux appen¬<lb/>dices écrits tous deux dans cette gamme dont l'école félibrenque<lb/>a le monopole. Nous avons refusé d’insérer le premier, attendu<lb/>que nous ne sommes pas un messager d’injures et que si M. Gaut<lb/><lb/>veut en dire à quelqu'un, il n'a qu'à les lui adresser directement.<lb/>Quant au second, qui n’attaquait que la rédaction du journal, nous<lb/>l'avons imprimé tout au (long dans notre dernier numéro. Il ne<lb/>nous reste maintenant qu’à le livrer aux moustiques de notre ami<lb/>et collaborateur Barjomau à qui nous cédons la plume à cet effet.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_frp_0.8">
+        <head ana="#zabanshenas_viva-1235_0.9"><lb/>La Fremo dau Felibre..</head>
+        <lg>
+          <l><lb/>La f.émo d'un brave Felibre,</l>
+          <l><lb/>D'aquelleis qu'ant d'esprit autant que de vertu,</l>
+          <l><lb/>A soun homme disiet: Voudrieù ben estre un libre</l>
+          <l><lb/>Per istar toujours eme tu.</l>
+          <l><lb/>— Ieù va voudrieù tant pauc, respouende lou rimaire</l>
+          <l><lb/>Qu’aviet lou sup desbaderna,</l>
+          <l><lb/>S'acot d'aqui si poudiet faire</l>
+          <l><lb/>Ti changearieù en Armana.</l>
+          <l><lb/>— Acot seriet pas moun ideio,</l>
+          <l><lb/>Se mi changeaves en Mireio</l>
+          <l><lb/>M'auries toujours entre leis mans.</l>
+          <l><lb/>— Aqueù resounament es sagi,</l>
+          <l><lb/>Mais un armana!... qu'avanlagi...</l>
+          <l><lb/>De lou changear touteis leis ans!</l>
+          <l><lb/>(Toulon).</l>
+        </lg>
+        <ab><lb/>SOPHIE.</ab>
+        <lg>
+          <l><lb/>Acot es un ancien usagi.</l>
+          <l><lb/>Quand un jour, à peno asseta</l>
+          <l><lb/>A la tauro, meste Lajoyo,</l>
+          <l><lb/>Un gros farçur, gros mangeiras,</l>
+          <l><lb/>De soun cousta vis que l'anchoyo</l>
+          <l><lb/>Es pu pichouno. Que faras?</l>
+          <l><lb/>Si dit; veicit l'affaire:</l>
+          <l><lb/>— Avez, messiés, ausi parla</l>
+          <l><lb/>D'aqueou tant famous devinaire</l>
+          <l><lb/>Que disiet, sabi pas quand l'a,</l>
+          <l><lb/>Qu'es pas lou souleou, mai la terro</l>
+          <l><lb/>Que viro, vé, ancin, parei...</l>
+          <l><lb/>Viro l'assietto de maniero</l>
+          <l><lb/>Que de soun caire a lou gros pei.</l>
+        </lg>
+        <ab><lb/>A. BARBAROUX.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <head><lb/>LES MOUSTIQUES</head>
+        <p rend="labelled"><lb/>(Suite)</p>
+        <p><lb/>Les moustiques ont eu l'honneur d'un post-scriptum dans la<lb/>dernière et suprème réponse de M. Gaut.</p>
+        <lg>
+          <l><lb/>Quel honneur!</l>
+          <l><lb/>Quel bonneur!</l>
+          <l><lb/>Ah! monsieur le rédacteur,</l>
+          <l><lb/>Je suis votre humble serviteur!</l>
+        </lg>
+        <p><lb/>Ce post-scriptum me semble résumer d’une manière complète la<lb/>mauvaise humeur de la victime d’un maringouin. — Mauvaise hu¬<lb/>meur bien légitime sans doute et résultat inévitable d'une piqùre<lb/>faite à l'endroit sensible:</p>
+        <p rend="styled"><lb/>Quousque tandem, culex, abuteris patientià nostrà ?</p>
+        <p><lb/>— A perpétuité.</p>
+        <p rend="labelled"><lb/>— Ah ! je fais les frais d'une catilinaire, et tu me réponds sur<lb/>ce ton, méchant moustique? Je vais te lancer le Code de procédure<lb/>criminelle à la tête. — Le moustique en petite bête prévoyante<lb/>esquive le coup, tire de l'aile et recommence son bourdonnement.</p>
+        <ab><milestone unit="column" n="2"/><lb/>Le Gérant.<fw type="digitisation-artefact"><lb/>gallica.bnf.fr/Bibliothèque nationale</fw></ab>
+        <pb facs="0006.xml"/>
+        <milestone unit="page" n="654"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>1 K<lb/>qui n'est pas esclave,<lb/>ETAT<lb/><lb/><lb/>SERT<lb/><lb/><lb/>LVL</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_hat_0.9">
+        <head><lb/>chARado.</head>
+        <ab><lb/>Moun premier, quand es moun dernier;<lb/>Poou ravagear lou mounde entier;<lb/>Mai s'à la fin li fan courre bourido,<lb/>Et se sauvo sa vido,<lb/>Es pa réduit à mangear moun entier.</ab>
+        <ab><lb/>M.M.</ab>
+        <p rend="heading"><lb/>ChARADE.</p>
+        <p rend="styled" ana="#zabanshenas_pica-1241_0.6"><lb/>L'on ouvre et ferme mon premier,<lb/>L'on ouvre el ferme mon dernier,<lb/>L'on ouvre et ferme mon entier.</p>
+        <p rend="heading"><lb/>REBUS-ENIGME</p>
+        <list>
+          <item>— Maman, machin me fait des choses! — Venge-toi,</item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_fr_0.7">— Mais il est plus fort que moi.</item>
+        </list>
+        <p rend="labelled"><lb/>— Tant pis pour toi.</p>
+        <p rend="labelled" ana="#zabanshenas_yor_0.6"><lb/>— Alors je vais le dire à papa.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>M. Ferand, êtes-vous M. Feraud? — M. Feraud, ètes-vous un<lb/>anonyme? — M. Feraud, êtes-vous Barjomau?</p>
+        <p><lb/>Barjomau, êtes-vous Barjomau? ou bien M. Feraud? ou bien un<lb/>anonyme?</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>Anonyme, êtes-vous un anonyme, on bien M. Feraud, ou bien<lb/>Barjomau?</p>
+        <p><lb/>Questions embarrassantes, s'il en fut !</p>
+        <p><lb/>Après la trinite d'aboyante et hullulante mémoire, nous voilà<lb/>en face d’une nouvelle trinité encore plus incompréhensible pour<lb/>certaines personnes. — On fait remarquer cependant que cette<lb/>trinité, que nous n’avons pas plus inventée que l’autre, n’existe<lb/>pas. — M. Feraud signe ses articles, Barjomau signe les siens. —<lb/>La trinité se trouve donc réduite à deux personnes. — Situation<lb/>douloureuse! — Elle ressemble à un alexandrin qui n'a que onze<lb/>pieds.</p>
+        <p><lb/>Moustiques, mes enfants, vous étes accusés de personnalité....<lb/>Ici les moustiques, en petites bêtes mal élevées, font entendre</p>
+        <p rend="dateline"><lb/>Lou mot de la darniero charado es : Pous-siou.</p>
+        <ab><lb/>Explication du dernier rebus:</ab>
+        <ab type="head"><lb/>Au bal on se divertit en domino.</ab>
+        <p rend="structured" ana="#zabanshenas_frp_0.8"><lb/>(O ballon — se — dix vers — tit en domino).</p>
+        <p><lb/>Notre habitude (mauvaise peut-être), étant d'accepter les yeux<lb/>fermés les pièces qui portent des signatures méritant notre con<lb/>fiance, nous avons laissé passer dans notre dernier no un sonne,<lb/>intitulé : A moun ami Marius Bourrely, et signé J.-B. Gaul,<lb/><lb/>un sûr garant que cette lacune ne peut être que l’effet d'une<lb/>distraction de copie, nous nous attendions à un erratum qui n'es<lb/>pas arrivé, mais qui nous parviendra sans doute au prochain n'<lb/>un bourdonnement qui ressemble à un éclat de rire mal dissimulé.</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>—Moustiques, mes enfants, ne riez donc pas commè d’autres<lb/><lb/>écrivent, je vous en prie, et répondez-moi catégoriquement: —<lb/>Avez-vous attaqué M. Tel, ou M. Tel, dans sa vie privée? — Nou¬<lb/><lb/>vel éclat de rire mieux accentué et que nous traduisons par un<lb/>non. — Avez-vous attaqué M. Tel, ou M. Tel. dans sa vie publi¬<lb/>que? — Troisième éclat de rire beancoup plus concluant et qui<lb/>équivant à une dénégation formelle. — Mais enfin on vous accus,<lb/>de personnalité!</p>
+        <p><lb/>Un maringouin de la plus belle espéce dirige contre moi un ai-<lb/>guilion plein de colère et me répond aigrement:</p>
+        <quote><lb/>Tau mi duou que mi demando.</quote>
+        <p rend="labelled"><lb/>— Doucement, méchante petite bête! la colère est une mau¬<lb/>vaise conseillère. — Cela se voit bien souvent. — Renfermez pour<lb/><lb/>un moment votre aiguillon et répondez à propos de ces personna¬<lb/>lités dont vous ne vous faites pas faute.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Critiquer les œuvrès d’un écrivain quelconque est selon nous<lb/>un droit qui appartient à tout le monde, — Mais le devoir d'un<lb/>moustique est de se moquer de toutes les drôleries qu'il rencontre<lb/>sur son chemin — Faut-il donc accepter comme des chefs-<lb/>d’œuvre les excentricités de certains auteurs? — Celui qui ne<lb/>veut pas que ses écrits soient critiqués, pousse un peu trop loin<lb/>la susceptibilité. — N'est-ce pas un droit acquis que j'exerce, en<lb/>disant que le mot collectivité n’est pas français? — En prouvant<lb/>qu’une conclusion de 16 colonnes n'en est pas une? — En de¬</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>CHANTS POPULAIRES</p>
+        <ab><lb/>recueillis et annotés par Damase ARBAUD,<lb/>Correspondant du ministère de l'instruction publique pour les tra-<lb/>vaux historiques, etc., tome 2, enrichi d’une<lb/>ÉTUDE SUR L'ORTOGRAPHE PROVENÇALE.<lb/>Beau volume format charpentier, 250 pages, avec musique,<lb/>Prix, 1 fr. 50, franico par la poste, 1 fr. 90 c.<lb/>Il reste encore quelques exemplaires du ier volume,<lb/>aux mêmes prix.</ab>
+        <p rend="heading"><lb/>DE LA PROVENCE</p>
+        <p rend="heading"><lb/>DÉPOT</p>
+        <p rend="structured" ana="#zabanshenas_lin_0.8"><lb/>Chez M. FÉRAUD, libraire, quai du Port, 32.<fw type="digitisation-artefact"><lb/>Source alica.n./Bibitèque naione</fw></p>
+        <pb facs="0007.xml"/>
+        <milestone unit="page" n="655"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Catalogue complet des Romances avec musique.<lb/>FERAUD, Libraire, Quai du Port, 32.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>COLLECTION AVEC LITHOGRAPHIE.</p>
+        <p rend="heading" ana="#zabanshenas_fr_0.8"><milestone unit="column" n="2"/><lb/>40 c. net. — 5 cent. en sus pour l'affranchisst. — Petit format.</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>AVIS IMPORTANT POUR LES COMMANDES.— Le présent Catalogue élant très compliqué et pouvant occasionner<lb/>des erreurs, si les demandes n'étaient pas bien explicites, les personnes qui les adresseront, voudront bien désigner<lb/>à quelle collection its appartiennent.<lb/>montrant, dictionnaire en main, qu'une conclusion est l’omega et<lb/>non l'alpha d’un syllogisme? — En trouvant que bien des gens<lb/>pourraient dire mieux en bien moins de mots?</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>Mais, me dira-t-on, vous devez signer vos articles, une loi vous<lb/>y obligo. — Pour répondre à cet avertissement, je quitterai un<lb/>moment le ton de la plaisanterie et je prierai M. Gaut de prendre<lb/>en sérieuse considération ce que je vais lui dire;</p>
+        <p><lb/>Le pseudonyme de Barjomau n'a pas été inventé à point nom¬<lb/>mé, comme on paratt le croire, pour cacher une engeance insais¬<lb/>sable et inavouable quì s'acharne contre les honnêtes gens inof¬<lb/>fensiſs. On le trouvera au bas de quelques poésies publiées par<lb/>le Cassaire ou le Rabaiaire depuis deux ans et demi environ —<lb/>Ces poésies forment à peu près tout mon bagage littéraire proven¬<lb/>ral. — On pourra rire de son exiguité, mais à cela je répondrai<lb/>avec un charmant poète:</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>„Mon verre n'est pas grand, mais je bois dans mon verre.</p>
+        <p><lb/>J'ajouterai que quelques essais de ma jeune muse reçurent une<lb/>hospitalité bienveillante dans les colonnes du Bouillabaisso, sous<lb/>les initiales de F. P.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Ce parti pris de ne signer de mon vrai nom mes productions<lb/>ne m'a été dicté que par l'idée que je me suis toujours faite de<lb/>leur faible mérite ; et ce parti pris s'est encore plus enraciné<lb/>chez moi en voyant tant d'écrivassiers courant non pas à la<lb/>gloire, hélas! mais après la gloire.</p>
+        <p><lb/>C'est bien malgré moi que je fais ici l'étalage de mes guenilles,<lb/>mais je tiens à prouver à M. Gaut que ce n'est que par modestie<lb/>et non par peur que je conserve ce pseudonyme de Barjomaou. Je<lb/>les lui livre ces malheureuses guenilles ! qu’il les taille, qu'il les<lb/>rogne, qu'il les mette en lambeaux, il en a le droit ; je les donne<lb/>en pâture à ses iambos, mais qu'il arrète ses ravages, comme ie<lb/>l'ai fait moi-même dans les Moustiques. quoiqu'il en dise, sur les<lb/>limites du domaine du poète ou de l'écrivain; en dépassant ces<lb/>limites, il attaquerait l'homme privé ou l'homme public. C'est un<lb/><lb/>terrain que je n'ai jamais foulé et que je respecterai toujours. bien<lb/>qu’on ait voulu insinuer le contraire.</p>
+        <p><lb/>Je ne reculerai pas devant M. Gaut me menaçant mème de<lb/>poursuites en vertu d’une loi que j'ignore et dont je veux avant<lb/>tout connaître la teneur. Nous ne sommes pas comme lui au milieu<lb/>du sanctuaire, et les croassements des grenouilles de notre lac as-<lb/>phaltite empêchent probablement hien des échos de venir jusqu'à<lb/>nous. Mais si cette loi existe. je m'inclinerai devant elle. M. Gaut<lb/><lb/>voudra bien, je l’espère, me donner le temps moral pour com¬<lb/>mencer l'étude du droit et me permettra de me dire encore une<lb/>fois,son tout dévoué contradicteur,</p>
+        <ab><lb/>BARJOMAU.</ab>
+        <p rend="styled" ana="#zabanshenas_nrm_0.6"><lb/>(La suite au prochain nnméro.)</p>
+        <figure type="decoration"/>
+        <ab><lb/>oe ac̀que aio</ab>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>Sait d’été, ehtte.<lb/>Le Pain d'épice ou l'amour, scène.<lb/>Pain volé, rom dram.<lb/>Pandore.<lb/>Pardon du Christ.<lb/>Parle plus bas, rom<lb/>Pédro le bandit.<lb/>Pepito, ch. à boire.<lb/>Pelit Riquiqui. id. com.<lb/>Petite fleur des bois, chtte<lb/>Philémon et Baucis, sc. com.<lb/>Pif! paf! on le Serpent à sonnettes, chtte.<lb/>Pingot la Gobinette, paysannerie.<lb/>Pipe du Grognard, ch.<lb/>Première barbe d'un auvergnat. ch. com.<lb/>Prenez garde à vous, fillettes ! ronde<lb/>Près d'un berceau, rom.<lb/>Primevère.<lb/>Ramoneur, chtte.</ab>
+        <p rend="labelled"><lb/>(Suite, voir le n. 133).</p>
+        <lg ana="#zabanshenas_fr_0.6">
+          <l><lb/>Nabusez pas, conseils.</l>
+          <l><lb/>Sadar-Ballon, cascade.</l>
+          <l><lb/>Savelte blanche, chtte.</l>
+          <l><lb/>Se me fais plus sonffrir, rom.</l>
+          <l><lb/>Xefteuillez pas les Marguerites.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.6">
+          <l><lb/>Néra. on la Vache perdue.</l>
+          <l><lb/>Nichée sous le portail, mél.</l>
+          <l><lb/>Sidja la iuive. rom. dram</l>
+          <l><lb/>Noce d'Auvergnat, sc. com.</l>
+          <l><lb/>Soces de Ma'm' de Crac, chtte.</l>
+          <l><lb/>Noces de Risette, id</l>
+          <l><lb/>Nouveau tarif des poids et mesures, sc. c.</l>
+          <l><lb/>Souveau théàtre monstre, scène,</l>
+        </lg>
+        <p rend="heading"><lb/>Roses, rom-</p>
+        <list>
+          <item>Sisco, chtte.</item>
+        </list>
+        <list>
+          <item>Soce à terre, chant marit.</item>
+        </list>
+        <list>
+          <item>Formand retrouvé dans Paris, sc. com.</item>
+        </list>
+        <list>
+          <item>Nouvelle Tradita (Il est marié, le parjure!) romance.</item>
+        </list>
+        <list>
+          <item>Xnit de Noël, ch. dram.</item>
+        </list>
+        <lg>
+          <l><lb/>ode à la Charité.</l>
+          <l><lb/>Oh! la! la! fusée du cœeur.</l>
+          <l><lb/>Diseaux de Notro-Dame. harmonie.</l>
+          <l><lb/>Oiseau fait son nid, no 1, rondeau.</l>
+          <l><lb/>no 2. air anglais</l>
+          <l><lb/>On ne m'y prendra pas, historiette.</l>
+          <l><lb/>D'toi d'là! (pour que je m'y mette), rond.</l>
+          <l><lb/>Ou vas-in petit oiseau? cantil.</l>
+          <l><lb/>Ouistiti, ch. créole.</l>
+        </lg>
+        <lg>
+          <l><lb/>Pacha troubadour, légende.</l>
+          <l><lb/>Page. écuyer. capitaine, gr. sc. lyr. 60 c.</l>
+          <l><lb/>pain bénit, stances.</l>
+          <l><lb/>sain de la Charité, rom</l>
+        </lg>
+        <list>
+          <item>La Paix et les Moissons.</item>
+        </list>
+        <list>
+          <item>Palais des Papes, rom.</item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_nrm_0.7">Papillon et la jeune fille, chansonn.</item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_cat_0.9">Parisien de Saint-Flour, se com</item>
+        </list>
+        <list>
+          <item>Passeux du gué.</item>
+        </list>
+        <list>
+          <item>Pauvre baudet, chanstte.</item>
+        </list>
+        <list>
+          <item>Pauvres hommes, id.</item>
+        </list>
+        <list>
+          <item>Pauvre marin.</item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_wln_0.6">Pauvreté n'est pas vice, prov. Paysan, chant rust.</item>
+        </list>
+        <list>
+          <item>Péchés de jeunesse.</item>
+        </list>
+        <list>
+          <item>Père Laloque,</item>
+        </list>
+        <list>
+          <item ana="#swadesh-fr_pica-1241_0.7">Père Latreille, ch. com.</item>
+        </list>
+        <list>
+          <item>Perle, histoire</item>
+        </list>
+        <list>
+          <item>Perroquet de Marguerite, coquetterie.</item>
+        </list>
+        <list>
+          <item>Petit Pierre, chtte,</item>
+        </list>
+        <list>
+          <item>Petits anges, dormez, mél.</item>
+        </list>
+        <list>
+          <item>Petits bonheurs, rom.</item>
+        </list>
+        <list>
+          <item>Petits métiers de Paris, sc. com.</item>
+        </list>
+        <list>
+          <item>peur de l'Echo.</item>
+        </list>
+        <list>
+          <item>Peurense, rom</item>
+        </list>
+        <list>
+          <item>Pie du Midi.</item>
+        </list>
+        <list>
+          <item>Pièces d'or, satire.</item>
+        </list>
+        <list>
+          <item>Pièces de cent sous, id.</item>
+        </list>
+        <lg ana="#zabanshenas_pica-1241_0.8">
+          <l><lb/>Pique-nique d'Auvergnat, sc. com.</l>
+          <l><lb/>Piquette d’Argenteuil, ch.</l>
+          <l><lb/>Plaine des Vertus, ronde.</l>
+          <l><lb/>Plaintes du pêcheur, mel.</l>
+          <l><lb/>Le Plus beau parti de Castille.</l>
+          <l><lb/>Polka des buveurs.</l>
+          <l><lb/>Un Pompier qui s'enflamme, sc. com</l>
+          <l><lb/>Pompon la bac. elière. chtte.</l>
+          <l><lb/>Portrait de ma grand'mère, bluette</l>
+          <l><lb/>Pourquoi</l>
+        </lg>
+        <list>
+          <item>Polonais, aux armes </item>
+        </list>
+        <list>
+          <item>Portiers d’aujourd'hui, sc. com. </item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_nrm_0.7">Pourquoi Dieu fit la fieur, mel.</item>
+        </list>
+        <list>
+          <item>Pourquoi partir. rom.</item>
+        </list>
+        <list>
+          <item>Pour un parapluie, histor. 60 c.</item>
+        </list>
+        <p><lb/>Prisonnière et oiseau, mél.</p>
+        <list>
+          <item>Procès de village, cause célèbre. Promenade.</item>
+        </list>
+        <lg>
+          <l><lb/>Puits qui parle, chtte.</l>
+        </lg>
+        <p rend="heading" ana="#swadesh-fr_pica-1241_0.5"><lb/>du Paysan, ch. rustiq.<lb/>Providence du pauvre, rom.</p>
+        <list>
+          <item ana="#zabanshenas_fr_0.6">Quand nos hommes sont au cabaret, chtte. Quatre âges du cœur.</item>
+        </list>
+        <list>
+          <item>Qu'ils osent donc, rom. dram. Qui n'entend qu'une cloche, prov.</item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_wln_0.8">Qui s'y frotte. s'y piqne, chtte.</item>
+        </list>
+        <list>
+          <item>Qui va là, nocturne à 2 v.</item>
+        </list>
+        <list>
+          <item>Qui vive la sentinelle perdue. 60 c.</item>
+        </list>
+        <p><lb/>Renouveau, rom.</p>
+        <p rend="styled"><lb/>(La suite au prochain numèro).</p>
+      </div>
+    </body>
+  </text>
+</TEI>

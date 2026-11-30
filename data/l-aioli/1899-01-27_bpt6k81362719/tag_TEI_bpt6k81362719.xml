@@ -1,0 +1,588 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Aiòli</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k81362719</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Aiòli : que vai cremant tres fes pèr mes / baile dóu journau : Folcò de Baroncelli</title>
+          <publisher>F. de Baroncelli (Avignoun)</publisher>
+          <date when="1899-01-27">1899</date>
+          <idno type="ARK">bpt6k81362719</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k81362719</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.1"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_bour-1247_0.2"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_gasc-1240_0.1"><catDesc>Langue « gasc-1240 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_ext_0.7"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fur_0.9"><catDesc>Langue « fur » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.8"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_ido_0.5"><catDesc>Langue « ido » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_ltz_0.7"><catDesc>Langue « ltz » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.1"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_pap_0.1"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_pap_0.3"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_yor_0.8"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>NOUVENCO ANNADO, N. 291</fw>
+        <dateline><lb/>DIVENDRE, 27 DE JANVIÉ 1899.</dateline>
+        <ab><milestone unit="column" n="1"/><lb/>Nautri, l bon Prouvençau,<lb/>Au sufrage universau,<lb/>E faren Paisti.</ab>
+        <ab><milestone unit="column" n="3"/><lb/>(Prouverb; di menscound)</ab>
+        <lg>
+          <l><lb/>Segound la vido</l>
+        </lg>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>QUE VAI CREMANT TRES FES PER MES (7, 17, 27)</p>
+        <figure/>
+        <figure type="decoration"/>
+        <ab><lb/>SURÉU DE REDACIOUN<lb/>E D'ABOUNAGE:<lb/>FOLCO DE BARONCELLI<lb/>au palais dóu Roure<lb/>EN AVIGNOUN</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>PRES DE L'ABOUNAMEN</p>
+        <figure type="table"/>
+        <ab><lb/>Baile dou journau<lb/>FOLCO DE BARONCELLI</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_pap_0.1">
+        <ab><lb/>D'asard adoulenti,<lb/>As un pau relenti<lb/>De canta li chatouno;<lb/>Mai la roso boutouno...<lb/>— Dau, veici li jour bèu,<lb/>Dis la muso, e lis ame !_<lb/>Tauboures, e lèu lèu<lb/>Vounvouno toun Eissame.<lb/>Bèu decan di Felibre!</ab>
+        <ab type="head"><lb/>PÈR SaNt BLAi</ab>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Ta quatre-vingt-cinq an</l>
+          <l><lb/>Qu’emé tu, bèu decan,</l>
+          <l><lb/>Toun patroun se regalo :</l>
+          <l><lb/>Pièi t'espincho à la calo</l>
+          <l><lb/>Cercant de poulit vers,</l>
+          <l><lb/>Qu'em'ain gaubi de mèstre</l>
+          <l><lb/>E noun pas disavert</l>
+          <l><lb/>Acampes en grand destre.</l>
+        </lg>
+        <lg>
+          <l><lb/>De tóuti bèn ama,</l>
+          <l><lb/>E jamai desmama</l>
+          <l><lb/>Di poutoun de la muso,</l>
+          <l><lb/>Emé li lagramuso</l>
+          <l><lb/>Tenchusclant de soulèu</l>
+          <l><lb/>E bevènt d'aigo fresco,</l>
+          <l><lb/>De rustique tablèu</l>
+          <l><lb/>Adournères ta Bresco.</l>
+        </lg>
+        <lg>
+          <l><lb/>Poussa pèr un bon vènt</l>
+          <l><lb/>Partes pèr Betelèn</l>
+          <l><lb/>Emé pastre e pastresso,</l>
+          <l><lb/>E nous fas la souspresso</l>
+          <l><lb/>De tourna d'eilavau</l>
+          <l><lb/>Em' uno broucaduro</l>
+          <l><lb/>De sieissanto Nadau</l>
+          <l><lb/>Riche d'atrencaduro.</l>
+        </lg>
+        <lg>
+          <l><lb/>Tout acò simplamen,</l>
+          <l><lb/>Souto un blu fiermamen</l>
+          <l><lb/>Que tout pensaire amiro,</l>
+          <l><lb/>Arpejant sus ta Liro,</l>
+          <l><lb/>D'escoundoun, sènso brut....</l>
+          <l><lb/>Mai l'aureto babiho,</l>
+          <l><lb/>Lis ecò parlon drud,</l>
+          <l><lb/>E viéu lou diamant briho.</l>
+        </lg>
+        <lg>
+          <l><lb/>Basto, que longo-mai,</l>
+          <l><lb/>Entaula, pèr Sant Blai,</l>
+          <l><lb/>Bèl ami, iéu te vegue,</l>
+          <l><lb/>E galoi peréu begue,</l>
+          <l><lb/>Sempre mai encanta</l>
+          <l><lb/>De ti vers, de ti libre,</l>
+          <l><lb/>A ta bono santa,</l>
+        </lg>
+        <ab><lb/>Moumié Marcelin.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.1 #zabanshenas_frp_0.5">
+        <ab><lb/>Intermèdi prouvençau clava per lou Trin de Sant-Giniés<lb/>per B. Bonneoille, de Marsiho.<lb/>vengu de Brest.</ab>
+        <ab type="head"><lb/>CE QU'ESPERAVIAN PAS</ab>
+        <ab type="head"><lb/>Jan-Pèire vengu de Brest</ab>
+        <p><lb/>L'autour de «Jan-Pèire vengu de Brest» es aquéu<lb/>Bautezar Bonnet-Bonneville, que fuguè direitour dóu<lb/>Tiatre de Marsiho en 1783, que pièi, souto la Revoulu-<lb/>cioun, se desvelè empresàri e braguetian di primo car-<lb/>tello e fagué 'n francés tant de marrit vers, coume n'avié<lb/>fa de poulit dins la lengo maire.</p>
+        <p><lb/>Verai de dire que lou prouvençau ero tant-sié-pau<lb/>souspèt souto la Terrour. A la fin de 93. la soucieta<lb/>poupulàri ! aduguè 'no moucioun ounte la coumèdi de<lb/>.<lb/>Pelabon: Lou groulie bèl esprit, se disié qu'ero inmour¬</p>
+        <p><lb/>En seguido, lou 23 de flouriau de l'an II, lou counsèu<lb/>de vilo de Marsiho counvenguè d'escriéure i direitour<lb/>di tiatre «pour interdire la représentation des pièces en<lb/>provençal, l'unité des Français devant exister jusque dans<lb/>leur langage ». Mai la vièlo vouguè pas mouri ; la pèço<lb/>de Pelabon, estampado pèr lou proumié cop en Avignoun<lb/>en 1790, aguè, mau-despié de tóuti, set edicioun de 1792<lb/>à 1805. Encuei n'a vint-e quatre.</p>
+        <p><lb/>L'on pou afourti qu'au slècle dès-e-vuechen, s'es rèn<lb/>passa de vertadieramen poupulàri en Prouvènço em' en<lb/>Franço, sènso qu'un d'ésti bon Prouvençau que n'avèn<lb/>tant á Marsiho faguèsse sus l'evenimen un intermèdi,<lb/>coume se disié alor, un à propos coume se dis aro. Aco-<lb/>d'aqui se jougavo au tiatre, emé l'opera qu'èro de modo,<lb/>is aplaudimen d'un publi que s'enchalié dou snobisme,<lb/>d'abord que noun sabié co qu'èro. D'aquélis intermèdi,<lb/>n'en couneissèn forço estampa vo manuscri, e lou tiatre<lb/>poupulàri en Prouvènço au siècle XVIIIen sarié 'n<lb/>estûdi qu'es de souveta que siegue fa.</p>
+        <p><lb/>Quouro se sachè la bello vitòri de l'amirau d'Estaing<lb/>que, lou 4 de juliet de 1779, emé trege-cènt bon fenat<lb/>ounte l'avié bello chourmo de Prouvençau, prenguè is<lb/>Anglés l'iscio de la Granado, faguè sèt-cènt presounié,<lb/>levè tres drapèu, de canoun, e bouté si grapin sus trento<lb/>bastimen, que pièi, lendeman, couchè l'escadro de l'a-<lb/>mirau Biron que n'aujè pas fare tèsto, quouro s'aprenguè<lb/><lb/>aquéu grand triounfle, leu-leu Bonnet-Bonneville, bono<lb/>voio, fagué 'n intermèdi, e se devino que faguè 'n pichot<lb/>cap d'obro de naturau e de simplesso prouvençalo. Aquelo<lb/>peceto qu'anas legi, fuguè representado de segur en<lb/>1780, estampado en 81, e desempièi talamen aplaudido<lb/>emai legido que se n'en fasié encaro d'edicioun e de re-<lb/>presentacioun en 1790.</p>
+        <p><lb/>Es Bonnet-Bonneville que jougavo Jan-Pèire e, co que<lb/>provo mai que tout l'ounour ounte se tenié la lengo prou-<lb/>vençalo, saubrés que Misè Ponteuil, la prima donna dóu<lb/>tiatre de Marsiho, la cantairis que la pagavon 8.000 lléuro<lb/>l'annado, pounchejavo, coume veirés, à la fin de la pèço,<lb/>noun se vergougnadt de canta soun galant coubletoun.<lb/>Anas un pau demanda tau service au grand proumié<lb/>role dóu tiatre de Pertus vo de Bargemoun ; anas un pau<lb/><lb/>lou faire parla patois davans lou mounde.... Acò 's belèu<lb/>la lèi de la naturo : dóu-mal sias bas, dóu mal sias fier ;<lb/>un Pau Mounet saup belamen parla la lengo de Mistral ;<lb/>en capitalo de Prouvènço n'l'a que va sabon gaire.</p>
+        <p><lb/>Aro, leitour ami, se voclès counèisse lou viêi parla<lb/>marsihés emé sa pleno sabo, legissès l'intermédi de<lb/>Bonnet-Bonneville : Ce qu'esperavian pas, vo Jan-Peire</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.9">
+        <p><lb/>MESTE NOURAT, bastidan, paire de Madaleno.</p>
+        <p rend="styled"><lb/>JAN-PKIRE, matelot, revenènt de Brest, proumés à Mada-<lb/>MADALENO, jouino bastidano.</p>
+        <p rend="styled"><lb/>Se passo dins uno bastido deu quartié de Sant-Giniés.</p>
+        <ab type="head"><lb/>SCENO PROUMIERO</ab>
+        <ab type="head"><lb/>MESTE NOURAT, en abi dou dimenche.</ab>
+        <p ana="#zabanshenas_hat_0.8"><lb/>Moun rêire-segne-grand avié bèn resoun de mi dire:<lb/>« Nourat ! vaudrié mai garda un escabouet d'avé, qu'uno<lb/>fiho que coumenço d'estre maduro. » Quand ma pauro<lb/>Faleto mourè, mi leissè pèr touto meinaio un pelau<lb/>(coumo si dis) qu'es aquesto fiho que ai : mai, despuel<lb/>que lan-Pèire, moun fihòu, es parti pèr lou servici de<lb/>noueste bouen Rèi, si pòu parla à-n-aquelo pichouno que<lb/>noun fasse lei brego. Es jauno coumo un coudoun;<lb/>manjo plus, e quatecant que auve lou noum de Jan-<lb/>Pèire soun pretendu, jito de lagremo grosso coumo de<lb/>jaisso. Es au-jour-d'uei lou Trin d'esto quartié ; veiren<lb/>un pau se si requenquihara uno brigo. Vèni de prega<lb/>Mèste Nicoulau, un dei Priéu, pèr que li vèngon touca<lb/><lb/>l'aubado ; vouéli que si reviscouele un pau lou couer.<lb/>Entanterin, veguen se m'a alesti moun dejuna (Vai à la<lb/>porto de loustau.) Mai, qu'es eiçoto? La pouerto es sar-<lb/>rado! (Sono.) Madaleno... O Madaleno !.. L'es pas...<lb/>Mounte sara anado? Ero encaro au lié quand sléu sourti<lb/>esto matin à quatre ouro... Piquen enca 'n pau... Belèu<lb/>que douerme... (Crido plus fort.) Madaleno !.. O Mada-</p>
+        <ab type="head"><lb/>MÉSTE NOURAT, MADALENO</ab>
+        <p ana="#zabanshenas_hat_0.9"><lb/>MADALENO, (de luen). — Vèni, moun paire, vèni.</p>
+        <p><lb/>NOURAT. — E mounte siés?</p>
+        <p><lb/>MADALENO, courrènt de-vers soun paire emé la plus<lb/>grand jolo.) — Souérti de l'oustau de Moussu Bacèu lou<lb/>mèstre d'escolo, pèr mi fa legi uno letro que lou fiéu de<lb/>Mèste Guihéume m'a pourta de Jan-Pèire: soun arriba<lb/>ensemble esto nue de Brest. Jan-Pêire a coucha encò<lb/><lb/>de sa maire e m'a fa dire que l'esperessian pèr de-<lb/>juna. Oh! moun paire! que siéu countènto! Nous<lb/>maridarés lèu, pas verai? Mi poussédi plus ; venès que<lb/>v'embràssi de tout moun couer.</p>
+        <p><lb/>NOURAT. — Cadediéuri, que joio !... Anen, mi fa plesi.<lb/>Aquéu paure Jan-Pèire! Faras plus lou mourre, aro<lb/>que lou vas vèire?</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>MADALENO. — Oh! que nani ! Sabès que l'a tres an<lb/>que l'ai pas vist?</p>
+        <p><lb/>NOURAT. — Anen ! coumo tardara gaire, val-t'en lèu<lb/>alesti lou dejuna. Tirasso un pau de bacaiau sus lel cèn¬<lb/>dre, netejo quauqueis anchoio, sièis pebroun, e tiro un¬<lb/>gros pechié de vin.</p>
+        <p ana="#zabanshenas_hat_0.9"><lb/>MADALENO, courrènt. — Li vau, moun paire.</p>
+        <p ana="#swadesh-fr_poit-1241_0.5"><lb/>NOURAT l'artestant. — Vagues pas tant vite. Avèn enca<lb/>de sardo dins l'armàri?</p>
+        <p ana="#zabanshenas_hat_0.8"><lb/>MADALENO. — O, moun paire, n'a un gros troues.</p>
+        <p><lb/>NOURAT. — Eh ! bèn, bouto lou sus taulo, vouéli que<lb/>vuei fagues boumbanço.</p>
+        <p rend="labelled"><lb/>MADALENÒ. — Oh ! moun paire, es un jour de Calèno<lb/>per iéu ; mai quand n'aurian qu'uno cebeto, emé Jan<lb/>Péire mi semblara 'n béco-figo. (Intro dins l'oustau.)</p>
+        <ab><lb/>So/Bie </ab>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>NoURAT. — Bouto-ti à l'èstro, ti disi !<lb/>JAN-PEIRE — Eri sus lou veissèu que coumandavo<lb/>Bouen Diéu ! que varai!</ab>
+        <ab type="head"><lb/>MESTE NOURAT, soulet</ab>
+        <p><lb/>Que siéu urous d'avé fa un tant poulit mourroun ! Aco<lb/>vous a un esprit, uno memòri d'àngi ! Noueste moussu<lb/>va mi disié tonjour. Voulié que li fèssi coumprendre la<lb/>letro menudo; v'ai pas vougu, seguissi lou draiòu de<lb/>moun rèire grand, que disié : «Quand leis enfant n'en<lb/>sabon mai que lei paire, si gounflon de vanita, vouelon<lb/>toujour avé resoun e perdon dóu couer ce que dounon<lb/>à la memòri.» — Mai que viéu? Serié pas Jan-Pèire?<lb/>Es éu ! Madaleno, bouto-ti à r'èstro.</p>
+        <lg ana="#zabanshenas_hat_0.7">
+          <l><lb/>MADALENO, dintre. — Es Jan-Pêire, moun paire?</l>
+        </lg>
+        <lg>
+          <l><lb/>MADALENO, à l'estro. — Es Jan-Pêire!</l>
+        </lg>
+        <ab type="head" ana="#zabanshenas_viva-1235_0.7"><lb/>JAN-PEIRE, parelssènt e cridant de la joio.</ab>
+        <p ana="#zabanshenas_hat_0.9"><lb/>O Madaleno ! O moun peirin !O mèste Nourat !</p>
+        <p><lb/>NOURAT, embrassant Jan-Pêire. — O moun fihòu, sie-</p>
+        <p ana="#zabanshenas_hat_0.9"><lb/>MADALENO, sautant au coui de Jan-Peire. — Oh! moun<lb/>paure Jan-Péire, que plesi mi fa de ti vèire !</p>
+        <p rend="labelled"><lb/>JAN.PÉIRE. — Moun bouen peirin ! ma bello Madaleno!<lb/>NoURAT. — Moun paure Jan-Pèire ! (lé toucant la man.)<lb/>Lel lagremo mi vènon els uei dóu plesi que ai de ti<lb/>touca lei cinq sardino.</p>
+        <p ana="#zabanshenas_hat_0.8"><lb/>JAN-PEnE — E léu, moun peirin ! Siéu tout espaloufi<lb/>de joio. Ma boueno Madaleno! Que journado pèr léu !<lb/>Sabes ; n'a pas faugu de gaire que ti perdèssi pèr tou¬</p>
+        <p><lb/>NOURAT E MADALENO. — CoumO! Coumo!</p>
+        <p><lb/>JAN-PEIRE. — Avèn agu un alagan e dous coumbat que<lb/>soun pas esta de paio. Cresès vous que li avié de que<lb/>avé la petarrufo? En tóutei lei danglé pamens m'espau-<lb/>savi coumo leis autre; falié vèire à qu n'en farié lou<lb/>mai. Lou pichoun Charle, lou gros Tòni, Jan-lou-passi,<lb/>enfin tóutel lei bouens enfant dóu terradou se n'en soun<lb/>douna e n'èron jamai lei redié.</p>
+        <p><lb/>Moussu d'Estaing. Un còup d'uel d'aquéu grand ome<lb/>nous disié ce que falié faire; sa valour animavo la<lb/>nouestro. Acò, lou fallé vèire lou jour que prenguè la<lb/>Granado ! Lei balo li passavon à drecho, à gaucho; anavo<lb/>toujour davans e, mau-grat que lou camin fouguèsse<lb/><lb/>escabrous, escalavo coumo un lapin, si batié coumo un<lb/>lien, e quand aguè planta la bandiero franceso, sa fu¬<lb/>rour si changé 'n cleménço, Anglés, Francés, erian tóu-<lb/>teis ami. N'auserian plus qu'un crid de : Vivo lou Rei de<lb/>Franço ! Vivo Moussu d'Estaing! Qu li sautavo au conel,<lb/>qu li belsavo lei pèd. Aquéu grand ome plouravo de<lb/>joio, nous disié: « C'est bien, mes enfants, d'est très bien:<lb/>zé suis sensible à vos espressions; vous m'ave: bien sé.<lb/>gondé. Le roi dé Franço notre maitro saura zusqu'a<lb/>quel point vous vous etes montres. Continuez de mémo,<lb/>nous remporterons plus d'une vitoiro et nous forcerons<lb/>P'ennémi à nous démander graço. » Dounavo la crous<lb/>de Sant Louis à l'un, fasié capitàni l'autre ; aquéu<lb/>qu'avié perdu soun fraire au coumbat, retrouvavo un<lb/>paire en soun generau. Lou lendeman, l'amirau Bi-<lb/>ron vouguè si veni freta 'mé nautre, pèr nous ravi<lb/>nouesto caturo: mai fouguè bèn reçu! Oh! que sèu<lb/>que li dounerian! Vous assegûri que fouguè bên re¬<lb/>fresca, talamen que l'anerian fa vesito à Sant-Cristòu ;<lb/>nous virè l'espalo, n'en vougué plus sourti, avié d'afaire.<lb/>Moussu d'Estaing ero enrabia de l'avé pas douna soun<lb/>rèsto, mal lou calmerian emé nouestei crid d'alegresso ;<lb/>óuficié, sourdat, matalot, tóutei cridavian: «Vivo Moussu<lb/>d'Estaing ! que lou Bouen-Diéu li manténgue la sanita e<lb/>Anglés, li fougon autant d'angi que l'acoumpagnon ans</p>
+        <p><lb/>NOURAT. — Cabre-destinchi! que beu parlamen que<lb/>as! Vaqui ce qu'es d'avé fa la guerro sus la marino!<lb/>Anen, siés vn bouen pitouet, siéu countènt de tu, e quand<lb/>Madaleno sarié pas pressado de t'espousa, pougneiriéu<lb/>voueste marlàgi. Vouéll qu'aco si fague dimenche pèr lou</p>
+        <p ana="#zabanshenas_hat_0.6"><lb/>MADALENO — Oh! moun paire, moun soungi es esplica,</p>
+        <p rend="labelled" ana="#zabanshenas_ext_0.7"><lb/>JAN-PEIRE. — Va siéu bèn mai, léu, de ti pousseda;<lb/>mai espèri, ma boueno raço, que mi leissaras parti à la<lb/>proumiero campagno que fara 'nca Moussu d'Estaing.</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>MADALENO. — Va vouéll bèn, mai se leis Anglés t'ana¬<lb/>von tuá o que t'empourtèsson quauque mèmbre, que<lb/>devendrié ta pauro Madaleno?</p>
+        <p rend="labelled" ana="#zabanshenas_hat_0.8"><lb/>JAN-PEIRE. — N'agues pas pòu, moun enfant; en tout<lb/>cas ti leissarai tonjour un pichoun Pêire pèr mi rem-<lb/>plaça dins toun couer en cas de malur.</p>
+        <p><lb/>NoURAT. — Dóuti pas de tei precaucien, mai es ouro<lb/>de dejuna ; intren à la bastido ; entandóumens vendran<lb/>lei Priéu dóu quartié pèr nous touca l'aubado, e puel<lb/>partiren tóutei pèr lou Trin.<lb/></p>
+        <p><lb/>JAN-PEIRE. — O, moun peirin ; e sus lou prat vous<lb/>cantarai uno cansoun qu'avén facho á bord emé Charle,<lb/>que dèu veni emé tóutei sei cambarado.</p>
+        <p rend="labelled"><lb/>NOURAT.— Acò va bèn. Santo Aubencho! coumo me<lb/>n'en vau douna ! anen, vivo lou Rei e vivo la jolo !</p>
+        <p><lb/>TóurIs ENSEN — Vivolou Réi e vivo la joio!</p>
+        <ab><lb/>(Intron touti dins l'oustau.)</ab>
+        <p rend="labelled"><lb/>(Li tambourin anóuncion l'uberturo dóu Trin. Lou tiatre<lb/>chanjo lou decor e, au mitan dou Trin, arribon Mèste Nou-<lb/><lb/>rat, Jan-Peire, Madaleno ome de matelot e de bastidano.)</p>
+        <ab type="head"><lb/>Sus ler de: Ail Ai! Ail Janeto.</ab>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>Entant, venen de ia guerro,</l>
+          <l><lb/>Fasian sus mar e sus terro,</l>
+        </lg>
+        <lg>
+          <l><lb/>Poum ! poum! poum!</l>
+          <l><lb/>ce cn.</l>
+        </lg>
+        <lg>
+          <l><lb/>Aro que sian de retour,</l>
+          <l><lb/>Sounjan qu'à nouéstei mestresso!</l>
+          <l><lb/>Es bén juste que l'amour</l>
+          <l><lb/>Recebe nouéstei caresso.</l>
+        </lg>
+        <ab type="head"><lb/>MADALENO A JAN.PEIRE.</ab>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Jan. Pêire de meis amour,</l>
+          <l><lb/>Tenes moun amo ravido,</l>
+          <l><lb/>Moun jardin tout plen de flour</l>
+          <l><lb/>Mèro mens car que ta vilo.</l>
+        </lg>
+        <lg>
+          <l><lb/>Lou fiéu de Mèste Capus,</l>
+          <l><lb/>Quand n’en vén à la bastido,</l>
+          <l><lb/> pouerto un pichoun marlus</l>
+          <l><lb/>E fen ensén la bourrido.</l>
+        </lg>
+        <lg>
+          <l><lb/>Sus lou prat de Sant-Ginié</l>
+          <l><lb/>Van dansa quàuquei fiheto ;</l>
+          <l><lb/>Quand vèn l'ouro dóu bargié,</l>
+          <l><lb/>Caucon lei margarideto.</l>
+        </lg>
+        <ab type="head"><lb/>MADALENO A JAN-PÉIRE</ab>
+        <lg>
+          <l><lb/>Quand erian touei dous pichoun)</l>
+          <l><lb/>Anavian dins lei pignudo;</l>
+          <l><lb/>Cantavian quànquei cansoun,</l>
+          <l><lb/>Jugavian eis escoundudo!</l>
+        </lg>
+        <lg>
+          <l><lb/>Aro que siéu gna</l>
+          <l><lb/>Vanariéu plus</l>
+          <l><lb/>ב</l>
+        </lg>
+        <lg>
+          <l><lb/>Eri aut coumo un caulet</l>
+          <l><lb/>Que divertissiéu lei fiho;</l>
+          <l><lb/>Di teniéu coumo uno quiho,</l>
+        </lg>
+        <ab type="head"><lb/>JAN -PÉIRE A-N-UNO DONO DÓU TRIN</ab>
+        <lg>
+          <l><lb/>Qu'es aquéu jonine tendroun</l>
+          <l><lb/>Que sémblo uno meraviho?</l>
+          <l><lb/>Es un tròu poulit mourroun;</l>
+          <l><lb/>Fau que siegue de Marsiho !</l>
+        </lg>
+        <lg>
+          <l><lb/>Coumo un mes de Mai.</l>
+        </lg>
+        <ab type="head"><lb/>UNo DoNo () (en prouvençala)</ab>
+        <lg>
+          <l><lb/>Se siéu pas dóu terradou,</l>
+          <l><lb/>Al un couer de Marsiheso,</l>
+          <l><lb/>E n'en ressemble au fenou</l>
+          <l><lb/>Ques'arrapo en terro greso.</l>
+        </lg>
+        <p rend="styled"><lb/>(1) Fugue Dono Ponteuil, prima donna déa tlatre de Marsiho.<fw type="digitisation-artefact"><lb/>ource gallican.f/que </fw></p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.9">
+        <head><lb/>FUIETOUN DE L'AIÒLI</head>
+        <head><lb/>Lou Creserèu</head>
+        <head ana="#zabanshenas_ext_0.7"><lb/>Coumèdi en tres ate e en vers</head>
+        <head><lb/>Representado per lou proumié cop au Tatre poupulàri<lb/>couto la direicioun dóu felibre Grabié Perrier.</head>
+        <lg>
+          <l><lb/>Mi paraulo d'alèr. S'a de sang dins li veno</l>
+          <l><lb/>Lou vole saupre, e, lèu... Ve-lou !... Que bono aubeno!</l>
+          <l><lb/>Poudié pas miéus toumba. Mau grat co qu'ai proumés</l>
+          <l><lb/>A Dido, s'à quita l'endré noun s'es soumés,</l>
+          <l><lb/>L'estrasse, l'espóutisse ! An ! vène lèu, gusaio !</l>
+          <l><lb/>Tespp̀re !... Maugrabiéu ! Janet vers éu s'adralo !</l>
+          <l><lb/>Vaqui moun cop manca... Lei de Diéu ! Vendra proun</l>
+          <l><lb/>Moun moumen! (S'escound.)</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.6">
+          <l><lb/>Finiran pèr enténdre resoun.</l>
+          <l><lb/>Se'n-cop sabon quan sléu, e quinto es ma famiho,</l>
+        </lg>
+        <lg>
+          <l><lb/>Saran mai que countènt qu'espouse vosto fiho.</l>
+          <l><lb/>Pèr-ço-que siéu coumés, fau pas vous crèire, anas,</l>
+          <l><lb/>Que sorte d'un oustau arrouina, de pauras...</l>
+          <l><lb/>Avèn de bon cantoun clafl de melouniero,</l>
+          <l><lb/>Avèn de belli vigno e dous mas i Vigniero:</l>
+          <l><lb/>Siéu tout soulet d'enfant ; moun paire se fal vièl.</l>
+          <l><lb/>S'eici l'ai pas coundu, es que tout-just lé vèl</l>
+          <l><lb/>Pèr se mena, lou paure.</l>
+        </lg>
+        <lg>
+          <l><lb/>Alor, l'a plus d'empache</l>
+          <l><lb/>Que poscon reteni pèr que sarren lou pache.</l>
+          <l><lb/>Sias riche, inteligènt, soulet de voste oustau,</l>
+          <l><lb/>Mestre di mas, di terro e de tout lou cabau !</l>
+          <l><lb/>Sias un partit de rèi ! Que de resoun gastado,</l>
+          <l><lb/>Se l'avias di pulèu, se sarien espargnado!</l>
+        </lg>
+        <lg>
+          <l><lb/>Avès resoun. Es pêr prudênco qu'ai peca.</l>
+        </lg>
+        <lg>
+          <l><lb/>Enfin, es pas trop tard, l'a'nca rén de manca:</l>
+          <l><lb/>Li sòu renjaran tout. Se Mioun, se moun paire,</l>
+          <l><lb/>Aièr, se soun moustra contro vous tant renaire,</l>
+          <l><lb/>S'an fa lou flò di dènt pèr vous descouraja,</l>
+          <l><lb/>S'an crida, s'an brama, se vous an mespresa,</l>
+          <l><lb/>Es que cresien qu'erias Moussu de bourso plato.</l>
+          <l><lb/>Pauris esprit que soun, l'argènt soulet li flato.</l>
+          <l><lb/>Coumprenon ben co qu'es la sciénci, lou talènt,</l>
+          <l><lb/>De pêd-terrous ansin, de groussié, qu'an de som</l>
+        </lg>
+        <lg>
+          <l><lb/>Tant qu'un grapand de plumo ! Anas, nostis afaire,</l>
+          <l><lb/>Sara ni ma moulé ni meme moun viei paire</l>
+          <l><lb/>Que lis arrestaran..Sabès ? vous prese, léu..</l>
+        </lg>
+        <lg>
+          <l><lb/>Dequé farés alor, quand saubrés bèn quan sléu ?</l>
+          <l><lb/>Ai de gènt aut plaça dedins ma parentêlo.</l>
+          <l><lb/>Encò de Louiset plegariéu pas de télo,</l>
+          <l><lb/>Se vouliéu, Moussu Jan ! Lou graflé dóu palais,</l>
+          <l><lb/>Lou prefêt d'Avignoun, fan toutco que me plais;</l>
+        </lg>
+        <lg>
+          <l><lb/>Se voulias ?..</l>
+        </lg>
+        <fw type="digitisation-artefact"><lb/><lb/>ENRI</fw>
+        <lg>
+          <l><lb/>Dóu coustat de ma maire.</l>
+          <l><lb/>Parênt em' un prefêt !</l>
+          <l><lb/>Per pousqué me coumplaire,</l>
+          <l><lb/>Pescouta, Moussu Jan, deman, tenés, sariéu</l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="0003.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.9">
+        <head><lb/>Au FLOuRege d'AVIGNOUN</head>
+        <p><lb/>L'escolo dóu Flourege, l'a d'acò 'no quingenado, s'a-<lb/>campè en Bartalasso. Lou large nous a manca, au darrié<lb/>numero, pèr n'en counta lou dedu Mai ié fai rên, vuei</p>
+        <p><lb/>La reunioun fuguè requisto, en co que raramen s'èro<lb/>vist tant de gènt jouine, e tant ataienta, is acampado<lb/>coustumiero. Co que provo, gramaci Dieu, que l'a 'nca<lb/>de sang dins la veno. Eron aqui representado l'escolo<lb/>de Lar de-z-Ais, la dóu Clapas de Mount-Pelié, aquelo dou<lb/>Lioun d'Arle, aquelo de la Targo, que vèn de naisse à<lb/>Touloun, e aquelo de Paris emé soun cabiscòu Rounjat.<lb/>E au noum d'aquelo jouvênço, Jóusé d'Arband diguè la</p>
+        <p rend="labelled"><lb/>«Vès-eici, à moun umble avis, lou moumen vengu de</p>
+        <p rend="labelled"><lb/>« Elcò n'es pas un discours, nimai un manifèste, ni<lb/>uno prouciamacioun, nimai pas ren d'espetacious ; eiço<lb/>es simplamen, se voulès, li refleissioun d'un bon prou-<lb/>vençau, vole dire, d'un ome que, pèr sa souco de famiho,<lb/>si tradicioun, sa naturo persounalo, es liga à la terro de<lb/>Prouvènço, d'un ome libre, que, coume l'espremis mera-<lb/>vihousamen Maurise Barrès, a, dins Prouvènço, si « pro-</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.9"><lb/>« NT'a que se creson que la verita nuso es pas bello;<lb/>n'l'a que la volon enmantelado, clafido de beloio e subre-<lb/>tout de flour. Pamens, vèn de moumen que sias fourça<lb/>de l'aganta, aquelo verita tant engarlandado, de la póutira<lb/>foro de soun pous segrenous, e de la bandi despeitrinado<lb/>au grand jour de Diéu. Lou Felibrige, desempièi que<lb/><lb/>s'amourro á la Coupo santo, es vengu proun grand gar-<lb/>çoun pèr la vèire sénso se n'escalustra.</p>
+        <p rend="labelled"><lb/>« Adounc veicito: cour, entre lis ome de la Causo, un<lb/>mal-entendut qu'es de regreta. Se dis que li jouvent soun<lb/>de descaladaire, que travaion que pèr soun ambicioun,<lb/>que volon faire pèr aqui un Felibrige senso la lengo,<lb/>valènt-à-dire lou boui-abaisso dóu capouchin, en un<lb/>mot, deroul l'esfors di viei e coumproumetre la Causo.<lb/>Tont acò n'es pas nòu, es verai ; mai à la forço la plueio<lb/>bagno e li causo demoron. E fau pas dire de noun ; en<lb/>forço endré, sian souspèt ; en forço rode, nous regar-<lb/>don coume de nouveu-vengu, lis enfant traçassié de<lb/>P'oustau, aquéli que, pèr empura lou fio, trason dins lou</p>
+        <p rend="labelled"><lb/>« Uno causo veraio, uno causo claro coume l'aubo dou<lb/>matin es aquesto: lou Felibrige intro dins soun moumen</p>
+        <p rend="labelled"><lb/>« Aussés pas lis espalo e escoutas; au poun de visto<lb/>ideau, F. Mistral, F. Gras e d'autre, nous an di si cant<lb/>liri, e sabèn pas se la Coumtesso o Dono Guiraudo sous-</p>
+        <p rend="labelled"><lb/>«Au poun de visto prati: li sendicat, acioun semats,</p>
+        <p rend="labelled"><lb/>Lou Trin countunio dins la memo gaieta e s'acabo per<lb/>lou Museon Arlaten, acioun soucialo; la lengo à l'escolo,<lb/>dins la cadiero, acioun soucialo ; lou tiatre dóu dóntout<lb/>Chabran e d'Almoric, acioun soucialo ! E n'en poudrian<lb/>cita de causo e de causo que se podon faire, que<lb/>se faran; mai ai miés ama prendre de fa, d'aquéli fa<lb/>Drutau que fau que li mescresènt li tocon emé lou det.</p>
+        <p rend="labelled"><lb/>« Tout acò noun nous empacho de crèire à la realisa-<lb/>cioun artistico dóu Felibrige; aquélis obro pratico em-<lb/>pachon pas li cap-d'obro de mounta au soulèu. Cresès-<lb/>lou, dóu mai P'araire cavara, dóu-mai la meissoun grelara.<lb/>La responso es aqui ; tavanejo:</p>
+        <p rend="labelled"><lb/>«Sian d'artisto, de literatour, de cantaire; voulèn<lb/>canta e galeja, s'óucupan pas de tout acò. »</p>
+        <p rend="labelled"><lb/>« Mai, brávi gènt, s'aquéu es felibre, vole dire bon<lb/>prouvençau, e se sa formo d'esperit n'es pas de canta e<lb/>d'escriéure? Lou renegas, aquéu, o l'amudissés, o lou<lb/>coundanas à faire de vers pèr li sucet, se soun gàubi es<lb/>de planta de vigno, se soun engèni es de gouverna de<lb/></p>
+        <p rend="labelled"><lb/>E velaqui, l'ideio nostro. passant souto lou front dou<lb/>saberu, e souto la car rufo dóu travaiadou; velaqui,<lb/>greiant, se pòu dire, de la terro memo dins la meissoun<lb/>dóu pacan, dindant emé lis esquerlo dis abeié, restoun-</p>
+        <p rend="labelled"><lb/>« O, sian de descaladaire, sian de treblo-fèsto e de<lb/>revouluciounari, se lou Felibrige n'es rèn qu'uno asson-<lb/>ciacioun de cambaradarié o de taulejado. Mai, se lou<lb/>Felibrige es uno idélo, que, restountissènt dins li ritme<lb/>di pouèto, reboumbis sus lou mounde coume uno font<lb/>divino, sian Il fiéu d'aquelo ideio, e vous, Mistral de<lb/>Maiano, sian mai que la car de vosto car e lis os de vòstis<lb/>os, perqué sian lis enfant de voste esperit. Coungrela la<lb/>flour de nosto Nacioun prouvençalo dins uno freireja.<lb/>cioun inmènso, faire viéure l'Idéio nostro, noun soula-<lb/>men pèr la pouesio, co qu'es fa, mai pèr la musico, la<lb/>pinturo e l'esculturo, la fllousouflo e la soucioulouglo e<lb/>tout l'art e touto la sciènci, e tóuti li raive e touto<lb/>l'Acionn, vole saupre s'es acò lou Felibrige e se sian de</p>
+        <p rend="labelled"><lb/>« La vaqui, la verita foro dou pous, nuso coume ll flour</p>
+        <p rend="labelled" ana="#zabanshenas_hat_0.6"><lb/>xPamens, fau tont dire: lé pou avé de renegaire,<lb/>d'ambicious e d'arlèri, mai peréu de marrit prêire, de<lb/>frucho neblado e de faus ami Mai, nous-autri li jouvént,<lb/>fan pas que nous renègon, quouro parlan d'aquelo<lb/>acioun soucialo dóu Felibrige ; fau pas que siguen maudi,<lb/>quouro parlan d'aquélis espèr que vous-autri, ll priéu,</p>
+        <p rend="labelled"><lb/>«Aro, fau len arremarca 'no causo: quouro parlan<lb/>d'acioun soucialo, noun voulèn véire lou Felibrige se jita<lb/>tout entié e en cors dins la batèsto ; voulén soulamen<lb/>que tóuti li voulountous poscon agi segound si mejan e<lb/>sa naturo dins lou biais de lideio prouvençalo, sénso<lb/>èstre arregarda coume de traite e de renegat. Voulèn pas<lb/>faire mounta sus la barricado lou Felibrige óuficiau, mai<lb/><lb/>voulèn pas que nous derrabon di man li calado. Pèr<lb/>nous-autre, l'invoucacioun de Calendau n'es pas lou cant<lb/>dóu passat, es lou Credo de l'endeveni. Vous tendrai pas<lb/>mai de tèms. Ai vougu dire ço qu'aviéu, co que sabe que<lb/>forço jouvènt an sus soun cor. En afourtissènt lou fa<lb/>souciau dòu Felibrige, al vougu esclargi un mal-enten-<lb/>dut. N'Ta que servon la Causo emé sa plumo, glòri e<lb/>gramaci á-n-éli ! Mai n'l'a que la servon emé sa pa¬<lb/>raulo, d'autre emé soun acioun, e lou pacan felbrejo</p>
+        <p rend="labelled" ana="#zabanshenas_yor_0.8"><lb/>Aro, míbon counf́raire, vèngon ll cansoun, aro, fe-</p>
+        <p ana="#zabanshenas_viva-1235_0.7"><lb/>A-n-aquelo declaracioun, autant franco que leialo, 1l<lb/>majourau qu'èron aqui respoundeguèron en citant l'ar¬<lb/>tice l de l'Estatut, que n'en veici lou tenemen : Lou<lb/>Felibrige es establi pèr afreira e empura lis ome qu'emé<lb/>sis obro sauvon la lengo di pais d'O, e li sabent e lis artisto<lb/>qu'estudion e travaion dins l'interès o au regard d'aquélis</p>
+        <p><lb/>E après uno discussioun interessanto e freirenalo, se<lb/>canté La Coumtosso emé Lou rèi En Pèire e, la man dins<lb/>la man e l cor bacelant de fervour pêr la Causo, ron se</p>
+        <ab ana="#zabanshenas_hat_0.9"><milestone unit="column" n="1"/><lb/>Anés pas supausa que me vante.<lb/>Eiei dins moun carnet, de moun dire ail provo.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.9">
+        <ab><milestone unit="column" n="2"/><lb/>Lou jour vengu ll garbo aqui sus soun jitado<lb/>De fes s'en laisso un pau de coustat, mai pas gaire,<lb/>Tout us per que rus aquppson se jaire</ab>
+        <ab type="head" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>Souveni d'un premier amour</ab>
+        <lg>
+          <l><lb/>D'uno man vigourouso après estre deliado,</l>
+          <l><lb/>Lou caucaire vèn leu 'mé si mai lóugié vièsti;</l>
+          <l><lb/>Menant deper la madil sieu coublo de bêsti</l>
+        </lg>
+        <lg>
+          <l><lb/>Per fa toumba lou gran qu'uno gènto chatouno</l>
+          <l><lb/>Rastello de coustat e que piél amoulouno</l>
+        </lg>
+        <lg>
+          <l><lb/>Li ràfi, cadun pren à la man uno fourco;</l>
+          <l><lb/>Per revira l'eiròu, la blesto longo enfourco;</l>
+        </lg>
+        <p><lb/>Per lou venta, lou passa au dral.</p>
+        <lg>
+          <l><lb/>Après agué fa 'nsin tres o quatre virado,</l>
+          <l><lb/>Que la paio coumenço à deveni chaplado,</l>
+        </lg>
+        <lg>
+          <l><lb/>Aqui laisson l'eiròu à la grand souleiado</l>
+          <l><lb/>E tout lor moude main van faire la goustado,</l>
+        </lg>
+        <lg>
+          <l><lb/>La caucado es finido à quatre ouro de vèspre,</l>
+          <l><lb/>Alor cadun manejo em' uno man de mestre</l>
+        </lg>
+        <lg>
+          <l><lb/>Per neteja lou gran jieton la paio en l'aire</l>
+          <l><lb/>Qu'un vent coume n'en fau va pausa dins un caire,</l>
+          <l><lb/>Leissant lou blad d'aploumb toumba.</l>
+        </lg>
+        <lg>
+          <l><lb/>Quand la palo a parti, que la ventado es lèsto,</l>
+          <l><lb/>Quouro lou blad soulet au sòu sus l'iero rèsto,</l>
+        </lg>
+        <lg>
+          <l><lb/>Lis un em' un rastèu, lis autre 'm' uno escoubo</l>
+          <l><lb/>Dins un cantorun de riero aqui quaucun radoubo</l>
+        </lg>
+        <lg>
+          <l><lb/>Aro pèr prepara, pèr lou lendeman, l'iero,</l>
+          <l><lb/>La paio es carrejado. à fais, dins la feniero</l>
+        </lg>
+        <lg>
+          <l><lb/>Lou lendeman matin tourna-mai s'entameno</l>
+          <l><lb/>La segoundo garbiero e plan-planet si meno</l>
+          <l><lb/>Ansin lou travai fin-qu'au bout.</l>
+          <l><lb/>De fes, pamens, lou tèms toujour tant beu noun duro,</l>
+          <l><lb/>Bèn souvent lou labech adus la bagnaduro</l>
+          <l><lb/>Que vèn vous destourba de tout.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.8">
+          <l><lb/>Me remêmbre qu'un jour en plen mié-tèms dis lero,</l>
+          <l><lb/>Venian, lou de-matin, de-matin, de delia 'no garbiero,</l>
+        </lg>
+        <p><lb/>outlon molunde erp rt: lis amo renadive<fw type="digitisation-artefact"><lb/>purce gallica.bnf.fr/Bibliothèques</fw></p>
+        <pb facs="0004.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>LOu gerènt: FOLCÒ DE BARONCALLA.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>Ela rintraren se si pòu.</ab>
+        <ab type="head"><lb/>NOUVELUN</ab>
+        <p rend="labelled"><lb/>Als. — Lou jouine e arderous Jóusé d'Arband nous<lb/>a douna, d'en darrié, uno brihanto counferènci subre<lb/>Lou Pouèmo dóu Rose. Fai gau de vèire li jouvènt res-<lb/>pondre ansin, au bout d'uno trenteno d'an, au crid d'a-<lb/>quéu qu'a di:</p>
+        <quote><lb/>Ah! se me sabien entendre !</quote>
+        <quote><lb/>Ah ! se me coulien segui !</quote>
+        <p rend="labelled"><lb/>Fourcauqulé. — Encè de Crest a pareigu lou<lb/>sabourous discours que M. d'ille, à la festo de Vous,<lb/>prounounciè 'n prouvençau.</p>
+        <p rend="labelled"><lb/>Maraiho. — Dins la darriero proumoucioun de la<lb/>Legioun d'Ounour, uno di crous ben aplandido es estado<lb/>aquelo de Jan-Batisto Olive, lou bèu palsapisto mar¬<lb/>sihés, qu'a fa de tant fêri marino de la coustiero de<lb/>Prouvenco.</p>
+        <lg>
+          <l><lb/>La matinado s'èro à pau près bèn passado.</l>
+          <l><lb/>Aro à l'oustau li gent psenien la retirado</l>
+          <l><lb/>Per lou repas acoustuma ;</l>
+          <l><lb/>Degun poudié pensa que tant bello journado</l>
+          <l><lb/>Dedins un vira d'iue pousquésse éstre cambiado</l>
+          <l><lb/>En tèms d'aurige, à voulounta.</l>
+        </lg>
+        <lg>
+          <l><lb/>Durant lou dejuna lou labechas d'un caire</l>
+          <l><lb/>Menavo un nivoulas que noun tarzavo gaire</l>
+        </lg>
+        <lg>
+          <l><lb/>De curbi la mita dóu cèu ;</l>
+          <l><lb/>De l'autre lou levant qu'en meme tèms souflavo</l>
+          <l><lb/>Emé grando vitesso un autre n'en menavo</l>
+          <l><lb/>Que 'm' au proumié se jougnié leu.</l>
+        </lg>
+        <lg>
+          <l><lb/>A peno soun rejoun que de pertout lampejo,</l>
+          <l><lb/>Pièi lou tron esfraiant de tout caire petejo,</l>
+          <l><lb/>A pouaire l'aigo toumbo au sòu ;</l>
+          <l><lb/>A.n-aquéu chamatan, de taulo se defllo,</l>
+          <l><lb/>A l'iero s'enanant l'un darrié l'autre en filo</l>
+        </lg>
+        <p ana="#zabanshenas_hat_0.6"><lb/>Per lèu rabaia tout l'eiròu.</p>
+        <lg>
+          <l><lb/>Vite au mitan dóu prat la blesto s'amoulouno,</l>
+          <l><lb/>E lou blad, lou póussié, de coustat, de persouno</l>
+          <l><lb/>Leu cuerbon emé de lançòu ;</l>
+          <l><lb/>Mai mau-grat tout acò, la bugado es bagnado;</l>
+          <l><lb/>Deman, se fa bèu tèms, n'en faren la secado</l>
+        </lg>
+        <lg>
+          <l><lb/>N'avian panca fini d'abriga la caucado</l>
+          <l><lb/>Que lou vènt adeja li nivo avié 'scoubado</l>
+          <l><lb/>Leissant mai vèire un céu d'azur;</l>
+        </lg>
+        <lg>
+          <l><lb/>Tourna-mai lou soulèu de si bèu rai daurare</l>
+          <l><lb/>La campagno qu'adès la pluiasso arrousave.</l>
+          <l><lb/>Tout éro embauma d'un èr pur.</l>
+        </lg>
+        <lg>
+          <l><lb/>Aro qu'es ramassa, lou blad, fin qu'i-moundiho,</l>
+          <l><lb/>Que deforo n'l'a plus, o quàsi, de graniho,</l>
+        </lg>
+        <lg>
+          <l><lb/>Se noun ll trufo e li faiòu,</l>
+          <l><lb/>Faudra ben lèu sounja, tre la proumiero raisso,</l>
+          <l><lb/>De fema, de bina, de rebina li faisso</l>
+          <l><lb/>Per semena bên lèu lou sou.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.8">
+          <l><lb/>Deja sian arriba dins lou mes de setêmbre:</l>
+          <l><lb/>Es-ti poussible que lou bon Diéu se denèmbre</l>
+        </lg>
+        <lg>
+          <l><lb/>Au poun de leissa tout mouri</l>
+          <l><lb/>De set pereicabas, planto, gènt e bestiàri,</l>
+          <l><lb/>Que vèngue pas à tèms porge lou necessari,</l>
+          <l><lb/>Que tout noun s'ane coumbouri ?</l>
+        </lg>
+        <ab><lb/>A. Martel.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_pap_0.3">
+        <ab><lb/>La meiouro di bevèndo pèr remounta l'estouma, famous pèr douna<lb/>de toun, pèr faire digeri, pèr adouba la voues, superiour en tout au vin<lb/>de Quinquina e agradiéu en bouco coume lou vin de Castèu-Nòu.<lb/>Per béure risoulet<lb/>Toun vin de capitàni,<lb/>Esperaren pas, nani,<lb/>Se vènd Bs fr. la boutiho, à Paris, balouard Haussmann, 41, farmacio</ab>
+        <ab type="head"><lb/>VIN<lb/>MARIANI</ab>
+        <ab type="head"><lb/>A LA CoCA Dóu PEROu</ab>
+        <lg>
+          <l><lb/>Pèr béure, o Mariàni.</l>
+          <l><lb/>Toun vin, bon restaura,</l>
+          <l><lb/>Que s'es assabon</l>
+        </lg>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Dins li souleu estràni,</l>
+        </lg>
+        <figure type="decoration"/>
+        <ab><lb/>DE CASTÈL<lb/>NOU-DE-PA<lb/>Claus dóu CaStÈu<lb/>DE ROCO-<lb/>Fin<lb/>PRES COURRÈNT:<lb/>Roco-Fino, la pèço de 225 litre enviroun.<lb/>Grand Roco-Fino,<lb/>Castèu de Roco-Fino<lb/>la caisso de 25 boutiho..</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.5">
+        <head><lb/>BRÈU DE COURRESPOUNDENCI</head>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Au majourau P. C. de Mount-Pelié: trouvarés Le poète<lb/>Théodore Ausanel, récit d'un témoin de sa vie (Ludovic<lb/>Legré), à Paris, librarié Lecoffre, rue Bonaparte, 90.</p>
+        <p><lb/>Es pas que noun sachés que lou fiéu dóu grand feli-<lb/>bre, M. Jan Aubanel, empremèire en Avignoun, estampo<lb/>d'aquest moumen, souto lou titre Lettres à Mignon, la<lb/>courrespoundénci de soun paire emé Na Souflo dóu Ter-<lb/>rail, e poudèn vous anouncia que M. Legré a mes à man<lb/>peréu l'empressioun di soubro pouêtico dóu felibre de la<lb/>Mióugrano; e après lis obro inedito, vendra lou voulume</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.1 #zabanshenas_frp_0.6">
+        <head><lb/>Boulegadisso Prouvençalo</head>
+        <p><lb/>Lou grand article publica per Pèire Devoluy dins lou darrier<lb/>Aioli: L'istòri edoubado à la parisenco, es esta forço remarca,<lb/>e lou Carle Maurras l'a tradu tout au long dins la Gatet.e de<lb/>France dóu 26 de janviè en lou fasènt precedi d'uno galardo<lb/>espóussaduro entitoulalo: Comment on nous décentralise.<lb/>Vaqui l'idéio felibrenco lançado amount dins la bataio. Au<lb/>bout dou cabedéu l'aura la pato, qu'avès pou! Coumençan<lb/>d'avé quauquis ome.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fur_0.9"><lb/>Dins lis ANNALES DU MIDI de Toulouso (numerò de janvié),<lb/>M. lou proufessour Jeanroy a publica e esclargi la Vie pro¬<lb/>vençale de sainte Marguerite, pouèmo de 608 vers en parla<lb/>dóu siècle tregen.</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>s Le Magasiu Pittoresque: Daudet et Matral pèr C</p>
+        <p rend="labelled"><lb/>Dins La Nouvelle Revue: Figures Httéraires d'Aqui.<lb/>taine, Labaig-Lanģ'ade pèr Latourrette; Paul Froment pèr<lb/>F. Maratuech; Le mouvement ltteraire proveaçal per E. Rou-</p>
+        <p rend="labelled"><lb/>as La Cabreto: Lou Drac pèr L. G. ; Floureto pèr<lb/></p>
+        <p rend="labelled"><lb/>- Dins La Campana de Magalosna: Lous poumpiès<lb/>de Lunèl pèr Fourcandou; Lou passaige de Sant Nicoulas pèr<lb/>F. Peitavi; Nadau; En Pounou de Matiéu Lacroix; Loues<lb/>escais-noums, etc..</p>
+        <p rend="labelled"><lb/>eet, Lou coutume den per . Misral; La marta<lb/>du roi René pèr J. Fournier.</p>
+        <p rend="labelled"><lb/>- Dins Le Solell du Midi: La coueifo e lou capèu pèr L.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Dius Le Mémorial d'Aix : Une conférence nur Frédéric<lb/>Matral (de J. d'Arbaud) pèr L. Jean.</p>
+        <p rend="labelled"><lb/> Chronique de Béziers: Ence del noutàri<lb/>per A. Maffre.</p>
+        <p rend="labelled"><lb/>— Dins La Nartan: Challan e V. Gelu pèr M. Pecoult;<lb/>Darrié quartié pèr Lelssandre; Paniso e chichi-fregi pèr Gre¬<lb/>gori; Leis aficho francihoto per La Sinao; La salado fero pèr<lb/>A. Palliès.</p>
+        <p rend="labelled"><lb/>pèr A. Maftre</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_hat_0.9">
+        <head><lb/>Presènt de requisto</head>
+        <ab><lb/>Se vènd dins tóuti li bons oustau.</ab>
+        <lg>
+          <l><lb/>A soun mignot que dis l'Avignounenco?</l>
+          <l><lb/>A soun menin que dis la Sant-Janenco?</l>
+          <l><lb/>— Per m'alisca, moun béu, fai-mi cadeau</l>
+          <l><lb/>D'un massapan de saboun Mikadò.</l>
+          <l><lb/>Fabricant: Felis EYDOUX. — MARSIHO.</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="3"/><lb/>A VENDRE</ab>
+        <ab type="head"><lb/>Pavoun blanc de Camargo</ab>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Li pavoun relau, pountificau, qu'au têms di papo, se<lb/>passejavon, ufanous, dins li jardin meravihous dóu Palais<lb/>d'Avignoun ese quihavon à la cimo di tourre e di merlet<lb/>Sèrregarda, tout en fasent la rodo, emé si co de velout<lb/>frapa coume li vièi riban dis Arlatenco, ll farandoulo de<lb/>nanet se desplegant pèr li carriero.</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>S'adreissa au bureu de l'Aiôli.</p>
+        <figure type="decoration"/>
+        <p><lb/>Castèu-Reinarden, Barbentanen, Rougnounen, Taras.<lb/>counen, Sourguen o Carpentrassen, quand anas au mar-<lb/>cat lou dimècre e lou dissate, manqués pas, manqués<lb/>pas au-mens, d'ana tasta lou bon peis fres, li sarcello<lb/>grasseto, li couvet de Camargo e béure lou vin blanc à<lb/>sentour d'ile-de-mar e de cabridello o lou vin di Papo<lb/>dóu casteu de Roco-Fino à l'</p>
+        <ab type="head"><lb/>Aubergarié-Restaurat BERNO</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_nrm_0.1">
+        <ab><lb/>à la carriero de FAre-de-l'Agnèu, 8<lb/>contro la plaço dóu Reloge.<lb/>BRANDADO<lb/>ESPECIALITA<lb/> vu<lb/>Roui-abaisse<lb/>pèr la coumando es<lb/>tóuti li dimècre<lb/>Couquiho de chambre e de a la Carto, a Pres-Fise e<lb/>ingoumbaud<lb/>tóuti li jour.<lb/>Saloun reierva.</ab>
+        <figure type="table"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.2 #zabanshenas_ido_0.5">
+        <head><lb/>C.VIDALINC, SucESSOUR</head>
+        <head><lb/>EN AVIGNOUN</head>
+        <p rend="labelled" ana="#zabanshenas_mwl_0.9"><lb/> mai apreciado de <lb/>Il mai apreciado de l'Oustad</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>Se pren de Pensiounari. — Pres moudera.<lb/>GALANTO CHAMBRO PER NOVI</p>
+        <ab><lb/>DEMANDAS<lb/>Iod Carhinbad Marsihis<lb/>LA MAI AMOUROUSO DI PIPO<lb/>EN RACINO DE BRUSC<lb/>S'atrovo en Avignoun, au Magasin DESHAYES.</ab>
+        <ab><lb/>En Avignoun, empremarié FRANCES SEGUIN.</ab>
+        <ab><lb/>252 numero (1891, 1892, 1893, 1894, 1895, 1896, 1897)<lb/>ns lou journau pe<lb/>Pres: 70 fr.<lb/>annado..<lb/>S'adreissa i burèu dou journau</ab>
+        <p rend="heading" ana="#zabanshenas_ltz_0.7"><lb/>Couleicioun coumplèto de L’AIOLI<fw type="digitisation-artefact"><lb/>e gallica.bn.fr/ Boeques de a</fw></p>
+        <figure/>
+      </div>
+    </body>
+  </text>
+</TEI>

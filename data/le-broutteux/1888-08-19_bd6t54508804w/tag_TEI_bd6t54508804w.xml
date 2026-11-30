@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54508804w</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1888-08-19">1888</date>
+          <idno type="ARK">bd6t54508804w</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54508804w</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.4"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Numéro 317. (7º Année)</fw>
+        <fw type="runningTitle"><lb/>Un Numéro: 10 Centimes.</fw>
+        <dateline><lb/>DIMANCHE 19 AOUT 1888</dateline>
+        <figure type="table">
+          <head><lb/>ABONNEMENTS</head>
+        </figure>
+        <figure/>
+        <ab>
+          <stamp><lb/>payables d'avance<lb/>Un an...... 6.00<lb/>6 mois.... 3.00<lb/>Elranger, port en sus</stamp>
+        </ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Jules WATTEEUWV, rue Desurmont, 43.</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_pica-1241_0.6">
+        <ab><lb/>In grand sé... d'jaune.. les mousta-<lb/>ches lonques et pointussses... d'z'is qui<lb/>vutent de s'tête... inne démarche éflan-<lb/>quée... des longs dogts et des longs pids.<lb/>Accoutez, euch'teur, y n’vous faut po<lb/>avoir peur.... y rouvert s’bouque; y va<lb/>cri d'inne voisse formidabe, in roulant<lb/>s'lanque vin s'bouque :<lb/>Que je ne puis emplir ma bourse.<lb/>A.... rrrrepasser les rasoirs et ciseaux!!</ab>
+        <p rend="heading"><lb/>BATAVIA</p>
+        <p><lb/>Ch'n'est po de l'capitale de l'lIle de<lb/>lava que j'veux parler, de c'l'indrot du<lb/>qu’tout bousse in quantité : café, bos<lb/>Précieux, riz, etc. du qu’in treuffe d'T'or<lb/><lb/>in la terre!</p>
+        <p><lb/>Ch'n'est po de c'lindrot, qui, margré<lb/>des richesses, y donne les fifles mortelles<lb/>les gins et qui a d'jà été l'tombeau<lb/>d'milliers d'Uropèens!</p>
+        <p><lb/>Non, ch'n'est po de c'pays maudit pa<lb/>tant d'ma mères, que j'veux vou parler.</p>
+        <p><lb/>Ch'est d'in pauffe diabe que nous<lb/>avîmes tertus connus.</p>
+        <p><lb/>T'chan quej'dis tertus, j'm'abuse beut<lb/>te, mais a sti qui n'la po connu j'li<lb/>Snrai: serrèz vos is et wetti, v'la sin<lb/>portrait:</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.8"><lb/>A rrrrrrepasser les rasoirs et ciseaux !l</p>
+        <p><lb/>Ah! l'pauffe diabe n'avot po rappor-<lb/>tè d'Batavia de l'poussire d'or, li, y<lb/>laijot l'mèti d'gagne petit.</p>
+        <p><lb/>Ch'étot in erpasseu d'couteux, d'rasos<lb/>et d'écijeux.</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Je l' pinsos mort d'pus lommint cheulle<lb/>celèbrité du pavé, j'l'ai ervu cheulle se-<lb/>-<lb/>maine qui vudot d'la commune du qui<lb/>avot été tcheur des papis pou li s'rinte |d’ja vin inne tchanterie :<lb/>à l'hôpita d'Lille, s'ville natiffe.</p>
+        <p><lb/>Ah! saclé Batavia!</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Gramint d'gins l'wettottent pa les<lb/>rues comme in ressusité.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Mi, j'sais ben que j'l'ai wetti à deux<lb/>fos, mais po moïé d’s'abuser, y n’d’a jo-<lb/><lb/>mais eu et y n’d'ara jomais pus deux<lb/><lb/>ypes parels sus terre, l’seminche est<lb/>perdu, ch’étot ben li!</p>
+        <p><lb/>Saclé Batavia! roïal Batavia!<lb/></p>
+        <p><lb/>In t'wettant, j'm'ai rappelé min jeune<lb/>temps, du, qu’intouré d’afants te satchos<lb/>inveuc tin pid, t'meule qui faijot voler<lb/>du fu à l’intour de tes longs dogts cro-<lb/>chus.</p>
+        <p><lb/>Ch'est inveuc plaiji qu'in attindot<lb/>l'musique de l'écijeux sus l'meule qui<lb/>faijot d'in ton plaintif: bsst..... bsst.....<lb/>bsst.... bsst....</p>
+        <p><lb/>Et l'petit fiet d'eau qui tchéot d'inne<lb/>vise castrole, goutte à goutte sus t'meule<lb/>qui chuchot cha prope l’même que<lb/>t’avalos in grand verre.</p>
+        <p ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_nrm_0.6"><lb/>L'z'afants wettottent cha inveuc leu<lb/>bouque et l'z'is tous grands overts.</p>
+        <p><lb/>Mais vous l’z'ari vu s'involer comme<lb/>inne nichèe d’mouchons fin saisis, tchan<lb/>qu'Batavia ovrot s'bouque pou li faire<lb/>ertintir sin fameux:</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.7"><lb/>A.... rrrrrepasser les rasoirs et ciseaux!</p>
+        <p><lb/>Saclé Batavia! roïal Batavia!</p>
+        <p><lb/>Comben d'tulomètes que t'as fait vin<lb/>l'z'invirons inveuc tout t'n'ateli sus tin<lb/>deu, pou faire tin méti d’gagne petit qui<lb/>existe d’pus jolimint lommint, vu qui a<lb/>deux tros chints ans, l'esmoleur dijot</p>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Argent m'y faut gagner petit;</l>
+          <l><lb/>Au métier n’y a pas grande ressource</l>
+          <l><lb/>Et mon asquet est si petit,</l>
+        </lg>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Ti non pus, t'n'aros jomais rimpli<lb/>t'bourse, braffe Batavia; misère assez<lb/>d'rimplir tin gosio qui avot toudis so.</p>
+        <p><lb/>Margré cha, t'as bravé les méchants<lb/>temps : l'pleuffe,l'neiche et l'vint jus-<lb/>qu'au momint qu'’tes djampes ont erfusé<lb/>Nserviche et qu'l'âche t'as forchi d’aban-<lb/>donner t'meule et tin r’frain favori</p>
+        <p ana="#zabanshenas_hat_0.9"><lb/>Ah! t’as ben trimer pou gagni tin<lb/>pain, va. Batavia; pou faire l'méti d'ga-<lb/>gne petit, y n’faut po ête paresseux.</p>
+        <p><lb/>Vus l'veyi parcourir les villes et les<lb/>villaches, portant s’n’atiral, c’l’homme<lb/>qui va d'mander d'l’ovrache d’porte in<lb/>porte, toudis rimpli d’espoir et d’cora-<lb/>che, s'contintant d’qu’in peu; chin qui<lb/>li a fait donner l’nom d’gagne petit.</p>
+        <p><lb/>Ah! ch'n'est po li qui fera d'l'émeute,<lb/>allez; ch'n’est po li qu’vous verrez jo-<lb/>mais mêlé à chés tristes grèves qui, ben<lb/>souvint, finittent pa vir courir du sang.</p>
+        <p><lb/>L'gagne petit est chin qu'in appelle<lb/>in philosophe.</p>
+        <p><lb/>Batavia, che n'd'étot in.</p>
+        <p><lb/>Ah! saclé Batavia! roïal Batavia!<lb/></p>
+        <p><lb/>J'l'ai ervu l’aute jour inveuc plaiji,</p>
+        <p><lb/>Et comme y déchindot l'z'émontés<lb/>de l’nouvelle commune, v’la qu’sus<lb/>l’pavé, in tourtchégno èbahi s'arrête<lb/>pou erwetti c'l'homme qui avot l'air de<lb/>vudi d'terre.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>— Tin, mâtin, qui dit m'n'homme,</p>
+      </div>
+      <div ana="#zabanshenas_pica-1241_0.8">
+        <pb facs="0002.xml"/>
+        <ab ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="2"/><lb/>Et car il chante encore</ab>
+        <p rend="heading"><lb/>BROUETTE LOCAR</p>
+        <figure/>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>In a perdu: In portefeulle et inne boite<lb/>d'échantillons d'étoffe.</p>
+        <p><lb/>In a treuvé : po gramint d'affaires; rin<lb/>adtut, si fait, après l'ertraite in a treuvé<lb/>in baudet qui lijot l'gazette in face des Tros<lb/>Couronnes, conte in révernere.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.4">
+        <ab><lb/>FIL TÉLÉGRAPHIQUE SPéCLAL<lb/>DE LA BROUETTE</ab>
+        <p rend="styled"><lb/>Agence à raques.</p>
+        <figure/>
+        <p rend="dateline"><lb/>Paris, le 15 août 1888.</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Grève à l'Elysée. Le Président de la Rè¬<lb/>publique a ciré lui-même ses bottines ce<lb/>matin.</p>
+        <p rend="styled" ana="#zabanshenas_wln_0.9"><lb/>Y n'étot po contint.</p>
+        <ab ana="#zabanshenas_pica-1241_0.9"><lb/>MADDEVINTE.<lb/>ch'est Batavia! l'erpasseu d'rasos et<lb/>d'écijeux.</ab>
+        <p><lb/>Vous ari vu Batavia s’erderchi tout<lb/>ro, s'fidjure alleumée, ses is briants<lb/>commes descarbons in fu, erlever s’tête.<lb/>Et comme in vi gu’veu d'trompette qui<lb/>attind sonner la fanfare, vous l’ari vu,<lb/>Batavia, fin beau à vir.... intonner inne<lb/>dernire fos sin fameux :</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.6"><lb/>A.... rrrrrepasser les rasoirs et ciseaux!!</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.5">
+        <head><lb/>GUSTINE.</head>
+        <head><lb/>MARIA</head>
+        <head><lb/>à la Commune</head>
+        <p rend="labelled"><lb/>(Suile).</p>
+        <ab type="head"><lb/>IN VI SOLDAT.</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.6"><lb/>Allons.. voyons, donque, est-ce qu'on<lb/>va t'on me livrer passage pour aller<lb/>plus z'haut?</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7"><lb/>Il importe que je demande un état-<lb/>civil militairement; j'aiz'eu mon cassas-<lb/>sement de marèchal logisse au moment<lb/>de ma lomilation.. laisez moi donc pas¬<lb/>sache.</p>
+        <ab type="head"><lb/>GUSTINE.</ab>
+        <p><lb/>Quo qui veut m'n'homme inveuc s’chi<lb/>que vin s’bouque? y n'a po in diabe à<lb/>comprinte chin qui berdelle... in peut<lb/>ben dire ! vi soldat... vi soldat....</p>
+        <ab type="head"><lb/>INNE FEMME.</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Et mi, j'ervins d'l'état-d'séville, du<lb/>qu'j'ai allé tcheur in bïet pou min gar-<lb/>chon aller a laïque.</p>
+        <ab type="head"><lb/>CHARLOTTE (à s'n'afant qui braie)</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>In v'la chi in aussi, quiva aller à laite,<lb/>va, ajoque in cœup.</p>
+        <ab type="head"><lb/>IN GARCHON.</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Ch'n'est po par chi qu'in va pou l'dé-<lb/>clarache des tchins quervés?</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Nou fait, chi, ch'est l'déclarache des<lb/>mariaches.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Inveuc tut cha, y nous imbêtent ter-<lb/>tus, in n’vot pus rin. Wette, v'la inne<lb/>belle paire chi, ch'est damache.</p>
+        <ab type="head"><lb/>CHARLOTTE.</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Quo qui a qu'ch'est damache?</p>
+        <ab type="head"><lb/>GUSTINE.</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Ch'est damache que l'femme qu'ill'<lb/>est rimplie d'boutons.</p>
+        <ab type="head"><lb/>CHARLOTTE.</ab>
+        <p><lb/>Du des boutons?</p>
+        <ab type="head"><lb/>CUSTINE.</ab>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>Bé, sus sia vinte, sus sin deu, sus<lb/>s'n'estomaque.</p>
+        <ab type="head"><lb/>CHARLOTTE.</ab>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Ah! des boutons sus s'rope.</p>
+        <ab type="head"><lb/>CUSTINE.</ab>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Cha, ben seûr. Mais, jour de grâce,<lb/>wette m'n’homme qui va inveuc à la<lb/>badine, wette ses djampes, y est findu<lb/>qu’au bouton de s’querwatte, cha ch’est<lb/>des compas! cha ch'est inne étchelle<lb/>double.</p>
+        <ab type="head"><lb/>INNE MA MERE(a s'flle).</ab>
+        <p><lb/>Allons, vint par chi, va, y n'sont po<lb/>honteux d'faire mervoï les gins essin?</p>
+        <ab type="head"><lb/>GUSTINE.</ab>
+        <p><lb/>Quo qui a femme?</p>
+        <ab type="head"><lb/>L'MA MERE.</ab>
+        <p><lb/>Bé, j'vas au bureau tcheur les papis<lb/>pou m'fille marier et y n'veuttent po<lb/>l'mette sus l'gril.</p>
+        <ab type="head"><lb/>LFILLE.</ab>
+        <p><lb/>Non, y n'veuttent po m'platchi hors.</p>
+        <ab type="head"><lb/>GUSTINE.</ab>
+        <p><lb/>Pouquo, cha?</p>
+        <ab type="head"><lb/>L'MA MÈRE.</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Bé, d'vant, in restot à Watterlo et y<lb/>dittent qu’ill' ne peut po marier euch'<lb/>teur, chi à Tourco, pasque ill' n'a po<lb/>six mos d'résistance.</p>
+        <ab><lb/>(A suivre).</ab>
+        <figure type="decoration"/>
+        <figure/>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Ch'est dimanche 19 de c'mos qu'à l'occa¬<lb/>sion de l'Saint-Louis, in bourle des djam¬<lb/>vons au P'tit Cateau.<lb/></p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Sans citer personne ly n'a po d'misère,<lb/>ch'est des prix offerts pa l'président Der-<lb/>vaux et sin vice-président François Del-<lb/>masure.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Espérons qu'ch'étra acor in momint<lb/>d’plaiji qu’in ara à passer et qu’tous les<lb/>sociétaires poudront acor tchanter:</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Et non non non Saint Louis n'est pas mort</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Et non non non Saint Louis n'est pas mort<lb/>Car il chante encor</p>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>Loto musiCaL</head>
+        <p><lb/>In parlera des invintions d'tous les sor<lb/>tes qu'in fait euch'teur, que ch'est à s'de-<lb/>ander si l'monte n'va po finir, pasque les.<lb/>gins sont trop malins.</p>
+        <p><lb/>Mais, v'la chi inne invintion qu'in peut<lb/><lb/>dire que ch'est stilale qu’ill'mérite l'bour<lb/>tchet.</p>
+        <p><lb/>Jeuer au loto et apprinte la musique<lb/>prope l'même que sti la qui va au conser<lb/>vatoire d'z’années sus années. Et cha, in<lb/>jeuant, in rigolant, tertus et s'femme<lb/>peut apprinte l’musique propremint invec<lb/>s'famille, moyennant l'loto musical.</p>
+        <p><lb/>Je n’peux po vous in dire pusque, l'dépot<lb/>du jeu, à Tourco, est à Mou Rosoor-Delattre,<lb/>allez vir, vous verrez si j'sus t in mmne</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9">
+        <figure/>
+        <p><lb/>"Ch'étot farce cheulle femme qui avot<lb/>d’z’afants d’in air trisse et malhureux.</p>
+        <p><lb/>In li d'mandot pouquo? ill' répond :</p>
+        <p rend="labelled"><lb/>— Je n'sais po, mi, j'ai belle à leu donne<lb/><lb/>des calottes au long du jour pou leu s<lb/>ch'est toudis d'pire in pire.</p>
+        <p><lb/>Bé, v’là chi in décret du Japon qui mérite?<lb/><lb/>aussi d'aller sus l'brouette :</p>
+        <p><lb/>« Les jeunes habitants du pays sont in~<lb/>» vités à s'appliquer dans l'art de grandir.<lb/>» Ceux, qui, parvenus à l'âge de vingt ans.<lb/>» n'auront pas atteint le terme de crois¬<lb/>» sance convenable, recevront la baston-<lb/>»nade jusqu'à ce qu'ils grandissent.</p>
+        <figure/>
+      </div>
+    </body>
+  </text>
+</TEI>

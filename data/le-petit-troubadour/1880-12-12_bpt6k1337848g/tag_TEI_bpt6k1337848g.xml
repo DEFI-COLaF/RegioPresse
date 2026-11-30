@@ -1,0 +1,380 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Petit troubadour</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k1337848g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Petit troubadour : journal français-languedocien paraissant le dimanche</title>
+          <publisher>[s.n.] (Montpellier)</publisher>
+          <date when="1880-12-12">1880</date>
+          <idno type="ARK">bpt6k1337848g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k1337848g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.2"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-20" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>DIMANCHE 12 DÉCEMBRE 1880.</fw>
+        <fw type="runningTitle"><lb/>No 4.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>AnnonCes 20 c. la lig. DIRECTEUR-GÉRANT RÉDACTEUR EN CHEF<lb/>Réclames 40 —<lb/>Charles GROS.<lb/><lb/>Toutes les communications doivent étre adres-Il sera rendu compto de toute œuvre littéraire<lb/>sées à M. J. LACROIX, rue Saint-Denis, 8,<lb/><lb/>à Montpellier.</ab>
+        <figure type="decoration"/>
+        <figure/>
+        <ab><lb/>UN NUMERO<lb/>10 Centimes.<milestone unit="column" n="2"/><lb/>Joseph LACROIX.</ab>
+        <ab><milestone unit="column" n="3"/><lb/>ABONNEMENTS :<lb/>Un An,<lb/>5f<lb/>Six Mois, 2 — 50</ab>
+        <ab><lb/>LES MANUECRITS<lb/>ne sont pas rendus.<lb/>dont deux exemplaires nous auront éte<lb/><lb/>adressés.</ab>
+        <note ana="#zabanshenas_fr_0.6">
+          <p rend="labelled"><lb/>Les articles des Abonnés sont recus avec plaisir<lb/>et insérés s'il y a lieu.</p>
+        </note>
+        <p rend="heading"><lb/>PREMIER CONCOURS</p>
+        <p><lb/>Le premier concours du Petit Troubadour est fixé au ler<lb/>ſévrier 1881.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>Il sera divisé en deux parties.</p>
+        <p><lb/>La première partie comprendra le concours de poésie fran-<lb/>çaise.</p>
+        <p><lb/>La deuxième partie comprendra le concours de poésie en<lb/>languo romane, vulgairement appelée patois.</p>
+        <p><lb/>Chaque composition ne devra pas contenir plus de 60 lignes.</p>
+        <p><lb/>Le sujet est laissé au choix du concurrent.</p>
+        <p><lb/>Trente récompenses, consistant en médailles et autres objets<lb/>dont nous ferons connaître la nature, seront décernées en grande<lb/>séance dans la première quinzaine de février, par les soins du<lb/>Comité des Concours poétiques du Petit Troubadour, sous la<lb/>présidence d'honneur de</p>
+        <p><lb/>Les pièces couronnées et celles non couronnées chez lesquelles<lb/>on aura reconnu un certain mérite seront publiées en un volu-<lb/><lb/>me qui sera vendu sous le titre de Premiers Chants du Trou-<lb/>badour, à raison de 2 fr. pour nos abonnés et de 3 fr. pour ceux<lb/>qui ne sont pas abonnés.</p>
+        <p><lb/>Toute personne qui désirera prondre part au concours devra<lb/>souscrire pour autant de volumes qu’elle présentera de pièces.<lb/>Poutefois, le même concurrent ne sera tenu qu'à la souscription<lb/>pour un seul volume s'il ne présente qu'une seule pièce pour<lb/>chacune des deux parties du concours.</p>
+        <p><lb/>Le montant de la souscription devra accompagner l'envoi des<lb/>poèmes.</p>
+        <p><lb/>Les premiers Chants du Troubadour paraîtront fin février<lb/>1881.</p>
+        <p rend="labelled"><lb/>N.-B. — Toute œuvre politique ou s’occupant de ques-<lb/>tions religieuses eu visant des personnalités sera m'se hors<lb/>concours.</p>
+        <p><lb/>Les poèmes ne devront pas être signés, mais revètus d'une<lb/>épigraphe qui sera répétée sur un pli cacheté, dans lequel l'au-<lb/>teur voudra bien mettre son nom et son adresse.</p>
+        <ab><lb/>VICTOR HUGO.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.8">
+        <head><lb/>PASTOURALA !</head>
+        <lg>
+          <l><lb/>Un jour, en garden ma cabretta,</l>
+          <l><lb/>Sus lou cami dé Montferrié,</l>
+          <l><lb/>A l'oumbra d'un micacoulié,</l>
+          <l><lb/>Aperceguère una fietta;</l>
+          <l><lb/>Era assetada sus l'herbetta,</l>
+          <l><lb/>Fredounant una cansounetta,</l>
+          <l><lb/>E l'écho dé ion respoundié</l>
+          <l><lb/>Mot à mot à ce qué disié:</l>
+          <l><lb/>«Moun pastour, qu'es cruel d'attendre,</l>
+          <l><lb/>Veni, mé fagués pas langui:</l>
+          <l><lb/>Noun cœur palpita dé plaisi,</l>
+          <l><lb/>En ponsen qué té vay entendre !»</l>
+        </lg>
+        <lg>
+          <l><lb/>E din la soumbra solituda</l>
+          <l><lb/>La châtouna sans inquietuda</l>
+          <l><lb/>Tout douçament s’endourmiguet:</l>
+        </lg>
+        <lg>
+          <l><lb/>Prou léou soun galant arrivet</l>
+          <l><lb/>E dé la veyre tant poulida,</l>
+          <l><lb/>Sus la bouca dè la manida</l>
+          <l><lb/>Un tendre poutou ié faguet.</l>
+        </lg>
+        <lg>
+          <l><lb/>Alors, la bela radiousa,</l>
+          <l><lb/>Sé réveiet en souriguen,</l>
+          <l><lb/>E toutes dous, en s’embrassen,</l>
+          <l><lb/>S'asséteroun sus la pélousa.</l>
+        </lg>
+        <lg>
+          <l><lb/>Davant aquel couple amourous,</l>
+          <l><lb/>Rescoundut déjout la ramada,</l>
+          <l><lb/>Aimable, jouyne é tant joyous</l>
+          <l><lb/>Mé venguet aquela pensada:</l>
+        </lg>
+        <lg>
+          <l><lb/>Aymas-vous ben, charmant parel,</l>
+          <l><lb/>Ses ioi a la flour d’aoû bel âge;</l>
+          <l><lb/>En mitan das jours dé sourél</l>
+          <l><lb/>Esprouvares may d'un ourage.</l>
+        </lg>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_frp_0.8">
+        <lg>
+          <l><lb/>Mais l'amour vous counsoularà;</l>
+          <l><lb/>S'el din lou cœeur toujours vous resta,</l>
+          <l><lb/>Unis, bravarés la tempesta</l>
+          <l><lb/>E lou d'en-naou vous bénirà.</l>
+        </lg>
+        <ab><lb/>Charles Gros.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>LeS DEux BandITS</head>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>C'était un jeudi soir du mois de janvier de l'année der-<lb/>nière.</p>
+        <p><lb/>Il faisait un froid de loup; la terre était recouverte d'une<lb/>épaisse couche de neige; le ciel était sombre, mais une<lb/>clarté blafarde venant du sol éclairait faiblement les ténèbres<lb/>de la nuit.</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Parmi les nombreux spectateurs qui sortaient du Grand-<lb/>Théâtre, l'un, enveloppé dans un vaste manteau, le cou et<lb/>une partie du visage perdus dans un cache-nez rouge, la<lb/>tête recouverte d'un chapeau en feutre mou à larges bords,<lb/>longea la rue des Étuves et prit le boulevard Jeu-de-<lb/>Paume.</p>
+        <p><lb/>Lorsqu'il arriva vers mi-chemin du boulevard, il s'apercut<lb/>qu’il était suivi par un individu vétu d’un Mac-farlane mar-<lb/>ron, chaussé de bottes à longue tige et coiffé d'une casquette<lb/>en peau de loutre rabattue sur ses oreilles.</p>
+        <p><lb/>L'aspect de ces deux personnages n'avait rien de fashion-<lb/>nable sans doute, car le premier se mit à presser le pas et<lb/>gagner rapidement la rue du Courreau en se retournant de<lb/>temps à autre pour observer celui qui le suivait.</p>
+        <p><lb/>Le second se mit également à presser le pas et choisissait<lb/>prudemment le milieu de la route, surtout aux détours des<lb/>rues.</p>
+        <p><lb/>«Ah ça! pensa tout haut le premier en enfilant le fau¬<lb/>bourg Saint-Dominique, c'est décidément à moi qu’il en<lb/>veut ce type là?</p>
+        <p><lb/>»Oh! oh! pensa non moins haut le second, méſions-nous,<lb/>il gagne du terrain pour se cacher et me tomber dessus à<lb/>l'improviste !...</p>
+        <p rend="labelled"><lb/>» Voyons ses allures, ajouta le premier, en s'arrètant pour<lb/>faire semblant... de lire une affiche.</p>
+        <p><lb/>»Il s'arrête! tenons-nous sur nos gardes »; poursuivit le<lb/>second en imitant celui qu'il précédait.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Le premier prit alors le pas accéléré et s'arrêta bientot<lb/>devant la porte d’entrée d’une maison d'assez belle ap-<lb/>parence.</p>
+        <p><lb/>Le second arrivait presque en même temps que lui.</p>
+        <p rend="labelled"><lb/>«Arrière, ou je fais feu »; s'écrièrent simultanément les<lb/>deux personnages en braquant chacun le canon d'un revol-<lb/>ver sur la poitrine de l'autre.</p>
+        <p><lb/>»Tiens! s'écria alors le premier en éclatant de rire, c'est<lb/>vous, Monsieur Jullien!</p>
+        <p rend="labelled"><lb/>»Ah bah! c’est vous, Monsieur Barthélemy! riposta le<lb/>second en partageant l'hilarité de son adversaire! Vous<lb/>m'avez fait une belle peur!</p>
+        <p rend="labelled"><lb/>— »Et vous donc, mon brave !»</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>C'étaient deux voisins qui revenaient tous deux du<lb/>theâtre.</p>
+        <ab><lb/>OROX.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <ab><milestone unit="column" n="2"/><lb/>Qui bondit furieux à travers la montagne,<lb/>J'aime admirer les fleurs émaillant la campagne,</ab>
+        <ab type="head"><lb/>Des Vers à Vingt Ans</ab>
+        <lg>
+          <l><lb/>Je suis dans mes vingt ans. j'aime la poésie,</l>
+          <l><lb/>Cest-à dire los champs parfumés d'ambroisie,</l>
+        </lg>
+        <ab type="head"><lb/>Les forets,</ab>
+        <lg>
+          <l><lb/>L'onde des clairs ruisseaux. qui sur la verte mousse</l>
+          <l><lb/>Chante timidement d'une voix triste et douce</l>
+          <l><lb/>Ses secrets.</l>
+        </lg>
+        <lg>
+          <l><lb/>D'une gorge profonde où je puis lire à l'aise,</l>
+          <l><lb/>D'où l'on entend gronder, ainsi qu'une fournaise,</l>
+        </lg>
+        <ab type="head"><lb/>Le torrent</ab>
+        <ab type="head"><lb/>La parant.</ab>
+        <lg>
+          <l><lb/>J'aime voir les troupeaux à l'abri du feuillage</l>
+          <l><lb/>Et les petits oiseaux dans le touffu treillage</l>
+          <l><lb/>De nos bois ;</l>
+          <l><lb/>J'aime aussi le zéphir qui dans l'berbe frissonne,</l>
+          <l><lb/>L'amoureux rossignol qui dans la nuit chansonne</l>
+          <l><lb/>Quelquefois.</l>
+          <l><lb/>J'aime les champs dorés où Phébus vient sourire,</l>
+          <l><lb/>Les fleuves, lo gazon, la plante qui respire.</l>
+          <l><lb/>J'aime aussi</l>
+          <l><lb/>La plage sablonneuse et la mer qui s'élance</l>
+          <l><lb/>Sur les sombres écueils et vers le ciel immense</l>
+          <l><lb/>Obscurci.</l>
+          <l><lb/>J'aime le jour, la nuit, le soleil, les étoiles,</l>
+          <l><lb/>Les ténèbres, l'azur et la lune sans voiles</l>
+          <l><lb/>Le ciel nu,</l>
+          <l><lb/>Le beau, le grand, le vrai, j'aime la poésie;</l>
+          <l><lb/>Oui, j'aime m'oublier dans les champs d'ambroisie:</l>
+        </lg>
+        <ab type="head"><lb/>L'inconnu.</ab>
+        <ab><lb/>Georges BEAUME.</ab>
+        <p rend="dateline"><lb/>Pézenas, août 1880.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>BIBLIOGRAPHiE</head>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Nous venons de lire un tout petit recueil de poésies, signé<lb/>Victor Delbergé, de Rodez, et nous sommes encore sous le<lb/>charme de cette lecture.</p>
+        <p><lb/>L'auteur intitule son livre: Mes Baisers de vingt ans;<lb/>le titre est bien trouvé; ce recueil contient en effet la frai-<lb/>cheur, la grâce, la pureté d’un baiser de vingt ans. Nous le<lb/>recommandons à nos lecteurs et surtout à nos lectrices, qui<lb/>y trouveront l'écho de leurs plus chastes et de leurs plus déli-<lb/>cieuses aspirations.</p>
+        <p><lb/>Voici quelques lignes prises au hasard:</p>
+        <ab type="head"><lb/>SOUVENIR.</ab>
+        <lg>
+          <l><lb/>Tu m'as envoyé pour emblème</l>
+          <l><lb/>L'Espérance et le Souvenir.</l>
+          <l><lb/>L'un me disait: «Frère, je t'aime;»</l>
+          <l><lb/>L'autre me parlait d'Avenir.</l>
+        </lg>
+        <lg>
+          <l><lb/>Sous les grands bois dans la vallée,</l>
+          <l><lb/>Souvent j'ai rêvé ces deux mots.</l>
+          <l><lb/>Souvent ma face était voilée</l>
+          <l><lb/>Par les pleurs et par les sanglots.</l>
+          <l><lb/>Mais devant moi, c'était l'enfance,</l>
+          <l><lb/>Au loin se trouvait l’Avenir,</l>
+          <l><lb/>Je t'enverrai donc l'Espérance,</l>
+          <l><lb/>Mais garderai ton Souvenir.</l>
+        </lg>
+        <pb facs="0003.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.2">
+        <ab><milestone unit="column" n="1"/><lb/>Épouse au coeur si pur, la meilleure des mères,<lb/>Daignez accepter ces fleurs.<lb/>Ces roses sont pour vous des frères,<lb/>Le e coquelicots des sœurs.</ab>
+        <ab type="head"><lb/>Dans un Banquet.</ab>
+        <ab type="head"><lb/>QUATRAIN</ab>
+        <ab type="head"><lb/>M. Prud'homme à Mme Prud'homme pour le jour de</ab>
+        <ab type="head"><lb/>sa fête.</ab>
+        <ab><lb/>L. A.-B.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>-</ab>
+        <ab type="head"><lb/>KIONS UN PEU</ab>
+        <p><lb/>Un Marseillais, dans une socièté, avait láché ce qu'on est<lb/>convenu de nommer une incongruité, et ce que Brantôme<lb/>appelle tout bonnement un pet.</p>
+        <p><lb/>Ebahissement des assistants.</p>
+        <p><lb/>«Excusez, Mesdames et Messieurs, dit le Marseillais avec<lb/>son accent intraduisible, zai la peau courte » (et comme on<lb/>l'interrogeait du regard, il poursuit) : «Zai la peau tellement<lb/>courte que lorsque ze ferme les yeux, par mégarde, le cóté<lb/>opposé est oblizé de s'ouvrir.»</p>
+        <p><lb/>On brave Cettois, fatigué des escapades nocturnos de son<lb/>fils, prit la résolution de veiller pour l'attendre et lui faire<lb/>des reproches sévères.</p>
+        <p><lb/>Le fils rentre à cinq heures du matin.</p>
+        <p rend="labelled"><lb/>— «D'ente bènes ? interrogé le père.</p>
+        <p rend="labelled"><lb/>—» Moun péa..., balbutie le fils.</p>
+        <p><lb/>— » D'ente bènes ? reprend le père menaçant.</p>
+        <p rend="labelled"><lb/>— » Et be, bene de m'amusa embe lous camaas...</p>
+        <p rend="labelled"><lb/>— » Poulissoun! Te f... un cop de bounetta que se te man¬<lb/>que t'engrune ! aatche se te toque !!!</p>
+        <ab><lb/>GAVROCHE.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <ab><lb/>-</ab>
+        <ab type="head"><lb/>A MLLE CAILLOT</ab>
+        <lg>
+          <l><lb/>Charmante Carmen! Méphisto folàtre!</l>
+          <l><lb/>Démon gracieux, mais non infernal,</l>
+          <l><lb/>Avec tes regards que tu fais de mal</l>
+          <l><lb/>Dans les cœeurs émus que ta voix fait battre!</l>
+        </lg>
+        <lg>
+          <l><lb/>Le beau Cupidon, vaincu, vient s'abattre</l>
+          <l><lb/>A tes pieds mignons, ó destin fatal !</l>
+          <l><lb/>Le front incliné sur ton piédestal</l>
+          <l><lb/>Formé par des fleurs jonchant un théâtre.</l>
+          <l><lb/>Si le vaste enfer qu'on nous fait si sombre</l>
+          <l><lb/>Dans tous ses replis de mystère et d'ombre</l>
+          <l><lb/>Recèle beaucoup d'esprits comme toi,</l>
+        </lg>
+        <lg>
+          <l><lb/>Je donnerais bien ma vie éternelle,</l>
+          <l><lb/>Et je voudrais étre un ange rebelle....</l>
+          <l><lb/>Combien de mortels pensent comme moi!!!</l>
+        </lg>
+        <ab><lb/>J.L.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>THÉATRES ET CONCERTS</head>
+        <head><lb/>MONTPELLIER.</head>
+        <figure type="decoration"/>
+        <p><lb/>GRAND-THEATRE. — Enfin, nous avons un barvton<lb/>M. Brégal, après avoir subi honorablement ses trois épreu-<lb/>ves, est admis. — M. Brégal est-il de beaucoup supérieur à<lb/>MM. Martin et Lourde, qui ont échoué avant lui ? — Nous<lb/>ne le pensons pas; mais il leur est au moins égal comme<lb/>mérite. M. Martin était délicieux dans l’opéra-comique et<lb/>faible dans le grand-opéra; M. Lourde laissait un peu à<lb/><lb/>désirer dans les deux genres ; M. Brégal sera toujours infé-<lb/><lb/>rieur dans l'opéra-comique; mais, en revanche, il montre de<lb/>grandes qualités dans le grand-opóra. Peu disposé à le féli¬<lb/>citer dans le Barbier, nous l'avons sincèrement applaudi<lb/>dans Rigoletto et dans Guillaume Tell, et nous ne nous<lb/>avancerons pas trop en disant qu'il doit son admission à la<lb/>saçon dont il a interprété surtout ce dernier ouvrage. Ajou¬<lb/><lb/>tons que M. Brégal, qui nous représentait un Figaro gauche<lb/>et lourdeau, ne nous a pas peu surpris en empruntant les<lb/>traits d'un Triboulet accompli et d'un Guillaume Tell éner-<lb/>gique, imposant, indomptable, ainsi que nous nous le figu¬<lb/>rons généralement. A notre avis, le comédien n'a pas peu<lb/>contribué au succès du chanteur.</p>
+        <p><lb/>Que dire de M. Doria, fort ténor, sans nous répéter? Cet<lb/>artiste est toujours le même, dans toute l'acception de cette<lb/>expression. On est tenté de croire que M. Doria se dit tou-<lb/>jours : « Je suis ici pour faire entendre ma forte voix et pas<lb/>pour autre chose ». Mais pardon, cher Monsieur, vous étes<lb/><lb/>ici pour avoir du succès, et si vous en obtenez avec votre seul<lb/>formidable organe, que ne serait-ce pas si vous vouliez vous<lb/>donner la peine de jouer vos róles! Dans Fernand, Robert,<lb/>Eléazar, etc., etc., c’est toujours M. Doria que nous voyons,<lb/>et non un des personnages que vous devricz faire vivre.<lb/>Un peu plus de feu, un peu plus de jeu, un peu plus de soin<lb/>dans l'art de vous grimer, et vous nous enlèverez tout motif<lb/>de critique.</p>
+        <p><lb/>Mme Alhaiza semble faire tout son possible pour exciter.<lb/>nos regrets. Elle chante mieux que jamais, et les applaudis-<lb/>sements qu'elle a recueillis dans Rigoletto et dans Guillaume<lb/>ont dû lui en donner un éclatant témoignage. A ce propos.<lb/>nous blâmons énergiquement les marques de désapprobation<lb/>systématique adressées à cetto artiste, dûment refusée, par<lb/>un groupe de spectateurs des premières galeries. Un artiste<lb/><lb/>qui échoue n'en mérite pas moins le respect de ses auditeurs,<lb/>et la plus élémentaire bienséance commande la réserve vis-<lb/>a-vis de celui qui n'a pu arriver à séduire son public.</p>
+        <p ana="#zabanshenas_lin_0.6"><lb/>M. Conte et Mlle Caillot méritent une mention spéciale et<lb/>toute élogieuse.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>M. Davy fait tous ses efforts pour satisfaire le public; il<lb/>réussit souvent même dans les róles qui sont au-dessus de<lb/>ses forces. Nous lui conseillerons toutefois de surveiller ce<lb/>hoquet dont il fait précéder ses attaques. C’est d’un effet dé-<lb/>sastreux. Et puis, s’il voulait chanter un peu moins du nez<lb/><lb/>et de la gorge et un peu plus de la poitrine, surtout dans<lb/>les rôles qui sont écrits pour son emploi, on lui en sauraie<lb/>gré.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Ne terminons pas ces quelques lignes sans signaler l'exé-<lb/>cution de l'ouverture de Guillaume Tell, enlevée jeudi avec<lb/>un fini et un brio remarquables. Nos félicitations à M. Gra-<lb/>nier, chef d'orchestre.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Vendredi, le poèto Florini, entre deux pièces, a donné une<lb/>courte séance. Avec des rimes jetées au hasard et souvent<lb/>bizarrement accouplées, le poète trouvait le moyen, dans<lb/>quelques minutes, de broder un poème sur un sujet donné.<lb/>Certes, ces tours de force n'ont rien de commun avec les<lb/>inspirations de Victor Hugo ou de Lamartine, mais on était<lb/>forcé de reconnaitre dans leur exécution un véritable talent.</p>
+        <pb facs="0004.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <head><lb/>TABLETTES DU SPHYNX.</head>
+        <head><lb/>DEVINETTES</head>
+        <p rend="labelled"><lb/>I. Trouver un mot de 7 syllabes renfermant 6 fois la mé̂me<lb/>lettre.</p>
+        <p><lb/>II. Avec la lettre A répétée 12 fois, la lettre M répétée 4 fois<lb/>et la lettre N répétée 9 fois, former un mot carré de cinq lettres.<lb/>Deux mots doivent être répétés.</p>
+        <p><lb/>III. Reconstituer le mot carré suivant.</p>
+        <p rend="labelled"><lb/>CASINO MUSICAL. — La famille Cadas tient l'affiche. Jeux<lb/>icariens, gymnastique grotesque, cirque pour rire, acroba-<lb/>ties de tout genre; tel est le travail qui intéresse tous les<lb/>soirs le public; un peu plus do variété ne nuirait pas à l'inté-<lb/>rêt de ces représentations, fort attrayantes au demeurant.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Les gracieuses Lola et Rosita sont toujours applaudies.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Le reste de la troupe est composé des mêmes artistes, dont<lb/>nous ne parlons pas, pour ne pas nous exposer à des redites.</p>
+        <p><lb/>On nous prie de nous faire l'écho des doléances d'une par<lb/>tie du public incommodée par quelques tapageurs. Nous<lb/>sommes certain que M. Bec, dont les intérêts sont en cause,<lb/>prendra ses dispositions pour satisfaire les spectateurs paisi¬<lb/>bles qui fréquentent son établissement.</p>
+        <p rend="labelled"><lb/>CAFÉ DE LA PAIX. — M. Loustalet, propriétaire du Café de<lb/>la Paix, a décoré à neuf sa salie de concert, et, grâce au con-<lb/>cours d'un artiste d'un certain mérite, M. Doméjean, comi-<lb/>que genre Boquillon, il procure quelques bonnes soirées à<lb/>son public habituel.<lb/></p>
+        <p><lb/>THEATRE ROMAN. — Dimanche dernier, La Dame de<lb/>Saint-Tropez a été joué avec beaucoup de verve par les<lb/><lb/>artistes-amateurs de ce petit Théâtre.</p>
+        <p><lb/>Aujourd'hui Thérèse ou l'Orpheline de Genève attirera<lb/>sans doute les habitués du Théâtre Roman.</p>
+        <p><lb/>On annonce pour dimanche prochain la première repré-<lb/>sentation d’une Pastorale dans le genre de celles qui sont<lb/>suivies avec tant d’empressement par le public Marseillais à<lb/>Marseille. Nul doute que ce genre de spectacle n’excite la<lb/>curiosité des habitants de notre ville. Avis aux personnes<lb/>qui aiment à rire.</p>
+        <ab><lb/>FIGARO-CI.</ab>
+        <ab><milestone unit="column" n="1"/><lb/>AU PILON MERVEILLEUX<lb/>DROGUERIE<lb/>MAURICE FLORY<lb/>Rue St-Guilhem, 52, rue Vien, 11<lb/>En face la maison Matte fils, chocolatier<lb/>MONTPELLIER<lb/>Spécialité de Couleurs pour Parquets.</ab>
+        <p><lb/>Articles pour Peintures, Teintures et<lb/>Dorures. Produits chimiques, Essences<lb/>fines et couleurs inoſfonsives. Brosseries<lb/>et Eponges. Vernis. Colles. Acides et pro-<lb/><lb/>duits résineux. Thés. Vanilles. Safran,<lb/>Produits du Midi.</p>
+        <ab ana="#zabanshenas_fr_0.7"><lb/>des collections de la Lune<lb/>A CEDER Rousse et de la Petite Lune.<lb/>S'adresser au bureau du journal.<lb/></ab>
+        <ab><lb/>LEOTARD-CASe.<lb/>libraire,<lb/>Montpellier. Achat et vente de livres et<lb/><lb/>d'objets rares d'occasion.</ab>
+        <ab><lb/>THEATRES ET CONCERTS<lb/>Agence dirigée par M. G. FOURNIER,<lb/>Boulevard de la Comédie, 8, à Montpellier.<lb/></ab>
+        <lg>
+          <l><lb/>Tant per refresca lou gousiè</l>
+          <l><lb/>Que per adouci la petrina.</l>
+          <l><lb/>Prenez toutes la Grenadina</l>
+          <l><lb/>De GROS FRAYRES de Mountpeyè.</l>
+        </lg>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="2"/><lb/>COIFFEUR<lb/>1er PRIX — MÉDAILLE D'ARGENT</ab>
+        <p rend="heading"><lb/>A LA RÉNOVATION DE LA COIFFURE</p>
+        <p><lb/>Place de la Comédie, 3, MONTPELLIER</p>
+        <p rend="heading"><lb/>THOMAS BLAYAC</p>
+        <p><lb/>Maison recommandée pour la taille des<lb/>cheyeux : spécialité de coiffures de mariée<lb/>et de soirées; Salons pour Hommes et<lb/>pour Dames.</p>
+        <p><lb/>Parfumerie des premières Maisons</p>
+        <ab><lb/>de Paris.</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab><lb/>100 CARTES DE VISITE<lb/>TYPOGRAPHIÉES<lb/>sont envoyées franco contre 2 fr. 50 par le<lb/>metit Troubadour.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.6">
+        <head><lb/>PROUVERBES</head>
+        <head><lb/>1.</head>
+        <p><lb/>Ia jes de vices que las fennas, lous cats et las mouninas<lb/>n’oun sajoun.</p>
+        <p><lb/>Un bon nadayre à la fin se néga.</p>
+        <ab type="head"><lb/>m</ab>
+        <p><lb/>Ia tres menas de gens qu'an la permissioun de tout dire:<lb/>lous enfants, lous fols et lous ivrougnas.</p>
+        <ab type="head"><lb/>1.</ab>
+        <p><lb/>Une pichota mousca fay aoupéta un gros aze.</p>
+        <ab><lb/>SORG.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <head><lb/>PETITE CORRESPONDANCE.</head>
+        <figure type="table"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <head><lb/>Spectacles du Dimanche 12 Décembre 1880.</head>
+        <p><lb/>GRAND-THÉATRE. — Les Deux Orphelines, drame en 5 ac-<lb/>tes et 8 tableaux ; le Petit Faust, opéra-bouffe en 3 actes et<lb/>4 tableaux.</p>
+        <p><lb/>CASINO. — Représentation tous les soirs.</p>
+        <p rend="labelled"><lb/>TÉATRE ROMAN. — Thérèse ou l'Orpheline de Genève,<lb/>grand drame en 3 actes.</p>
+        <p><lb/>Ceux de nos abonnés qui auront trouvé et nous auront fait<lb/>parvenir les trois solutions avant samedi recevront en prime un<lb/>petit recueil de poésies de M. Charlos Gros.</p>
+        <p><lb/>Le mot de la dernière charade est cha-peau.</p>
+        <p rend="labelled"><lb/>Le Café des Cinq Parties du Monde,<lb/>rue Maguelone, est devenu, grâce aux sa-<lb/>crifices que se sont imposés les nouveaux<lb/><lb/>propriétaires, un des établissements les<lb/>mieux achalandés de Montpellier. On y<lb/>trouve non-seulement d’excellentes con¬<lb/>sommations, mais encore tout le confort<lb/>voulu. Deux Billards, une salle spéciale<lb/>avec piano pour réunions intimes, service<lb/>de déjeuners froids, etc. — Le succès rapide<lb/>de cet établissement est aussi dû à l'affa-<lb/>bilité des patrons, qui ont pour leursclients<lb/><lb/><lb/>des prévenances que l'on rencontre rare-<lb/>ment ailleurs.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.9"><milestone unit="column" n="3"/><lb/>Le Petit Troubadour est vendu tous les jours avec le<lb/>Prograe espetales.</p>
+        <ab><lb/>Le Propriétaire-Gérant : CH. GROS.<lb/>Montpellier. — Typogr. BOEHM et FILS.</ab>
+        <ab><lb/>HOTEL BUFFET dE BORDEAUX<lb/>P. PUJOLAS<lb/>Maison de premier ordre.<lb/>Chambres et Salons Particuliers<lb/>SERvICE A LA CARTE<lb/>1, Boulevard de la Comédie, 1<lb/>MONTPELLIER<lb/>La Maison se recommande aux Gourmes.</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

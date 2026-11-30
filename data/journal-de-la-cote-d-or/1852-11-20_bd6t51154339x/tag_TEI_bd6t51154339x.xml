@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51154339x</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1852-11-20">1852</date>
+          <idno type="ARK">bd6t51154339x</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51154339x</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE,</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p rend="labelled"><lb/>vrai, que de 30,000 hommes depuis le ter janvier 1852.<lb/>Mais, si l'on compare l'effectif de l'armée tel qu'il était après<lb/>la révolution de février, on trouve une réduction réelle de</p>
+        <p><lb/>cembre prochain, et ce chiffre ne peut guère être réduit da-<lb/>vantage, si l'on songe que l'Algérie et l'occupation de Rome<lb/>exigent plus de 75,000 hommes. Le gouvernement ne pour-<lb/>rait done pas disposer de plus de 300,000 hommes; c'est le<lb/>chiffre le plus bas auquel l'armée française puisse étre ré-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>Samaés a un emprisonement de plus de 2 anées. Les jeu-</ab>
+        <p><lb/>vois pas dans la presse parisienne une seule plume parmi<lb/>tous ces démocrates de la veille ou du lendemain, en pleine<lb/>efllorescence après février, qui vienne la retenir sur les<lb/>bords de la tombe, ou qui, s'offrant pour garde-malade, dai-<lb/>gue lui prodiguer les consolations qu'on ne refose jamais à<lb/>M. Girardin lui-même, qui, lors de son retour de Belgique,<lb/>s'étonnait que ni le Journal des Débats ni le Siècle ne<lb/>conjurassent ouvertement les éventualités impériales qui<lb/>commençaient à poindre à l'horizon, garde lui-méme un si-<lb/>lence complet. Il tourne le dos à la moribonde, comme si<lb/>cétait une tante qui ne laisse que des dettes pour héritage</p>
+        <p><lb/>je suis peiné de cette ingratitude et de cette indifférence, je<lb/>ne dis pas de M. Girardin, qui n'a jamais été qu'un républi-<lb/>cain pour rire, mais de quelques autres que je pourrais nom¬<lb/>mer. Quant à moi, je ne puis assister à l'agonie de la<lb/>République (sans éprouver une certaine compassion. Je<lb/>vrier. J'avais passé ma vie militante sous la monarchie cons-<lb/>titutionnelle, et, dès mon jeune âge, mes grands-parents m'a.<lb/>vaient fait une peur si terrible de Marat et de Robespierre,<lb/>que, dans ma pensée, république, guillotine, assignats,<lb/>maximum, pillage, ruine générale, étaient des mols et des<lb/>choses inséparables. Le gouvernement provisoire, avec ses<lb/>séances menacées par le drapeau rouge et par les clubs, la<lb/>journée du 15 mai et les sanglantes journées de juin 1848,<lb/>n'avaient pas été de nature à me rassurer. Mais dans les der-<lb/>niers moments de la législative, la République ne m'inspi-<lb/>rait plus autant d'effroi. J'avais entendu M. Thiers, et après<lb/>que est ce qui nous divise le moins, et j'avais fini par croire<lb/>que c'était la, en effet, un terrain neutre, sur lequel du moins<lb/>on possédait ce bien précieux de la liberté, base nécessaire<lb/>publique ne m'effrayait plus autant que par le passé. Je ne<lb/>qui chasse la République comme le printemps chasse l'hi¬<lb/>sealement qu'il doit être bien triste de mourir seule sur un<lb/>grabai, quand on a été toute-puissante, et qu'on a vu les</p>
+        <p><lb/>par une raison bien simple que je retrouve en souvenir<lb/>dans un article de feu le docteur Véron. Les Français, disait-<lb/>il, veulent étregouvernés. Etpourquoi les Français veulent-<lb/>ils être gouvernés, au lieu de se gouverner eux-mêmes et<lb/>de n'avoir d'autre maître que la loi ? Belle demande ! C'est<lb/>erce sur eux aucune puissance coërcitive, tant qu'elle n'est<lb/>mans, j'ai entendu dans je ne sais combien de vaudevilles,<lb/>que le peuple français est le peuple le plus spirituel de l'u-<lb/>nivers. Noire capitale est le flambeau du monde. Les peuples<lb/><lb/>copient nos modes, nous envient nos artistes et nos ouvriers,<lb/>admirent nos savants et nos découvertes; et cependant<lb/><lb/>il n'y a pas de nation au monde qui soit plus que la nation<lb/>française le jouet des événements. Blle flotte au vent de<lb/>toutes les doctrines; elle adore ce qu'elle a brûlé, elle brûle<lb/>ce qu'elle a adoré ; successivement voltairienne et pieuse,suc-<lb/>cessivement républicaine, impérialiste, royaliste, libérale.<lb/>anarchiste, et dégoûtée de la liberté qu'elte aimait passion-<lb/>nément. C'est l'inconséquence et la légèreté qui se sont faites<lb/>chair. M. de Lamartine avait dit un mot bien caractéristique<lb/><lb/>avam 1808, alors que le pays était en pleine prospérité. M.<lb/><lb/>de Lamartine avait dit: La France s'ennuie; et, dans sa<lb/>bouche, cela voulait dire : M. Thiers et M. Guizot ont duré<lb/>non pas au banquet des Girondins, mais au banquet du<lb/>pouvoir. Bh bien! les vœux de M. de Lamartine ont été<lb/>de Louis-Philippe, apres séire ennuyée de Charles X, s'est<lb/><lb/>ensuite ennoyée de M. de Lamartine; puis elle s'esl ennuyée<lb/>de M. Cavaignac, de M. Changarnier. Heureusement, elle a<lb/>enfin trouvé ce qui doit mettre un terme à son ennui, et dans<lb/>quelques jours elle ouvrira la porte qui conduit du terrain<lb/>mouvant des révolutions sur le terrain compacte et solide<lb/>de la stabilité. Espérons que cette porte sera si bien fermée<lb/>et scellée que l'ennui ne pourra plus y passer, pas méme par</p>
+        <p><lb/>il s'en méle, sa plume est une véritable corne d'abondance.<lb/>Cinq colonnes du Pays ont été consacrées par lui à la réfu-<lb/>tation des manifestes arrivés de Frohsdorff, de Londres et de<lb/>Jersey; aujourd'hui, il traite de l'empire, en six colonnes.<lb/>Hier, il n'a pas été heureux. La glorification de la souverai-<lb/>neté populaire, quand il s'agit d'édifier la souveraineté napo¬<lb/>léonienne, a fourni à M. de Riancey l'occasion d'une élo-<lb/>quente réplique. M. Granier de Cassagnac sera-t-il plus<lb/>heureux dans son articte d'aujourd'hui ? J'en doute. Ce n'est<lb/>certes pas le talent qui manque au rédacteur du Pays ; mais;<lb/>est-il bien permis d'écrire sérieusement l'affirmation que je</p>
+        <p><lb/>sera proclamé le 2 décembre, si ses informations lui per-<lb/>metent de préciser le fait; mais ajouter qu'il y aura une<lb/>nouvelle société, me paraît beaucoup plus hasardé. Je<lb/>pourrais lui dire : Qu'en sa vez-vous ? Je pourrais même ajou<lb/>ter: Vous savez tout le contraire. Saint-Augustin disait aux<lb/>fidèles de son temps: Transeunt solemnitates, remanent cu-<lb/>piditates. Je crois qu'on pourrait dire de la nation française:<lb/>les révolutions passent devant elle, les trônes s'écroulent<lb/>sous ses yeux, la forme de son gouvernement est souvent<lb/>changée, mais elle reste la même. Et pourquoi cela? C'esi<lb/>qu'une nation ne change pas plus que son climat. Blle ré-<lb/>siste même au changement de climat: témoin ces peuples<lb/>que les vicissitudes de la conquête ont transplantés et que<lb/>P'on retrouve partout avec leur cachet originaire. Il n'ya<lb/>que les républicains de 1848 qui ont eu la prétention de<lb/>faire une société nouvelle, attendo, pensaient-ils, qu'il était<lb/>ampossible de coucher dans le lit de la République une na¬<lb/><lb/>tion qui avait passé quatorze cenis ans de son existence</p>
+        <p><lb/>rer qu'à partir du 2 décembre 1852, nous ferons peau neu¬<lb/>ve? Il dit que la première révolution avait fait table rase. et<lb/>que Napoléon vint créer une société nouvelle. Napoléon crés<lb/>des institutions; il fit beaucoup de choses qui ont été empor¬<lb/>tées après lui; mais il ne modifia en rien le caractère national;<lb/>il emprunta à Louis XIV sa politique de despotisme, et réta¬<lb/>blit le passé sous des formes nouvelles, sans changer ce qu'il<lb/>n'était pas en son pouvoir de changer, le, mœurs, les goûts,<lb/>le caractère national. et surtont cette légèreté indélébile<lb/>qui s'était fait jour même à travers les sanglantes saturnales</p>
+        <p><lb/>préfere la constitution du 15 janvier à la Charte de 1830<lb/>est une nouvelle société. Je lui en demande bien pardon;<lb/>l'expérience aurait du lui prouver que, si grosses qu'elles<lb/>soient, les constitutions ne sont en France que des accidents<lb/>politiques qui n'affectent en rien le fond du caractère na¬<lb/>tional. M. Granier de Cassaguac l'a dit lui-mème : les na-<lb/>tions n'appartiennent pas aux dynasties; elles s'appartien-<lb/>nent. L'Angteterre et la Prance en sont des exemples assez</p>
+        <p><lb/>glement d'administration publique sur le régime discipli-<lb/>naire des établissements publics destinés à la correction et<lb/>à l'éducation des jeunes détenus. Dans ce projetseraientspé¬<lb/>cifiés les devoirs des jeunes détenus et la responsabilité des</p>
+        <p><lb/>heures |de travail, au réfectoire et dans les dortoirs. Les<lb/>jeunes détenus devraient assister jaux offices religieux, et<lb/>un aumônier instruirait les enfants en âge de faire leur pre-<lb/>mière communion. Il y aurait classe tous les jours, pendant<lb/>une heure ; P'enseignement serait celui des écoles primaires,<lb/>il serait obligatoire. Les jeunes détenus ne pourraient avoir<lb/>sur eux ni argent ni bijoux. Les gratifications à accorder<lb/>sur le produit du travail seraient placées à la caisse d'épar-</p>
+        <p><lb/>aux jeunes détenus en dehors des repas, si ce n'est en cas<lb/>de maladie; il ne pourrait être établi de cantine ou de pis¬<lb/>tole. L'usage du tabac serait également interdit. Les jeunes<lb/>détenus d'une insubordination persistante ou qui auraient<lb/>fait preuve d'immoralité, ou qui auraient commis plusieurs<lb/>tentatives d'évasion, seraient envoyés dans les colonies cor-<lb/>rectionnelles et soumis au régime sévère des enfants con-<lb/>nes filles au-dessus de 16 ans qui se trouveraient dans les<lb/>cas que nous venons de spécifier, pourraient être envoyées</p>
+        <p><lb/>auxquels il serait permis de communiquer de vive voix ou<lb/>par écrit avec leurs parents ou tuteurs. Ces permissions<lb/>pourraient étre suspendues temporairement par le directeur,<lb/><lb/>pour cause de punition, et définitivement par le ministre.<lb/>Les communications verbales auraient lieu au parloir ou<lb/>dans une autre partie de l'établissement, sous la surveil-<lb/>lance d'un gardien, et à des heures déterminées par le</p>
+        <p><lb/>qui les nommerait ou les agréerait; ils seraient responsables<lb/>des jeunes détenus, dont ils ne devraient se dessaisir, sauf<lb/><lb/>le cas d'apj el en justice, que sur ordre formel du ministre,<lb/>seul investi de leur tutelle. Le directeur devrait faire con-<lb/>naître au ministre le nom de tout enfant qui ne serait pas<lb/>catholique, ou dont la religion n'aurait pas été constatée.</p>
+        <p><lb/>dans leur logement des jeunes détenus de l'un ou de l'autre<lb/>sexe, sous aucun prétexte, ou retarder, sauf pour cause de<lb/>maladie, le départ de ceux qui seraient désignés pour une<lb/>autre destination. Le ministre pourrait, sur la proposition<lb/>du préfet, révoquer les directeurs qui ne justifieraient pas<lb/>la confiance de l'administration. Il aurait aussi la faculté de<lb/>fermer les établissements privés, sans être tenu à aucune</p>
+        <p><lb/>de règlement dont nous venons de donner l'analyse. Haras.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>s'ouvrir sur le sénatus-consulte du 7 novembre, il est bon<lb/>de rappeler les principales dispositions de la loi électorale<lb/>qui assurent le secret, l'indépendance et la sincérité des</p>
+        <p rend="labelled"><lb/>sesseurs, et d'un secréaire choi</p>
+        <p rend="labelled"><lb/>Nul ne peut être admis à voter s'il n'est inscrit sur cette<lb/>liste. Le vote de chaque électeur est constaté par la signa-<lb/>ture ou le paraphe de l'un des membres du bureau, en</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>la nuit, au secrétariat ou dans la salle de mairle, et les<lb/>scellés sont également apposés sur les portes et fenétres de</p>
+        <p rend="labelled"><lb/>certain nombre de scrutateurs sachant lire et écrire, les-</p>
+        <p rend="labelled"><lb/>Le président répartit entre les tables les bulletins à<lb/><lb/>naquo</p>
+        <p rend="labelled"><lb/>scrutin est rendu public: il est arrété et signé par le bu-</p>
+        <p rend="labelled"><lb/>commune son édigés en double; lun de ces doubles reste<lb/>déposé au secrétariat de la mairle, l'autre double est trans-<lb/>mis au préfet du département. Une fois sorti de la com-<lb/>mune, le résultat du scrutin ne cesse pas d'être sous la pro-</p>
+        <p rend="labelled"><lb/>ut général des votes,<lb/></p>
+        <p rend="labelled"><lb/><lb/>chaque département succède le receusement des votes de la<lb/>France entière. Pour donner à cette opération l'autorité et<lb/>la solennité qu'elle doit avoir, le prince-président a con-<lb/>voqué le corps législatif́ pour le 25 novembre, à l'effet de</p>
+      </div>
+    </body>
+  </text>
+</TEI>

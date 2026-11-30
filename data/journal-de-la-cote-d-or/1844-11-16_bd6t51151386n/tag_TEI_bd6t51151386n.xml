@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51151386n</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1844-11-16">1844</date>
+          <idno type="ARK">bd6t51151386n</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51151386n</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_glg_0.7"><catDesc>Langue « glg » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wol_0.2"><catDesc>Langue « wol » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>FEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE.D<lb/>Paraissant les Mardis, Jeudis et Samedis.<lb/>18 FRANCS PAR AN, 9 francs pour 6 mois, 5 francs pour 3 mois.</head>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/>On s'abonne à Dijon, au bureau, place d'Armes, 4. - Tout ce qui concerne la rédaction doit être adressé directement i vomniiqué, per-<lb/>sonnellement au Rédacteur en chef, rue de la Liberté, 88; tout le reste doit être remis au Gérant. – Le Rédacteur n chef asi que le<lb/>Gérant ne reçoivent que des lettres affranchies.</p>
+        <ab ana="#zabanshenas_fr_0.7"><milestone unit="column" n="3"/><lb/>NOTA. Le bureau d'abonnement est ouvert de 9 heures du matin à 5 heures du soir.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>Nous ne nous occupons point d’ordinaire des jour¬<lb/>naux légitimistes, nous les laissons à leurs regrets<lb/>et à leurs espérances; regrets fort naturels pour quel-<lb/>ques-uns, espérances inutiles pour tous. Cependant il<lb/>est un de ces journaux qui, en ne laissant échapper au¬<lb/><lb/>cune occasion de discréditer la révolution de Juillet et<lb/>d’exalter la Restauration, comme s’il pouvait par là<lb/>préparer les voies à l'héritier de la branche déchue,<lb/>nous oblige à lui répondre; ce journal c’est la France,<lb/>que l'on peut considérer comme le journal officiel de</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>l'industrié marchait forte et puissante; le nom<lb/>français était honoré partout; nos alliances étaient<lb/>dignes et donnaient toute sécurité.—Le combat de<lb/>Navarin, l’expédition d’Espagne, celle de Morée et<lb/>la conquête d’Alger avaient rendu à notre armée<lb/>et à notre marine leur lustre antique et prouvé au<lb/>monde entier que la gloire française était aussi<lb/>belle que par le passé ; enfin une économie réelle de<lb/>plus de 80 millions en sus du fonds d’amortissement<lb/>qui était d’une somme égale, donnait à nos finances<lb/>une heureuse impulsion.— La Erance était prête<lb/>pour toutes les éventualités, et si une collision avait<lb/>éclaté, qu’elle fût maritime ou continentale, le gou¬</p>
+        <p><lb/>Nous ne contestons point le tableau de la prospérité<lb/>publique des dernières années de la Restauration,<lb/>mais nous en tirons des conséquences qui ne sont pas</p>
+        <p><lb/>D'abord cette prospérité prouve l'immensité des res-<lb/>sources de la France, puisqu’en peu d'années elle a eu<lb/>à supporter les charges de l'invasion, le milliard ac-<lb/>cordé à l’émigration et les sacrifices de toute nature<lb/>imposés à la générosité du feu roi Charles X par l'in-</p>
+        <p><lb/>an<lb/>n’est-elle donc pas une accusation contre ceux qui<lb/>n’ont su en tirer aucun parti utile au pays, et qui<lb/>s’en sont servi même pour essayer d’enlever a la Fran¬<lb/>ce ses libertés et de changer tout à coup la forme de</p>
+        <p><lb/>Si, comme le prètend ce journal, la révolution de<lb/>juillet avait eu pour conséquences l'affaiblissement de<lb/>notre crédit et l'amoindrissement de nos forces, ce ne<lb/>serait pas aux provocateurs de cette révolution qu’il<lb/>appartiendrait de s’en prévaloir et d’accuser une si¬<lb/>tuation qu’ils auraient volontairement amenée.<lb/>On en pourrait dire autant de toutes les conséquen¬<lb/>ces que le journal légitimiste attribue à la révolution,<lb/>car ce ne peut être à ceux qui ont mis un pays dans<lb/>l’obligation de défendre ses libertés à se réjouir des</p>
+        <p><lb/>Sans doute, les lauriers cueillis sous la restaura¬<lb/>tion ont bien leur prix, mais il nous semble qu’An-<lb/>vers, Ancône, Saint-Jean-d’Uloa, Mazagran, Isly,<lb/>Nogador, ne sont pas indignes des succés obtenus à</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>Le procès de Prim se poursuit avec lenteur, et de-<lb/>puis qu’une nouvelle instruction a été ordonnée par<lb/>le conseil de guerre, il n’a rien transpiré dans le pu-<lb/>plic. Ces délais, qui donnent à l’effervescence du pre¬<lb/>mier moment te temps de se calmer, seront nécessai-<lb/>rement proſitables aux accusés, et peut-être le sang<lb/>espagnol, qui n'a déjà que trop coulé, sera-t-il épar-</p>
+        <p><lb/>Le National n'en continue pas moins à traiter de<lb/>cannibales et Narvaez et Mazarredo, et tous les fonc-<lb/>tionnaires du gouvernement actuel de Madrid; il<lb/>nous semble cependant que les procédés d'Espartero<lb/>étaient beaucoup plus expéditifs que ceux pratiqués<lb/>en ce moment à Madrid. On n’a pas oublié la célérité<lb/>avec laquelle Diégo Léon fut jugé, condamné et fu¬<lb/>sillé, et lorsque Espartero n'était encore que simple gé-<lb/>néral en Navarre; on sait comment il s'y prit à Pam-<lb/>pelune pour mettreàla raison certain colonel qui avait<lb/><lb/>voulu se mutiner, et des soldats qui avaient manqué à la<lb/>discipline. En plein air, au milieu d’un carré de soldats<lb/>il fit dresser une table, s’assit devant cette table, adres-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.8"><lb/>se donner des airs de dignité, lorsqu’on peut lire dans<lb/>le Moniteur ces remarquables paroles que M. de Vil¬<lb/>lelle adressait aux chambres à propos de la guerre</p>
+        <p rend="labelled"><lb/>rénées, nous serons obliges de la repousser sur les</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>N'est-ce donc pas alors plus que jamais qu'on aurait<lb/>pu qualifier de ministère de l'étranger une adminis-<lb/>tration qui avouait ainsi qu'elle allait sacrifier les sol¬<lb/>dats et dépenser les trésors de la France pour obéir</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Quant aux insinuations sur les collisions maritimes<lb/>ou continentales, nous les prenons pour ce qu’elles va¬<lb/><lb/>lent. Il est facile de prétendre, aujourd’hui que la res-<lb/>tauration est loin de nous, qu’elle aurait fait la guer¬<lb/>re à l’Europe entière, si son honneur avait été mis en<lb/>jeu; mais nous ne pensons pas, nous qui n’avons pas<lb/>les mêmes intérêts que la France à grossir d’un côté<lb/>pour amoindrir de l’autre, nous ne pensons pas que<lb/>la restauration se fût aventurée dans les hasards d’u¬<lb/>ne guerre générale pour des questions comme celles<lb/>d'Orient ou de Taïti; nous avons assez bonne opinion<lb/>du roi Charles X et de ceux qui le conseillaient dans<lb/>sa politique extérieure, pour rester persuadé qu’ils<lb/>n’auraient point entraîné le pays dans une guerre<lb/>générale pour des intérêts sans proportion avec les</p>
+        <p><lb/>On a quelquefois reproché à la France de se laisser<lb/>séduire par le côté brillant des choses de la guerre.<lb/>sans songer aux tristes conséquences qu’elles traî¬<lb/>nent à leur suite; le gouvernement a su prouver, en<lb/>1840, qu’il ne se laisserait point entraîner par des<lb/>brouillons politiques, et ce ne sont pas des insinua-<lb/>tions intéressées qui l'empêcheront de persévérer dans<lb/>et, après<lb/>avoir constaté leur identité, il fit lui-même le réqui¬<lb/>sitoire, la plaidoirie, le jugement, et ordonna à un pe¬<lb/>loton de soldats de passer immediatement les coupa¬<lb/>bles par les armes. Cet acte de vigueur donna alors un<lb/>immense ascendant à Espartero; c’est de ce moment<lb/>que datèrent tous ses succès contre les généraux de</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Mazarredo, devenu ministre de la guerre après la<lb/>chute d'Espartero, a voulu reprendre ces procédés<lb/>de justice expéditive que nous n’approuvons pas et<lb/>qui sont peut-être nécessaires chez un peuple aussi<lb/>indocile que le peuple espagnol. Mazarredo avait dit<lb/>en donnant ses ordres sanguinaires qu’il fallait savoit<lb/>sacrifier le sang de quelques-uns, même d’innocens,<lb/>au repos de la nation et au salut de la chose publique.<lb/>Le National flétrit du nom d’infâme bourreau ce mê¬<lb/>me Mazarredo, qui va se trouver au nombre des ju¬<lb/>ges de Prim. Il nous semble qu’il appartient moins à<lb/>la feuille républicaine qu’à toute autre de censurer<lb/>cette politique du sabre et du tombereau. C’est notre<lb/>gouvernement de 93, gouvernement tant prôné, tant<lb/>regretté par le National, qui a donné à l'Europe<lb/>l’exemple de cette justice draconienne. Est-ce que le<lb/>comité du salut public se donnait seulement la peine<lb/>de constater l’identité quand il envoyait à l’échafaud<lb/>ses légions de martyrs? N’est-il pas arrivé que l’exé-<lb/>cuteur des hautes œuvres a coupé une tête pour une<lb/>autre sans le savoir? La terreur raisonnait à-peu-près<lb/>comme Mazarredo; elle pensait qu’il ne fallait pas hé-<lb/>siter même à tuer un innocent pour consolider la ré¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ires, ils arrivent toujours à des exces analogues.<lb/>us oujours à es exces analogues.</p>
+        <p><lb/>ent à la juris-<lb/>prudence déjà admise, vient de décider de nouveau<lb/>que le fait d’avoir exercé la profession de libraire<lb/>sans brevet, ne trouvant dans la loi aucune sanction<lb/>pénale, ne peut être déféré aux tribunaux correction-<lb/></p>
+        <figure type="decoration"/>
+        <p><lb/>On parle dans le monde artistique de la décou¬<lb/>peinture. On aurait trouvé le moyen d’empêcher les<lb/>couleurs à l’huile de sécher pendant un temps<lb/>peu-près illimité, et ce qui paraîtra plus singulier<lb/>peut-être, de les faire sécher à volonté, et aussi</p>
+        <figure type="decoration"/>
+        <p><lb/>L'année 1844 aura été très-heureuse pour les pro-<lb/>priétaires de vignobles. Les propriétaires de la Giron-<lb/>de ont surtout à se féliciter. Toutes leurs récoltes sont<lb/>enlevées à des prix tels, qu’il faudrait remonter haut<lb/>pour trouver une époque aussi prospère. M. le minis¬<lb/>tre de l’intérieur, qui, comme on sait, est proprié¬<lb/>taire du beau domaine de Lagrange, a vendu, dit-on,<lb/>ses vins 380,000 fr. Ce ne sont pas seulement les pro-<lb/>duits fins qui trouvent des acheteurs, les crus ordi-<lb/>naires se placent aussi à de très-bonnes conditions.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <head ana="#zabanshenas_glg_0.7"><lb/>SUITE ET FIN. – Voir nos numéros du 31 octobre, 5 et</head>
+        <p><lb/>indre la compagnie<lb/>Mme. de Royan, à laquelle il fut décidé qu’on ne dirait<lb/>ur cacher son émotion, il n’en était pas de même de l'aîné;<lb/>ises; il lui fut impossible de se trouver auprès de sa femme<lb/>squ’elle ne s’aperçût de son agitation et même deson effroi;<lb/>dés de leur valet de chambre, ils creusèrent une fosse au<lb/>ad de leur jardin, et y tansportèrent le mort avec le moin;<lb/>let des Royan s'approcha de son frère, et lui montrant<lb/>quefois même elle est impossible. Je vous ai dit de tromper<lb/>soupçons sont éveillés et qu’elle vient nous surprendre au<lb/>plus convenable de tout lui dire... Me le permettez-vous</p>
+        <p><lb/>Le meurtrier prit Mme. de Royan par la main, et, la</p>
+        <p rend="labelled"><lb/>éprouviez, vous reconnaîtrez que j'ai été le soutien et l'épée</p>
+        <p><lb/>mille éplorée a recours à vous, monseigneur. Prétendre tout<lb/>cacher, c’est s’abuser; les domestiques sont instruits, ils sa-<lb/>terrogatoires, cette famille est perdue, la légitimité des en¬<lb/>lignes du public, et la réputation de Mme. de Royan, la fem-<lb/>gneur, qui me suis chargé de venir plaider, auprès de vous.<lb/>placer sous le coup de la loi... Je viens à vos pieds deman-</p>
+        <p rend="labelled"><lb/>sibie deminterposer dans une aire semblabie<lb/>vous ai écouté avec la plus grande atte our le plus lavo<lb/>vous m'ayez présenté les faits dans leur jour le plus favo</p>
+        <p rend="labelled"><lb/>qu’avait la famille de Royan à faire disparaître ce M. d'Ai-</p>
+        <p rend="labelled"><lb/>générosité de son caractère, reconnue par toute l'armée.</p>
+        <p rend="labelled"><lb/>parlez d’un homme inconnu, vous me l'avez représenté</p>
+        <p rend="labelled"><lb/>Le léger ministre était mal à l'aise; il s'était attendu, en</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>au moins insignifiante, et il se trouvait aux prises avec une<lb/>histoire tragique qui assombrissait sa matinée. Vieux et plus<lb/>jaloux encore qu’un autre vieillard de repos et de tranquil-<lb/>chalance habituelle dans l'intérêt d'une famille inconnue; i</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wol_0.2">
+        <pb facs="0002.xml"/>
+        <p><lb/>Il faut s’applaudir de ce résultat, car il est de na-<lb/>ture à soulager une des industries nationales qui</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>Nous croyons convenable de rappeler au public<lb/>qu’à partir d’hier la mendicité est interdite dans la<lb/>ville de Dijon et ses faubourgs (voir notre numéro du</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>personnes charitables qui désirent contribuer à l'a-<lb/>doucissement du sort des pauvres à porter leurs of¬<lb/>frandes à la mairie, où elles seront reçues de 9 heu¬<lb/>res du matin à 4 heures du soir, par les membres</p>
+        <p><lb/>il recevrait<lb/>des tous les jours, excepté le dimanche; nous espérons<lb/>qu’il comprendra facilement que bien des gens, qui<lb/>travaillent touté la semaine, ne peuvent céder que le<lb/>dimanche à leurs penchans généreux, et qu’il est<lb/>aussi convenable qu’utile aux intérêts que le comité<lb/>veut servir, que les offrandes soient reçues tous les<lb/>jours. – Celui qui se rend à la Caisse d'épargne ne<lb/>refusera point de détourner une légère partie de son<lb/><lb/>tion, M. de Saint-Priest, qui, dans la dernière session,<lb/>avait saisi la chambre d’un projet de réforme par<lb/>trop radical. Le ministre présentera probablement un<lb/>projet de loi ayant pour objet de réduire le port des<lb/>lettres à un taux uniforme, comme en Angleterre. Le<lb/>trésor, au lieu de perdre à cette mesure, trouvera une<lb/>compensation inévitable à la diminution des tariſs<lb/>dans l'essor qui sera imprimé aux correspondances.<lb/>C'est surtout relativement à l'Algérie que la nécessité</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>d’octobre, la plus grande quantité d’effets qu’elle ait<lb/>jamais encaissés encore depuis sa fondation, c’est-à-<lb/>dire, cinquante mille effets, montant à la somme énor¬<lb/>me de quarante-quatre millions de francs. On sait<lb/>que la majeure partie de cette prodigieuse quantité<lb/>d'effets est encaissée gratuitement pour le commerce.<lb/>Qu’on se figure le nombre de porteurs d’écus qui se<lb/>fussent heurtés dans Paris le 31 octobre, si ce vire-<lb/>ment de fonds se fût fait en espèces seulement. Ces<lb/>quarante-quatre millions auraient pesé 220,000 kilo¬</p>
+        <p><milestone unit="column" n="1"/><lb/>tin, aura lieu à l'Asile départemental des aliénés de<lb/>Dijon, la bénédiction d’une chapelle, complément<lb/>nécessaire d’un établissement où la religion trouve<lb/>tant d’ames à consoler et à reléver et de dévouement<lb/></p>
+        <p><lb/>nombreux visiteurs, leur fournira loccasion d'appré-<lb/>cier le développement remarquable de cet asile, dont<lb/>la pensée et la création appartiennent au pays et dont<lb/><lb/>l'organisation et les progrès rappellent les hommes<lb/>éclairés qui remplissent avec tant de zéle et de succés</p>
+        <p><lb/>Dans la soirée du 10 courant, le sieur Regnat (Jean),<lb/>terrassier, originaire d’Auvergne, de passage à Dijon,<lb/>s'est suicidé par un coup de feu qu’il s’est tiré dans la<lb/></p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ee salle a eu lieu sur le territoire de Plombières;<lb/>en en ighoce la cause.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_fr_0.3">
+        <p><lb/>Dimanche 17 novembre, Madeleine, drame en cinq<lb/>actes; la Polka des salons; les Impressions de voyage,</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p rend="labelled"><lb/>male sont partis, le 12 au matin, par le chemin de<lb/>fer d'Orléans. Ils rejoindront, par Briare, la route du<lb/><lb/>Midi. La veille, Mme. la comtesse de Saint-Mauris,<lb/>nommée dame de la future duchesse d’Aumale, et Mme.<lb/>la comtesse de Coiffier-d'Effiat, dame lectrice, étaient<lb/>parties pour Toulon, où elles attendront l'arrivée du<lb/></p>
+        <p><lb/>tée du Pluton, transportera LL. AA. RR. à Naples, où<lb/>se rendra également l'escadre commandée par M. le</p>
+        <p><lb/>Les princes sont attendus à Naples le 20 ou le 24 de<lb/>ce mois. Le mariage du duc d’Aumale sera célébré le<lb/>25, jour anniversaire du mariage de LL. MM. le roi<lb/>et la reine des Français. — Quelques jours après la<lb/>cérémonie, les princes reviendront en France, où ils<lb/>sont attendus dans les premiers jours de décembre.<lb/>Le roi et la famille royale iront recevoir à Fontaine¬<lb/>bleau leur auguste belle-fille. – Ensuite LL. MM. et d'un cheval à vapeur</p>
+        <p rend="labelled"><lb/>relative au port des lettres et autres modifications à<lb/>introduire dans l’administration des postes. Le mi¬<lb/>nistre a pensé qu'il y avait quelque chose à faire, sans</p>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#zabanshenas_pica-1241_0.7"><milestone unit="column" n="2"/><lb/>Demain dimanche 17 novembre, à 9 heures du ma-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p rend="labelled"><lb/>«Nous avons été témoins ce matin d'une cérémonie<lb/>touchante : deux Ursulines de la maison de Vannes.<lb/>sur le point de partir pour l’Algérie, ont renouvelé<lb/>leurs vœux au pied des autels. Ces dignes filles de<lb/>saint Augustin vont porter leur tribut de zèle et de<lb/>dévouement à des contrées où leur glorieux père a<lb/>laissé de si beaux exemples. Elles sont attendues avec<lb/>impatience par M. l'évêque d’Alger, qui leur a assigné</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <figure type="decoration"/>
+        <p><lb/>eig emens<lb/></p>
+        <p rend="labelled"><lb/>avans sur la situation commerciale de l'Algérie<lb/>centrer les produits du pays destinés à la réexportation, en<lb/>tretient des relations fort actives avec tous les états d’Euro-<lb/><lb/>avec les Deux-Siciles surtout et la Sardaigne. Bone fait par¬<lb/>ticulièrement des affaires avec Naples, Malte et Livourne<lb/>Oran, avec Gibraltar et Carthagène; Constantine, avec tous<lb/>ces ports et avec les Canaries. Voici, du reste, la proportion<lb/>pris aqulle chacun des principaux ports de la régence a</p>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>cane et Etats romains, 4.3; Deux-Siciles, 3.5; Etats sardes<lb/>2.9; Autriche, 2.4; Grèce et Turquie, 1.4; Maroc, Tunis et</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p rend="labelled"><lb/>publique, touché de reconnaissance envers la France<lb/>par l'estime qu’elle a témoignée au père Girard, a con¬<lb/>cu le projet de créer une école normale et d’en con¬<lb/>fier la direction à ce savant.— On reconnaît enfin le</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.8"><lb/>çaise a décerné l'un des grands prix fondés par Mon-</p>
+        <p rend="labelled"><lb/>aux nerfs d'airain et aux muscles de fer. sortir de son<lb/>écurie enfumée, et saluant la longue suite de wagons<lb/>par une douzaine d'éternuemens de ses narines métal¬<lb/>liques, se poser doucement sous son harnais; le voici</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.9">
+        <p><lb/> s e d </p>
+        <p rend="labelled"><lb/>es caup'sur ui s lev eoent u camp de liralarse comptent</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>de l'adjudication de l'emprunt, il y a un grand nombre de spécu-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>tailleurs de Paris. est arrime a Dijon Hotel-du-Pare)<lb/>où il passera plusieurs mois; pendant son séjour, i<lb/>essaiera et livrera les objets qui lui auront èté com-<lb/>mandés. Il rappelle à sa nombreuse clientelle l'article<lb/>Modes du Journal de la Còte-d'Or du 22 octobre ders</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.3">
+        <ab><milestone unit="column" n="4"/><lb/>des,pt, es dces pediees d</ab>
+        <ab type="head"><lb/>INSTITUTION TUIÉBAUT ET CUNISSET,</ab>
+        <p><lb/>ter leurs premiers pas dans les eiudes et les melt,e en-<lb/>état d'entrer, au bout d'un an, en sixième, même en<lb/>cinquième; prodiguer à l'élève du collége des soins de<lb/>toute la journée que ne sauraient donner des répéti¬<lb/>tions d'une heure; former des jeunes gens pour le<lb/>commerce et l'industrie, et préparer, sur les sciences<lb/>comme sur les lettres, ceux qui aspirent au baccalau¬<lb/>réat ou aux écoles spéciales : tel est le but des chefs<lb/>de cet établissement, but qu’ils atteindront, parce<lb/>guits fond to ppar eum-mê des et quils ne se char-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.6"><lb/>rivée des opticiens Block père et fils, qui depuis long¬<lb/>temps jouissent d’une réputation justement méritée.<lb/>Toujours au courant de leur art, ils ont mis les pre¬<lb/>miers en œuvre les merveilleux échantillons du verre<lb/>grand cœur est<lb/>une fournaise de charbons ardens, son sang lympha¬<lb/>tique bout dans ses veines. La force de 100 chevaux<lb/>est répandue dans ses nerfs; il brûle de prendre son<lb/>essor. Il distancerait le coursier de Saint-Pierre dans<lb/>le trajet du Sahara, si on les mettait aux prises. Mais<lb/>dans la selle se trouvait un petit homme très-sobre<lb/>et mâchant sa chique. Ce petit homme le retient d’un<lb/>seul doigt et peut lui couper la respiration instanta¬<lb/>nément, s’il manifeste des dispositions vicieuses. J’é-<lb/><lb/>prouve toujours un vif intérêt pour ce petit être; car,<lb/>tout noirci par le charbon humide d'huile et de va¬<lb/>peur, je le regarde comme le génie de toute la machi¬<lb/>ne, et en même temps comme lame matérielle de cet<lb/></p>
+        <figure type="decoration"/>
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

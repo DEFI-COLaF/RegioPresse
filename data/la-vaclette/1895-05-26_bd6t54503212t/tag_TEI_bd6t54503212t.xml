@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Vaclette</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54503212t</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Vaclette : journal humoristique, drôlatique, excentrique, non politique, rédigé en patois de Lille</title>
+          <publisher>[s.n.] (Lille)</publisher>
+          <date when="1895-05-26">1895</date>
+          <idno type="ARK">bd6t54503212t</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54503212t</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.7"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_pica-1241_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>4Amée. — No 199</fw>
+        <fw type="runningTitle"><lb/>Le Numéro:</fw>
+        <dateline><lb/>5 CENTIMES.</dateline>
+        <ab><milestone unit="column" n="3"/><lb/>Dimanche 26 Mai 1895</ab>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>DIRECTEURJEAN</ab>
+        <ab><lb/>VADMINISTRATION<lb/>8, Rue des Ponts-de-Comines, 8</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>CHRONIQUE DE L' SEMAINE</head>
+        <p><lb/>UNE affaire qui a fait dire bien des paroles<lb/>cheull' semaine, ch'est l' fameux vol d'<lb/>20.000 francs dont un mercier d' no' ville<lb/>a été victime. J' vous assure qu' pou' min<lb/>compte, j'ai été saisi in appernant cheull' nouvielle,<lb/>car j'ai pinsé aussitót à l'esculpteux chargé du mo-<lb/>aumint Faidherbe, qui est aussi un Mercié.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Les cancans ont été leu' train. L'un a dit: Faut<lb/>ête Jacques pou' s' faire voler, un nieulle s'rot pus<lb/>malin ; un aute a dit aussi sin mot ; final'mint, n’'y-a<lb/>personne d'aute à Lille que ch' pauvre homme qui<lb/><lb/>arot povu s' faire voler d' cheull' façon. Malheu-<lb/>reus'mint, tout l' monde n' connot point les circons-<lb/>tances oxactes comme cha s'a produit. I' faut conv'nir<lb/>qu’on a, dins l' siècle ùch' que nous sommes, toudis<lb/>les préjugés d' l'aincien temps. In dépit du proverbe<lb/>qui dit: «Ch' n'est point l'habit qui fait l' moine, » on<lb/>accorde incore toute confiance à des gins, du mou¬<lb/>mint qu'i's sont bien r'nippés. Qu’un homme in cas-<lb/>quette rinte dins un biau magasin, tout d' suite, il<lb/>ara tous l's yeux des imployés fixés sur li ; si il acate<lb/>un n' séquoi d’un peu quer, on a de l' méfiance et on¬<lb/>s' dépéche à li dire: Vous savez, brave homme, ichi<lb/>on paie comptant.</p>
+        <p><lb/>Ch' mot brave homme veut souvint dire l' contraire.<lb/><lb/>A ch't heure, supposons un monsieur qui arrive<lb/>in voiture dins un magasin d' bijout'rie, par eximple.<lb/>Aussitôt, tous les mamzelles du magasin li font des<lb/>saluts qu'à tierre et des risettes à l' rinde amoureux ;<lb/>on r'vette putôt ses frusques qu' ses mains. A li, on<lb/>'dira point: « Ch'est au comptant, brave homme »;<lb/>lon li fait crédit et on l' le r'conduit qu'à s' voiture in<lb/>continuant d' li faire des risettes et des salutations.<lb/>Quinze fos sur viogt, ch' dernier n’ paiera point, mais,<lb/>toilette, s'n air distingué ont inspiré confiance;<lb/>ch'est de l' poudre aux yeux.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>V'là l' cas du mercier de l' rue d' Flandre. Et tant<lb/>qu'i' n'y-ara, su' la terre, des filous et des gins naïfs,<lb/>ehés vols-là réussiront. Tout l' monde s' laich'rot<lb/>prinde. Des leunettes, eun' bielle barbe, eun' capote<lb/>bien boutonnée, s'rontlongtemps incore les meilleures,<lb/>référeinces.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Nous n' povons qu' plaindre l' volé qui,</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>Pendant sept huit jours, toujours dans l'attente,<lb/>Comme un général, assis sous la tente,,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>De ses bons amis, attendit la tante;</p>
+        <p rend="labelled"><lb/>MORALE</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7"><lb/>Fortune souvent punit qui la tente.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.6">
+        <ab><milestone unit="column" n="2"/><lb/>— Ch’est l' marchand d' lait.</ab>
+        <ab type="head"><lb/>LES TABLETTES D' CATH'RINE</ab>
+        <p><lb/>INS un cabaret de l'rue d' Paris, un diman-<lb/>che su' les neuf heures du soir, quatre<lb/>hommes sont attablés in face d'eun' canette.<lb/>l's vienn'ient d' finir l' dernière partie d'<lb/>piquet. On faitl' compte parc' que Batisse l' flleux a<lb/>promis à s'femme d' rintrer d' bonne heure et, comme<lb/><lb/>il reste tros sous, D'siré l' crochu buque su' l' canette,<lb/>qu'on rimplit.</p>
+        <figure/>
+        <p><lb/>Alors, eun' conversation s'ingache et, naturell'mint,<lb/>ch'est les fomm's qui in font l' principal sujet.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Ch’ti-chi vante l' sienne pou' l' cuisine, ch'ti-là<lb/>pou' l'économie et l' properté ; un aute, pou' l' corache<lb/>et l' bon cœur; infin, l' quaterième n' n’a plein s'<lb/>bouque quand i' parle de s' Fany, qu'ell' n'est point<lb/>bavarde ni jalousse, qu'elle est la bonté même: pin-<lb/>dant ch' temps-la, on a vidié quèqu's verres et on a<lb/>rbuqué su' l' canette.</p>
+        <p><lb/>Puis, on parle des femm's des aut's comarates. Ah!<lb/>ichi, ch' n'est pus l' même : cheull' du gros Louis,<lb/>ch'est cun' claque ; cheull' de Gustin, ch'est cun' fai-<lb/>jeusse d'imbarras; cheull' de Philippe, eun' cama-<lb/>nette et eun' soulotte; car, n’y-a un n’ séquoi à<lb/>r'marquer, ch'est qu'un homme n' dit jamais, in<lb/>société, du ma de s' femme; si n’y-a un merle blanc,<lb/>ch’est li qui l' l'a.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>L' temps s' passe. Dij heures vienn'tent d' sonner.<lb/>Alors, D'siré l' crochu propose d' juer un zanzi pour.<lb/>un bonnet d' coton ou, si vous préférez un verre de<lb/>g'nèfe; cha ch' jue un verre à l' fos, puis on fait l'<lb/>décharge pou' ch’ti qui paiera tout. Infin, les tros<lb/><lb/>gaingnants proposent d' faire eune honnét' té insonne,<lb/><lb/>ch'est-à-dire de r'juer un verre, pou' n' point s'in<lb/>aller sur eun' gampe et il est onze heures et d'mie<lb/>quand les quat' chochons s' quittent su' l' trottoir du<lb/>cabaret.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Batisse l'fileux, qui avot promis à s' femme d'<lb/>rintrer d' bonne heure, s' dirige tout balochant un<lb/>p’tit peu, du côté de l' rue Mahieu et, à minuit son-<lb/>nant, i' fait s'n intrée dins s' cambre.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>— Queulle heure qu’i' est, dit s' femme, in faijant<lb/>semblant de s' réveiller?</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.9"><lb/>— Dij heures, répond s’n homme.</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>— Tiens ! J' pinsos qu'il étot pus tard que cha.</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>— Nin, non, ajoute Batisse, qui a r'tardé s' monte<lb/>d' deux heures ; vette min chrolomête, qui n' bouge<lb/>jamais ; ch'est sûr'mint t' pindule qu'elle avinche.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>— Ah ! répond s' femme, j'sus continte de l' sa-<lb/>voir</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>A propos, dit incore Batisse, avant d' s'indor-<lb/><lb/>mir, te sais qu' ch'est d'main l' Broqu'let, nous par-<lb/>tons à six comarates à Phalempin; nous avons versé<lb/>chacun dix francs ; ch'ti qui n' vient point, tant pire<lb/><lb/>pour li, on n' li rind rien, ch'est conv'nu. L' rindez-<lb/>vous a lieu chez Tisserand, rue Saint-Sauveur, à<lb/>siept heures du matin, surtout, évelle-me à six, pour<lb/>que j'euche l' temps d' m'habiller.</p>
+        <p rend="labelled"><lb/>— Ch'est bien, réplique l' femme, cha s'ra fait et<lb/>les v'la tous les deux qui s'indortent.</p>
+        <p rend="labelled"><lb/>Su' l' matin, l'femme ell' s'évelle, vette à s' pin-<lb/>dule : six heures moins l' quart.</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>— Ah ! n'y-a du bon, qu'ell' se dit ; puisque l' pin¬<lb/>dule elle avinche d' deux heures, i' m' reste neuf<lb/>quarts d'heures à dormir et, aussitòt, ell' se r'met à<lb/>ronfler. Eune heure après, ell' s'évelle incore:</p>
+        <p rend="labelled"><lb/>— Mon Dieu, qu' cheutl' nuit m' parait longue !....<lb/>Incore chinq quarts d'heures ! et d' nouviau, ell' se<lb/>rindort.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.8"><lb/>Tout d'un cop, on buque à l' porte. Pan! Pan!<lb/>Pan</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.8"><lb/>— Qui est la, s'écrie Batisse in ouvrant ses yeux?</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>— L' marchand d' lait, répond l' femme, in s'as-<lb/>seyant su' sin lit. Déjà ! I' n’est qu’ six heures.</p>
+        <p rend="labelled"><lb/>– Eh ben ! si vous artt's des cliques d'puis qu' six<lb/><lb/>heures sont sonnées, réplique l' marchand d' lait,<lb/>toudis à l' porte, j' vous assure qu' vous n'arit's pus<lb/>sommei.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>— Mais, j' cros bien, dit Batisse; vette à t' pindule,<lb/>il est huit heures ! Et l's autes qui sont partis sans mi !</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>— Bah! Bah ! répond l' femme, a l' pindule, ch'est<lb/>possible; te sais bien qu' te m'as dit in rintrant hier<lb/>qu’elle avinchot d' deux heures et qu’i' n' fallot si<lb/>fier qu’à tin chrolomête ; donc, t'as tout l' temps.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Batisse n'a pus rien dit. Comme de jusse, i' n’a<lb/>point été à Phalempin. S' femme li a moutré adroit'-<lb/>mint qu’elle étot aussi malicieusse qu' li étot in<lb/>r'tard. A l'av'nir, l' ne r'tard'ra pus sou chrolomète.<lb/>Ch'est bien fait!</p>
+        <ab><lb/>Cath'rine LONBIEC.</ab>
+        <ab type="head"><lb/><lb/>UN ONCLE A HÉRITACHE</ab>
+        <p rend="labelled"><lb/>— Bonjour, mon onque. Eh ben! qu'mint qu' cha<lb/></p>
+        <p rend="labelled"><lb/>Cha va, cha va; mais chaqu' fos que j' te vos,<lb/>te m'fais toudis l' même question.</p>
+        <pb facs="0002.xml"/>
+        <lg ana="#zabanshenas_pica-1241_0.8">
+          <l><lb/>N'y a eu un an au qu' minch'mint de l' semaine,</l>
+          <l><lb/>Que j' sus atteint d' cheull' maudite affliction,</l>
+          <l><lb/>Tout d'puis ch' l'époqu' comm' si j' s'ros phénomène,</l>
+          <l><lb/>Tout l' monde me r'vette et m' tourne in dérision.</l>
+          <l><lb/>Ah! ch'ti qui trouv' que la vie a des charmes,</l>
+          <l><lb/>Jinvi' sin sort, car il est bienheureux,</l>
+          <l><lb/>Su l'mien jdanros, mais via on n'a point d'larmes</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_pica-1241_0.8">
+          <l><lb/>J'ai pris l' parti d' porter des bleuss's leunettes,</l>
+          <l><lb/>Pinsant d' mucher les traces d' min malheur</l>
+          <l><lb/>Mais ch't incor pire, à ch't heure, les camanettes</l>
+          <l><lb/>Vienn'nt tout l' temps s' plaind', qu'à leus infant</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.7">
+        <head><lb/>LES BAUDETS</head>
+        <p><lb/>'ES pas, mynheer Babenne, sans connattre<lb/>Vandeloulle, un marçand de çarbon de Saint-<lb/>Sauveur, qui zoue du turlututu avec son trom-<lb/>pette... Mais si, un grand, avec des ceveux<lb/>roux sur son tête... Il a été zouave dans les cavaliers<lb/>de l'infant'rie, ze crois... Ze sais pas au zuste, quoi.<lb/>C'est un bon harçon qui sait boire un verre, comme<lb/>Que de zuste, mais il sait aussi ouvrer, savez-vous.<lb/><lb/>l a marié, voilà deux ans, Pharaflde Petatalplure,<lb/><lb/>un fille comme il faut, que son mère il vendait des<lb/>pomm's de terre dins les cab'rets.</p>
+        <p><lb/>Enfin, bref; si vous l' connaissez pas ça fait rien,<lb/>ze vas tout de même te raconter un histoire qui prouve<lb/>que les enfants de Saint-Sauveur ils sont pas bêtes;</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Vandeloulle il avait un vieux cival de vingt-six<lb/>ans et ce bête il est crevé mort d'apoplexie l'aute<lb/>zour, à cause qu’il a eu des coliques dins sin vinte.<lb/>Alors, lui il a aceté une baudet avec des orelles, pot<lb/>d' fer blanc! des orelles plus grandes que vot' pied:<lb/>si c'ti-là n'est pas musicien, c'est pas à cause qu’il<lb/>lui manque des orelles, te peux en être sûr et méme</p>
+        <p><lb/>Cet baudet, c'est un bel bête; il a aceté lui trente<lb/>francs et puis cinq francs et encore trois francs, et<lb/>encore un demi-franc, et puis deux çopes ; mais,<lb/>comme tous les baudets, il a un mauvaisse tête;<lb/>quand i' veut pasavancer ni reculer, il bouce pas de<lb/>place. N'y-a des zens aussi qui-z'-ont des mauvaises</p>
+        <p><lb/>Mais, Vandeloulle il commence à le dresser, seul'-<lb/>mint au lieu de taper sur ce bête comme une brutal,<lb/>quand c' que l'aute il veut pas avancer, il fait un<lb/>petit caresse sur son tête et il donne à lui une mor-<lb/>ceau de sucre en disant : Il est sace, Martin. Avance,<lb/>mon petit. Et Martin, il s’en va. Les bêtes, c’est<lb/>comme les zens, on les corrize mieux par le douceur<lb/>que par des coups de trique.</p>
+        <p><lb/>V'la qu' l'autre zour. le marçand de çarbon en<lb/>question il avait du mal à son zambe et, comme il<lb/>pouvait pus monter des étaces de çambre d'appart'-<lb/>mints des locataires d’en haut, il avait imbaucé un<lb/>homme sans ouvrace pour étre avec lui et porter le</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Cet homme, c'est un Auvergnatt', qui vendait<lb/>avant du nougat dins les ducasses; mais un zour, il a<lb/>vendu tout son truc pour faire le noce et, depuis ce</p>
+        <figure type="decoration"/>
+        <p><lb/>Donc, mardi passé de l' semaine dernière, i's<lb/>étaient tous les deux dans le rue à Claques, quand c<lb/>que l' baudet i' s'arrête tout d'un coup et i' veut plus<lb/>marcer. Zustemint, Vandeloullo il parlait à un gross<lb/>femme de son connaissance: alors, l'Auvergnatt' il<lb/>se met en colère et i' donne des coups de poings<lb/>à ce bête, si bien que cet baudet, au lieu d’avancer,<lb/>il reculait touzours, quand Vandeloulle voyant ça,<lb/>il arrive et dit à son ouvrier:</p>
+        <p rend="labelled"><lb/>— Quoi c' que vous faites, Fréd'ric? Te tapes sur<lb/>ce bête qu'ell' n'est pas à vous. Te ne sais donc pas<lb/>ce que vous avez à devenir?</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>— Bah! répond l'autre, après tout, c'est zamais<lb/>qu'un bête. Dins min pays, on fait pas tant attention<lb/>que ça, et il y en a beaucoup, pourtant.</p>
+        <p><lb/>Ah ! réplique Vandeloulle, ça m'étonne pas, c'est<lb/>pour un bon raisón, car il y a dans ton pays davan-<lb/>tace de baudets que de zens d'esprit.</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>L'Auvergnatt' il a mis sin pouce quèqu' part, te<lb/>devines où, hein, Zean Babenne? Mais i' n’ira pas<lb/>s' vainter dins s' pays du l'çon qu' li a donné un en-</p>
+        <p><lb/>Pot d' fer blanc! Ça c'est bien.</p>
+        <ab><lb/>Sophie Vandebroucquemackersuzannefistreckt.</ab>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>A ch't heure, on dirot qu' cha n' vous va point<lb/>que j' m'informe d' l'état d'vo' santé?</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>Si, mais, veyons, t' n’es point méd'ein, et ad-<lb/>mettons que j' soche malate, qu' j'attinds après l'<lb/>méd'cin, quoich' qu'i' faut faire?</p>
+        <p rend="labelled" ana="#swadesh-fr_bour-1247_0.7"><lb/>— Eh ben ! vous faites... vo' testamint.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <head><lb/>QUAND ON EST CACHIVEUX</head>
+        <p rend="styled"><lb/>Ain: Quand on a pus d' cheveux.</p>
+        <p><lb/>D'craint qu'on m'dirotque j' sust-un malhonnête</p>
+        <lg>
+          <l><lb/>be n' point canter, après y-ête invité</l>
+          <l><lb/>J' vas essayer d' vous dire eun' canchonnette,</l>
+          <l><lb/>Elle a rapport à m' grande infirmité</l>
+          <l><lb/>Mais, avant cha, faut que j' tâte dins mes poches</l>
+          <l><lb/>Après l' moucho dont j' dos m' frotter les yeux</l>
+          <l><lb/>Car à ch' sujet. on r'chot quéqu'fos des r'proches</l>
+          <l><lb/>Quand on est cachiveux (bis).</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Ayé mes yeux, j'sais fort bien que j' dégoûte</l>
+          <l><lb/>Cheuss qui m'intour'nt et mêm les moins nactieux,</l>
+          <l><lb/>Ch' n'est point de m' faute, allez n'aiez point d'doute</l>
+          <l><lb/>Pou les t'nir prop's, j' réponds que j' fais d' min mieux,</l>
+          <l><lb/>eros qu'l n'y-a point d'avinche,</l>
+          <l><lb/>'s d'vienn'nt toudis d' puque in puqu' chiroteux,</l>
+        </lg>
+        <quote><lb/>Ch'est incroyabl' ch qu'on dot sallr du linche</quote>
+        <lg>
+          <l><lb/>Vous allez p't êt m' réponde d'un air risible,</l>
+          <l><lb/>Que ch'est un ma qui s' guérit facil'mint</l>
+          <l><lb/>Détrompez-vous, car tout ch' qui est possible</l>
+          <l><lb/>J' l'ai essayé, mais bien inutil'mint:</l>
+          <l><lb/>L'aut' jour incore, l'consulte un occuliste,</l>
+          <l><lb/>Qui in m' vettiant, s'écrie: Ah ! l'malheureux!</l>
+          <l><lb/>D's inguérissables, on figure d'sus m'liste</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Cha m' forche à m' mett' dins des rach's sans parelles,</l>
+          <l><lb/>Surtout qu' sur mi critent tous chés morveuz</l>
+          <l><lb/>« Quand on est cachiveux. »</l>
+        </lg>
+        <lg>
+          <l><lb/>J' vodros m' marier, mais ch' n'est point coss' facile,</l>
+          <l><lb/>(Un êtr' comm' mi frot bien d' point y piuse</l>
+          <l><lb/>Quoiqu' dins min choix, je n' s'ros point difficite,</l>
+          <l><lb/>D'vant aucueun' fill', non, j' n'os'ros m' présinter.</l>
+          <l><lb/>Mais, à quoi bon, j'fros gramint mieux de m' taire</l>
+          <l><lb/>Et n' pus pinser à dev'nir amoureu:</l>
+          <l><lb/> compriudnquoon est crestve cx́ibataire</l>
+        </lg>
+        <lg>
+          <l><lb/>Chin qui m' console, ch'est qu' f'ai eun' ressource</l>
+          <l><lb/>Que d'aut's n'ont point, et pour in profiter,</l>
+          <l><lb/>Avé l'argint qu' j'ai povu mette à m' bourse,</l>
+          <l><lb/>J' vas m'établir marchand d'chire à cach ter ;</l>
+          <l><lb/>Puisque mes yeux fabriquent l' marchandise</l>
+          <l><lb/>Cha s'ra tout gain, et ch qui n'est point doutee</l>
+          <l><lb/>li</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>MERANTINE</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Pour eun' fill' dégourdie, cheull'-la che n' n'est<lb/>eune, et ch'est même à cause d' cha qu' sin mon onque<lb/>Landérine, l' raccommodeux d' faience, l'avot fait<lb/>rintrer chez Mme Sindépieds, eun' aincienne fripière<lb/>r'tirée des aflaires après fortune faite; alors, vous<lb/>compernez qu'elle étot la bien, sans compter qu'ell'<lb/>plaijot à ses maites, surtout au patron de l' mason.<lb/>Elle y s'rot méme p't-ête incore si i n' li étot point<lb/><lb/>arrive l' petite algarate que j' m'in vas vous dire:</p>
+        <p><lb/>On étot justemint au lundí du Broqu'let, et comme<lb/>Madaime Sindépieds avot volu faire admirer l' ri-<lb/>chesse d' sin mobilier, et povoir faire des imbarras<lb/>un p'tit cop, elle avot invite tous ses aincienn'scom-<lb/>painnes à v'nir dinner à s' mason, profitant que s’n</p>
+        <p><lb/>Pour Mérantine, l'occasion étot v'nue d' faire vir<lb/>ses capacités d' cuisinière, chin qu'ell' faijot du reste,<lb/>quand v'la qu'au dessert, au moumint qu' madaime<lb/>Sindépieds parlot de l' fidélité de s'n homme et qu'ell'<lb/>se préparot à mette l' coutiau dins l' tarte, v'là<lb/>qu’ell' trouve au-d'sus de l'crême, un ch'veux an</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

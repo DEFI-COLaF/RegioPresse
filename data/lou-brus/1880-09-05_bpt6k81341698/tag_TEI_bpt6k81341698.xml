@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Brus</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k81341698</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Brus : journau poupulari de literaturo, d'istori e de scienci</title>
+          <publisher>Empremarié prouvençalo (Ais)</publisher>
+          <date when="1880-09-05">1880</date>
+          <idno type="ARK">bpt6k81341698</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k81341698</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Dimenche, 5 de Setèmbre 1230.</fw>
+        <fw type="runningTitle"><lb/>Dous Sou lou Numero</fw>
+        <dateline><lb/>II Annado. — No 38</dateline>
+        <ab><milestone unit="column" n="3"/><lb/>L</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>JOURNAU POUPULARI DE LITERATURO, D'ISTORI E DE SCIENCI</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>PAREISSENT TOUTEI LEI QUINGENADO</p>
+        <p rend="styled"><lb/>Se vènde pertout. Depausitàri majourau pèr Marsiho: H. BLAN<lb/>0, 6, carriero dei Recoulèto, 6.</p>
+        <figure type="decoration"/>
+        <p rend="styled" ana="#zabanshenas_frp_0.9"><lb/>Tout ço que toco lou journau dèu<lb/>èstre manda afranqui à l'Empremarié<lb/>Pronvençalo, 15, carrièro dou Grand-<lb/>Relògi, à-z-Ais:</p>
+        <p><lb/>Abounamen :<lb/>3 fr. e mié pèr an pèr touto la Franço.<lb/>Fouero Franço, lou port en subre, co<lb/>que revèn à 5 fr.</p>
+        <p><lb/>Lei plé noun afranquì saran refusa.<lb/>Leis article noun inseri saran pas<lb/>rendu.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.4">
+        <head><lb/>TAULETO</head>
+        <ab><lb/>PassO-TÈMS. — Lou fin laire. — Un Bastidan.<lb/>POUESIO. — Li Baus - E. B. — Piéu-Piéu - E.<lb/>Jouveau. .– Champiounet - M. Bourrelly.—<lb/>La font d’Arre - Abat C. Malignon.</ab>
+        <p rend="labelled"><lb/>REMEMBRANÇO. — Dóu 5 au 18 de Setèmbre.<lb/>L - A. Gardaire.</p>
+        <p rend="labelled"><lb/>CROUNICO. — Un Aigo-fortisto — La misèri</p>
+        <p><lb/>Lei près de l'Escolo de Dessin.</p>
+        <p rend="structured"><lb/>IsTORI — Lou Tambour - J.- B. G.</p>
+        <p rend="labelled"><lb/>FUEIETOUN. — Pèire de Prouvènço e la bello Ma-<lb/>galouno.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.5">
+        <head><lb/>PASSO-TEMS</head>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>LOU FIN LAIRE</ab>
+        <p><lb/>Alor Tistoun li passo un liame souto lei basté,<lb/>lei pendoulo au caraman, embournié lei cascavèu<lb/>em'un tap de paio, destaco lei chivau e, lei fèn<lb/>sourti de l'estable, lei meno à soun oustau.</p>
+        <p><lb/>A la primo aubo, lou mèstre vèn vèire ço que<lb/>se passo au moumen que lei varlet d’estable sor-<lb/>tièn de soun enébriaduro</p>
+        <p rend="labelled"><lb/>— Avès bèn garda, au mens?</p>
+        <p rend="labelled"><lb/>— Bèn segu, moussu, regardas : avèn pas<lb/>branda de dessus nouesteis basté, I. i... Br.. Ja..</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Mai, pecaire, avièn bello faire, bello dire, li<lb/>fouguè pas longtèms pèr vèire que lou moussu<lb/>èro ista redreissa.</p>
+        <p><lb/>Tistoun arribo.</p>
+        <p rend="labelled" ana="#zabanshenas_hat_0.7"><lb/>— Bèn, moussu, se voulès vouestei chivau, avès<lb/>qu'à lei manda querre, soun à moun oustau.</p>
+        <p rend="labelled" ana="#zabanshenas_hat_0.7"><lb/>— Brave, moun ami ; siés l'ome que cercàvi.<lb/>Te siès tira de la proumiero esprovo emé lei<lb/>braio neto. Veguèn la segoundo. De vèspre ven-<lb/>dras mai e me tiraras dòu four uno fournado de<lb/>pichot pastissoun, e acò sènso que degun te<lb/>vegue. E te proumeti que lou four sara bèn<lb/>garda.</p>
+        <p rend="labelled"><lb/>- Acò sufis.</p>
+        <p><lb/>De vèspre, lou moussu fa mai bèn garda lou<lb/>four.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Tistoun arribo mai, agouloupa dins sa pihan-<lb/>dro, e demando pèr carita que lou laisson un<lb/>pau caufa davans lou four.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Li v'acordon e li fan plus cas à-n-tu. Emé<lb/>sa boutiheto encuco mai lou pastissèti. Tiro<lb/>toutei lei pastissoun dou four, n’en goudiflo bèn<lb/>quauqueis un pèr vèire se soun de soun goust,<lb/>e empouerto lei soubro.<lb/></p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Lou matin lou mèstre vèn mai vèire, atrobo<lb/>soun marmitoun que se desparpelavo.</p>
+        <p rend="labelled"><lb/>— Anen, es ansin qu’as garda? juegui que<lb/>moun fin voulur es mai vengu me rousti mei<lb/>pastissoun.</p>
+        <p rend="labelled"><lb/>— Agués pas cregnènço d'acò, moussu, ai pas<lb/>branda d'eicito. Ai, fau tout dire, un pau peneca,<lb/>belèu se saran un pau brula.</p>
+        <p><lb/>Duerbon lou four e trobon plus que de bouso<lb/>de buou e de peto de chivau que T.stoun avié<lb/>mes en remplaçamen dei pastissoun.<fw type="digitisation-artefact"><lb/>ource gallica.bnf.f/Bibliothèques de Marseile</fw></p>
+        <pb facs="0008.xml"/>
+        <milestone unit="page" n="304"/>
+        <fw type="runningTitle"><lb/>LOU BRUSC</fw>
+        <ab><lb/>LEI<lb/>TÈN<lb/>A<lb/>CONTE<lb/>GALEIADO<lb/>ISTORI<lb/>etc., etc<lb/>Acampa<lb/>Pablica<lb/><lb/>IUN VELIBRE<lb/>PRES: ofr. 30 c.<lb/>PRES: Ofr. 30 C.</ab>
+        <p rend="heading"><lb/>VÈN DE PARÈISSE</p>
+        <p rend="heading"><lb/>LA SEGOUNDO LIÉURESOUN DE</p>
+        <p rend="heading"><lb/>BASTIDAN<lb/>Dיםא</p>
+        <figure/>
+        <ab><lb/>CONTE<lb/>GALEJADO<lb/>ISTORI<lb/>etc., etc.</ab>
+        <p rend="heading"><lb/>Acampa<lb/>Publica<lb/>per<lb/>UN PELIBRE</p>
+        <ab ana="#zabanshenas_frp_0.9"><lb/>En vendo encò de toutei lei Libraire<lb/>La tresenco Liéuresoun s'alestis; faren counèisse lou jour de soun espelido<lb/>Ais. -Emp. Prouv. carriero dou Grand Relògi. 15<fw type="digitisation-artefact"><lb/>le<lb/>ca.bnf.fr / Biblioth<lb/>ques de Mars</fw></ab>
+      </div>
+    </body>
+  </text>
+</TEI>

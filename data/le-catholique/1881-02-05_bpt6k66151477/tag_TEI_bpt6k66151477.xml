@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Catholique</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k66151477</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Catholique</title>
+          <publisher>[s.n.] (Dijon)</publisher>
+          <date when="1881-02-05">1881</date>
+          <idno type="ARK">bpt6k66151477</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k66151477</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.4"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Cinquième Année. — Numéro 6</fw>
+        <ab><milestone unit="column" n="1"/><lb/>L'ABONNEMENT EST PAYABLE D'AVANCE<lb/>tout est sable, tout est poussière; tout est<lb/>emporté à l'aventure; en un jour, en une<lb/>heure les vallées sont à la place des mon-<lb/>tagnes, et les montagnes sont à la place</ab>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.4">
+        <p ana="#zabanshenas_nrm_0.6"><lb/>voyant : Qu'est dovenue cette nation que<lb/>Dieu avait faite si grande? Devant la-<lb/>quelle les peuples s'inclinaient comme<lb/>les gerbes des fils d'Israël devant celle</p>
+        <p rend="labelled"><lb/>seule, abandonnée, deshéritée de la douce<lb/>servitude du Ciel, repoussée loin de ses<lb/>regards amis, rédulte à marcher à la<lb/>clarté douteuse de ses propres lumières;</p>
+        <p><lb/>après tout que celui d'une nation sans<lb/>Dieu et qui doit en mourir ! C'est la mé-<lb/>me image qu'offre le moribond qui expie<lb/>dans les angoisses d'une lucide et lenté<lb/>agonie les excès de sa vie de débauche et</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>que part, tous les mourants se resem-<lb/>blent, hommes et nations; c'est toujours<lb/>ce désordre extérieur, cette empreinte<lb/>de destruction, cet affaissement moral et<lb/>ces vains efforts de la nature épuisée<lb/>vers la vie qui se retire; et pour complé-<lb/>ter la ressemblance, la nation qui s'éteint<lb/>voit aussi comme le moribond l'ignoran¬<lb/>ce et l'empirisme se disputer son derni-<lb/><lb/>er souffle; c'est à qui viendra lui pré¬<lb/>senter l'arcane qui doit prolonger son exis¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>s'écrient les hommes qui vivent de sa sub-<lb/>stance, que l'excès de son mal en devien-<lb/>  uisapaure</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>UNE BOUTADE DU DOCTEUR</head>
+        <p><lb/>pas de la vie pour chacun, ce ne serait<lb/>rien, mais de la vérité pour tous. Or, cette<lb/>vérité, qu'on repousse avec rage aujour<lb/>d'hui, c'est la loi Divine; et dès lors,<lb/>comme l'a dit un écrivain: il y va non-<lb/>seulement de nos autels, mais de nos<lb/>foyers, de nos murailles, de nos remparts,</p>
+        <p><lb/>ple sans Dieu, l'on n'en a jamais vu non<lb/>plus qui se soit organisé, agrandi, civilisé.<lb/>sans religion. Point de société possible</p>
+        <p><lb/>ses preuves. En dépit de toutes les oppo<lb/>sitions furibondes qui, dès son apparition<lb/>marche, il est arrivé vainqueur et triom-<lb/><lb/>phant jusqu’à nous, offrant partout sut<lb/>son passage d'irrécusables preuves desa<lb/>divinité, do sa puissance civilisatrice. Si<lb/>le monde, transformé par lui, lui doit beau¬<lb/>coup, la France lui doit tout : C'est lui qui<lb/>/'a tirée de la barbarie, a éclairé sa mar<lb/>che, l'a faite savante entre toutes; puis-<lb/>sante dans la guerre, digne dans la paix,<lb/>sage dans les conseils, l'émule et l'admi-</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>d'hommes nouveaux qui couvre aujour¬<lb/>d'hui le sol; génération singulière, a dit<lb/>l'évêque d'Orléans, pour qui rien n'est sa<lb/>cré. Tout ce qui est souvenir, grandeur du<lb/>passé, monuments, lois, coutume des an<lb/>cêtres, noble antiquité; tout cela leur est<lb/>odieux et blesse leur vue; hommes du mo-<lb/>ment, nés d'un orage; tout ce qui est de<lb/>dépeints. « Génération ingrate qui mau-<lb/><lb/>dit son père et ne bénit pas sa mère; ill<lb/>méprisent toute puissance, ils blasphè-<lb/>ment toute majesté. Le Prince des Apo-<lb/>tres nous a dit une vérité profonde. « La<lb/>liberté n'est pour eux qu'un voile de leur</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/> désert tout est taible, tout est <lb/>au désert tout est aible, tout est e<lb/>fectés aux services hospitaliers de l'ar-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <figure type="decoration"/>
+        <p><lb/>et le dere</p>
+        <figure type="decoration"/>
+        <p><lb/>comédie dans laquelle, M. Antonin</p>
+        <p rend="labelled"><lb/>affaires etrangères; mais je déclare que</p>
+        <p><lb/>M. Leon Renauit sécrie: Vous nous</p>
+        <p><lb/>MAntonin Proust deccend de la trmude</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>gnac à l'ordre et prie M. Proust de re-<lb/>monter à la tribune</p>
+        <p><lb/>Waddington et de Freycinet dans les af¬<lb/>faires de Grèce. Il insinue que ces minis-<lb/>tres ont obéi à une inftuence occulte, sa-<lb/>crifiant ainsi les intérèts de la France,<lb/>Il félicite M. Barthélemy Saint-Hilaire<lb/><lb/>ture. On dit, ajoute-t-il, que la Grèce a de<lb/>l’avenir; eh bien! qu’elle attende et ne</p>
+        <p><lb/>massin. Les conseils de nos officiers<lb/>ont dû éclairer le gouvernement. Mais<lb/>il est anormal qu’on envoie une mis-<lb/>sion militaire dans un pays qui appelle</p>
+        <p><lb/>M. Barthelemy Saiv la monte<lb/>M. Barthélemy Saint-Hillir, monte</p>
+        <p rend="labelled"><lb/>a vérité; eh bien !</p>
+        <p><lb/>vaux du congrès. Il affirme que l'accord<lb/>est complet avec les autres puissances</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="2"/><lb/>chambre qui a la fin de la précédente Proust a joué un rôre quelquepeu piteux</ab>
+        <p><lb/><lb/>tout à coup dans la séance de mardi<lb/>trouvé moyen en l'espace de quatre</p>
+        <p><lb/>pour quelle raison, aprécipitéainsi la dis¬<lb/>cussion, lançant la Chambre au pas gym-<lb/>nastique à travers le dédale d’une loi<lb/>sence des auteurs d'amendements di- menez à Navarin</p>
+        <p><lb/>MM. les députes doivent en être fiers. Os<lb/>sant avec autant de précipitation? S'ils<lb/>ont voulu faire un tour de force et prou¬<lb/>ver au pays de quelle rapidité ils étaient<lb/>capables, nous avouons humblement je n'admets pas vos impertinence</p>
+        <figure type="decoration"/>
+        <p><lb/>nommé la commission har eue<lb/>la condition des jeunes gens qui se des-</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>d'un an, clase tous les jeunes gens en<lb/>ûngent, c'est-à-dire, celle qui ne doit ser-<lb/>dit que les candidats aux différents minis</p>
+        <p><lb/>M. le baron Reille, dont la nomination<lb/>Docteur BÉRARD a exaspéré les républicains; sauf M. Reille,<lb/>gens destines à la cléricature soient af</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

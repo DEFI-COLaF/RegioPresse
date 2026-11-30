@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51154354m</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1852-12-28">1852</date>
+          <idno type="ARK">bd6t51154354m</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51154354m</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>PEUILLE PoLITIQUE, LITTÉRAIRE, COMMERCIALE Et INDUStRIELLE,<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <p rend="labelled"><lb/>Le Moniteur<lb/>commission chargée d'examiner le projet de sénaius-con-<lb/>sulte, portant interprétation et modification de la constitution<lb/>du 14̀ janvier 1852. Ce rapport, fait par M. Troplong, déve<lb/>loppe, en faveur des modifications spécifiées dans le sénatus-<lb/>consulte, des arguments déjà en partie donnés par l'exposé<lb/>des motifs de MM. Baroche, Rouher et Delangle, commis-<lb/>saires du gouvernement. Sa grande étendue ne nous permet<lb/>pas de le reproduire ici; nous nous contenterons de publier</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <head><lb/>Exporé des motifs du projet de senatus- consulte relatif à des modi-</head>
+        <p><lb/>lan 8, en 1802, en 1804, la France a constamment fait la mème</p>
+        <p><lb/>Fidèle à d'impérissables souvenirs de gloire, reconnoissante et<lb/>des services passés et des services nouveaux, elle e voulu que le<lb/>noble héritier du plus grond nom des temps modernes devint<lb/>Phéritier d'un grand pouvoir. Blle a voulu, pour la seconde fois,<lb/>pesser des agitations impuissantes et stériles de la république á la<lb/>rospérité et à la grandeur de l'empire, en rétablissant le tróno<lb/>sant dévouem ent à la patrie, ses malheurs méme, lui rendent si</p>
+        <p><lb/>diat le voyage du prince, a été sanctionnée par un vote libre, ré-<lb/>fichi, universel, noble consécration d'on gouvernement patrioti-<lb/>que et sincère. L'accroissement continu des suffroges a prouvé<lb/>que l'exercice du pouvoir fortifiait la popularité du chef de l'Etat,<lb/>et avait rendue plus vive la reconnaissance qu'il inspire. Lò, sur-<lb/>toet, où l'esprit d'anarchie semblait avoir fait plus de ravoges,<lb/>l'assentiment a été plus unanimo, et l'entrainement plus marqué,<lb/>heureux symptòme qui prouve à quel point le souvenir des cala-<lb/>mités de la guerre civile fait sentir à tous lo prix d'une autorité</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>nou vesu les baies de la constitotion du 14 jaavier 1852 : aussi,<lb/>malgré l'importonce de la transformation gouvernementalo qui<lb/><lb/>vient de s'opérer, les modifications que Sa Majosté nous a chorgés<lb/>de vous proposer ne sont ni très-graves, ni très-nombreuses, et<lb/>sont, pour la plopart, inspirées par l'expérience faite depuis quel.</p>
+        <p><lb/>a a ustion du sens, ux altibotin</p>
+        <p><lb/>que pratique. Tous les gouvernements monarcbiques qui se sont<lb/>seecedé en Prance ont considéré comme un attribut de la puis-<lb/>Le cette faculté. Elle ne souroit, saos de graves inconvénients po-</p>
+        <p><lb/>da sénat, et resserrait ainsi les licos qui unissent ce grand corps<lb/>sa chef de l'Etat. Le projet vous propose de rétoblir ectte préro-<lb/>guive, qui ajoute un nouvel éclat à la haute dignité dont vous</p>
+        <p><lb/>voir exécutif lo droit de faire les traités de paix, d'alliance et de<lb/>eomenerce. Lorsque la nation fronçaise traite avee une autre na-<lb/>dion, l'empereur doit étre son seul représentant; ce droit est érrit<lb/>das toutes les constitutions monarchiques qui ont régi la France</p>
+        <p><lb/>tinsi dire, subordonoé l'exercice à la sanction du pouvoir législa-</p>
+        <p><lb/><lb/><lb/>de concours des mandataires de la nation étrangère. Il pouvait, co</p>
+        <p><lb/>Répulstions douanières, insérées dans un troité d'alliance sont pres-<lb/>rre tosjours dominées par de hautes questions politiques que le<lb/><lb/>bef de l'Etat doit scul trancher. L'empereur, en effet, éclairé par<lb/><lb/>lei conférences diplomatiques, peut toujours apprécierles intérèts<lb/>corps lezislatif, placé nécessairement à ua point de vuc exclusif,<lb/>la derant lequel ne sont pas représentés les intérèts de Pautre<lb/><lb/>nstica costractante. C'est done avec raison que le gouvernement<lb/>dification de tarifs auront force do loi par le fait scul de leur pro-</p>
+        <p><lb/>p ere ordne<lb/>l pourront être ordonnés<lb/>n aa deponede que par celle des 21 avel 183 e mi</p>
+        <p><lb/>Ces dernières lois étoient empreintes de l'esprit général du temps,<lb/>voir exécutif. Or, nous savons tous quelle confusion d'idées et<lb/>de droits, quelle énervation de tontes les forces vives du pays,</p>
+        <p><lb/>les grandes ontreprises; torsque les assemblées étaient en quelque<lb/><lb/>sorte en permanence. Pondant combion d'années n'a-t-elle pz<lb/>1<lb/>retardé la création de nos chemins de fer, au détriment de la<lb/></p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>engendré ces luttes ardentes dont nous n'avons pas perda le<lb/>sonvenir, embraisant avec sollicitude et par un exomen d'en-<lb/>semble les besoins généraux du pays, est mieux placé pour dé-</p>
+        <p><lb/>et rocucillis. C'est à la grondo satisfaction du pays, qu'immédiate-<lb/>ment sprès le 2 décembre les plus importants travaux d'utilité</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ous cette vive impuision, los capitaux, longtemps compris<lb/></p>
+        <p><lb/>étre élevées deux objections, tirées, l'une de ce que les finances du<lb/>hys pourraient ètre imprudemment engogées; l'autre, du respect<lb/>du eu droit de propriété privée, droit que les législateurs n'ont<lb/>cru pouvoir micux honorer et consserer qu'en lo plaçant au rang<lb/>des droits publies (art. 20 de la constitution du 14 janvier 1852).</p>
+        <p><lb/>du pays; car les décrets qui ordonnent ces travaux sont rendus<lb/>dans les formes et avec les solcanités du réglement d'administra-<lb/>tion publique, et les crédits extraordinoires ouverts pour l'exécu¬<lb/>tion sont soumis à la sanction du corps législatif dans sa plus pro¬</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>retour ia la loi de 1810. Euiqui iguore que cette loi, dont les bases<lb/>furcnt posées por Nopoléon ler dans une note cólèbre écrite à<lb/>Schoenbrunn, cut pour but et pour résultat de donner à la pro¬<lb/>prièté privée les garanties les plus sùres et les plus multipliées?<lb/>Or, ces garanties, puisées dans l'intervention de l'autorité judi-<lb/>cicire, augonentées por les lois de 1834 et de 1841 qui confient au<lb/>jury la fixation de l'indemnité due ou propriétaire dépossédés,<lb/>-</p>
+        <p><lb/>crets impériaux le décret du 22 mars 1852, qui rògle les rapports<lb/>des grands pouvoirs de l'Etat entre cox et avec lo pouvoir exécu¬<lb/>tif. Ce décret, qui applique le mécanisme de la constitution, no<lb/>contient que des dispositions purement réglementoires. Il est l'œu¬<lb/>vre du pouvoir exécutif; c'est donc par lui que doivent étre faites<lb/>toutés les rectifications dont l'expérience aurait démontré les</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>cite, des doutes qui auroient pu noitre de ce qu'à la </p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>régler la position de la famille impériale. L'empereor vous propo¬<lb/>se d'adopter, presque textuellement, les dispositions de la consti¬<lb/>tution de 1804. Les membres de la famille impériale scront appe-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ressés par le ministre d'E-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>puisent aux sources les plus súres la connaissanco des effaires do<lb/>l'Etat. Aussi dès l'age de dix-huit ans deviendront-ils membres</p>
+        <p><lb/>L'art. 22 de la constitution avoit déclaré gratuites les fonctions<lb/>de sénatcur; néanmoins, le président de la république pouvai,<lb/><lb/>accorder à des membres du sénat, en raison de services rendas ca<lb/>sition de fortone toujours relative et variablo, dé rechercher les-<lb/>quels, parmi tant d'hommes éminents et vénérés du pays, ont ren¬<lb/>du les plus gra nds et les plus utiles services, ne présente-t-elle pos</p>
+        <p><lb/>Cette faculté exereée individuellement vis-à-vis de <lb/>membres du sónat est-elle compatible avec la digoite de <lb/>Dépositaire du pacte fondamental et des libertés consacrées par</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>la constitation, investi du droit d'annuler tout acto arbitraire ou<lb/>fillégal, le sénat remplit, selon l'expression du prince, le rôte indé-<lb/>pendant, salutaire, contervateur des anciens parlements; la stabili-<lb/>té et la permanenco des iostitutions impériales doivent lui don¬<lb/>ner une importence nouvelle, et élever encore les conditions de</p>
+        <p><lb/>sénsteurs directement nommés par lui ne pût excéder cent cin-<lb/>quante. Il n'a pas voulu que la force. les traditions de ce haut pou¬<lb/>voir pussent étre altérées ou compromises à l'aide do nominatione<lb/>nombreuses et subites, dictées par des circonstances politiques</p>
+        <p><lb/><lb/>d, d<lb/>et viogère devait étre attschée aux fonctions insmovibles de séna-<lb/>teur. Gette mesure, qui crée à tous les membres d'un méme corps<lb/>unc situation d'égalité, permet au chef de l'Etat d'appeler à la<lb/>plus haute dignité, sans examen préaloble de sa situation de for¬<lb/>tunc, le citoyen illustré par l'éclat du talent, la noblesse du ca-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>de de poser quelques règles sur le vote du hudget et sur la publi-<lb/>cation des discussions du corps législatif. Il vous demando aussi<lb/>de fixer pour les députés une indemnité proportionnelle aux sa-<lb/>crifices que leur impose l'accomplissement de leurs devoirs pu¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>corps législatif. Par le vote des recettes, il est le défenseur,<lb/><lb/>e gardien de la fortune nationale; par l'examen des dépensos,</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Mais, dans l'excreice de cette surveillance, le pouvoir parlemen-<lb/>taire a, par des empiétements graduels, entravé l'initiative et l'oc-<lb/>tion du pouvoir exécutif́, dont il aggravait en méme temps la res-</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>cices clos, établissait la situation en recette et en dépense, crédi-<lb/>tait l'exercice courant et l'exercice futur, et donnait des évalus-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Le gouvernement de la restauration observa les mêmes règles<lb/>usqu'en 1822; le chiffre des dépenses étoit communiqué aux<lb/>chambres au milieu de l'exercice qu'il s'ogissait de créditer. Le<lb/>chef de l'Etat conservait la faculté d'otiliser, par des virements</p>
+        <p><lb/>Lorsque le gouvernement de juillet s'établit, l'opposition dont it<lb/>était sorti proposa et fit décider, en janvier 1831, dans le règle-<lb/>nent du budget de 1828, que le vote des dépenses aurait licu dé.<lb/>sormais par chapitres spéciaur, ne contenant que des seroices cor¬<lb/>rélatifs ou de meme nature, et avec interdiction de porter des fondo</p>
+        <p><lb/>Ce premier suceès optenu, les commissions de budget en déve-<lb/>loppèrent rapidement les conséquences, ei, sous le nom de cha-<lb/>pitres, elles tendirent à réaliser la spéo i alité par articles. Chaque<lb/>fois qu'on voulait concentrer une alloc ation ou une réduction sur<lb/>un objet déterminé, on foisait sortir du chapitre l'article qu'on<lb/>avait en vuc, et on le transformait en un chopitre spé cia). C'ese<lb/>par suite de cos décom positions successives que lo nombre des</p>
+        <p ana="#zabanshenas_lin_0.6"><lb/>Par suite, l'impossibilité pour un ministre de combiner un <lb/>séricux d'économie dans cette comptabilité compissée et mélie,<lb/><lb/></p>
+        <p><lb/>ouvent réelle, de la dépense; por suite, des annulations de cré-<lb/>dits et des demandes de crédits sopplémentaires; des difficultés</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>raitre cette confusion de pouvoirs et ces complications dange-<lb/>reuses: le budget des dé penses sera voté par ministère. Des de-<lb/>crets de l'empereur, rendus au conseil d'Etat, subdiviseront les<lb/>fonds en chapitres, et pourront ordonner des virements de cré-<lb/>dits d'un service à un autre. Ainsi un bu dget, voté ordinairement<lb/>dix-huit mois avant sa mise en excreice, pourra toujours étromo<lb/>difié et approprié par le pouvoir exécutif aux besoins nouveaux,<lb/>nés de circonstances imprévues ou d'érénements politiques ac-</p>
+        <p><lb/>sera pas ma<lb/>maintenue; la régularité des dépenses sera controlée par un exa-<lb/>men solennel et approfondi de la cour des comptes, et le corps<lb/>législatif conservora la surveillonce de l'emploi des fonds votés par</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>ordinaires du corps législatif avec le pays s'établissent par la com-<lb/>munication aux journaux et la publication quotidienne du résu-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>bal des séances. Il est nécessaire de revenir à la saine application<lb/>de la constitution. Pour attcindre ce but, il suffira de ne plus<lb/>confondre désormais deux choses très-distinctes : le procès-<lb/>verbal des opérations et des votes, qui sera scul soumis à l'ap-<lb/>probation du corps législatif, et l'analyse sommaire des discours<lb/>qui sera faite sous la survoillanco du président. Pour faciliter cette<lb/>tache et donner à ce travail les plus grandes garanties d'impar-<lb/>tialité, le projet vous propose d'adjoindre au président du co po<lb/>législatif une commission composée des sept présidents des bu-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>intéréts du pays des sacrifices trop onéreux. On écarterait de co<lb/>noble mandat ces hommes éclairés, intelligents, laborieux, inves-<lb/>tis de la confiance publique, mais auxquels leur modeste position<lb/>ne permet pas d'abandonner, sans compensation, des profession»<lb/>dont les bénéfices sont leur principale fortune. Un gouvernement<lb/>1ago, loin de les éloigner, doit attirer à lui toutes les forces intel.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

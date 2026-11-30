@@ -1,0 +1,578 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Cigalo narbouneso</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t536792918</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Cigalo narbouneso : revisto artistico, literario e risoulieiro : engimbado pes Felibres dal Narbounes : canto cado mes</title>
+          <publisher>J. Lombard (Narbouno)</publisher>
+          <date when="1921-10-01">1921</date>
+          <idno type="ARK">bd6t536792918</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t536792918</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_bret-1244_0.8"><catDesc>Langue « bret-1244 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.7"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_mwl_0.7"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0005.xml"/>
+        <ab ana="#swadesh-fr_fr_0.8"><milestone unit="column" n="1"/><lb/>Les Maximes de<lb/>Papiers Peints, Tentures<lb/>J..J. LAPEYRE<lb/>ATELIERS DE FABRICATION<lb/>CHAPELIER<lb/>Meilleur Marché que partout ailleurs<lb/>Rue du Pont, NARBONNE<lb/>ASSURANGES DE TOUTE NATURE<lb/>Livraison immédiate des Polices</ab>
+        <p><lb/>Maison BABOU<lb/><lb/>2 &amp; 5, Boulevard Voltaire, NARBONNE</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Et vous mortels, ne craignez pas<lb/>d’user vos chapeaux ; ces char¬<lb/>mants lapins qui folâtrent dans<lb/>l’herbe d’un œil innocent, vous en<lb/>fourniront d’autres.<lb/>CERVANTÈS.</p>
+        <ab><lb/>FERS - FONTES - MÉTAUX - QUINCAILLERIE<lb/>Articles pour Caves et Chais<lb/>E. COUDONNE &amp; L. FOURNIÉ<lb/>Concessionnaires des Eaux de la Ville<lb/>17, Rue Jean-Jaurès - NARBONNE<lb/>SuCCURSALE: 20, Rue Portende"Béziers</ab>
+        <ab ana="#zabanshenas_lin_0.6"><lb/><lb/><lb/>L'UNION<lb/>Paul PUJOL, Agent Général<lb/>I. rue de Lunes, NARBONNE<lb/>téléphone 3-54</ab>
+        <ab ana="#swadesh-fr_fr_0.8"><lb/>PHOTOGRAPHIE D'ART<lb/>20 Médailles d'Or, 2 Diplômes d'Honneur, Hors Concours<lb/>Ancienne Photographie SÉRÉNI<lb/>G. HAMANT<lb/>Successeur<lb/>11, Rue du Tribunal, NARBONNE<lb/>Tous Genres de Travaux, Peintures, Pastels, Charbons</ab>
+        <ab><lb/>Chaussures MARTRES<lb/>NARBONNE</ab>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>La Meilleure Qualité<lb/>aux plus bas prix<milestone unit="column" n="2"/><lb/>Grands Magasins d'Ameublements</ab>
+        <ab><lb/>FAÏENCES - PORCELAINES<lb/>VERRERiE<lb/>Emall "Ferbianterie</ab>
+        <ab><lb/>Fortuné DELMAS<lb/>16, Bd Voltaire, NARBONNE</ab>
+        <ab><lb/>CYCLES<lb/>de DION BOUTON<lb/>Eugène PLAN<lb/>34, Boulevard de la Gare - NARBONNE</ab>
+        <ab><lb/>Pharmacie-Droguerie du Pilon-Doré</ab>
+        <ab><lb/>FABRE - BARRIÈRE</ab>
+        <ab><lb/>F. BARRIERE, Pharmacien de Ire Classe<lb/>de la Faculté de PARIS<lb/>Chimiste-Expert des Tribunaux<lb/>52, Rue Jean-Jaurès, NARBONNE</ab>
+        <pb facs="0006.xml"/>
+        <ab ana="#zabanshenas_bret-1244_0.8"><lb/>vous trouverez<lb/>BONNE COUPE<lb/>BONNE ÉTOFFE<lb/>BONNE FACON</ab>
+        <ab><lb/>Place Hôtel-de-ville-NARBONNE<lb/>ANNEXE : 11, RUE DE LA RÉPUBLIQUE</ab>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Etablissements<lb/>Chaussures TOUBOUL<lb/>Universellement réputés pour vendre bon marché<lb/>MEILLEURES MARQUES DES GRANDS BOTTIERS DE LIMOGES</ab>
+        <ab><lb/>Demandez un ANIS PERREI</ab>
+        <ab><lb/>a La tENTATION<lb/>3, rue Jean-Jaurès, 3<lb/>Nouveautés<lb/>Confection pour Dames</ab>
+        <lg>
+          <l><lb/>HOTEL des POSTES</l>
+          <l><lb/>GuSTAVE ROQUES</l>
+          <l><lb/>Propriétaire</l>
+          <l><lb/>Cuisine Recommandée - Confort Moderne</l>
+          <l><lb/>PRIX MODÉRÉS</l>
+          <l><lb/>RUE DU LION-D'OR, NARBONNE</l>
+        </lg>
+        <p rend="heading"><lb/>Pierre LIGNIÈRES</p>
+        <ab><lb/>A. CHAVERNAC &amp; Fils<lb/>Pharmacie de la Place Voltaire<lb/>E. REVERDY<lb/>NARBONNE<lb/>Pharmacien de 1 Classe<lb/>MODES et NOUVEAUTES<lb/>de la Faculté de PARIS<lb/>CHIMISTE-EXPERT DES TRIBUNAUX<lb/>GANTS PERRIN<lb/>LaBOratoIRe D'aNaLyses<lb/>d'Urines - Laits - Vins, etc.<lb/>Sous-Vêtements du Docteur RASUREL<lb/>TELEPHONE 4-87</ab>
+        <pb facs="0007.xml"/>
+        <milestone unit="page" n="67"/>
+      </div>
+      <div type="article-continued" ana="#zabanshenas_frp_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>« — E tu, espeço de ple de....»</ab>
+        <p><lb/>Un i respound:</p>
+        <p ana="#swadesh-fr_pica-1241_0.6"><lb/>« Abèm pas tuat de liouns empalhats ou d’ases tignouses, nous<lb/>autris.</p>
+        <p><lb/>Ba poudèts creire, Tartarin ba prend de naut:</p>
+        <p><lb/>« — De que vos dire, espeço de coucho-vestit?</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>Santo Estello, que vei veni lous mots grosses e grasses, daisso<lb/>pas acaba lou marco-mal e i fa :</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.8"><lb/>« Avançats-vous e, s’abèts quicon a dire, siom aicis per vous<lb/>escouta.»</p>
+        <p><lb/>L’autre, un pauc vergounhous, respound d’uno vouès que ven<lb/>de lèng:</p>
+        <p rend="labelled"><lb/>« E be, siom aicis quauquis unis qu’abèm pas fait de cap d’obro<lb/>en verses ou en proso. Siom de souldats de la grando guerro.<lb/>Sioguèrem tuats un jour que mountabem a l’assaut en cantant<lb/>la Coupo Santo! »</p>
+        <p><lb/>Un silenco de mort respound a-n-aquel parauli. Sans res dire.<lb/>la princesso se lèvo, se ven metre de ginoulhous davant lou<lb/>souldat fangous, pesoulhous, orrous, e i poutounejo las mas.</p>
+        <p><lb/>E las cigalos tournèroun canta.</p>
+        <ab><lb/>Jan PÉLISSIER.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Lou Jalous</p>
+        <lg>
+          <l><lb/>Quand sioguèt tournat de souldat,</l>
+          <l><lb/>Toumasset s’èro maridat.</l>
+          <l><lb/>Abio fait la bouno causido,</l>
+          <l><lb/>Car abio pres la Margarido</l>
+          <l><lb/>Sus qui toutis lous jouvencèls</l>
+          <l><lb/>De countun puntaboun lous èlhs.</l>
+          <l><lb/>Ero poulido, la couquino!</l>
+          <l><lb/>Ame sa carnaduro fino,</l>
+          <l><lb/>Sas dents blancos coumo de lait,</l>
+          <l><lb/>Soun pèl sedous, soun nas pla fait,</l>
+          <l><lb/>Sous èlhs lusents de flambo vivo</l>
+          <l><lb/>Que la fasion tant agradivo!</l>
+          <l><lb/>Tabes lou brave Toumasset,</l>
+          <l><lb/>Coumo quauqu’un qu’a toujour set</l>
+          <l><lb/>E nou pot gari sa pepido,</l>
+          <l><lb/>Tout lou jour a sa Margarido</l>
+        </lg>
+        <pb facs="0008.xml"/>
+        <milestone unit="page" n="68"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Fasio dins toutis lous cantous</l>
+          <l><lb/>Amanhagados e poutous,</l>
+          <l><lb/>En fèt d’aco, 'n pauc, passo encaro!</l>
+          <l><lb/>Mes cal pas passa l’osco, ou garo!</l>
+          <l><lb/>Car lou vèr de la jalousiè</l>
+          <l><lb/>Brico a brico fa soun mestiè,</l>
+          <l><lb/>S’ensourro al founse de vostro amo,</l>
+          <l><lb/>Vous la rousègo e vous la gamo,</l>
+          <l><lb/>Toumasset dounc dins lou moument</l>
+          <l><lb/>Sioguèt jalous fourçadoment,</l>
+          <l><lb/>Oh! mes! jalous coumo un fadurlo!</l>
+          <l><lb/>Jalous a vira la canturlo!</l>
+          <l><lb/>Quand èro lèng de sa moulhè,</l>
+          <l><lb/>Semblabo atacat de fouliè.</l>
+          <l><lb/>Toujour tremblant coumo uno lèbre,</l>
+          <l><lb/>Toujour pauruc, toujour en fièbre,</l>
+          <l><lb/>Crentabo de senti sus soun frount</l>
+          <l><lb/>Punta las marcos de l’afrount.</l>
+          <l><lb/>Se per asard quand travalhabo,</l>
+          <l><lb/>Trufandié, lou coucut cantabo,</l>
+          <l><lb/>Lou paure poudio pas l’ausi</l>
+          <l><lb/>Sans de seguido trefousi.</l>
+          <l><lb/>Pensant, paure Jan de Nivèlo!</l>
+          <l><lb/>Qu’èro per el la ritournèlo.</l>
+          <l><lb/>De fes daissabo soun trabalh</l>
+          <l><lb/>Per s’entourna vite a l’oustal</l>
+          <l><lb/>E susprene la Margarido.</l>
+          <l><lb/>Pourtant èro pas pla marrido,</l>
+          <l><lb/>La bravo fenneto abio pas</l>
+          <l><lb/>Jamai fait lou mendre faus pas!</l>
+          <l><lb/>Que voulèts? L’ome ven amorri,</l>
+          <l><lb/>Perd soun eime e soun coumprenori,</l>
+          <l><lb/>Quand es picat de jalousiè.</l>
+          <l><lb/>Un jour, per pesca sa moulhè,</l>
+          <l><lb/>Toumasset, que se cresio sage,</l>
+          <l><lb/>Faguèt semblant d’ana 'n viage.</l>
+          <l><lb/>Tournèt sul pic de mièjo-neit.</l>
+          <l><lb/>La Margarido qu’èro al leit,</l>
+          <l><lb/>En ausiguent truca la porto,</l>
+          <l><lb/>S’espertèt cop-sec mièjo-morto,</l>
+          <l><lb/>Se demandant qual assaval</l>
+          <l><lb/>Menabo tout aquel rambal.</l>
+          <l><lb/>Sautèt dal leit touto espantado</l>
+          <l><lb/>E coumo uno destimbourlado</l>
+        </lg>
+        <pb facs="0009.xml"/>
+        <ab ana="#swadesh-fr_pica-1241_0.7"><milestone unit="column" n="1"/><lb/>Horlogerie, Bijouterie<lb/>GhapeauX AGUILLON<lb/>JOAILLERIE - ORFÈVRERIE<lb/>Charles CAUQUIL<lb/>TOUJOURS<lb/>1, Rue Jean-Jaurès<lb/>NARBONNE<lb/>Facteur-Accordeur Diplômé (Ville de Paris). Elève des Maisons PLEYEL &amp; N. ERARD<lb/>CORRESPONDANT dES MAISONS PLEYEL, GAVEAU, PH. MATHIS, SOCIÉTÉ AUTOMATIC-PIANO<lb/>acCeSSOIReS de LutHERIE (RÉPaRATIONs) dÉPOT d'eDItIoNs MusIcaLes<lb/>SERVICE ULTRA-RAPIDE DES COMMANDES AVEC PARIS, FRANCE, ÉTRANGER<lb/>Salon pour Etudes et Auditions<lb/>6, Rue PauiLouis Courier — NARBONNE<lb/>PH. PRÉVOT<lb/>Téléph. 3-90<lb/>17. rue Auber – NARBONNE</ab>
+        <ab><lb/>PIANOS PIANOS AUTOMATIQUES, ORGUES, HARMONIUMS<lb/>Entreprise Générale de Réparations, d'Entretien et Accords</ab>
+        <p rend="heading"><lb/>ÉDOUARD JOUAULT</p>
+        <figure type="decoration"/>
+        <figure/>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>ANIS PERREIN<lb/>a l'aiglon<lb/>COLS, CRAVATES GANTS<lb/>le plus fin<lb/>chemises sur mesure<lb/>CANNES, PARAPLUIES<lb/>J. BIRON<lb/>BACH<lb/>Representant<lb/>marchand-tailleur<lb/>41, Rue Droite, NARBONNE<lb/>32, 34, RUE JEAN-JAURÈS</ab>
+        <note>
+          <p><lb/>Bougies Purgeur BELLOCO, Raoul LEPAUL, agent général, Narbonne, 3, Ba Collège</p>
+        </note>
+        <p rend="heading" ana="#swadesh-fr_fr_0.8"><milestone unit="column" n="2"/><lb/>25, Rue Jean-Jaurès</p>
+        <p rend="heading"><lb/>LES DERNIÈRES</p>
+        <ab><lb/>NOUVEAUTÉS</ab>
+        <pb facs="0010.xml"/>
+        <ab><lb/>CONFISEUR-GLACIER<lb/>8, Rue du Pont - NARBONNE - Téléph. 3-47<lb/><lb/>SALONS DE THÉ<lb/>m<lb/>APPAREILS D'ÉLECTRICITÉ<lb/>Lumière, Sonnerie, Téléphone, etc.<lb/>Electricien<lb/>15, rue Droite, NARBONNE<lb/>A. BRIEU<lb/>4, rue Auber</ab>
+        <p rend="heading"><lb/>patIsSERIe de premier OrDre</p>
+        <p rend="heading"><lb/>OMER CLUZEAU</p>
+        <figure type="decoration"/>
+        <p rend="styled"><lb/>LINGERIE RICHE, TROUSSEAUX<lb/>♦ROBES,BLOUSES, MANTEAUX<lb/>♦COSTUMES TAILLEURS</p>
+        <ab><lb/>MADAME GERMAIN MOURET<lb/>SALONS D'EXPOSITION<lb/>1, RUE MARCELIN COURAL, NARBONNE<lb/>CAFÉ CONTINENTAL - 2"º ETAGE</ab>
+        <ab><lb/>SOCIÉTÉ MÉRIDIONALE de BLANCHISSERIE<lb/>TEINTURE ET APPRETS<lb/>Ancienne Maison CARAYON, à NARBONNE<lb/>Teintures en Tout Genre, Nettoyage à Sec<lb/>BLANCHISSAGE du LinGE PaR LA VAPEUR<lb/>Désinfection par le FORMOL</ab>
+        <ab><lb/>Crème de Fine LE BARRICOT<lb/>Quina Blanc Villepreux<lb/>J. BIRON<lb/>REPRÉSENTANT<lb/>41, rue Droite, NARBONNE</ab>
+        <figure type="decoration"/>
+        <ab><lb/>Emile BERTRAND</ab>
+        <p rend="styled"><lb/>Automobilistes attention!</p>
+        <lg>
+          <l><lb/>Lithographie</l>
+          <l><lb/>Typographie</l>
+          <l><lb/>Papeterie</l>
+        </lg>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>avec la<lb/>nOUVELLE BOUGIE PURGEUR<lb/>Etablissements B. BELLOCO<lb/>Avenue d'Armissan<lb/>NARBONNE (Aude)</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Plus de panes, plus d’encrassements</p>
+        <p><lb/>Téléphone 2.12</p>
+        <ab><lb/>NARBONNE</ab>
+        <pb facs="0011.xml"/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Tant que pousquèt menèt de trin</l>
+          <l><lb/>En cridant fort: « A l’assassin!»</l>
+          <l><lb/>Las finèstros se dourbiguèroun,</l>
+          <l><lb/>Toutis lous vesis se levèroun,</l>
+          <l><lb/>L’un pourtabo un pal semalhè,</l>
+          <l><lb/>Un autre un tanoc d’amelliè;</l>
+          <l><lb/>Ame soun fusil un cassaire</l>
+          <l><lb/>Per faire pou tirèt en l'aire;</l>
+          <l><lb/>Dal cop lous gousses mort e fol</l>
+          <l><lb/>S’en dounant a plen gargalhol</l>
+          <l><lb/>Se metèroun de la partido</l>
+          <l><lb/>Acoumpanhant la Margarido</l>
+          <l><lb/>Que toujour espantado a-mort</l>
+          <l><lb/>Cridabo de mai en mai fort,</l>
+          <l><lb/>Toumas, repicant de pus bèlo,</l>
+          <l><lb/>S’escaissabo la gargamèlo</l>
+          <l><lb/>E bramabo coumo un falourd!</l>
+          <l><lb/>I n’i abio per veni cabourd!</l>
+          <l><lb/>Enfin, al cap de mièjo-ourado,</l>
+          <l><lb/>Se feniguèt la farcejado!</l>
+          <l><lb/>Toumas, un cop recounescut,</l>
+          <l><lb/>Se vejèt tratat de c.....</l>
+          <l><lb/>E mème dins l’escouresino</l>
+          <l><lb/>Trapèt quauque truc sus l’esquino.</l>
+          <l><lb/>Dintrèt dins l’oustal tout mouquet</l>
+          <l><lb/>Ount pesquèt un autre paquet</l>
+          <l><lb/>De la part de la Margarido!</l>
+          <l><lb/>Jurèt que jamai de sa vido</l>
+          <l><lb/>Nou tournario fa la fouliè</l>
+          <l><lb/>D'esse pres per la jalousiè.</l>
+          <l><lb/>Mes pensi pla qu'a l'ouro d'aro</l>
+          <l><lb/>Lou paure es pas garit encaro!</l>
+        </lg>
+        <ab><lb/>Jan DE LA Roco.</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Quand abio dèts ans las mametos</l>
+          <l><lb/>En m’escaufurant las manetos,</l>
+          <l><lb/>L’ivèr, proche lou foc, me dision de cansous,</l>
+          <l><lb/>E dins soun parla trantalaire</l>
+          <l><lb/>Jamai sounsiment, ni desaire!</l>
+          <l><lb/>Tout s'engimbabo pla, tout-om èro gaujous.</l>
+        </lg>
+        <pb facs="0012.xml"/>
+        <milestone unit="page" n="0"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>De reises tout vestits de sedos,</l>
+          <l><lb/>De pastourèlos e sas fedos</l>
+          <l><lb/>Amai d’aures coumouls d’aussèls sapient parla!</l>
+          <l><lb/>I abio d’oustals en nougatinos,</l>
+          <l><lb/>De rècs de sirop e de tinos</l>
+          <l><lb/>Rajantos a plen bord de goustous chocolat!</l>
+        </lg>
+        <lg>
+          <l><lb/>Ai! las! Tout èro countaralho!</l>
+          <l><lb/>Tout s’en anèt d’un cop de dalho,</l>
+          <l><lb/>La dalho dal malur qu’atudo lou pantais.</l>
+          <l><lb/>Riguèroun de m’i veire creire;</l>
+          <l><lb/>Lous èlhs negats, pousquèri veire</l>
+          <l><lb/>Que das jours vertadiès pesuc èro lou fais.</l>
+        </lg>
+        <lg>
+          <l><lb/>Al rodoul das vingt ans vejèri</l>
+          <l><lb/>Ame d’èlhs esblouits, tant èri</l>
+          <l><lb/>Enlusernado al rais d’un soulel sans parèl,</l>
+          <l><lb/>Lou dius Amour veni mas plenos</l>
+          <l><lb/>Ame de flours de toutos menos</l>
+          <l><lb/>E s’adraïa vés ieu en faguent soun bèl-bèl.</l>
+        </lg>
+        <lg>
+          <l><lb/>Ah! qu’èro agradiu l’encantaire!</l>
+          <l><lb/>Un risoulet as pots e l’aire</l>
+          <l><lb/>Tant manhac e gracius coumo un ange dal cèl!</l>
+          <l><lb/>Venguèt proche de moun aurelho</l>
+          <l><lb/>Dire lou parla qu'ensourcelho</l>
+          <l><lb/>E moun cor sentiguèt un frusiment nouvèl.</l>
+        </lg>
+        <lg>
+          <l><lb/>« Te vujarei joïo en abounde</l>
+          <l><lb/>« E moun poutou ’s per tout lou mounde.</l>
+          <l><lb/>« Digus, lou pus grand rei, n’an poude coumo l' meu!»</l>
+          <l><lb/>Ero granado countaralho</l>
+          <l><lb/>D’amusets per la menudalho !...</l>
+          <l><lb/>L’amour?.... Un messourguiè que se trufèt de ieu!</l>
+        </lg>
+        <ab><lb/>G. CROUZAT-ROUZAUD.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Pinçados de Pensados</p>
+        <p><lb/>D’un ome qu’a cambiat d’oupiniu vous acouitets pas de dire<lb/>qu’es pas l’intèrès que l’a fait vira, mèmes s’aquel intèrès es pas<lb/>vesible; vesèm pas lou vent, e pas mens es el que fa vira lou<lb/>mouli.</p>
+        <figure type="decoration"/>
+        <pb facs="0017.xml"/>
+        <milestone unit="page" n="75"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><milestone unit="column" n="1"/><lb/>— Abèts l’aire malaut, faguèt aiceste.</p>
+        <p><lb/>— Fario mal dire que nou, respoundèt Roudil,</p>
+        <p ana="#zabanshenas_mwl_0.7"><lb/>E dal fial a l’agulho i countèt soun malur. Dal temps que char-<lb/>rabo, l’emplegat l’agachabo ame curiousitat; a-n-un moument se<lb/>metèt a i dire:</p>
+        <p rend="labelled"><lb/>— Mès, me troumpi pas, sios Roudil!</p>
+        <p><lb/>Moun amic suspres airissèt lou cap per milhou veire lou que<lb/>venio d'i parla tant familièiroment. Al cap d’un pauc, coumo se<lb/>dins soun cervèl venio de lusi uno esclairisanho i respoundèt:</p>
+        <p><lb/>— E tu, sios Garrel !</p>
+        <p ana="#zabanshenas_viva-1235_0.9"><lb/>L'asard venio de metre en faço dous camarados de coulège.<lb/>Lous parents de Garrel, autris cops pla amounedats, abion fait<lb/>de marrits afaires e aiceste, per ganha sa vidasso, èro dintrat a la<lb/>Coumpanho dal Miechour. Charrèroun dal temps passat, d’aquel,<lb/>de l’autre, e tournèroun religa lous nouses amistadouses d’autris<lb/>cops.</p>
+        <p><lb/>Garrel menèt soun ancian camarado a l'oustal, lou netejèt<lb/>coumo un mainatchou a la faisso e i prestét un vestit d’emplegat<lb/>per tourna a Mount-Peliè. Es dins aquelo tengudo que Roudil<lb/>nous arribèt; pensats la farço que faguèrem!</p>
+        <p><lb/>Mes aco s’acabèt pas aqui. Roudil sioguèt recouneissent. Abio<lb/>un amic al Ministèri, i recoumandèt Garrel que bèi es chef de<lb/>garo!</p>
+        <p><lb/>Aco probo que quand on manèjo de..., oui, parfètoment..., porto<lb/>toujour bounur!</p>
+        <ab><milestone unit="column" n="2"/><lb/>JAN DE LA ROCO.</ab>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#zabanshenas_viva-1235_0.7"><lb/>Lous pèds e lo</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.7">
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Lous pèds devariats s’avisèroun un jour</l>
+          <l><lb/>Que dumpèi d’ans e d’ans e mai d’ans que marchaboun</l>
+          <l><lb/>Couneission lou mestiè, que poudrion a soun tour</l>
+          <l><lb/>Manda se passeja lous caps que lous menaboun.</l>
+          <l><lb/>« Poude pas faire un pas sans counsulta lou cap!</l>
+          <l><lb/>« Dous pèds estre toujour d’un soul cap lous esclavos!</l>
+          <l><lb/>« Estre toujour rennats, enfourrats coumo un tap</l>
+          <l><lb/>« Dins de souliès de quièr que soun res que d’entravos?</l>
+          <l><lb/>« Lous pèds soun per marcha. Lou cap es per segui!</l>
+          <l><lb/>« Sara tant pis per el se lou pèl s’i airisso!,.. »</l>
+          <l><lb/>Lous pèds, coumo s’abion la danso de Sant-Gui,</l>
+          <l><lb/>Per elis, toutis souls, virèroun la justiço...</l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="0018.xml"/>
+        <milestone unit="page" n="76"/>
+        <lg>
+          <l><lb/>E lous pèds soun partits! Qual sap ount aniran?</l>
+          <l><lb/>Libres coumpletoment, sans souliès ni debasses,</l>
+          <l><lb/>De dret ou de guingoï, trabuquant e virant,</l>
+          <l><lb/>Sulhats a tout chauchas, esquissats as bertasses,</l>
+          <l><lb/>S’en van coumo de bauchs sans s’occupa dal cos.</l>
+          <l><lb/>L’estoumac a talent ? Lous pèds ne tenoun curo.</l>
+          <l><lb/>Lou cap chamboutejat es sangnous jusqu’a l’os;</l>
+          <l><lb/>Mes lous pèds counscients risoun de ço qu’enduro.</l>
+          <l><lb/>Tout lou cos es malaut, tout doulent, descarnat,</l>
+          <l><lb/>Es tout espelhoundrit e bramo de misèro.</l>
+          <l><lb/>Sans cabestre, lous pèds trèpoun en libertat</l>
+          <l><lb/>E cresoun abe fait lou mounde urous sus terro.</l>
+          <l><lb/>Mes an bèl alanda fort sous èlhs d’aperdrits,</l>
+          <l><lb/>S’i vesoun pas pus lèng que de peisses roustits.</l>
+          <l><lb/>Lou cambal lous attend, faran piporedolo</l>
+          <l><lb/>E lous que saran pas tout-a-fèt espoutits</l>
+          <l><lb/>Demandaran al cap d’i servi de boussolo!</l>
+        </lg>
+        <ab><lb/>E. BARRAILLÉ.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Lous Malurs de Prosperou</p>
+        <lg>
+          <l><lb/>Vous vau counta coussi Patanfi Prosperou,</l>
+          <l><lb/>Noummat Escuro-Plats, demourèt vièlh garçou.</l>
+          <l><lb/>Quand tournèt de souldat, sa prumieiro pensado</l>
+          <l><lb/>Sioguèt de rescassa la coumpanho revado.</l>
+          <l><lb/>En se debiaissant, Pierrounet, soun cousi,</l>
+          <l><lb/>I trapèt uno filho al vilage vesi</l>
+          <l><lb/>Qu’èro maridadouiro, a pus prèts de soun age.</l>
+          <l><lb/>D’argent?... a voulountat! Dous cents milo al mariage!</l>
+          <l><lb/>Encantat, Prosperou! Countent coumo pas cap!</l>
+          <l><lb/>Semblabo a de mouments abe virat lou cap!</l>
+          <l><lb/>Per douna, sio-disant, un repais de familho,</l>
+          <l><lb/>Pierrounet invitèt lous parents de la filho.</l>
+          <l><lb/>Coumo aco se coumpren, metèroun Patanfi</l>
+          <l><lb/>Al coustat de la jouve e faguèroun servi.</l>
+          <l><lb/>Eroun dèts invitats, mes n’i abio pla per trento!</l>
+          <l><lb/>La filho en coumençant semblabo pla countento.</l>
+          <l><lb/>« Anem!, dit Pierrounet, boun apetis, manjats!»</l>
+          <l><lb/>Prosperou mantenio l’escais d’Escuro-Plats:</l>
+          <l><lb/>En trissant das caissals coumo quatre bourrabo,</l>
+          <l><lb/>Pincardos e poulets, tout aco ba 'nbarrabo.</l>
+        </lg>
+        <pb facs="0019.xml"/>
+        <ab><lb/>PRODUITS POUR VINIFICATION<lb/>COMPTOIRS de VENTE RÉGIONAUX :<lb/>DEPOTS PARTOUT</ab>
+        <p rend="heading"><lb/><lb/>Sociéte<lb/><lb/>TET</p>
+        <p rend="heading"><lb/>SOCIÉTÉ ANONYME</p>
+        <p rend="heading"><lb/>Siège Social : 37, Rue du Rocher - PARIS (VIIIe)<lb/>Maisons de Vente dans toute la France<lb/>AGENCE GÉNÉRALE POUR LE MIDI<lb/>NARBONNE, 1, Boulevard Voltaire, 1</p>
+        <figure type="decoration"/>
+        <ab><lb/>Tous ENGRAIS, TOURTEAUX<lb/>Sulfate de Cuivre, Soufres<lb/>BOUILLIES, VERDETS "ALTA"<lb/>Dosages rigoureusement garantis</ab>
+        <p><lb/>Alimentation Animale: GRAINS, PAILLES, FOURRAGES</p>
+        <p rend="heading"><lb/>Sucralta</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8"><lb/>aliment sucré idéal pour chevaux et bétail</p>
+        <p><lb/>Demandez le Vinificateur "ALTA</p>
+        <p><lb/>Narbonne, 1, Boulevard Voltaire, Adresse Télég. : ALTA-NARBONNE, Téléph. 2-24<lb/>Toulouse, 3, Boulevard Riquet, Adresse Télég. : ALTA-TOULOUSE, Téléph. 16-26<lb/>Béziers, 54ter, Allées Paul-Riquet, Adresse Télég. : ALTA-BEZIERS, Téléph. 11-98<lb/>Montpellier, 8, Bd Victor-Hugo, Adresse Télég.: ALTA-MONTPELLIER, Téléph. 11-48<lb/>Perpignan, Route de Thuir, Adresse Télég. : ALTA-PERPIGNAN, Téléph. 2-95</p>
+        <pb facs="0020.xml"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Société Marseillaise de Cre</p>
+        <p rend="heading"><lb/>INDUSTRIEL et COMMERCIAL et de DÉPOTS</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>BANQUE FONDÉE EN 1865</p>
+        <p><lb/>Société Anonyme Capital : 75.000.000 — Réserves : 25.630.00<lb/>Siège Social Marseille, 75, rue Paradis - Succursale Paris, 4, rue Auber</p>
+        <figure type="decoration"/>
+        <p><lb/>Principales Opérations de la Société Marseillaise</p>
+        <p rend="heading"><lb/>DE CRÉDIT</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.4">
+        <ab><lb/>DE TITRES</ab>
+        <ab type="head"><lb/>ORDRES DE BOURSE</ab>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>La SOCIÉTÉ MARSEILLAISE DE CRÉDIT se chare<lb/>de tous ordres de Bourse, pour toutes les places de France et<lb/>l’Etranger.</p>
+        <ab type="head"><lb/>RÉGULARISATIONS &amp; REMBOURSEMENTS</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.7"><lb/>La SOCIÉTÉ MARSEILLAISE DE CRÉDIT se charge<lb/>de toutes régularisations de titres, remboursements, d’obligations<lb/>versements, libérations, échanges, conversions, transferts, renouvelle<lb/>ments de feuilles de coupons, etc.</p>
+        <ab type="head"><lb/>SOUSCRIPTIONS</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>La SOCIÉTÉ MARSEILLAISE DE CRÉDIT reçoit les<lb/>demandes de souscriptions à toutes les émissions ouvertes en France.</p>
+        <ab type="head"><lb/>PRÊTS SUR TITRES</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>La SOCIÉTÉ MARSEILLAISE DE CRÉDIT prête sur<lb/>titres français ou étrangers ayant un marché courant.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>La SOCIÉTÉ MARSEILLAISE DE CRÉDIT ouvre éga-<lb/>lement des comptes courants garantis par un dépôt de titres.</p>
+        <ab type="head"><lb/>PAIEMENTS DE COUPONS SANS FRAIS</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>La SOCIETE MARSEILLAISE DE CREDIT paie à<lb/>présentation et sans frais les coupons dont les prix sont officielle¬<lb/>ment annoncés.</p>
+        <ab type="head"><lb/>GARANTIE CONTRE LE REMBOURSEMENT AU PAIR</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>La SOCIETE MARSEILLAISE DE CREDIT garantit les<lb/>principaux titres dont le cours a dépassé le pair contre la perte<lb/>résultant de la sortie de ces titres au tirage.</p>
+        <pb facs="0021.xml"/>
+        <lg>
+          <l><lb/>Toujour la bouco pleno e de salso pes pots,</l>
+          <l><lb/>Trapèt pas un moument per dire quatre mots.</l>
+          <l><lb/>Sus la fi se pourtèt uno lèbre roustido,</l>
+          <l><lb/>Se l'abiom daissat faire el soul l’aurio fenido,</l>
+          <l><lb/>« Aro lou ventre es ple, se cal deboutouna!»</l>
+          <l><lb/>Es tout ço que diguèt pendent tout lou dinna.</l>
+          <l><lb/>« Bietase! manjario Carnaval mai las banos! »</l>
+          <l><lb/>Se pensabo la filho, « ou poulets ou patanos</l>
+          <l><lb/>« Ba'ngoulits coumo 'n frauc! Me manjario l’argent!</l>
+          <l><lb/>« E!o! qu’un Esculapo! Aurio toujour talent!</l>
+          <l><lb/>« Nou ! nou ! ne voli pas ! » Lou vespre, per soun paire</l>
+          <l><lb/>I mandèt lou denou... Enterrèroun l’afaire...</l>
+          <l><lb/>Lou paure Prosperou ne sioguèt aterrat,</l>
+          <l><lb/>Manjèt pas de dous jours, èro desesperat!</l>
+          <l><lb/>Soun cousi Pierrounet, per i tourna courage,</l>
+          <l><lb/>I cerquèt quicon mai dins un autre vilage.</l>
+          <l><lb/>« Atenciu! Prosperou! sustout manjes pas trop.»</l>
+          <l><lb/>I diguèt soun cousi, « cal pas manca lou cop;</l>
+          <l><lb/>« Aicesto fes, escouto, aissi ço que cal faire:</l>
+          <l><lb/>« Quand quicon passara t’en servigues pas gaire</l>
+          <l><lb/>« E prengues pas jamai dous cops dal mème plat.</l>
+          <l><lb/>« Te fintarèi d’un èlh, quand auras prou manjat</l>
+          <l><lb/>« Te toucarèi lou pèd; alabets vouldra dire:</l>
+          <l><lb/>« N’i a prou, t’arrestaras. » Aco fasio pas rire</l>
+          <l><lb/>Lou paure Prosperou... Manca 'n cop de caissal!</l>
+          <l><lb/>Per de que, diable alors, mena tant de rambal ?</l>
+          <l><lb/>Paimens ba proumetèt. Al bout d’uno quinzeno</l>
+          <l><lb/>Lou repais s’entindèt. Eroun uno detseno.</l>
+          <l><lb/>Res nou fautabo, burre, oulivos, salsissot.</l>
+          <l><lb/>Per remena las dents digus èro pas sot.</l>
+          <l><lb/>Portoun lou prumiè plat : Un civet qu’embaumabo!</l>
+          <l><lb/>Un fumet! Prosperou de plase ne bababo.</l>
+          <l><lb/>S'en serviguèt tres talhs e... pas das pus marrits!</l>
+          <l><lb/>Lous couneissio, lous bous! Quand lous ajèt fenits</l>
+          <l><lb/>I voulio repica quand per dejoust la taulo</l>
+          <l><lb/>I touquèroun lou pèd. Demourèt sans paraulo,</l>
+          <l><lb/>Mitat mort de suspreso e coumo estabousit!</l>
+          <l><lb/>« Aro marchabo pla, l'apetis s’entindabo</l>
+        </lg>
+        <list>
+          <item>« Ero fi, Pierrounet! Ah ! b’abio pla causit!</item>
+        </list>
+        <list>
+          <item>« E dins aquel moument justoment l’arrestabo!</item>
+        </list>
+        <list>
+          <item>« — Belèu vous counven pas ? i diguèt loun bèl paire.</item>
+        </list>
+        <list>
+          <item>« — Si fèt. Ei pas talent. Sioi pas un gros manjaire. »</item>
+        </list>
+        <ab><milestone unit="column" n="1"/><lb/>« Malur! s’abio gausat! Enfin ! abio proumes!»<lb/>Portoun un autre plat. S’en serviguèt pas ges.</ab>
+        <pb facs="0022.xml"/>
+        <milestone unit="page" n="78"/>
+        <figure type="decoration"/>
+        <ab><lb/>« — La calou m’a suspres, es un petit afaire.<lb/>« Acabats de dinna, deforo prendrèi l’aire.»<lb/>Aco coupèt l’entrin. Lou dinna s’acabèt<lb/>Presque sans dire un mot e cadun se levèt.<lb/>Pierrounet carcinat d’uno talo aventuro<lb/>Anèt trapa Prosper. « Atalo la voueturo, »<lb/>I diguèt soun cousi, « mourissi de talent.<lb/>« — T’asseguri que nou, te parli francoment.<lb/>« — Moun Dius! auras rasou ! Se lou tenio, lou gus!<lb/>« L’estripario sul cop, i trairio la cervèlo !</ab>
+        <lg>
+          <l><lb/>Tresième plat... Pas res!... « Alors, siots derengat?»</l>
+          <l><lb/>Diguèt la bèlo maire. « Abèts pas res manjat."</l>
+          <l><lb/>«— M’en cal pas pla, manji coumo 'no cuculhado.</l>
+          <l><lb/>Lou roustit arribèt : Uno pioto trufado</l>
+          <l><lb/>Fasio n’orgo qu’aurio reviscoulat un mort.</l>
+          <l><lb/>Prosperou soufrissio de pus fort en pus fort,</l>
+          <l><lb/>E d’abord de talent, abio la fancaïno,</l>
+          <l><lb/>De poude pas manja fasio michanto mino,</l>
+          <l><lb/>Remenabo la lengo e pendent quauquis cops</l>
+          <l><lb/>Sans i faire moument se la passèt pes pots.</l>
+          <l><lb/>Pousquèt pas i mai tène, èro trop de soufrenço,</l>
+          <l><lb/>L’estoumac s’i sarrèt e perdét couneissenço.</l>
+          <l><lb/>« De vinagre !... d’éter !... Desclavats-i las dents!</l>
+          <l><lb/>« Demargats lou gilet !... d’aigo fresco sus rens! »</l>
+          <l><lb/>Cadun disio soun mot, toutis se despachèroun</l>
+          <l><lb/>Per lou poutingueja. De fèt, reüssiguèroun</l>
+          <l><lb/>A lou reviscoula. « Voulèts de cafe caud?»</l>
+          <l><lb/>I demandèt la filho, « abèts l’aire malaut.</l>
+        </lg>
+        <list>
+          <item ana="#zabanshenas_viva-1235_0.6">« M’as atrapat un cop, m’i prendras pas souvent.</item>
+          <item>« — Per te ba dire pla, sai pas de que vos dire.</item>
+          <item>» — De bou? Fas l’inoucent? Pourtant n’i a pas per rire. « M’as pas toucat lou pèd presque al coumençoment ?</item>
+          <item>« — Mes se ven pas de tu, d’ount vendrio la marcado ?</item>
+          <item>« — Tè! gacho lou souliè! La veses, la patado? « Es lou gat de l’oustal que t'es passat dessus.</item>
+        </list>
+        <lg>
+          <l><lb/>« Lou brigand! Tasta pas uno pioto tant bèlo!</l>
+          <l><lb/>« Apati tout lou temps e per un tros de gat!</l>
+          <l><lb/>« Demourem pas aissi, pensi que vendrio fat! »</l>
+          <l><lb/>Un cop repasimat, partiguèroun de suito.</l>
+          <l><lb/>Al bout de quauquis jours ajèroun la visito</l>
+          <l><lb/>Dal cousi de la filho, amic de Pierrounet.</l>
+          <l><lb/>« Sa cousino, diguèt, refusabo tout net,</l>
+          <l><lb/>« Voulio pas d’un malaut que per res trantalèsse,</l>
+          <l><lb/>« Voulio quauqu’un de fort, un ome que mangèsse.»</l>
+          <l><lb/>Quand Prosperou sapièt la rasou dal refus</l>
+          <l><lb/>Voulguèt pas res entendre, escoutêt pas digus.</l>
+          <l><lb/>« Aro manji pas res, tourni manca l’afaire!</l>
+          <l><lb/>« Es fenit! E, se voli manja, manjarèi!</l>
+        </lg>
+        <list>
+          <item>« N'èi mancat un, diguèt, per esse gros manjaire,</item>
+          <item ana="#zabanshenas_viva-1235_0.8">« E lous ases poundran quand me maridarèi !»</item>
+        </list>
+        <ab><lb/>BALIN-BALAN.</ab>
+        <ab>
+          <stamp><lb/>c.l.3.0.<lb/>ERS</stamp>
+        </ab>
+        <pb facs="0023.xml"/>
+        <ab><lb/>Slège Social : 16, Boulevard des Italiens -- PARIS<lb/>PRODUITS CHIMIQUES KT AGRICOLES<lb/>Engrais pour toutes Cultures<lb/>Lavagne, cassan &amp; Roque<lb/>57, Avenue d’Espagne<lb/>NARBONNE<lb/></ab>
+        <p rend="heading"><lb/>BANQue NATIoNale de CrédiT</p>
+        <p rend="heading"><lb/>Société Anonyme au Capital de 500 Millions</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Succursale de NARBONNE</p>
+        <list>
+          <item ana="#swadesh-fr_fr_0.8">25, Cours de la République</item>
+        </list>
+        <p><lb/>Agence à LÉZIGNAN : Avenue du 1er Mai</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Location de Compartiments de Coffres-forts</p>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Houtes Opérations de Banque et de Bourse</ab>
+        <p><lb/>SULFATE DE CUIVRE, FER, SOUFRE, ETC.</p>
+        <list>
+          <item>Matières Premières</item>
+        </list>
+        <figure type="decoration"/>
+        <note type="handwritten"><lb/>Téléphone 3-17</note>
+        <pb facs="0024.xml"/>
+        <ab ana="#swadesh-fr_fr_0.8"><lb/>MAISON<lb/>RECOMMANDÉE<lb/>Bières B.G. M. et RUOMS<lb/>L'“AÉRO “ boisson gazeuse<lb/>Eaux Gazeuses, Bières de Béziers et Ardèche<lb/>Articles de 1ᵉ Communion<lb/>22, Rue du Pont, 22 </ab>
+        <p rend="heading"><lb/>M. САТHАLА</p>
+        <p rend="dateline"><lb/>Successeurs</p>
+        <p rend="heading"><lb/>NARBONNE (Aude)</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>FLEURS, BRONZES &amp; STATUES</p>
+        <p rend="heading"><lb/>COURONNES MORTUAIRES</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>LINGERIE &amp; LAYETTES</p>
+        <figure type="decoration"/>
+        <ab>
+          <stamp><lb/>EE<lb/></stamp>
+        </ab>
+        <note type="handwritten"><lb/>COUZ</note>
+        <note type="handwritten"><lb/>NARBONNE (Aude)</note>
+      </div>
+    </body>
+  </text>
+</TEI>

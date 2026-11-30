@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54508549f</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1883-09-02">1883</date>
+          <idno type="ARK">bd6t54508549f</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54508549f</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_sco_0.1"><catDesc>Langue « sco » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_fr_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Numéro 58. (2me ANNÉE).</fw>
+        <ab><milestone unit="column" n="2"/><lb/>Un Numéro: 10 centimes</ab>
+        <ab><milestone unit="column" n="3"/><lb/>DIMANCHE 2 SEPTEMBRE 1883.</ab>
+        <ab><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</ab>
+        <figure/>
+        <p rend="heading" ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="1"/><lb/>ABON<lb/>«Ily a des betises<lb/>payables d'avance<lb/>qu'un homme d'esprit<lb/>3mois frJ-0<lb/>achéterait<lb/>„<lb/>3-00<lb/>Etranger. port en sus.<lb/>voisen</p>
+        <p rend="styled"><lb/>Administration : FRÈRE-GLORIEUX, Imprimeur, rue de Lille, 20. — Rédaction : Jules WATTEEUW, Grand' Place, 20</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>LES BAINS</head>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7"><lb/>L'usage et le besoin des bains devien-<lb/>nent de plus en plus généraux et<lb/>nécessaires à la santé publique.</p>
+        <ab><lb/>Champoll-Figeac.</ab>
+        <p><lb/>Pa les caleurs qui fait, y arriffe des<lb/><lb/>momints qu’in n' sait pus pa tcheu côté<lb/>P'ertourner. In sue, in s’essue, in s’ ressue,<lb/>in attrape des rhumes de caud, in fait<lb/>atchim! in n' sait pus d’où s' mette, quo,<lb/>a forche qu’in n’est po à s' n’aiche. In dirot<lb/>qu’in est sâle, qu’in a tchangi d' peau.</p>
+        <p><lb/>J' sus ben seûr, qu'a des momints essin,<lb/>y n' d’a po gramint qui busitent à aller<lb/>printe in bain: d' téfos, y n’a rin d’pus bon.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>D'abord, vin tous temps, cha été ergar-<lb/>dé comme inne nécessité qui a quemin-<lb/>chi inveuc l'existence de l'homme: inter-<lb/>tenir l' properté du corps, l'définde conte<lb/>l caleur: et l' délasser d' ses fatigues.</p>
+        <p><lb/>Aussi, vin l'temps passé, ch’étot in usage<lb/>vin l' monde in intir et les Romains y ont<lb/>dépinsé des sommes incroyabes pou l'z'é-<lb/>tablissemints d' bains, qu’in appelot ther-<lb/>mes. Y n' d’existe acor des restes aujour-<lb/>d’hu et à in juger pa les ruines, cha devot<lb/>ête jolimint grand : d'abord, les bains de<lb/>Caracalla pouvottent contenir tros mille<lb/>personnes, qui perdottent leu bain tertus<lb/>du même cœup. In povot printe des bains<lb/>vin des baignoires suspindues, in air, au<lb/>mitan des fleurs, et tchan qu’in étot d’vin,<lb/>in vous faichot aller à l' balochoire. J'vous,<lb/><lb/>d' mande inne fos, tcheu z’invintions! j'sus<lb/><lb/>seûr, qui avot gramint d' Romains, qui<lb/>Raichottent in p'tit somme in étant balochi<lb/>essin! eh bé toudis, qu' cha d' vot ête<lb/>douche!</p>
+        <p><lb/>tablissemints essin, mais in donne des<lb/>bains que l'médecine a inventé tout d'pus ;<lb/>y n' d'a pou tous les goûts, wetti inne fos:<lb/>Bain simple, médicaminteux, alcalin,<lb/>salin, chloruré, mercuriel, électrique,<lb/>russe, chaud, froid, de vapeur, turc, indien,<lb/>etc. Sans compter l' bains d' pids, qu'in<lb/>est alfos contint de n' d’avoir in, inveuc<lb/>sin p'tit verre, tchan qu’in va vin in café,<lb/>n’est nin vrai cha?<lb/>de natation qu'in cite comme l' pus belle<lb/>du départemint.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>In sait ben, qu' tous les gins n'ont po<lb/>l’temps, ni l'franchise, qui faut, pour aller<lb/><lb/>apprinte à nagi, ch’est la vérité. Tous les<lb/>gins, non pus, n’ peuttent po aller passer<lb/>inne saison à les bains de mers, pasqu’ichi<lb/>ch'n'est po toudis l' temps qui manque,<lb/>ch’est les doupes, y coûte pus tchir que<lb/>pour aller nagi au fossé Montagne, savez?</p>
+        <p><lb/>Y est vrai, qu' cha fait aller l'commerce,<lb/>y n' d'a toudis qui in profitent, éné?</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Et pus, y est vrai d' dire aussi, qui a<lb/>d' z’indrots qui sont véritabelmint les sau-<lb/>veurs des malates, et y faut croire que<lb/>cha produt d’bons effets, pusque, vin l’ar-<lb/>mée même, in invot d' z'affligis vin des<lb/>villes d’eaux, comme : Amélie-lez-Bains,<lb/>Bourbonnes-les-Bains, etc.</p>
+        <p><lb/>Infin, vous veyi, qu' les bains ch'est<lb/>toudis salutaire et qui n' faut po attinte<lb/>qu’in soche malate pour in printe, d’au-<lb/>tant pus, qu' Tourco possède in établisse-<lb/>mint, in plein centre d' la ville, qu’in n’a<lb/>qu’a y busii pour ête servi, en in clin d'œu.</p>
+        <p><lb/>Si y n'aro po d’établissemint à Tourco,<lb/>in bertonnero, in dirot: à Roubaix, à Lille,<lb/>ch'est commode, in a po d’imbarras; in a<lb/>invie d’aller printe in bain, y a d' z'établis-<lb/>semint tous prêts. Et chi, y n’d’a in, rue<lb/>du Haze tenu par M. Bastenaire et gramint<lb/>n’y busitent n' po.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>D'téfos, y a les bains pou tous les<lb/>gûts et pou tous les bourses, pusqu’y n’d’a<lb/>à trente centimes, et installés vin des cabi-<lb/>nes, inveuc tout chin qui faut et surtout<lb/>l' propreté. Vous n' sari po faire mi à vou<lb/>majon, sous tous les rapports; y a l' bain<lb/>d' luxe, comme sti pou l’honnête ouvri et<lb/>t'nu vin les mêmes conditions.</p>
+        <p><lb/>Pusque ch'est utile à l' santé, y faut in</p>
+        <p><lb/>Toudis, qu' tchan qu'in a été vin l'eu,<lb/>qu’in à pris in bain, in sint comme inne<lb/>saquo qui fait du ben, in sint qu' cha dot<lb/>produre in bon effet pou l’santé. Aussi, in<lb/>vot les ma mères in faire printe à leu p'tits<lb/>afants et ch’est vraimint inne saquo d’tchu¬<lb/>rieux d' vir c' tableu. L'ma mère ill'prind<lb/><lb/>c’ petit Jésus in d’sous des bras, in li<lb/>mettant l' pointe d' ses pids tout duche-<lb/>mint vin l’eu... l' petit nounou y ertire<lb/><lb/>ses djampes... y fronche sin nez et sitent<lb/>qu' ses pids touch'tent l’eu, y l'z’ertirent<lb/>vivemint.... s' petite fidjure ill' vint toute<lb/>rouge..... s' peau ill' prind inne teinte<lb/>rosée... mais inne mioche à l' fos, l'afant<lb/>s'y habitue et dix minutes après, y bar-<lb/>potte vin l’eu et y acclabote tout l’plache<lb/>In riant aux éclats!</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Et pus tard, est-ce qu'in n' vot po,<lb/>inveuc plaiji, c’ même afant dev'nu<lb/>grand, s' jeter vin l’eu et nagi à pleines<lb/>Oraches comme in pichon? Ah! mais,ch'est<lb/><lb/>qu’ch’est beu et utile d’savoir nagi; in<lb/><lb/>n’ sait po chin qui peut arriver. Veyi, sup-<lb/>position, in garchon militaire, marin, voya-<lb/>geur, y arrive ben des circonstances, vin<lb/>d' z'états pareils, que tchi qui n' sait po<lb/>nagi y va au fonds, comme in dit, et pus,<lb/>père de famille, vous veri vous n’afant<lb/>tcher à l’eu, vou n’ sari même po l'sauver?</p>
+        <p><lb/>Et pus, tchan qu’in l'sait, in peut l'ap-<lb/>printe facilemint à ses afants, d’autant pus<lb/>Aujour d'aujora nu, in n laie pas a ne qu a cn, ate e e,ane coole profiter. Surtout, n’allez jomais vin l'eu,</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.1 #zabanshenas_pica-1241_0.4">
+        <head><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL</head>
+        <head><lb/>DU BROUTTEUX.</head>
+        <ab><lb/>Agence à vaques</ab>
+        <figure/>
+        <p rend="styled"><lb/>Bruxelles, 30 Août, 1883.</p>
+        <p><lb/>L' jour de l'ouverture du Tir National,<lb/>l'Ro Léopold, in veyant les Tourtchégnos,<lb/>leu z’a d' mandé si l' Broutteux n’étot po<lb/>a pou li payi in verre de lambique.</p>
+        <ab type="head"><lb/>VAN-UN-BEC,</ab>
+        <p rend="styled"><lb/>Ministre dans l'Intérieur de<lb/>l'Instruction Publique.<lb/>tchan qu’vus v’nez d’mingi, attindez tou dis<lb/>inne paire d' heures, pasqu’il iro trop ben<lb/>à vou conte; y poro arriver qu’ vous n’ari<lb/>jomais pus b'son d' médechin d' vou vie,<lb/>ch'est mi qui vous l' dis.<lb/>ב</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.4">
+        <head><lb/>IN VOYACHE A PARIS.</head>
+        <p rend="styled"><lb/>Souvenir de l'Exposition.</p>
+        <p rend="labelled"><lb/>(Suite).</p>
+        <ab type="head"><lb/>RIGAUBERT (tout seu)</ab>
+        <p><lb/>In peut dire que j'ai réussi d'venir à<lb/>l'Exposition... J'aros mi fait d'aller faire<lb/>in tour, inveuc Batisse, min poteu, sot à<lb/>Ostende ou ben à Dunkerque, in train<lb/>d'plaiji...y n'm’aro nin follu tant d'doupes<lb/>à gramint près... inveuc chin qui arot<lb/>resté, j'aro eu d' quo m'aquater inne rha-<lb/>biure... mais, j' n'ai nin dépinsé gramint<lb/>d' doupes, j'avos 80 francs, chin qu' j'ai<lb/>payi pou min souper, cha fait qui dot<lb/>m' rester septante frs. ch’est cha, eh bé!<lb/>j' vas m'in d'aller d' main au matin... j'er-<lb/>vernerai acor à Touroo inveuc inne boinne<lb/>pluque... d' téfos, si in m' demande quo et<lb/>qu’esse pou l'exposition, j' vas jotchi pus<lb/>bête qu’in baudet... je n’ s’arai rin dire...<lb/>in vas rire de mi, in est foutu d' faire in<lb/>tchanchon sur mi à les carnavals.... bah !<lb/>j'irai vir qu'a l'Exposition d' main au<lb/>matin et j'ervernerai printe l' deuxime<lb/>train. Y fait beau ichi... matin ! tcheu beau<lb/>lit... in n’osero beteu po coutchi d’ vin...<lb/>quoqu'ché de c' bouton chi conter l' mur?<lb/>tin wette... y bouche, in pochant d’ sus...<lb/>tin, in dirot qui sonne, si veut tourner<lb/>th'est inne cloque mécanique... in vérité<lb/>v’la inne sétchi qui vint...</p>
+        <ab type="head"><lb/>in Garçon</ab>
+        <p><lb/>Monsieur a sonné?... que demandes<lb/>Monsieur?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Mi? rin... tcheull' heure qui est?</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.4">
+        <head><lb/>L' GARÇON</head>
+        <p><lb/>Il est minuit...</p>
+        <ab type="head" ana="#swadesh-fr_fr_0.8"><lb/>Monsieur est du Nord?... J'entends, ça.</ab>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_wln_0.8"><lb/>Vous n'tri po d'Tourco, par hazard? vus.</p>
+        <ab type="head"><lb/>L' GARÇON</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Non, mais je n'en suis pas éloigné, je<lb/>suis de Lille... Monsieur est venu à l'Ex-<lb/>position?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Ouais, j'étos v'nu pour y aller, mais<lb/>j'ai in cousin, ch’est in oti, je n’ saro nin<lb/>dire quoqu’ché pour in cousin et s' femme<lb/>ill' ne vaut nin les quate fers d’in tchin....<lb/>j' sus v'nu à c' matin et d' main au matin<lb/>j'ai invie d' min d'aller.</p>
+        <ab type="head"><lb/>LE GARÇON</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Ne faites pas cela; demain c'est mon<lb/>jour de sortie et si vous voulez, comme<lb/>pays, je vous conduirai à l’Exposition. Ça<lb/>y est-il? nous nous amuserons ensemble.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>J' veux ben, mais, seulemint aller et<lb/>ervenir, savez? et pus qu' mint qu’in va<lb/>faire nou compte? min cousin y dot m'er-<lb/>condure à la gare.</p>
+        <ab type="head"><lb/>LE GARÇON</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Laissez-donc, nous arrangerons tout ça,<lb/>allons, bonne nuit couchez-vous, à demain.</p>
+        <p rend="styled"><lb/>Rigaubert défait ses habits y les met<lb/>sur inne selle, y souflelle l'tchandelle<lb/>et y s’ rétind vin l' lit in faijant, ouff!!<lb/>Deux ménuites après, y rêvot et in l’attin-<lb/>dot crii tout heut:</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Paris! Paris! Tourco! du toubaque!<lb/>m' maronne! vaurinne de cousine! mes<lb/>doupes! in prijon! au secours! à l'azazin!</p>
+        <ab><lb/>(A suivre.)</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.8">
+        <head><lb/>BROUETTE LOCALE.</head>
+        <p><lb/>In a perdu: in porte-monnaie, in p'tit tchin<lb/>gris, in p'tit tchin griffon, et in veau.</p>
+        <p><lb/>In a treuvé : in trousseau d' elefs, in médail-<lb/>lon in or, in p'tit tchin café au lait, in souli, et<lb/>neuf hommes rostes.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>In a volé : in porte-monnaie et des peun<lb/>terres.</p>
+        <p><lb/>Favorelle y a attrapé in cœeup d' chabeu sus<lb/>l'orelle, et par deseur l' marché, in cœup<lb/>d' chabeu sus l' nez. Sti qui li a donné ch'est<lb/>in lommé Bossus, sin cœup d' chabeu poro li<lb/>coûter gramint d' sus.</p>
+        <p><lb/>Profitiat!</p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Lundi à 12 heures à nut, tros femmes rintent<lb/>au bureu d' police in criant : au voleur! à<lb/>l'azazin ! y a un voleur à nou majon.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>V'la deux agints qui sutent ches femmes<lb/>qu'au quarti du Tchin Fidèle.</p>
+        <p><lb/>In arrivant, y vottent au mitan du pavé, inne<lb/>masse de gins qui riotterm<lb/>homme qui avot lampé. Sti chi ch'étot l'voleur;<lb/>y paraîtrot qu'étant vin les brindezinques,<lb/>s'étot trompé d' majon et in veyant qui n'savo<lb/>po overt l' porte y avot muchi po cassis et<lb/>monté tout l' drot vin l' tchampe du heut.<lb/>L' femme, in veyant in homme intrer vin<lb/>s’tchampe, ill'a sauté in bas d' sin lit, in criant,<lb/>ill' s'a sauvé et ill' a couru inveuc deux femmes<lb/>à la police.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Pou l' pus beu, ch'est qu' l'homme qui étot<lb/>resté vin sin lit y n’oso pus bougi et l'aute au<lb/>mitan de l' tchampe, qui pinsot ete à s' majon<lb/>et veyant inna femme vudi du lit et crii au<lb/>voleur ! y n'osot pus bougi non pus! Ch'est la<lb/>qu' les vijins ratirés pa l'brut, l' z'ont trouvés,<lb/>y tronnotent comme deux fulles et y n’osottent<lb/>pus bougi, ni l'un ni l'aute.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Faut po d'mander, tcheus riaches vin l'quarti.</p>
+        <ab><lb/>Vive Saint-Louis</ab>
+        <p><lb/>Au concours du Tir National de Bruxelles,<lb/>l' Ro, in passant la revue, a adrechi l' parole à<lb/>in d' nos compatriotes.</p>
+        <p><lb/>Sti chi, étot la fin ben au port d'armes, v'la<lb/>l' Ro qui l' wette vin l' blanc des is, y s'appro<lb/>che et y li dit :</p>
+        <p rend="labelled"><lb/>— Vous etes in français?</p>
+        <p rend="labelled"><lb/>— Ouais Monci.</p>
+        <p rend="labelled"><lb/>— De la France?<lb/></p>
+        <p rend="labelled"><lb/>— Ouais Monci, d' Tourco.<lb/></p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>— Ah!ouais Tourco, près de la frontière de<lb/>ma Belgique.</p>
+        <p rend="labelled"><lb/>— Quais Monci, ch'est l' premire ville de<lb/>France.... in v' nant du Montaleu.</p>
+        <p><lb/>L' Ro y a tellemint ri, qui a fait sauté deux<lb/>voutons de son hulotte!</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_pica-1241_0.7">
+        <head><lb/>VIEUX DICTONS TOURQUENNOIS</head>
+        <p><lb/>Ch'est comme à in prochés, y faut<lb/>d' mander gramint pour avoir qu'in peu.</p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Y faut gagni 3 prochés pour ête ruiné.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Les mariages de Rome (1).</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Cha n' vaut po inne pronne.</p>
+      </div>
+      <div type="article" ana="#zabanshenas_sco_0.1">
+        <p rend="labelled"><lb/>(1) Inter cousins germins.</p>
+        <ab><lb/>A suivre.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9">
+        <head><lb/>AU CABARET</head>
+        <p><lb/>Pindant qui n'a personne au cabaret,<lb/>l' cabareti y jeu inne partie d' billarde<lb/>inveuc in pensionnaire d' l'établissemint.</p>
+        <p><lb/>Madame, ill' lit l' gazette d' l'Echo du<lb/>Nord.</p>
+        <p><lb/>Tout d'inne in cœeup, ill' s'adrèche<lb/>s' n'homme.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Dis donc mon ami, qu’est-ce que c'est<lb/>que le crime de Lisse... accident?... il y<lb/>au moins 15 jours, que c'est mis dans<lb/>l'Echo du Nord, et je n' comprends rien;<lb/>les histoires ne se suivent pas.</p>
+        <p><lb/>L'homme y va vir l' journal et y éboule<lb/>de rire, in veyant que s' femme li moute<lb/>l'indrot du qui est écrit « crimes, déliis<lb/><lb/>accidents. »</p>
+        <p><lb/>Eoe,va ben!</p>
+      </div>
+    </body>
+  </text>
+</TEI>

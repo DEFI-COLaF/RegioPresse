@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511707920</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1863-01-17">1863</date>
+          <idno type="ARK">bd6t511707920</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511707920</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_glg_0.3"><catDesc>Langue « glg » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.0"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.0 à moins de 0.1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_yor_0.9"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Samedi 17 Janvier 1863.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <ab><lb/>PARAISSANT LES MARA, RODIS ET SAEDIS.</ab>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Prix des abonnements (payables d'avan<lb/>Hors du département, 1 fr. de plus par ce</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Administration et Rédaction, place du Palais, 2, à Dijon.<lb/>PROPRIETAIRE ET RÉDACTEUR EN CHET, CharlOS NOELLAT</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>heures, dans les buresux de la préfecture, la<lb/>communication du discours de S.M., en expli-<lb/>quant que la télégraphie privée ne pourroit</p>
+        <p><lb/>Cette réponse, conforme à la rérité, a paru¬<lb/>les dernières dispositions pour faire paraitre<lb/>rotre feuille devsient avoir lieu à trois heures,</p>
+        <p><lb/>nutes seulement, je rensis de recevoir ce dis-<lb/>cours (j'en ai délivré récépissé à 2 heures 55<lb/>prier et publler dans les 717 communes du<lb/>dépariement, une personne s'est présentée en</p>
+        <p><lb/>bien que l'administration devait pourvoir, d'a-<lb/>bord, à la publication officielle prescrite por le<lb/>goovernement, et qu'ensuite le manuscrit serait<lb/>mis, sur place, à ls disposition des personnes<lb/>ce, voiro envoyé s'est retiré et n'a plus re¬</p>
+        <p><lb/>plus grave encore lorsqu'il est donn c</p>
+        <p><lb/>ma demane a M. le Pefe, el que feurse de<lb/>naturé sa réponse personnelle, je subirais sans<lb/>mot dire ce chitiment de mon erreur ou de</p>
+        <p><lb/>tion da dicours impéria, qua des emplogés</p>
+        <p><lb/>qui me sont persennels, je dois sjouter à ceux<lb/>connus que, quand je me prísentai pour la pre-<lb/>mière fois, londi à unc heare, dans les bureaux;<lb/>pourrais avoir communicstion du discours de<lb/>tion aux journaux. Qu'au surplus, si je voulais<lb/>foire passer près de lui vers trois heures, il es-<lb/>pérait d'ici la voir M. le préfet, fort occupé<lb/>pour l'instant des préparalifs de sa soirée; et<lb/>que sans doute il aurait alors une réponse à me</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>la commenication immednte à deax heeres du<lb/>discours prononcé à une heure. Celte préten-<lb/>tion de ma part est d'autant moins supposable</p>
+        <p><lb/> <lb/>dre, emporté ce qui était nécessaire pour faire</p>
+        <p ana="#zabanshenas_yor_0.9"><lb/>à dénatorer, à fausser celle qui lui a été don-</p>
+        <p><lb/>mystérieux intérét, j'en suis réduit à me de¬<lb/>mander si M. le préfet est bien renseigné </p>
+        <p><lb/>les Dijonnsis ont eu connaissance du discours<lb/>et qu'arrivé le 12, à 2 houres 55 minutes, la</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_glg_0.3">
+        <p rend="labelled"><lb/>a de e <lb/> gérant do jouras</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p rend="labelled"><lb/>Les troupes impériales se concontrent</p>
+        <p><lb/>de l'an, nous avons enregistré quatre<lb/>avertissements ; aujourd'hui, nous avons<lb/>encore à en reproduire un cinquième, c'est<lb/>cclui donné à la Revue Nationate. En voici</p>
+        <p rend="labelled"><lb/>«Vu le numéro de la Rerve setionele &amp;<lb/>jnnvier courant, et l'article iofitulé: Caroniz</p>
+        <p rend="labelled"><lb/>che á troubler la poix publique et à jeter la dé-</p>
+        <p rend="labelled"><lb/>ferrier 1852 sur la </p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>aura lleu le 28. mais sns dicours royal.<lb/>parce que cette session ne sera que la con¬<lb/>tinuation de la session interrompue le mois<lb/>dernier. Un décret de Victor-Emmanuel<lb/>pouvoirs extraordinaires dont les préfets</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>leur demniion, qui a et́ xscepie par la<lb/>reine. Le général O Donnell, ancien prési-<lb/>dent du cabinet démissionnaire, a été charge<lb/>mande de Madrid qu'il est probable que<lb/>M. Posada Herrera passera au ministère<lb/>des affaires étrangères, et le marquis Vega<lb/>noncé à Londres, au banquet unnuel de la<lb/>Chambre du commerce, un discours ten-<lb/>dant à l'abandon de Gibraltar, « monu¬<lb/>ment d'une guerre folle et d'une paix hon-<lb/>teuse, et dont la possession depuis cer-<lb/>ans exaspère l'Espagne contre l'Angle¬<lb/></p>
+        <p><lb/>talons vont leu irain. On mande de Salnt.<lb/>Pétersbourg que le Sénat de l'empire vient<lb/>de condamner les maréchaux de Podolic<lb/>un an d'emprisonnement, et après. à ta</p>
+        <p><lb/>rait pos sctée, pour faire diversion à la<lb/>situation intérieure, d'entreprendre une<lb/>nouvelle guerre contre la Turquie, con¬<lb/>centre des troupes en Bexsarabie. Pendant<lb/>ce temps, le prince Couza et le prinće de<lb/>Serbie, ses alliés naturels, reçoiveni des<lb/>armes russes tirées de l'arsenal impérial<lb/>de Toula. Enfin l'Opinion nationale annonce<lb/>que le ezar vient de décider que l'ambassa-<lb/>trouve depuis assez longtemps éloigné de<lb/>cette ville en vertu d'un congé, ne retour-<lb/>nerait pas à son poste jusqu'à nouvel ordre.<lb/>et serait considéré comme rappelé officiel-<lb/></p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>parer á la guere. Le soltan foit des lar<lb/>gesses aux troupes, et comme Fuad Pacha.<lb/>à cause du mauvais état des finances, avait<lb/>demandé de réduire l'armée de 50.000<lb/>hommes, il a dù sc retirér avéc une partie<lb/>de ses collègues. La situation n'est pas de<lb/>nature à calmer les apprétiensions que<lb/>peut inspirer à la diplomatie curopéenne</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>vier. lientbomniaime des poplations pour<lb/>le prince Alfred se maintient, disent cer-<lb/>taines correspondances: d'autres lettres<lb/>prétendent que le désordre augmente dars<lb/>les provinees, que le commeree et l'indus-<lb/>trie sont en souftrance. que les impôts ne<lb/>rentrent pas. On parle d'un changement<lb/>imminent du cabinet. Grivas et le parti ré-<lb/>publicain, dont il est le chef, ont des chan¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_pica-1241_0.0">
+        <fw type="digitisation-artefact"><lb/>urce gallican.fr/Bibliotèque</fw>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.8">
+        <ab><lb/>agir comme lle la fit; eloe doit conaitre ce Gusto Er le moine une</ab>
+        <p><lb/>réve. L'ouvrier laboricux et puissant qui tra-<lb/>saille, entouré seulement des outils qui lui ga<lb/><lb/>qui laisse aller ses doigts à l'cuvre machinale<lb/>et suit en lui-même un espoir d'avenir, un</p>
+        <p><lb/>Il réfléchit aux paroles qu'il avait dites à la<lb/>comtesse. Chez lui, lélan étsit rapide; il agis-<lb/>sait avec audace. Quand il se retrouvait en face<lb/>de lui-méme, l'hésitation commençait. Le<lb/>moine se demandait s'il avait obéi à Dicu. Il<lb/>était sûr de l'inspiration de l'homme; il dou¬<lb/>tsit de son devoir religieux. Aussi ses médita-<lb/>tions solitaires le remplissaient d'angoixses. Il<lb/>s'abimait dans des prières infinies, et ne se<lb/>relevait ferme et rassuré qu'après les humilin-<lb/>tions les plus saintes, les abaissements, d'or-<lb/>gueil les plus profonds. La conscience trouble<lb/>les bons plus peut-être que les méchanis, et<lb/>sur la route lumineose du devoir, le juste a</p>
+        <p><lb/>de longs momenis d'extase avant d'étre certain<lb/>que Dicu lui pardonnait l'initistive qu'il avait</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>mois e péers a ques le caes i <lb/>vait plus d'adieux à faire, et les douces heores<lb/>de la matinéo lui promettaient un vorage sans<lb/>fatigue. Il traversa les salles et les escoliers dé-<lb/>serts, et s'arançait déjà dans lo pare, quand</p>
+        <p rend="labelled"><lb/><lb/>nrs iie, et notre mde mat, mo rs, eu p <lb/></p>
+        <p rend="labelled"><lb/>Oui; j'ai des occupations qui m'ap¬<lb/><lb/>pellen</p>
+        <p rend="labelled"><lb/>moine et le préire se saluèrent. Césari s'inclina<lb/>avec une certaine affectation de déférence; Fa¬</p>
+        <p rend="labelled"><lb/>sont diffciles et que lo moment polilique est<lb/>grare; au milicu des conflits d'intéréts qui se<lb/>croisent, nous derons d'abord songer à nos<lb/>amis et les mettre en garde contre des sur-</p>
+        <p rend="labelled"><lb/>Je suis parlaitement de votre avis,<lb/>«Fabio qui ne compremit pas où son a</p>
+        <p rend="labelled"><lb/>riez-rous pas vous procurer des renseigne-<lb/>chiteau depois hier? La marquise Gennara l'a<lb/>améné avec elle; il est soi-disant son secré-<lb/>taire. Je reux bien le croire; cependant si la<lb/>homme était compris, ne pensez-rons pas qu'il<lb/>pouraity avoir danger pour la tranquillité des</p>
+        <p rend="labelled"><lb/>Fabio avec un ton marqué de froideur, mais je<lb/>blables. La marquise a eu ses raisons pour</p>
+        <p><lb/>Domme, qui ne pol dissimoler son embarras</p>
+        <p><lb/>quand mé̂me il serait compromis, selon votre<lb/>expression, jo ne rois pas le danger qu'on<lb/>commanderait de le protéger, de le cacher, si<lb/>la chose éluit nécessaire, et la moindre impru¬<lb/>dence deviendrait une trahison que la comtesse<lb/>Flavia compterait au nombre des plus grands<lb/>malheurs. Mais je ne soupçonne rien de grave<lb/>restez ici, je pense ; vous ferez en sorte qu'au-</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>pouvais-je supposer ta présence dans ce cha-<lb/>monsieur le chanoine? Rassurez-vous ; c'est</p>
+        <p><lb/>chise dont souffrait visiblement Gusto Salvi, et<lb/>Césari souriant ne paraissait nullement admet¬<lb/>tre la confiance que le moine exprimait dans</p>
+        <p><lb/>grandeur mèlée de dédain. Césari ne s'y trompa</p>
+        <p rend="labelled"><lb/>eea vous, mon</p>
+        <p rend="labelled"><lb/>vous dissipiez mes inquiétudes. Ces chères<lb/>femmes ont tant besoin qu'on entoure leur</p>
+        <p rend="labelled"><lb/>après le départ de Césari? Vous ne connsissez<lb/>donc pas cet homme? Hier soir, il m'a fait su-<lb/>bir un long examen; et vous venez de confir-</p>
+        <p rend="labelled"><lb/>m'avoir parlé avec cette franchise. Comme vous<lb/>je suis tont déroué au repos de octte maison.<lb/>Au revoir donc! Si, malgré la confiance que<lb/>çait la comiesce ou sa scsur, vous pouvez avoir<lb/>confiance en moi pour aider à le dissiper. Au</p>
+        <p><lb/>lui as pas dit. Qu'imporie ce qu'il a deriné?<lb/>Tu es en sureté ici contre tout le monde, con¬<lb/>tre lui-méme. Il connait la comiesse Plavia;<lb/>d'un regard elle le ferait rentrer sous terre,<lb/>arec toutes ses petites intrigues. No crains<lb/>rien : les trames insidieuses, les mueries rien-<lb/>nent échouer devant la loyanté d'une pareille</p>
+        <p><lb/>survint tout à coup. Il avait apercu le moine et<lb/>le prétre, et son visage exprimait la réserve.</p>
+        <p><lb/>to l'accompagnait. Ils vensient de quitter les<lb/>depeadances du chstem et preasieat le grand</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,641 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Cassaïre</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k5433775v</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Cassaïre : eis bouèneis pèços prouvençalos et à tout escrit francès sur la Prouvençou / [dir. Marius Feraud]</title>
+          <publisher>M. Feraud (Marseille)</publisher>
+          <date when="1864-12-18">1864</date>
+          <idno type="ARK">bpt6k5433775v</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k5433775v</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lat_0.8"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0002.xml"/>
+        <milestone unit="page" n="818"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+      </div>
+      <div type="article-continued">
+        <ab><milestone unit="column" n="1"/><lb/>Neno viant proun qu'en van si desgausilho,<lb/>S'hisso de taulo et gisclo à soun secous;<lb/>A bout de brams, leis huils tout lagagnous,<lb/>Mais de cent fes davant eou Neno passo;<lb/>Agrouchounat coumo uno patarasso,<lb/>Jan ten l'aren, noun brouncho dau couffin.<lb/>Neno l'aviso : — Eres aquil dedin?<lb/>Ai Jan, moun Jan, que mi siou trebouelado !<lb/>Hisso-ti leou, moun sant, ma cauquilhado...<lb/>— Chut! que la fau !... fenisse toun boucan!<lb/>— Que tron mi dies ?.. hisso-ti leon, moun sant !..<lb/>T'ajudi? — Chut! — M’as ben tengudo en peno,<lb/>Courriou pertout. — Chut, chuton, boueno Neno!<lb/>— Que fas aquit... sembles un coucoureou<lb/>Qu'es sus leis vous... leis couès? — Chutou, buleou..<lb/>Hiii. — Quiches, Jan ?... que ti prend l’esquichugi ?<lb/>— Neno, siou plet, fenisse toun renugi...<lb/>La farai pas! — Mais t’encambarles ben,<lb/>Que fas... lou toli! — Neno, Neno, vai-t'en!<lb/>— Miri toun plan, nen siou touto espantado...<lb/>Semblo, ma fe, qu'esperes la ramado...<lb/>Là, sies puei drech... es pas trooup leou, moun fiou.<lb/>— M'as enfetat! s’es pas tu. la fasiou.<lb/>— Qu'auries fach, diguo? — Hé! fasiou la cougourdo!<lb/>— La cougourdo? — Oh !! — Aquello es mais que<lb/>lourdo...<lb/>Les Chartreux, octobre 1864.</ab>
+        <lg>
+          <l><lb/>Que vous, moussu, lou mies poussedaviaz</l>
+          <l><lb/>Un tau secret. — Sies qu’un barigooudias!</l>
+          <l><lb/>— Dizaz-mi lon. mi rendrez ben servici.</l>
+          <l><lb/>— Dintre toun su l'a gaire de judici,</l>
+          <l><lb/>Far la cougourdo es far lou bedigau!</l>
+          <l><lb/>— Digaz-me lou, senoun fugi l'houstau...</l>
+          <l><lb/>Coumpreni, viaz, que voulez mi ren dire!</l>
+          <l><lb/>Va ti dirai, bor que mi vones far rire:</l>
+          <l><lb/>Dins un cantoun, Jan, fas un apailhun ;</l>
+          <l><lb/>L'attapes ben, que siet vist de degun,</l>
+          <l><lb/>De lou proupiar souvent prenes la peno;</l>
+          <l><lb/>Vas d’escoundoun... bor que toun ventre reno,</l>
+          <l><lb/>T'encourres leou, ti boutes dins lou niou...</l>
+          <l><lb/>Quand ven, la fas. — Moussu, vous gramaciou.</l>
+          <l><lb/>— Lou tout es, Jan, d'aguer fouesso patienço ;</l>
+          <l><lb/>D'aqueou secret as aquit la sapienço;</l>
+          <l><lb/>Agues lou plan, et, coumo sies Jan-Buou,</l>
+          <l><lb/>Sus l'apailhun de segur faras l'uou.</l>
+          <l><lb/>— Digaz, moussu, lou premier cooup ruississe?</l>
+        </lg>
+        <p rend="labelled"><lb/>— Un cooup vo l'autre... oi... Diou ti benisse!</p>
+        <lg>
+          <l><lb/>Lou paure Jan apres eston prepau</l>
+          <l><lb/>Qu’au pus grand pautre auriet ges fach de gau,</l>
+          <l><lb/>Tout affusquat s'en courre à sa bastido,</l>
+          <l><lb/>Prend quauqueis mans d’uno pailho choousido,</l>
+          <l><lb/>Un couffin noou, lesquo soun agachoun.</l>
+          <l><lb/>Assegurat qu'a tout fach d'escoundoun,</l>
+          <l><lb/>Va soupar, Jan, eme sa mouilhet Neno;</l>
+          <l><lb/>Au premier trouè, zou, lou ventre li reno...</l>
+          <l><lb/>S'enhaussu leou, devallo d’un bouen trin,</l>
+          <l><lb/>Leou si desfaisso et si bouto au couffin,</l>
+          <l><lb/>Leissant d'amount sa mouilhet que breiffavo;</l>
+          <l><lb/>De quart en quart ello li cantouriavo:</l>
+          <l><lb/>— Isles ben, Jan... Jan, as piquat de nas?</l>
+          <l><lb/>Voues lou virou, qu'istes tant à dabas?</l>
+          <l><lb/>Jan, Jan !... Au voua !.. Jan fa la sourdo aurilho.</l>
+        </lg>
+        <lg>
+          <l><lb/>Hal teiso-ti, gros palot, gros testu!</l>
+          <l><lb/>Aviso-ti, quand si truffoun de tu....</l>
+          <l><lb/>Se va disies, ti ririent sus la facho...</l>
+          <l><lb/>Vene soupar, vai... la cougourdo es facho!</l>
+        </lg>
+        <ab><lb/>L. PICME.</ab>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Semblo ben qu’aquello tempesto</l>
+          <l><lb/>Barulo encaro dins ma testo,</l>
+          <l><lb/>Tant de vous nen parlar me douno d'emoucien.</l>
+          <l><lb/>Pardounaz-me, faut que respire,</l>
+          <l><lb/>Faut que m'arreste et que souspire;</l>
+          <l><lb/>Tout aro reprendrai moun dire ;</l>
+          <l><lb/>Ai besoun, meis amis, d'un pauc de distracien.</l>
+        </lg>
+        <lg>
+          <l><lb/>— Anem, veguem, gaio assemblado,</l>
+          <l><lb/>Vegeaz-me vite uno rasado</l>
+          <l><lb/>D'aqueou bon vinachoun que petegeo en coulant!</l>
+          <l><lb/>Maugra sou ideio energiquo,</l>
+          <l><lb/>Maugra sa pretencien bachiquo,</l>
+          <l><lb/>Meste Janet pauso sa chiquo</l>
+          <l><lb/>Et sequo seis doux uès... plouro coum'un enfant.</l>
+        </lg>
+        <lg>
+          <l><lb/>Un sans-souci, jouven pesible,</l>
+          <l><lb/>Dedins aqueou moument penible,</l>
+          <l><lb/>Dau paure meste Jan raso lou goubelet</l>
+          <l><lb/>D’uno liquour quasiment rousso,</l>
+          <l><lb/>Un pauc regento et fouasso douço,</l>
+          <l><lb/>Que sempre perlo et jamais mousso...</l>
+          <l><lb/>Oh! la bonno liquour. Anem, buvez soulet!</l>
+        </lg>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="2"/><lb/>Allongue lou pas et l'acoste.<lb/>— As, Janet, coumpta senso l’hoste,<lb/>Subran me dis; moun bon, de tu me languissiou;<lb/>Desespiei d’aquelo journado,<lb/>Dins sa chambretto pestelado,<lb/>Sophio es nuech et jour laissado:<lb/>Jugeo de la doulour qu'eissugo! sacrebiou!</ab>
+        <lg>
+          <l><lb/>Nen buvem ges n’autreis, paure home,</l>
+          <l><lb/>De la liquour dau bon Girome,</l>
+          <l><lb/>Es d'aquello liquour qu'au mas avez begu !...</l>
+          <l><lb/>Dt li respouande: Anaz, moun brave,</l>
+          <l><lb/>Dedins lou found de moun couar grave</l>
+          <l><lb/>Vosteis benfats qu'eici me gave;</l>
+          <l><lb/>Oh! jamais vous rendrai ce que vous es degu.</l>
+          <l><lb/>— Un mes plus tard, triste, pecaire!</l>
+          <l><lb/>Veniou d'accoumpagnar moun fraire</l>
+          <l><lb/>(Meste Janet reprend mais soun discours ansin);</l>
+          <l><lb/>Davant ieou vese uno filheto</l>
+          <l><lb/>Que sus lou cuou d'uno saumeto</l>
+          <l><lb/>Piquavo fouart em'uno bleto :</l>
+          <l><lb/>Es Coletto, moun Diou! que vent de Miouvin.</l>
+        </lg>
+        <ab><lb/><lb/>gallica.bnf.fr / Bibliothèque nationale de</ab>
+        <pb facs="0003.xml"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="2"/><lb/>819</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>Aguesses vis seis paire et maire,<lb/>La baloutavount de tout caire:<lb/>« As pas hounto, couquino! escouto teis parents,<lb/>Li disount; vez! voout pas Baptisto<lb/>Qu’a dous houstaus dessus la visto,<lb/>A San-Jean une grosso listo<lb/>De vigno, de vargier, dedins la flous deis bens.»<lb/>Ve, li fant passar lou martyre;<lb/>Et puis qu soout? li disount pire:<lb/>« Digo? mais l'ames ben aqueou marrid Janet?<lb/>Sus que recouneira ta doto?<lb/>As uno poulido marotto!<lb/>Pagount pas trento soous de coto,<lb/>Sount dous per un marrid campas à Campinet;<lb/>" Tandis que tu que sies souleto,<lb/>As lou beou vargier de Moureto,<lb/>La vigno de Rossuen, l'houstau dau pourtau noou,<lb/>Eme lou terradou de Toli,<lb/>Ce que nous a vendu Janoti,<lb/>Et voudriez aquel espeioti?<lb/>Anfin lou veses ben qu'acot jamais se poou!"</ab>
+        <ab type="head"><lb/>EXPLICATIENS.</ab>
+        <ab type="head"><lb/>D'ounte ven lou mot Fellbre.</ab>
+        <ab type="head"><lb/>ARABE.</ab>
+        <lg>
+          <l><lb/>Ai reçu dau found de l'Afriquo,</l>
+          <l><lb/>Dedins un greub (1), uno lettro coumiquo</l>
+          <l><lb/>Signado: Mustapha-Blag-A-Rebours-</l>
+          <l><lb/>Sid-Ismaël-Ali-Cameou-ben-Ours.</l>
+          <l><lb/>Veicit ce que m'escriou dessus lou mot felibre,</l>
+          <l><lb/>nod muezzin de l'Oued-el-Kachibre:</l>
+        </lg>
+        <ab><lb/>Dau Minaret de la Kasbah.</ab>
+        <lg>
+          <l><lb/>Allah oued Allah</l>
+          <l><lb/>Ou Mohamed rasssoul Allah! (2)</l>
+        </lg>
+        <ab><lb/>Au roumi Barjomau que dedins lou Cassaire<lb/>Per la fantasia si geno gaire,<lb/>Et que parlo latin, anglès, allemand, grec,<lb/>Salamalec 1!...</ab>
+        <lg>
+          <l><lb/>Que l’ange Boufareou te fague plus linguetto,</l>
+          <l><lb/>Que la flour deis houris te fague la cambetto !</l>
+          <l><lb/>Que lou lien dau desert s'escarte de toun douar!</l>
+          <l><lb/>Que l’eigagno dau ciel ti refresque lou couar</l>
+          <l><lb/>Toujours abrad despiei longueis annados</l>
+          <l><lb/>Dau siroco deis couyounados!</l>
+          <l><lb/>Et longo-mai rigues au nas</l>
+          <l><lb/>Deis darnagas!</l>
+        </lg>
+        <lg>
+          <l><lb/>Es pas ben estounant que dedins toun genio</l>
+          <l><lb/>Trobes pas l’etymologio</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>Dau mot felibre. Un vieilh Dervis,</l>
+          <l><lb/>Lou plus sant-home dau pays</l>
+          <l><lb/>Et tant savent qu'à premiero litturo</l>
+          <l><lb/>Desbuilho uno antiquo escrituro,</l>
+          <l><lb/>Que vengue dau Coumtat vo d’un autre oasis,</l>
+          <l><lb/>A descurbi qu'es un mot trisyllabo</l>
+          <l><lb/>Ben coumun dins la lengo arabo</l>
+          <l><lb/>Et que s’escriou, coumo eiçot, de travers:</l>
+          <l><lb/>ريعب هيل سلف (3)</l>
+        </lg>
+        <lg>
+          <l><lb/>De devinar te sera ben facile</l>
+          <l><lb/>Ce qu'acot voou dire en Kabile.</l>
+          <l><lb/>Souarte dounc aqueou noum tant beou</l>
+          <l><lb/>Dau tafanary d'un cameou.</l>
+        </lg>
+        <lg>
+          <l><lb/>Que Mohammed te garde aumen deis sautarelios,</l>
+          <l><lb/>Deis armanas et deis autros carellos.</l>
+        </lg>
+        <ab><lb/>Per coupio counformo à l'ouriginau:</ab>
+        <ab><lb/>BARJOMAU.</ab>
+        <lg>
+          <l><lb/>Et cade jour ansin la tratount,</l>
+          <l><lb/>Et puis de fes enca la battount!</l>
+          <l><lb/>— O Coletto! pardoun de teis cops de pougard.</l>
+          <l><lb/>Ce que me dies, bravo Coletto,</l>
+          <l><lb/>Sooubriou de li leissar ma guetto</l>
+          <l><lb/>Que passarai pas per mazetto;</l>
+          <l><lb/>Vai, faut que v'huei la vegue ou deman lou plus tard.—</l>
+          <l><lb/>Coum’accoussegea per un ruscle,</l>
+          <l><lb/>A moun houstau vite patuscle.</l>
+          <l><lb/>O malhur! o destin! o terrible moument!</l>
+          <l><lb/>O clapouras de l'infourtuno!</l>
+          <l><lb/>O vidasso touto impourtuno!</l>
+          <l><lb/>Faut que me rende à la coumuno</l>
+          <l><lb/>Per anar lou plus leou dins quauque regiment...</l>
+          <l><lb/>Aviou tira limero trento,</l>
+          <l><lb/>Me vaquit dounc dessus la pento;</l>
+          <l><lb/>Ma maire mouarto, aviou ges de dret d'esencien.</l>
+          <l><lb/>Tanaso gagnavo sa vido.</l>
+          <l><lb/>Oh ! guignasso toujours perfido,</l>
+          <l><lb/>Es-ti pas satan que te guido?</l>
+          <l><lb/>Quinto sara, veguem, ta sotto pretencien?</l>
+        </lg>
+        <ab><lb/>-</ab>
+        <p rend="heading"><lb/>L’Amourous hydrouphobo.</p>
+        <lg ana="#zabanshenas_viva-1235_0.9">
+          <l><lb/>Uino poulido dameisello</l>
+          <l><lb/>Qu'aviet pas vis soun amourous</l>
+          <l><lb/>Desempui la sesoun nouvello,</l>
+          <l><lb/>Lou rescontro au mitan dau Cous.</l>
+          <l><lb/>(1) Portofuilho arabe en marouquin.</l>
+          <l><lb/>2) Diou es Diou et Mahomet es soun proupheto.</l>
+          <l><lb/>(3) ريعب هيل سلف</l>
+          <l><lb/>bair lich fels</l>
+          <l><lb/>Chameau. Cul. Fesse.</l>
+        </lg>
+        <ab ana="#zabanshenas_lat_0.8"><lb/>ource gallica.bBiboeque nadare deere</ab>
+        <pb facs="0004.xml"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>820</ab>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Aquestou li dis que per ello</l>
+          <l><lb/>Dedins lou fuec si jittariet ;</l>
+          <l><lb/>Que finqu'à la mouart l'aimariet;</l>
+          <l><lb/>Quand tout d’un cooup survent uno chavano.</l>
+          <l><lb/>Coumo vestit de noou, cregniet quauquo avariet,</l>
+          <l><lb/>Lou galantin perde la tremountano,</l>
+          <l><lb/>Vu que per paropluegeo n'aviet ren que sa canno.</l>
+          <l><lb/>Tamben sa mestresso li dis:</l>
+          <l><lb/>— L'a tres mes que se siam pas vist,</l>
+          <l><lb/>Diaz que m'aimaz de couar et d'amo,</l>
+          <l><lb/>Puis uno lagagnolo amousso vouestro flammo!</l>
+          <l><lb/>Avez dounc mais de poon de l’aigo que dau fuec:</l>
+          <l><lb/>Vouestre amour m'a ben l'er de n'estre ren qu'un juec.</l>
+          <l><lb/>Coumo sabem qu'amour à la destrempo</l>
+          <l><lb/>Destigné à mesuro que trempo,</l>
+          <l><lb/>Moun ami, courrez leon de poou de vous bagnar!</l>
+          <l><lb/>Quand fara beou vendrez mi calignar.</l>
+        </lg>
+        <ab><lb/>J. A. MARTIN.</ab>
+        <lg>
+          <l><lb/>Anem dourmir, deman ditssato,</l>
+          <l><lb/>Ai pas besoun d'aver la rato</l>
+          <l><lb/>Per vous ben recitar moun penible coungier.</l>
+          <l><lb/>Li vendrez mais, bravo jouainesso,</l>
+          <l><lb/>Quand revendrez de la mestresso,</l>
+          <l><lb/>Que vous veirai plen d’allegresso,</l>
+          <l><lb/>De moun couragi acot sara lou messagier.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_viva-1235_0.9">
+        <head><lb/>Uno Distractien.</head>
+        <lg>
+          <l><lb/>Dous vieilhs juguavoun au piquet</l>
+          <l><lb/>Tout à coustat d un autre persounagi</l>
+          <l><lb/>En qu manquavo pas caquet</l>
+          <l><lb/>Et que la naturo en partagi</l>
+          <l><lb/>Aviet doutat dau plus beou naz;</l>
+          <l><lb/>Avent un pauc la visto souto,</l>
+          <l><lb/>Veniet bornar l'esclat dau gaz</l>
+          <l><lb/>Et sur lou juec plaure sa gouto.</l>
+          <l><lb/>Aqueou qu'à soun caire l'aviet</l>
+          <l><lb/>Si despoutelavo, pecaire!</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Tout bon frances à la patrio,</l>
+          <l><lb/>Siegue vo noun de la paurio,</l>
+          <l><lb/>Deou pagar sa rançoun: es lou dret, es la lei;</l>
+          <l><lb/>Mais leissaz-me coular meis larmos!</l>
+          <l><lb/>Pourrai ti faire cas deis armos,</l>
+          <l><lb/>Se leis chacrins et leis alarmos</l>
+          <l><lb/>Me privount de meis sens, o paure pichoun pei !</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>T'en vas à flots per uno oouffenso,</l>
+          <l><lb/>D'un poutentat prendre desfenso,</l>
+          <l><lb/>Et sabes pas perque, ni mais ount'es lou touart!</l>
+          <l><lb/>De fes uno bello princesso,</l>
+          <l><lb/>Estent despuis longtems proumesso</l>
+          <l><lb/>Au prince qu'agu la feblesso</l>
+          <l><lb/>De pas tenir soun dit: anem, vite, à la mouart !....</l>
+          <l><lb/>Anem, marchaz! qu'aguez d'affaires,</l>
+          <l><lb/>La fachariet deis amoulaires,</l>
+          <l><lb/>Li fat ren, faut filar. lou paire s'es facha;</l>
+          <l><lb/>Qu’aguez lou couar coum’uno estrasso,</l>
+          <l><lb/>Dins leis rangs anaz prendre plaço,</l>
+          <l><lb/>Car la mitraio fat de rasso.</l>
+          <l><lb/>Oh ! parlem plus d'acot, v'ai ben proun rabacha.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_frp_0.9">
+        <head><lb/>LEIS DOUX PaIRES</head>
+        <lg>
+          <l><lb/>Lou pescadour Jean Micourau,</l>
+          <l><lb/>Un jour rintrant dins soun houstau</l>
+          <l><lb/>Trobo un moussu qu'eme sa fremo</l>
+          <l><lb/>Se fasient pas de marrit sang.</l>
+          <l><lb/>Tout de suito aganto uno remo</l>
+          <l><lb/>Et li crido : Que, gros roufian !</l>
+          <l><lb/>La vas pagar la fouranchero....</l>
+          <l><lb/>Et vague de lou basselar.</l>
+          <l><lb/>En lou vesent tant en coulero,</l>
+          <l><lb/>Sa fremo se mette à bramar:</l>
+          <l><lb/>— Ah! malhuroux! qu'es que vas faire?</l>
+          <l><lb/>De toun enfant vas tuar lou paire !...</l>
+        </lg>
+        <ab><lb/>Alphonse BARBAROUX (Lafare).</ab>
+        <lg>
+          <l><lb/>D'aver tant soumbro coumpagnié,</l>
+          <l><lb/>Et si disiet: Coumo vas faire</l>
+          <l><lb/>Per faire fugir lou tavan?</l>
+          <l><lb/>Subran uno ideio cocasso</l>
+          <l><lb/>L'ispelisset dins soun cadran:</l>
+          <l><lb/>Ero à l'autre à faire la passo,</l>
+          <l><lb/>Eou dau tems tiro soun mouchouar</l>
+          <l><lb/>Et dau vesin mouquo la niflo;</l>
+          <l><lb/>Aqueou, si sentent serrar fouart,</l>
+          <l><lb/>Per retirar soun naz reniflo...</l>
+          <l><lb/>Lou moucaire em'un grand seriou</l>
+          <l><lb/>Li dis : Se v'ai moucat quand mume,</l>
+          <l><lb/>Es que vous ai pres per un niou</l>
+          <l><lb/>Que veniet m'assoumbrir moun lume.</l>
+        </lg>
+        <ab><lb/>S....</ab>
+        <ab><milestone unit="column" n="2"/><lb/>—<lb/></ab>
+        <p rend="heading"><lb/>Tresiemo veiado.</p>
+        <p rend="heading"><lb/>LOU SERVICI.</p>
+        <lg>
+          <l><lb/>— Bon souar en touto la coumpagno.</l>
+          <l><lb/>Mangeariou ben uno castagno,</l>
+          <l><lb/>Dit noste paure vieilh tout tramblant de la fred</l>
+          <l><lb/>A la chambrado reunido.</l>
+          <l><lb/>La castagnado es pas marrido,</l>
+          <l><lb/>Aussi la bonno regalido:</l>
+          <l><lb/>Avion besoun d'acot, poudiou plus tenir dret.</l>
+        </lg>
+        <ab><lb/>Source alican.f/Bibliotèque naionae e France</ab>
+        <pb facs="0005.xml"/>
+        <milestone unit="page" n="821"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>-</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>LoGOGRiPHO.</p>
+        <p rend="heading"><lb/>Tres contro un.</p>
+        <lg ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+          <l><lb/>Je suis un logis bien modeste,</l>
+          <l><lb/>Témoin d'un grand événement,</l>
+          <l><lb/>Mais sans mon chef, à ce qui reste,</l>
+          <l><lb/>Cher lecteur tu te mets souvent.</l>
+        </lg>
+        <lg>
+          <l><lb/>Lou paure Margoulin a devessa la pego.</l>
+          <l><lb/>Pamens per lou souignar l'aviet tres medecins,</l>
+        </lg>
+        <lg>
+          <l><lb/>Que l'ant fa faire fausso plego.</l>
+          <l><lb/>Mais lou paure, mi direz,</l>
+          <l><lb/>Que poudiet faire contro tres ?</l>
+        </lg>
+        <ab><milestone unit="column" n="2"/><lb/>Deis pus malins,</ab>
+        <ab><lb/>A. BARBAROUX</ab>
+        <lg>
+          <l><lb/>Leis congourdiers que fant de libres</l>
+          <l><lb/>Senso sacher soun A B.C,</l>
+          <l><lb/>Sount que de sacs plens de rassé</l>
+          <l><lb/>Que se sount bategeats felibres.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Le mot de la dernière charade est: Or-dure.</l>
+        </lg>
+        <p rend="styled"><lb/>Lou mot de la derniero charado es: Ber-lingot.</p>
+        <p rend="heading" ana="#swadesh-fr_fr_0.9"><lb/>Aux Amateurs de Romances, Chansons, Chansonnettes, Duos,<lb/>Scènes, etc., etc., avec musique.</p>
+        <ab><lb/>IN<lb/>CATALOGUE COMPLET<lb/>48 pages in-8. à 2 colonnes<lb/>Sera Donné grAtis</ab>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>à tout Amateur qui en fera la demande par lettre<lb/>affranchie et qui joindra un timbre-poste de 20 c.<lb/>pour l’affranchissement de la brochure.</p>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>— Siac pas vengud despuis divendre,</l>
+          <l><lb/>Se languissiam de vous entendre!</l>
+          <l><lb/>Anem, assetaz-vous, trinquaz vite et parlaz.</l>
+          <l><lb/>Vous esperam lia ben uno houro.</l>
+          <l><lb/>Eis goubelets cadun s’amouro.</l>
+          <l><lb/>Meste Janet toumbo uno bourro</l>
+          <l><lb/>Et dis: Ounte nen siou? — Quand couscrit parteriaz!</l>
+        </lg>
+        <lg>
+          <l><lb/>— Moun Diou! siou sourdat, o miseri!</l>
+          <l><lb/>Ere segur doubla de feri</l>
+          <l><lb/>Per aver resista, per estre encaro eici:</l>
+          <l><lb/>Mais parte pas senso la veire;</l>
+          <l><lb/>Acot siguet dur, poudez creire,</l>
+          <l><lb/>Temouin lou couleguo Anri Peyre</l>
+          <l><lb/>Que m'escriguet douas fes quand sigueri parti.</l>
+        </lg>
+        <lg>
+          <l><lb/>Aquello marrido pancardo</l>
+          <l><lb/>Que m’aduguet Siblet, lou gardo,</l>
+          <l><lb/>Marquavo de partir lou lendeman matin.</l>
+          <l><lb/>Quint cop fatau, que cavo duro!</l>
+          <l><lb/>Pas mens leis homes de lituro</l>
+          <l><lb/>Me disount: La cavo es seguro,</l>
+          <l><lb/>L'adresso es per Marsilho, au quartier San-Martin.</l>
+        </lg>
+        <ab><lb/>L. FAnCY (Marseille).</ab>
+        <p rend="heading"><lb/>BOUTADO</p>
+        <ab><lb/>Me FERAUD.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <head><lb/>LES MOUSTIQUES</head>
+        <p><lb/>Encore quelques mots pour en finir avec la Crouniquo<lb/>felibrenco.</p>
+        <p><lb/>On m'a adressé cette objection:</p>
+        <p rend="labelled"><lb/>« Les monstiques ont eu tort de prendre au sérieux le<lb/>coup de grosse caisse qui sert de préface à l'Armana de<lb/>1865. »</p>
+        <p><lb/>Je réponds :</p>
+        <p><lb/>Les moustiques ne prennent rien au sérieux; mais ils<lb/>ne peuvent s’empêcher de planter un peu plus vivement<lb/>leurs aiguillons dans les doigts de l'écrivain qui se permet<lb/>de transgresser les lois de convenance.</p>
+        <p><lb/>Aujourd'hui, les moustiques vous promettent d'être<lb/>plus sages ; ils se contenteront de plaisanter ; mais ce sera<lb/>toujours aux dépens de ceux qui leur en fourniront l'oc-<lb/>casion.</p>
+        <p><lb/>En effet, j'en appelle à l'être le plus morose, le plus<lb/>taciturne, le plus ennuyé de la création, et je lui demande<lb/>s'il ne sera pas attein! d'un accès d'hilarité en lisant la<lb/>petite leçon de grammaire que l'Armana donne à M. Da¬<lb/>mase Arbaud? — C’est bien fait, M. Arbaud 1 Pourquoi,<lb/>dans la préface de votre deuxième volume des Chants po¬<lb/>pulaires de la Provence, ne vous êles-vous pas rangé du<lb/>côté des félibres ? — C'est que vous ne pensiez pas avoir<fw type="digitisation-artefact"><lb/><lb/>gallica.bnf.fr / Bibliothèque nationale</fw></p>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Me sente encaro proun la forço,</l>
+          <l><lb/>Risque de me faire uno antorso,</l>
+          <l><lb/>Per desboundar l'ardour de meis deso-vuech ans,</l>
+          <l><lb/>Tant moun amour ero sublime,</l>
+          <l><lb/>Auriou brava jusqu’à l'abîme,</l>
+          <l><lb/>Auriou beleou coumes un crime</l>
+          <l><lb/>Se m'avient empacha dins meis sublimes lans.</l>
+          <l><lb/>Courre à l'houstau de ma Sophio,</l>
+          <l><lb/>Pique à la pouarto eme furio;</l>
+          <l><lb/>Mais ren a soulet, l'eccò dau luen me respoundet.</l>
+          <l><lb/>Passe darrier, trove barrado</l>
+          <l><lb/>L'estro ount'es empresounado;</l>
+          <l><lb/>Em'un bastoun de rebalado</l>
+          <l><lb/>Fau de brut, pique fouart et la paoure durbet.</l>
+          <l><lb/>Mais quint tableou! mais quint eimagi!</l>
+          <l><lb/>Marrideis gens, paire sauvagi...</l>
+          <l><lb/>Me dise, triste sort, viou pas jusqu'à deman.....</l>
+          <l><lb/>Seis beoux chevus sount en boussaio,</l>
+          <l><lb/>Seis uès coulant semblount de glaio,</l>
+          <l><lb/>Em’uno man leis esparpaio</l>
+          <l><lb/>Et regardo eiçavan qu fat de chamatan.</l>
+        </lg>
+        <pb facs="0006.xml"/>
+        <milestone unit="page" n="822"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="2"/><lb/>un contradicteur aussi éminent, un critique aussi profond<lb/>que M. le Chroniqueur félibren. Méditez sur le cours en<lb/>miniature qu'il vient de mettre au jour, et tâchez surlout<lb/>d'en faire votre profit. — Vous devez bien le savoir, car<lb/>on nous le corne assez souvent aux oreilles :</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Hors le félibrige, point de salut.</p>
+        <p><lb/>Je ne parlerai que pour mèmoire des coups de férule<lb/>appliqués, avec toute la gravité que comporte la circon¬<lb/>stance, sur les R et les S.— Si ces viei chichibelli ne ren-<lb/>trent pasdans le néant, après ce brillant réquisitoire, il<lb/>faut avouer qu’ils auront la vie furieusement dure. —<lb/>Cependant il m'est avis que les imprimeurs seuls gagne-<lb/>ront à cette Saint-Barthélemy de lettres finales.</p>
+        <p><lb/>Je n'aurai garde d'oublier le paragraphe qui termine<lb/>cette savante dissertation grammaticale: Enfin, per la graci<lb/>de Diéu e la VOULOUNTA doù pople, li poèto soun rei din la<lb/>lengo qu'escrivon, etc.</p>
+        <p><lb/>Hélas! combien de Majestés qui auraient hesoin d'aller<lb/>à l'école!</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>La Gazette du Midi, dans son n. du 44 décembre, con-<lb/>sacre toute une colonne à exalter la gloire de l'Armana<lb/>prouvençau.– Et c’était justice.— L’architecte qui a élevé<lb/>cette colonne sur la voie félibrenque est, si je ne me trom-<lb/>pe, un félibre ou tout au moins a inséré quelques bluettes<lb/>dans les almanachs précédents. — C'est donc un rendu<lb/>pour un prêté. — Les petits compliments entretiennent<lb/>l'amitié.</p>
+        <p><lb/>Mais les moustiques sont au désespoir de ne pas êtrè<lb/>tout-à-fait d’accord avec M. le rédacteur de cette apolo¬<lb/>gie. — Les années se suivent, il est vrai, mais ne se res-<lb/>semblent pas, et le nouvel Armana, à mon avis, n’est pas<lb/>précisément digne de ses ainés, en ce sens qu'il est un<lb/>peu plus ennuyeux. — Je dirai même que le Cascarelet. de<lb/>joyeuse mémoire, décline; au lieu de retrouver çà et là le</p>
+        <figure type="decoration"/>
+        <ab><lb/>-<lb/>même sel, je ne rencontre, dans la Crounico surtout, que<lb/>condiments plus ou moins épicés.</ab>
+        <p><lb/>En proférant de pareilles énormités, il est fort possible<lb/>que je me trompe dans mes appréciations. — Je dévelop¬<lb/>perai plus tard les raisons qui m'ont conduit à ne pas par-<lb/>tager l'avis de la Gazette du Midi, et pour celte fois j'em¬<lb/>ploierai le peu d'espace dévolu aux moustiques à faire<lb/>quelques remarques.</p>
+        <p><lb/>La comparaison de l'Armana des félibres avec le salon<lb/>bleu de l'hôtel de Rambouillet est fort bien trouvée; —<lb/>la plupart des éloges décernés aux écrivains sont mérités;<lb/>— les compliments adressés aux dames félibresses sont<lb/><lb/>délicats, et c’est vraiment dommage que M. le rédacteur se<lb/>soit arrêlé en si beau chemin. — Mais pourquoi, après<lb/>l'exhibition de tous ces gracieux tableaux, après la citation<lb/>de deux strophes du discours en vers lu par M. Gaut au<lb/>Concours d'Aix et dans lesquelles il est question de MM.<lb/>Bénédit et Gélu, pourquoi, dis-je, sonner un glas?...—<lb/>Puisque nous sommes en train de parler des morts, etc.—<lb/>MM. Bénédit et Gélu sont encore de ce monde, je présume,<lb/>et il est encore ici-bas bien des ridicules à corriger.</p>
+        <figure type="decoration"/>
+        <p><lb/>Les moustiques recommandent aux lecteurs cette ins¬<lb/>cription gravée sur le piédestal de la colonne déjà citée:</p>
+        <ab type="head"><lb/>Tout Paris pour Mireille a les yeux de Vincent.</ab>
+        <p><lb/>J'ai failli tomber à la renverse à la lecture de cet<lb/>alexandrin. — Serai-je le seul ?</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Et à ce propos, l'architecte ajoute:</p>
+        <p><lb/>Ne soyons pas moins Provençaux que les Parisiens, etc.</p>
+        <p><lb/>Lecteur, si vous devinez ce rébus avant moi, je vous<lb/>serai très-obligé de m'en donner l'explication.</p>
+        <ab><lb/>F. PEISE (BARJOMAU).<fw type="digitisation-artefact"><lb/>llicabnf.fr/Biblioth</fw></ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#swadesh-fr_fr_0.9">
+        <ab><lb/>Nous n'irons plus au bois, chanson d’Alexandre Guérin.</ab>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>Un des plus jolis cadeaux à faire au 1^er de l'an, c'est celui d'un<lb/>DE LA<lb/>JEUNE CHANSON FRANÇAISE<lb/>Prix: 50 c., franco par la poste, 60 c.<lb/>AU BUREAU DU Cassaire, QUAI DU PORT, 32.</ab>
+        <p rend="heading"><lb/>Pour 1865,</p>
+        <p rend="heading"><lb/>TABLE .</p>
+        <p rend="styled"><lb/>Des matières contenues dans ce volume:</p>
+        <p><lb/>A la Chanson, Gravure de Bertall.</p>
+        <lg>
+          <l><lb/>La Chanson du Printemps (le PRINTEMPS), gravure de Bertall.</l>
+          <l><lb/>Le Café-Concert (L'ÉTE), gravure de Bertall.</l>
+          <l><lb/>La Chanson des Vendanges (l'AUTOMNE), grauure de Bertall.</l>
+          <l><lb/>A la Chanson! chanson de Henry Nadot.</l>
+          <l><lb/>Elle me pleurera (Testament du poète), de Sixte Delorme.</l>
+        </lg>
+        <list>
+          <item>La Chanson du Carnaval (L'HIVER), gravure de Bertall.</item>
+        </list>
+        <lg ana="#zabanshenas_pica-1241_0.7">
+          <l><lb/>Elle me pleurera, gravure, de Célestin Nanteuil.</l>
+          <l><lb/>Rien n'est sacré pour un sapeur, chansonnette de L. Houssot.</l>
+          <l><lb/>Rien n’est sacré pour un sapeur, gravure de Cham.</l>
+          <l><lb/>Même quand l'oiseau marche, on sent qu'il a des ailes, mèlodie</l>
+          <l><lb/>de Pierre Lachambaudie.</l>
+          <l><lb/>Quand j'étais sous-lieutenant, souvenirs d'Edmond Lhuillier.</l>
+          <l><lb/>Coquelicot-ci, Coquelicot-là, chansonnette de Chaoles Delange.</l>
+          <l><lb/>Aimer, Boire et Chanter, chanson d'Edmond Louis.</l>
+          <l><lb/>Coquelicot-ci, Coquelicot-là, gravare d'après Cham.</l>
+          <l><lb/>Blanche la Gondolière, chansonnette d'Aristide de Latour.</l>
+          <l><lb/>Sous le tilleul en fleur, romance de Joseph Boulmier.</l>
+          <l><lb/>Les Jeunes Gens, satire, d'Edmond Lhuillier.</l>
+          <l><lb/>Le Rusé Provençal, scène comique, d'Alfred Deschamps.</l>
+          <l><lb/>Le Rusé Provençal, gravure de Cham.</l>
+          <l><lb/>La Valse des feuilles, mélodle de Paul Juillerat.</l>
+          <l><lb/>Les Escargots, chanson d'Alfred Fréville.</l>
+          <l><lb/>Pour l'Amour de Dieu, chansonnette de Mme Elisa Fleury.</l>
+          <l><lb/>Je ne l'aime plus, romance de Pierre Véron.</l>
+          <l><lb/>Qui vive!... ou la sentinelle perdue, gravure d'après Bertrand.</l>
+          <l><lb/>Je suis gris, chanson de Louis Houssot.</l>
+        </lg>
+        <list>
+          <item>Qui vive !... ou la sentinelle perdue, scène dramatique d'Ed. Plouvier.</item>
+        </list>
+      </div>
+      <div ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <pb facs="0007.xml"/>
+        <milestone unit="page" n="823"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>DE<lb/>ET AUTRES<lb/>que dans le vaste Magasin du 1er étage, chez M. FERAUD, libraire,<lb/>Quai du Port, 32, bureau du Cassaire.<lb/>2000 paroissiens depuis le prix de 1 fr. jusqu'à celui de 20fr.<lb/>On peut venir visiter avant d’acheter.<lb/>Ledit Magasin tenu par Mne FÉRAUD, est ouvert de 9 heures du matin à 10 h. du soir.</ab>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#zabanshenas_pica-1241_0.7"><lb/>Nulle part, à Marseille, on n'offre un aussi riche et varié choix</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>LIVRES DE MESSE</p>
+        <p rend="heading"><lb/>ouvrages d'et</p>
+        <p rend="labelled"><lb/>NOELS PROVENÇAUX DE SABOLY, un vol. in-48, prix: 60 c., franco par la poste, 75 c.<lb/>Il reste encore quelques exemplaires de MARGARIDO, poème, prix: 3 fr. 50, franco, 4 fr.<lb/>id.<lb/>id.<lb/>de L'ABEILHO PROUVENÇALO, prix: 2 fr., franco, 2 fr. 35 c</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Vient de paraître à la même Librairie:</p>
+        <p rend="labelled"><lb/>LIS OUBRETO EN PROSE, de Roumanille, un fort vol.<lb/>in-18, de 428 pages, prix: 3 fr. 50 c., franco par la<lb/>poste, 3 fr. 90 c.</p>
+        <ab><lb/>LA BRESCO D'ANTONI-BLASI CROUSILLAT, un fort vol.<lb/>in-8., 3 fr. 50 c., franco par la poste, 4 fr.<lb/>L'ARMANA PROUVENÇAU per lou bel an de Dieu 1865,<lb/>50 c., franco par la poste, 60 c.<fw type="digitisation-artefact"><lb/>Source gameuèque natio</fw></ab>
+      </div>
+      <div type="article-multicol" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8">
+        <ab><lb/>Je suis gris, gravure d'après Cuisinier.<lb/>La Locomotive, chanson de Victor Rabineau.<lb/>Comme au vieux temps, chanson d’Alphense Murr.<lb/>Les Bourgeois, c'est du drôl' de monde, scène comique d'Ed.<lb/>Lhuillier.<lb/>Nuits d'hiver. Première chanson des Marguerites, par J.-B.<lb/>Clément.</ab>
+        <list>
+          <item>Les Bourgeois, c'est du drôl' de monde, gravure de Cham.</item>
+        </list>
+        <lg>
+          <l><lb/>Le Premier Amour, romance de Eugène Lonlay.</l>
+          <l><lb/>Coquette, adieu! Mélodie d'Hipplyte Raynal.</l>
+          <l><lb/>Primevère, romance de Charles Robey.</l>
+          <l><lb/>Voici l'hiver, d'Hippolyte Audeval.</l>
+          <l><lb/>Le Maître d'éeole, type rustique de Mahiet de la Chesneraye.</l>
+          <l><lb/>Le Toréador, chanson d'Espagne, d'Eugène de Lonlay.</l>
+          <l><lb/>Le Rendez-vous de Fanchette, simple histoire d'Alfred Fréviile.</l>
+          <l><lb/>La Sérènade espagnole, réverie de A. Isnard.</l>
+          <l><lb/>La Sérénade espagnole, gravure de Célestin Nanteuil.</l>
+        </lg>
+        <list>
+          <item>Le Bonhomme Chopine, chanson de Barrillot.</item>
+        </list>
+        <list>
+          <item>Le Maitre d'école, gravure de Bertall.</item>
+        </list>
+        <list>
+          <item>e dans la lune, histoire du moyen-âge de Théophile  Chauvelot.</item>
+        </list>
+        <list>
+          <item>L'été de la Saint-Martin, chanson de Gustave Nadaud.</item>
+        </list>
+        <list>
+          <item>La Chanson du bois, chanson de Joseph Landragin.</item>
+        </list>
+        <list>
+          <item>Le dernier Amour, rom, d’Auguste Alais.</item>
+        </list>
+        <lg ana="#zabanshenas_pica-1241_0.8">
+          <l><lb/>La gardeuse d'Ours, chansonnette d'Hervé.</l>
+          <l><lb/>Le vin de France, chanson d'Ernest Massen.</l>
+          <l><lb/>Le Mariage chinois, chansonnette de Max Dupréval.</l>
+          <l><lb/>Le Mariage chinois, gravure de Bertall.</l>
+          <l><lb/>Marguerite, légende d’Henry Murger.</l>
+          <l><lb/>Marguerite gravure d’après Célestin Nanteuil.</l>
+          <l><lb/>Bourgogne, chanson de Vilmay.</l>
+          <l><lb/>Bourgogne, gravure de Bertall.</l>
+          <l><lb/>Le père Tranquille, chanson de Jules Moinaux.</l>
+          <l><lb/>Lisa Muguet, chanson de Charles Colmance.</l>
+          <l><lb/>Madeline, mélodie d'Edouard Plouvier.</l>
+          <l><lb/>Quinàe ans, chonsonnette d'Henry Nadot.</l>
+          <l><lb/>Madeline, gravure d’après Celestin Nanteuil.</l>
+          <l><lb/>Nini l'ouvrière, chansonnette d’Hippolyte Guérin de Litteau.</l>
+          <l><lb/>Comme la plume au vent. Chanson de l'opéra de Rigoletto,</l>
+          <l><lb/>d'Edouard Duprez.</l>
+        </lg>
+        <list>
+          <item>La Mésange, romance d'Alexandre Guérin.</item>
+        </list>
+        <list>
+          <item>La Fenêtre que j'aimais tant, chanson de Mahiet de la Chesne- raye.</item>
+        </list>
+        <list>
+          <item>Voici l'automne, rèverie de Frédéric Deschamps.</item>
+        </list>
+        <list>
+          <item>Les saintes Missions. Chant d'espoir de Mlle Pauline Thys.</item>
+        </list>
+        <list>
+          <item>Le Trouvère, chanson populaire de l'opéra d'Emilien Pacini.</item>
+        </list>
+      </div>
+    </body>
+  </text>
+</TEI>

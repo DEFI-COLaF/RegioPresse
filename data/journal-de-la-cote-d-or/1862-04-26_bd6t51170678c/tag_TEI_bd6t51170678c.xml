@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170678c</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-04-26">1862</date>
+          <idno type="ARK">bd6t51170678c</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170678c</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pap_0.9"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>18 FRANCS PAR AN.</fw>
+        <dateline><lb/>Samedi 26 Avril 1862.</dateline>
+        <ab><milestone unit="column" n="2"/><lb/>ADMINISTRATION ET RÉDACTION, PIACE DU PALAIS, 2, A DIJON.<lb/>es Bureaux sont oucerts tous les jours de 8 à 5 heures<lb/>Toat ce qui concern 'Admninistration et la Rédvellon don etre adreset franco á M. Charlos NOELLA.<lb/><lb/>s'artéta court. Elle devina son embaras et le danger, et s'avança gracteusement vers</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ourna</p>
+        <figure/>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale e. Industrielle</p>
+        <p rend="heading"><lb/>TAACAICSANCS MARDIS, JEUDIS ET SAMEDIS.</p>
+        <ab><lb/>Hors du département, 1 fr. de plas par tritestre<lb/>possible de rappeler. A Naples, les acclama¬<lb/>tions scront plus énergiques encore, et cette<lb/>démonstration logique tera absolument dans</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-continued">
+        <p><lb/>Napies le mi Vicior-Emmanuel accordera<lb/>une amnistie générale pour tous les délits<lb/>commis par la voie de la presse, Celte am-<lb/>pistie sera mème, assure-t-on étendue à<lb/>fractaires et déserieurs, qui se présenteront<lb/>dans un délai qui sera fixé ultéricurement.</p>
+        <p><lb/>iuent à 300 ou méme à 400 le nombre des<lb/>évèques qui sont attendos pour acsister a<lb/>la canonisation des martyrs japonsis. Plus<lb/>de cinquante prélats français, suivant<lb/>festé l'intention de se rendre à l'invitation<lb/>du souverain pontife. On cite, entre au¬<lb/>tres, l'évéque de Melz, l'archevèque d'Alby</p>
+        <p><lb/>les fidèles de son diocèse, en les invitant à<lb/>remettre sans retard aux curés les offran-<lb/>des pour le saint-père. Les autres prélats<lb/>suivront sans doute ce bon exemple. On<lb/>n'est jemais mieux reçu à Rome que quand</p>
+        <p><lb/>à Rome et qu'à Rome il sera au micux<lb/>avec M. de Goyon — ce qui n'empèchera<lb/>pas, au contraire, M. de Goyon d'être en<lb/>bons termes avec M. Antonelli et avec<lb/>François II et aussi avec Victor-Emma¬<lb/>nuel : E sempre bene. Bt la fin de tout ce-<lb/>la ? — La fin de tout cela? c'est que tout<lb/>cela est loin d'être fini, c'est que la politi<lb/>que présente ne peut se représenter par li-<lb/>gne unique, c'est que l'occupation de Ro<lb/>me n'est pas près de cesser, malgré le<lb/>revirement d'opinion de quelques person<lb/>nes, c'est que la situation double de l'Italie<lb/>se rattache à une situation double très gé¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>le gouvernement vient de se décider à faire<lb/>des concessions. C'est ainsi qu'il consenilà<lb/>la créalion d'une garde nationale. Les cham<lb/>bres grecques doivent se réunir dans le<lb/>courant de la semainé prochaine en ses<lb/>sion extraonhinaire. Elles s'occuperont de<lb/>l'établisement d'une organisation inté-<lb/>rieure plus conforme aux besoins du pays.</p>
+        <p><lb/>fois le télégraphe. Mais les détails conti-<lb/></p>
+        <p><lb/>covie le dimanche de Pàques. Plusieurs ci-<lb/>toyens, ayant chanté dans l'église de Marie<lb/>un hymne nátional, furent arrétés par la<lb/>police au sortir du temple. Le peuple se<lb/>rendit paisiblement à l'hôtel de la police<lb/>pour demander l'élargissement des prison-<lb/>niers, et la troupe fit eu sur la foulc. I<lb/>n'y a cu, assure-t-on, qu'un mort et un</p>
+        <p><lb/>enveloppées du même mystère. On s'étonne<lb/>que le bulletin du Moniteur, si attentifà tous<lb/>lesincidents de la politique italienne, laisse<lb/>ausi longtemps dans les ténèbres un point<lb/>si intéressant de la politique française. Les<lb/>officiers français, écrivent de tous côtés,<lb/>dans leurs correspondances particulières,<lb/>que nos troupes tont de toutes parts tres<lb/>bien accueillies au Mexique. C'est proba-<lb/>ble; mais allons-nous y rester pour nous<lb/>trouver dans une situation aussi difficile et<lb/>aussi dispendieuse que celle que nous avons</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ur la sconde partie du rarall de M. De¬<lb/>s pres prsie</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>yeux de flamme. Gare le retour au logis!</p>
+        <p rend="labelled"><lb/>va très bien. Une beauté presque parfaite;<lb/>un son de voix charmant, la bouche un<lb/>peu grande, mais peuplée de denis admi-<lb/>rables ; un sourire enchanteur, et pas<lb/>lbe d'ui supule. Parbleu! cela vaut</p>
+        <p rend="labelled"><lb/>ginale, qui a suivi, je crois, quelques cour.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>terait à vniter offerellemeet le pontite si cets<lb/>ti quo o rsos peroce ges crorallent cers</p>
+        <p><lb/>riodiquement à l'ordre du jour : telle est<lb/>régit la détention préventive en France.<lb/>Aujourd'hui toutes les feuilles libérales<lb/>profitent de l'acquittement-Mirès et de l'ar<lb/>restation de M. Greppo pour s'occuper de<lb/>cette question, qui ne pouvait manquer, du<lb/>reste, de frapper tous les esprits sincères.<lb/>article où l'on reconnait l'inspiration avoué.<lb/>d'un haut fonctionnaire; elle a été traitée<lb/>plus nettement encore dans un très court,<lb/>mais très substantiel article du Temps, où<lb/>se trouvent comme toujours les sentiments</p>
+        <p><lb/>point, que si l'emprisonuement préventir<lb/>ne peut disparaitre entièrement de notré<lb/>Code, du moins qu'il n'y doit plus figuret<lb/>trictives. et surtout par l'application plus<lb/>fréquente de ce système de la caution, qui<lb/>ne parait pas trop nuire à la sécurité de la<lb/>justice en Angleterre. Ul fautsoubaiter main-<lb/>tenant que les considérations présentées par<lb/>que la loi vie ne corriger les lacunes ou les<lb/>ne restera a Porto d'Anzio quune quiaroine do<lb/>  s d</p>
+        <p><lb/>fcoes, qour aprteiet sa rlen i eu indipen<lb/>copacité arec lesqueis il a rempil son précésent</p>
+        <p><lb/>sir, il vaudrait mieux alors les considérer colitt<lb/>tnteur. Je ne connois sucune législation où le iu¬</p>
+        <p><lb/>Proit naturel. droit constitutionnel, justice, in</p>
+        <p><lb/> u moy<lb/><lb/>peurent étre fait</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>doca les lots ei lecs epolicoion la naturo des<lb/><lb/>sant à fournir chaque jour à ses commettants les<lb/>détails exseis de ses travaux législatiis. Ce que<lb/>dopqon los nouré et l'intérét de la nstion à ra</p>
+        <p><lb/><lb/>va roter de nouveaux impôts. Pour rendre pos<lb/>le député pourrait exposer ses principes sur cette</p>
+        <p ana="#zabanshenas_pap_0.9"><lb/>Estco un tribu cu un échang</p>
+        <p><lb/> <lb/>/</p>
+        <p><lb/>explique quei éhanse arantsgeur ore ial, ei<lb/>des contribuables, aureit profité plus ou moins à</p>
+        <p><lb/>tion. Le député dira sil la répartion lui parot</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>apliquée. Les roprésentants sont précisément<lb/>est à l'oruvre qu'on connaft l'artison; d'est dans<lb/>bien voter, mais éncore démontrers̀ ses commet¬<lb/>rendu de ses actes: sans cetté communion d'idée</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>sortirons à cheval. Connaissez vous les en¬</p>
+        <p><lb/>main. il scheta, pour trois cents louis, le<lb/><lb/>plus beau cheval qu'il pat trouver, et vint</p>
+        <p><lb/>costume de chasse emprunté à la mode des<lb/>plus beaux temps du feu roi Louis XV. Ils<lb/>galopèrent quelque temps sans rien dire.<lb/>Ce silence devint bientôt si génant que Sa-</p>
+        <p rend="labelled"><lb/>aviez vu Versailles dans toute sa gloire, ses<lb/>fontaines, ses jets d'cau, ses bassins, ses<lb/>statues, ses charmilles où sc promenait le<lb/>grand roi? Voilà la belle nature, guidée,<lb/><lb/>assouplie, corrigée par le génie de l'homme!<lb/>Votre nature des bords du Rhin n'est qu'une</p>
+        <p><lb/>Mle de Kranspergattendait de lui tout autre<lb/>chose qu'un éloge du parc de Versailles. Il</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7">
+        <p><lb/>roit</p>
+        <p><lb/>fus la aro<lb/>resterait que des serfs charges de se nommer de<lb/>trole — des potentats réputés infaillibles en vertu</p>
+        <p rend="labelled"><milestone unit="column" n="3"/><lb/>m'aimiez, vous scriez aussi possionné qui<lb/>moi pour ce vicux Rhin, qui m'a vu naitre.<lb/>et vous diriez aveo moi les belles parôles de<lb/>Ruth à Noémi: « Ton Dicu sera mon Dicu,<lb/>« ton fleuve sera mon fleuve, et ta pairie</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/><lb/>Quelle charmante surprise vous me<lb/>faites, milord, dit-elle de sa voix la plus</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>lord d'un ton rogue. Je suis venu vous<lb/>chercher, suivant mon babitude, pour<lb/>aller à la promenade; et vous étiez partie</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>de son amour. Il fut éloquent, passionné,<lb/>persuasif et presque persuadé lui-méme.<lb/>Mlo de Kransperg le regardait avec des<lb/>yeux humides de tendresse. Roland vit<lb/>bien qu'il était aimé ou près de l'étre, et<lb/>résolut de brusquer l'aventure. Des qu'ils<lb/>furent revenus à Cobleniz et quiils curent</p>
+        <p><lb/>elle se contint, et se tournant vers Rôland:</p>
+        <p rend="labelled"><lb/>présente milord John Eaglethorpe. Milord,<lb/>je vous présente M. le marquis Roland de</p>
+        <p><lb/>charmé de faire la connaissanće de l'An¬<lb/>ghis. Au fond, il riait de la figure que fai-<lb/>sait le lord, et qui ne ressemblait pas mal à<lb/>celle d'un boule-dogue en colère. Eagle,<lb/>thorpe né sourit pas, et répondit à peine</p>
+        <p rend="labelled"><lb/>pour les affaires du roi de Prusse, et je sis</p>
+        <p rend="labelled"><lb/>m'excuser. Une affaire pressante m'a for<lb/>cée de partir sans vous attendre. Voici<lb/>l'heure où vous avez l'habitude de parai-<lb/>tre au cercle de la cour. Jein'ose vous re.</p>
+        <p rend="labelled" ana="#swadesh-fr_pica-1241_0.5"><lb/>cette petite fille est charmante. Ni père,<lb/>ni mère, ni frère, ni socur, ni mari ; elle</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>en entrant dans le salon. Le lord John<lb/>Eaglethorpe attendait Sarah. Celle-ei, qui<lb/>avait oublié l'Anglais, vit d'un coup d'ocil</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>cha vers la porte avec la roideur d'un au-</p>
+        <p rend="labelled"><lb/>Msieur mis, d, r</p>
+      </div>
+    </body>
+  </text>
+</TEI>

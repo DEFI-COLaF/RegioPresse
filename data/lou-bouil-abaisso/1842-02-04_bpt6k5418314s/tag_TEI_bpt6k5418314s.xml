@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Bouil-abaïsso</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k5418314s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Bouil-abaïsso : journaou populari en vers prouvençaous ["puis" journal en vers provençaux, languedociens et comtadins]</title>
+          <publisher>[s.n.] (Marseille)</publisher>
+          <date when="1842-02-04">1842</date>
+          <idno type="ARK">bpt6k5418314s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k5418314s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>2m° annado. — No 53.</dateline>
+        <figure type="decoration"/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>EIS COURRESPOUNDENS.<lb/>LO</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_hat_0.6">
+        <head><lb/>SECOUNDO ANNADO.</head>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>Coumo l'a mai d'un an qu'en lingo de Prouvenço</l>
+          <l><lb/>Eis amis doou patois pagui ma redevenço,</l>
+          <l><lb/>Lou vingto-hiué janvier diguéri : t'an proun vis!</l>
+          <l><lb/>Parei que meis lectours soun pas d’aquel avis ;</l>
+          <l><lb/>Car de l'abandouna degun mi va counsio.</l>
+        </lg>
+        <lg>
+          <l><lb/>Es vis qu’an toujours fam de liegi moun journaou:</l>
+          <l><lb/>Lou goustoun ooutant dins Marsio</l>
+          <l><lb/>Qu’eis quatre grand pouin cardinaou.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Per que leis abounas fan qu'embellir et c̀rcisse,</l>
+          <l><lb/>De longo foura doun que lou fagui pareisse,</l>
+          <l><lb/>Maougra d’ooucupatien, en villo et su lou port,</l>
+          <l><lb/>Qu'eme la pouésio an gaire de rapport.</l>
+          <l><lb/>Foou doun que cessi pas d'enjassa quaouqueis rimo.</l>
+          <l><lb/>Lou dimècre, perfes, la cerqui senso espoir;</l>
+          <l><lb/>Proun souvent ma testo s’escrimo,</l>
+          <l><lb/>Surtout-lou dijoou vers lou soir.</l>
+        </lg>
+        <ab><lb/>Announceroun, dins de reclamos,</ab>
+        <ab ana="#zabanshenas_frp_0.9"><milestone unit="column" n="2"/><lb/>Qu lou voou pa lou laisso.</ab>
+        <p rend="heading"><lb/>JOURNAOU POPULARI EN VERS PROCVENÇAOUS.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>PRIS DE L'ABOUNNAMEN.</p>
+        <lg>
+          <l><lb/>De moun journaou fixi lou pris</l>
+          <l><lb/>A quatré francs chasqué trimestré,</l>
+          <l><lb/>La Prouvinço coumo Paris,</l>
+          <l><lb/>Poura l'avé chascun es mestré,</l>
+          <l><lb/>L'editour taxo per sieï mes</l>
+          <l><lb/>L'abounamen sept francs cinquanto</l>
+          <l><lb/>Quatorzé l'an, et vou proumes</l>
+          <l><lb/>De pels à la saouro piquanto.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.7">
+          <l><lb/>Courrespoundens, hommé d'inteligenço,</l>
+          <l><lb/>Mi mandes ren que noun siegué atranchi,</l>
+          <l><lb/>Per lou courrié vo per la diligenço,</l>
+          <l><lb/>Car, messiés, senso aquo pouriou gaïré trach</l>
+        </lg>
+        <ab><lb/>ØO+</ab>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Ooussi, l’aoutre matin, ma pichouno fartano,</l>
+          <l><lb/>Fouitado per la mar perdié la tremountano;</l>
+          <l><lb/>Manquet de s'embriga su leis rocs de Planier:</l>
+          <l><lb/>Tamben lou pescadou vias qu’es pas matinier.</l>
+          <l><lb/>Lou vesen ballouta su l’escumo et leis lamos,</l>
+          <l><lb/>Leis tres plus grands journaous per abaouqua lou vent</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Lou pey per divendre que vent.</l>
+          <l><lb/>Va foulié, car deja l'exigeanto impatienco</l>
+          <l><lb/>Fasié caouso coumuno eme la maou-vouyenço;</l>
+          <l><lb/>Deja leis sourds cancans m'anavoun reballa.</l>
+          <l><lb/>Disien lou Bouil-Abaisso es enſin emballa:</l>
+          <l><lb/>Eh ben ! noun.... es toujours plen de sevo et de vido!</l>
+          <l><lb/>Sa roubusto santa creigne ren doou trepas,</l>
+          <l><lb/>Per lou mies prouva vous counvido</l>
+          <l><lb/>Coumo aoutreifes à meis repas.</l>
+          <l><lb/>Lectours qu'aimas la gloiro eme l'independenço,</l>
+          <l><lb/>Graço oou puissant councours de ma courrespoundenço</l>
+          <l><lb/>Qu'es la prousperita de moun pichoun journaou,</l>
+          <l><lb/>Vous expédiarai quaouque plat natiounaou.</l>
+        </lg>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>Sode gemque anale de France</ab>
+        <figure/>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>Se Voules oougmenta ma listo quasi pleno,<lb/>Mi troubares toujour numero dezenoou,<lb/>Dré d'un pichoun oustaon tou noou,<lb/>Viei camin de la Madaleno.</ab>
+        <figure>
+          <head><lb/>ADRESSO DOOU BUREOU.</head>
+        </figure>
+        <p rend="heading"><lb/>Divendré 4 Février.</p>
+        <figure/>
+        <p rend="heading"><lb/>VENTO EN DÉTAIL.</p>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Lou Bouit-Abaisso tout en vers</l>
+          <l><lb/>Jouyous, piquan et pepulari;</l>
+          <l><lb/>Dutertre, Chaix, Camouin, Masverl,</l>
+          <l><lb/>Lou vendran siei soou l'exemplari;</l>
+          <l><lb/>Eis dous Tiatres per lou creidur</l>
+          <l><lb/>Lou soir tan ben nen farai vendré,</l>
+          <l><lb/>Que lou temps siegué mouel vo dur,</l>
+          <l><lb/>Pareissira chasqué divendré.</l>
+        </lg>
+        <p rend="heading"><lb/>PRIS DEIS INSERTIENS.</p>
+        <lg>
+          <l><lb/>Inseraraï leis achals et leis vento</l>
+          <l><lb/>De tout trafic, marlagi, oubjet divers;</l>
+          <l><lb/>Metrai gratis ce que l'espril-inrento,</l>
+          <l><lb/>Lou resto coustara cin sooi perchosque vers.</l>
+        </lg>
+        <figure type="table"/>
+      </div>
+    </body>
+  </text>
+</TEI>

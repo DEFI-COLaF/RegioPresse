@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171725w</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1855-10-27">1855</date>
+          <idno type="ARK">bd6t51171725w</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171725w</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle.<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <ab><milestone unit="column" n="1"/><lb/>de Rose</ab>
+        <p><lb/>vue d' Bdimbourg. Blle compte parmi ses rédacteurs les<lb/>écrivains les plus distingués du parti dans lequel lord Pal-<lb/>merston a choisi presque exclusivement ses collègnes. Son<lb/>numéro d'octobre contient un article étendu sur les résultats<lb/>de la campagne. L'auteur est le partisan décidé, sinon un<lb/>des confidents du cabinet actuel. La question de la paix asa<lb/>place dans cet article d'un caractère tout ministériel; il<lb/>nous a semblé intéressant de faire connaître comment elle</p>
+        <p rend="labelled"><lb/>temps un terme à la prépondérance de la Russie dans la<lb/>mer Noire; en même temps ils nous donnent le droit d'exi-<lb/>ger, d'une manière plus péremptoire, des conditions faites<lb/>pour assurer d'une façon durable l'indépendance complète<lb/>de cette mer. La Crimée une fois au pouvoir des alliés de-<lb/>vient entre leurs mains le gage matériel de l'obtention de<lb/>ces conditions. Il á fallu d'énormes dépenses et de grands<lb/><lb/>Sacrifices pour en arriver là; mais, la flotte du Czar détruite,<lb/><lb/>et ses armées rejetées sur le continent, les puissances mari-<lb/>Simes pourraient, à beaucoup moins de frais, occuper les<lb/><lb/>points de quelque importance dans la Péninsule. Il suffirait<lb/>d'une garnison française de quelques milliers d'hommes et<lb/>d'une escadre d'observation dans la baie d'Odessa pour<lb/>garder Sébastopol, tandis qu'un détachement de forces an-<lb/>glais occuperait Kertch, Iénikalé, et rendrait toute espèce<lb/>de navigation impossible dans la mer d'Azoff jusqu'à la fin<lb/>de la guerre. De la sorte, si la guerre se prolonge, les al-<lb/>liés peuvent sans s'imposer, pour ainsi dire, de nouveaux<lb/>sacrifices, anéantir le commerce et l'iafluence politique de<lb/>la Russie au sud de l'empire et ne lui rendre finalement le<lb/>droit de naviguer dans la mer Noire qu'en lui imposant</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>nous n'en voulons pas conclure que nous approchions du<lb/>terme de cette lutte ou que les ressources de la Russie<lb/>soient déjà épuisées, au point de lui faire accepter la paix à<lb/>des conditions qui satisfassent les puiesances alliées. Mais<lb/>il est clair à nos yeux que, dorénavant, nous pouvons ren-<lb/>dre la guerre très-onéreuse et tres-nuisible à l'ennemi,<lb/>sans qu'elle exige de nous des sacrifices correspondants.<lb/>Nous n'avons à craindre aucun monvement offensif de la<lb/>pari des Russes. Nous pouvons les mettre dans l'impossibi-<lb/>lité d'entreteair des relations commerciales ou autres avec<lb/>la plus grande partie du monde et en même temps poursui-<lb/><lb/>vre en Orient la politique la plus propre à régénérer par le<lb/><lb/>progrès les populations de la Turquie. La confiance des<lb/>Russes leur vient de ce que l'étendue de leur territoire est<lb/>a tout projet d'invasion un obstacle insurmontable. Mais<lb/><lb/>nous n'avons ancune raison de chercher à l'envahir. C'est<lb/><lb/>contre son influence et sa politique extérieures que les<lb/>puissances occidentales se sont unies, et, sous ce rapport,</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>ral de ce pays: nous croyons qu'il ful er de nos sux<lb/>dée; la défense des Tures a été magnifique. Le feu de la<lb/>mousqueterie et du canon a duré sept heures ; des redon-<lb/>tes ont été prises et reprises quatre ou cinq fois à la baĩon-<lb/>nette; le point le plus engagé était la clef de la position ap-<lb/>pelée Tachmak-Tabia. Le général Kmety, qui y comman-<lb/>dait, a été admirable d'énergie et de courage; il conduisait<lb/>lui-même les bataillons qui, à la pointe des baionnettes,</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>lonnes furent repoussées les unes après les autrés et vin-<lb/>rent se briser contre les efforts des assiégés. Enfin, comme<lb/>je l'ai dit plus haut, après un combat de sept heures, iis<lb/>durent céder. Ce fut une déroute complète, un sauve-qui-<lb/>peut général au pas de course jusque dans la plaine, hors<lb/>des alteintes des projectiles de la place, où il leur a fallu</p>
+        <p rend="labelled"><lb/>c'est-à-dire ceux qu'ils avaient laissés; on en complait déjà<lb/>4,000. Le champ de bataille était couvert de cadavres. Sans<lb/>aucune exagération, on peut évaluer leurs pertes à 8,000<lb/>hommes. Si les Tures avaient eu de la cavalerie, figurez<lb/>vous le carnage qui aurait été fait dans tous ces bataillons</p>
+        <p rend="labelled"><lb/>liams et le muchir, avait pris d'excellentes dispositions;<lb/>mais Kmety a été le héros du jour. Les pertes de la garni¬</p>
+        <p><lb/>annonce que les généraux Kowalewski, prince Gargarine,<lb/>Broniewski et Maidel ont étéblessés, les trois premiers griè-</p>
+        <p><lb/>ciens, il y eût des épreuves sérieuses et publiques d'apti-<lb/>tude. L'ordonnance dm 15 novembre 1846, et les instruc-<lb/>tions ministérielles exigent déjà, nous le savons, certaines<lb/>garanties de capacité, mais elles ne nous paraissent pas<lb/>suffire. Quand l'art était à sa naissance, quand la pralique<lb/>en était toute nouvelle, on ne pouvait, sans doute, se mon¬<lb/>trer plus exigeant. Aujourd'hui les sujels sont devenus<lb/>nombreux, et les leçons de l'expérience ont eu le temps de</p>
+        <p><lb/>examens, que les épreuves fussent subies d'après un pro-<lb/>gramme d'études arrêté par l'Etat, sur l'avis des hommes<lb/>spéciaux, et d'une commission prise dans le sein de l'Aca-</p>
+        <p><lb/>pour la partie théorique de cette science récente, comme il<lb/>existe des écoles d'hydrographie et de marine où quicon.<lb/>que aspire au titre de capitaine au long cours doit étudier</p>
+        <p><lb/>ccès de la traversée de confier a des mains mconues le</p>
+        <p><lb/>seule engagée dans cette guerre, et que le maintien de no-<lb/>tre étroite et intime alliance avec la France est, à tous<lb/>égards et dans notre propre intérêt, chose plus importante<lb/>encore que la défaite et l'humiliation de la Russie. Une des<lb/>conditions fondamentale de cette alliance, et en même temps<lb/>sa meilleure garantie, c'est P'esprit de modération dans le-<lb/>quel elle a été formée et le caractère désintéressé de la<lb/>guerre actuelle. Les deux nations ont mis de côté toute con-<lb/>sidération d'intérêt particulier, d'agrandissement et de<lb/>conquête, et se sont unies dans une grande pensée, celle<lb/>de maintenir l'indépendance de;l'Burope. Cette limite assi-<lb/>gnée à noire but et à nos desscins subsiste; elle honore au<lb/>plus haut degré les puissances occidentales; ainsi la base<lb/>de l'alliance peut servir en même temps à déterminer la<lb/>durée de la guerre. Nous avons grande confiance dans la<lb/>bonne foi de nos alliés ; nons rendons hommage à la mo-<lb/>dération, à la fermeté, au jugement que l'empereur des<lb/>Français a montré dans toute cette aflaire. Maisquand nous<lb/>entendons élever d'extravagantes prétentions ; quand nous<lb/>entendons dire que la puissance de la Russie doit être anéan<lb/>tie, son empire démembré, les nationalités opprimées de l'Eu-<lb/>rope appelées à l'insurrection, nous répondons que les traités<lb/>d'alliance sur lesquels repose avant tout le succès de notre<lb/>cause, ne contiennent rien qui ressemble à ces espérances<lb/>de bouleversement général. Et nous pouvons ajouter que<lb/>vouloir aujourd'hui faire sortir de nos succès des plans de<lb/>conquête ou de changements considérables dans la situa¬<lb/>tion territoriale de l'Europe, d'est mettre l'alliance en périt<lb/>et demander en réalité une guerre nouvelle entreprise dans</p>
+        <p><lb/>membres et les partisans les plus impatients des gouverne-<lb/>ments alliés devaient attendre d'une seule saison; et, si l'es-<lb/>prit de sagesse et de conciliation pouvaient prévaloir à<lb/>Saint-Pétersbourg, il ne serait pas impossible que les négo-<lb/>ciations pour la paix fussent reprises avec quelque chance</p>
+        <p><lb/>wighs, n'est pas contredite au fond par le Times, qui passe<lb/>pour Porgane le plus accrédité de l'opioion publique en<lb/>Angleterre, bien que ce dernier journal, s'adressant à un<lb/>public moins rassis, s'y prenne d'une façon un peu bien<lb/>hautaine et belliqueuse pour parler de paix , comme l'a<lb/>montré P'article que nous avoas publié dans notre dernier</p>
+        <p rend="labelled"><lb/>la nouvelle d'on engagement qui a eu lieu entre la garni-<lb/>son de cette place et les troupes russes, dans la matinée du<lb/>samedi 29 septembre, et dans lequel les Russes ont été</p>
+        <p rend="labelled"><lb/>ployé toutes ses forces pour autaquer la ville sur tonte la<lb/>ligne du nord, c'est-à-dire par les redoutes sur les mame-<lb/>lons, d'où, en cas de succès, il aurait pu anéantir Kars et sa<lb/>garnison. Son attaque sur tous les poinis était vive et déci-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

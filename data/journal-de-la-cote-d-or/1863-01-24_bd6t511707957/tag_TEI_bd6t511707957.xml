@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511707957</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1863-01-24">1863</date>
+          <idno type="ARK">bd6t511707957</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511707957</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.5"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Samedi 24 Janvier 1863.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ourna</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <lg>
+          <l><lb/>Prix des abonnements (payables d'arance)</l>
+          <l><lb/>n, 18 f.; — 6 mis, r.; t ois, 5 f.</l>
+        </lg>
+        <p rend="styled"><lb/>Administration et Rédaction, place du Palais, 2, à Dijon.<lb/>PROPRIETAIRE ET ROnCTEON N CE, CharleN NOELLAY.<lb/>Vera-Cruz, que la race nègre n’était pas</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>si vive impatience. est arrivé hier matin<lb/>à Saint. Nazaire avec les dépéches du Mexi¬<lb/>que. Retenu par un conp de vent du nord,<lb/>il n'avait pu quitter la Vera-Gruz que le<lb/>19 décembre. Las nouvelles de l'armée<lb/>sont bonnes : on a des mules pour transpor-<lb/>ter les vivres et les bogages de l'armée<lb/></p>
+        <p><lb/>jorité libérale de la chambre des députés<lb/>c'est même une protestation formelle plutót</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>ministère qui a dirigé les affaires de l'Etat<lb/>sans budget légal et contrairement à la<lb/>Constitation. On a même décrété des dé-<lb/>faible minorité seulement, appuyée par le<lb/>ministère, a fait parvenir jusqu'aux degrés<lb/>du trone de grossières diffamations contre<lb/>les représentants de la nation et a essayé<lb/>d'égarer son jugement sur les droits les</p>
+        <p><lb/>coostitotion, des dépotés, ont été l'objet de<lb/>rexations. La presse a été opprimée. On a es-<lb/>linterrention des ofciers supérieurs de la</p>
+        <p><lb/>won non hnten ehe eo dngecs ei hes<lb/>tre en doute sa volorité de maintenir la consti-<lb/>tution qu'il a jurée. Personne n'en doute en<lb/>efset; mais Votre majesté nous permettra de loi<lb/>sins bodget, la session s'est ouverte sins qu'on<lb/>des faances et 'armnée s'organiter sur des ba-</p>
+        <p><lb/>dinieguer eatre la roit lepsle des depotes et<lb/>du roi leurs intérets de parti. Comme repré¬<lb/>sentants du pays, nous devons déclarer solen-<lb/>nellement que la poix à l'intérieur et la force à<lb/>à une situation constitutionne le</p>
+        <p><lb/>sement dans tout le pays. Mais si le chef<lb/>de l'Etat n'écoute pas un langage si digne<lb/>et si ferme, s'il ne change pas ton minis-<lb/>tère, nous ne voyons pas comment l'accord<lb/>entre le roi et la représentation du pays<lb/></p>
+        <p><lb/>de jour en jour. Les avis de Varsovie por-<lb/>tent que des attroupements considérables<lb/>ont eu lieu dans les bois, sur divers points,<lb/><lb/>du royaume, dans le but de provoquer un</p>
+        <p><lb/>se rétablit partont, mais que, profitant des<lb/>lenteurs diplomatiques, de parti républi¬<lb/>cur dité par Grivas, gagne tous les</p>
+        <p><lb/>ment, d'apres certains journaux staliens.<lb/>que le cabinet de Turin se trouvait. « par<lb/>"des considérations impérieuses, obligé de<lb/>«hâter la conclusion du nouvel emprunt.»<lb/>En réponse à cette arsertion, l'Opinione se<lb/>dit en mesure d'assurer que le gouverne-<lb/>ment n'est nullement obligé d'émettre</p>
+        <p rend="labelled"><lb/>baldià quelques feuilles libérales françaises<lb/>faite en l'honneur du docteur Nétaion.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <figure type="decoration"/>
+        <p><lb/>reconnaitre que, cette fois. M. le chef de bu-<lb/>resu et MM. les emplorés ont montré à mon</p>
+        <p><lb/>les prévisions fixaient aux premiers jours<lb/>de mai la convocation des colléges électo-<lb/></p>
+        <p><lb/>les dispocitions adminisiralives sont prises<lb/>de l'intéricur a arrété la liste des candida-<lb/>tures qui obtiendraient le patronage du</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>législatif sont encore aujourd'hui le sujet<lb/>crois que M. de Morny fera son possible<lb/>pour supprimer la discussion' générale.<lb/>Hier au soir. dans ses salons, il s'en expli-<lb/>quait fort nettement. Il fera entendre aux<lb/>députés que. sur les articles. on pourra dire<lb/>tout ce que l'on aurait dit dans une discus.<lb/>sion générale. et de cette façon. la discus-</p>
+        <p><lb/>disais avant-hier au sujet des discours que<lb/>l'opposition des einq prépare contre l'expé¬<lb/>dition du Mexique. De divers cótés j'en-<lb/>tends dire que M. Jules Favre a reçu tous<lb/>les documents qu’il veut mettre en lumière<lb/>de Juarez lui méme. C'est là une erreur, e<lb/>cueili par un franceis, qul habtte Paris<lb/>sctuellement et qui a suivi de très près</p>
+        <p><lb/>disais qu'elle aurait très probablement un<lb/>conservateur: je ne me trompais pas; et.<lb/>trouvait dans un salon cè l'on causait de<lb/>l'attitude que prendrait la commission. dit</p>
+        <p><lb/>M. Schneider, désignés comme se dispu-<lb/>faut encore placer M. Larrabure. Cette<lb/>nouvelle candidature est née de l'impossi-<lb/>bilité des deux autres. En effet. M. Gra-<lb/>nier de Cassagnac. au point de vue de l'I.<lb/>talie. est plus avancé que la commistion et<lb/>M. Schneider ne partage pas suffisamment<lb/>les regrets que pourra inspirer à la commis-<lb/></p>
+        <p><lb/>dalupe n'a pas été prise et là dessus la</p>
+        <p><lb/>lets, poudre et balles. Il y a trois navires</p>
+        <p><lb/>rous parler de l'Amérique et des projets<lb/>de médiation de notre gouvernement; à ce<lb/><lb/>sujet, je puis vous donner des détails très<fw type="digitisation-artefact"><lb/>u./Bèe</fw></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.5">
+        <p rend="labelled"><lb/>chirait et brûlait des pazes remplies. La tache<lb/>findiquée par Fabio, elle l'avait comprise et ac-<lb/>pensée lui sembloient insuffisantes quand elle</p>
+        <p><lb/>le ciel et rentroit halelante, épuisée; sa mon-<lb/>tore étsit en sueur. Les paysans, qui l'ado-<lb/>raient, avaient vu disporaitre au galog leur<lb/>excellente maitresse et s'étaient signés sur son<lb/></p>
+        <p><lb/>étlice de Florence, entendant on jour lo predi-<lb/>tit ses cheveux se dresser sur sa tete, sin de<lb/>la vérité de ces malédictions. Flavia écoutait<lb/>dans l'air des voix mystéricuses, pleines de<lb/>coubient, agitées, fièrreuses. L'imaginstion de<lb/>des événements qui se préparaient, voysit la<lb/>réalisation prochinine de ses idées. Tout était<lb/>par et splendide derant elle; la justice et lla<lb/> </p>
+      </div>
+    </body>
+  </text>
+</TEI>

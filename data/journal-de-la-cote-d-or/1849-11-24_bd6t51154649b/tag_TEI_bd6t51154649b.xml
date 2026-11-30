@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51154649b</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1849-11-24">1849</date>
+          <idno type="ARK">bd6t51154649b</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51154649b</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.8"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE POLITIQUE, LITTERAIRE, COMMERCIALE ET INDUSTRIELLE,</p>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>1. Durand-Saint-Amand, ancien préfet, est nommé p^e<lb/>département de la Creuse, en remplacement de M. Leroy, appel</ab>
+        <p rend="labelled"><lb/>la Répablique qui modife le personnel de vinst préfec-<lb/>tures. Quinze préfets en exercice sont appelés à d'autres<lb/>fonctions. Quatre préfets en exercice sont appelés à admi-<lb/>nistrer d'autres départements. Parmi les nouveaux préfets,<lb/>on compte trois anciens préfets, dix sous-préfets en exercice</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>ce n'est pas encore là l'épuration désirée et attendue du<lb/>personnel des préfectures; mais on doit, quoi qu'il en soit,<lb/>applaudir à ce commencement de réforme. Espérons qu'elle<lb/>ne tardera pas à se compléter, et que le bonnet rouge des<lb/>renards de février ne se cachera plus dans les salons des</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>aer, en remplacement de Mcouet</p>
+        <p rend="labelled"><lb/>I. de Saint-Marsault, préfet de la Corrèze, est nommé </p>
+        <p rend="labelled"><lb/>département de l'Orne, en remplacement de M. Visinet, appelé à</p>
+        <p><lb/>M. Pierre Leroy, sous-préfet <lb/>département de Saône-et-Loire, en remplacement de M. Cerfberr,</p>
+        <p rend="labelled" ana="#zabanshenas_lin_0.8"><lb/>la Charente-Inférieure, en remplacement de M. Wissoeq, appelé</p>
+        <p><lb/>. arsse, préfet dude en remplacement de M. David, appe</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>M. de Barral, membre du conseil général de l'Isère, est homme<lb/>préfet du département de l'sère, en remplacement de M. Doi¬</p>
+        <p><lb/>Péreira, appelé<lb/>du département du Loiret, en remt</p>
+        <p><lb/>M. Dulimbert, sous-préfet de Béziers, est nommé préfet du dé-<lb/>Lmot de M Du-</p>
+        <p><lb/>eement de M. Tricoche, o mé pél d'autres fo<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>s'en mêle, ses amis de la République démocratique et so-</p>
+        <p><lb/>Fidèle au culte de l'ironie, qu'il a créé dans les Confessions<lb/>d'un révolutionnaire, il raille sans pitié tous ces agitateurs<lb/>qui se débattent dans le vide, tous ces eunuques du socia¬<lb/>lisme qui s'amusent à occuper le parterre de petites propo¬<lb/>sitions inintelligibles; tous ces néo-chrétiens, néo jacobins,<lb/>néo-platoniciens qui recouvrent des nuages de leur méta-<lb/>physique ampoulée du fiel et de mauvaises passions. C'est,<lb/>dit-il, une guerre à mort qu'il a jurée aux révolutionnaires</p>
+        <p rend="labelled"><lb/>bannière des partis rouges, s'écrie-t-il, ne sont pas des vivants,<lb/>ce sont des morts! Ils célèbrent, par une danse de gestes, leurs pro-</p>
+        <p><lb/>hérauts de la révolution qu'il traite le plus mal, c'est<lb/>dau<lb/></p>
+        <p><lb/>e, en remplacement de M. Salamier,</p>
+        <p rend="labelled"><lb/>Dubois, sous-préfet de Villefranche, est nommé p^e du<lb/>département de la Haute-Loire, en remplacement de M. Serrurie</p>
+        <p><lb/> le en emplacement M. Ponce, appelé à</p>
+        <ab><lb/> Ferdinar B</ab>
+        <figure type="decoration"/>
+        <p><lb/>d'à-propos et d'intérêt. Sous la monarchie, MM. les écri-<lb/>vains démocrates reprochaient aux fonctionnaires publics<lb/>de rester en place après un changement de politique ou de<lb/>ministère. Dieu sait comme les professeurs de puritanisme<lb/>épuisaient alors leur vocabulaire! Qui ne se souvient des<lb/>expressions: inféodés à tous les régimes, - les séides du</p>
+        <p><lb/>une occasion d'appliquer leurs doctrines. Le Mémorial de<lb/>Rouen fait surtout observer cela à un préfet ex-rédacteur<lb/>du National. Mais, chose étonnante, tous les démocrates,<lb/>tous les puritains de la veille, sans souci de leurs ancien-<lb/>nes opinions, sans crainte de leur ancien vocabulaire, res-<lb/>tent intrépidement en place, et font la sourde oreille. O<lb/>ciel! ces vertueux citoyens seraient-ils, eux aussi, devenus<lb/>inféodés à tous les régimes? Mais alors à qui se fier? Où<lb/>chercher la vertu? C'est à désespérer de l'humanité tout<lb/>Sudrait réduire l'humanité</p>
+        <figure type="decoration"/>
+        <p><lb/>tre son ancien ami, M. Proudhon; entré autres amén</p>
+        <p rend="labelled"><lb/>née viable; et si quelqu'un l'a abandonnéc, c'est vous. Je puis être<lb/>vos yeux un mauvais théologien, un théologastre, comme vous<lb/>dites, puisque j'ai le malheur de croire en Dieu, et de trouver<lb/>fausses toutes les belles choses que vous avez empruntées à Feuer-<lb/>bach. Mais avec votre athéisme, avec votre négation de toute reli-<lb/>gion, avec votre négation de toute organisation politique et so¬<lb/>ciale, avec votre profond dédain pour l'association, avec votre<lb/>attachement exclusif au principe de liberté, sans considération de<lb/>fraternité et d'égalité, avec toutes les conséquences, enfin, de l'a-<lb/>théisme et de l'individualisme, telles que la concurrence et le<lb/>chacun pour soi, savez-vous que vous ressemblez fort à Malthus,<lb/>vous qui, après moi, avez tant écrit contre Malthus et les malthu-</p>
+        <figure type="decoration"/>
+        <p><lb/>me en sait faire la Montagne; le désordre et le tumulte ont<lb/>été effroyables: c'était une véritable tempête. Quelle honte!<lb/>Il faut avouer que nous donnons là un beau spectacle de<lb/>représentation parlementaire à l'Europe, qui ne doit guère</p>
+        <figure type="decoration"/>
+        <p><lb/>succès que les ennemis de l'ordre en attendaient. On sait, par les<lb/>colporteurs qui viennent de se rapprocher de la capitale pour y<lb/>renouveler leurs provisions, que cette détestable branche de com¬<lb/>merce ne réussit pas, et que les campagnes repoussent les écrits,<lb/>les brochures, les almanachs socialistes que l'on voudrait y jeter<lb/>à profusion pour les pervertir. Les autorités leur font la guerre,<lb/>il est vrai; mais le bon sens des masses la leur fait plus rude en-</p>
+        <p><lb/>liste, malgré les développements immenses qu'elle a pris, est beau-<lb/>coup moins favorablement accueillie dans les campagnes qu'elle<lb/>ne l'était il y a quelques mois. Les paysans, qui possèdent tous un<lb/>morceau de terre et qui ont le sentiment profond de la probité,<lb/>voient clairement où on veut les mener. Aujourd'hui, on leur<lb/>prêche le socialisme, le communisme, la haine des propriétaires<lb/>riches; mais ils savent bien que cette haine s'étend en définitive<lb/>à tout ce qui a la moindre propriété, la moindre parcelle de bien</p>
+        <p><lb/>ceux qui souffrent et qui ont peu; on leur dit, par un abominable<lb/>machiavélisme politique, qu'il faut faire des biens d'émigrés, des<lb/>de frais. Mais on ne leur dit pas que le lendemain les fainéants<lb/>leur feraient la loi et voudraient s’asseoir à leur tour au grand<lb/>banquet du pillage démocratique; il faudrait partager, il faudrait<lb/>priété et les impôts exagérés qui sont la conséquence inévitable</p>
+      </div>
+    </body>
+  </text>
+</TEI>

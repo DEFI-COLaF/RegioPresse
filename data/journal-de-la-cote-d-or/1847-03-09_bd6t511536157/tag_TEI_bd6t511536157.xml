@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511536157</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1847-03-09">1847</date>
+          <idno type="ARK">bd6t511536157</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511536157</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_cat_0.6"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.3"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.3">
+        <ab><milestone unit="column" n="1"/><lb/>u du président de la chambre des députés: L'une est de<lb/>de la législation sur les servitudes militaires dans les</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>e au premier plan ce qui est le plus conforme à ses</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>ides choses utites, du reboisement et des irrigations,<lb/>livret des ouvriers, detravaux de toute espèce, etc., etc.,<lb/>ctorale, tant de fois rebutés, se disposent à de nouvelles<lb/>ptatives, mais, selon toute apparence, se préparent de</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Voici le texte de la proposition de M Duvergier de Hau-</p>
+        <p><lb/>il ne s'élève pas à 400, ce nombre sera complété en appelant</p>
+        <p><lb/>stitut,</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>ceux du colége de France et du sardindes<lb/>Le</p>
+        <p><lb/>Tarrondissement élctoral, à dater de l'obtention</p>
+        <p rend="labelled"><lb/>de chaqu<lb/>cloraux, sont</p>
+        <p><lb/>Lette proposition de M. Duvergier de Hauranne est-elle<lb/><lb/>ieuse? Nous ne le croyons pas. Pour se convaincre<lb/>isi pour la présenter. Nous n'appelons pas sérieuse une<lb/>;nous n'appelons pas sérieuse une proposition qui a été<lb/>lons pas sérieuse une proposition qui ne pourrait être<lb/>lles élections, au moment même où les élections générales<lb/>ennent d'avoir lieu. Comment! la chambre en est à sa<lb/>ar conséquent elle-même ! Vous voulez que, dès son début,</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>proposition. Il ne sera pas difficile de faire voir qu’elle<lb/>d'elle aggrave les inconvéniens réels et généralement re¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>Le Courrier de la Côte-d'Or est toujours à la guerre.<lb/>Tous les matins, il dégaîne son grand sabre et chante la</p>
+        <p><lb/>Heureusement que tout ce bruit n'est qu'en chansons,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>Le mouvement de M. le général Marey, vers Ksar-Zaccar.<lb/>a produit le résultat qu'il en attendait. Le géneral ayant<lb/>marché par le nord des montagnes de Zahrz dans la journée<lb/>du 13 fevrier, a répandu par là l'opinion de son retour<lb/>dans le Tell, a repris ensuite la route du sud le 14 et le 15,<lb/><lb/>et est parvenu à atteindre ce jour là dans la chaîne de<lb/>Senalba, vers Djelfa (environ 400 kilomêtres d'Alger), les<lb/>Ouled-Aïssa, fraction des Ouled-Naïls-Chéragas, sur la-</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Une partie de la cavalerie a du mettre pied à terre pour<lb/>déloger les fantassins de la tribu attaquee des rochers et<lb/>des ravins où ils avaient teurs troupeaux. La résistance a<lb/>été vive et nous a coûté quatre hommes tués, trois blessés<lb/>et une vingtaine de chevaux tués ou blessés. Les Ouled¬<lb/>Aïssa ont perdu quarante à cinquante hommes tués, plus<lb/>de 4,000 moutons, 250 bœufs et bon nombre de chameaux,</p>
+        <p><lb/>La colonne a continué le lendemain sa marche vers Ksar-<lb/>Zaccar, avec l'espoir de tomber encore une fois sur les<lb/>Ouled-Aïssa ou de recevoir leur soumission. Le général<lb/>Marey compte être de retour à Guelt-el-Settel le 28, pour<lb/>lrenevoir un convoi de vivrers eevdoae d'Aumale et qui lui</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p><lb/>L'arrêt, dans l'affaire des troubles de Busançais, vient<lb/>d'être prononcé. Nous rappelle rons que ces troubles ont cu<lb/>lieu pour empêcher la circulat ion des grains. et que M.<lb/>Chambert, propriétaire, a été massacré par les accusés</p>
+        <p><lb/>Bienvenu, Michot et Velluet ont été condamnés à la pei-</p>
+        <p><lb/>Arrouy, Brillant-Godeau, Rouet-Bézard et Billaut ont</p>
+        <p><lb/>Tous les autres accusés, à l'exception de Louis Bézard,<lb/>qui a été acquitté, sont condamnés aux travaux forcés à</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p><lb/>Que nous importe, diront sans doute plusieurs de nos<lb/>lecteurs? — Que vous importe, Messieurs les Dijonnais, à<lb/>vous si justement orgueilleux de vos illustrations de tout<lb/>genre! — Que vous importe, quand c'est en faveur d'un de<lb/><lb/>vos jeunes compatriotes que cet enscignement nouveau<lb/>Sient d'être autorisé ! — C'est là, direz-vous à présent, ce<lb/>que nous ne savions pas. – A la bonne heure. Aussi est ce<lb/><lb/>Qour vous l'apprendre que j'écris ces quelques lignes.<lb/></p>
+        <p><lb/>Il y a peu d’années qu'un pauvre jeune homme de notre<lb/>ville, riche des plus honnétes sentimens (ce qui ne mène pas<lb/>toujours bien loin), n'ayant d'autres soucis et d'autres goûts<lb/>que ceux du travail, se confiant en la Providence et aux<lb/>bonnes intentions dont elle veut être secondée pour bénir<lb/>nos travaux, rassuré peut-être bien encore par le secret<lb/>sentiment de sa valeur; il y a peu d'années, disons-nous,<lb/>que ce jeune homme, muni de quelques lettres de recom-<lb/>mandation, se dirigeait sur Paris pour étudier l’art de</p>
+        <p><lb/>En 1841, il couronna ses études médicales par un tra¬<lb/>vail considérable, où se trahit déjà son goût pour l'histoi-<lb/>re de la médecine. Il entreprit de faire connaitre les idées<lb/>de Galien sur l’anatomie, la physiologie et la pathologie du</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>En 1843, il donnait au public médical une traduction<lb/>nouvelle des principaux ouvrages d'Hippocrate; traduc¬<lb/>tion qu'il enrichissait de notes philologiques et scientifi-<lb/>ques. M. Villemain, alors ministre, voyant le zèle et la ca¬<lb/>pacité de ce jeune savant, n'hésita pas à le charger d'une<lb/>mission littéraire en Allemagne. M. Daremberg avait déjà<lb/>concu le projet de donner une édition nouvelle de Galien,<lb/>plus complète et plus correcte qu'aucune de celles qui exis¬<lb/><lb/>tent. Il savait où il pourrait trouver au dehors des manus-<lb/>crits précieux, trop négligés jusqu'ici, même par les édi-<lb/>teurs allemands qui négligent si peu de chose en ce genre.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>M. Daremberg s’acquitta de sa mission avec un plein<lb/>succès; il s'en revint chargé des dépouilles étrangères, qui<lb/>cette fois n’étaient pas des dépouilles ennemies. L’Allema¬<lb/>gne, qui voyait dans ce jeune visiteur un érudit comme<lb/>elle les aime, lui fit l'accueil le plus empressé et le plus gé-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>A son retour, il publia un savant rapport adressé au<lb/>ministre, rapport dans lequel il annonçait des communi-<lb/>cations plus importantes encore sur Galien. Depuis lors,<lb/>il a donné dans le Dictionnaire des Sciences philosophiques<lb/>un article dans lequel l'illustre médecin de Pergame est ap-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Une érudition aussi vaste, aussi sûre, ne pouvait man¬<lb/>quer d'être encouragée d'une manière plus efficace: M.<lb/>Daremberg fut nomme bibliothécaire de l'Académie royale<lb/>de médecine. C'était bien pour l'Académie et pour le bi¬<lb/>bliothécaire; mais ce n'était pas assez pour la science et<lb/>pour le public. L'enseignement de l'histoire de la médecine<lb/>était à créer. M. de Salvandy, si plein de sollicitude pour<lb/>tout ce qui tient à son ministère, vient donc d'autoriser M.<lb/>Daremberg à ouvrir un cours sur l'histoire de la médecine.<lb/>Nous en avons la premiere leçon sous les yeux : elle se<lb/>distingue par la méthode, la justesse d'esprit, la clarté et<lb/>la simplicité du style. Après avoir défini ce qu'il entend par<lb/>l'histoire de la médecine, le professeur fait ressortir l'im-<lb/>portance de cette histoire pour la connaissance théorique<lb/>et pratique de cette science. C'est particulièrement sur ce<lb/>point qu'il fallait avoir raison, et d'une manière évidente;<lb/>car c'est la ce que n'admettent guère les praticiens. Ils pen¬<lb/>sent volontiers que la médecine des anciens a dû être aussi<lb/>imparfaite que leur physiologie et leur anatomie. Ils s'i¬<lb/>maginent que le temps est comme un grand crible qui lais¬<lb/>se passer et se perdre tout ce qui est mauvais ou moins<lb/>bon, et qui retient infailliblement ce qu'il y a de meilleur:<lb/>en sorte qu’il suffirait toujours de prendre la science au<lb/>point précis où elle est conduite par les contemporains<lb/>pour l'avoir dans toute sa plénitude et toute sa pureté ac-<lb/>tuelles. Mais quels sont les contemporains? Les morts de<lb/>la veille ne comptent-ils dejà plus? Connaît-on bien les<lb/>théories médicales du dernier siècle ? Toute la science pra-<lb/>tique de cette époque est-elle bien surement parvenue jus-<lb/>qu'à nous? Où se trouve-t-elle consignée dans les publica-<lb/>tions du moment? Un auteur n'a-t-il pas trop souvent<lb/>plus à cœur de publier des nouveautés qui lui appartien¬<lb/>nent, fussent-elles moins utiles que de reproduire des doc-<lb/>trines et des pratiques plus anciennes, mais dont il attend<lb/>moins de gloire et de profit ? Voila donc la génération qui<lb/>nous précède immédiatement qui sera délaissée, avec une<lb/>partie de son experience traditionnelle ou propre! — Ce<lb/>sont des anciens! — Oui, sans doute; mais, vous, si vous<lb/><lb/>voulez être modernes au point de ne rien devoir à vos pré¬<lb/>décesseurs, prenez garde d'être si peu anciens que vous<lb/>n’en soyez trop nouveaux, plus nouveaux qu’Hippocrate<lb/>et Galien n'étaient novices dans leur art. Ce n'est pas là un<lb/>pur jeu de mots, c'est une idée, et une idée vraie. Si vous<lb/>voulez, au contraire, vous rattacher à vos maîtres immé¬<lb/>diats, pourquoi briseriez-vous avec les maîtres de vos mai¬<lb/>tres? Ne sont-ils pas dignes encore de vos respects? Mais<lb/>alors ou commencent les modernes et où finissent les an-</p>
+        <p><lb/>Quel spectacle intéressant, d'ailleurs, que cette tradition<lb/>scientifique indéfectible, qui s'accroît et s'épure sans ces-<lb/>se; qui se modifie quelquefois peut-être sans grand profit,<lb/>mais, enfin, qui vit et se meut ! N'y a-t-il pas quelque avan¬<lb/>tage a savoir tout ce qui a été tenté pour soulager nos mi¬<lb/>sères, et avec quel succès divers? J'ai souvent pensé qu'un<lb/>médecin capable de discerner l'absurde du vraisembla ble<lb/>aurait immensément à gagner, s'il possédait toutes les recet-<lb/><lb/>tes des bonnes femmes, tous les arcanes qui ont eu cours<lb/>parmi le peuple. Et combien de vérités qui sont invraisem¬<lb/>blables ! L'expérience ! l'expérience! Et le monde est assez<lb/>vieux déjà pour que les observations du peuple, jointes à<lb/>celles des médecins avant et depuis Hippocrate, soient d'u-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Cest preci-ément cette importance que M. Daremberg<lb/>fait ressortir dans sa première leçon. Et, d’ailleurs, les<lb/>modernes sont plus anciens ou les anciens plus modernes<lb/>qu’on ne pense; et cela, peut-être à l'égal insu des uns et<lb/>des autres. « C’est ainsi, dit M. Daremberg, que Brown a<lb/>« eu pour précurseur T'hemison ; que Broussais nous rap¬<lb/><lb/>« pelle Erasistrate par ses théories, sinon par sa pratique;<lb/>« la doctrine de Boerhave sur l'erreur de lieux est en quelque<lb/>« sorte une combinaison de celle d'Asplépiade et d'une par¬<lb/>« tie de celle d'Erasistrate lui-même; les méthodistes se<lb/>« montraient ardens defenscurs du solidisme, et l'on con-<lb/>« naît les efforts de Galien pour constituer la médecine hu¬<lb/>« morale, remise de nos jours en honneur sous une forme</p>
+        <p><lb/>Toute histoire intelligente, je veux dire toute histoire<lb/>digne de ce nom, est essentiellement critique; elle ne se borne<lb/>point à compiler, elle juge. Mais pour juger, il faut<lb/>un moyen d'épreuve. Quel sera celui de l'historien de la<lb/><lb/>medecine? C'est lui-mème qui va nous le dire. On verra<lb/>egalement par là son esprit de modération et de sagesse.</p>
+        <p rend="labelled"><lb/>« Il ressort de ce qui précède que j'accepte la science<lb/>« telle qu'elle est constituée aujourd'hui dans les livres et<lb/>sition emploie souvent. C'est un essai timide de révolution!<lb/>C'est quelque chose de violent et d'étroit ! On y trouve à<lb/>la fois un peu de suffrage universel, un peu de suffrage à<lb/>deux degrés par l'adjonction des membres des conseils mu-<lb/>nicipaux, un peu de cens, un peu de capacité, un peu de<lb/>tout, moins ce que chaque systême a de complet et de</p>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <figure type="decoration"/>
+        <p><lb/>Plusieurs fois nous avons publié divers articles pour<lb/>rassurer les populations sur les subsistances. On ne lira pas<lb/>sans intérêt les lignes suivantes que nous empruntons au</p>
+        <p rend="labelled"><lb/>que le prix des gr qu' s'y réduise de quélque ee fs. Lps aespére-<lb/>sionnemens sont faibles dans les ports, excepté à la Nouvelle-Or¬<lb/>léans. New-York, qui est le principal marché d’exportations pour<lb/>les farines, n'a pas encore de communication ouverte avec l'inté¬<lb/>rieur, parce que le canal Erié, qui lui amène cette denrée, est en¬<lb/>core gelé; il doit même l'être quelque temps encore; c’est de la<lb/>région située au-delà des grands lacs, dans la grande vallée cen¬<lb/><lb/>trale de l'Amérique du Nord, qu'on tire la majeure partie des<lb/>blés et des farines qui se rendent à New-York. En 1844, sur 252<lb/>millions de kilogrammes de blé ou de farines que le canal Eriéa<lb/>jetés sur New-York, 180 millions provenaient du pays situé au-de-<lb/>là des lacs. Or, du côté des lacs, le canal n'a jamais ouvert avant le<lb/>mois d’avril. Mais aussi les prix actuels laissent beaucoup de pro¬<lb/>fit au commeree. Ainsi la farine est côtée à New-York au plus 7<lb/>dollars ou 37 fr. 33 c. le baril, contenant 195 livres avoir du poids,<lb/>en 89 kilogrammes, ce qui fait ressortir à 41 fr. 60 c. les 100 kilo¬<lb/>grammes, qui sont côtés aujourd'hui à Paris 64 ou 65 fr. La dil-<lb/>rérence de 23 fr. est plus que suſfisante pour couvrir tous les frais<lb/>de transport et de commission, et pour laisser par delà un bénéfi-</p>
+        <p rend="labelled"><lb/>mérique un grand renfort, on a la certitude qu'il s'y trouve beau-<lb/>coup de grains, et que nous pouvons compter sur ce pays pour la<lb/>saison qui précédera la récolte. D'ici là nous aurons la ressource<lb/>des blés d'Odessa, et les existences à l'intérieur sont très-considé-<lb/>rables. L’Amérique nous serait d’un bien plus grand secours en-<lb/>core, si l'alimentation publique en France était plus vàriée, si lo<lb/>populations étaient mieux familiarisées avec un grain que le Midi<lb/>de la France produit déjà avec beaucoup de succès, mais qui n’a<lb/>pas pénétré dans la consommation du Nord, et que l'Amérique ré¬<lb/>colte en quantité immense: nous voulons parler du maïs, dont<lb/>maintenant la production aux Etats-Unis est cinq fois plus grande<lb/>que celle du froment. Dans l’intérieur du territoire de l'Union<lb/>l’on a vu quelquefois le maïs à 3 ou 4 fr. l’hectolitre. A la Nou¬<lb/>velle-Orléans, il est tombé quelquefois à 5 fr., et le transport or¬<lb/>dinairement de la Nouvelle-Orléans en Europe n’excéderait pas 3</p>
+        <p rend="labelled"><lb/>dres, le gouvernement a fait ses dispositions afin de hâter ses ar-</p>
+        <p rend="labelled"><lb/>sur les blés et les orges particulièrement. Les prix sont<lb/>no ninaux : blés, 52 50 et 53 fr., sans preneur; orges, 4</p>
+        <p><lb/>Les avoines sont demandées et en hausse. Elles devien-<lb/>nent rares et paraissent susceptibles de ne pas diminuer<lb/>d'ici à la récolte. Leur cours est de 25 75 à 26 fr. ; —<lb/><lb/>l'hectol., 10 fr. à 10 80. Les farines ne sont demandées que<lb/>pour l'arrondissement et les besoins de la boulangerie. Elles<lb/>valent, en gros et au comptant, 89 et 90 fr. les 125 kil. ; à<lb/>la boulangerie, 90 à 92 fr. en premières. Les secondes et</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>On attend sous peu des arrivages importans en farines<lb/>du Languedoc, dont on ne connaîtra le prix qu’après essai</p>
+        <p><lb/>Tout porte à croire que rien ne manquera sur notre place.</p>
+        <p rend="labelled"><lb/>ralenti, par suite de la rigueur de l'hiver et du renchéris-<lb/>sement des subsistances, ont repris une notable activité à<lb/>la foire de Lons-le-Saunier, et cette foire a présenté dans<lb/>l'ensemble de ses transactions un résultat satisfaisant. On y<lb/>a remarqué un grand nombre de chevaux suisses, belges<lb/>et mecklembourgeois ; le bétail était très-nombreux et les<lb/>arrivages de tous genres ont eté abondans. Sous tous les<lb/>rapports, notre dernière foire peut étre considérée comme<lb/>importante, et notre ville a présenté, par l'affluence des<lb/>étrangers, un aspect animé dont nous étions deshabitues</p>
+        <p ana="#zabanshenas_cat_0.6"><lb/>315 porcs, 23 veaux, 158 moutons, 336 stères 50 c. de<lb/>planches en poutres, 289 steres de bois de chauffage,<lb/>28.000 kil. de foin, 23,500 kil. de paille, 892 voitures</p>
+        <p><lb/>nier marché, une baisse de 10 centimes sur toutes les qua¬<lb/>lités de grains, et les approvisionnemens ont été si abon<lb/>dans que plus de 7,000 doubles decalitres de ble n'ont point</p>
+        <p rend="labelled"><lb/>tolitres de grains aux prix moyens que voici : froment,<lb/>40 fr. 71 0.: scigte. 30 fr.; orge 26 fr. 49 c.; mais, 35 fr.;</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>çon, près de 1,900 hectolitres de froment étaient en vente,<lb/>et 1,500 sont restés invendus. Le prix moyen, pour les<lb/>358 hectolitres achetés, a été de 42 fr. 05 c. l’un, ou 8 fr.<lb/>1 c. le double-décalitre. Ces chiffres présentent, sur ceux<lb/>du marché précédent, une baisse de 45 c. par hectolitre, ou<lb/>9 c. par double-décalitre. Les ventes ont eu lieu de 7 fr. 85</p>
+        <p rend="labelled"><lb/>de Lunéville et se rendant à Lyon avec la même mission<lb/>que celui du 8^e, parti le 4, passera à Besançon le 10 mars<lb/>courant. Il est composé de 3 officiers, 86 sous-officiers et<lb/></p>
+        <p><lb/>Un pareil détachement du 3^e d'artillerie passera, les 9 et<lb/>10 du même mois, à Lavoncourt et à Gray, venant de</p>
+        <p rend="labelled"><lb/>farines ont été cotés ainsi qu'il suit sur les marchés de Lyon,<lb/>(prix moyen) froment, 36 fr. 09 c. l'hectol.; seigle, 31 fr.<lb/>87 c.; orge, 23 fr. 87 c.; avoine, 12 fr. 12 c. – Farines:</p>
+        <p><lb/>la première quinzaine de mars: pain forain, 60 c.; pain de<lb/>« dans les écoles, comme le criterium le plus solide de la<lb/>« science antérieure; ce n'est point à dire pour cela que la<lb/>« première soit, à mon avis du moins, l'expression du der-<lb/>« nier progrès; qu'il ne reste plus rien à l’avenir, et qu’on<lb/>« n’a plus rien à demander au passé; mais l'avenir n'est<lb/>« point en mon pouvoir; je ne saurais aller au-delà de l'e¬<lb/>« xistence et de la réalité; j’ai foi au présent et aux im-<lb/>« menses travaux entrepris d’après une méthode plus ri¬<lb/>« goureuse que celle de nos prédécesseurs; quant au pas¬<lb/>« sé, j'espère pouvoir me dégager assez des préoccupa¬<lb/>x tions actuelles pour croire que les acquisitions modernes<lb/>"ne sauraient annuler ce qui a été fait jusqu’à nous:<lb/>question délicate et ardue qui appartient à la fois au<lb/>« dogme et à l'histoire, et qu’il laut traiter avec une extrême</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>thodes à réhabiliter, des doctrines à faire revivre; il fau¬<lb/>dra donc bien dépasser notre sphère, quand nous ne<lb/>« trouvons pas chez les contemporains les élémens suffi¬<lb/>sans pour résoudre les problèmes qui s’offrent à nous;<lb/>c'est ainsi que l'histoire même nous viendra en aide pour</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p ana="#zabanshenas_frp_0.8"><lb/>adressé la lettre suivante à MM. les president et membres</p>
+        <p rend="labelled"><lb/>duit cette année des béliers des races anglaises New-Kent et Dish-<lb/>ley; le comité parait encourager cette introduction. Permettez,<lb/>Messieurs, au commerce des laines de vous faire quelques obser-<lb/><lb/>vations qu’il regarde comme étant toutes dans l'intéret des pro¬<lb/>priétaires de moutons; il pense n'avoir pas de meilleurs interprè¬</p>
+        <p rend="labelled"><lb/>une hauteur de mèche dont il n'a nul besoin; mais, par contre, il<lb/>lui enlève la souplesse et la douceur qui font les qualités précieu¬<lb/>ses de sa laine. Déjà la fabrique se plaint que nos laines ont perdu<lb/>beaucoup de leur finesse. Quelques fabricans même refusent de<lb/>les acheter par cette raison. Que sera-ce quand, par le croise-<lb/>ment dont nous vous entretenons, on aura enlevé à ces laines les<lb/>qualités qui leur restent? Ne serait-il pas plus profitable aux pro¬<lb/>priétaires d'améliorer ce qu'ils ont, ce qui serait facile et peu dis-<lb/>pendieux, plutôt que de perdre ce qu’ils ont acquis par quarante</p>
+        <p rend="labelled"><lb/>nous venons seulement vous faire connaitre l'opinion des fabri¬<lb/>cans, et signaler à l'agriculture les inconvéniens qui résulteraient</p>
+        <p rend="labelled"><lb/>après le bélier anglais on ramène le bélier mérinos, ne reprend<lb/>jamais la douceur ni le soyeux qu’elle avait; elle joint à cet incon¬<lb/>vénient celui de donner des toisons jaunes et échauffées, et d'ont</p>
+        <p rend="labelled"><lb/>les acheteurs de Reims, celui de donner des toisons d’un poids<lb/>moindre que le mouton mérinos, on verra quel danger il y a pour<lb/>l'agriculture à courir les chances de cet essar : car elle trouverait<lb/>évidemment perte de poids et diminution de prix. Cette laine est<lb/>une qualité bâtarde qui ne peut plus servir à la fabrication des<lb/>étoffes douces, qui n'a pas assez de force et de nerf pour être ap¬<lb/>pliquée à la fabrication des étoffes de laine sèche, et qui ne saurait</p>
+        <p rend="labelled"><lb/>viendra, en revenant au bélier mérinos, à en ramener la qualité<lb/>le sang anglais ne se détruit pas; et, pour le faire disparaitre,<lb/>faudrait supprimer tous les animaux qui auraient de ce sang, quel¬</p>
+        <p rend="labelled"><lb/>mens anglais. Nous avons cru devoir vous la faire connaître, et<lb/>nous venons prier les cultivateurs de ne pas sacrifier aux hasards<lb/>des essais une qualité de laine acquise, et qui fait un de leurs plus</p>
+        <p rend="labelled"><lb/>la Côte-d'Or, d'un rapport de M. Bonnet, où sont longue-<lb/>ment et vivement discutées et réfutées les assertions des</p>
+        <p><lb/>Après ce rapport vient un excellent mémoire de M. Gi¬<lb/>rardin, sur les excrémens de l'homme considérés comme<lb/>engrais, mémoire où nos agriculteurs puiseront d'utiles</p>
+        <p><lb/>Le 11 février dernier, on a découvert dans la rivière<lb/>d'Ouche, sur le territoire de Plombières-lès-Dijon, le cada-</p>
+        <p><lb/>rechercher si quelque individu, auquel le signalement<lb/>suivant s'appliquerait, aurait disparu récemment de leurs<lb/>communes, et de lui transmettre les renseignemens qu'ils</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>centimètres, cheveux noirs, sourcils châtains, front décou¬</p>
+        <p><lb/>Cet homme était vêtu d'une chemise de grosse toile, mar¬<lb/>des lettres L. J. Z.; de deux pantalons. l'un en gros drap<lb/>brun foncé, et l'autre en gros treillis bleuâtre; d'un gilet<lb/>en laine rayée, doublé en toile rousse; d'une cravate en<lb/>coton bleu, avec de petits dessins blancs ; d'une blouse en</p>
+        <p><lb/>haut point l'agriculture: le propriétaire qui fait creuser<lb/>un fossé à l'extrémité de son terrain peut le placer à la li¬<lb/>mite même, sans laisser au-dela aucun espace. Il en est<lb/>coutumes qui exigeaient qu'un certain espace fût laisse<lb/><lb/>guës. Cette jurisprudence de la cour de cassation va réfor</p>
+        <p><lb/>dises de toute espéce. Cette foire, dont l'existence est tres<lb/>dure trois jours, non compris celui du déballage et celu</p>
+        <p><lb/>France, préfet de la Côte d'Or, a accordé une gratification<lb/>pourvu des cordes et agrès nécessaires, a sauvé, à Somber-<lb/>non, au péril de sa vie, une petite fille de 4 ans qui était</p>
+        <p rend="labelled"><lb/>projet, vient de provoquer la réunion de commissions dé<lb/>partementales chargées de proposer l'organisation de nou<lb/>velles brigades, et de designer les localités où elles de</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>France, prefet de la Côte d Or, a accordé une gratificatio<lb/><lb/>se sont particulièrement distingués et ont reçu des blessu</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.8"><lb/>divement qu’une chasse étrange, telle qu'il ne s'en est peut<lb/>être jamais vu dans les annales des chasseurs (surtout dan<lb/>celles écrites par eux-mêmes), a eu lieu à Prusly-sur-Ource.<lb/>Nalgrè ses 30 jours d'âge, nous citons ce fait à nos lecteurs<lb/>afin qu'ils aient à l'enregistrer dans leur mémoire, s'il n'y</p>
+        <p><lb/>de neige, près de rentrer chez elle, elle eut son parapluie<lb/><lb/>emporté par un tourbillon; ce fut vainement qu’elle<lb/>chercha à le ressaisir, il finit par se dérober à sa vue<lb/>Force lui fut de regagner sa demeure sans ce protecteur des</p>
+        <p><lb/>neige; mais qu'importe le froid de pied, quand on a en vu<lb/>fumet !.... L'animal s'arrête, les chasseurs gagnent du ter<lb/>révolte de la bête, ils lui font une décharge de six coups de<lb/>fusil: l'animal tombe, se relève furieux et... part en boitant</p>
+        <p><lb/>lui crie-t-on, il y a du danger; ne voyez-vous pas qu'il es</p>
+        <p><lb/>et, à la grande stupéfaction de ses trois confrères, il pren<lb/>le sanglier et s'en sert immédiatement comme d'un para<lb/>pluie. Ce n'était rien moins que le domestique de la veur</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>Deux jeunes gens de Neuſchâteau, travaillant à Chaumon<lb/>revenaient gaiment passer les jours gras au milieu de leur<lb/>tombait abondamment, chassée par un vent impétueux<lb/>ner, presque mourant, jusqu’au faubourg de l'Hôpital, o<lb/>il reçut des secours empressés. Moins heureux que lui, so<lb/>camarade, le sieur Nicolas Oudin, menuisier, âgé de 28 ans<lb/>un kilomètre de Neufchâteau, près de la ferme de Galman<lb/>chien, où il fut trouvé le lendemain par un cantonnier<lb/>Une quète a été faite par MM. les conseillers municipaux</p>
+        <p><lb/>sin du prieuré dont il dépend, ensevelit tout le hameau<lb/>sous sa masse énorme, combla le lit de l'Arve et s'étendi<lb/>mentées par l’Arve avaient disparu. Après deux jours de</p>
+      </div>
+    </body>
+  </text>
+</TEI>

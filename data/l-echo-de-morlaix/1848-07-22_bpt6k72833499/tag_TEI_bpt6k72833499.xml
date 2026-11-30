@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72833499</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1848-07-22">1848</date>
+          <idno type="ARK">bpt6k72833499</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72833499</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.1"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>DIXIENE ANNEE.</fw>
+        <fw type="runningTitle"><lb/>SAMEDI 22 JUILLET 1848.</fw>
+        <ab><milestone unit="column" n="2"/><lb/>FEUCES</ab>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/>5 Ce Journal publie les Ventes, les Annonces judiciairer, a, industrielles,</p>
+        <ab><lb/>agricoles, et les Avis divers.</ab>
+        <p rend="styled"><lb/>Eehe parali le ssmedi de chaque semaine. — Le prìx de l'abonnement pour une année, est de le fr. pour Merlair, et de 11 fr. 3e c. par la poste. — Les lettres, les paquets et l'ergent<lb/>On s'abenne, à Paris, à l'Offce cerrespandanre de Messieur<lb/><lb/>Geunaa, Imptimeur-Libraire, à Morlais<lb/>rue Notre-Dame-des Vietoires, 46 (Plaee de la Hourse), entrée par la rue Hrongniart, eu lon regoit les aungnees pour l'Eche; dans les departements, chea les Libraites et<lb/>nu Hureau du Journai, cher<lb/>vent ette adresses franco<lb/>cher les Directeurs des postes. — Prix s’insertion : 23 cent.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p rend="labelled"><lb/> Les journaux non cautionnés devant s'abstenir<lb/>de la publication de tout article politique, et l'Echo de<lb/>de Morlais étant du nombre de ces feuilles, nous ne<lb/>saurions admettre dans nos colonnes que le genre d'é¬<lb/>crits qui, depuis la fondation du journal, ont seuls ali¬<lb/>menté sa rédaetion, c'est-à-dire : les articles d'intéret<lb/>local, ceux concernant l'agriculture, l'industrie, le<lb/>commeree, les annonces de ventes, les avis judiclaires<lb/>ou administratifs, enfin les morceaux de littérature.<lb/>Nous reproduirons aussi les nouvelles (non politiques<lb/>les plus intéressantes des journaux de Paris et des dé-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/> Extrait des condamnations prononcées par le<lb/>tribunal de simple police de Mortaix, le 14 juillet.</head>
+        <p><lb/>Voitures saisles sur la voie publique, 2 ; Balances<lb/>fausses, 3; Tapage nocturne, 2; Registre d'auberge<lb/>mal tenu, 1; Jet d'eau par les fenètres, 3 ; Pain<lb/>vendu au-dessus du prix de la taxe, 1; P¬<lb/>sente sans être marqué, 1; Chiens mis e<lb/>Le Commissaire de Police,</p>
+        <p rend="labelled"><lb/>200 kilogrammes de linge et de<lb/>par les dames de Morlaix chez les su<lb/>ont été expédies pour Paris, par le Morlaisien.</p>
+        <p rend="labelled"><lb/>— Le 17 de ce mois, un incendie assez considérable<lb/>a eu lieu au village de Kervénahant, commune de<lb/>Pleybert-Christ. Trois maisons et une partie de ce<lb/>qu'elles contenaient ont été la proie des flammes. Rien<lb/>n'était assuré. La perte est évaluée á 6102 fr. On at-<lb/>tribue ee sinistre à un chat qui était couché dans lei<lb/>foyer d'une des maisons incendiées et qui a du com-<lb/>muniquer le feu dans l'intérieur de la maison en se<lb/><lb/>sauvant des que les flammes du foyer l'eurent atteint.<lb/>Le même jour, un autre incendie a eu lieu au vil¬<lb/>maun a ete munee enterement, et tout ce qu'elle con<lb/>tenait. La perte est évaluée a 1000 fr. : rien n'était<lb/>assuré. On présume que c'est un enfant de deux ans<lb/>qui a pu mettre le feu a un lit en jouant près du foyer.</p>
+        <p rend="labelled"><lb/>Hier vendredi 21 juillet, vers une heure de<lb/>l'après-midi, l'avis a eté donné par un eavalier arri¬<lb/>vant a toute bride, qu'un incendie consumait l'etablis-<lb/>sement mécanique situe sur le Queflent, au lien de<lb/>Pont-Paut, et consaeré a la préparation du lin. Quel-<lb/>ques minutes après, des eitoyens s'attelaient aux<lb/>pompes, se portaient au pas de course sur la ronte de<lb/>Pont-Paul et une foule nombreuse arrivait sur les lieux.</p>
+        <p><lb/>Le vent soufflait avec violence; il a été impossible<lb/>de préserver le bâtiment principal, détruit avec la</p>
+        <p><lb/>Des premiers renseignements obtenus sur le terrain,<lb/>au moment du désastre, il résulterait que la chaleur<lb/>produite par le frottement d'une machine aurait deve-<lb/>loppé le feu qui aurait gagné une cloison, et par<lb/>suite, du uin déposé dans l'établissement, qui était</p>
+        <p rend="labelled"><lb/>— Une cirenlaire préfectorale concerne la réception<lb/>et l'entretien des armes confiées aux gardes nationales.<lb/>M. le prefet rappelle l'importanee qu'il y a à ce que<lb/>les maires exigent un récépissé de chaque garde na-<lb/>tional, afin qu'en cas de décès, d'exemption, de<lb/>changement de résidence ou de radiation du contrôle<lb/>pour quelque cause que ce soit, on puisse toujours être<lb/>en mesure de réclamer avec certitude l'arme qui ap-</p>
+        <p><lb/>Il serait bien aussi que, dans chaque compagnie ou<lb/>subdivision de compagnie, un officier fût spécialement<lb/>chargé de veiller au bon entretien et à la conservation<lb/>de l'armement, et surtout à ce que, dans aucun cas,<lb/>on ne diminuat la longueur des canons de fusils.</p>
+        <p><lb/>M. le préfet insiste sur ce point d'une manière toute<lb/>spéciale, et insite MM. les maires a rappeler aux<lb/>gardes nationanx qu'en faisant subir ces mutilations<lb/>aux armes qui leur sont confiees, lis en altèrent la<lb/>solidité, s'es posent à des accidents graves et se placent<lb/>dans la situation d'ailleurs d'avoir à payer immèdia-<lb/>tement le prix d'armes ainsi détérlorées.</p>
+        <p><lb/>Outre ces mesures urgentes à prendre immédiate-<lb/>ment, M. le préfet laisse aux maires le soin d'adopter<lb/>et de preserire toutes celles qui leur paraitraient de<lb/>nature à atteindre le but de la conservation du matériel<lb/>important confié par la République aux gardes natio-</p>
+        <p rend="labelled"><lb/>Une autre clreulaire rappelle à MM. les maires<lb/>uue Instruction sur les meilleurs procèdès à employer<lb/>pour la consercation des grains qui ciennent d'être<lb/>coupés. Elle est insérée dans le N^o 903 du Bulletin et<lb/>porte la date de 5 juillet 1847.</p>
+        <p><lb/>Sans doute, cette récolte s'annonce sous les auspices<lb/>les plus favorables, et tout fait espérer que ses pro-<lb/>duits fourniront abondamment et a bon marché à la<lb/>subsistanee du peuple, pendant l'année, aux besoins<lb/>de laquelle elle doit pourvoir. Mais il n'en est pas<lb/>moins de la plus haute importance de s'en assurer tout<lb/>le bénéfice, en veillant soignensement à la conserva-<lb/>tion des grains, et en prenant toutes les précautions<lb/>nécessaires pour prévenie les pertes qui pourraient étre<lb/>occasionnées par les vieissitudes atmosphériques pen-<lb/>dant la moisson, soit avant, soit après la mise en</p>
+        <p><lb/>M. le préfet invite MM. les maires à donnec lecture<lb/>de l'instruction précitée, pendant deux dimanches<lb/>consécutifs, à l'issue de la messe paroissiale, et de ne</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_0.1">
+        <fw type="digitisation-artefact"><lb/>vure gamea.fr/Bibliotèque naione de Franc</fw>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.8">
+        <ab><lb/>„<lb/>nécessaire pour le maintien du bon ordre ; que cette<lb/>intervention, dans bien des cas, est un moyen de plus<lb/>de succès ; mais cette intervention ne doit être qu'un<lb/>accessoire, car la direetion d'une industrie est sujette<lb/>à bien des erreurs, à bien des entraves, quand elle<lb/>n'a pas sur les lieux un agent qui la connaisse bien,<lb/>qui la pratique et qui soit le représentant de son direc-<lb/>teur institué (son ministre) pour répondre à toutes les<lb/>éventualités; et s'll faut des preuves du besoin impé-<lb/>rieux de la présence constante d'un agent du ministre<lb/>de l'agriculture dans les départements, nous les trou-<lb/>verons dans la nécessité de contrôler sur les lieux même<lb/>les dépenses des réunions agricoles et dans l'obligation<lb/>de ne primer et encourager que ce qui mérite de l'être.</ab>
+        <p><lb/>1° Il faut un représentant de l'agriculture dans chaque<lb/>département, pour assister a la confection du budjet de<lb/>chaque réunion agricole, afin d'étudier les besoins de<lb/>chaque localité, qui ne sont pas les mêmes partout,<lb/>et de faire appliquer les subventions du gouvernement<lb/>et des départements, soit à faire progresser ce qui est<lb/>progressible, soit á introduire ou à protèger une<lb/>branche nouvelle de l'industrie agricole.</p>
+        <p rend="labelled"><lb/>2° Il faut un représentant de l'agriculture dans<lb/>chaque département, pour vérifier si dans les réunions<lb/>agricoles on a employé les fonds d'encouragement de<lb/>la manière convenue et s'il y a utilité soit de persister<lb/>dans un système, soit d’en changer.</p>
+        <p><lb/>3o Il faut un représentant de l'agriculture, pour faire<lb/>une statistique des lieux où il y a des améliorations<lb/>agricoles possibles, pour visiter ceux où l'on a fait des<lb/>travaux qui donnent aux agrieulteurs le droit de se<lb/>présenter aux divers concours, afin de n'accorder des<lb/>primes qu'à ceux de ces travaux qui peuvent avoir<lb/>de la durée et dont la dépense est compensée par les</p>
+        <p><lb/>9° Il faut enfin un représentant de l'agrientture<lb/>dans les départements, pour instruire le ministre des<lb/>apparences ou du résultat des récoltes, afin d'étudier<lb/>serieusement à Paris la question si importante des sub-<lb/>sistances, qui est chaque année à l'ordre du jour.<lb/>-</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Au congres agricole provincial de la Bretagne tenu<lb/>à Quimper en septembre 1817, l'honorable citoyen<lb/>O. de Sesmaisons, aujourd'hui représentant du peuple,<lb/>a démontré la nécessité de la présence d'un inspecteur<lb/>d'agriculture dans les départements, pour s'occuper<lb/>de la question des subsistances.</p>
+        <p><lb/>De tous ces motifs nous concluons que l'organisa-<lb/>tion de l'agrieuiture en France ne sera complete que<lb/>lorsqu'll y aura dans chaque département un agent du<lb/>ministère de l'agriculture ; d'ailleurs, la présence de<lb/>cet agent engagera a créer des comices la ou il n'y en<lb/>a pas, stimulera le zète de ceux qui marchent, réveil-<lb/>lera ceux qui s'endorment, et ses études agricoles et<lb/>ses rapports seront des documents précieux pour le<lb/>gouvernement et le particulier.</p>
+        <p><lb/>Le congrès du centre de l'ouest de la France avait<lb/>demandé un inspecteur d'agriculture pour chaque dé-<lb/>partement de son ressort , et dans le vœu qu'll expri-<lb/>mait à ce sujet, il disait que cet inspecteur serait sous</p>
+        <p><lb/>les ordres du préfet. Nous admettons cette direction<lb/>de l'administrateur de l'intérieur en ee sens qu'il ne<lb/>s'agirait que de l'ordre dans les réunions agricoles et<lb/>de la comptabilité des fonds accordés par le départe-<lb/>ment comme encouragement à l'agriculture; mais selon<lb/>nous eet employé doit correspondre directement avec<lb/>le ministre ou le directeur général de l'agriculture,<lb/>comme le font tous les chefs de service avee leurs me</p>
+        <p><lb/>Donnant un travail aussi étendu au représentant de<lb/>l'agriculture dans chaque département (c'est en raison<lb/>de ce travail que nous avons nommé cet agent Agro-<lb/>nome départemental), il est de toute justice qu'il soit<lb/><lb/>salarié... Volla cet état-major que quelques agronomes<lb/>critiquaient !!!... Eh bien, nous avons en France 86<lb/>départements ; admettons que chaque agronome dé-<lb/>partemental coûte à l'état 3500 fr. , frais de deplace-<lb/>ment compris, la création de 85 inspecteurs (Paris<lb/><lb/>n'en a pas besoin), serait une dèpense d'environ<lb/>300,000 fr. !... Qu'est-ee que cette depense pour faire<lb/>progresser une industrie qui produit près de la moitie<lb/>des impôts, soit directement, soit accessoirement, et<lb/>qui outre la richesse qu'elle donne au pays a l'obliga-<lb/>tion de nourrir toute la population et son accroisse-</p>
+        <p rend="heading"><lb/>SIII. — DU BESOIN D'UNE INSTRUCTION PRIMAIRE</p>
+        <p><lb/>Les instituts agricoles, les fermes écoles, les fermes<lb/>modèles, les colonies agricoles ont été, sous la monar-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

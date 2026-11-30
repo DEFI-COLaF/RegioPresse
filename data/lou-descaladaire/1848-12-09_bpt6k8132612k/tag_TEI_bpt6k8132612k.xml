@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Descaladaire</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8132612k</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Descaladaire : journaou satiri-coumique deis carrieros, deis proumenados et deis cabanouns : mescla de marrits vers français et prouvençaous, dedia eis ouvriers / redigea per un sapur de la Gardo natiounalo de Mimet ...</title>
+          <publisher>Impr. nationale associations d'ouvriers (Marseille)</publisher>
+          <date when="1848-12-09">1848</date>
+          <idno type="ARK">bpt6k8132612k</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8132612k</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.3"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/><lb/>par Pierre</ab>
+        <note type="handwritten"><lb/>66</note>
+        <ab><milestone unit="column" n="3"/><lb/>Numéro Spécimen.</ab>
+        <ab><milestone unit="column" n="1"/><lb/>Samedi, 9 décembre 1848.</ab>
+        <p rend="heading"><lb/>JOURNAOU SATIRI-COUMIQUE DEIs CARRIEROS, DEIS PROUMENADOS ET DEIs CABANOUNS</p>
+        <p rend="heading"><lb/>MESCLA DE MARRITS VERS FRANTÇAIS ET PROUVENIÇAOUS</p>
+        <ab><lb/>DEDIA EIS OUVRIERS</ab>
+        <ab ana="#zabanshenas_frp_0.6"><lb/>Redigea per un Sapur de la Gordo Natiounalo de Mimet, ex-membre de lAeademio de Vitrolo et decoura duno superbo balafro a la frimousso</ab>
+        <figure type="decoration"/>
+        <ab><lb/>Satiro, Dialoguo, Conte, Cansoun, Anecdoto, Epigramo, Amouretto.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.3 #zabanshenas_frp_0.4">
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_mwl_0.9">
+          <l><lb/>Nouestre journaou, lhiver coumo l'estieou,</l>
+        </lg>
+        <ab><lb/>N'espelira qu'eme lou tems ben nieou;<lb/>Sera mooudi segur de l'aristocratio,<lb/>Car la plupart d'aqueleis animaou,<lb/>Su nouestre bouen patois escupoun toueis leis maou,<lb/>Et pamen leis tres quart soun neissu dins Marsio;<lb/>Mai que nous fach lectour que braquoun seis canouns<lb/>Su nouestre franc parlar, su nouestre linguo maire,<lb/>N'es que per leis ouvriers que vhui faou lou rimaire,<lb/>Et per leis espassar quand vant oou cabanoun.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_frp_0.9">
+        <head><lb/>Liberta:</head>
+        <lg>
+          <l><lb/>O tu fillo daou ciel, arc-en-ciel d'esperanço,</l>
+          <l><lb/>Tant douco liberta, sies rendudo à la Franço,</l>
+          <l><lb/>Cuerbe de teis coulours touteis leis aoupiniens.</l>
+          <l><lb/>Le de tels pas embrasso leis natiens.</l>
+        </lg>
+        <ab type="head"><lb/>Egalita!</ab>
+        <lg>
+          <l><lb/>Ounte la troubares, pas meme aou cementeri.</l>
+        </lg>
+        <lg>
+          <l><lb/>Aqui, lou riche, l'orguillous,</l>
+          <l><lb/>De soun toumbeou majestuous,</l>
+          <l><lb/>Semblo mespresa la miseri</l>
+          <l><lb/>Que douarme à seis peds senso crous.</l>
+        </lg>
+        <lg>
+          <l><lb/>B vertu serans toujour en guerro.</l>
+        </lg>
+        <ab><lb/>Fraternita!</ab>
+        <ab><lb/>Jamai leis assassins, dessus d'aquesto terro,<lb/>Eme l'homme de ben pourrant fraternisar;<lb/>L'infer eme lou ciel poou pas simpathisar;</ab>
+        <figure type="decoration"/>
+        <ab><lb/>d<lb/></ab>
+        <ab>
+          <stamp><lb/>for 10024</stamp>
+        </ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.9">
+        <p rend="labelled"><lb/>(Dialoguo).</p>
+        <ab type="head"><lb/>LOU DESCALADAIRE.</ab>
+        <lg>
+          <l><lb/>Poeto n'es plus temps de faire la coouvasso,</l>
+          <l><lb/>Anen, bouleguo-ti, siegues pas tant radasso;</l>
+          <l><lb/>Quand tout canto aoujourd'hui, l'unien, l'égalita!</l>
+          <l><lb/>Qu'an demoulit leis reys, qu’aven la liberta;</l>
+          <l><lb/>Que d'un pople d'esclaous an roumpu la cadeno,</l>
+          <l><lb/>Coumo un pouar aou poussieou douarmes su ta coudeno?</l>
+          <l><lb/>Anens fouero la cagno et tiro de toun sut</l>
+          <l><lb/>De vers republicains que siegount doou peçut;</l>
+          <l><lb/>Mi diras, n’en sieou sur, qu’aro as plus ges de voyo,</l>
+          <l><lb/>Que sies vieilh coum'un banc, qu'as plus l'humour ravoyo,</l>
+        </lg>
+        <ab><lb/>Arribado de la Republique (24 février).</ab>
+        <p rend="heading"><lb/>CE QUE DISIEOU ALORS.</p>
+        <ab><lb/>Per naoutreis que bouenheur, la santo es espelido,<lb/>Celebren soun retour, que soumaoubo es poulido;<lb/>Noun jamai, se Dieou voou, de oun souffle empesta.<lb/>Un tyran vendra mai nebla sa majesta,<lb/>Que trooup longtemps la Franço, ô terriblo pensado,<lb/>Per un rey senso couar s'es visto remouquado;<lb/>Su seis cendre aoujourd'hui si levo l'aiglo blanc,<lb/>Et lou gaou li respounde: eis armos pople franc!<lb/>Dounen barro eis tyrans, adrou sus seis casaquos,<lb/>Delivrens l'Italien, seringuen leis Cosaquos,<lb/>Et que de nouestreis bords eis bords de Golgotha,<lb/>S'entende plus qu’un cris: Vive la Liberta!</ab>
+        <figure type="decoration"/>
+        <note type="handwritten"><lb/>BIBH</note>
+      </div>
+    </body>
+  </text>
+</TEI>

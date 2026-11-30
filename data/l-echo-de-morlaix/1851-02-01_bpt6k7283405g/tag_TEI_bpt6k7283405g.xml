@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283405g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1851-02-01">1851</date>
+          <idno type="ARK">bpt6k7283405g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283405g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_cat_0.9"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>TREIZIÈME ANNÉE. — N. 3</fw>
+        <dateline><lb/>SAMEDI 1 FEVRIER 1851.</dateline>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE D'ANNONCE</p>
+        <ab><milestone unit="column" n="1"/><lb/> Ce Journnt pubtie les Ventes, lex Annonces judiciafren ministratives, commereinles, Mtéraires, industrielle,</ab>
+        <ab ana="#zabanshenas_cat_0.9"><lb/>azriceles, es les Avis divers.</ab>
+        <p><lb/>L'Rehe parait le samedi de chaque cemaine<lb/>e l'abeenement poue une année, es de 10 fr.<lb/>par la poite. — Les lettres, les paquets et P'argent<lb/>doivent eire edresses iesnen, au kurras du Jou<lb/>finva, Imprimene-iabeate<lb/><lb/>reqoit les annonres pour notre<lb/>Paris, rue Detre-Uame des lctaires<lb/>eqeit les anneners pour (Eche; dans les depattements, ehe les libisites et chec les Directeurs des poites. — Prix d'ensertios. De e nye</p>
+        <ab><lb/>ource gallica.bn.fr/Bibliotèque nationale de France</ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.7">
+        <head><lb/>AVIS ET PAITS DIVERS.</head>
+        <head><lb/>CAISSE D'EPARGNE DE MORLAIX.</head>
+        <p><lb/>Pendant le mois de janvier 1851. la caisse d'épargne<lb/>de Morlaix a reçu de 138 déposants, dont 32 nouveaux,</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les remboursements, au nombre de 19, se sont</p>
+        <p><lb/>Une somme de 1356 f. 10 c. a été employée en achat<lb/>de rentes sur l'Etal, à la demande d'un déposant.</p>
+        <p rend="labelled"><lb/>— Une médaille d'argent a été accordée à M. Masson.<lb/>instituteur primaire de la commune de Plouigneau,<lb/>par M. le ministre de l'instruction publique, comme</p>
+        <p rend="labelled"><lb/>M. Zanner, ancien sous-inspecteur de l'instruc-<lb/>tion primaire de première classe dans le département<lb/>de Saòne et-Loire, est nommè inspecteur de quatrième<lb/>classe pour larrondissement de Mortaix (Finistère).<lb/>en remplacement de M. Verriè-Lemercier, nommé<lb/>inspecteur de quairième classe pour l'arrondissement</p>
+        <p rend="heading"><lb/>Extrait des condamnations prononcées par le tribu-<lb/>nal de simple police de Morlaix, le 24 Jancier 1831.</p>
+        <p><lb/>1o. Boulanger. Pour avoir exposè en vente du pain<lb/>qui n'avait pas le poids requis : 1 franc d'amende. —<lb/>2º. Voiturier. Pour avoir jetè de sa croisée sur les<lb/>passants des matières insalubres; 2 franes d'amende.—<lb/>3o. Aubergiste. Pour avoir nègligé d'inserire sur son<lb/>registre le nom d'un voyageur étranger; t franc d'a-<lb/>mende. — 4e. Sabotier. Pour n'avoir pas éclairé des<lb/>barriques abandonnèes sur la voie publique; 1 franc<lb/>d'amende. — 3r. Pour amas de fumiers mélangès de<lb/>matières fécales, déposé dans une cour; 1 fr. d'amende.<lb/>Le Commissaire de Police, RAMEL.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>— Dans le canton de Trèguier et une partie de celui<lb/>de la Roche Derrien, où l'on a obtenu l'année dernière<lb/>de si beaux résultais de la plantation du colza, cette<lb/>calture s'est encore étendue cette année. On assure<lb/>que les deux cantons rèunis ont plus de cent hectares<lb/>sous colza, et ce colza, bien que planté généralement<lb/>un peu tard, grace á la douceur de la température,<lb/>est déjá d'une belle végétation et promet une récolte</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.6"><lb/>_ Un cas d'empoisonnement assez rare et qui a eu<lb/>un dénouement fatal, vient de se présenter dans la<lb/>commune de Plestan, canion de Jugon. Deux enfants<lb/><lb/>appartenant au nommé François Simon, tisserand,<lb/>habitant le village de Trèmaudan, âgés l'un de huit<lb/>ans, l'autre de cinq, étaient sortis de chez eux, le 21<lb/>de ce mois, en compagnie d'une petite fille, leur cou-<lb/>sine. Tous s'étaient dirigés vers un ruisseau qui coule<lb/>ב<lb/>au bas d'un prè voisin de leur demeure. Là, ces en-<lb/><lb/>fants se sont mis à déterrer des racines de ciguë et à<lb/>en manger. Tous trois se sont, peu de temps après,<lb/><lb/>diriges vers leur demeure. A peine y sont-ils rentrès,<lb/>qu'ils ont été pris de vomissemenis. Le plus jeune des,<lb/>deux garçons et la jeune fille se sont, par ce moyen,<lb/>débarrasses l'estomac de cette racine toxique. L'autre,<lb/>le plus agè, qui en avait mangè trois, n'a pu les reje¬<lb/>ter. Le sang n'a pas tardé à lui couler de la bouche et<lb/>du nez, et il est mort en moins de trois quaris d'heure,<lb/>Les deux autres sont encore très mal.<lb/></p>
+        <ab><lb/>(Publicateur des Coees-du- Nord.)</ab>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>— On lit dans la Bretagne, journal de Vannes :</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>On nous écrit de Lansénégen, canton de Faouët,<lb/>que le 17 Janvier dernier, la foudre s'est abattue sur<lb/>leglise de Saini-Urlo, situèe dans cette paroisse. Elle<lb/>a brise en éclats le sommet de la tour qui a été ébranlee<lb/>jusque dans ses fondements et qu'il fandra désormais<lb/>abattre pour en reconstruire une nouvelle. Le fluide<lb/>électrique a aussi cause dans l'intèrieur de l'église des<lb/>ravages considèrabless la toiture et la charpente sont<lb/>détèriorées en très-grande partie ; tous les carrés des<lb/>fenêtres ont élè enlerés on consumès. Enfin certaines<lb/>parties de l'eglise se trouvent lézardèes par l'effet de</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Ce malheur est d'autant plus deplorable que l'église<lb/>de Saint-Urlo est un monument du douzième siecle<lb/>assez remarquable, nous assure-!-on, et un lieu de<lb/>pèlerinage fort fréquenté des habitants du Morbihan</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Nous espérons que le gouvernement, comme les<lb/>particuliers, s'empresseront de venir en aide à la<lb/>commune de Lavenégen, pour réparer le sinistre</p>
+        <p><lb/>La perte a étè évaluée à environ 6000 francs.</p>
+        <p><lb/>On nous écrit, en outre, que le mème jour et<lb/>presqu'à la mème heure, la foudre tombait sur la cha¬<lb/>pelle de Saint-Antoine (Guiscrifl) et causait aussi des<lb/>ravaues considérables sur lesquels nous manquons de</p>
+        <p rend="labelled"><lb/>— Un accident dont j'ai été témoin, nous écrit un<lb/>de nos abonnès, me fait croire utile d'éclairer le pu-<lb/>blie sur les inconvenients qui existent à faire du cafè<lb/>á la vapeur dans ces appareils à nouveau système et à<lb/>bascule. Si f'on n'y veille avec le plus grand soin, ce<lb/>système expose à de véritables dangers. Le filtre qui<lb/>laisse échapper de la cafetière l'eau en ébullition est<lb/>composé de deux parties soudées entre elles: si, lors-<lb/>que le système fonctionne, ce filtre vient á se désou-<lb/>der, le mare de café, pénètrant par cette ouveriure<lb/>nouvelle, bouche le tuyau du filtre et met obstacte à<lb/>r'échappement de la vapeur, qui alors ne monte pas<lb/>dans ce vase de cristal. En ce cas, il faut avoir soia,<lb/>d'éteindre spontanèment la lampe; car la vapeur con¬<lb/>tenue dans la cafetière acquèrant à tout moment une<lb/>nouvelle intensité, faute de trouver une issue, brise<lb/>le vase de porcelaine dont les éciats, jetès violemment<lb/>au loin, peuvent blesser grièvement les personnes qui<lb/>se trouveut à portée. Le progrès n'est pas toujours un</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>— Quand tous les hommes graves s'occupent main¬<lb/>tenant des intèrêts de l'agriculture et des moyens d'ac¬<lb/>croitre la production, nous nous plaisons à leur signaler<lb/>ja Reforme Agricole, comme l'un des journaux qui<lb/>savent donner aux questions agronomiques le plus d'at-<lb/>trait et d'actualité, un de ceux qui les présentent le<lb/>plus nettement, qui les mettent le mieux à la portée<lb/>de tout le monde, qui, par une critique sévère, mais<lb/>juste, exercent une véritable influence, un de ceux<lb/>dont le prix est d'ailleurs le plus modéré (6f. par an).</p>
+        <p><lb/>De plus, ce journal publie en entier le Cours de<lb/>Géologie appliquée à Camendement des terres, que M.<lb/>Nérée-Boubèe professe à Paris. Cours ou l'on retrouve,<lb/>non-seulement le style élevè, l'ordre et la clarté qui<lb/>ont déjá fait le succès des divers ouvrages de ce géo-<lb/>logue, mais tout un ensemble de données nouvelles et<lb/>d'aperçus du plus haut intèrêt qui auront bientêt mis au<lb/>rang des connaissances vulgaires la question agricole,<lb/>demeurée jusqu'ici la plus obscure, la moins comprise:<lb/>Porigine, la formation et la nature des terres arables,<lb/>leurs nombreuses variétés, les qualitès, les défauis,<lb/>les besoins de chacune d'elles ; les moyens de les<lb/>amender et de trouver a moins de frais les marnes et<lb/><lb/>les autres amendements, etc. ; en un mot, P'art im-<lb/>portant, mais jusqu’ici si difficile, de reconnaltre,<lb/>Tapprècier et d'améliorer les divers sols.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>La Reforme Agricole a cessè depuis un an de s'oc-<lb/>cuper des questions politiques; elle est tout entière<lb/>aux besoins et aux réformes de l'agriculture.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>— Le mauvais état des passes de la Gironde au Bec-<lb/>d'Ambes et à Montferrand rend diffieiles, depuis long¬<lb/>temps les mouvements de descente et de montée des<lb/>grands navires appartenant au port de Bordeaux.</p>
+        <p><lb/>La chambre de commerce de cette ville a done de-<lb/>mandé au gouvernement des machines à vapeur pro-<lb/>venant de bateaux reconnus impropres au service mi-<lb/>litaire, proposant de faire construire et d'entretenir,<lb/>a ses frais, des coques de remorqueurs, destinés à<lb/>faciliter constamment le passage des navires.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Nous apprenons que le gouvernement s'est décidé à<lb/>faire droit á cette juste demande.</p>
+        <p><lb/>On assure que les machines désignée sont celles du<lb/>Castor, du Brasier et du l'oyageur, de 120 chevaux,<lb/>chacune. Avec des chaudières tubulaires, la poissance<lb/>des remorqueurs pourra être élevèe á 150 chevaux.</p>
+        <p><lb/>Ces remorqueurs, qui seront prévenus à chaque ins¬<lb/>tant, par le télègraphe électrique de la rivière, des<lb/>besoins des navires, les conduiront soit devant Bor¬<lb/>deaux, soit en mer, à très peu de frais.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>On assure aussi que le gouvernement rendra le re-<lb/>morquage obligatoire pour tous les navires. Le tarif sera<lb/>Qè d'après la dépense présumée. (Moniteur du soir.</p>
+        <p rend="labelled"><lb/>— Par dépèche ministérielle du 8 janvier 1831, l'ac-<lb/>tion de la levée permanente est rétablie à l'égard des<lb/>marius agés de vingt à quarante ans sans services à<lb/>lEtat, et, en outre, on pourra comprendre dans les<lb/>appels les quartier-maitres et matelois ayant servi sur<lb/>la flotte, qui demanderaient à y être admis de nouveau.<lb/>Mais la disposition des ports militaires ne devra être<lb/>donnée aux hommes de cette catégorie que s'ils n'ont<lb/>éte l'objet d'aucune condamnation et si leur aptitude<lb/>physique les rend propres à être employés avantagen-<lb/>sement sur les grands bâtiments.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>— La tempèrature extraordinaire de cet hiver oe¬<lb/>cupe les esprits pour le moins autant que la crise mi¬<lb/>nistèrielle. Les journaux belges contiennent une foule<lb/>de récits de végétation phénoménale qui laissent bien<lb/>loin derrière eux le traditionnel et si vanté marronnier<lb/>des Tuileries dit du 20 mars.</p>
+        <p><lb/>A Courtrai, c'est un lilas entièrement couvert de<lb/>feuillage et que depuis huit jours une foule de curieux<lb/>vont visiter; à Louvain, c'est un frène dont les bour-<lb/>geons sont déjà développés, circonstance particulière<lb/>qui fait pousser des cris de joie à M. Morren, profes¬<lb/>seur de botanique de l'endroit. Ce savant professeur a<lb/>découvert que, lorsque le frène montre ses premières<lb/>feuilles, c'est un signe certain que l'hiver est passe,<lb/>qu'il n'y aura plus de gelées. A chacune de ses séances,<lb/>bi Morre. engage ses auditeurs à reprendre leurs ha-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

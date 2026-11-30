@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Nouvielle Vaclette</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54517088s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Nouvielle Vaclette : journal patoisant humoristique, non politique / avec la collaboration du Caveau lillois</title>
+          <publisher>[s. n.] (Lille)</publisher>
+          <date when="1924-05-03">1924</date>
+          <idno type="ARK">bd6t54517088s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54517088s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_mlg_0.7"><catDesc>Langue « mlg » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.5"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div ana="#swadesh-fr_fr_0.9">
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>L'abonnement se paie d'Auance</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>1o ANNÉE — No 11</fw>
+        <fw type="runningTitle"><lb/>0.25 le Numéro</fw>
+        <dateline><lb/>Samedi 3 Mai 1924.</dateline>
+        <ab ana="#zabanshenas_mlg_0.7"><milestone unit="column" n="3"/><lb/>R. du C. Lille 28.109</ab>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>AVEC LA COLLABORATION DU CAVEAU LILLOIS</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>SIÈGE 49, RUE STSAUVEUR.</p>
+        <p><lb/>Ce Journal n'a qu'un but, distraire ses nombreux lecteurs sans faire de politique ni de personnalité. — Sa devise est "Bien faire et laicher dire".<lb/>— Il peut être<lb/>partout et par tous. — On s’y abonne pour la tre année, pour un an (26 Nos) 6 fr., 6 mois, (13 Nos)r., à l'ami Gaston Herreng, Gérant, 49, rue Saint-Ssuveur,,<lb/>Lille et à tous les Membres du Caveau Lillois. Parait tous les 13 jours</p>
+        <figure type="decoration"/>
+        <ab><lb/><lb/>Dimanche<lb/>Mai 1924 –<lb/>a 4 heures précises<lb/>SALLE DU CONSERVATOIRE<lb/>Concert Patoisant<lb/>Pir le CAVEAU LILLOIS<lb/>Garchon Epicier, Comédie en 1 acte de Cordabroche.<lb/>de Les Tribulation d'un Hotelier, de A. Warnier<lb/>Cachets en vente au prix de 2.50<lb/>Siege<lb/>place<lb/><lb/>sauveu<lb/>Au Bureau du Journal. 49. Ro<lb/>ez le<lb/><lb/>et a tous les Mombres du Caveau</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.9">
+        <ab><lb/>s' femme:<lb/>Aujord'hui i' faut qu' te restes à t' mason ;</ab>
+        <ab type="head"><lb/>L’Femme-Crampon!</ab>
+        <p><lb/>Célestin Biauvillain, un garchon qu' ch'est eun'<lb/>vraie biète à bon Dieu tell mint qu’il est bon, i’<lb/>marié v'là d' cha six mos bétôt. Il a queu sur<lb/>eu<lb/>femme qui n'est point chin qu’on peut<lb/>app’ler méchante, savez ; mais eun' de ches<lb/>emmes-crampon qui sont toudis à les trousses</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>d' leu-z-homme.</p>
+        <p><lb/>Sous l'prétesque que l' maire li a dit qu'ell'<lb/>devot suife sin mari tout partout ell' ne lâche<lb/>point ch' pauf Célestin d'eun' semelle, ; ell' va<lb/>quer<lb/>porte de s' boutique, ell' le suit au<lb/>cabaret, et toudis, et toudis.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9"><lb/>Ch malheureux il a d'abord essayé d' li faire<lb/>antinte raison in l' peurnant pa' l'doucheur. I' li<lb/>dit : « Mais infin te porros bien m' laicher un<lb/>tit peu d' liberté : te m' rinds ridicule à toudis<lb/>de comm' cha après mi; cha n' te fais rien qu'mes<lb/>cnochons dij'tent in parlant d' ti que j' promène<lb/><lb/>mobilier? Te dos bien pinser qu'un homme<lb/><lb/>soin de s' distraire, d'aller au tapis pour faire<lb/><lb/>partie d' cartes ou parler politique; et</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>cabaret ch' n'est point l' plache d'eun' femme!»<lb/>Cheull' chi a répondu aussi duch'mint : «Mais<lb/>un Célestin je n' te gêne point j' suppose ;<lb/>s point d'jà honteux d' mi j' pinse bien ; au<lb/>abare<lb/>j' sus raisonnable. j’parle avé l'cabaretière<lb/>te laiche à tes comarates. Cha m' fait tant<lb/>ch Plaisi d'ête avec ti; n' me r'fusse point</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.8"><lb/>An désespoir de causse, Célestin a trouvé un<lb/><lb/>qui li a bien réussi ; acoutez cha !<lb/>dit manche passé i' s' met su' sin trinte et un et</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>veux point d' ti uch que j' vas.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.8">
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9"><lb/>V'là s' femme qui s'accroche à li in brayant.<lb/>—. Non, Célestin, n' me laiche point ichi<lb/>tout' seu</p>
+        <p rend="labelled" ana="#swadesh-fr_poit-1241_0.7"><lb/>Alors te veux absolumint v'nir avec?</p>
+        <p rend="labelled"><lb/>— Quais, ouais !</p>
+        <p rend="labelled"><lb/>— Eh ben, viens, mais te l' regrett'ras !</p>
+        <p><lb/>Là-d'sus i' va au guernier et r'deschind avec<lb/>eun' corde d'à peu près tros mètes qui met dins<lb/>s' poche. S' femme le r'vette et li d'mande :</p>
+        <p rend="labelled"><lb/>— Qu'oich' que te veux faire avé cheull' corde?<lb/>— Te l' verras vite assez</p>
+        <p><lb/>Les v'là partis et Célestin s' diriche du côté du<lb/>bos d' la Deûle ; i' s' ballade dans les allées, fata<lb/><lb/>eun' pause au «Gardin des Fleurs», et il attrappe<lb/>l'soir. Alors! i va vers l' grand tournant du canal;<lb/>arrivé là, i' défait sin veston, l' pose par tierre<lb/>avec sin capiau, et i' tire s' corde de s' poche.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Allez, qui dit à s' lemme, viens ichi !</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>— Qu'esch que te fais ? qu'ell' répond l'aute,<lb/>toute saisie.</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>— Chin que j' fais P J' fais que j'vas m'fiche à<lb/>l'iau! Puisque l' mariache ch'est l'esclavache,<lb/>j'aime autant in finir tout d' suite, et vu qu' te<lb/>veux m’ suife tout partout, te vas m' suife au<lb/>fond d'la Deûle !</p>
+        <p><lb/>Là-d'sus i' passe l' corde, à l'quelle il avot fait<lb/>un nœud coulant, autour de l' talle de s' femme ;<lb/>il attache l'aut' debout à sin poignet et i' qu'min-<lb/>che à deschinte l' talus. Vous veyez d’ichi<lb/>l' frayeur de l' malheureusse ! Elle étot tell'mint<lb/>saisie qu'elle volot crier et n' povot point; elle<lb/><lb/>saquot su' l' corde pou' résister, mais Célestin,<lb/>pus fort qu’elle, l'intrainnot. A la fin elle a r'trouvé<lb/>l'usache de l'parole pou'd'mander grâce in jurant<lb/>qu'elle le laich'rot tranquille. Célestin a fait mine<lb/>d' n'accepter qu' difficil'mint: mais, comme vous<lb/>l' pinsez bien, i' n'avot point l' moindre intintion<lb/>de s' suicider. D'ailleurs i' sait nager ; chin que<lb/>s' femme ignorot.</p>
+        <p><lb/>N'impêche que l' frayeur a guéri cheull' femm'<lb/>de s' manie.</p>
+        <ab><lb/>M. Henno.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.5">
+        <head><lb/>FABLE-EXPRESS</head>
+        <p><lb/>J'ai eun' fin bonn' biell-mère, dit min Copain Emile,<lb/>Et j'aim' bien cheull' bonn' femme, tont autant qu'j'aime s'fille<lb/>Pour li in donner l' preufe, j'ai méme un bon moye<lb/>J' li' coll' des cops d' ramon, tant qu'ell' veut et pour rien.</p>
+        <ab type="head"><lb/>MORALTE</ab>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Qui aime bien, châtie bien. I. Maréels.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>L' VESTIAIRE</head>
+        <p><lb/>Un comité d' fiètes d' quartier organisot der-<lb/>nièr'mint un bal au profit de s' caisse. Tout avot<lb/>été prévu et l' vestiaire d'vot êt' tenu par un im-<lb/>primeur qui s'étot chargé in même temps d'appor¬<lb/>ter des bouts d' carton numérotés pou l'contrôle.</p>
+        <p><lb/>L’heur' de qu’mincher ch' bal arrive; point<lb/>d'imprimeur, point d' cartons. Les gins s'am'not-<lb/>t'nt pour danser et l' comité veyant eun' source<lb/>d' bénéfice qui allot li écapper désignot immédia-<lb/>t'mint un commissair' dévoué pour él' à ch' ves-<lb/>tiaire et décidot de l'installer dins l'cuisin du<lb/>cabaret.</p>
+        <p><lb/>Ch' commissair' dévoué ch'étot tout simplemint<lb/>min comarat' Georges, un marchand d'légueu¬<lb/>mes. Aussitôt, ch’ti chi qu'minchot à impiler les<lb/>vêt mints,les capiaux,les fourrures, les parapuies,<lb/>ni pus ni moins qu’ si il ingerbof des sa's d' pun's<lb/>d' tierre ou des fachots d'poreaux ; ah cha mar¬<lb/>chot! In un rien d' temps tout' l'assistance étot<lb/>débarrassée d' ses frusques et min Georges mon-<lb/>tot la garde in ayant bien soin de n' laicher<lb/>pénétrer personne dins cheull' cuisine.</p>
+        <p><lb/>A 11 h. 1/2. tableau ! Des gins pressés d' partir<lb/>vienn'tent réclamer leu's habits ; on n' les trouv'<lb/>point. On cache, on r'cache, quoi f ite ? Impos¬<lb/>sible d' trouver eun' séquoi dins ch' tas d'habits<lb/>nous mélangés insemble. A minuit l' bal i' s' ter-<lb/>mine et l' groupe des réclameu's augmint' dins<lb/>des proportions fantastiques : on n' s'intind pus.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Je n’ sais point si les gins qui lich’tent ch't'<lb/>artiqu' s' rind'nt compte du potin qu’ peuv'tent<lb/><lb/>taire eun'chintaine d'personnes v'nant réclamer<lb/>eu's habits dins enn' cuisin' grand' comme un<lb/>tro à carbon, mais j' peux vous assurer qu' cha<lb/>laijot un sacré vacarme.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Heureus'mint, j'étos là, et chacun sait que j' sus<lb/>t'un homme de bon consel. Min comarat' Geor¬<lb/>ges avot justemint avec li sin quien policier, un<lb/>véritabl' Rosendaël ; on a pris eun' personne à<lb/>l' fos on l'a fait sintir au quien et cheull' biête<lb/><lb/>(vettiez si ch'est du flair) allot aussitôt querr' les<lb/>effets de l' personn' qu’il avot r'niflé. l' s'a juss'<lb/>trompé eun' fos in rapportant un capiau à pleu-<lb/>sait si ch' l'erreur n'étot point plutôt un sin'<lb/>d'intelligeinc'de s' part.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Et v'la! Cha n'a point duré pus d' deux heures,<lb/>chin qui prouve qu’on peut toudis sortir d'eun'<lb/>situation même imbrouillée quand on saits'y printe</p>
+        <p ana="#swadesh-fr_poit-1241_0.7"><lb/>Car v'là sans façon</p>
+        <ab><lb/>Double-Mete.</ab>
+        <p><lb/>Eun' combinaison.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

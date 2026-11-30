@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51151311x</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1844-05-25">1844</date>
+          <idno type="ARK">bd6t51151311x</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51151311x</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.7"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>F́EUILLE POLITIQUE, LITTERAIRE, COMMERCIALE ET INDUSTRIELLE.<lb/>Paraissant les Mardis, Jeudis et Samedis.</head>
+        <ab ana="#zabanshenas_fr_0.6"><milestone unit="column" n="3"/><lb/>T13 FRANCS PAR AN, 9 francs pour 6 mois, 5 francs pour 3 mois.</ab>
+        <p rend="styled"><milestone unit="column" n="2"/><lb/>On s'abonne à Dijon, au bureau, place d'Armes, 4. - Tout ce qui concerne la rédaction doit être adressé directement ou communique per-<lb/>sonnellement au Rédacteur en chef, rue de la Liberté, 88; tout le reste doit être remis au Gérant. – Le Rédacteur en chef ainsi que le<lb/>Gérant ne reçoivent que des lettres affranchies.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="5"/><lb/>NOTA. Le bureau d'abonnement est ouvert de 9 heures du matin à 5 heures du soir.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p><lb/>cipaio des escaves; ce qui divise les esprits, est de<lb/>savoir si une émancipation immédiate est préférable<lb/>une émancipation lente, préparé e de longue main, dans<lb/>le but d’assurer aux esclaves eux-mêmes une position<lb/>sociale, et de garantir la société contre les résultats pro<lb/>bables d'une liberté mal comprise de ceux auxquels elle</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>comme nous, ayant recu de Dieu la vie et l'intelligence,<lb/>se révoltent à l’idée d’une servitude qui place ces hom¬<lb/>mes sous le joug d’autres hommes qui en disposent a<lb/>leur gré comme d'une marchandise ou de bêtes de som-<lb/>me... Ces élans sont généreux sans doute, mais ils peu-</p>
+        <p><lb/>soD'autres, sans oubliert que lei ntates, plivés pour<lb/>la plupart des idées de famille, des idées de propriété,<lb/>des idées de travail sérieux et nécessairement durable,<lb/>ne pourraient, sans danger pour eux-mêmes, être jetés<lb/>immédiatement dans une société dont toutes les règles<lb/>se tourneraient contre eux. — Les colons ne repoussent<lb/>pas l’émancipation, mais ils voudraient que l’on éclairât<lb/>les nègres sur les devoirs comme sur les droits des hom-<lb/>mes libres, qu’onles habituât d’avance aux actes de cette</p>
+        <p><lb/>que l'expression d'un intérêt d'argent mal déguisé, offrent<lb/>à ces derniers une indemnité pécuniaire destinée à rem-</p>
+        <p><lb/>ment discutées, et nous avons vu les hommes les plus<lb/>éminens les soutenir avec une grande supériorité d’es¬<lb/>prit et de talent, sans pour cela qu’il se soit formé en<lb/>France une opinion générale bien prononcée en faveur</p>
+        <p><lb/>points principaux de cette discussion, il convient de faire<lb/>connaître la situation réelle des esclaves dans nos colonies.</p>
+        <p><lb/>manière absolue; ils doivent à leur maitre un travail<lb/>modéré et réglé selon leurs forces, moyennant quoi l<lb/>maître leur garantit toutes les choses nécessaires à<lb/>vie. — L’esclavage rigoureux, comme le peignent cha<lb/>que jour les philantropes, n'existe réellement pas à notre</p>
+        <p><lb/>glLmns puilics dont es coonsneeeuvent ́'écarer sans<lb/>s’exposer aux poursuites des magistrats. — Cette nour-<lb/>riture est amplement suffisante, et bien des paysans de<lb/>diverses contrées de la France sont soumis à un régime</p>
+        <p><lb/>mens des esclaves; ces vêtemens se composent d’un cos-<lb/>tume d'été et d'un costume d'hiver, et doivent être re-</p>
+        <p><lb/>nourriture saine et abondante, conforme aux habitudes<lb/>du pays; après avoir obligé les maitres à les vêtir conve-<lb/>nablement dans toutes les saisons, la loi est encore venue<lb/>protéger les noirs cotre les tentatives intéressées des co-</p>
+        <figure type="decoration"/>
+        <p><lb/>dans des cases propres et bien exposées, et l'ordonnance<lb/>coloniale, qui prescrit les mesures à prendre dans l'inté<lb/>rêt de la santé des nègres, exige que chaque habitation<lb/>ait un hôpital et soit pourvue d'une petite pharmacie</p>
+        <p><lb/>par semaine, le samedi leur étant abandonné pour qu'ils<lb/>produits leur appartiennent, et les mettent ainsi dans le<lb/>cas d'adoucir encore leur situation et de se créer un pé¬</p>
+        <p><lb/>ll résulte de ce qui précède que les esclaves de nos co<lb/>teindre la plupart de nos travailleurs européens.—Quel<lb/>vriers le logement, le vêtement, la nourriture, les soins<lb/>vieillesse, et, en outre, à l'état ordinaire, deux jours d</p>
+        <p><lb/>de nos coloniés avec celle de la plupart des paysans fran-<lb/>mineurs de France et d'Angleterre, on est presque tenté</p>
+        <p><lb/>l'extrait simple de la législation des colonies, confirme<lb/>par les rapports officiels du gouverneur de la Guade¬<lb/>loupe, du procureur-général de la Martinique et de bien<lb/>d’autres encore, placés sous les yeux de la chambre des<lb/>députés, par M. le ministre de la marine et des colonies.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>cile d'apprécier les dispositions du projet de loi soumis<lb/>pation des esclaves dans nos colonie.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>Une excursion à un lieu de bains est dans lété un<lb/>cessité d'un pareil déplacement n'est pas seulement<lb/>ressentie par une classe en particulier, mais elle s’étend<lb/> toutes, depuis les empereurs et les princes jusqu’aux</p>
+        <p><lb/>Allemagne seulement, s'élève à quelques centaines, et<lb/>chaque année ajoute à la liste des noms qui, quoique<lb/>rarement connus au loin, ne sont pas sans avoir leurs</p>
+        <p><lb/>pour se delasser des fatigues et des pompes de la sou-<lb/>eraineté, quoique en général ils n'y fassent pas plus de<lb/>crets, des alliances, des arrangemens de famille et des</p>
+        <p><lb/>aux desa place, s'y fait suvre deson portefeuille, et ne<lb/>dit pas entièrement adieu aux intrigues et à la politique.<lb/>bauché, pour se laver intérieurement et extérieurement<lb/>et préparer ses nerfs à une nouvelle campagne de dissi-<lb/>pation.— Le boutiquier et le négociant s'y rendent pour<lb/>et les chevaliers a'industrie fourmillent á tous les bains</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>Nous avons annoncé jeudi la mort du vice-amiral La<lb/>lande, à la suite d'une maladie douloureuse, qui a dure<lb/>était capitaine de frégate en 1824 et recevait, à cette épo¬<lb/>que, la croix de 2^e classe de Saint-Ferdinand d’Espagne<lb/>pour les services qu’il avait rendus à ce pays. En 1826,<lb/>il fut nommé chevalier de la Légion-d’Honneur; capi-<lb/>taine de vaisseau de 2^e classe en 1828; officier de la Lé¬<lb/>gion-d'Honneur en 1831 ; commandeur du même ordre<lb/>en 1832; capitaine de 1re classe en 1833; contre-amiral</p>
+        <p><lb/>l'escadre d’Afrique, et il fut mandé devant Tunis pour</p>
+        <p><lb/>Méditerranée; il plaça son pavillon sur l'Iena et réunit<lb/>à l'entour de ce vaisseau de ligne la flotte d’Afrique et</p>
+        <p><lb/>neur. Enfin, en 1840, il fut appelé au commandement de<lb/>la flotte dans le Levant.—M. Lalande tenait du cabinet</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <ab ana="#zabanshenas_fr_0.7"><milestone unit="column" n="6"/><lb/>pour s'enrichir aux tables de jeu aux dépens des crédules</ab>
+        <p rend="labelled"><lb/>empereurs et des rois; — Bade et Ems, des grands-ducs,<lb/>les princes et de la haute noblesse; Wisbade est une sor-<lb/>te de Margate où la foule de Francfort arrive le samedi<lb/>après midi, tandis que les autres bains, comme Schtan-<lb/>genbad, sont fréquentés par les malades, qui s'y rendent<lb/>espérant que quelques semaines d'abstinence et d'exer-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>on peut dire que toute la population aisée de l'Allema-<lb/>gne est en mouvement; juillet est ordinairement le plus<lb/>fort de la saison; les bains sont alors encombrés de bai-<lb/>gneurs, et pour s'y rendre à cette époque il faut avoir re<lb/>tenu ses logemens d’avance. Il y a peu de fluctuation jus<lb/>qu'à la fin d'août; alors la foule des visiteurs commence<lb/>à s’éclaircir; mais si septembre est beau, plusieurs res<lb/>tent encore; et enfin un petit nombre persistent jusqu'<lb/>la fin d'octobre, à moins qu'une pluie continuelle ne les</p>
+        <p><lb/>PAar smite de, latte pandes paius, en baon troir mois de<lb/>l'été, forme une sorte de rupture dans les habitudes de<lb/>la vie ordinaire des villes: les capitales des princes sont<lb/>ambassadeurs et les officiers généraux obtiennent des<lb/>congés; –l’homme d’état fatigué quitte son bureau, le<lb/>négociant son comptoir, et les nombreux et ennuyeux<lb/>courtisans des princes se mettent en mouvement pendant<lb/>toresques scènes où la nature a placé les fontaines qui<lb/>et les plus beaux, comme pour marquer le lieu destiné<lb/>tout à la fois à consoler et à rétablir les faibles et les ma-<lb/>lrdes et à récréer et délasser les enfans du plaisir et du</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>our<lb/>e comte de Montalivet qui a décidé le vote de la chambre<lb/>la juridiction universitaire, comme c’est aussi à la suite<lb/>ment privé s'est trouvé affranchi des programmes d'étu-<lb/>eu tant d’influence sur ces deux dispositions capitales<lb/>du projet de loi, cela ne prouve qu’une chose: c’est que<lb/>le noble pair est un bon esprit qui saisit le côté juste et<lb/>pratique des choses, et sait dégager les questions des<lb/>exagérations contradictoires des partis. Toutes les au<lb/>tres suppositions auxquelles on se livre à cet égard<lb/>rieusement libre si on l'eût astreint à suivre les métho-<lb/>des et les programmes de l'Université? Sa liberté n’eût-<lb/>elle pas été dérisoire s'il eût été soumis au jugement des<lb/>tribunaux universitaires? C’était là toute la question<lb/>M. le comte de Montalivet et la chambre des pairs ont<lb/>compris qu'elle n'avait qu’une solution possible; et s’il<lb/>c'est qu'en ce temps de liberté, tout le monde ne l'ait pas</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>oe piendat, decre a<lb/><lb/></p>
+        <p rend="labelled"><lb/>e disepa que <lb/>le, une politique à nous, et pour préserver ce pays des horreurs<lb/>de la guerre, tous les actes de mon administration seraient tortu-</p>
+        <p><lb/>ce que disait alors Washington, que d'hommes politi-<lb/>jusqu'à M. Guizot! La popularité est jalouse, elle n'aime<lb/>pas les vivans. C’est une triste consolation, il est vrai,<lb/>mais ce doit être aussi un encouragement pour les hom¬<lb/>mes consciencieux: la postérité les traitera d'autant<lb/>mieux que leurs contemporains leur auront moins ren-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>Quand nous plaisantons le Courrier de la Côte-d'Or, il<lb/>répond avec dignité qu’il n’accepte que les discussions<lb/>sérieuses et de principes. — Quand nous accueillons ce<lb/>défi et que nous le suivons sur le terrain de la civilisa<lb/>tion par la religion qu’il a choisi, il refuse de discuter<lb/>avec nous, parce que nous lui avons démontré qu’en ce<lb/>qui concerne l’objet pour lequel il invoquait leur témoi¬<lb/>gnage, il ne connaissait ni Chevalier, ni Béranger, ni</p>
+        <p><lb/>rencontrer en face sur aucun terrain; il refuse le combat<lb/>en plaine; il est parfaitement libre de se cacher derrière</p>
+        <p><lb/>que nous le selevons de temps en temps ; 'est par</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>Pendant trois mois, tout ce qu'il adte distinqguis<lb/>Allemagne est occupé à rechercher la santé et le plaisi.<lb/>et l’oubli des affaires sont le seul ordre du jour. Le rang,<lb/>le cérémonial, la hauteur des gens titrés, sont en grande<lb/>partie mis de côté dans les relations familières des lieux<lb/>de bains; tous les rangs se confondent dans les bals, les<lb/>concerts, les salons, et aux sources. Le prince et le mar<lb/>chand mettent leurs enjeux, côte à côte, à la table de<lb/>rouge et noir.— Une princesse ne dédaigne pas une cour-<lb/>se à âne sur les montagnes, et l'on peut voir un duc sou-<lb/>verain placé à table d'hôte à côté d'un marchand ou d’un<lb/>officier subalterne. Tous les plaisirs se trouvent là ; tous<lb/>les artistes qui contribuent aux distractions, aux folies et<lb/>aux délassemens: acteurs de Vienne; tables de jeu et<lb/>cuisiniers de Paris; prêteurs d’argent de Francfort; chan-<lb/>teurs de Berlin; boutiquiers, voituriers, pâtissiers,<lb/>charlatans, maîtres de danse, loueurs d'anes, chevaliers<lb/>d'industrie, maîtresses, laquais, tous faisant du bruit et<lb/>s’efforçant à leur manière de moissonner les profits que</p>
+        <p><lb/>fusion occasionnés par la concentration dans un petit<lb/>village de quelques centaines d'habitations, de plusieurs<lb/>milliers de bruyans étrangers, pour la plupart gens de<lb/>quelque distinction, suivis d’un cortége de domestiques<lb/>et d'accessoires proportionnés à leur fortune. Les arri-<lb/>ées, les équipages, les costumes variés et les différentes<lb/>physionomies des nations; les uniformes; les décora-<lb/>tions; les promenades remplies; les tables; les bals ; les<lb/>fêtes champêtres; les théâtres, les concerts; et l'effet de<lb/>toutes ces dissipations bruyantes et joyeuses qui se trou-<lb/></p>
+        <figure type="decoration"/>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <figure type="decoration"/>
+        <p><lb/>monde d'une nouvelle variété de sucre, infiniment supérieure par<lb/>sa richesse et son bas prix à fous les sucres connus. Ce serait tou<lb/>cédés perfectionnes de la science moderne. Ce sucre est extrait,<lb/>d'une blessure faite a l'arbre, au dessous de la naissance des feui</p>
+        <figure type="decoration"/>
+        <p><lb/>par une science dont nous faisons provision la veille<lb/>nous ne nous attendions pas à un pareil reproche de la<lb/>part d'un journal auquel il faut quinze jours pour pro-</p>
+        <p><lb/>point avec cet honorable adversaire, mais nous voulons<lb/>faire prévaloir nos principes politiques en mettant à nu<lb/>suivrons donc pas à pas, sans nous inquiéter de ses colè-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>entnco, le 21 mai, la lectue du rdeort de M̀ de La<lb/>tournelle. La majorité ayant été d’avis de modifier la ré¬<lb/>daction sur quelques points, le rapport ne sera déposé</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <figure type="decoration"/>
+        <p><lb/>L'Académie des sciences, lettres et arts de<lb/>d’accorder à l'unanimité un fauteuil à M. Delacuisine,<lb/>conseiller à la cour royale, auteur du Traité du pouvoir<lb/>judiciaire, dont nous avons rendu compte dans l'un de</p>
+        <p><lb/>ondera, nous<lb/>londe.</p>
+        <p><lb/>on dit qui'l a ́te décié quen i inot su es a notièes,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>-D'après un relevé statistique, au mois de janvier<lb/>dernier, 66,000 anglais avaient leur résidence en France,<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>une loterie en faveur de la maison de secours. Cette ins¬<lb/>titution charitable a pour but de recueillir les malades,<lb/>de distribuer du pain, du bois et des vêtemens aux pauvres<lb/>israëlites de Paris, et de placer leurs enfans en appren-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.7">
+        <p><lb/>até commis chez les demoiselles Heurté, débitantes de<lb/>sont encore inconnus, ont enlevé dans la boutique<lb/>de ces demoiselles des tabatières, des pipes et aiguilles,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>79^e Concert de la Société philharmonique.</head>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>Le concurtr de jeudli xécuiio s'et fait rtures ; la usque<lb/>de Caraffa, celle d'Auber et de Rossini y ont été rendues</p>
+        <p><lb/>mal dirigée.— Pour ceux qui comprennent les difficultés<lb/>que présente le cor d'harmonie, M. C. Pierrot a mérité les</p>
+        <p><lb/>qui a de l’originalité, de la vigueur, de l'éclat, mais surtout<lb/>Son cantabile est large et senti, ses variations fermes et<lb/>effets qu’en lui-même, trouve, chaque fois qu’il se fait en-<lb/>tlnude, ume ns veulle récomperses deses off'rt, bes les ap-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>de la marine francaise, continue a occuper les journaux<lb/>Reproduite d’abord par un recueil périodique, elle est<lb/>aujourd'hui en vente sous forme d'édition populaire, au</p>
+        <p rend="labelled"><lb/>se sont psusieurs fois réunis duepuds huit joùrs sou s ina pré<lb/>sidence du ministre pour élaborer un projet de loi sur le</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>péreté deportsa présantent un développe ment de pros¬<lb/>1814; il n'était encore que de 21 millions en 1829, et de</p>
+        <p><lb/>leur tonnage total était de 1,620,000 tonnes dont 520,000</p>
+        <p rend="labelled"><lb/>es ri ede la odone, stsi a prixe cet ossoń, qui<lb/>est de 1 fr. habituellement par demi-kilogramme, est<lb/>descendu à 60 centimes. Ces jours derniers, un seul pê-<lb/>cheur avait transporté à Brives plus de 150 kilogrammes<lb/>ne de ces pieces paesait de 10 à 23 kilogrammes.. Chacu-</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>de« Rojauidhui auuleu la processiod d derniex jou-<lb/>taient réunies à la paroisse de Saint-André. Tous les en-<lb/>prêtres, les élèves du grand seminaire, les chanoines de<lb/>bannières en tête, ont parcouru les différens quartiers<lb/>de la ville; Mgr. l'archevêque fermait la marche, bénis¬<lb/>ant la foule immense que cette auguste cérémonie avait</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p rend="labelled"><lb/>rie uose, la nvuve ll'que les ser s de la cffcone'se int<lb/>soulevés, sur les bords du Wolga, dans le gouvernement<lb/>de Saratoff, et que les troupes ont refusé de tirer sur le<lb/>rebelles. Cette dernière circonstance, extraordinaire dans<lb/>un pays comme la Russie, donne une haute importance<lb/>sans dvute connaitre ous pelles particularités.» fernt</p>
+        <p rend="labelled"><lb/>vernement à l’emploi de mesures extraordinaires de pré-<lb/>caution et de sûreté pour arrêter le progrès de la der¬<lb/>nière révolte de Torrès-Novas, S. M. la reine ordonne,<lb/>par l'entremise de son secrétaire-d'Etat de l'intérieur,<lb/>aux gouverneurs civils de faire sortir de prison tous les<lb/>individus arrêtés dans ces mêmes districts pour motifs<lb/>politiques, mais seulement comme suspects et par mesure<lb/>de précaution. Tous les autres détenus qui ne se trouve<lb/>raient pas dans cette position, et contre lesquels une ins-<lb/>truction aurait été commencée, searont jugés par l'autori-</p>
+        <p rend="labelled"><lb/><lb/>mo<lb/></p>
+        <p rend="labelled"><lb/>Journal de Francfort, porte que les Albanais prennent<lb/>des dispositions pour résister vigoureusement aux trou¬<lb/><lb/>pes du sultan; ils ont déjà chassé les autorités turques<lb/>d'Uskub, de Golgan, de Dené, de Jorania et de plusieurs</p>
+        <p><lb/>quitté Constantinople le 26 avril pour annoncer Abdul-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>rer les bandits Sancta-Lucia et Alfonsi, lorsqu’ils virent<lb/>portir d'un fourré un individu couvert d'un pelone (paletot<lb/>apercevant les gendarmes, tira sur eux deux coups dont</p>
+        <p><lb/>par le bruit des coups de fusil et les cris de son frère, lui<lb/>roles, prononcées avec une vive énergie, produisirent sur<lb/>'esprit d’Alfonsi un tel effet, qu’il oublia sa blessure et sa</p>
+        <p><lb/>tinrent le bandit en respect; mais toute la population de la<lb/>Grossa s’était rendue sur le lieu même du combat et sem-<lb/>blait devenir menaçante pour la force publique. Un gendar¬<lb/>me fut alors envoyé à Sartène pour demander du secours,<lb/>et le substitut du procureur du roi, le lieutenant de gendar-<lb/>darmes et voltigeurs, arrivèrent à cinq heures du soir. Ils<lb/>furent rejoints par 40 hommes de ligne, commandés par un</p>
+        <p><lb/>ubite d'une force si imposante, n'essaya pas de résister<lb/><lb/>elle entonna, après s'être agenouillée, les prières des ago-<lb/>nisans. C’était le dernier adieu que le peuple de la Grossa</p>
+        <p rend="labelled"><lb/>ieutenant de gendarmerie de se rendre, ne répondit que par<lb/>un coup de fusil dont la balle alla frapper le rocher sur le¬<lb/>et le bandit qui, malgré sa blessure du matin, ripostait à<lb/>chaque coup, expira après avoir reçu deux balles dans la</p>
+        <p><lb/>édaille de la sainte<lb/>Vierge qu'il tenait à la main a u moment ù ses parele<lb/>Medi, dans le, villes que S. H. parcourera; on cie<lb/>ple aurait même figuré sur le progra m de si les affaires</p>
+        <figure type="decoration"/>
+        <p><lb/>porté les armes au ministre de France lorsqu'il s'est rendu<lb/>célébré en l'honneur de la fête du roi des Français. Cet</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.3">
+        <p><lb/>harges du chemin de fer de Nimes à Montpellier. C'est une dis-<lb/>oi relatifs à des chemins plus importans. La chambre se montre<lb/>énéralement assez dure à l'égard des compagnies, et fait tout ce</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>naires doivent être soustraits au droit commun, la lutte s'echauffe<lb/>et s’engage pour la première fois. M. de Montalembert, M. Guizot,<lb/>mense talent. Le souvenir de cette mémorable discussion restera</p>
+        <p rend="labelled"><lb/>amiral Lalande, un discours où les qualités éminentes du défunt<lb/>ont appréciées avec une rare sagacité et avec une admiration</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>maintiennent, mais sans aucunes variations importantes. On croit<lb/>ue cette nullité d'affaires continuera tant que les spéculateurs<lb/>dépenses de construction de toutes les lignes de chemins de fer</p>
+        <p><lb/>ne hier, 8475 et 84 80, et la rente<lb/>5 0/0 a fait 122 15 et 122 20.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.8">
+        <p><lb/>de-chaussée, vaste, avec une colonade sur le devant,<lb/>est livré aux magasins de gravures, de jouets d’en-<lb/>fans, etc. Après avoir déposé son chapeau et sa canne<lb/>ou son bâton entre les mains des gardiens qui sont à la<lb/>porte, on entre dans le grand salon, qui est toujours une<lb/>pièce superbe; d’un côté, une foule bigarrée de person¬<lb/>nes bien mises et de joyeuse apparence (je regrette de<lb/>dire des deux sexes) se presse autour de larges tables de<lb/>rouge et noir. Un silence inquiet règne et n’est interrom¬<lb/>pu que par le bruit de la roulette et le tintement des na¬<lb/>du petit nombre de ceux qui ne jouent que par boutade.<lb/>Le jeu est ordinairement très-élevé, mais la banque ne<lb/>refuse pas l’enjeu d’un franc isolé. On y voit de jeunes et<lb/>perdre ou se doubler avec un sang-froid qui prouve</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>du souverain sur le territoire duquel se trouvent les<lb/>bains; et les maisons de jeu y sont tolérées par lui d’a¬<lb/>près ce mauvais principe que, comme il est presque im-<lb/>ble de le contrôler en prenant de tels établissemens sous<lb/>sa propre surveillance et en leur faisant produire un bé¬<lb/>néfice pour le pays par le prélèvement d'une taxe très-</p>
+        <p><lb/>caun e companie, composée principalemret de Frne<lb/>salons de Wisbade, d’Ems et de Bade, se charge de meu¬<lb/>théâtres, les salles de bal, et d’entretenir une musique<lb/>sur les places publiques. Les tables de jeu sont les prin-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>e; mais cette espèce d'introduction ne donne poinst le<lb/>droit de s’approcher d’elle comme d’une connaissance,</p>
+        <p><lb/>aller avec des amis ou pouvoir y rencontrer une petite<lb/>société intime; sans cela un voyageur seul, après y être<lb/>resté deux ou trois jours, est forcé d’en partir pour évi¬</p>
+        <p><lb/>sement les eaux ou les bains devront consulter leur mé-<lb/>decin avant de partir; il est également prudent et ordi-<lb/>naire de consulter le médecin résidant dans les bains</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>extérieurement, ne peut être réglée que par un méde-<lb/>cin connaissant la maladie et la constitution de chaque<lb/>personne ; il y a cependant quelques règles générales qui<lb/>et l'on doit faire une petite promenade entre chaque do-<lb/>lement ne doivent jamais être pris après avoir mangé, et<lb/>pendant tout le temps qu’on les prend on doit observer<lb/>légumes, le fruit et le fromage doivent être évités ou man¬<lb/>léger, doit être pris avec modération, mais la bière du</p>
+        <p><lb/>un lieu de bains élégant au milieu de la saison ne de-<lb/>vront pas manquer d’écrire d’avance, soit au maitre d’un<lb/>hôtel, soit au propriétaire des bains ou au médecin, pour<lb/>quia lieu presque toujours dans les mois de juin, juillet</p>
+      </div>
+    </body>
+  </text>
+</TEI>

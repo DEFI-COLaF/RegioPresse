@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170771t</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-11-29">1862</date>
+          <idno type="ARK">bd6t51170771t</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170771t</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lij_0.8"><catDesc>Langue « lij » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_ltz_0.6"><catDesc>Langue « ltz » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_pica-1241_0.7"><lb/>62e année. — N^o 143</fw>
+        <fw type="runningTitle"><lb/>18 FRANCS PAR AN.</fw>
+        <dateline><lb/>Samedi 29 Novembre 1862.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Journal</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <ab><lb/> Unc partie consiste en maisons à Pa-<lb/></ab>
+        <ab><lb/><lb/>ors du dépariement, 1 fr. de plas por testr</ab>
+        <figure type="table"/>
+        <p rend="styled"><lb/>ADXINISTRATION ET RÉDACTION, PLACE DU PALAE<lb/>d’hui il est douteux que M. Ratozzi obtienne<lb/>le verdict qu'll sollicite, si l'on juge de l'état<lb/>des choses par l'opinion des députés et du<lb/>pays. Aussi parle-t on déjà de dissoudre la<lb/>Chambre. Si M. Ratazzi procède à de nou-<lb/>velles élections, il est certain qu'il aura<lb/>contre lui une imposante majorité. Les<lb/>Garibaldiens ne mettent pas en doute qu'ils<lb/>ne composent bien les trois quarts du par-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>ctte date, la candidature du prince Alfred<lb/>paraissait réunir l'unanimité des suffroges.<lb/>A Syra et à Hydra, les grands ports mar¬<lb/>chand et militaire du royaume, de bruyan-<lb/>tes démonstrations ont eu lieu en faveur du<lb/>prince Alfred. L'annonce de la prochaine<lb/>arrivée du prétendant anglais à Cortou a<lb/>provoqué un grand enthousiasme dans cette</p>
+        <p><lb/>maitrese de la situation. Ele dicte ses or-<lb/>dres. et le gouvernement provisoire obéit.<lb/>seil de famille sera tenu dans le commen-<lb/>cement de la semaine prochaine à Osborne.<lb/>dans le but d'examiner l'opportunité de la<lb/>candidature au trone de Grèce du prince<lb/>Alfred, au point de vue des intéréts parti-<lb/>culiers de la famille royale d'Angleterre.<lb/>ser présent à ceie reunlon. </p>
+        <p><lb/>ment ex garde. Quant au reste de l'armée<lb/> et atendra enoore longtemps.</p>
+        <p><lb/>fameuse cilsdee d'Hérat, le boulerard<lb/>d'Afgunistan est, de nouveau, l'objectif́ des</p>
+        <p><lb/>Les dernières nouvelles d'Amérique sont<lb/>favorables à la cause du Nord. Le Sud est<lb/><lb/>aux abois. Les confédérés ont été repoussés<lb/>de Moorfields, en Virginie. Richemond, la<lb/>capitule des Etats esclavagistes, est dans<lb/>un état déplorable au point de vuc de la sé¬<lb/>curité publique ; personne n'ose sortir pen¬</p>
+        <p><lb/>opa mos de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_ltz_0.6">
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>et rue de Verneuil.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>nous arons répondu, en ce qui nous<lb/>concernait, au Moniteur de la Côte-<lb/>d'Or, et nous avons qualifié comme<lb/>elles méritaient de l'être ses déloyales<lb/>attaques et ses odicuses provocations.</p>
+        <p><lb/>le spurituel auteur de l'article si perfi-<lb/>dement travesti et dématuré, réplique</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/> répnse sous les yeux de nos lec-</p>
+        <p><lb/>confrères de la presse des départements.<lb/>M. Ouioui, ce bon M. Ouioui, vous savez<lb/>bien qui nous voulons dire, a fait son petit<lb/>tour de France. Le Mémorial des Deux-Se-<lb/>vrex l'a présenté à Niort, le Sémaphore à<lb/>Marxeille, le Progrés à Lyon. le Journal de<lb/>la Cote-d'Or à Dijon. Partout M. Onioui,<lb/>s'est trouvé en fomille et a été réçu á bras<lb/>ouveris par les siens, qui sont nombreux.<lb/></p>
+        <p><lb/>Moniteur de la Cóte-d'Or, nous reproche,<lb/>dans notre appréciation des Ganaches, d'a-<lb/>voir regreité que M. Sardou n'ait pas mis<lb/>en scène une ganache de l'empire. Et tout<lb/>aussitôt il nous raconte l'hisioire de trois<lb/>vieux militaires de l'Empire. Il nous accuse<lb/>de vouloir faire tourner en ridicule les vieux<lb/>grave incident, de plusieurs officiers de<lb/>l'état-major de Mac Clellan. Mais ce qui<lb/>nous parait plus important encore dans nos<lb/>dépéches, c'est la confirmation de l'arrivée<lb/>de Bancks avec 30,000 hommes sur l'ex.<lb/>trème frontière, c'est à dire dans un voisi-</p>
+        <p><lb/>nent qu'un engagement asiez sérieux a eu<lb/>lieu, dans les environs de ectie ville, entre<lb/>nos troupes et un corps nombreux de re¬<lb/>belles qui les avait aitaquées. Les rebelles<lb/>ont été repoussés avec de grandes pertes.<lb/><lb/>estimons et que nous admirons de toutes nos<lb/>forces, toutes les loyautés. tous les courages.<lb/>toutes les fidélités, à quelque parti qu'elles<lb/>appartiennent, depuis Larochejn quelein jus-<lb/>qu'à Carnot; et c'est justement parce que<lb/>nous les honorons. que nous ne voulons pas<lb/>voir trainer les unes plutôt que les autres sur<lb/>les tréteaux. Nous croyons mieux compren¬<lb/>dre ainsi le respect que l'on doit aux choses</p>
+        <p><lb/>consentons; mais qu'on n'insulte pas,<lb/>qu'on n'appelle pas ganaches nos vieux sol-<lb/>dats de la République, les soldats de<lb/>Valmy, d'Italie, d'Allemagne et d'Egypte,<lb/>qui sans puin, sans souliers, marchaient<lb/>au feu la Marseillaise aux lèvres et défen¬</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>dou, qui met en scène un vieux chirur¬<lb/>gien des armées républicaines, ganache<lb/>piree qu'illa donné sa démission lors de la</p>
+        <p><lb/>française unc célèbre demi-brigade. la 32°<lb/>que commandait Rampon. C'est elle qui dé¬<lb/>fendit la redoute de Montelgino et assura<lb/>la victoiro de Monténotte. La 32e avait sa<lb/>chanson dont le réfrain était : « En avant<lb/>la 32e! la 32e en avant!» Mais lorsque<lb/>le dernier couplet arrivait, annonçant la<lb/>proclamation de l'Empire, le refrain chan¬<lb/>geait et octte viellle garde républicaine<lb/>s'écriait: x Hors les rangs la 32e ! la 32"</p>
+        <p><lb/>des morts, parlons des vivants. La gana-<lb/>che de l'Empire, c'est M. Ouioui qui n'a<lb/>jamais risqué sa peau pour personne. M.<lb/>Ouioui, c'est celui qui croit que Napoléon l^er<lb/>n'est pas mort, et qui, en 1832. a voté pour<lb/>Napoléon II, croyant que c'était toujours le<lb/>mème homme. M. Ouioui, c'est l'homme<lb/>qui se prèpare aux prochaines élections à<lb/>voter pour le candidat, quel qu'il soit, qui<lb/>lui sera présenté par l'administration, et<lb/>qui serait au désespoir d'avoir une opi¬<lb/><lb/>ser Victor Hugo indifférent. L'illustre poète<lb/>en a tiré un argument de plus en faveur<lb/>de l'aboltion de la peine de mort. Mais</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/> Rosalie Doize aété condamete comme p<lb/>deux hommes, nommés Werhamme et Wanhal-<lb/>f'affoire. Ablla molheurcuse ! elle étoit exécu<lb/>tée? Non, les circonitances atténuantes se sont<lb/>trouvées la: gràce à elles, la jusilee aujourd hui<lb/>troles, a été sauvée par la souquenille da forcat:<lb/>sans les circonstances atténuantes, Roialle Doize,<lb/>qui est vivonto, réhabilitée et libro, serait à cette</p>
+        <p><lb/>reur jodiciaire a reparer, mais il y a cocore<lb/>pour nous servir de l'expression de M.<lb/>Odilon Barrot, une grande immoralité qu'il</p>
+        <p><lb/>l'on introduise dans notre législation, une<lb/>disposition qui, dans les cas où l'accusé,<lb/>victime de l'erreur, a été exécuté, per-<lb/>mette de nommer un curateur à sa mé¬<lb/>moire, chargé de le représenter dans les<lb/>débats contradictoires qu'exige la révision<lb/>du procès; de telle sorte que la famille ne<lb/>reste pas éternellement sous le coup d'une</p>
+        <p><lb/>Temps, comme protestation contre la déplo¬<lb/>rable erreur judiciaire d'Amiens, a été très<lb/>favorablement accueillie par l'opinion publi¬<lb/>que. On voit figurer sur les deux premières<lb/>listes les noms qui se recommandent le plus<lb/><lb/>à l'estime et à la confiance du pays. Les<lb/>de tous les partis lui est acquie.</p>
+        <p><lb/>dans ses bureaux une souscription à ringt.</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_lij_0.8"><lb/>Grey fra, l prteme de chm</p>
+        <p><lb/>cntre Mme de Guérigny, Jeaane l'areogte</p>
+        <p><lb/>ployer sous les volontés de sa fille et à lui<lb/>haisser une indépendance presque absolue.<lb/></p>
+        <p rend="labelled"><lb/>calme. Je veux restituer au fils de mon</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Blanche était revenue à dix heures du<lb/>Sa mère ignorait qu'elle fût sortie pour</p>
+        <p rend="labelled"><lb/>la marquise, — et l'enfant naturel n'aurait<lb/>droit, a la rigueur, qu'au tiers de la suc-</p>
+        <p><lb/>aller ailleurs que chez une parente qui de-</p>
+        <p><lb/>La femme de chambre était demese<lb/>dans la voiture, à la grille de la petite mar<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.9"><lb/>on oete retroure Mle deB. </p>
+        <p rend="labelled"><lb/>chant à défendre l'héritage de son enfant,<lb/>ton oncte ne lui falirait qu'un revenu, a ce mentée.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.3">
+        <ab ana="#zabanshenas_fr_0.8"><milestone unit="column" n="3"/><lb/>Le proces qui s'est déroulé devant La<lb/>oer d'asises de la Somme ne pouva lais</ab>
+        <p><lb/>résene d'eit euer une reponse irop</p>
+        <p rend="labelled"><lb/>certainement comme moi, d'autant plus<lb/>qul est fort riche..: enfn. je ne suis pas</p>
+        <p><lb/>notair, rue Neuve des Petits Champs, en<lb/>le priant de passer ̀ l'hôtel, le plus tôt pos-</p>
+        <p rend="labelled"><lb/>gier anet vous dverses affaires d'intérêt.</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>ite, vous me permeitrez de men rapporter<lb/>a vos lumiere<lb/>es, car je suis tres inexpéri-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p rend="styled"><lb/>uelle M. Albert Letoy arait v ense <lb/>quelle M. Albert Lecoy avait vu le conseil den.</p>
+        <p rend="labelled"><milestone unit="column" n="4"/><lb/>cent mill livres de rente sont en titres au <lb/>porteur, cela peut se faire de la main à la</p>
+      </div>
+    </body>
+  </text>
+</TEI>

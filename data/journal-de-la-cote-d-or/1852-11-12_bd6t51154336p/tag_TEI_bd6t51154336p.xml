@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51154336p</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1852-11-12">1852</date>
+          <idno type="ARK">bd6t51154336p</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51154336p</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE.</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p ana="#zabanshenas_fr_0.6"><lb/>Napoléon dit que le rétablissement de l'empire garantira<lb/>les intérêts du peuple, « en assurant l'avenir, en fermant<lb/>l'ece des révolutions, en consacrant encore les conquetes de</p>
+        <p><lb/>comme toute une génération remplace à peu près aujour-<lb/>d'hui celles qui les a obtenues, et qu'en conséquence la ma-<lb/>jorité iles hommes vivant en ce móment ignorent en quoi<lb/>elles consistent, nous croyons à propos de faire une réca-<lb/>pitulation sommaire, sinon de toutrs, du moins des plus im-<lb/>portantes, et de celles que la France a le plus d'intéret à</p>
+        <p><lb/>constitulion de 1791, el, quant à leurs conséqueners maté<lb/>rielles, dans une suite de décrets de l'Assemblée consti-<lb/>tuante de cette époque, peuvent se résumer comme il</p>
+        <p><lb/><lb/>tiennent de la natun.</p>
+        <p><lb/>de concourir à la formation de la loi par eux-mêmes ou pa;<lb/><lb/>leurs représentants. — Egalité de tous les Français devant<lb/>la loi, qui doit être la même pour tous. soit qu'elle protége,</p>
+        <p><lb/>mêmes, ou par leurs représentants, la nécessité de la contri-<lb/>pution publique, de la consentir librement, d'en suivre<lb/><lb/>l'emploi, et d'en déterminer la quotité, l'assiette et la durée.<lb/>dont jouissaient, en mattère de contributions publiques, les</p>
+        <p><lb/>-Admission de tous les citoyens aux places et emploi,<lb/>sans autre distinetion que celle des vertus et des talentst<lb/>— Suppression du droit d'ainesse, et parlage égal des suc¬<lb/>cessions entre tous les enfants issus du même père et de la<lb/>même mère, ou, à leur défaut, entre les collatéraux, suivan.</p>
+        <p><lb/>pouvoir être arrêté ni détenu que dans les cas prévus et<lb/>selon les formes déterminées par la loi. — Abolition des<lb/>„</p>
+        <p><lb/>parole ou la presse, sauf à répondre de l'abus de cette li-</p>
+        <p><lb/>saient de la France un immense échiquier composé de casrs<lb/>juxia-posées et non semblables entre elles. — Uniformité<lb/>de législation et de gouvernement pour toutes les provinces.</p>
+        <p><lb/>dalité.— Suppression de la miin-morte, qui incorporait<lb/>lhomme à la terre et en faisait ;artie intégrante du fonds.—<lb/>Suppression des redevances féocales, des corvées d'hommes<lb/>et d'animaux, des dîmes seigneuriales et ecclésiasliques,<lb/>tinsi que d'un nombre infini de droits onéreux Jont étaien<lb/><lb/>grevés les biens fonciers, et qui ne reposaient pas sur des<lb/>Faculté accordée aux redevables de racheter ceux de ces</p>
+        <p><lb/>colombier, exclusivement réservés à la noblesse; faculté<lb/>d'en jouir reconnue à tout le monde. — Suppression de l'o-<lb/>bligation d'aller moudre son grain, cuire sa pâte, fouler sa<lb/>gantes, quelquefois même indécentes, que les seigneurs s'é-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>estions, à des amendes, ceux qui, trop pauvres pour payer<lb/>une maitrise, osalent travailler pour leur compte dans une</p>
+        <p><lb/> ́ d 17., </p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>sous-commission chargre de parcou ir les départements du<lb/>Nord-Ouest et de l'Ouest, pour examiner les questions qu<lb/><lb/>Se raltachent au commerce de la boncherir, venait de faire<lb/>connaire le résultat de ses recherehes. Voici les principaux</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>les pays d'engraissement. Le mal est plus grave dans les<lb/>secouds que dans les premiers; la dépréciation des prix de.<lb/>puis la révolution de février 1848 est énorme. Lex fermages<lb/>et loyers ont subi une diminution consilérable. s causes<lb/><lb/>de cet abaissement sont principalement rapportees aux cir¬<lb/>constances poliriques qui ont fait disparaure la confiance et<lb/>paralysé tontes les transictions. Langmentation de la pro¬<lb/>duction, qui est loin d'avoir été compensée par une augmen¬<lb/>tation, dans la consommation; le bas prix des céréales, qui a<lb/>permis à deux contrées où ou n'élevait pas de bétail de se li¬<lb/>vrer à cette industrie; la concurrence que les arrivages par<lb/>chemins de fer out créée sur les : archés d'approvisionne-<lb/>ment de Paris au détriment de contrées qui jusque-là ali-<lb/><lb/>mentaient presque seu es ces vastes marchés, ont également</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>boucherie est presque nulte. A ce propos, la commission a<lb/>recueilli avec som les déposnions des témoins sur le mode<lb/>d'alimentation des ouvriers agricoles, et sur leurs salaires.<lb/>Les moyens d'augmenter la consommation, d'encourager<lb/>l'exportation sur les marchés extérieurs, en Angleterre no¬<lb/>tamment, out fait l'oljet de plusieurs dépositions. Sur les<lb/>questions spéciales qui touchent su régime du commerce<lb/>de la boucherie, la presque-tatalité des témoins s'est pro-<lb/>noncee pour la liberté. Ou a demandé que la garantie des<lb/>neuf jours fut supprimée ou diminuée; que la caisse de Pois-<lb/>sy fût abolie, ou au moins rendue Eacultative. Sur la ques-<lb/>tion du rapprochement des marchés et de leur établisse¬<lb/>ment sous les murs de la espitale, les avis out paru fort<lb/>divisés. Tous les déposants, sans exception, om sollicité<lb/>énerguquement le mamtien du tarif protecteur de 1822. Ils<lb/>déclarent que les progrès de l'agriculture, comme ceux de<lb/>Pelève et de l'engraissement des bestiaux, datent pour eux<lb/>de l'époque dù ces tarifs ont été fixés; et que leur suppres-<lb/>sion on leur dimiution serait la ruine des contrées pro¬<lb/>duetrices. La conviction sur ce point est unanime et intime.<lb/>La souscommission s'rstenquise des effeis de la substitution<lb/>du droit au poids au droit par tête, et la encore les opinions<lb/>se sont divisées selon les localités, et en raison de la nature<lb/>des bestioux qu'on y nourrit. Cependant, on reconnait gé¬<lb/>néralement que le droit au poids est plus équiable. Lejolivet.</p>
+        <p><lb/>Lyon sont en ce moment, di le sournal des Chemins de<lb/>fer, en pleine activité dans toute la section comprise entre</p>
+        <p><lb/>en plusieurs autres moins importantes, out été adjugés à la</p>
+        <p><lb/>dent de Chalon á Collonges, aux abords de L)on, compren-<lb/>nent une longueur de 119,500 mètres. Il n'y a, dans rette<lb/>partie du chemin, aucun ouvrage d'art ni aucun terrasse-<lb/>ment considérable à faire; il y aura à construite quelques<lb/>ponts sur un assez grand nombre de petits cours d'eau, tels<lb/>que la Thalie, la Grosne, la Mauvaise, l Andière, et un via-<lb/>duc de 8a mètres de long, divisé en sept arches, à Ville-</p>
+        <p><lb/>tants et les entreptises plus divisées. La première s'étend<lb/><lb/>dans la plaine de Collonges jusqu'à Samt-Rambert; la se¬<lb/>conde comprend le souterrain de ce nom, qui doit avoir<lb/>240 mètres de longueur; et la troisième comprendra la par-<lb/>tie située entre le souterrain et Vaise. Les troïs entreprises<lb/>complètent, sur une longueur de six kilomètres et demi,<lb/>P'ensemble des travaux d'art et de terrassement jusqu'a la</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>siderables, est Tobje dune eulreprise particuliere. Des ba-<lb/>teaux dragueurs ont été établis sur la Saòne pour l'appro-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>sont définitivement artétés; mais les travaux n'ont pas en-</p>
+        <p><lb/>s ei de<lb/>mi de longueur, que sont réunis les travaux d'art les plus<lb/>imporiants : le souterrain de St.-Irénée, de deux kilomètres<lb/>environ de longueur, le pont sur la Saône, et la gare de<lb/>Perrache. Cette gare de voyageurs, située au sud et non<lb/><lb/>loin du cours Napoléon, sera commune, aux termes du ca-<lb/>hier des charges de la compagnie de Lyon, à l'exploitation<lb/><lb/>tes deux chemius de Paris a Llyon et de Lyon à la Médi-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>CORRESPONDANCE PARTICULIERE.</head>
+        <p><lb/>de nature a inspirer de vives inquletsdes s tous sepx gui ons<lb/>confié leurs copitoux aux actions de chemins de fer, si ta baisse<lb/>énorme que ces actions vicunent d'éprouver ne s'expliquoi pas<lb/>por unc cause qui ne peut étre que possagère. De hardis apéculs-<lb/>teurs, comptant sur un mouvement fialéfini de hausse, avaient<lb/>sans avoir le plus souvent la contiònié partie des copitaux néces-<lb/>saires, non'seu ement pour les er leurs actions et les mettre en<lb/>qu'ils avaient achetées ainsi à erédit. Cette spécufation dangercuso<lb/>pontinusit depuis plusieurs quinzoines, et comme les cours avaient<lb/>toujours monté, la mauvaise qualicé des acheteurs n'avait produ<lb/>nerme de bourse on appelle reports, o'est-è-dire f'intéret que l'on<lb/>paye au vendeur pour obtenir de lui qu'il ajourne la livraison de<lb/>sea titres à la liquidotion suivante. Mais le syndicat des agenis de<lb/>change n'ignorait pas la position dangereuse de la place, et il<lb/>adopté jeudi dernier une mesure destinée à mettre les spécula-<lb/>teurs sans copitaux en domeure de se liquider et d'abandonner<lb/>eur système do reports. Cette résolution était assurément fore<lb/>sage, mois il cùt été à désirer qu'ello cût été prise beaucoup plus<lb/>tot, et surtont arcc plus de ménagements pour les positions eaga¬</p>
+        <p><lb/>nuoit ses achsts. Toutes les veleurs srivaient aun plas hauts cours<lb/>on apprend que le syndicat a décidé qu'a partir du 15 novembre,<lb/>tout acheteur de chemin de fer à termo devra déposer entre<lb/>opération. Les couvertures sont depuis longtemps en usago chez<lb/>veaux clients ou de ceux dont ils croysient devoir so défier; mais<lb/>il leur arrivait trop sonvent de se montrer trop faciles dans l'exé¬<lb/>cution des ordres qui leur étaient donnés. Cependant l'arrété<lb/>pyndieal n'en étsit pas moins unc imprudence. Il cut été facile de<lb/>prévenir sons bruit chacun des agents de change de resserrer<lb/>leura crédits et de hater la liquidation des affaires engagées, en les<lb/>prévenant que l'intention des syndics était de publier prochai¬<lb/>ement un arrèté sur les couvertures exigibles des clienta; mais<lb/>les spéculateurs étaient en bénéfiec, a cu ce double résultat, d'ef¬<lb/>frayer les mauvais clients, qui se sont mis à, vendre à tout prix,<lb/>et de décider les autres spéculateurs à rendre en mème temps,<lb/>soit parce qu'ils avaient encoro des bónéfieos qu'ils craignaient de<lb/>voir leur échapper, solt parce qu'ils espéraient pouvoir racheter à</p>
+        <p><lb/>chemin de fer baisset de 100 fr., sans qu'aucunc des caoses qui<lb/>araient motivé les hauts cours ait cessó d'exister. Nous ne croyons<lb/>réiera naturellement, dès que les clients qui avoient acheté sans<lb/>avoir les moyens de supporter de fortes variations en baisse au<lb/>ront liquidé leurs opérations; et la laute hanque, qui depuis long¬<lb/>temps avait vendu les titres et se tenait à l'écert, ne prenant pas<lb/> sos e decaie ese, de le rienes srilent cos</p>
+        <p><lb/>nés par les crues de la Saône et les intempéries de ces der-<lb/>niers mois, M. Jullien et ses collaborateurs pourront ter¬<lb/>nuner, dans le premier semestre de 1854, là séction de<lb/>Chalon à Vaise. ainsi que le prévo le rapport lu à l'Assein-</p>
+        <p><lb/>la dénominstion de line de Ljon à la Médteranee Eile<lb/>aboutit à la mer par deux points, Marseille et Cette. Les<lb/>embranchements du Gard, qui se raccordent à la ligne<lb/>principale par le viadue du Rhône, et qui relient Beaucaire<lb/>à Alais et aux mines de la Grand'Combe, Nîmés à Monipel-<lb/>lier et à Cette, forment une étendue totale de 170 kilomè-<lb/>tres. La section exploitée d'Avignon à Marseille, sur laquelte<lb/>on remarque le grand tunnel de la Nerthe, de A,620 mèires<lb/>de longueur, a un développement de 120 Kilomèires. La li-<lb/>gue principale de Lyon à Avignon, en cours d'exécution sur<lb/>plusieurs points, a une longueur de 210 kilomètres (57 lieues<lb/>et demie). Longueur totale du chemin de Lyon à la Médi¬</p>
+        <p><lb/>A cette ligne se joignent un embranchement et ua prolon-¬<lb/>gement: l'embranchement d'Aix, qui aura une étendue de<lb/>24 kilomètres, et le prolongement de Marseitte à Toulon ;<lb/></p>
+        <p><lb/>ment de Rognae à Aix seront achevés en 1855. Dans trois<lb/>ans, il n'y aura plus de solution de continulté sur cette ad¬<lb/><lb/>mirable voie de communication qui unit Paris à la Méditer-<lb/>ranée, et qui aura un développement total de 850 kilomè-</p>
+        <p><lb/>contrer l'exécution<lb/>du prolongement de Marseille à Toulon, l'achèvement de<lb/>cette section ne pourra é̂tre effectué que dansjsept ans, Mirés.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Pays cévenol</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t53903574q</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Pays cévenol : hebdomadaire littéraire, artistique, félibréen, mutualiste, commercial, industriel et d'annonces</title>
+          <publisher>[s.n.] (Alais)</publisher>
+          <date when="1906-08-12">1906</date>
+          <idno type="ARK">bd6t53903574q</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t53903574q</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_na"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>REVUE HEBDOMADAIRE<lb/>RÉGIONALISTE * LITTÉRAIRE</head>
+        <p><milestone unit="column" n="1"/><lb/>où l'on est très bien, pour aller dans un endroit<lb/>où l'on est mal, en effectuant un long et pénible<lb/>voyage, en wagons surchauffés, à la merci des<lb/><lb/>paniers repas où le plus grand soin a eté mis à<lb/>la réclame, tandis qu'une soif ardente n'est<lb/>guère apaisée par le mélange d'un vin chand<lb/>avec une eau appelée « potable » et où s'agitent,</p>
+        <p><lb/>Seulement, chez soi, on dépense péniblement<lb/>un demi-louis par jour, en vivant en homme<lb/>rangé, lorsqu'en villégiature vos deux ou trois<lb/>louis s'envolent comme par enchantement, je<lb/>parle tonjours de la vie rangée, et comme<lb/>l'homme sera toujours assez niais pour croire<lb/>que tout ce qui est cher est beau et chic il en<lb/>déduit, et avec une certaine aisance, qu'il a<lb/>trouvé la clef du Paradis Terrestre lorsqu'on lui<lb/>demande cent sous par tête pour un déjeuner<lb/>composé de deux œenfs sur le plat qu'on lui<lb/>baptise « poulettes virginales », et un mauvais<lb/>petit morceau de chevre saupondré de rapur<lb/>de vieux pain, appelé « cotelette panée » ! 11<lb/>fera encore le beau en réglant sa chambre, au-<lb/>tres cent sous, pour un lit étroit aux ressorts<lb/>las qui crient vengeance et dont la tête est sen-<lb/>siblement plus basse que les pieds. Chez lui le<lb/>bon bourgeois est agacé par « le moindre petit<lb/>vent qui, d'aventure, fait rider la face du store »<lb/>qui bruisse légèrement, tandis qu'en villégiature<lb/>il s'accomode très bien d'une chambre située<lb/>sur les bord d'un torrent impétueux au fracas<lb/>indescriptible, qui apporte là-bas, à l'usine</p>
+        <p><lb/>Il est vrai que l'hôtellerie a vue sur le lac<lb/>azuré, que les neiges éternelles brillent au<lb/>soleil levant, qu'un nom pompeux et pittoresque<lb/><lb/>s'étale sur le grand porche au-dessous duquel<lb/>point un éscalier monumental et que des frous¬<lb/>frous de soie agitent cette atmosphère où des<lb/><lb/>parfums exquis, s'échappant des corsages ajon¬<lb/><lb/>rés et combien! viennent, par une subtile gri¬<lb/>serie, faire oublier au visiteur les petits tracas<lb/>de tont à l'heure... tout en ne comblant pas,</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.8"><lb/>breux, se succédant en cascade jusqu'à la cein-<lb/>ture, sont certainement des compensations<lb/>effectives mais il y en a d'autres, aussi nom-<lb/>breuses qu'inattendues et il n'est pas rare que<lb/>l'ascension de ces monts redoutables, qui sem¬<lb/>blent communiquer avec le ciel bleu, ne soit<lb/>pas agrémentée de quelques perspectives im-<lb/>prévues... sur lesquelles je glisserai, comme<lb/>sur une pente gracieuse, légère et veloutée de<lb/>peur qu’une Miss Stelyett quelconque ne vienne</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>L'histoire a sa grande part dans ces déplace-<lb/>ments lointains, c'est ainsi qu’en franchissant<lb/>« l'échelle d'’Annibal », endroit resserré et<lb/>périlleux, vous apprenez que le fameux général<lb/>carthaginois passa ce col où, en bas, l'Isère<lb/>roule des flots impétueux, et que le passage de<lb/>tout un matériel de guerre ent lieu sur une<lb/>grande échelle dont les montants étaient formés<lb/>arbres jouaient le role déchelons. qe de petits</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>Je suis allé, obéissant à mon coœeur latin et<lb/>aux plus secrets atavismes de la Race. Je voulais<lb/></p>
+        <p><lb/>mon système de traitement en «partie double ».<lb/>vovage. Nous passions tons deux devane le<lb/>kiosque à journaux, à quelques minutes d'inter-<lb/>valle, je prenais Journal, partois L'Echo de<lb/>Paris. souvent Le Pays Céoenol, tandis que<lb/>mon voisin prenait Le Matin, L'Aurore, L'Hu¬<lb/>manité qu'il lisait avec ostentation... les blocs<lb/>énormes et effrayants de rochers que nous tra-<lb/>versions en vitesse me paraissaient petits en les<lb/>comparant à celui à qui devait appartenir mon<lb/>Monsieur qui pourtant n'était pas décoré. et<lb/><lb/>son attitude grimacante lorsqu'un officier s'as¬<lb/>seyait à son côté, me prouvait surabondam-<lb/>ment « l'andrétisme » de ce Gautois en rupture</p>
+        <p><lb/>Tous les sentiments sont respectables mais<lb/>leur « aflichage » sans raison et l'exagération de<lb/>mise en scène provoquent quelques fois une<lb/>certaine aversion au spectateur et c'est en vertu<lb/>de cette loi bien humaine (ò ironie des mots !)<lb/>que j'achetais tous les matins La Libre Parole,<lb/>ce qui faisait écarquiller les yeux de mon hom¬<lb/>me aux allures « d'anti-tont», à tel point que,<lb/>pour m'être désagréable probablement, il arri.<lb/>vait premier sur le tram et s'installait conforta-<lb/>blement à l'entrée de l'étroit couloir de la voi¬<lb/>ture afin que je sois obligé d'articuler mon<lb/>«pardon Monsieur » journalier. Cette mancen¬<lb/>vre me déplut et ma petite vengeance fut fort<lb/>simple, je montais journellement sur les beaux<lb/>souliers blancs du Monsieur en exécutant «par¬</p>
+        <p><lb/>pieds dans ses chaussures immaculées et que je<lb/>chausse 44 minimum, il a trouvé bon, depuis<lb/>avant-hier, d'aller à Cric lorsque je vais à Crac</p>
+        <p><lb/>aneedoctes et le «Bois de Cythère» nous rappelle<lb/>cette lle de Crète enchanteresse où Vénus avait<lb/>fait construire un palais merveilleux où la<lb/>beauté des déesses s'harmonisant á la magnifi-<lb/>cence du site formaient un idéal enchanteur.<lb/>une terre d'amour qu'il est possible de perce-<lb/>voir ici et ce dernier fait est d'autant sensible<lb/></p>
+        <figure type="decoration"/>
+        <p><lb/>alpin, terminera une suite de citations quil<lb/>serait aisé de prolonger à l'infini, quoique notre<lb/>directeur se figure que nous ne sommes pas<lb/>capable de rien. une fois les dividendes distri¬<lb/>bués, mais notre augmentation pourrait fatigner<lb/>nos lecteurs actionnaires et la caisse n'a pas<lb/>besoin de bonder après une escapade pareille!</p>
+        <p><lb/>Eaux, je vais tous les jours en tram électrique<lb/>soit à Cric, pour me baigner, ou à Crac pour<lb/>ma place première, et vais m'asseoir au cinquième<lb/>rang des gradins. Cet étage des gradins est<lb/>fameux — entre tous — chez les vrais pélerins<lb/>d'Orange, ceux qui ont le désir de communier<lb/>avec la Beauté; sous les espèces saintes de la<lb/>Tragédie et du Drame gréco-latins. De ce<lb/>cinquième rang des gradins le spectacle est<lb/>saisissant. Des miliers de tétes étagées. On<lb/>entend. comme un murmure inexprimable, le<lb/>mouvement de cette foule. Avez-vous quelquefois<lb/>écouté le déferlement des vagues de la mer dans<lb/>le golfe des Saintes-Maries? La houle humaine<lb/>produit la même sensation... Dans l'ombre, avec<lb/>ses oiseaux de nuit, le Mur est elfrayant. Même<lb/><lb/>la nuit, sous le velum immense des étoiles du<lb/>firmament, sous l'onde des feux électriques il<lb/>jette des reflets d'or... Làbas, sur les bords du<lb/><lb/>Rhône. le mistral ronfle. Ses rudes caresses,<lb/>en mourant au pied de la colline d'Orange, devant<lb/>le Mur, agitent d'un frisson inquiet les larges<lb/>rameaux du Figuier dans l'angle gauche de la<lb/>scène... La grande crevasse du Mur est un abime<lb/>ouvert sur l'inconnu, sur le mystère. sur linfini...<lb/>Drapé dans sa robe blanche. Mounet-Sully officie,<lb/>grand-prétre de la Tragédie. Hier, c'était en<lb/>Polveucte. Mais c'est toujours en (Edipe qu'on le<lb/><lb/>voit. L'auguste silhouette, grandie par l'ombre,<lb/>jusqu'aux étofles. Et te pieux sacrifice se celebre.<lb/>Des miliers de corurs sentent passer le méme<lb/>frisson. Quel tableau !... Donc, hier dans<lb/><lb/>« Polgeucte » Mounet-(Edipe fut splendide. Il a<lb/>gardé sa force de voix et cette étonnante souplesse<lb/><lb/>corporelle qui le fait toujours jeune. Il sera<lb/>Ah! mon cher Robert Benoit! pourquoi n'avoir<lb/>pas quitté votre mas périgourdin, pour venir<lb/>avec nous, ici. acclamer votre génial compatriote<lb/>Mounet-Sully? Votre présence au pied du Mur,<lb/>je la souhaitais, savez-vous? Je l'ai regrettée.<lb/>Et je me ressouvenais ce soir d'une visite que je<lb/>fis au Théâtre Antique avec vous et vos amis qui<lb/>sont les miens. Vous aussi je vous revoyais<lb/>devant le Mur, déclamant votre admirable x Vie<lb/>au Soleil », dans votre stature robuste et<lb/><lb/>tranquille. Votre voix ardente réveillait ce jour<lb/>là la grande Muraille mélodieuse qui chantait.<lb/>Assis sur les plus hauts gradins de pierre, seuls,<lb/>vos trois amis et moi, nous vous écoutions. Et<lb/>devant le Mur vingt-cinq siècles jaillissaient,<lb/>avec l'ombre de Marius, avec celles des généraux.<lb/>des consuls et des nobles patriciennes de la<lb/>Provence romaine qui venaient là autrefois<lb/>lécouter les acteurs de Rome... Dans le ciel bleu<lb/><lb/>les hirondelles voletaient, puis se posaient sur les<lb/>pierres éblouissantes de l'édifice silencieux de<lb/>nos lointains aieux !... Mais ce qu'évoque en moi<lb/>le glorieux Théâtre m'écarte assez de mon sujet!<lb/>Ne pas oublier cependant que je suis venu ici en<lb/>journaliste, et non en réveur attardé sur la</p>
+        <p><lb/>presse : M. Dujardin-Beaumetz, Paul Mariéton,<lb/>Mme de Ferry, l'auteur féminin de l'Ode à la<lb/>Provence, pour les lettrés Marie de Sormiou,<lb/>Antony Réal, Jean Aicard, Elzéard Rougier,<lb/>André Hallays, Alexis Mouzin, Lionel des Rieux,<lb/>Raoul Davray, la poètesse nomade Lucie Delarue-<lb/>Mardrus et l'exquise et gracieuse actrice Henriette<lb/>Rogers, une foule élégante d'artistes de la<lb/>Comédie et de l'Odéon, des mondaines, des<lb/><lb/>prếtres, Parisiens, étrangers, provinciaux, des</p>
+        <p rend="labelled"><lb/>Polyphème. — Les vers de Samain sont frappés<lb/>dans de l'or pur. D'une musique et d'une plastique<lb/>magiciennes ils bercent les plus intimes retraits<lb/>de mon àme. Des sourires semblent errer sur<lb/>leurs lèvres. Quelle douceur de rythme! Quelles<lb/>images! Ces vers m'ensorcellent. — Ah ! que<lb/>Frédéric Mistral n’est-il venu!! assister aux<lb/>mystères d'Orangel Si l'Empereur des Lettres</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>gréco-latines, était venu là, je me serais approché<lb/>de lui et je lui aurais dit toute mon émotion?<lb/>Jean Moréas non plus; ce grand poète des<lb/>« Stances » et d'« Iphygénie » n'y était pas. Il<lb/>aurait si bien donné la main à l'auteur de<lb/><lb/>« Polgphème »! Polyphème, cyclope amoureux<lb/>que Galathée repousse, me secoue par ses impré-<lb/>cations, alors que, devant la tentation jalouse<lb/>d’écraser Acis et Galathée, il fait le geste de<lb/>rouler sur eux un rocher... Il recule cependant,<lb/>car il est grand et humain, ce monstre. Galathée<lb/>chante la joie de vivre avec son amant sous la<lb/><lb/>voûte céleste, dans les bois aux sources murmu-<lb/>rantes, aux rochers carressés de lumière. Fou<lb/>de rage, Polyphème se crève les yeux. Tout<lb/>sanglant il rencontre le frère de Galathée qui le<lb/><lb/>conduit auprès de sa sœur. Et le Cyclope,<lb/>s'agenouillant devant la beauté de Galathée au<lb/>repos, baise ses cheveux de soleil. Il court<lb/>furieusement à la mer, et disparait dans les<lb/>flots tumultueux, épouvantés de cette chute</ab>
+        <p><lb/>Mille Berthe Bovy est une élégante et mignonne<lb/>Galathée, d’une idéale blancheur de lignes. Albert<lb/>Lambert a une ovation délirante des spectateurs<lb/>debouts sur les gradins. Horace. Ce chef-d'œuvre<lb/>entré depuis deux siècles dans l'immortalité,<lb/>n'appartient plus à la critique. Personne ne<lb/>l'ignore. Ses vers chantent dans nos mémoires.<lb/>Point d'épithètes donc à ce sujet. Représenté ce<lb/>soir, il est une lecon de patriotisme par la voix<lb/>claironnante de Mounet-Sully qui vibre éperdu-<lb/>ment. — Mounet-Sully, Lambert, Silvain, Fenoux,<lb/>Mlle Dudlay, Mlle Lara ont vu le public s'embal¬<lb/>ler pour les glorifier. Maintenant la foule s'écoule<lb/>par les portiques. La vasque de pierre s'endort...</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>Je vais battre l'eau avec un bâton durant une<lb/>centaine de lignes ; mais si de frapper ainsi les cra-</p>
+        <p><lb/>Cher lecteur, vous êtes sûrement un bon bour-<lb/>geois de la bonne ville libre d’Alès, ayant pignon<lb/>sur rue, châlet à la campagne ; logement complet<lb/>où les chambres à coucher donnent sur le derrière<lb/><lb/>— expresion consacrée ; — où les bruits divers de<lb/>la rue n'arrivent qu'en sourdine et comme un loin-<lb/>tain mugissement de la vague humaine qui s'ébat</p>
+        <p><lb/>de faire la grasse matinée et, si besoin est, une<lb/>digestive sieste an plus gros de la chaleur du jour.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_frp_0.9"><lb/>à la catégorie des citoyens énumérée ci-dessus ; si<lb/>— et nous sommes légions, — vous êtes petit com-<lb/>merçant ayant répondu à deux ou trois cents clients<lb/>dans la journée, et que vous attendiez impatiem-<lb/>ment la fermeture de votre boutique pour vous</p>
+        <p><lb/>Ou que vous soyez employé dans ces mêmes</p>
+        <p><lb/>service, et pressé de reposer quelques instants,<lb/>parce qu'on va vous rappeler à nouveau d'une</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Ou si vos jeunes enfants, énervés, se réveillent</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Ou si vous avez des malades à la maison! hélas!</p>
+        <p><lb/>Enfin, si vous etes au nombre de ceux qui ont<lb/>besoin de la nuit pour réparer leurs forces en pre-<lb/>nant du repos, alors, malheur à vous si votre loge¬<lb/>ment est placé dans les quartiers passagers de la<lb/>susdite bonne ville libre ; et surtout si vos cham-</p>
+        <figure type="decoration"/>
+        <p><lb/>ment des transatlantiques; j'ai siesté dans les halls<lb/>des usines en labeur et somnolé des heures au<lb/>carillonnement des cloches ; mais aucun de ces<lb/>prouhabas assourdissants et tenaces n'approche de<lb/><lb/>Neffet nerveux ressenti par le dormeur alésien, de<lb/>dix heures du soir à deux et trois heures du matin.<lb/></p>
+        <p><lb/>je crois, à laquelle les règlements de voirie obligent<lb/>les bruits à cesser) le vacarme commence. Et les<lb/>beuglements les plus apoplectiques, les plus niais,<lb/>les plus cocasses, les plus débraillés, les plus stupi-<lb/>des, les plus insensés, les plus escarpuleux, les<lb/>plus avilissants, se déchainent comme une succes-<lb/></p>
+        <p><lb/>chants archi-bachiques s'épandent en l'air comme<lb/>un vol de corneilles ; des accordéons où manquent<lb/>des clés égrènent avec acharnement le même air<lb/>des heures entières. Puis voici la bande habituelle ;<lb/>des chansons ignobles ; des coups de poing, des<lb/>coups de pied à chaque devanture ; des enseignes<lb/>démolies : des incongruités sous les marquises ; des<lb/>inscriptions crétines; des arrachements de tout ce</p>
+        <p><lb/>C'est la colle qui, à l'occasion, éventrera votre<lb/>poutique, vous chipera quelques objets et jurera<lb/>ses dieux (!) qu'elle était au diable au moment dont</p>
+        <p><lb/>Puis ce sont des chants d'opéra, des morceaux<lb/>chantés au Casino, ou chez Canonge, ou ailleurs,<lb/>que l'on beugle sous vos porches à grand renfort de<lb/>plaisanteries et de variantes sangrenues. Mettez.<lb/>vous à la croisée, au clair de la claire lune, vous<lb/>êtes alors tout surpris de reconuattre dans cette<lb/>nouvelle averse, des jeunes gens, des dandys, — ou<lb/>soient disant tels — qui durant le jour vous jettent<lb/>d'élégants coups de chapeaux en prenant des mines<lb/>de personnes polies ; et si vos regards plongent<lb/>dans la demie- obscurité nocturne, un galon blan<lb/>de képi noir s'estompe douillet et calme dans les</p>
+        <p><lb/>minuit et plus. Le retour de Cythère amène une<lb/>recrudescence de chants... quelconques, écœu¬</p>
+        <p><lb/>les farces plus que douteuses s'épanouissent ; pour<lb/>que nul n'en ignore les noctambules les lâchent à<lb/>pleins poumons, nouveaux crieurs de nnit non<lb/>patentés... mais plus voyous... plus abrutis que</p>
+        <p><lb/>Et en avant ! jusqu'à deux, trois heures du ma-<lb/>tin les bandes se succèdent, la même troupe fait<lb/>plusieurs fois le tour de ville ; on se dispute, on se<lb/>bat... les coups pleuvent, les lames luisent. les<lb/>pistolets détonnent .... c'est l'orgie, l'enfer,</p>
+        <p><lb/>Et sous la pâle clarté de la pâle lune le galon du<lb/>képi s'estompe douillet et placide dans la pénombre</p>
+        <p><lb/>ne vous vienne pas à l'idée de protester; aussitôt<lb/>le képi argenté sortirait de l'ombre, vous interlo-<lb/>querait... et la réponse typique suivante pourrait</p>
+        <figure type="decoration"/>
+        <p><lb/>toutes heures... mais je veux vous faire goûter, par<lb/>un article spécial, les charmes que procurent aux<lb/>citoyens de la cité libre d'Alès les mioches d'une</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <ab><milestone unit="column" n="2"/><lb/>« P'ai reçu votre lettre, mon brave camarade:</ab>
+        <p><lb/>Dans les Annales Politiques et Littéraires,<lb/>M. Albert Vandal, de l'Académie française, trace<lb/>cette jolie description d'une revue passée aux Tui-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Ce beau guerrier à cheval, qui présente les<lb/>troupes au chef de la République et prend direc-<lb/>rement ses ordres. c'est le général commandant la<lb/><lb/>17 division militaire, c'ost-à dire Paris et ses<lb/>environs: Lefebvre d'abord, et Mortier ensuite.<lb/>Un type de soldat patriote que Lefebvre, se disant<lb/>et se croyant républicain de bonne trempe, mais<lb/>convaincu que le premier devoir civique est de<lb/>pointer et de sabrer, appréciant la valeur des</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Différents de lui, d'autres généraux discutent<lb/>déjà et frondent : ils jalousent Bonaparte et se<lb/>repentent de l'avoir porté si haut. Le raisonne.<lb/>ment de chacun de ces hommes bien découplés</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Le soir, dans les sociétés particulières, dans la<lb/>chaleur des repas. ils prennent volontiers des atti-<lb/>tudes de Brutus ; à la parade, ils se tiennent cois,<lb/>immobiles, raides dans leur lourd uniforme ; au-<lb/>tant que le plus humble soldat, ils rentrent dans</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le soldat reste d'esprit très révolutionnaire.<lb/>passionné pour le mot de République : mais il su-<lb/>bit la prise du grand entraineur d'hommes. On<lb/>entend dire aux troupiers qu'ils suivront Bonaparte<lb/>« jusqu'au fond des enfers ». Il en est, cependant,<lb/>pour trouver que cet ambitieux accapare trop de<lb/>pouvoir et prend des airs de roi. Quand parcou-<lb/>rant Paris, il passe devant les postes des loustics</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Pour manier ces rudes hommes, le consul doit<lb/>et sait user de précautions infinies. On le voit<lb/>tour à tour, familier et sevère, accessible et fasci-<lb/>nateur ; il a des mots qui domptent et des mots<lb/>qui caressent. A la parade, chaque militaire a<lb/>droit de présenter sa requête. Un sergent de la<lb/>32'. un vaillant d'Italie, lui écrit pour rappeler ses<lb/>services: qui a fait merveille dans la première</p>
+        <p><lb/>vous n'aviez pas besoin de me parler de vos ac¬<lb/>tions. Vous ếtes le plus brave grenadier de l'ar¬<lb/>mée après la mort du brave Benezette... Tous les<lb/>soldats étaient d'accord que vous étiez le modèle<lb/>du régiment. Je désire beaucoup de vous voir ; le<lb/>ministre de la guerre vous en envoie l'ordre. Je</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_frp_0.8">
+        <p><lb/>dire qu'aco's pèr façoun, perde que, vesès,<lb/>quand fai caud, caufo pertout. E lon paire, e sus<lb/>que tout la maire, on languis bien quant on a<lb/>pas sous efans. Aco's un trau dins l'estau à vous<lb/>creba lou cor. Fòu i passa pèr hou saupre. Ai !<lb/><lb/>las ! Lous faire, lous cusca, lous eleva... è pièi,<lb/><lb/>d'un biais ou de l'autre lous veire s'en ana ! Ai-<lb/>las ! lou paure mounde avèn pas qu'aco pèr<lb/>nostes vièls jours, e lous efans fan coumo lous<lb/>aucèls, entre que volou de lus alos, frrrt, s'es-<lb/>salissou en vous laissent aqui, paire e maire,<lb/>cargas d'annados e de penos. Ah ! vidasso dau</p>
+        <p><lb/>mots : entre que naissou, zou de nourriços ; pièi<lb/>de doumesticos ; pièi las escolos dins las gran-<lb/>dos vilos ; e es-avans... aco fai que perdou<lb/>l’abitudo de lous veire ! mai auçi, pèr de sûr<lb/>s'estacou pas à lus efants coumo nautres fasèn !</p>
+        <figure type="decoration"/>
+        <p><lb/>Mai de que blague, aqui, pèr pas res vous<lb/>dire quant ai uno tant braveto farço à vous<lb/>counta. Dounc, anave véire mous efans en<lb/>mountagno, pèr lou trin de Lengogno. Empour-<lb/>tave de poumo d'amour, d'auberjinos, un me-<lb/>loun, de rasins, uno bouteio de petrolo, dous</p>
+        <p><lb/>E countent que z'ère, de lous ana embrassa,<lb/>parlave à toutes mous vesis de coumpartimen,</p>
+        <p><lb/>l'aviè sustout, prochi de iéu, au cantou, un<lb/>minur qu'avié mounta dins lou trin à la Grand'<lb/>Coumbo, e qu'aco aviè l'èr de loço i faire plesi<lb/>qu'i parlèsse de mous efans e de ço que lus</p>
+        <p rend="labelled"><lb/>rejouissenço qu'auran de manja de boustifaio<lb/>pourtado pèr lus paire. Fòu vous dire que ma<lb/>fiho es uno drolo coumo n'ia pas ges. Es deli-</p>
+        <pb facs="0003.xml"/>
+        <ab ana="#zabanshenas_hat_0.9"><milestone unit="column" n="1"/><lb/>— Ai, moun Diéu, l'ami, de que vous arivo!</ab>
+        <p rend="labelled" ana="#zabanshenas_hat_0.9"><lb/>— Nani, mè aqui, savès, sens ventatiéu,<lb/>moun drole es prumiè en tout, pèr tout, el fai<lb/>la roundo, la mounlado, l'angleso.</p>
+        <p rend="labelled"><lb/>– O, pense be que moussu a un drole coumo</p>
+        <p rend="labelled"><lb/>Pas tout à fèt, mès anfin, n'ia gaire coumo<lb/>el ; aussi per i faire plesi, en d'aquel badin,<lb/>i monte uno bono bouteio de vi blan, qu'ai fa</p>
+        <p rend="labelled"><lb/>— O, pense be, de vi blan espresi. Déu èstre</p>
+        <p rend="labelled"><lb/>— Tenès, es aqui, es de vi coumo se n'en<lb/>vei gaire... Tè, avès un véire .. nou .. baias<lb/>vosto man... tastas lou dins lou cros de vosto<lb/>man... es un sirop, un ratafia...</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.7"><lb/>— Foutre, qu’es bo aquel vi .. l'aime mai</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>— Dise que se n'avias fouicto de trop, vous</p>
+        <p rend="labelled"><lb/>Moun ome aco's coumo aco, pèr lous<lb/>efans fau tant faire. Trouvas pas que l'a foço<lb/>tunels de la Levado à Vilofort?</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.8"><lb/>— N'ia be, sus que tout qu'an pas aluma lous<lb/>lanets, es negre coumo dins un four... mai aco</p>
+        <p rend="labelled"><lb/>— On entend pas res dins aqueles tunels,</p>
+        <p rend="labelled"><lb/>— Tout beu just qu'arrivant au long sonterèn<lb/>de Chambourigànd, on auriè lou tèms d'escourja</p>
+        <p rend="labelled"><lb/>Oh!la pas qu'a res dire, faire semblant</p>
+        <figure type="decoration"/>
+        <p><lb/>Roun, roun, roun, la machino famo, lous<lb/>vagouns barounlou, lou brat s'enfurouno ! Bare<lb/>mous uèls è pense à mous efans.</p>
+        <p><lb/>Tè de qu'es aco, quante soubrounle, on diriè</p>
+        <p><lb/>Roun, roun, roun..... roun, roun, roun, roun.</p>
+        <p><lb/>Tout d'un cop moun vesi a uno criso. On<lb/>diriè que s'estoufo ! boumis ! sauto ! fernis !</p>
+        <p><lb/>Mè me respond pas... e boumis, e se tord,<lb/>sens res dire, rôôô... rôôó... rôôo... Ai, al̈, aï.<lb/>qu'ouro aquel tunèl sera fini... De que pot i'ave¬<lb/>dre, ai moun Diéu! belèu es fol... belèu a<lb/>uno ataco, santo maire, fasès que me moussigne</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/>La nu mo. lou jour parei. lon tunel es fini....</p>
+        <p rend="labelled"><lb/>— E be, de qu'es aco, de qu'avès ?</p>
+        <figure type="decoration"/>
+        <p><lb/>Mai aquel gros ibrougno, aquel gros voulur<lb/>aguè pas besoun de m’hou dire. Lou vi blan<lb/>l'aviè agroumandi, aviè vougu bèure au flascou<lb/>è lon grand foutrau s'èro troumpa de cantou;<lb/>veniè de s'amourra à la boutéio de petrolo .. e</p>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>parcelles au leu dit Parabri-<lb/>gnoux, numéros deux cent<lb/>quatre vingt-dix-neuf et trois<lb/>cent quatorze, section B, du plan<lb/>Parabris noux, de la section B.<lb/>numéro trois cent trente neuf<lb/>du plan dela sus-ditexc od un<lb/>au lieu dit Ribière, section B,<lb/>parcelles de vigne au lieu dit<lb/>Olivette, numéros cinq cent<lb/>trente-cinq et cinq cent trente-<lb/>ept de la section B de la sus-<lb/>pix de cinquante ƒ 30 fr<lb/><lb/><lb/>de la section B. numéros cinq<lb/>tent neuf et six cent soixante<lb/>dix-huit du plan de la sus-dite<lb/><lb/></ab>
+      </div>
+      <div type="article-multicol">
+        <head><lb/>Etude de Me Henri BARNOUIN</head>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Avocat-Avoué à Alais, Rue Edgar-Quinet, 7, en face le Lycée</p>
+        <p rend="heading"><lb/>SUR SAISIE IMMOBILIÈRE</p>
+        <p rend="heading"><lb/>Immeubles à Cruviers-Lascours, Brignon et Castelnau-Valence, canton de Vézenobres,<lb/>Boucoiran-et-Nozières, canton de Lédignans</p>
+        <p rend="styled"><lb/>Adindication fixée à l'audience des vacations que tiendra le Tribunal civil d'Alais séant en celte<lb/>ville au Palais de Justice, le Samedi huit Septembre mil neuf cent six, à neuf heures du matin.<lb/>On fait savoir que suirant<lb/>commandement valant saisie-<lb/>immobilière, enregistré et trans<lb/>SAlais, le vingt-huit Juin mil<lb/><lb/>neuf cent six, volume 151, no 32</p>
+        <p><lb/>Le Crédit foncier de France,<lb/>siège a Paris, rue des Capucins<lb/>numéro dix neuf, poursuites<lb/>et diligences de son Gouverneur<lb/>ANON<lb/>a fait procéder sur la tête et<lb/>ment aux Arec-<lb/>immeubles ci-après désignés:</p>
+        <p rend="heading"><lb/>DÉSIGNATION</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>Ils consistent en biens ruraux<lb/>communes de Ceuviers-Las<lb/>sours, Brignon et Castelnau<lb/>Valence, canton de Vézenobres<lb/>et communes de Boucoiran-et-<lb/>e tout arrondissement d'Alais<lb/>tout arrondissement d'Alais</p>
+        <p><lb/><lb/>ignes, pâture et bois,<lb/><lb/><lb/>ont inscrits savoir au cadastre<lb/>Lascours sous les numéros<lb/>quarante trois, cent septante-<lb/>trois, deux cent vingt-six, deux<lb/>trois cent quatorze. trois cent<lb/>trente-neuf, trois cent soixante<lb/>geize, trois cent quatre-vingt-<lb/>dix, quatre cent cinquante<lb/>deux, cinq cent neuf. cinq cen<lb/><lb/><lb/>trente-<lb/>huit, de la secti tros pour une<lb/>Brignon sous les numéros cent<lb/>quatre-vingt-seize, cent quatre¬<lb/>vingt-dix-sept, deux cent qua-<lb/>rente-deux, trente-trois, cent<lb/>section D. pour une contenance<lb/>sous les numéros vingt-un,<lb/>pour une contenance de deus<lb/>de Boucoiran et Nozières sous<lb/>les numéros cent soixante-un<lb/>et deux cent trente-un, de<lb/>section E, pour une contenance<lb/>de cinq ares quatre-vingt-deux<lb/>centiares, ensemble dix hecta-<lb/>le tout se poursuit, et comporte<lb/>bles composant la propriéte<lb/>auraient été omis dans le<lb/>les immeubles par destination<lb/><lb/><lb/>Ontenant les clauses et condi-<lb/><lb/>Henri BARNOUIN, avoué du<lb/>tions de<lb/>greffe du Trihunal Civil d'Alais.<lb/>en prendre connaissand<lb/><lb/>Cinquante francs,<lb/></p>
+        <p><lb/>En conséquence, il est annon<lb/>des immeubles dont la désigna<lb/>offrant et dernier enchérisseur<lb/>tiendra le Tribunal Civil d'Alais<lb/>séant en cette ville au Palais<lb/>enteu heures du cetin<lb/>Le premier lot de laa<lb/>nière et muriers au beu dit la<lb/>de vigne au lieu dit Garisso<lb/>de la section B. numéro cent<lb/>dite commune de Cruviers-<lb/>de vingt franos, ci. 20 fr.</p>
+        <p><lb/>parcollos de vigne au leu dit<lb/>Montredon, section A, numéros<lb/>prix de cinquante francs,</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Le dixième lot de la parcelle<lb/>.<lb/>trente deux et trente-trois de<lb/>la sus dite commune de Brignor</p>
+        <p><lb/>ises au quartier du plan de<lb/>Brienne, section D, numéros<lb/>trente-cinq, soixante-neuf, soi<lb/>xante-dix-neuf et quatre-vingt<lb/>du plan de la sus-dite commune<lb/>de Brignon, sur la mise à prix</p>
+        <p><lb/>Le troisième lot de la parcelle<lb/>numero<lb/>de dix frame de la pe<lb/>eerre en nature de vigne<lb/>numéro cent deux P du plan<lb/>de vigne sise au lieu dit Cas<lb/>section D. numéros vingt-un et<lb/>vingt-deux du plan de la com-<lb/>en sorn E, numér<lb/>ent sorxalte-un et deux cent<lb/><lb/>trente-un du plan de<lb/>desquels il pourrait être pris<lb/>inscription pour raison d'hypo<lb/>thèques légales qu'ils devront<lb/>equérir cette inscription avant<lb/>clusiodication a peine de for-</p>
+        <p rend="labelled"><lb/>NOTA. — La façulté de réu-<lb/><lb/><lb/><lb/>deuxième, troisième, quatriè<lb/>me, cinquième, sixième, septiè<lb/>me et huitième lots pour être<lb/><lb/>reut lot sur la mise <lb/>tormep total des adjudi¬<lb/></p>
+        <p><lb/><lb/>pour lee neuvième, dixième</p>
+        <p><lb/>BARNOUIN, avoué soussigne<lb/>de Frances</p>
+        <p><lb/>Mais. le trente juin mil neuf</p>
+        <p><lb/>le trente juin mil neuf cent six.</p>
+        <p><lb/>huit centimes</p>
+        <p rend="styled"><lb/>ais. — Imprimerie J. BRABO</p>
+      </div>
+    </body>
+  </text>
+</TEI>

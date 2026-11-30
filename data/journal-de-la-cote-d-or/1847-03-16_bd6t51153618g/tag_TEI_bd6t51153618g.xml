@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153618g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1847-03-16">1847</date>
+          <idno type="ARK">bd6t51153618g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153618g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>Fruille Politique. Littéraire, Commerciale et Paderstrietle,</ab>
+        <p><milestone unit="column" n="3"/><lb/>de l'intérieur a présenté, entre autres projets de loi, celui<lb/>relatif a l'ouverture d'un crédit de 4 millions pour secours.<lb/>Ce projet a été discute, séance tenante, et adopté presque</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>este emploi pour lequel on n'exige du candidat ce qu'on<lb/>rte partout ses répondans avec soi. Il peut se présenter<lb/>lans la fabrique isolée, et il a partout à offrir d'irrécusables<lb/>garanties de sa moralité, de sa conduité, de son<lb/><lb/>ptitude. Ce sont des états de service qui l'accompagnent<lb/>entout lieu et qui s'enrichissent de toutes les preuves qu'il<lb/>aborieuses. L'employé, le rentier même qui changent de<lb/>ésidence sentent la nécessité de se fournir de lettres de<lb/>recommandation qui puissent les accréditer dans un monde<lb/>ouveau. L’ouvrier, avec son livret, n’a de recommanda¬<lb/>ons à demander à personne, et, partout, aucune obli¬<lb/>gation à avoir. Il se recommande seul par son travail,<lb/>ar sa vie antérieure, et il réalise ainsi, en capital moral<lb/>is tout encore. Le livret, par la confiance qu'il inspire en<lb/>lui qui en est porteur, et par les garanties qu'il offre en<lb/><lb/>onséquence des réglemens auxquels il est soumis, devient<lb/>ompter, dans les momens de gene, son travail à venir. On<lb/>prête à l'ouvrier, moyennant une inscription sur son livret,<lb/>alors que souvent on refuserait de prêter au rentier sur sa<lb/>ignature. On lui prête bien mieux encore sur le dépôt de<lb/>son livret, qui se transforme ainsi en un gage d’une va-<lb/>leur considérable , et devient, pour des jours malheu-<lb/>eux, une précieuse ressource. Enfin, dans la plupart<lb/>es cas, le livret supplee à tous autres titres et dispense<lb/>ule pass port, peris de séjour, etec., etcses, teles</p>
+        <figure type="decoration"/>
+        <p><lb/>S. Lahaye-Jousselin a donne lecture de sa proposition sur<lb/>es défrichemens; M. Hallez-Claparêde, a développé la<lb/>jenne sur les servitudes militaires; les développemens de<lb/>a première ont été renvoyés au 16; la seconde a été prise<lb/></p>
+        <p><lb/>La chambre a adopté ensuite à la presque unanimité le<lb/><lb/>projet de loi relatif à la création de navires remorqueurs,</p>
+        <p><lb/>fances a déposé un projet de loi portant réglement des</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>vient de mourir. Ou sait qu'il était malade depuis quelque<lb/>temps. On nous écrit à ce sujet, de Paris, 13 mars, les de-<lb/>tails suivans sur cet homme politique, aussi recommanda-<lb/>ble par son talent élevé que par son caractère honorable:</p>
+        <p><lb/>«Quoique M. Martin (du Nord) fût, au su de tout le monde, assez<lb/>gravement malade pour qu’on désespérât de le sauver, la nouvel¬<lb/>le de sa mort, annoncée par M. Sauzet au milieu de la séance<lb/>a produit un douloureux étonnement. Les paroles de M. le pré-<lb/>sident, parties du cœur, ont rencontré sur tous les bancs d'uni-<lb/>versel les sympathies. Il n’est pas, en effet, un adversaire politique<lb/>qui ne se sente ému d’une religieuse pitié en présence d'un cer¬</p>
+        <p><lb/>élu député en 1831, aprês la révolution de juillet.Il se fit bientôt<lb/>remarquer à la tribune par l'aménité, la netteté et l'élégance de<lb/>sa diction. Chargé de faire un rapport sur le délicit Kesner et sur<lb/>les causes qui l’avaient amené, il s’en acquitta avec un talent hors<lb/>ligne qui ne fit que se développer davantage dans les luttes ulté¬<lb/>rieures de 1833, 1834 et 1835. Il fut plusieurs fois appelé à l’hon-<lb/>neur de la vice-présidence, et, en 1836, M. le comte Molése l'associa<lb/>dans le cabinet du 6 septembre, et, ensuite, du 15 avril, comme<lb/>ministre du commerce. La coalition lui fit perdre son porteſeuille,<lb/>mais ne lui enleva point l'estime de ses collègues, car, sous les mi¬<lb/>nistères du 12 mai et du 1er mars, il était vice-président de la<lb/>chambre. Quand le cabinet du 29 octobre s’est formé, M. Martin<lb/>(du Nord) y a été appelé à l'honneur d’être ministre de la justice<lb/>et des cultes. Pendant son adininistration, il a traversé des épreu-<lb/>ves difficiles, et l'on sait avec quelle habileté et quel tact il a su<lb/><lb/>concilier avec les droits de l'Etat les exigences chatouilleuses du<lb/><lb/>clergé. Si des haines infâmes ont troublé les derniers momens de<lb/>M. Martin (du Nord), elles seront sans doute désarmées par une<lb/><lb/>A la chambre des pairs, séance du 11, M. le ministre ment qu'il convenait de réduire la faxe des lettres parcou¬<lb/>rant de moindres distances, parce que cette réduetion im-<lb/>porte au petit commerce et aux petites fortunes, et que la<lb/>compensation se trouverait dans l'augmentation du nom¬<lb/>bre des correspondances. Une réforme immédiate du tarif<lb/>serait nécessaire; mais, à raison des circonstances, ils se<lb/>prononcent pour la conservation du produit des postes,<lb/>qui est à la fois un impot et le prix d'un service, mais en le<lb/>facutte de correspondre en dehors des courtes distances.</p>
+        <p><lb/>Quant au grand commerce et aux gens riches, l'impôt<lb/>de la poste, qui pese sur eux, n'est pas de ceux qu'on puisse<lb/>réformer en ce moment ; et le pays réclame de Padminis¬</p>
+        <p><lb/>On a fait observer que la réforme postale a coûté au<lb/>budget de l'Angleterre, en sept'ans, 200 mitlions de francs.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>M. le ministre de l'intérieur, en exposant a la chambre<lb/>l'emploi des secours qu'il obtenait d'elle pour les travaux<lb/>des communes, a énonce sur quelques points des faits qu'il</p>
+        <p rend="labelled"><lb/>Les deux millions accordés pour secours aux hospe<lb/>reaux de bienfaisance ont été répartis principalement entre les<lb/>communes pauvres. A l’heure qu’il est, 5,797 établisssemens et<lb/>communes ont eu part à la répartit on, et le fonds n'est pas épuisé<lb/>Là où il n’y a pas de bureaux de bienfaisance, les secours sont</p>
+        <p rend="labelled"><lb/>crifices pour avoir part aux subventions accordées pour travaix<lb/>d'utilité communale, elle a de grands avantages. Elle les excite<lb/>à voter elles-mêmes des fonds qui augmentent, dans une propor¬<lb/>tion considérable, la somme des travaux assurés aux classes pau¬<lb/>vres. Ainsi les 4 millions déjà répartis ont provoqué une dépense<lb/>de 10 millions; ce sont donc 14 millions qui ont été employés à</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>tés, il se rencontre des propriétaires qui, par voie de souscriptions,<lb/>ouvrent des ateliers de charité et pourvoient à l'entreprise des<lb/>travaux, l'administration admet toujours comme donnant droit<lb/>une subvention les dépenses faites avec le montant des souscrip-<lb/>tions, lorsque ces spuscriptions sont versées dans les caisses mu-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>La proposition de M. Glaiz-Bizoin sur la reforme postale,<lb/>ayant pour but l'établissement de la taxe uniforme a 20<lb/>centimes, n'est que la reproduction mot a mot de l'amen¬<lb/><lb/>dement prèsenté en 1846 lors de la proposition de M. de<lb/>St.-Priest, qui eut pour rapporteur M. Chegaray. Au sein<lb/>de la chambre, il y a lutte entre les deux systemes, entre le<lb/>systeme dus zones et le système de la taxe uniforme; cette</p>
+        <p><lb/>La comuission nommée pour l'examen de la proposition<lb/>se compose de MM. Etienne, de Castellanne, Em. de Girar-<lb/>ein, Poisat, Véjux, Beaumont (Somme), de Falloux, De-<lb/><lb/>vienne et Abattucci. Plusieurs des commissaires repoussent</p>
+        <p><lb/>Ce système a rencontre des adversaires nombreux dans</p>
+        <p><lb/>La plupart des membres ont fait observer à ce sujet que<lb/>dans la situation des finances, il ne leur paraissait pas pos¬<lb/>sible de renoncer au revenu des postes, mais que le tarif de<lb/>1827 avait besoin d'être changé. Ils ont indique speciale-<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>A prôpos de la hausse du prix des céréales, le Journal<lb/>des Débats a publié un long article sur les subsistances qui<lb/>offre des considerations importantes. L'abondance des ma-<lb/>tières ne nous permet pas d'en citer quelques passages: ce</p>
+        <p><lb/>Les importations de grains étrangers effectuées pen¬<lb/>dant la deuxième quinzaine de février se sont élevées à<lb/>391,811 hectolitres, savoir : Océan, 81,472 hectolitres;<lb/>Méditerranee, 293,193 ; frontières de terre, 17,146. En-<lb/>semble, 391,811 hectolitres. Les importations de la pre¬<lb/>mière quinzaine du même mois ayant été de 345,037 hec-<lb/>tolitres, le montant des importations du mois de février<lb/>s'élève à 736,843 hectolitres. Le mois de janvier ayant été<lb/>de 716,925 hectolitres, les mois de juillet à décembre de 2<lb/>millions 542,229 hectolitres ; dou il résulte que la masse<lb/>des importations effectuées depuis le 1er juillet 1846 jus-<lb/>qu’au 28 février dernier est de 3 millions 996,002 hectoli¬</p>
+        <figure type="decoration"/>
+        <pb facs="0002.xml"/>
+        <p rend="labelled"><lb/>cette semaine sur les blés et farines, malgré 300 hect. ache¬<lb/>tés pour Joinville à 40 fr. et quelques centaines de quin¬<lb/>taux aussi vendus pour la meunerie en amont de la Saône.<lb/>Les prix restent stationnaires de 53 à 54 fr. les cent kil.<lb/>Les farines, sans être demandées, maintiennent leurs prix<lb/>de 90 fr. en premières et en gros, et à la boulangerie, 90<lb/>à 92 f. Les orges sont sans demandées et tenues de 4 fr. 40<lb/>à 4 fr. 50 le double-décalitre. Les avoines seules se sou¬<lb/><lb/>tiennent à un prix élevé: 27 fr. les cent kil.; à l’hect. 11 f.</p>
+        <p rend="labelled"><lb/>1,800 hectolitres de froment exposés en vente, 1,600 sont<lb/>restés sans acheteurs. 93 h. 60, de 1re qualité, ont été<lb/>vendus à 42 fr. 55; 48 h. 60, 2e qualité, à 42 fr., et 49 h.<lb/>60, 3^° q., à 40 fr., 95. Les ventes ont eu lieu de 7 fr. 80 à<lb/>8 f. 55 le double-décalitre, prix moyen. Baisse de 5 cen¬</p>
+        <p><lb/>de 3 fr. 75 pour la 2^e. Sur 33 h. 30 offerts, 19 ont été ven¬<lb/>dus au prix moyen de 40 fr., la 1re qualité, et 38 fr. 75 la<lb/>2o, c’est-à-dire à des prix sensiblement inférieurs à ceux de</p>
+        <p rend="labelled" ana="#zabanshenas_viva-1235_0.6"><lb/>du 5^e escadron du train des parcs d’artillerie, conduisant<lb/>du blé à Nancy, passera le 18 mars à Gray, le 19 à Lavon¬</p>
+        <p><lb/>Un autre détachement du 6e escadron du train des parcs<lb/>d’artillerie, venant de Colmar, se rendant à Lyon avec la<lb/>mission de ramener du blé, arrivera à Besançon le 18, où</p>
+        <p rend="labelled"><lb/>tenir le gouvernement, jour par jour, au courant des espé¬<lb/>rances et de la situation de la nouvelle récolte des céréa-</p>
+        <p rend="labelled"><lb/>nible la plus grande quantité possible de céréales, vient de<lb/>prescrire de remplacer par la farine d'avoine la farine<lb/>d’orge, qui est donnée aux chevaux malades dans les ré-<lb/>gimens de cavalerie, d’artillerie, etc. Cette substitution<lb/>augmentera de douze cents quintaux environ les ressour¬<lb/>ces de la population, car dans beaucoup de contrées les<lb/>habitans de la campagne ont l'habitude de mélanger un<lb/>tiers d'orge au froment qu'il emploient pour faire du pain.</p>
+        <p rend="labelled"><lb/>samedi 6 mars, les transactions se sont faites avec calme<lb/>et peu d’empressement. Les blés du pays valent de 50 à 51<lb/>fr. les 100 kil.; ceux de Pologne de 50 à 52. Les farines se<lb/><lb/>débitent avec lenteur: toutefois les prix de 34 fr. le quin¬<lb/>tal des rondes, et de 36 fr. celui des premières, se soutien-</p>
+        <p rend="labelled"><lb/>campagne de bonnes nouvelles relativement à l’heureuse<lb/>germination des blés dans nos contrées. Un grand nombre<lb/>de cultivateurs en Champagne espèrent une certaine quan¬<lb/>tité de seigle hâtif, qu'on peut récolter dés le mois de juin<lb/>et qui produit du pain de bonne qualité. Ainsi peu de mois<lb/>nous séparent de l'époque si impatiemment attendue où les<lb/>fruits de l'année présente nous offriront, tout porte à le<lb/>croire, d’amples dédommagemens aux privations actuel¬</p>
+        <p rend="labelled"><lb/>d'est; 15 vaisseaux venant de l'Orient et chargés de grains</p>
+        <p><lb/>Il n'y a pas de disette, mais cherté, c’est la situation qui<lb/>résulte de tous les renseignemens commerciaux. Ce ne sont<lb/>que les excédans de la récolte de 1845 que nous recevons<lb/>aujourd’hui; et les blés et farines de 1846, soit de la Russie<lb/>méridionale, soit des Etats-Unis, ne sont attendus que<lb/>pour avril et mai, époque jusqu'à laquelle nous sommes<lb/>nouvelle, créée sur le papier et tracée sur le terrain, pour visiter<lb/>les travaux qu’exécute le régiment des zouaves placé sous les or¬<lb/>dres du colonel Ladmirauld, a reçu la visite et la soumission de<lb/>Ben-Salem, l’un des kalifas d’Abd-el-Kader les plus redoutables</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>importans de la contrée qui s’étend sur le revers ouest du Jurjura.<lb/>jusqu’aux sommets couverts de neige de cette grande chaîne. Bel¬<lb/>Kassem ou Kassi, qui s’était mis en route avec cette réunion, étant<lb/>tombé gravement malade, n’a pu venir jusqu’à Aumale; mais son<lb/>fils était spécialement envoyé par lui pour déclarer qu’il adhérait<lb/>d’avance à tout ce qui serait réglé entre M. le maréchal et le</p>
+        <p rend="labelled"><lb/>jusqu’aux portes d’Alger, et depuis il nous avait très-souvent in¬<lb/>quiétés. Ce chef a fait sa soumission en homme d’esprit; il va faire<lb/>un pélerinage à la Mecque avec Bel-Kassem. Son frère a accepté<lb/>l'investiture des Français et sera par nous et pour nous le chef de<lb/>la tribu importante des Beni-Djaad. Bel-Kassem malade ne fait<lb/>que différer sa visite au maréchal; son fils recevra également l'in-</p>
+        <p rend="labelled"><lb/>sultat important; car voilà notre autorité reconnue et nos relations<lb/>établies par Ben-Salem dans le Jurjura, et par Bel-Kassem dans<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>déguisé en arabe et seul, s’est rendu auprès de Ben-Salem et a<lb/>mené la négociation à bonne fin. Pas un soldat n’a été mis en mou-<lb/>vement, pas une amorce brûlée, pas l’ombre d’une expédition</p>
+        <p><lb/>C'est la un fait considérable ; il prouve que maintenant<lb/>que la force de nos armes est éprouvée, que notre puissance<lb/>et que notre résolution absolue de nous établir en Afrique<lb/>sont bien manifestes, on peut, avec de la politique et des<lb/>négociations habilement eonduites, obtenir beaucoup pour<lb/>la pacification de l’Algérie et la reconnaissance de notre</p>
+        <p><lb/>Le gouvernement a reçu un rapport de M. le maréchal<lb/>duc d'Isly, en date d’Aumale, 1er mars. Il confirme tous<lb/>les faits déjà connus. L'aman demandé par les chefs qui<lb/>avaient donné tant de preuves de dévouement et de fidélité<lb/>à l’ex-émir, parait devoir être du plus grand effet moral<lb/>sur les populations qui renonceront, sans aucun doute, à<lb/>l’espérance de voir revenir Abd-el-Kader à leur téte. La<lb/>frontière Est de la province d'Alger n'était qu'à 18 lieues<lb/>de cette ville ; à compter du 1er mars, elle est à 50 lieues.</p>
+        <p><lb/>Ceux qui se plaisent à exalter comme une découverte ou<lb/>un progrès tout ce qui a fait quelque bruit dans leur siè¬<lb/>cle, seraient sans doute bien étonnés si on leur prouvait<lb/>que cette doctrine de la communauté des biens, si fameuse<lb/>aujourd'hui, et que les prétendus amis du peuple procla-<lb/>ment avec tant de bonne foi comme inventée pour le plus<lb/>grand bien de l'humanité, est presque aussi vieille que le<lb/>monde, et qu’elle était déjà contemporaine d’Aristophane.<lb/>Rien cependant n'est plus vrai : car si nous n’avons plus<lb/>les écrits où cette doctrine était développée et soutenue,<lb/>nous avons deux comédies d’Aristophane où elle se trouve<lb/>réfutée en beaux vers. Tant l'esprit humain devrait être</p>
+        <p><lb/>Une de ces comédies, le Plutus, est la satire générale de<lb/>tout le système des communistes. Le poèle nous y dépeint,<lb/>avec son talent et sa verve ordinaires, tous les inconvé¬<lb/>niens qui résulteraient pour les hommes de la répartition<lb/>égale des biens. L'autre, intitulée l'Assemblée des femmes,<lb/>tourne particulièrement en ridicule le système de la com-<lb/>munauté des femmes, si gravement soutenu par ces mêmes<lb/>siècle sa mission. Ravis par cette éclatante révélation, ils ont osé.<lb/>nouveaux Prométhées, se transporter par l’extase au sein de la<lb/>Divinité même, pour y surprendre le secret de ses conseils, et y<lb/>dérober l’immortel flambeau qui pût éclairer de sa vive lumière<lb/>les destinées du genre humain. De la Providence dévoilée, ils ont<lb/><lb/>conclu à la nécessité des lois de l'histoire. Ils ont alors disposé le ca-<lb/>dre où chaque événement devait de lui-même prendre la place<lb/>qui lui était marquée d’avance. Ils ont écrit, avec une autorité<lb/>souveraine, le Code où sont tracées les règles infaillibles qui dé¬<lb/>terminent les rapports des peuples entre eux; qui les font naitre,</p>
+        <figure type="decoration"/>
+        <p><lb/>Ce sont, Messieurs, de magnifiques théories; elles honorent, à<lb/></p>
+        <p><lb/>Elles me font peur, parce qu'elles sont audacieuses. J'aurais<lb/>trop de penchant peut-être à m’élever dans ces régions sublimes.<lb/>à m'élancer vers l'infini. Mais je sens ma faiblesse, et j'immole<lb/>cette fantaisie aux exigences du sens commun: de telles licences<lb/>ne se pardonnent qu’au génie. Je ne suis ni Platon, ni Dédale : je</p>
+        <p rend="labelled"><lb/>tes tentées par ces esprits aventureux. Quelle que soit leur supé-<lb/>riorité, il ne m'est pas démontré qu'ils aient pénétré les desseins</p>
+        <p><lb/>bordonner à ces lois tous les événemens de l'histoire, ils semblent<lb/>vourir le risque de torturer les faits; et de les interpréter, non plus<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p><lb/>Le projet de loi relatif à l'impôt progressif vient d'être<lb/>publié à Berne. Cet impôt, qui doit frapper la fortune im¬<lb/>mobilière, les intérêts des capitaux et le revenu de l'indus¬<lb/>trie, sera réparti comme il suit: 1,000 fr. paieront 5 batz ;<lb/>2,000, 15 bz.; 3,000, 3 fr.; 4,000, 5 fr. ; 5,000, 5 fr. 5 bz.;<lb/>40,000, 241 fr.; 100,000, le 5 p. 0/0. Telle est la base que<lb/>e projet de loi donne à l'impôt progressif ; mais les som-<lb/><lb/>mes que nous venons d'énumérer pourront être doublées,</p>
+        <p><lb/>du législateur, c’est de passer le niveau sur les fortunes, de<lb/>constituer l'état seul propriétaire et d’établir le communis-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>On voit aussi que ce système rencontrera de nombreu¬<lb/>ses, d'inexiricables difficultés, et que le premier effet de<lb/>l'impôt progressif sera de faire disparaître les capitaux et</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Au reste, l'avenir s'annonce sous de sombres couleurs</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>C'est aujourd'hui 16 mars qu'ouvre, pour deux mois, au<lb/>Louvre, l’exposition des tableaux. C’est la soixante-dixiè-<lb/>me depuis 1699, que Louis XIV créa cette belle institution,</p>
+        <p><lb/>Sous Louis XIV, il y en eut 2; sous le long règne de Louis<lb/>XV, 24 ; sous Louis XVI. 9; sous la République. 9; sous<lb/>l'Empire, 5; sous Louis XVIII, 4 ; sous Charles X, 1, et</p>
+        <p><lb/>A ces soixante-dix expositions ont figuré près de 64,000<lb/>ouvrages, qui sont présentement répandus sur tous les</p>
+        <p><lb/>L'année dernière. 4,753 ouvrages furent présentés au<lb/>jury d’admission; 2,412 furent reçus, et 2,341 refusés.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Les journaux annoncent toujours que le gouvernement<lb/>a décidé M. de Latournelle, premier président de la cour<lb/>royale de Dijon, à remplacer M. Hébert dans les fonctions</p>
+        <p><lb/>C’est M. Devienne, président du tribunal civil de Lyon,<lb/>qui parait devoir succéder à M. de Latournelle comme<lb/>premier président à Dijon. — M. Desprez serait, dit-on,<lb/>nommé président du tribunal de Lyon, à la place de M. De-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>du débarcadère, ainsi que la delibération du 29 octobre<lb/></p>
+        <p><lb/>proposé la compagnie, sauf cependant quelques modifica<lb/>tions de détails, entre la maison Uhler et le Jardin de</p>
+        <p><lb/>de la socièté philomatique de Bordeaux aura lieu cett</p>
+        <p><lb/>leur adhésion, accompagner leurs envois d’une note indi<lb/>correspondant à Bordeaux. Les objets devront être rendus<lb/>francs de port, au siège de la société, rue Porte-Dijeaur</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p rend="labelled"><lb/>comique qui, tout récemment, a eu à Paris un gran<lb/>succes ; la Belle et la Bête, comédie-vaudeville en deur</p>
+        <p rend="labelled"><lb/>tité de pièces de 5 fr. nouvelles, au millésime de 1847<lb/>on peut assurer facilement que 19 pièces nouvelles égale-<lb/>de 100 francs des anciennes pièces. C'est la première foir<lb/>qu’on remarque dans les pièces neuves une difference auss</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>que pour une pile et de dresser les autres piles à la suite<lb/>en ne tenant compte que de la hauteur, peut exposer à une<lb/>erreur de cinq francs. Cet avertissement a donc un certain</p>
+        <p rend="labelled"><lb/>mal de Vichy admet à l’usage gratuit des eaux les ecclé-<lb/>siastiques desservant les succursales de campagne, so<lb/>comme recteurs, soit comme vicaires, de même que les au¬<lb/>môniers des institutions charitables; sont également admis<lb/>à participer à cette faveur, les instituteurs primaires ap-<lb/>partenant ou non à des congrégations religieuses, les mem<lb/>bres des congrégations hospitalières de l'un et de l'autr¬<lb/>bains gratuits avec les exigences du service de l'établisse-<lb/>merce, après avoir pris l'avis du médecin inspecteur, vient<lb/>epoques du 15 mai au 15 juin, et du 15 août au 15 octobre</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>rience d'etre profitables; les exemples ne manquent cepen<lb/>dant pas, et font bien voir tout le danger d’une semblablo</p>
+        <p><lb/>route d'Epoisses, domicilie à Semur. Laissé seul par sa me<lb/>se fumée qui s’échappait de la chambre, est accourue; mai¬<lb/>Sant expira peu d'heures après, laissant ses parens dans la<lb/></p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>mars, jour de la distribution des primes au concours du</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>rité a eu raison; elle a senti qu'en présence de la détress<lb/>s’impose à l'envi pour la soulager, l'ouverture de bals pa</p>
+      </div>
+    </body>
+  </text>
+</TEI>

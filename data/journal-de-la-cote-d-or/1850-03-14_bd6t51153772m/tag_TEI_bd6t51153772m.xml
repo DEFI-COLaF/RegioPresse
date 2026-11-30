@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153772m</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1850-03-14">1850</date>
+          <idno type="ARK">bd6t51153772m</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153772m</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.4"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="4"/><lb/>R.PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.<lb/></ab>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>PEHHLLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <p ana="#zabanshenas_fr_0.7"><lb/>Dans toutes les luttes politiques du moment, il n'y a que</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>L'un de ces partis, c'est le parti des honnêtes gens; l'au-</p>
+        <p><lb/>Ceux-ci prétendent que le parti des honnêtes 8 e<lb/>son nom, et que ce nom, revendiqué ainsi comme un priv</p>
+        <p><lb/>Assurément, nous ne disons pas que le parti des honnêtes<lb/>gens ne se compose que de saints; mais tant que ce parti<lb/>sera au pouvoir, n'y fût-il que par ceux qui seraient le<lb/>moins dignes de le représenter, il résultera de sa prédomi-<lb/>nance, non-seulement que l'ordre politique sera maintenu,<lb/>mais que les crimes et délits ordinaires continueront à être</p>
+        <p><lb/>Voilà ce qui autorise déjà le nom du parti des honnêtes</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Il y a sans doute parmi les socialistes des hommes qui,<lb/>individuellement, méritent autant que bien d'autres le titre<lb/>d'honnêtes gens. Mais s'ils ne doivent pas être un jour les<lb/>complices de leurs compagnons d'armes, ils en seront les<lb/>premières victimes. Ils savent bien que dans leur parti, c'est<lb/>joujours, suivant l'expression d'un de leurs coryphées, la</p>
+        <p><lb/>Or on sait quels sont les gens que les socialistes traînent<lb/>à leur queue, qui se battent avec ou sans eux dans les émeu-<lb/>tes, et qui confisqueraient dès le lendemain la victoire à leur</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>En juin, on a saisi beaucoup de repris de justice sur les</p>
+        <p><lb/>En 93, le crime était qualifié vertu, et on appelait bri-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>capable, avec le concours des seuls honnêtes gens de son<lb/>parti, de résister vingt-quatre heures contre les plus scélé-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Il n'en est pas un qui puisse sérieusement garantir que la<lb/>société, dans de telles circonstances, conserverait une force</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>bouleversements tels que le parti les rêve, il y ait encore<lb/>contre les crimes et délits, même ordinaires, un frein, une</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>«La journée d'hier s'est passée dans le plus grand ordre, et<lb/>dans tous les quartiers, les électeurs se sont rendus en foule aux<lb/>mairies. Jamais, à aucune époque antérieure, ils n'avaient mani-<lb/>festé un aussi vif empressement. Tout annonce que le scrutin se<lb/>prononcera pour l'honneur du pays, pour le salut de la société.<lb/>Aussi les socialistes font-ils déjà leurs réserves; déja ils crient à<lb/>a France, et Dieu sait combien de mensonges ils s'efforcent d'ac-<lb/>créditer. Ils publient de fastueux bulletins annonçant que l'armée<lb/>s'est déclarée pour eux, qu'elle a voté presque à l'unanimité pour<lb/>leur fameuse liste! Ils font circuler des scrutins que nul ne pou-<lb/>vait connâtre encore; ils nous en débitent qui n'ont pas eu lieu,<lb/>et nous en donnent quisont évidemment falsifiés. Là où ils s'attri-<lb/>buent 1950 contre 50, ils n'ont obtenu que 500 voix sur 1,200.</p>
+        <p><lb/>garnison de Nantes, et, tout compte fait, ils ne comptent qu'un<lb/>cinquième des suffrages exprimés; c'est-à-dire que sur 100 voix</p>
+        <p><lb/>avait cohue, mais plus d'enthousiasme; et les orateurs avaient<lb/>gagné une extinetion de voix. Ls ne pouvaient plus qu'ouvrir une<lb/>large bouche d'où ne sortaient que des mots mal articulés. Excep-<lb/>tons toutefois Crémieux à la salle Martel, le beou Crémieux, qui,<lb/>d'une voix ronflante, a prononcé un discours banal en l'honneur<lb/>du gouvernement provisoire. Il se trouvait côte à côte avec l'ablé</p>
+        <p><lb/>amertume de ce que les journaux dits réactionnaires ont traité<lb/>de sacripans ces montagnards si bénins et suaves qui ne forment<lb/>qu’un seul vœu, mais un vœu bien cher à leur cœur, c’est de<lb/>communier avec le pain de la pensée du peuple! N'est-ce pas<lb/>quelque chose de prodigieusement étrange que cette bizarre al¬</p>
+        <p><lb/>électorale a déployé un zèle au-dessus de tout éloge. Elle envoyait<lb/>encore ce matin des avis-cireulaires aux électeurs qui n'avaient<lb/>pas pris part au scrutin pour l'élection des trois représentants de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>l'assemblée nationale une protestation au sujet du représen-<lb/>tant Félix Mathé, qui, depuis le 19 février, est resté dans ce<lb/>département sans congé. Or, du Moniteur des 18, 19, 21,<lb/>au aurait vendu même au-dessous de celui que je venais de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.6">
+        <figure type="decoration"/>
+        <p><lb/>Frappé de ce fait, j'ai voulu m'en rendre compte, et j'ai trouvé<lb/>que nos cabaretiers ne s'approvisionnaient point à la Côte. La<lb/>plaine est ce qu’ils visitent. Le vin qu'ils vendent vient des lieux</p>
+        <p><lb/>e duos depu</p>
+        <p><lb/>Pour venir chez nous, point de déplacement, point de temps<lb/>perdu, point de dépenses de route; et si nos vins convenaient,<lb/>point de frais de transport. Acheter sur place était un avantage</p>
+        <p><lb/>; ils sont en charge, i<lb/>faut ou les représenter ou les quittances d'entrée. Ceux du de-<lb/>hors, c'est autre chose; ils n'ont pas été inventoriés. Si l'on pou-<lb/>vait les amener à la porte de la ville, si l'on pouvait, par un<lb/>moyen ou par un autre, les faire entrer sans payer, on aurait,<lb/>pour premier bénéfice, les droits fraudés. On ne vendrait pas un<lb/>centime de moins : car le cabaretier, quand on se plaint du prix<lb/>fait toujours sonner bien haut l'obligation où il est de payer à la</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Si l'on payait le droit de détail, comme il serait acquitté à la<lb/>suite d'exercice ayant pour objet de constater les quantités ven-<lb/>dues, ou comme il le serait en vertu d'un abonnement, en un cas</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>nos faubourgs se vanter d'avoir fait dix ans son métier sans av</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Dans l'état des choses, l'intérêt des marchands en détail est<lb/>d'acheter au dehors; l'intérêt des marchands en gros est aussi que</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Je ne veux pas dire tous les secrets du métier; mais je puis bien<lb/>avancer qu’une des causes principales de la fortune des per-<lb/>sonnes qui vendent en gros les vins ordinaires vient de l'existence<lb/>des contributions indireetes. Qu'on ne conteste pas ce fait; car j'a</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Un marchand en gros vend toujours le vin rendu à domicile.<lb/>Qu'il traite avec un particulier, avec un débitant de la ville, c'est<lb/>toujours la même condition. Or le droit, qu'il soit payé par l'ache-<lb/>teur ou le vendeur, rentre toujours au gouvernement. Mais quand<lb/>on peut se dispenser de le payer, si le vendeur s'était chargé de</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Et qu'on ne dise pas que, les vins des marchands en gros étant<lb/>pris en charge, les inventaires de la régie constateraient les man¬<lb/>quants: car on sait, et de reste, qu'il existe plus d'un moyen de</p>
+        <p><lb/>La conclusion est que, marchands en gros, marchands en dé-<lb/>tail, ont un intérêt considérable à ce que la taxe unique soit<lb/>maintenue; — est encore que tous ceux qui boivent le vin chez<lb/>eux ont un intérêt tout aussi considérable à ce que le droit de</p>
+        <p><lb/>La justice qui préside aux rappora délibération par laquelle<lb/>la tae unique a étévotéc. u la deliberation par laquelle</p>
+        <p><lb/>du vin chez eux plus qu'au cabaret le demandent, et la mesure<lb/>sera rapportéc. Il suffira de montrer ce qui est, l'injustice, résul-<lb/>tat de l'état des choses, pour qu'on revienne à ce qui est équitable.</p>
+        <p><lb/>En ce qui nous touche, nous autres Dijonnais, j'ai montré les<lb/>conséquences de la législation sur les vins. Que chacun y réflé-<lb/>chisse, et l'on comprendra que nous avons un notable soulage-<lb/>ment à espérer. Il nous suffit de le demander pour l'obtenir. Ce<lb/>soulagement paraîtra peut-être insuffisant. Il en est un autre à<lb/>espérer; je P'indiquerai en parlant de la législation en ce qui con-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.6"><lb/>On lit dans la correspondance parisienne de l'Indépen-</p>
+        <p rend="labelled"><lb/>nistrative me disait hier: La liste de l'Union électorale aura une<lb/>majorité de vingt mille voix. Comme je semblais douter de la<lb/>possibilité d'un succès si éclatant, ce magistrat ajoutait: Vous<lb/>vous figurez que le socialisme a fait des progrès à Paris, vous vons</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le socialisme est bien plus fort de la puissance qu'on lui sup-<lb/>pose que de la puissance qu’il a. Les ouvriers – je parle des ou-<lb/>vriers sérieux, honnêtes — voient clairement que, sous prétexte<lb/>d'améliorer l'avenir, on rend le présent impossible; et pour peu<lb/>que les choses marchent du pas dont elles ont marché depuis<lb/>quelques mois, il ne s’écoulera pas un an sans que les socialistes<lb/>en soient réduits à se faire protéger par la police contre les pay-</p>
+        <p><lb/>Voyez ce qui vient de se passer à Châtillon-sur-Seine! Si la<lb/>gendarmerie n'avait pas été là, les prédicateurs du socialisme<lb/>étaient écharpés, et par qui? Par de pauvres diables de paysans<lb/>qui voient qu'on se moque d'eux, et que, sous prétexte d'amélio-<lb/>rer le sort des classes pauvres, les charlatans de philanthropie ne<lb/>cherchent, la plupart du temps, que l'amélioration de leur situa-<lb/></p>
+        <p><lb/>eme, on y a cru,<lb/>suivi avec une sorte de curiosité fiévreuse M. Proudhon expli-<lb/>quant la façon dont il entendait le bonheur universel, on a écouté<lb/>M. Considérant développant sa théorie, M. Louis Blanc professant<lb/>la sienne; mais depuis que les théories les plus opposées se sont<lb/>fusionnées, depuis qu'il n'a plus été question d'améliorer, mais de<lb/>détruire, depuis qu'on a vu tous ces messieurs se donner la main<lb/>et former, même avec leurs ennemis du National, une ligue offen.<lb/>sive et défensive, on a compris que le socialisme est un mot d'or-<lb/>dre, comme autrefois la Charte, comme plus tard la réforme, et<lb/><lb/>l'on n'a plus voulu ajouter foi à cette prétendue doctrine qu'un<lb/>homme d'esprit a définie: L'orgueil des fous accepté par la cré¬<lb/>dulité des imbécites. Dès ce moment, le peuple parisien n'a plus<lb/>voulu prendre les socialistes au sérieux, et vous verrez que, pro-<lb/>chainement, e bon sens public en aura fini avec cett imn<lb/>22, 25, 26 et 27 février dernier, il résulte que, malgré son<lb/>absence, le citoyen Félix Mathé est inscrit pour avoir voté<lb/>à dix reprises différentes. C'est ce faux matériel que les<lb/>membres du comité central de l'Allier dénoncent à la jus-<lb/>tice de l'assemblée législative. Le cas est grave, en effet;<lb/>il intéresse la morale publique et la dignité de la repré-<lb/>sentation nationale, et montre quelle garantie présente le</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.4">
+        <p><lb/>Ceux qui achètent le vin au tonneau, pour eux et leur famille,</p>
+        <p><lb/>Et si les droits d'entrée, d'octroi et de détail n'étaient pas con-</p>
+        <p><lb/>Les non-récoltants, à cause du congé, payeraient 10 francs 55</p>
+        <p><lb/>La conséquence est que vignerons, laboureurs, jardiniers et<lb/>bourgeois donnent à la décharge des cabaretiers, hôteliers et res-<lb/>taurateurs 4 francs 50 centimes par tonneau de vin qu'ils boi¬</p>
+        <p><lb/>Si tout le monde trouve bon un pareil état de choses, je n'ai<lb/>rien à dire; mais je pense que plus d'un sera de mon avis, et pen-<lb/>sera que c’est bien assez de supporter les charges auxquelles on<lb/>ne peut se soustraire, sans qu'il soit opportun de prendre une</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>devrions<lb/>pas payer, serait une raison suffisante pour faire examiner de nou-<lb/>cau les avantages et les inconvénients de la taxe unique. Mais,<lb/>outre cette raison, qui intéresse tous les habitants de la ville, il en</p>
+        <p><lb/>Avant la taxe unique, mes voisins et moi, nous vendions plus<lb/>facilement notre vin qu'aujourd'hui. Les cabaretiers, quelquefois<lb/>les marchands en gros, s'adressaient à nous. Depuis, nous ne<lb/>voyons ni marchands ni cabaretiers. Tous s'approvisionnent, di-</p>
+        <p><lb/>Serait-ce parce que le vin serait meilleur, parce qu'ils le paye-<lb/>raient moins cher? J'ai bu quelquefois du vin au cabaret; qui<lb/>n'en a bu? Et je puis affirmer qu'en laissant un bénéfice honnête</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.2">
+        <p rend="labelled"><lb/>5^e affaire (1.– Cette affaire a o(cupé toute la journée du 27<lb/>février: il s'agit d'une extorsion de signature avec violence<lb/>et de vol à main armée sur un chemin public, imputés à</p>
+        <p><lb/>Voici les circonstances qui sont révélées par les débais:<lb/>La famille de Gueux prétendait avoir à se plaindre du<lb/>nommé Anet Peyroux, avec lequel elle avait eu des discus-<lb/>sions d'intérêt assez vives. Celui-cí était parvenu à se faire<lb/>payer une somme de 2,000 fr. qui, au dire de ses adver-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>L'accusé, plus solvable que ses parents, avait été obligé<lb/>d'acquitter la plus grande partie de cette somme, et il en</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Peyroux, hongreur de profession, revenait de la foire<lb/>de Saulieu, pendant la nuit du 26 au 27 juin 1849, lorsqu'il<lb/>rencoutra, à trois heures du matin, sur la route de Maupas,<lb/>dans un lieu appelé le Tournant-de-la-Guette. Charles<lb/>Gueux, un pis olet à la main, le menaçant de lui brûler la<lb/>cervelle, s'it n'apposait sa siguature sur un billet de</p>
+        <p><milestone unit="column" n="5"/><lb/>dena iotre numéro de samedi dernier, nous croyons devoir<lb/></p>
+        <pb facs="0002.xml"/>
+        <p><lb/>que ses bons antécédents, sa parfaite moralité, dont plusieurs<lb/>témoins viennent déposer à l'audience, et il se retranche</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>le chef d'extorsion de signature, mais avec admission de</p>
+        <p><lb/>clusion, sur les réquisitions de M. Massin, substitut du re-</p>
+        <p><lb/>domestique dans la maison du sieur Renaud, aubergiste à<lb/>Dijon. Elle y restait depuis quelques jours seulement, lors¬<lb/>que le sieur Charot et son domestique descendirent à cette<lb/>auberge. Tous deux couchèrent dans la même chambre et<lb/>dans le même lit, et le domestique Jean Pin déposa sa mon-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>de reprendre sa montre; quand il rentra, il la réclama à<lb/>l'aubergiste, mais on fit de vaines recherches; la montre<lb/>avait disparu. Ce jour-là même, la fille Joly avait quitté le<lb/>service du sieur Renaud. Mais, avant de faire régler son<lb/>compte, elle avait encore fait la chambre où Charot avait</p>
+        <p><lb/>on se mit à sa poursuite; on ne tarda pas à la découvrir,<lb/>et on trouva en sa possession la montre volée, ainsi que<lb/>deux chemises en toile, une serviette et un essuie-mains<lb/>qu'elle avait soustraits à la femme Renaud. La fille Joly fut<lb/>arrêtée, et elle fit l'aveu complet des vols qui lui étaient im-</p>
+        <p><lb/>tance aggravante de domesticité, et la cour condamne Gene-</p>
+        <p rend="labelled"><lb/>rant à Maconges, âgé de 49 ans, est accusé d'avoir mis le<lb/>feu, le 6 novembre dernier, à un bâtiment à lui apparte-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>unique qui lui avait été posée, nous ne rendrons pas compte</p>
+        <p rend="labelled"><lb/>ans, né à Tart-le-Haut, vient répondre d’une soustraction<lb/>frauduleuse qu'il aurait commise au préjudice du sieur Fi¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Son père se tient près de lui, et on remarque sur sa figure</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Haut, en rentrant chez lui vers neufheures et demie du soir,<lb/>s'aperçut qu'une des fenêtres de la salle d'école était ouverte,<lb/>et que l’un des carreaux était brisé. Arrivé dans la chambre,<lb/>il reconnut que le tiroir d’un bureau qu’il se souvenait d'a¬<lb/>voir fermé avant de sortir avait été forcé, et que la serrure<lb/>en était arrachée. Une somme de 50 ou 60 fr. en pièces de<lb/>cinq francs, la plupart neuves, à l'effigie de la République,<lb/>avait disparu. Ses soupçons se portèrent sur le nommé<lb/>Toussaint Martin, à qui il avait fait voir, quelque temps<lb/>auparavant, l'argent dans le tiroir même d'où il avait été</p>
+        <p><lb/>champêtre, se rendit à cinq heures et demie du matin dans<lb/><lb/>la chambre de l’accusé. Ne se fiant pas aux premières dé-<lb/>négations que ce dernier lui opposa, le sieur Finot se saisit<lb/>de son pantalon, et y trouva 25 francs en pièces neuves.<lb/>semblables à celles qui lui avaient été volées. Ainsi trahi<lb/>par l'évidence, et sommé de faire un aveu, Martin recon-<lb/>nut en effet qu'il était auteur du vol. Il expliqua comment,<lb/>le 31 janvier, à 5 heures de l'après-midi, il avait brisé une<lb/>vitre pour ouvrir la fenêtre de la salle d'école, et s'était<lb/>introduit dans la chambre de l'instituteur; comment il s'é-<lb/>tait aidé d'un mauvais couteau pour faire céder la serrure<lb/>du bureau, et emparé de la somme de 50 francs qu'il<lb/><lb/>y trouva; comment il avait passé le reste de la soirée<lb/>au cabaret du sieur Clément, où il resta jusqu'à neuf</p>
+        <p rend="labelled"><lb/>domicile fixe, vient encore répondre d'une accusation de</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>més Jean Ganée, Nicolas Anjolet, Guyot et Marérot, diri-<lb/>gaient sur le canal un bateau chargé de pierres vers Mont-<lb/>bard. — Avant d’arriver 'à Ravières, ils furent rejoints par<lb/>le nommé Jacquot dit Farot, qui les aida, et le soir, au port<lb/>de Ravières, Aujolet, qui le connaissait un peu, lui pro-<lb/>posa de leur continuer son aide pour le lendemain moyen-<lb/>nant salaire. Les quatre mariniers et leur nouveau com-<lb/>pagnon couchèrent ensemble, dans la cabine du bateau,<lb/>dans un lit à deux étages, savoir: dans la partie supérieure,<lb/>Jean Ganée, Guyot, et l'accusé Jacquot; et dans la partie in¬</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>se levèrent, Ganée, conducteur du bateau, s’aperçut qu’une<lb/>bourse en velours contenant 76 francs et quelques centimes<lb/>avait disparu de son pantalon, où elle était la veille. Il en<lb/>avertit ses compagnons, et la chercha inutilement sur le<lb/>in ou d avan eoene pmni les pierres chargées dans le<lb/>que, pressé par ses créanciers et par ceux de son fils, il avait<lb/>voulu les satisfaire, et avaît toujours eu l'intention de resti-<lb/>tuer à son maître les sommes qu'il avait ainsi appliquées à</p>
+        <figure type="decoration"/>
+        <p><lb/>la Côte-d'Or vient de faire un aveu involontaire qu'il est<lb/>bon de constater: habemus confitentem reum. Nous avons<lb/>cité, dans notre dernier numéro, un passage d’un livre de<lb/>M. Vidal, qui est un outrage et une calomnie à l’adresse des<lb/>Qopulations agricoles, dont les socialistes se font en ce mo¬<lb/>ment les plats courtisans. Le Socialiste de la Côte-d'Or ré-<lb/>pond que nous nous faisons le colporteur d'accusations stu¬<lb/>pides. – Oui, vous dites vrai, stupides; c'est le mot. Mais<lb/>c’est un de vos amis, un de vos frères, comme vous dites,<lb/>qui s'est rendu coupable de ces stupidités. Et il est bon que<lb/><lb/>le peuple des campagnes, le peuple qui travaille et ne fait</p>
+        <p ana="#zabanshenas_lin_0.6"><lb/>la Côte-d'Or à l'effet d'examiner les nombreuses réclama-<lb/>tions des anciens militaires de la République et de l'empire,</p>
+        <p><lb/>Moussier, adjoint au maire; Gaulin, ancien membre du con¬<lb/>sé, ńné ada nto duneenartillerie en retrate; Lp-<lb/>bateau. Les mariniers offrirent alors de rentrer dans la ca-<lb/>bine et de se laisser fouiller, hormis l'accusé Jacquot, qui<lb/>était sorti et se tenait en dehors du bateau. Puis, quoique<lb/>Marcerot l'avertît qu'il devait se soumettre à cette formalité<lb/>ourendre la bourse, s'il l'avait prise, Jacquot déclara formel-<lb/>lement qu'il ne l'avait pas, et, au lieu de rentrer de suite dans<lb/>la cabine, il chercha à se baisser sous prétexte de puiser de<lb/>l'eau dans le canal. Cependant les autres mariniers, sa-<lb/>chant qu’il était gravement soupçonné d’un vol commis à Ful¬<lb/>vy, avaient conçu des soupçons, et, craignant que Jacquot,<lb/>s'il avait pris la bourse, ne cherchât à s'en débarrasser en<lb/>la jetant dans le canal, ils le sommèrent de rentrer dans la<lb/><lb/>cabine, ce qu’il fit lentement et à contre-cœur. — Pendant<lb/>qu’on visitait les vêtements de leurs compagnons, Mar¬<lb/>cerot et Aujolet ne perdirent pas de vue l'accusé, qui s'é-<lb/>taitassis: ils le virent prendre la bourse dans la poche de son<lb/>pantalon, descendre la main le long de la jambe, et, fei-<lb/>gnant de dénouer les cordons de ses souliers, glisser cette<lb/>bourse sous le poêle existant dans la cabine. Aussitôt<lb/>Marcerot la saisit et la remit à Ganée, qui retrouva le compte<lb/>de son argent. Jacquot futalors chassé ignominieusement de<lb/>la cabine; puis, reconnu le 30 octobre à Montbard par Ga-</p>
+        <p><lb/>soustraction de la bourse, prétend qu’il n'a voulu faire<lb/>qu'une plaisanterie. Mais sa répugnance à se laisser fouil-<lb/>ler, son attitude ambiguë avant de rentrer dans la cabine,<lb/>la manière dont le vol a été découvert et dont il s'est<lb/>laissé expulser du bateau, ôtent toute vraisemblance à cette</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>à ons système: to damaé a six moi' demprison fament, le<lb/>27 août 1844, par le tribunal de Semur, gravement soup-<lb/>çonné d'avoir dérobé une somme d'argent en juin 1849,<lb/>Jacquot est en ce moment en état de prévention devant le<lb/>tribunal correctionnel de Semur pour un vol qu'il aurait<lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>sont soumises, mais avec admission de circonstances atté-</p>
+        <p><lb/>demeurant à Pouilly-sur-Vingeanne, est prévenu d’abus de</p>
+        <p><lb/>à Pouilly-sur-Vingeanne, en recevait un gage annuel<lb/>de 365 fr.; il était investi de toute la confiance de son<lb/><lb/>maître, qui avait fini par le charger de faire en son nom<lb/>des recouvrements. Jusqu'à 1847, le sieur Champy n'eut<lb/>aucun reproche à faire à l'accusé; mais depuis, plusieurs<lb/>erreurs et même une grave infidélité furent remarquées dans<lb/>les comptes qu'il avait à rendre: une première fois, sur<lb/>l'aveu que Cornuelle fit de sa faute, et le repentir qu'il lui<lb/>témoigna, il fut pardonné; mais, vers la fin de 1849, ayant<lb/>constaté que son domestique avait reçu en son nom, de plu¬<lb/><lb/>sieurs personnes, une somme s'élevant à 1,190 f. 50 c., qui ne<lb/>lui avait point été représentée, il lui fit une sévère remon-<lb/>trance, à la suite de laquelle l'inculpé avoua tous les détour¬<lb/>nements dontfil s'était rendu coupable, et qui sélevaient</p>
+        <p><milestone unit="column" n="3"/><lb/>de rendre compte du travail remarquable que M. le docteur<lb/>Noirot vient de publier sous le titre de: Etudes statistiques<lb/>sur la mortalité et la durée de la vie dans la ville et l'ar-<lb/>rondissement de Dijon depuis le 17^e siècle jusqu'à nos</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p rend="labelled"><lb/>tion de Mlle Delille, premiere chanteuse de lopéra comi-<lb/>que: la Part du Diable, opéra comique en trois actes<lb/>Mlle Delille remplira le rôle de Carlo; le Tigre du Ben-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>personne, âgée de 18 ans, s'est empoisonnée et est morte<lb/>dernièrement à l'hôpital. On attribue, dit-il, les causes de ce</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>Châtel, se rendait à Saulx-le-Duc, avec sa voiture, surla<lb/>quelle se trouvaient seulement deux tonneaux vides. Entre<lb/>Diénay et Is-sur-Tille, son cheval s'est emporté; Rollin, ef-<lb/><lb/>frayé, s'est élancé de la voiture et est tombé sous l'une des</p>
+        <p rend="labelled"><lb/>primées dans leur germe par la fermeté de l'autorité. C'est<lb/>encore à l'occasion d'une réunion électorale socialiste que<lb/><lb/>ces commencements de troubles ont eu lieu. Le maire de la<lb/>ville, oublieux de tous ses devoirs, s'étant, dit-on, oppos</p>
+        <p><lb/>faite hier, de prouver que votre correspondant du canton de Ge-<lb/>vrey nous avait calomniés dans nos actes à l'occasion du banquet</p>
+        <p><lb/>le fait, nous n'en savions rien; mais s'ils nous jettent ces noms à<lb/>la figure comme un mépris, nous les accepterons comme une au-<lb/>réole de gloire, parce qu'ils ont une place distinguée dans les Bol-<lb/>landistes et le martyrologe, où les noms des honnêtes et du cor¬<lb/>respondant ne sont pas près d'être insérés. Pour nous, républi-<lb/>daigné cette armure. Le titre de la souscription porte: Banquet<lb/>démocratique; le mot social n'y est point; la minute signée est<lb/>entre les mains de M. Rodolphe ; la lira qui voudra. Le savant cor¬<lb/>respondant, plus familier avec Homère qu'avec les Bollandistes,<lb/>peut nous dire s'il y a une différence entre démocratique et répu¬</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>même M. Rodolphe, pour interdire les mauvaises chansons, le mot<lb/>social, même démocratique, après les mots Vive la République! et<lb/>drait ce réglement. Le toast Mort aux blancs! n'a pas été porté:<lb/>entendre ce qui n'y a pas été dit. La conversation ayant roulé sur<lb/>les armements formidables des puissances du nord, et le danger<lb/>de l'approche des Cosaques, un convive s'est écrié: S'ils arrivaient,<lb/>que je serais donc faché de ne pas avoir acheté un kilo de poudre<lb/>tous les mois; je vous en remettrais à tous, messieurs, et je mar-<lb/>cherais au premier rang, pour faire tomber leurs têtes. Comme<lb/>héros aux vieux maréchaux de l'empire, qui, jeunes encore et céli-<lb/>bataires, ont couru à la défense de la frontière; quel nom donne-<lb/>riez-vous à un ouvrier honnête, père de famille, prêt à quitter<lb/><lb/>ses outils, comme un vieux Romain quitta sa charrue, pour volet<lb/>à la défense de la patrie? Quant à lui, il s'obstine à garder le nom<lb/>de Gilles, du latin Ægidius. Il a raison: la poitrine des braves est<lb/>l'égide des nations. Il s'empresse donc de déclarer à vos lecteurs,<lb/>venait un jour attenter à la vie même de ses ennemis et briser la<lb/>statue de saint Gilles, son nouveau patron, il tirerait sur luicomm<lb/>sur un tigre à forme humaine, qui à ses yeux vaut moins qu'un</p>
+        <p><lb/>ni loéste ni la ndité de s boure, e, nayant pas compté are<lb/>le correspondant, il n'est pas peu surpris de ses révélations. Le<lb/>de tous les environs; il a administré la commune avec une sagesse</p>
+        <p><lb/>nombreux ouvriers qu'il a occupés toute sa vie, et qui n'ont qu'à</p>
+        <p><lb/>il n'y a qu'une différence d'opinions politiques qui ne diminue<lb/>en rien leurs bons rapports. Quant à l'accusation d'avoir introduit<lb/>odieuse et trop ignoble. Nous finissons notre lettre, comme votre</p>
+        <p><lb/>connaître le coupable correspondant pour le mettre sous la mait</p>
+      </div>
+    </body>
+  </text>
+</TEI>

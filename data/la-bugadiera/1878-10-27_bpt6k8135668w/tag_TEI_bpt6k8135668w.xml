@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Bugadiera</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135668w</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Bugadiera : giournal critic e satiric en lingua nissarda ["puis" giournal nassional nissart]</title>
+          <publisher>[s.n.] (Nice)</publisher>
+          <date when="1878-10-27">1878</date>
+          <idno type="ARK">bpt6k8135668w</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135668w</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_ext_0.3"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_vep_0.6"><catDesc>Langue « vep » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>7ma Annada — No 158.</dateline>
+        <dateline ana="#zabanshenas_vep_0.6"><lb/>Dimeneghe 27 Ottobre 1878.</dateline>
+        <ab><milestone unit="column" n="1"/><lb/>PER L'ABOUNAMEN E LA REDASSION<lb/>UN NUMERO 10 SENTIMA<lb/>s'adressar Desnenta de la Caserna, No 1.</ab>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure type="decoration"/>
+        <p rend="dateline"><lb/>Pareisse cada Dimeneghe.</p>
+        <ab><lb/>NICENA AMAZON<lb/>IRRVENTIBUS TVRCIS OCCVRRIT<lb/>EREPTOQUE<lb/>VEXILLO TRIUMPHUM MERUIT<lb/>MDXLIII</ab>
+        <ab><lb/>UN NUMERO 10 SENTIMA</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Giournal</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_ext_0.3">
+        <head><lb/>Nassional</head>
+        <figure/>
+        <figure/>
+        <dateline><lb/>Pareisse cada Dimague.</dateline>
+        <ab><lb/>Sleu SEGURANA — antica Bugadiera.<lb/>Sieu la terrour — dai Turc e Musulman;<lb/>Viva tougiou — la Nissarda Bandiera;<lb/>E per lu trait — hai la massola en man<fw type="digitisation-artefact"><lb/>/Bi</fw></ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_viva-1235_0.8">
+        <head><lb/>LOU DISCOURS DAU MEDESSIN</head>
+        <p><lb/>Couma sabès, letour e letrissi, èri der-<lb/>nièramen a Paris ; la mieu arribada es,<lb/>estada saupuda embe la rapidità doù te-<lb/>legrafo; es meme estada l'objet de mille po-<lb/>litessa e de mille attension de la part dai<lb/>mieu enfan, en achell'epoca en residensa<lb/>en la Capitala doù monde entié. M’han<lb/>emparat naturalamen ben de cauva, mes<lb/>au courent de ben de nouvella ; m’han<lb/>finda racontat un faç-anedotta che m'em-<lb/>gressi de vou racontar simplamen, a titre<lb/>de varietà. — Figuravo ch’un illustre Me-<lb/>dessin, supposen che sighe de Nissa, ha<lb/>tengut a faire parlar d'eu a Paris, em-<lb/>b'un discours corret e sincer, ma ch'en<lb/>minga de manièra non èra de seson. Cu-<lb/>riouva couma touti li frema, mi sieu de<lb/>suita messa en campagna per aver toui lu<lb/>detail possible su d’achesta circonstansa,<lb/>che d'après serten avis mi consernava casi<lb/>direttamen. A fouorsa de demanda e deres-<lb/>serca sieu parvenguda a recuglir pa mau<lb/>de nota e de documen, ch'embe tout lou<lb/>respect che si deu a la personna onesta,<lb/>vou faire passar souta l'uès de cu, cada<lb/>dimeneghe, vou ben mi legir.</p>
+        <p><lb/>Dounca, en plen estieu, avia agreabla-<lb/>men luec, a l'occasion de l'Esposission<lb/>Universella, una reunion privada de Giour-<lb/>neu e de Giournalisti, d'autour e d'ar¬<lb/>tista. — Istoria de si veire e de s’amusar.</p>
+        <p><lb/>Lou local ciausit era un superbe Otel,<lb/>situat en un dai plus bei cartiè parisien.<lb/>L'oura ciausida era set oura de sera.</p>
+        <p><lb/>Una magnifica taula es preparada, res-<lb/>plendisse de lume e de fast. Un nombre<lb/>considerable d’envidat e d’envidadi, son<lb/>gravamen assetat. Li presentassion son<lb/>facci e lou dinar va commensar. Un dinar<lb/>de veritable gastronome ; ligès lou menut<lb/>e lecavou lu det.</p>
+        <lg ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+          <l><lb/>Huitres de Cancale et Vin de Grave</l>
+          <l><lb/>Consommé aux œufs pochés</l>
+          <l><lb/>Homard, sauce hollandaise</l>
+          <l><lb/>Poulets, sauce Marengo</l>
+          <l><lb/>Buisson d'Ecrevisses</l>
+          <l><lb/>Filets de bœeuf à l'Anglaise</l>
+          <l><lb/>Pommes Duchesse. Salade de Saison</l>
+          <l><lb/>Entremets. Desserts. Grands vins de Bordeaux.</l>
+          <l><lb/>Eiqueurs et Café.</l>
+        </lg>
+        <p><lb/>Lou dinar es estat fraternellamen bouon<lb/>e beu. Lou momen dai toast es arribat ;<lb/>l'attension es generala. Un sitojen, en la<lb/>fouorsa de l'age, ha la paraula per dire un<lb/>discours che degun non reclamava e ch'ha<lb/>laissat l'auditori en lu plus profont es-<lb/>tounamen.</p>
+        <p><lb/>L'oratour es un ome gran, robust, a la<lb/>figura bounassa. a la vous tramblanta e<lb/>duna elochensa ministeriella ; m'han as-<lb/>surat che pourtava a la boutonnièra de la<lb/>sieu levita — longa e negra — divers ri-</p>
+        <p rend="heading"><lb/>Sitojen e Sitojeni.</p>
+        <p><lb/>Un bouon dinar voù toui la poẽma de toui ju<lb/>poẽta passat e present. L'art culinari es cosmopo-<lb/>lito; un dinur serious deu delicatamen counouis-<lb/>se lon Rostbeef, lou Beefteack e lon Pudding An-<lb/>glès : li Vianda Saladi Ollandesi; lu Pei fumat<lb/>Norvegian; la Choucroûte e lu Kniffe Alleman; lou<lb/>Caviar Russo ; lou Pilau Turci; la Poulenta, lou<lb/>Risotto, lu Macaroun e lu Tagliarini Italian; l'Olla<lb/>podrida Espagoola; lou Carrick Indian; li Tour-<lb/>ta de blea e li Rajola dai Nissart.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Achella nomenclatura de plat estrangiè vou<lb/>prova suffisamen che sieu, par vocassion, un<lb/>admiratour dai Vatel e dai Brillat-Savarin ! Es<lb/>per vou faire finda capir ch'aimi delissiousamen<lb/>lu past e li reunion don si mangia embe goust e<lb/>distinsion. — La taula ha lou sublime don de<lb/>faire cessar touti li rancuna possibli; enspira<lb/>l'amour doù prossimo, ressera lu rapport fra-<lb/>ban de decorassion. — Toui lu regart son<lb/>suspendut a li sieu labbra che laisson cou-<lb/>lar plan plan achesti frasa sonori, en len-<lb/>ga fransesa — che traduisi textuellamen.<lb/>– Fou che dighi immediatamen che lou<lb/>discours en chestion es estat estenogra-<lb/>fiat da un mieu amic — ch’ha pensat a<lb/>jeu — e che l’autour es un Medessin che<lb/>non avia, es ver,ren a faire en achella reu-<lb/>nion de giournalista — ome a fouorti di¬<lb/>gestion, bravan toui lu Esculapa ansien e<lb/>nouveu. — Acò diç, o letour e letrissi,<lb/>laissi perorar tranchilamen lou mieubrave<lb/><lb/>doutour:</p>
+      </div>
+    </body>
+  </text>
+</TEI>

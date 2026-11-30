@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153558n</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1846-10-27">1846</date>
+          <idno type="ARK">bd6t51153558n</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153558n</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.4"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <ab><milestone unit="column" n="3"/><lb/>TARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>Canal de Bourgogne. – Chemin de fer de Dijon à Chalon¬</head>
+        <p rend="labelled"><lb/>M. Laureau, ancien maire d'Autun et membre du con¬<lb/>eil général de Saône et-Loire, nous adresse l'article sui-<lb/>ant, que, sur sa prière, nous nous empressons de repro¬<lb/>uire. « J'y ai formulé, nous écrit-il, une idée qu'il me sem-<lb/>le utile de propager dans l'intérêt de la classe ouvrière.»<lb/>n effet, l'idée conçue par M. Laureau est heureuse, et<lb/>érite d'être prise en considération. Aussi ne doutons-nous<lb/><lb/><lb/>as qu'elle ne soit mùrement examinée par les personnes<lb/>mpétentes et philanthropiques de notre ville. Voici cet</p>
+        <p><lb/>'Aprt avoirc chturch é ̀ détermité de corditins dons<lb/>nblent devoir exister pour produire les meilleurs résultats et<lb/>ar suite, offrir une occupation plus lucrative aux travailleurs,<lb/>us reste à dire par quel moyen les ouvriers sans ouvrage qui<lb/>besoin de travail, à Autun, n'est pas aussi considérable que<lb/>purrait le faire croire le chiffre de sa population; il ne se fait sen-<lb/>que durant les quatre mois de la mauvaise saison, et il n’est<lb/>prouvé que par une quarantaine de chefs de famille qui, la ma¬</p>
+        <p><lb/>C'est donc à ce besoin qu'il s'agit principalement de satisfaire</p>
+        <p rend="labelled"><lb/>«Eh bien! dans cette commune, il n'est pas de propriétaires,<lb/>fermiers aisés, qui n’aient durant l'hiver quelques tisses à bat-<lb/>es murs à sec à élever, quelques bois à couper, à fendre, à scier<lb/>ancés qui, dans leurs usines ou leurs boutiques, n'aient des<lb/>s, dans de telles circonstances et pour un semblable motif, il</p>
+        <p><lb/>Voici, du reste, comme j’entendrais mettre en usage les di¬</p>
+        <p><lb/>Il se formerait dans notre ville une association de propriétai-<lb/>d'industriels, d'artisans, de maitres-ouvriers et de toutes les<lb/>sonnes sans exception pouvant avoir quelques ouvrages à faire</p>
+        <p rend="labelled"><lb/>texerce, semage, di'apresus eresux s etiss plu vpes et sans<lb/>upation un nombre quelconque de journées pendant les qua¬</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>tes, avee les noms en regard des sociétaires qui les offrent, et<lb/>tableau, déposé à l'hôtel de ville, servirait de renseignemens</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>les ouvriers pauvres à même de gagner leur vie, l'on s'en rap-<lb/>rterait à la sollicitude des sociétaires du soin de régler convena-<lb/>nent le prix de la journée du travail, ou bien on le fixerait</p>
+        <p><lb/>Dans une seconde réunion générale qui se tiendrait à la fin<lb/>l'hiver, chacun des membres de la société viendrait justifier<lb/>cotisation à laquelle chacun serait libre de prendre la part<lb/>il voudrait, la société pourrait chaque année décerner un prix<lb/>celui des ouvriers qui, avec le plus de charges et le moins de<lb/>de sa bonne conduite, à passer l'hiver sans recourir à la charité</p>
+        <p><lb/>er le système de charité publique, à Autun, repose sur une<lb/>quelle l'humanité est déjà redevable de tant et de si grandes</p>
+        <p><lb/>On objectera peut-être que notre institution laisse encore des<lb/>riers sans ouvrage, par exemple des pauvres semi-valides et<lb/>titre en vénant au secours des plus faibles ouvriers aussi bien</p>
+        <p><lb/>énere pas en une obligation fixe et permanente à la charge de</p>
+        <p><lb/>association pro<lb/>l'association propos<lb/>Vous<lb/>en publierons plusicurs dans notre prochain numéro.<lb/></p>
+        <figure type="decoration"/>
+        <p><lb/>Voici le discours de M. Bethmont aux électeurs de La<lb/>Rochelle. Nous nous faisons un devoir de le mettre sous<lb/>les yeux de nos lecteurs. Ils pourront y acquérir la certi-<lb/>tude qu'on s'était trompé en assurant que M. Bethmont<lb/>avait jusqu'ici partagé et hautement professé les opinions<lb/>radicales, lesquelles, comme on sait, ne se distinguent pas</p>
+        <p rend="labelled"><lb/>e en ce moment<lb/>est celui de la reconnaissance. Mes premières paroles doivent vous<lb/>l'exprimer. C'est avec joie, c'est avec orgueil que je reçois la mar¬<lb/>que éclatante de confiance que vient de me donner le corps élec¬</p>
+        <p rend="labelled"><lb/>Je comprends les grands devoirs qui me sont imposés; j<lb/>m'efforcerai de les remplir. Vous aimez nos institutions; je les<lb/>défendrai. La dynastie est à leur sommet, et je la comprends</p>
+        <p rend="labelled"><lb/>tif, fait partie de nos mœurs politiques. Elle ne peut s'étendre<lb/>au-delà de nos opinions. La diversité des jugemens est le propre<lb/>de la nature humaine; mais, à côté des opinions, existent les sen-<lb/>timens, et tous les nôtres se confondent dans l'amour saint de la</p>
+        <p rend="labelled"><lb/>Je m'efforcerai de justifier le choix de ceux qui m'ont nommé;<lb/>je veux même, et ce sera mon ambition, conquérir les suffrages<lb/>de ceux que leurs convictions rendaient opposans à ma candida¬<lb/>ture, afin que nous soyons tous unis; car si je suis l'élu de la ma-<lb/>jorité, je suis aussi le représentant de tous, et j'appartiens à tous!</p>
+        <p rend="labelled"><lb/>arrondissement, de votre ville; je ne les oublierai pas. Vous m'a-<lb/>vez fait, par votre adoption, enfant de La Rochelle, je veux étudier<lb/>ses besoins, et je vous jure de consacrer à sa défense tout ce que<lb/>Dieu donne de force à l'intelligence qui travaille, lout ce qu'il</p>
+        <p rend="labelled"><lb/>Acceptez donc l’hommage que je vous renouvelle de mon im¬</p>
+        <figure type="decoration"/>
+        <p><lb/>Le conseil entend, avec un vif intérèt, la lecture des rap-<lb/>ports présentés par MM. les ingénieurs en chef du canal<lb/>de Bourgogne, du chemin de fer de Dijon à Châlon, et des<lb/>travaux de la Saône inférieure. Il espère que le commerce<lb/>usera de la faculté qui lui est accordée de faire ses trans-<lb/>ports à vitesse accélérée sur le canal, par relais de jour et<lb/>de nuit. Il renouvelle le vœu qu’il a formé, dans sa derniè-<lb/>re session, tendant à ce que le gouvernement prenne les<lb/>mesures les plus actives à l'effet de mettre en demeure la<lb/>compagnie de livrer à la circulation le chemin de fer de<lb/>Dijon a Châlon dans le courant du mois de maí prochain,<lb/>M. l'ingénieur en chef déclarant qu’aucun obstacle sérieux<lb/>ne s'oppose à ce qu'à cette époque, tout leservice soit or-</p>
+        <p><lb/>Le conseil témoigne sa satisfaction des excellens résul¬<lb/>tats obtenus par les améliorations apportées à la naviga¬</p>
+        <p><lb/>Le conseil général, après avoir pris connaissance de<lb/>l'exposé des travaux de la socièté d'études du chemin de<lb/>fer direct de Joigny à Chagny et de ses propositions, dé¬<lb/>libère qu'il n'y a lieu de s'occuper de ce tracé, contraire aux<lb/>vœux qu’il a précédemment émis, et ayant pour but de<lb/>détruire l'effet de la loi qui prescrit le passage par Dijon</p>
+        <ab type="head"><lb/>Le conseil général, considérant que le prolongement du</ab>
+        <p><lb/>chemin de fer de Châlon à Langres ouvrirait une lignede<lb/>communication du midi vers le nord de la France des plus</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Considérant que les études qui sont achevées établissent<lb/>la facilité d'un très-beau trace entre Dijon et Langres;</p>
+        <p><lb/>Considérant que ce tracé offrirait un raccourcissement<lb/>d’environ vingt-cinq kilomètres sur le chemin de fer qui<lb/>mettrait Langres en communication avec Châlon par<lb/>Gray et Auxonne; que ce même tracé pourrait avoir une<lb/>partie commune avec le chemin de fer de Langres à Gray,</p>
+        <p><lb/>Emet le vœu qu'un projet de loi soit présenté à la pro¬<lb/>chaine session, dans le but d'établir un chemin de fer de</p>
+        <ab type="head"><lb/>Le conseil considérant que, si le chemin de Boudreville,</ab>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>à la limite du département de la Haute-Marne, a été classé<lb/>en 1837 parmi les routes départementales, c’est qu’il exis-<lb/>tait à cette époque une route départementale dans la<lb/>Haute-Marne, se raccordant avec cette même route. Mais,<lb/>attendu que depuis 1833 la Haute-Marne a supprimé cette<lb/>voie de communication, et que, des-lors, la route dépar¬<lb/>tementale de la Côte-d'Or avec laquelle elle se reliait ne<lb/>doit plus être considérée que comme un chemin intéres-<lb/>sant quelques communes; le conseil repousse la demande<lb/>de Gurgy-la-Ville, ayant pour objet de réclamer l'entretien<lb/>de la route départementale no 19, et délibère que cette der-<lb/>nière route sera declassee pour être rangée parmi les che¬</p>
+        <p><lb/>D'après les informations prises à bonne source, dit<lb/>l'Esprit Public, nous croyons pouvoir annoncer que M. de<lb/>Salvandy échangera le portefeuille de l'instruction publi¬<lb/>que contre le poste de gouverneur civil de l'Algérie. On<lb/>voudrait le remplacer à l'instruction publique par M. Rossi;<lb/>mais il hésite, dit on, à renoncer à son ambassade de</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p ana="#zabanshenas_fr_0.6"><lb/>snominations des maires et adjoints des communes qui<lb/>rt. 3 de la loi du 21 mars 1831, sur l'organisation mu¬</p>
+        <p><milestone unit="column" n="4"/><lb/>Une autre somme de 2,700 fr. sera inscrite au même<lb/>budget pour les traitemens des vétérinaires; la répartition<lb/>en sera faite ainsi: Au médecin-véterinaire du départe-<lb/>ment, 1,200 fr.; au vétérinaire de l'arrondissement de<lb/>Beaune, 500 fr.; à celui de Châtillon, 500 fr.; à celui de Se-</p>
+        <p><lb/>Considérant qu'il résulte du rapport de M. l'inspecteur<lb/>des établissemens séricicoles que les filatures de ce genre,<lb/>les magnaneries et l'éducation des vers à soie sont en pros-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Qu'en accordant, pendant plusieurs années, un secours<lb/>de 500 fr. à la filature de soie de Dijon, le conseil n'a pas<lb/>eu l'intention de s'imposer une charge perpétuelle, mais de<lb/>donner seulement un encouragement nécessaire dans les<lb/>premiers momens de la formation de cet établissement;</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Que le but que le conseil s'est proposé d'atteindre est<lb/>rempli, et que l'etat des finances du département lui fait un</p>
+        <p><lb/>Le conseil délibère que, conformément à la proposition<lb/>de M. le préfet, la somme de 500 fr. allouée, jusqu'à ce<lb/>vour, à la filature de soie de Dijon, ne sera pas inscrite au</p>
+        <p><lb/>Les efforts intelligens et soutenus de MM. Marlio et Dar-<lb/>ras ont puissamment contribué à naturaliser dans le dé-<lb/>partement la culture du mûrier, l'éducation du ver à soie<lb/>et la filature de ce précieux produit. Le conseil se plait à</p>
+        <p><lb/>Le conseil, voulant manifester de nouveau tout l'intérêt<lb/>qu’il porte au succès de l'utile colonie agricole de Mettray,<lb/>renouvelle, pour 1847, l'allocation de 100 fr. déjà votée</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le conseil a appris, avec la plus grande satisfaction, que<lb/>le jeune Monot, de Fontaine-lès-Dijon, admis à l'école des<lb/>contre-maîtres annexée à l'établissement pénitentiaire de<lb/>Mettray, a répondu, par sa conduite et ses travaux, aux<lb/>soins dont il a été l'objet, et qu’en se rendant digne de la<lb/><lb/>confiance qu'on lui a accordée, il a mérité, à titre de sous-</p>
+        <p><lb/>Le conseil a appris, avec la même satisfaction, l'admis-<lb/>sion à Mettray du jeune Jean-Baptiste Géliot, de Fontaine-<lb/>les-Dijon, envoyé aussi à l'école des contre-maîtres. Il es¬<lb/>père qu'il saura, par sa conduite, recueillir les fruits de</p>
+        <p><lb/>Le conseil prie M. le préfet de vouloir bien transmettre<lb/>à MM. les administrateurs de Mettray la nouvelle expres-</p>
+        <p><lb/>M. Gaulin fait un rapport au nom de la commission des<lb/>roites. Conformément à ses cont ludsiones, les delibérations</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>Les journaux de Genève ne font pas encore connaitre le<lb/>résultat des élections. Seulement ils apportent de nombreux<lb/>refus de candidatures, émanés d’anciens membres du grand</p>
+        <p><lb/>Beaucoup de citoyens honorables et modérés, apparte¬<lb/>nant à l'opinion libérale, mais non radicale, ont refusé la<lb/>candidature. On comprend ce dégoût, ces répugnances, vu<lb/>la difficulté de la position : il faut plus que du dévouement<lb/>pour accepter des fonctions politiques, lorsqu'on a vu com¬<lb/>ment les élus du suffrage universel ont eu, à propos d'une<lb/>question complexe, leur décision et leur gouvernement<lb/>brisé par la minorité, sans que l'adhésion de la majorité<lb/>fût pour eux une garantie. Mais il y a encore dans tous les<lb/>partis de la Suisse des hommes modérés et disposés à une<lb/>transaction; il serait fâcheux de les voir tous s'éloigner</p>
+        <p rend="labelled"><lb/>Un journal belge, la Constitution, publie, sur les der-<lb/>niers événemens de Genève, une curieuse correspondance;</p>
+        <p rend="labelled"><lb/>« De même que l’aristocratie banquière, commerciale et fabri¬<lb/>cante de la haute ville peut rivaliser avec celle de Manchester, de<lb/>même les prolétaires de Saint-Gervais sont comparables aux ou¬<lb/>vriers de Manchester. Ils sont plus ou moins socialistes ou com-<lb/>munistes. Aussi travaillent-ils de toutes leurs forces, non pas tant<lb/>a uane ill un chrinement qu'a être prêts à profiter oir,</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <p><lb/>On s'occupe activement à cette heure, à Dijon, de notre<lb/>débarcadère. L'ingénieur de la compagnie, M. Jullien, est<lb/>ici, et a été déjà entendu par la commission du conseil mu-<lb/>nicipal qui s'est réunie samedi dernier. Nous pouvons affir¬<lb/>mer que le débarcadère sera fort rapproché de la porte<lb/>Guillaume, cout en conservant intacts le jardin des Plantes<lb/>et l'Arquebuse. Ce serait, dit on, le projet de M. Paran-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Rien n'est encore terminé cependant; et nous apprenons<lb/>que la commission du conseil municipal doit se réunir jeu¬<lb/>te prochain, pour prendre une ćrcision définitise. - At-</p>
+        <p rend="labelled"><lb/>disciple du célebre Buonarotti (qui, onu le sait, a long-temps vécu<lb/>ici) et où les grands meneurs politiques de Genève viennent fort<lb/>souvent, les ouvriers se sont comptés. C’est du faubourg Saint-<lb/>Gervais que sont partis les quelques essais de mouvement popu¬<lb/>laire qui ont ébranlé notre ville. C'est de là qu'est venue la révo¬<lb/>lution dite de Novembre, restée sans grands résultats extérieurs<lb/>mais non pas sans influence sur la formation intérieure du parti<lb/>radical. C'est de là enfin qu'est venu le signal de la dernière révo¬<lb/>iution, dont presque tous les soldats et unc partie des chefs ap-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>tique sont, en première ligne, ceux de Bâle et de Neuchâtel,<lb/>deux autres villes financières qui redoutent, non sans rai¬<lb/>son, de subir le sort de Genève. A Bâle, les campagnards.<lb/>en se séparant de la ville, ont cru n'avoir remporté qu'u¬<lb/>ne demi-victoire; ils aspirent à un succès plus complet. La<lb/>haine contre l'aristocratie n'a pas cessé de couver à Lies-<lb/>tall. Inaugurer le principe democratique au dedans de Bà¬<lb/><lb/>le-Ville, après avoir fait triompher ce principe au dehors,<lb/>4el est le but avoné des paysans bâlois. Ils disent, en mon¬<lb/>trant la cité des banquiers : « Nous avons là de grands</p>
+        <p><lb/>Quant à l'opulente Neuchâtel, non moins exposée que<lb/>Bâle, elle compte plus que jamais sur le roi de Prusse. Mais<lb/>Na Prusse est loin et le radicalisme helvétique bien près.</p>
+        <p rend="labelled"><lb/>Jeune-Suisse, avait éclaté à Bâle-Ville et que le canton était<lb/>en pleine révolution. On ajoutait que le grand-conseil,<lb/>voyant l'état des esprits, avait donné sa démission, et que<lb/>desormais Bâle-Ville et Bâle-Campagne seront réunis en un<lb/>seul canton. Voilà donc le triomphe des corps-francs as-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>a la bourse de Lyon que Bale venait dimiter Gienéve, qu'on<lb/>se battait dans cette ville, et que, dans les deux partis op-<lb/>posés, la guerre civile avait déja fait de nombreuses victi-<lb/>mes. Demain, nous saurons sans doute la vérité de cette<lb/>souvelle levée de boucliers, qui paraît avoir été provoquée</p>
+        <p><lb/>Nous voilà revenus à l'année 1838. Les troupes françaises<lb/>nous arrivent avec la neige. La villé de Gex, qui voit si<lb/>rarement l'uniforme français, vient de recevoir un fort<lb/>détachement du 68e avec létat-major du bataillon. Une<lb/>compagnie de ce bataillon a été dirigée sur Divonne, joli<lb/>Nillage situé sur la frontière vaudoise. Une compagnie est<lb/>à St-Genis et une autre à Ferney, communes limitrophes<lb/>du canton de Genève Défense est faite à nos soldats d'aller<lb/>1<lb/>à Genève, ainsi que sur le territoire du canton de Vaud.<lb/><lb/>On sait que deus compagnies ont renforcé la garnison du<lb/><lb/>tort de Ecluse. On dirait que de graves événemens sont à<lb/>la veille de surgir de ce petit coin de l'Europe qu'on ap-</p>
+        <p><lb/>La Suisse, ce pays si long-temps vanté pour ses institu-<lb/>tions et les mœurs patriarchales de ses habitans, est au-<lb/>jourd'hui dans unc situation pleine de périls. On ne se<lb/>dispute pluis sur l s Bornes d'un territoire, mais sur les<lb/>limites eternelles qui separent l'ordre et l'anarchie, la li-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>rette vi ille lutte des olgarques et des unitaires. « Les de-<lb/>hors de; partis, dit a ce sujet la Revue des Deux-Mondes,<lb/>changent bien plus que n'en change le fond: les oligarques<lb/>de 1801 cousrent aujourd'hui teur interet du prétexte de<lb/>l'intérêt religieux; les unitaires d'autrefois ont ajouté a<lb/>leur chimère politique une chimère sociale: ils tournent<lb/><lb/>au communisme, cette grande impossibilité dont on essaie<lb/>toujours de faire un épouvantail pour le dresser sur le che-<lb/>min du progrès et de la liberté. Il serait fâcheux sans doute<lb/>d'assister les bras croisés à cetté inutile tragedie que va<lb/>peut-être nous donner la lutté acharnée de deux idées faus-<lb/>ses, et ni le bien ni la vérité n'ont beaucoup à gagner au<lb/>choc de passions si aveugles. Noublions pas cependant que,<lb/>lors des troubles de 1801, le premier consul n'intervint que<lb/>De guerre lasse, et ne nous pressons pas de mettre à notro<lb/>compte toutes les difficultes de la situation. Il faut quelque-<lb/>ois, comme on dit vulgairement, faire la part du leu; que<lb/>les factions extrêmes sepuisent sur un champ de bataille<lb/>nécessairement circonscrit, qu'un parti réellement moderé<lb/>S'organise enfin du milieu de ces ruines, et la France vera<lb/>alors avec qui traiter. La France n'a point encore en<lb/>Suisse de représentant sur qui elle puisse compter; elle ne<lb/>doit être ni ultramontaine ni radicale; il n'y a peut-être<lb/>jusqu'ici qu'une attitude qui lui convienne, c'est l'attitude</p>
+        <p><lb/>Depuis l'approche de la mauvaise saison, les bureaux<lb/>de la guerre reçoivent en bien plus grand nombre des de-<lb/>mandes de permis pour l'Algérie. La majeure partie des<lb/>postulans se composent toujours d'ouvriers, comme par le<lb/>passé ; mais on remarque que, depuis quelque temps, beau-<lb/>roup de propriétaires aisés sollicitent des concessions avec</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>L'Angleterre est la terre classique des fous et des il-<lb/>luminés. On lit dans le Sun: « Une nouvelle secte de fana-<lb/>tiques, sous le titre de Chrétiens de la deuxième venue,<lb/>commencé ses prédications dans le théâtre de la cité, Mil-<lb/>ton-Street, et une petite chapelle dans le voisinage de Pins¬<lb/>bury. Les principes de ces fanatiques sont la fin du monde,<lb/>la seconde venne du Christ, la première résurrection et le</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>« On assure que l'évêque de Montpellier vient de s'adres-<lb/>ser au procureur du roi à l'effet de poursuivre comme dif-</p>
+        <p rend="labelled"><lb/>«M. Jullien, ingénieur en chef du chemin de fer de Paris à<lb/>Lyon, était, il y a quelques jours, à Mâcon, où il s'est occupé d'ar¬<lb/>rêter définitivement la direction du tracé dans la traversée de cette<lb/>ville. Les ingénieurs de la compagnie ont pensé que la proximité<lb/>de la Saône serait fort préjudiciable au rail-way, attendu que le<lb/>inondations, en minant le pied de la levée, pourraient compro¬<lb/>mettre la sûreté de la voie et engager la compagnie dans des répa¬<lb/>rations onéreuses et incessantes. En conséquence, M. Jullien a<lb/>décidé, autant que nous croyons le savoir, que le tracé du chemin<lb/>de fer serait transporté plus à l'ouest, de manière à tenir constam-</p>
+        <p rend="labelled"><lb/>eité et de<lb/>'Hôpital, coupera à angle aigu la rue de l'Hléritan, près de la fon¬<lb/>taine de ce nom. Cette partie de la rue sera relevée de telle sorte<lb/>que, depuis la maison Coustet jusqu'au-delà de la barrière de<lb/>l'octroi, elle sera à peu près en ligne horizontale. La voie de fer<lb/>passera derrière les maisons qui forment le côté occidental de la<lb/>rue de l'Héritan, traversa l'extrémité inférieure de la rue du Fau¬<lb/>bourg-de-la-Barre, s’engagera dans les jardins et terrains compris<lb/>dans le grand angle formé par la rue du Faubourg et celle de St.<lb/>Brice, s'emparera du côté oriental du cimetière, au sud-sud-ouest<lb/>duquel sera situé le débarcadère, que l'on construira dans des ter-<lb/>rains appartenant à Mme du Sordet. On comprend que ce tracé<lb/>placé dans une partie plus élevée de la ville, sera plus encaisso<lb/>que le précédent. Toutefois, en raison de la nature des lieux tra¬<lb/>versés, il n'y aura pas de grand tunnel. On se contentera d'en éta-<lb/>blir de petits, sous la rue de l'Héritan, sous celle du Faubourg-<lb/>de-la-Barre et sous le chemin de St.-Brice. Ce nouveau tracé, indé-<lb/>pendamment de l'avantage précité, relatif aux mondations, aura sur<lb/>le premier le mérite de n'interrompre aucune de nos voies de com-</p>
+        <p rend="labelled"><lb/>adressé à l'Acadèmie des sciences la question de savoir<lb/>quelle conduite le conducteur d'un convoi devrait tenir<lb/>dans l'intérêt de la sét urité des voy ageurs, lorsqu'avec une<lb/>grande vitesse, il allait vers un point au dessus duquel<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p rend="labelled"><lb/>Demande. – Les réparations à faire au presbytère sont-<lb/>elles à la charge de celui qui l'occupe? ou bien restent-elles</p>
+        <p rend="labelled"><lb/>Réponse.–Les réparations locatives des presbytères sont<lb/>à la charge des cures et desservans qui les occupent. Le<lb/>curé ou desservant sortant n'est tenu également que des<lb/>réparations locatives survenues par sa faute : lobligation<lb/>porte sur les héritiers ou ayant-cause. — Nous rappelons<lb/>aussi que les curés et desservans ne peuvent, hors le cas<lb/>du binage, louer à leur profit les presby tères qu'ils n'ha¬<lb/>bitent pas: c'est à la commune que ce droit appartient.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Demande.–Est-il dù une indemnité aux cures et desser-<lb/>vans pour la jouissance d'un jardin, quand il ne peut leur</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Réponse.- Le décret du 30 décembre 1809 a énuméré les<lb/>charges de la fabrique et celles de la commune ; il leur im¬<lb/>pose l'obligation de fournir le logement, en nature ou en<lb/>argent, aux curés et desservans; mais le décret ne parle<lb/>pas du jardin. L'administration des cultes a reconnu elle-<lb/>même, des 1829, qu’il n'y avait pas obligation pour les com-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Un grand désastre vient d'avoir lieu sur les bords de la<lb/>Loire. Ce fleuve, qui, en quelques heures, a grossi de cinq<lb/>mètres, a emporté le pont suspendu de Digoin. On parle de<lb/>plusieurs villages, de Pouilly-sous-Charlieu, entre autres,</p>
+        <p><lb/>De mémoire d'homme, les eaux de la Loire ne s'é¬<lb/>laient élevées à une aussi grande hauteur. Les ravages que<lb/>le fleuve a causés sont immenses. A Andrezieux, 15 ou 18<lb/>maisons et la caserne de gendarmerie ne présentent plus<lb/>qu’un monceau de ruines. Les ponts de Saint-Just, de Mont¬<lb/><lb/>rond, de Barret, ont été emportés; d'autres sont fortement<lb/>endommágés. A Roanne, 40 ou 50 maisons se sont abî¬<lb/>mées. On dit que plusieurs personnes ont péri. A Montbri-<lb/><lb/>son, les quartiers bas ont été inondés avec tant de rapidité<lb/>que l'on cite des habitans qui ont été obligés de sortir par</p>
+        <p><lb/>L'abondance des matières ne nous permet pas de repro¬<lb/>duire aujourd'hui les affligeans détails relatifs à cette ter-<lb/>rible inondation, dont sont remplis les divers journaux</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>L'Echo demande encore la réforme électorale. Cest son<lb/>delenda Carthago, à lui; et, si le gouvernement ne la lui<lb/>accorde pas, il se fàchera tout ronge, à la manière radica¬<lb/>le. Il lui faut la réforme électorale, ou qu'on prenne sa té-<lb/>te. La tềte de l'Echo! voila le poids qui doit peser dans la<lb/>balance en faveur de la réforme. Pour prouver qu'on doit<lb/>cette amélioration de l'ordre moral (l'Echo veut sans doute<lb/>dire ordre politique; mais il n'y regarde pas de si près,<lb/>laissant à ses lecteurs le soin de deviner ses rébus), il an-<lb/>nonce que l'Europe est tranquille; et puis, immédiatement<lb/>après, il donne des nouvelles sur les insurrections de la<lb/>Suisse, sur la révolution du Portugal et sur les troubles de</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>on sait que ce grand maître avait abandonné aux pauvr<lb/>le produit de son concert. Nous ne doutons pas que l'he</p>
+        <p rend="labelled"><lb/>répétée, a demontré à ceux qui pourraient en douter eu<lb/>core, combien il importe aux communes qui ont des res<lb/>sources suffisantes d'être munies d'une pompe à incendie<lb/>et de veiller soigneusement à sa conservation et à celle d<lb/>agrès qui en dependent. D'un autre côté, les compagnie</p>
+        <p rend="labelled"><lb/>moyen, et qui ne seraient pas encore pourvues, à se procu<lb/>communes voisines pour se réunir à elles et acheter et<lb/><lb/>semble une pompe. Celle de cès communes qui se chargera</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.4">
+        <p><lb/>rédaction des dernières années du Spectateur, quand il<lb/>journaliste bien renseigné et qui connaît bien sa localite<lb/>et il faut avouer que tout le reste du journal est de la mên</p>
+        <p><lb/>pressées d'un raccoleur-chirurgien qui, ce nous semb<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

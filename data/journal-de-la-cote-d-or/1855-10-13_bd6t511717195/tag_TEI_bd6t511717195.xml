@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511717195</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1855-10-13">1855</date>
+          <idno type="ARK">bd6t511717195</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511717195</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</head>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>de la déclaration ofcielle de la grossesse de l'impérarice</p>
+        <p><lb/>Odessa. On veul que le bombardement sit eu lieu et que la<lb/>ville soit en flammes, mais jusqu'à présent aucune dépéche</p>
+        <p><lb/>En Angleterre, on voit poindre le germe d'une coalition<lb/>parlementaire contre lórd Palmerston. M. Disraeli, le comte<lb/>Derby, lord John Russell et M. Gladstone se liguent, dit-<lb/>on, sous le drapeau de la paix pour faire tomber l'homme<lb/>qui, suivant eux, n'a d'autre politique que celle de la guerce<lb/>à outrance; mais dont le seul tort réel est d'êire premier<lb/>lord de la Trésorie et d'occuper la place qu'ils croient due<lb/>à leur mérite et à leur supériorité. Cette coalltion n'est pás<lb/>nouvelle; elle a essayé de se produire déjà, mais il faut<lb/>convenir qu'elle peut devenir redoutable, si tous les mem-<lb/>bres du parlement, qui votent ordinairement avec lord<lb/>John Russell, se réunissent franchement à l'ancienne frac-<lb/>tion Torie et aux amis de M. Gladsione. Mais nous nous<lb/>en rapportons à l'habileté bien connue de lord Palmerston<lb/>pour déjouer les menées de leurs adversaires ; sa situation<lb/>est loin d'être affaiblie depuis la prorogation. En eflet, quand<lb/>les chambres anglaises se sont séparées, on doutait que Sé-<lb/>bastopol pût étre pris; quand le parlement se réunira de<lb/>nouveau, lord Palmerston pourra déposer sur le bureau<lb/>du président les clés de Sébastopol. Cela vautmieux qu'une</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>tivement à la reprise des négociations paciſiques et du re-<lb/>tour de M. de Bourqueney à Vienne. Il y a eu, en effet, à Pa-<lb/>ris, réunion du conseil des ministres, et, à l'issue du con-<lb/>seil, un courrier de cabinet a été expédié à l'ambassade<lb/>française à Vienne ; mais ce courrier portait simplement<lb/>adhésion du gouvernement français aux propositions de<lb/>P'Autriche, relatives au quatrième point de garantie et aux<lb/>auributions du prince Stirbey. Il n'est nullement question<lb/>du troisième point de garantie, c'est-à-dire de la limitation<lb/>des forces des Russes; car la prise de Sébastopol doit ren-<lb/>dre les puissances occidentales plus exigeantes sous peine<lb/>de duperle. Nous croyons donc qu'il faut regarder comme<lb/>dénués de tout fondement les bruits qui ont couru sur l'ac-</p>
+        <p><lb/>eriés du<lb/>cabinet anglais sur Mazzini, Kossuth et Ledru-Rollio</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Londres une conférence, et arrêté un manifeste qui fait<lb/>beaucoup ressembler la délibération à un conseil de guerre.<lb/>Ces trois hommes oubliant la franche et généreuse hospi¬<lb/>talité qu'ils ont reçue en Angleterre, et qui, seule, les a<lb/>soustraits au sort que d'autres meilleurs qu'eux ont subi<lb/>pour la même cause, ont eu l'audace de faire de cette mé-<lb/>me Angleterre un arsenal qui leur fournisse des armes pour<lb/>attaquer son meilleur allié, risquer la position de leur<lb/>bienfaitrice et compromeltre la paix de l'Europe. Si le but<lb/>de ces agitateurs était jusqu'à un certain point inoffensif,<lb/>s'il n'entrainait que quelque mouvement purement politi¬<lb/>que ou quelque réforme hautement avouée, Ils n'auraient<lb/>pourtant pas encore le droit de vouloir l'imposer, lorsqu'ils<lb/>trouvent un refuge contre les poursuites de ceux dont ils se</p>
+        <p><lb/>descendance des hommes dont les antécédents font douter<lb/>qu'il soit d'une politique saine de les iraiter si généreuse-<lb/>ment, des hommes à qui nous accordons les moyens de se<lb/>mettre à l'abri, mais auxquels sont inexorablement fermées<lb/>nos réunions sociales ; en un moi, nous donnons une hos-<lb/>pitalité sûre et protectrice, mais nous refusons la confiance.<lb/>Sur toute chose nous ne permettons pas aux réfugiés poli-<lb/>tiques, supposé mé̂me qu'ils soient irréprochables dans<lb/>leur caractère privé, de tranformer l'Angleterre en un ma-<lb/>gasin d'où ils puissent lancer leurs machines infernales<lb/>contre des puissances amies. Le simple sens commun pres-<lb/>crivait cette unique exception à un pouvoir libre, d'ail-<lb/>leurs illimité; mais le droit a été, il y a quelques années,<lb/>proclamé de manière à ne laisser aucun doute sur noire ré-<lb/>solution de regarder, dans les cas graves, cet acte comme</p>
+        <p><lb/>été reçus en Angleterre comme y sont toujours accueillis<lb/>des étrangers malheureux fuyant la vengeance qui les<lb/>poursuit. On avait disposé pour eux des casernes : la, ils<lb/>recevaient les mémes rations qui eussent été données aux<lb/>troupes anglaises. Ils oublièrent la position où ils avaient été.<lb/>Le feu duc de Wellington vit aussitòt quel grief noire gou-<lb/>vernement fournirait aux autres, si nous donnions lieu, un<lb/>instant, de faire supposer que de pareilles choses s'accom-<lb/>plissaient avec noire concours, ou même que nous les tolé-<lb/>rions. Il renvoya sur-le-champ du pays les patriotes cons-<lb/>pirateurs sous l'escorte d'un vaisseau du roi, commandé<lb/>par le capitaine Walpool, à qui il avait expressément or¬<lb/>donné de s'assurer qu'ils avaient réellement débarqué ser<lb/>le point qu'on leur avait permis de choisir. Cependant ces<lb/>infracteurs des conditions imposées n'avaient fait qu'ima-<lb/>giner et projeter une tentative dont les conséquences eus-<lb/>sent été restreintes daos les limites d'un petit royaume. Le<lb/>triumvirat qui jette au vent la reconnaissance et brave<lb/>toute espèce de convenance, lance du cocur même de Lon-<lb/>dres un manifeste qui ne cache pas le bui qu'il se propose<lb/>de révolutionner l'Europe. Certes, la mesure adoptée vis à-<lb/>vis des réfugiés portugais est la plus donce qu'on puisse</p>
+        <p><lb/>voulaient qu'un changement de suecession, et que l'objet<lb/>qu'ils avaient en vue n'entraînait nécessairement pas après<lb/>lui d'affreuses atrocités. Mais, dans le cas de ceux qu'on<lb/>peut regarder comme étant représentés par Ledru-Rollin,<lb/>Mazzini et Kossuth, on ne peut offrir la même excuse en<lb/>leur faveur. Leur conduite passée ne saurait laisser aucun<lb/>doute sur leur conduite future. Les révolutionnaires d'Italie<lb/>De se font pas scrupule de recourir à l'assassinat; la fin<lb/>tragique du comte Rossi en est la preuve. Les perturbateurs<lb/>de la France ont trop récemment, et d'une manière trop<lb/>infâme, apparu au monde, pour qu'il soit besoin de s'édifier<lb/>sur la nature de leurs principes ou plutôt sur leur façon<lb/>d'agir; car le mot principe est tout-à-fait inapplicable.<lb/>Parmi les Hongrois, depuis même qu'ils se sont réfugiés<lb/>sur nos rivages, il y a eu des faiis qui prouvent qu'aucun<lb/>scrupule ne les arrête pour atteindre leur but. Sous aucun<lb/>rapport donc, soit de qualités personnelles, soit de mérite<lb/>publie, ces hommes n'ont le droit d'étre traités avec<lb/>plus d'égard que n'en a cu le duc de Wellington pour les</p>
+        <p><lb/>Nous avons déjà porté la tolérance jusqu'à ses dernières<lb/>limites. Kossuth a pu, sans nul autre empéchement, inocu-<lb/>ler ses doctrines à une multitude d'Anglais rassemblés au-<lb/>lour de lui. Les collègues ou les auxillaires de Ledru-Rollin<lb/>ont pu impunément prostituer la presse de Jersey à la pro-<lb/>propagation des plus grossiers mensonges, aux plus dégou-<lb/>tantes personnalités, et la justice n'a jamais empéché Maz-<lb/>zini d'écrire et d'imprimer à Londres ces proclamations<lb/>empoisonnées qui ont pour but la révolution, et pour con-</p>
+        <p><lb/>leux défenscur de l'hospitalité nationale ne pourrait s'op-<lb/>poser à une mesure que dictent les plus grands intérêts de<lb/>l'humanité. Nous ne voudrions livrer aucun homme à la<lb/><lb/>vindicte des lois ou aux rancunes d'un gouvernement. Né-<lb/>anmoins, dans un moment où la paix de l'Burope est déjà<lb/>ébranlée, où le peuple français se bat vaillamment còle?<lb/>côte avec nous pour l'indépendance des nations, nous n'a-<lb/>vons moralement ni politiquement le droit de permettre<lb/>qu'à la voix d'une fausse compassion l'Europe soit mise en<lb/>péril ou la France outragée. » P. extrait :J.-B.-Is. Vincent.</p>
+        <p><lb/>préciés, présente dans le Constitutionnel les considérations<lb/>suivantes, au point de vue des travaux à exécuter à la</p>
+        <p rend="labelled"><lb/>tares, dont la moitié est susceptible de recevoir de grandes<lb/>améliorations. Parmi les terres consacrées aux prairies,<lb/>aux céréales et même à la vigne, on compte au moins 7<lb/>millions d'hectares dont la nature trop compacte est un<lb/>obstacle à l'écoulement des eaux. Or, ces terres, beaucoup<lb/>trop humides, ne donnent que de faibles récoltes, qu'il se¬<lb/>rait facile d'accroître au moyen du drainage. Cette opéra-<lb/>Sion coûterait en moyenne 300 fr. par hectare, et souvent</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>européen, le Morning-Post exprime des pensées et des<lb/>vœux qui feraient croire que l'on comprend enfin en An¬<lb/>gleterre la nécessité de retirer toute espèce de protection<lb/><lb/>aux agitateurs qui menacent spécialemeni l'Italie. Voici</p>
+      </div>
+    </body>
+  </text>
+</TEI>

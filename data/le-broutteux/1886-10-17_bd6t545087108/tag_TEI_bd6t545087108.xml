@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545087108</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1886-10-17">1886</date>
+          <idno type="ARK">bd6t545087108</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545087108</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Numéro 221. (5 ANNÉE)</fw>
+        <fw type="runningTitle"><lb/>Un Numéro 10 Centimes.</fw>
+        <dateline><lb/>DIMANCHE 17 OCTOBRE 1886</dateline>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>BRо<lb/></ab>
+        <ab>
+          <stamp><lb/>ABONNEMENTS<lb/>payables d'avance<lb/>Un an...... 6.00<lb/>Gmois......3.00<lb/>Elranger, port en sus</stamp>
+        </ab>
+        <p rend="heading"><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING<lb/>Jules WATTEEUW, rue Desurmont 31</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <head><lb/>TOUR DE BABEL<lb/></head>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Les auteurs orientaux prétendent<lb/>que ce fut Nemrod qui la fit batir,<lb/>pour aller voir au ciel le Dieu que<lb/>prechait Abraham.</p>
+        <p><lb/>paraitrot qu'in est in train d'tirer<lb/>plans pou faire inne tour comme<lb/>mais in n'd'ara vu inne parelle.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Ch'n'étra po inne tour comme celle<lb/>Porcelaine, à Nankin, qui a neuf<lb/>hes et a coûté vingt millions.<lb/>est in certain A-yo qui l’a construt<lb/>an 833; ill' est tout in tchuffe et in<lb/>tcelaines de 5 couleurs: rouches,</p>
+        <p><lb/>ies, blanques, vertes et marronnes.<lb/>Ctour qu'in va faire n'ètra po non<lb/>comme l'Tour penchée de Pise. In<lb/>toudis : y cleine du côté qui va<lb/>mais cheulle tour ill' cleine<lb/>800 ans et n'a po acor tché, y<lb/>qui dittent qu'ill' a été construt<lb/>d'z'autes que ch'est par sute<lb/>boulemint d’terre: mais l’fin conte,<lb/>personne qui l’sait. Chin qui est<lb/>th'est qu’ill' cleine d'inne manire<lb/>abe, vu qu’sus 54 mètes d’hauteur<lb/>hant tcher in fil à plomb du haut<lb/>quate mètes de différince du<lb/>a tour; in v'la inne qu'ill' cleine,</p>
+        <p><lb/>ne va ersonner ni à l'tour des<lb/>Athènes, ni à l'tour de Cons-<milestone unit="column" n="2"/><lb/>tance, ni à l’célèbre tour de Asmelli à<lb/>Bologne, si belle et si haute.</p>
+        <p><lb/>Ill' ne tra po triste comme l'tour des<lb/>crânes, élevé pa les turcs in 1810,<lb/>inveuc les têtes des Serbes.</p>
+        <p><lb/>Ill' tra gramint pus haute, l'double<lb/>pus haute que l’cathédrale de Cologne<lb/>qui a 159 mètes d'hauteur; que les<lb/>Pyramides d’Egypte qui ont 146 mè-<lb/>tes; ni de l'cathédrale de Vienne, in<lb/>Autriche, et d’z’autes et acor d’z’autes.</p>
+        <p><lb/>L'nouvelle tour qu'in va faire étra<lb/>construte pou 1889, à l’exposition,<lb/>d’après l'plan d'Monsi Eiffel, qui n’va<lb/><lb/>po faire intrer d’vin inne seule brique,<lb/>ni in bac de morti; ill' tra tout in fer, à,<lb/>tros chints mètes d'hauteur!</p>
+        <p><lb/>A vous motte!</p>
+        <p><lb/>Je n'd’attinds qui dittent :</p>
+        <p><lb/>Ch'n'tra toudis po mi qui grippera<lb/>l'z'émontés pou aller vir au coupet.</p>
+        <p><lb/>Bé. vous n’arez po b’son d'faire<lb/>aller vous djampes. Y ara d'z'ascen-<lb/>soirs in bas, qu’vous s’assirez sur inne<lb/>selle et pus houp! vous v’la inlevé<lb/>Somme in parachuc. Sti qui n’aimera<lb/>po d’aller in ascensoir, y prindra l'train;<lb/>y ara in p'tit qu’min d'fer funiculaire.</p>
+        <p><lb/>Quo qu’ch’est qu’te rincontes Brout-<lb/>teux? in qu’min d'fer vin inne tour<lb/>ronte.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Ill' n'étra po ronte, machés têtes que<lb/>vous êtes, pusqu’ill' va ête batie com-<lb/>me inne pyramide inveuc quate mon-<milestone unit="column" n="3"/><lb/>tants écartés du bas à chint mêtres de<lb/>distance</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Et tchi qui tra matte, in route, y<lb/>pora s'arrèter à 70 mètes d’hauteur<lb/>du qui pora boire inne chope au res-<lb/>taurant, accouter in concert, alleumer<lb/>s'pipétte à l'vaclette et s'faire condure<lb/>au coupet du qui verra, si y a acor ses<lb/>is d'tchinze ans, à 420 kilomètes d'é-<lb/><lb/>tindue!!</p>
+        <p><lb/>In wettant inveuc des boinnés leunet-<lb/>tes in verra l’clotchi Saint-Quertoffe de<lb/>Tourco, mais y paraîtrot qu’pou cha<lb/>y fora des boinnés leunettes.</p>
+        <p><lb/>Mais qu'cha va coûter des doupes<lb/>inne machine essin! Y a des gins qui<lb/>vont dire : y vont s'mette a l'brenne<lb/>d'faire inne erterprise parelle.</p>
+        <p><lb/>Cha y est seûr que ch'n’étra po inveuc<lb/>six doupes qui verront l'jeu, mais<lb/>n'importe, qui a d'ja des masses de<lb/>Parisiens qui ont d’mandé au direc-<lb/>teur de l’exposition, l’interprisse de<lb/>l'tour pou faire gripper les gins, et<lb/>y ont offert des sommes élormes.</p>
+        <p><lb/>Et pus y n’vous faut po croire que<lb/>tchan qu’l’Exposition étra oute qu’in<lb/><lb/>va l'démolir !... nin, non ; y paraitrot,<lb/>qu’cha va rester pou d’z’observations<lb/><lb/>estratégiques in cas djerre qu’in pora<lb/>observer les mouvemints de l’z’enne-<lb/>mis.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Pou des communications pa l'télé-<lb/>grafe optique, pou d’z'observations</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_fr_0.8">
+        <head><lb/>L'AUBERGISSE</head>
+        <head><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL</head>
+        <head><lb/>DE LA BROUETTE</head>
+        <p rend="styled"><lb/>Agence à raques.</p>
+        <figure/>
+        <p rend="heading"><lb/>Paris, 13 Octobre 1886.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Aux interpellations que nous avions men-<lb/>tionnés, il faut ajouter celle d’un député<lb/>concernant le monopole sur la vente des<lb/>marrons et des pommes de terre frites.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Le ministre du commerce prendra la parole.</p>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>COOKTEBOS.<lb/>météoroliques, astrolomiques, élec-<lb/>triques, scientifiques et tout la bouti-<lb/>que.</ab>
+        <p><lb/>In parle d'éclairer inne partie d'la<lb/>capitale au moïé d'cheulle tour.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Vous veyi ben qui n’tront po a<lb/>l’brenne inveuc leu z’interprisse, ené ?</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>D'après eusses, les savants, inne<lb/>tour de parelle élévation porot rinte<lb/>des serviches fort grands, autant à<lb/>l'industrie qu'a l’sienche. In cas qu’in<lb/>vernerot, pa la djerre ou auter cose à<lb/><lb/>supprimer les fils télegraphiques, in<lb/>porot corresponte inveuc cheulle tour<lb/>de Paris à Rouen rin qu’pa l’tél égraphe<lb/>optique.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Infin, vous allez dire : pou mi ch'est<lb/>nin possibe ; in n’arrivera jomais a<lb/>construre inne tour parelle, d’abord<lb/>vous l'dites vous mème ch’est inne<lb/>tour de babel.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Ch'est la vérité; j'dis inne tour de<lb/>babel pa rapport qu’in y attindra, la,<lb/>à l’exposition, parler tous les lanques<lb/>du monte, et qu’d’in aute côté ch’est<lb/>l’interprisse l’pus hardie qu’les ingé-<lb/>nieurs et architectes ont jomais éprou¬<lb/>vé, comme élévation d'monumint.<lb/></p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Bah ! j'leu souhaite boinne réussite.<lb/>Et l'broutteux a l’espoir qu’in 1889, y<lb/>ara lplaiji d’annonchi l'succès d'l'in-<lb/>terprisse.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Quo qu’vous in pinsez?</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Je vous prie de ne plus recommencer vos<lb/>bétises. ce n'est pas pour rire.</p>
+        <ab type="head"><lb/>L'POLICEMEN</ab>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_frp_0.6"><lb/>Aoh ! no, cè n’est pas po ri.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>L'pori? vus volez vir faire l'pori comme<lb/>vous n’l'avez jomais vu? ébé, le v’la.</p>
+        <p rend="styled" ana="#zabanshenas_nrm_0.7"><lb/>Y prind s'n'ervanche et y saute sus llit, y met<lb/>s'téte sus l'payasse et élèfe ses pids in air.</p>
+        <ab type="head"><lb/>L'AUBERGISSE</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Mais en voila un drôle de coco!</p>
+        <ab type="head"><lb/>LPOLICEMEN</ab>
+        <p><lb/>Aoh !yes, dróle beaucoup coco.</p>
+        <ab type="head"><lb/>RIGAUBERT (s’tête in bas)</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>J'vos tout à l'ing'vers comme j'sus chi :<lb/>jvos l'pompi s’tête in bas, y est acor pus laid<lb/>essin, j'vos les hommes et les femmes qui<lb/>rittent comme d'z’inochints qui sont, euch teur<lb/>j'vas faire l’tchuberlire à l'ing'vers, et a l'in-<lb/>drot (et le v'la qui bondil vin l'lit in s'roulant in<lb/>s'jettant ses djampes' in air.).</p>
+        <ab type="head"><lb/>L'AUBERGISSE</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>En voila assez, Monsieur, arrêtez... cessez<lb/>vos plaisanteries.</p>
+        <ab type="head"><lb/>RIGAUBERT (y continue)</ab>
+        <p rend="styled" ana="#zabanshenas_frp_0.7"><lb/>Allez... houp, çà ça... allez houp! allez<lb/>houp ! (y inroule sés djampes vin les rideux, l'au-<lb/>Vergisse l'attrape, y tire d’sus, Rigaubert y s'débat<lb/><lb/>là d'vin comme in pourcheu vin in sac, si ben<lb/>qu’patatrac, l'ciel de lit y tcié du plafond et y couvert<lb/>Rigaubert et l'aubergisse qui crie et qui fait in vie du<lb/>diabe. In finit pa les tirer hors.</p>
+        <ab type="head"><lb/>L'AUBERGISSE (in colère)</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Mais c'est un fou ! c'est un fou ! je ne veux<lb/>pas loger un être pareil.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Mi, in fou? je n'sus po pus bète que vous.<lb/>Cha peut atriver à tertus cha, si vous machin<lb/>qui est là au plafond y arot t'nu pus fort, y<lb/>n'trot po cassè, y trot acor là, y m'a tché sus<lb/>l'tête que je n'd'ai chi in bourcheu !</p>
+        <ab type="head"><lb/>L'AUBERGISSÉ</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Il est trop tard, maintenant, pour vous mettre<lb/>dehors.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Je vais vous donner une autre chambre, en<lb/>face de la mienne, et demain matin je vous<lb/>prie de déguerpir, entendez-vous? Je ne loge<lb/>pas des ſous dans ma maison. (y s'in vont).</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Ainsi-soit-il!</p>
+        <ab type="head"><lb/>L'AUBERGISSE</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Tenez, voilà votre chambre. (y s'in va).</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Bonsoir et la bonne nut. (y s'désbabille et y<lb/>s'couche; mais po molé d'dormir, y s’ertourne, y<lb/>s'ratourne, tant qu’à la fin y attind sonner inne<lb/>heure à nut, y s’évelle et y dit: lin, l'aubergisse,<lb/>j'm’in va li faire vir que j'n'ai po méchant tchœur,<lb/>j'm’in vas li parler. Y saute jus d'sin lit, y overt<lb/>Pl'porte à l'brenne et y s'in va butchi à lporte in face,<lb/>y crie: Monsi....</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7">
+        <ab><milestone unit="column" n="1"/><lb/>L'AUBERGISSE</ab>
+        <ab type="head"><lb/>L'GARCHON RIGAUBERT</ab>
+        <p rend="labelled"><lb/>(Suite:)</p>
+        <p><lb/>Ah ! mais, je n'aime pas des plaisanteries<lb/><lb/>pareilles; vous criez: au feu ! et mettez en émoi<lb/>tout mon personnel.</p>
+        <ab type="head"><lb/>RIGAUBERT (in riant)</ab>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Pouquo qu'vous dites de v'nir m'laver et<lb/>qui n'a po d'eu ? vous êtes acor l'pus hard de<lb/>l'boite, vus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_nrm_0.8">
+        <head><lb/>BROUETTE LOCALE</head>
+        <p><lb/>In a perdu: in bracelet d'argint, Dimanche<lb/>passé 8 jours, pindant l'procession, récom-<lb/>pinse a tchi qui l'erportera au Broutteux.</p>
+        <p><lb/>In a treuvé: inne tchaine de monte in nickel<lb/>et in écourcheu blanc.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <ab><milestone unit="column" n="2"/><lb/>Je n'sais po, mais in m'a dit qui n'd'avot i</ab>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <figure/>
+        <p rend="labelled"><lb/>PÉCHE MIRACULEUSE. In n'a po aC0<lb/>vindu tout l'pichon de l'Pèche miraculeus<lb/>qui a été faite y a tros s'maines. Vous n'd'ave<lb/>attindu parler, y est ben seûr?</p>
+        <p><lb/>In homme y avot l'invie d'aller pétchi<lb/>Malhureusemint y n’avot ni filets, ni fossé,<lb/>y n’savot po du aller.</p>
+        <p><lb/>Yrinconte sin conte a in Monsi du cot<lb/>d'Pecq qui li offert inne pêche réservée.</p>
+        <p><lb/>Faut po d'mander, éné, si l'amateur li<lb/>payi inne boinne chope pou l'ermerci, ené</p>
+        <p><lb/>Ah ! mais, adan, y faulot trouver in filet<lb/>In ertourne Tourco et Roubaix, tant qu'a<lb/>fin in treufe in filet. Saclé vingt non a<lb/>quisse ! tcheu partie d'pèche qu'in va faire</p>
+        <p><lb/>In invite d'z'amisses, in attelle in camion<lb/>deux gu’veux, in met sus l'camion des grane<lb/>tchuvis pou mette l'pichon d'vin, in n'du<lb/>promet deux tulogs a sti chi, inne dijaine <lb/>bellés andjilles a in aute, in promet des b<lb/>chets à s'femme, et l'z'évla invo pou la péche</p>
+        <p><lb/>Allez ! hue !</p>
+        <p><lb/>Les gins d'Pecq et de l'z'invirons y dijeo<lb/>tent in les veyant: Ah ! cheulle fos chi<lb/>n'ara pus d'pichon vin l'rivire y vont to<lb/>saccagi, chés matins la. Ah ! mais, parlez d'i<lb/>Plan: in arrivant la in leu dit qu'l'homm<lb/>qui leu z'a promis inne pêche réservée <lb/>d'eusses, que si y veuttent avoir du pichon)<lb/>faura cachi d’in aute côté.</p>
+        <p><lb/>Y s'in vont inveuc l'camion, les deuxs<lb/>gu'veux, les tchuvis et tous les pétcheux,<lb/>inne paire de lieues d'la, mais in leu z'm<lb/>pêche de pétchi.</p>
+        <p><lb/>Vous l'z'ari vu ervenir au brin soir, tertus.<lb/>guerlottant sus l'camion, wettant les tchu.<lb/>vis... vudes... bertonnant l'in sus l'aute</p>
+        <p><lb/>Tcheu belle réception qu’in leu z'a fait au<lb/>café d'fo, a mou Bonte, chez Duffot, che<lb/>Leduc inveuc tout leus pichons.</p>
+        <p><lb/>qui avot pris du blanc chuc inveuc, pou<lb/>mette vin l'djeule des brochets pou les com<lb/>server</p>
+        <p ana="#swadesh-fr_poit-1241_0.5 #zabanshenas_wln_0.8"><lb/>T'aras l'boutchet, saite, ti, copagnon.</p>
+        <p rend="styled"><lb/>In atlind l grosse voisse d P'aubergisse qui s' révelle<lb/>comme tout saisie et qui crie: hein ! hein?</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Vous avez donné à mingi à vos glaines,<lb/>Monsi?</p>
+        <ab><lb/>(A suivre)</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9">
+        <head><lb/>tel PÈRE tEl GARCHOn<lb/></head>
+        <p><lb/>In dit souvint: tel père tel garchov<lb/>arriſte alfos qu'ch'est la vérité. Pire-Lou<lb/>qui n'a po invinté la poude, y pourmémt</p>
+      </div>
+    </body>
+  </text>
+</TEI>

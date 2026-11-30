@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9605835s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1926-03-01">1926</date>
+          <idno type="ARK">bpt6k9605835s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9605835s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.1"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pap_0.8"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div type="article" ana="#swadesh-fr_bour-1247_0.1 #zabanshenas_frp_0.5">
+        <div ana="#swadesh-fr_fr_0.9">
+          <pb facs="0001.xml"/>
+          <fw type="runningTitle"><lb/>NOUVELLE SÉRIE MENSUELLE No 81</fw>
+          <dateline><lb/>MARS 1926</dateline>
+          <ab ana="#zabanshenas_pap_0.8"><lb/>Que bufo un cop cado mes<lb/>ORGANE DE LA SOCIÉTÉ<lb/>TOULOUSAINS DE TOULOUSE</ab>
+          <lg>
+            <l><lb/>Carnabal dambe la moulhé</l>
+            <l><lb/>Pascos dambe lou curé.</l>
+          </lg>
+          <p rend="labelled"><lb/>SAMEDI 20 MARS, , à 20 heures 45, au siège social, 6, Rue Saint-<lb/>Jean, près les Carmes.</p>
+          <p><lb/>CONFÉRENCE DE M. JEAN DÉSARNAUTS, aVocat, docteur en droit:</p>
+          <list>
+            <item>Un martyr des libertés provinciales : le duc de Montmorency.</item>
+          </list>
+          <lg ana="#swadesh-fr_poit-1241_0.7">
+            <l><lb/>DIMANCHE 21 MARS, VISITE DE L’OBSERVATOIRE SOuS la direction</l>
+            <l><lb/>de M. ROSSARD, astronome.</l>
+          </lg>
+          <p ana="#zabanshenas_pica-1241_0.6"><lb/>Rendez-vous à l'Observatoire à 10 heures du matin.</p>
+          <figure type="decoration"/>
+          <p rend="heading"><lb/>La Vie de la Société</p>
+          <p rend="heading"><lb/>RÉUNIONS</p>
+          <list>
+            <item>27 Février 1926- Présidence de M. J. R. de Brousse.</item>
+          </list>
+          <p><lb/>Il est procédé aux élections statutaires.</p>
+          <p rend="labelled"><lb/>M. Jules Chalande, vice-président, et M. Saint-Raymond,<lb/>archiviste, sont maintenus dans leurs fonctions. Deux membres du<lb/>bureau démissionnaires, M.M. Maurice Boyé et Lucien Dumas, sont<lb/>remplacés par M. André Laurent, secrétaire-adjoint et M. Jean<lb/>Berniès, trésorier adjoint. M.M. Puntous, Roucolle, Gantié et<lb/>Schwab, membres sortants du conseil d’administration sont main-<fw type="digitisation-artefact"><lb/>abn./Ascation Toulousa<lb/></fw></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

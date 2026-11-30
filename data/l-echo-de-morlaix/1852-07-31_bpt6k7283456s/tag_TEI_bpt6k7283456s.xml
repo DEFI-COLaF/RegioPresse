@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283456s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1852-07-31">1852</date>
+          <idno type="ARK">bpt6k7283456s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283456s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>QUATORZIEME ANNÉE. — No 31</fw>
+        <dateline><lb/>SAMEDI 31 JUILLET 1852.</dateline>
+        <ab><milestone unit="column" n="1"/><lb/>2. Refecture<lb/> l A d , te,</ab>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE D'ANNONC</p>
+        <ab><lb/>aaricoles, et les Avis disera.</ab>
+        <p rend="styled"><lb/>e c. par la poste. — Les lettres, les paquets et P'argent<lb/>l'Eche parait le ssmedi de chaque<lb/>On sabonne et on regoit les annonces pour notre journal à Faris, ree<lb/>uneur-libraire, à MotlaisPinister<lb/>lmp<lb/>Notre-hame des-Fictoires, 23, a COfice correspondance Lasotiar et C., et a C'Agence des P'euittee polttiquee, Diterteur M. Havas, 3, roe Jean-Jarques-Rousseau; dans les departemenis, ches<lb/>les Libraires et ches les Directeurs des postes. — Prix d'inseriion: 25 centimes la ligne.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>AVIS ET PAITS DIVERS.</head>
+        <p rend="labelled"><lb/>- Indication du contingent assigné à chaque can-<lb/>ton de P'arrondissement de Morlaix, et du dernier nu-<lb/>mèro compris définitivement dans ce contingent, pour</p>
+        <p rend="structured"><lb/>Landivisiau, 40, 77. — Lanmeur, 47, 92. — Mor¬<lb/>laix, 17, 88. — Plouescat, 31, 62. — Plonigneau, 45,<lb/>90. — Plouzévédé, 43, 79. — Saint-Pol, 51, 81. —<lb/>Saint-Thégonec, 33, 73. — Sizun, 26, 31. — Taulè,</p>
+        <p rend="labelled"><lb/>— Messieurs les sociétaires qui compossient le corps<lb/>de musique de la garde nationale, invités, au nom de<lb/>la Commission des Régates, par M. le Maire de Ros-<lb/>coff, s'y rendront demain dimanche.</p>
+        <p><lb/>La commission des Régates, a mis, dans cette inten-<lb/>tion, des voitures à la disposition de MM. les musiciens.</p>
+        <p rend="labelled"><lb/>— Par décret du 10 julllet courant, M. Bizien<lb/>LE CAUS a été nommé Huissier près le Tribunal<lb/>civil de Morlaix, en remplacement de M. Jean-Fran.<lb/>çois-Marie CABON, décedé.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>— A l'occasion de l'instaltation du Tribunal de Com-<lb/>merce, qui a eu lieu le 26 de ce mois, M. Ch* Homon,<lb/>Prèsident de ce Tribunal, a prononcé un discours que<lb/>ses collègues nous prient de publier dans notre feuille.</p>
+        <p><lb/>Le Tribunal de Commeree vient d'etre complétement renouvele<lb/>en vertu d'un decret du Prince-Président de la République, fai-<lb/>sant retour à la législation de 1807 et à celle de 1810, reiatives à<lb/>l'organisation des Tribunaux consulaires.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Les membres elus ent été institués par le chef de l'Erat et ils<lb/>ont prètè serment vis-a-vis du Tribunal de premiète insiance de<lb/>cette ville, delegué, à cet effet, par la cour d'appel de Rennes.</p>
+        <p><lb/>Il ne reste donc plus qu'à proceder à l'installaton du Tribunal,<lb/>pour que chacun de nous oecupe le siege auquel il a été appele<lb/>par la confiance des notables commerçanis de l'arrondissement</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Qu'il nous soit permis, messieurs et chers collegues, de pro-<lb/>ceder à cette installation, en diant quelques mots dans l'interét</p>
+        <p><lb/>Deus des membres elus ent, à noire grand regtei, persiste dans<lb/>leur refus d'acrepirr les fonetions de juge, ee qui doanera lieu á<lb/>une nouvelle election, que nous evons déjà provoquée au nom</p>
+        <p><lb/>di nous venons d'exprimer un sentiment de regret, nous en<lb/>avons un tout coniraire à manifester, c'est celui de la satisfaction<lb/>que nous eprousons de nous rritouter avec d'anciens collegues<lb/>dont l'esperience et les lumiétes ne nous fetoni jamais detaut.<lb/>Parmi les suppléanis juges nous compions quelques hommes nou¬<lb/>vesur mais pleins de rele et disposes à acquerir f'esperience de<lb/>leurs devanciets, que ces collegues se penetrent bien qu'ils de-<lb/>vront uu jour nous remplacer dans les fonctions de juge, et<lb/>qu'ils me permettent de les inviter non-seulement à suppleer un<lb/>juge empeche ou absent, mais encore à suivte, autant qu'ils le<lb/>pourront, les travaux du Tribunal. D'apres les lois des 27 ventese<lb/>an VIII et 20 avr I 1810. les suppleanis peuvent assister à ioutes<lb/>les audie ces, quoique les juges titulaires soient en nombre suffi-<lb/>sant pour rendre les jugemenis, et même dans ce cas la loi leur<lb/>accorde vois consultatire. Cestfainsi que l'on se prépare à re-<lb/>bausser de plus en plus l'uudite d'une institution qui offre P'avan.<lb/>tage de se faire juger par ses paits. prompiement et avee le moins<lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>La justice consulaire date dejà de pris de trois siécles da s<lb/>noire ville, puisqu'il nous est appris que par lettres patentes du<lb/>roi Charles IX, en 1566, permission fut octrogee aut 50 marchands<lb/>les plus notables de nommer trois des leurs pout connoitre des<lb/>dilferenis et procs entre commetanis.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>l'eu de villes jouissaient alors de cete facolté, mais peu de<lb/>villes sussi étaient plus commerçanies que celle de Siorlais. Cette<lb/>juridiction speciale pour notre commerce tequt une nouvelle con¬<lb/>secration par les ordonnance et loi de 1673 et 1790. et enfin par<lb/>la lor de 1807 sistuant, d'une manière définitire, sur f'organisation</p>
+        <p><lb/>Ceu la un souven e précienr, qui doit escher notte séle et celui<lb/>des confréres appeles à nons succeder.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Cependant, messieurs, dans un moment récent de erise, platee<lb/>sociale que politique, et qui menaqait l'organisation entiere de la<lb/>justire, l'esistenre de plusieurs tribunsur de rommeree, au nom-<lb/>bre desquels celui de Morlais, fot compromise; mais de tous cótés<lb/>s'élevérent des réelamations contre cet esprit destructeur d'une<lb/>jaridietion dent la nécessité avait ete reconnue depuis 1309, et<lb/>qui fat régularisee et étendue en 1363 sous le ministère du cé-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>L'on semblait, dans ce moment de crise, attacher quelque im.<lb/>portance au nombre des causes que tel ou tel tribunal avait e<lb/>juger, comme si souveni le nombre des causes ne dependait pos<lb/>de l'esprit des habitants. L'on oubliait que bien que le juge ne<lb/>lorsque les parties dissidentes prennent l'engagement formel de<lb/>«'en rapporter entièrement à sa decision, de terminer sans frais</p>
+        <p><lb/>Morlaix était il dechu de son ancien rang commercial? Non,<lb/>sans doute; et déjà la subatitution d'une chambre de commeree,<lb/>en décembre 1833. à son ancicone chambre consultative des aris<lb/>et métiers, lournis sit une preuve du contraire.</p>
+        <p><lb/>Morlaix est toujours le premier port d'exportation du Finistère;<lb/>si des révelutions industrielles ont apporte des modificstions dans<lb/>la nature des produits qu'il exporte, les changements qui se sont<lb/>opéres ont même constitué des elements plus nombreux en faveur<lb/>du commerce maritime. La moyeune de la deruière quinquen.<lb/>nale, seit celle de 1846 à 1859, attribue à l'arrondissement de<lb/>Moriaix un mouvement de 71,420 tonneaux avec 50,665 tenncaux<lb/>de marchandises; Morlaix entre dars ee chiffre pour 47,156 ton-<lb/>neaur et 40,177 tonnesur de marchandises, qui, pour celles en¬<lb/>portees, représentent 19,331 tonnesur.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Enfin, le mouvement purement commerrial et industriel, sans<lb/>à plus de 20 millions de francs. Nous nous arrétons ici, messicurs,<lb/>car nous ne voulons pas vous faliguer. Nous avons teou seule-<lb/>ment à faire ressortir l'importance de l'arrondissement de voire<lb/>ressort, qui cependant n'a présenté en moyenne, depois 3 ans,<lb/>que 68 aflaires 4 juger. Circonstance beureuse, 4 notre sens,<fw type="digitisation-artefact"><lb/>veur/Bièqe noe eFce</fw></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>départemental aans chacun des départements de la<lb/>fets journaiers des evénements atmosphériques sur</ab>
+        <p><lb/>« des créations et des améliorations de prairies natu¬<lb/>» relles, des dessèchements, des dèfrichements et de<lb/>« la mise en culture des terrains mouillés à émana¬<lb/>» tions fetides et pestilentielles, il soit accorde, par les<lb/>» avis des comices, des primes et des distinctions à<lb/>» ceux de ces cultivateurs qui auront le plus contribué<lb/>« à ces améliorations, et que le gouvernement et le<lb/>» département pourvoient, par des subventions en<lb/>» argent, á ces sortes d'encouragements.»<lb/>§7. — Du besoin d'établir, en 1832, un agronome</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Nous venons de démontrer d'une manière péremp-<lb/>toire, du moins nous le pensons, qu'il est impossible<lb/>d'obteuir, en Basse-Bretagne, un hon système général<lb/>d'assainissement des terres mouillées insalubres, et<lb/>d'irrigations de prairies naturelles, si, préalablement,<lb/>une étude sérieuse n'a étè faite sur les lieux mèmes, des<lb/><lb/>moyens à employer pour assainir et irriguer dans<lb/>chaque localité, par un agronome qui ait la connais-<lb/>sance parfaite de ces localitès, et qui, par la pratique<lb/>de l'agriculture locale, en connaisse les besoins et</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Dans notre paragraphe sur le besoin de donner une<lb/>bonne institution aux comices, nous avons auss<lb/>prouvè que ces réunions agricoles ne pourront avoir<lb/>toutes de l'activité et de la prépondérance, qu'autant<lb/>qu'elles soient visitées, au moins une fois par an,<lb/>par un agent de l'administration départementale (un<lb/>agriculteur pratique) qui exciterait leur émulation,<lb/>recueillerait leurs réclamations, et les entretiendrait<lb/>de la sollicitude du gouvernement pour les succès et</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Il nous reste à faire connaitre combien l'institution<lb/>d'un agent de l'agriculture, choisi par l'administra-<lb/>tion publique, dans chaque département, serait, nous<lb/>ne dirons pas utile, mais nécessaire, pour donner au<lb/>gouvernement : 1o des renseignements statistiques de<lb/>tous genres, principalement ceux qui ont pour objet<lb/>la question si importante des subsistances, qu'il n'a<lb/>reçus jusqu'ici, malgrè tous les efforts de l'adminis-<lb/>tration départementale, que d'une manière incom-<lb/>plète et souvent erronèe; 2 l'assurance que les sacri-<lb/><lb/>fices en argent qu'il fait tous les ans pour encourager<lb/>l'agriculture et la faire progresser, a reçu le meilleur<lb/><lb/>emploi possible, ce qui aussi n'a pas eu lieu jusqu'ici.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>La question de l'assurance de l'alimentation première<lb/>de tout le peuple est l'objet de la sollicitude constante du<lb/>gouvernement français : tous les 3 mois il se fait rendre<lb/>compte par l'administration dèpartementale, de l'é-<lb/>tat de la germination, de la vègétation, de la florai¬<lb/>son et de la récolte des principaux produits de la<lb/>terre ; mais les administrateurs chargès de cette<lb/>besogne ne sont pas agriculteurs, et le seraient-ils,<lb/>ils ne peuvent dans leurs bureaux suivre les ef-<lb/>la récolte; de sorte que malgré toutes les précau¬<lb/>tions qu'ils prennent pour être bien renseignés par<lb/>des tiers, le rapport trimestriel qu'ils font de l'etat<lb/>des récoltes n'est pas le résultat de cette unité d'ob-<lb/>servations qui éclaire toujours mieux que le résumé<lb/><lb/>d'opinions souvent contradictoires.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Il est évident que le gouvernement serait mieux<lb/>renscigné sur la question des subsistances, si l'ad-<lb/>ministration départementale qui lui fournit ces ren-<lb/>seignements avait un agent spécial, un agronome qui<lb/>parcourerait le département tous les trois mois, et<lb/>—<lb/>qui, étant un homme du mêtier et du pays, dirait<lb/>ce qu'il a vu et ce qu'il a recueilli de ses collègues</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Les comices, et en général toutes les réunions agri-<lb/>coles, demandent avec instance, et avec raison, que<lb/>Je gouvernement augmente les subsides en argent<lb/>qu'il accorde tous les ans comme encouragement à<lb/>l'agriculture, et en effet, l'agriculture, surtout depuis<lb/>la révolution de 1818, est de toutes les industries celle<lb/>qui a le plus de besoin d'être protégée et encouragée.<lb/></p>
+        <p><lb/>Ils demandent aussi, arec raison, qu'on leur laisse<lb/>la libre disposition de l'argent qu'on leur donne pour<lb/>stimuler les améliorations agricoles et pousser au<lb/>progrès, dans leur circonscription respective, parce<lb/>qu'il est évident qu'ils connaissent mieux qu'on ne le<lb/>connait à Paris les branches de l'industrie agricole de<lb/>leurs localitès qu'on peut am</p>
+      </div>
+    </body>
+  </text>
+</TEI>

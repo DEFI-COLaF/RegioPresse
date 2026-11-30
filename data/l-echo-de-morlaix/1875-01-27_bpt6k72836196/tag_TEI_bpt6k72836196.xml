@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72836196</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-01-27">1875</date>
+          <idno type="ARK">bpt6k72836196</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72836196</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.9"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>37e Année. — No 7.</fw>
+        <dateline><lb/>27 Janvier 1875</dateline>
+        <ab ana="#zabanshenas_fr_0.7"><milestone unit="column" n="3"/><lb/>Tout ce qui concerne l'Administration du Journal</ab>
+        <p rend="heading" ana="#swadesh-fr_pica-1241_0.5"><milestone unit="column" n="1"/><lb/>UN NUMÉRO: 10 CENTIMES<lb/>Morlaix<lb/>ch</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>SANAL POLITIQUE</p>
+        <p rend="heading"><lb/>Les Abonnements partent des !" et 15 de chaque mois. — On reçoit les Annonces chez MM. HAvAs, LAFFITE, BULLIEa et Cr, Place de la Bourse, 8, à Paris.</p>
+        <figure type="table"/>
+        <p rend="styled" ana="#zabanshenas_wln_0.6"><lb/>doit être adressé à M. HXASE.E, directeur -Gérant,</p>
+        <figure type="table"/>
+        <p rend="heading" ana="#zabanshenas_fr_0.7"><lb/>Tout ce qui concerne la Rédaction du Journal</p>
+        <p rend="styled" ana="#zabanshenas_wln_0.7"><lb/>doit être adressé À M. EWJXEL., Rédacteur en chef,</p>
+        <p rend="styled"><lb/>snivanis, équivandre à un nEL</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.<lb/>oliberuojets de loi r<lb/>Luisation des pouvoirs pu</p>
+      </div>
+      <div type="article-continued">
+        <p><lb/>dicm<lb/><lb/>&amp; légitmistes et 21 bonapartistes.</p>
+        <p><lb/>contre la deuxième délibération,<lb/><lb/></p>
+        <p><lb/><lb/><lb/>noté avee la majorité. Nous citerons</p>
+        <p><lb/>Chavassien, Chevandier, Denfert, Ganault,<lb/>Gaudy, Jacques, Lafon de Fongautler, Lant<lb/>phonse Picard et Turigny. Total,</p>
+        <p><lb/>Les légitimistes et les bonapartistes se<lb/>ont également divisés. Nous ferons remar¬<lb/>nejorité, Hgurent des députés tels que MM<lb/>de Castellane et de Larcy qui ont pris une<lb/>part prèpondérante au vote du 6 janvier<lb/>a dù être suivis par un certain nombre de<lb/>deurs collègues, dont nous ne chercherons<lb/>pas à retrouver les noms, le vote du 6 jan-<lb/>vier ayant eu lieu par assis et levé<lb/>pouvant fournir par cela mème d'indications</p>
+        <p><lb/>Les bonapartistes qui ont voté avec la ma¬<lb/>jorité sont au nombre de 10. Ce sont : MM.<lb/>André (Charente), Brame, Delisse-Engrand,<lb/>Gunive, Hamille Magne, Marchand, Marte-<lb/>On remarque parmi les 21 bonapartistes</p>
+        <p><lb/>qui ont voté contre la deuxième délibération<lb/>des députés qui jusqu'ici n'avaient pas en-<lb/>pore été ciassés officiellement dans<lb/>rMM. Pouyer-Quertier, Raoul Duval</p>
+        <p><lb/>Plusicurs légitimistes d'extrème droite<lb/>e sont abstenus: MM, de Douhet, Fresneau,<lb/>Kergarion, Amédée Lefebvre-Pontalis, de<lb/>de Puiberneau, de</p>
+        <p ana="#zabanshenas_lin_0.9"><lb/> e omaga une commiscon<lb/>La Roncière Le Noury<lb/><lb/>à la République; M. Jules Pavre la relevé,<lb/>et il a fait, par voie de représailles, le<lb/>qui ont soulevé la droite.dans des termes</p>
+        <p><lb/>Le passé a été évoqué, non pour les<lb/>leçons qu'il contient, mais pour les pas-<lb/>sions et les colères qu'il peut réveiller dans</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Que condlure de ces deux journées?</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>C'est que la conjonction des centres,<lb/>sur laquelle on s'obstinait à bâtir des chi¬<lb/>mères, est devenue plus que jamais impos-<lb/>sible; un abime sépare aujourd'hui les<lb/>répubitietins moderés des monarchistes</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>C'est que le Septennat n'est plus loyale-<lb/>ment défendu que par les républicains,<lb/>qui ne l'ont pas voté, les royalistes l'ayant<lb/>abandonné du jour ou ils ont vu en lui un<lb/>obstacie au lieu d’un moyen, et les or¬<lb/>léanistes ne le soutenant que pour l'ab-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Cest que le vote, par cette Assemblee<lb/>du septennat personnel (projet Ventavon)<lb/>n'est pas moins problématique que celui<lb/>du septennat républicain, proposition Ca-<lb/>Cest enfin qu'en présence du désarroi</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>des groupes parlementaires et des even¬<lb/>tualités auxquelles il pent ouvrir la porte,<lb/>nous avons plus que jamais besoin de comp-<lb/>ter sur la fermeté et la loyanté du prési-</p>
+        <p><lb/>Le cabinet démissionnaire ne s'est melé<lb/>que très-diseretement au débat ; il s'est<lb/>borné à demander, par l'organe de M. le<lb/>général de Chaband-Latour, ce qu'une<lb/>immense majorité était décidée à accorder:<lb/>le passage à la seconde délibération.</p>
+        <p><lb/>mencant, mais qui pourrait dire ou so<lb/>les vainqueurs de la journée?</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/><lb/>été rectilés) qu'elle passerait à une</p>
+        <ab><lb/>purce gallica.bnf.fr/ Bibliothèque nationale de Fra<lb/>la ligne, à la phase de stagnation chronique.</ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.8">
+        <p><lb/>Puisque la lumière ne peut se faire qu'au<lb/>prix de ces explosions, de ces déchirements,<lb/>de ces ruptures, nous nous inclinons devant<lb/>cette nécessité pénible; mais nous manque-<lb/>rions à notre devoir envers le public,<lb/>nous ne remontions pas à la cause première</p>
+        <p><lb/>Cette cause, elle est dans la voie fausse<lb/>où l'on s'est engagé et ou l'on s'est main-<lb/>tenu à l'aide de subtilités et d'équivoques.</p>
+        <p><lb/>Prise au dépourvu par l'avortement de<lb/>l'entreprise monarchique, la majorité a<lb/>voté, sans bien se rendre comple de co<lb/>qu'elle faisait, la loi du 20 novembre, con-<lb/>férant pour sept ans le pouvoir exécutif au<lb/>maréchal de Mac-Mahon, et elles'est engagée<lb/>à doter ce pouvoir d'institutions constitu-<lb/>tionnelles qui devaient être élaborées par<lb/>une nouvelle commission des Trente.<lb/></p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Est-ce que nous aurions eu la séance;<lb/>tamultueuse et passionuée d'aujourd'hui,<lb/>a ce moimunt chaque prti s'etait loyale-</p>
+        <p><lb/>Pourquoi M. de Carayon-Latour et M.<lb/>Lucien Brun n'ont-ils senti se réveiller<lb/>qu'après quatorre mois les scrupules dont<lb/>ils viennent de faire la confession publique?</p>
+        <p><lb/>Pourquoi M. de Broglie n'a-t-il pas ca-<lb/>ractérise alors, avec la lucidité parfaite<lb/>dont l'a félicité ironiquement aujourd'hui<lb/>M. Raoul Duval, le sens et la portée de la<lb/>loi dont il était le principal promoteur?</p>
+        <p><lb/>La trève décrétée dans ces conditions<lb/>n'a été qu'une préparation à la lutte. Et<lb/>cette fois la lutte se produit avec un double<lb/>caractère qu'elle n'avait pas encore affecté.<lb/>Tandis qu'entre les debris de la majorité<lb/>du 21 mai et du 20 novembre, elle se tra-<lb/>duit par des récriminations et des accusa-<lb/>tions de déloyauté, qui achèvent de désa-<lb/>gréger les pretendues fractions conserva-<lb/>trices, entre les partisans de la Monarchie<lb/>et les defenseurs de la République, elle<lb/>éclate amère, menacante, implacable.</p>
+        <p><lb/>M. de Carayon-Latour avait jeté le gant</p>
+        <p rend="heading"><lb/>Moriaix, le 27 Janvier 1875</p>
+        <figure type="decoration"/>
+        <p><lb/>Nous empruntons au journal La<lb/>France l'article qui suit sur l'impor-<lb/>tante séance du 22 à l'Assemblée na-</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>LES PARTIS A LA TRINUNE</p>
+        <p><lb/>Nous a<lb/>gouvernement de combat et des élections<lb/>de combat; nous venons d'avoir une séance</p>
+        <p><lb/>Les partis, comme nous le demandions,<lb/>sont montés à la tribune, mais au lieu d'y<lb/>porter les grandes thèses, les grands prin¬<lb/>cipes, qu'à d'autres époques les défenseurs<lb/>de la Monarchie ou de la République y ont<lb/>soutenus, ils y sont montés avec leurs ani-<lb/>mosités, leurs passions, leurs rancunes<lb/>ils se sont mutuellement renvoyé, en go<lb/>d'arguments, les souvenirs les plus doulo<lb/>reux et les invectives les plus sanglantes.</p>
+        <p><lb/>Faisons d'abord connaitre les résultat<lb/>t ation quie s'n déagécierons ensuite la</p>
+        <p><lb/>L'Assemblée a décidé, à la majorité de<lb/>557 voix contre 146, qu'elle passerait à la<lb/>seconde lecture du projet Ventavon. La<lb/>minorité des 146 se compose demembres de<lb/>l'extréme droite et de l'extrème gauche,<lb/>auxquels se sont joints quelques députés du<lb/>groupe de l'Appel au peuple.</p>
+        <p><lb/>L'Assemblée a retenu, en second lieu,<lb/>à son ordre du jour, le projet de loi sur le<lb/>sénat, dont la première delibération a été</p>
+        <p><lb/>Enfin, à la suite des projets sur l'organi-<lb/>sation des pouvoirs publies, elle a inscrit la<lb/>discussion des rapports sur le gouverne-<lb/><lb/>ment du i septembre, discussion qui nous<lb/>ménage quelques séances comme celles dont<lb/>nous avons cu le spectacle aujourd'hui.</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>C'est la crise aigué succédant, sur toute</p>
+      </div>
+    </body>
+  </text>
+</TEI>

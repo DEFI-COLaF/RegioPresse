@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9606593h</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1930-03-01">1930</date>
+          <idno type="ARK">bpt6k9606593h</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9606593h</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_roa-tara_0.7"><catDesc>Langue « roa-tara » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0002.xml"/>
+        <milestone unit="page" n="34"/>
+        <head><lb/>Le Désastre des Inondations</head>
+        <p rend="styled"><lb/>Notre premier mot, en tête de ce numéro de «L'Auta », doit être pour<lb/>porter l’expression de notre compassion et de notre affection à nos frères<lb/>occitans victimes du désastre qui a ravagé leurs cités et leurs champs,<lb/>anéanti leurs demeures et leurs biens et — ce qui, hélas! est irréparable —<lb/>emporté avec lui des vies humaines.</p>
+        <p><lb/>Toulouse, qui n’a pas oublié la terrible inondation de 1875 dont elle<lb/>jui victime, ni la promptitude et la générosité des secours qui lui furent alors<lb/>prodigués, se devait de donner l’exemple de la solidarité dans le malheur.<lb/>Le Conseil municipal l’a compris et, dans un geste devant lequel tout le<lb/>monde s'inclinera, a voté un crédit exceptionnel de cent mille francs, geste<lb/>qui en a entraîné d’autres, et, d’heure en heure, les municipalités de la<lb/>France entière prennent des décisions analogues.</p>
+        <p rend="labelled"><lb/>La Société des Toulousains de Toulouse a tenu, pour sa modeste part,<lb/>en regrettant que les charges qu’elle assume ne lui permettent pas de faire<lb/>davantage, à s’associer au grand courant de générosité publique qui s’est<lb/>manifesté dès la première heure et elle a fait parvenir à Monsieur le Préfet<lb/>de la Haute-Garonne, qui s’est chargé de centraliser les souscriptions orga¬<lb/>nisées dans la ville et dans le département, la somme de trois cents francs.</p>
+        <p rend="styled"><lb/>Quand le bilan de la catastrophe sera établi, nous l’étudierons attentive¬<lb/>ment, car il y aura lieu d’en tirer des conclusions aussi bien d'ordre na-<lb/>tional que d’ordre local. Pour le moment, une seule chose importe: venir<lb/>en aide à ceux qui souffrent, à ceux qui pleurent, à ceux qui ont tout perdu.<lb/>Nous ne doutons pas que nos adhérents aient déjà fait leur devoir et nous les<lb/>en remercions.</p>
+        <p><lb/>LES TOULOUSAINS DE TOULOUSE.</p>
+        <pb facs="0003.xml"/>
+        <milestone unit="page" n="35"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <head><lb/>NECROLOGIE</head>
+        <p><lb/>Ce numéro de «L'Auta » était à la composition quand nous est parvenue<lb/>la nouvelle de la mort de Mme veuve Marie Rozès, mère de notre cher et<lb/>dévoué président.</p>
+        <p><lb/>Nous sommes sûrs que tous nos adhérents se seront associés au deuil qui<lb/>frappe notre ami et les siens, et le Comité ne doute pas qu’il ne soit leur<lb/>interprète en priant son président de trouver ici les sentiments d’affliction et<lb/>de sympathie de la Société des Toulousains de Toulouse toute entière.</p>
+        <ab><lb/>LE COMITÉ.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/>Le Vinaigre des Quatre Voleurs</head>
+        <figure type="decoration"/>
+        <p><lb/>Le remède connu sous ce nom, préservatif de la peste, du choléra et<lb/>autres maladies aurait-il une origine toulousaine? Voici ce que dit un docu¬<lb/>ment non daté du XVIIIe siècle.</p>
+        <p><lb/>Remède préservatif pour la peste, à toutes sortes de fièvres malignes<lb/>appellé (sic) le vinaigre des quatre voleurs.</p>
+        <p><lb/>Il faut mettre dans un péga ou cruche deux pots de vinaigre, une poignée<lb/>de rue, une poignée de sauge, une poignée de romarin, une poignée de<lb/>manthe (sic), un poignée de lavande et autant de petite absinte, faire infuser<lb/>le tout pendant huit jours sur des cendres chaudes ou au soleil, coulant le<lb/>tout en expriment (sic) les herbes, y faire fondre ensuite une once de cam-<lb/>phre et en conserver ensuite dans une boutaille (sic) bien bouchée de ce<lb/>vinaigre il faut s’en froter les temples (sic), les narines et s’en rincer la<lb/>bouche tous les matins et les mains.</p>
+        <p><lb/>Ce remède a été trouvé dans les archives de l’Hôtel de Ville de Tou-<lb/>louse sous le nom de : Vinaigre des quatre voleurs.</p>
+        <p><lb/>En voicy l’histoire : dans la dernière peste de Toulouze on en (sic) trouva<lb/>quatre voleurs qui entroit (sic) dans toutes les maisons pestiférées et aban¬<lb/>données pour y voler et assassiner. Ils y feurent arrettés (sic) par ordres des<lb/>Capitouls, condamnés a estre roués ; sur ce qu’on leur demande ce qu’ils<lb/>faisoit (sic) pour se sauver de la peste. Ils répondirent qu’ils n’avaient rien à<lb/>craindre au moyen d’un remède sûr qu’ils donneraient pourvueu (sic) que le<lb/>supplice feut changée (sic) à celle (sic) d’être pendus ; ce qui leur feut<lb/>accordé. Ils apprirent leurs remèdes et on trouva dans leurs poches......</p>
+        <p><lb/>Le document se termine à ces derniers mots.</p>
+        <ab><lb/>Ex meis</ab>
+        <ab><lb/>L. SAINT-RAYMOND.</ab>
+        <pb facs="0004.xml"/>
+        <milestone unit="page" n="36"/>
+        <p rend="heading" ana="#zabanshenas_roa-tara_0.7"><lb/>Une lettre de Du Mège</p>
+        <figure type="decoration"/>
+        <p><lb/>Mon regretté ami, le Dr Paul Albarel, m’avait donné, à plusieurs re-<lb/>prises, pour l’Institut d’Etudes Méridionales, des documents intéressants.<lb/>Je ne les ai pas encore tous dépouillés. Mais, dans un lot de ces papiers, se<lb/>trouve toute une série de lettres du Chevalier Du Mège, dont on connaît<lb/>l’esprit d’invention. J’ai choisi une de ces lettres, qui m’a paru avoir quel-<lb/>que intérêt pour les lecteurs de l’Auta. Elle est adressée à un « Inspecteur<lb/>général, probablement des Monuments Historiques, ou des Beaux-Arts;<lb/>la voici:</p>
+        <p rend="heading"><lb/>Monsieur l’Inspecteur général,</p>
+        <p rend="labelled"><lb/>« Les paroles flatteuses que vous avez bien voulu m’adresser naguère<lb/>m’ont bien récompensé de mes longs travaux et me feront oublier les nom¬<lb/>breux désapointements (sic) que j’ai éprouvés, les dédains qui ont, le<lb/>plus souvent, été le seul prix de mes recherches et de mes sacrifices. Per-<lb/>mettez-moi de vous prier d’agréer l’expression de toute ina gratitude. J’ose<lb/>vous offrir, en même temps, quelques opuscules, qui forment à peu près la<lb/>huitième partie de mon bagage littéraire. Je joins à cela le prospectus de<lb/>mon Archéologie Pyrénéenne, ouvrage qui a dû m’occuper pendant mes<lb/>plus belles années et que j’ai terminé à l'aide d'une mission gratuite qui m'a<lb/>été donnée par le Ministère de l’Instruction publique en 1849. Je serais<lb/>heureux d’apprendre que vous trouvez en tout cela, non pas sans doute des<lb/>marques d’un talent élevé, mais du moin le mérite de la persévérance dans<lb/>l’œuvre d’arracher à la destruction et à l’oubli les monumens de notre histoire<lb/>échappés à l’effort du temps et à la barbarie des hommes. Pour parvenir à<lb/>les faire connaître, je dois mettre en vente mon cabinet archéologique et<lb/>engager mes très faibles propriétés. Mais j'aurai répondu à la confiance dont<lb/>on a bien voulu m’honorer et j’aurai payé mon tribut à notre noble et bien<lb/>aimée patrie.</p>
+        <p rend="labelled"><lb/>« Je suis, avec le plus profond respect,<lb/>Monsieur l’Inspecteur Général,</p>
+        <p><lb/>Votre très humble et très obéissant serviteur,</p>
+        <ab><lb/>« Alexandre DU MÈGE,</ab>
+        <ab><lb/>«Toulouse, le 9 juin 1855.»</ab>
+        <ab><lb/>J. ANGLADE.</ab>
+        <pb facs="0005.xml"/>
+        <milestone unit="page" n="37"/>
+        <p><milestone unit="column" n="1"/><lb/>Après la période romantique qui a été celle du rapide et complet épa-<lb/>nouissement de la lithographie et qui a été représentée à Toulouse par d’ex-<lb/>cellents artistes dessinateurs sur pierre comme Latour, Malbos, Soulié, et<lb/>par des imprimeurs lithographes distingués comme les Constantin, les Ray¬<lb/>naud, la lithographie a été chassée par la photographie de Nièpce et de<lb/>Saint-Victor et il a fallu, pour que l’on revint au dessin sur pierre (en<lb/>dehors de la lithographie commerciale, cartes de visite, factures, etc.),<lb/>l’invention de la reproduction en couleurs, la chromolithographie, trouvée<lb/>en 1837 par G. Engelmann à Mulhouse et propagée en province.</p>
+        <p><lb/>La Maison Cassan, fondée en 1851, a été l'une des premières à faire de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <head><lb/>La Poulitico</head>
+        <lg>
+          <l><lb/>La poulitico es uno bielho</l>
+          <l><lb/>Qu’a las estoupos boto fèt,</l>
+          <l><lb/>E lou prumiè que s’en coufet</l>
+          <l><lb/>Ero un rouinat sans portofelho.</l>
+          <l><lb/>Per menti n’a pas sa parelho,</l>
+          <l><lb/>Damnario l’ome pus parfet!</l>
+          <l><lb/>Amb la jalousio, soun prefèt</l>
+          <l><lb/>Burlo un jour ço qu’aimet la belho.</l>
+        </lg>
+        <lg>
+          <l><lb/>Toujours fouisso que fouissaras</l>
+          <l><lb/>Quand pialhon, se freto las mas,</l>
+          <l><lb/>Quand s’insulton ris a se torse....</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.8">
+          <l><lb/>Et quand se bation, mai que mai,</l>
+          <l><lb/>Per tant que la causo se corse</l>
+          <l><lb/>Danso, rebingo en’ cridan: aï!</l>
+        </lg>
+        <ab><lb/>PAUL FROMENT. 1875-1898.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Notre Musée</p>
+        <p rend="heading"><lb/>LES NOUVELLES ACQUISITIONS</p>
+        <p rend="heading"><lb/>LITHOGRAPHIES DE CASSAN<lb/>la chromolithographie artistique. De ses princiapux et presque uniques con¬<lb/>currents, la maison Rivière, boulevard Riquet, ne dura guère, tandis que la<lb/>maison Sirven, plus puissante, reussit à durer et à prosperer jusqu’à mainte-<lb/>nant, absorbant peu à peu ses concurrents divers. La Maison Labouche,<lb/>ancienne et toujours prospère elle aussi, s'est depuis longtemps spécialisée<lb/>dans la lithographie commerciale.</p>
+        <pb facs="0006.xml"/>
+        <milestone unit="page" n="38"/>
+        <p ana="#zabanshenas_viva-1235_0.7"><lb/>La maison Cassan avait ses magasins rue des Couteliers, 48. Vers 1894,<lb/>elle transporta sa maison et ses ateliers dans le vaste immeuble qu'elle fit<lb/>bâtir au Ramier du Château, près de l’ancienne Emulation Nautique. Le<lb/>directeur, M. Cassan fils, dut cesser son industrie dans les environs de 1900,<lb/>sauf erreur.</p>
+        <p><lb/>Un heureux hasard a fait acquérir par notre Société un lot de pièces<lb/>venant de la maison Cassan.</p>
+        <p><lb/>Ce sont notamment:</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>l° Une couverture d’album, imprimée lithographiquement sur papier bleu<lb/>clair : « Spécimen de photolithographie d’après les procédés de Cassan fils,<lb/>lithographe, rue des Couteliers, 48, Toulouse, 1879».</p>
+        <p rend="labelled"><lb/>2o Deux lithographies en noir reproduisant en in-8 et en in-12 l’une des<lb/>planches gravées sur bois de la série de la Passion, d’Albert Durer (l’Ecce<lb/>Homo), épreuves d'essai sur beau papier et à belles marges.</p>
+        <p rend="labelled"><lb/>3° Deux épreuves d’essai in-12 de « Saint Louis d'Anjou, évêque de<lb/>Toulouse, abdiquant la couronne en faveur de Robert; tableau exécuté à<lb/>Naples sur l’ordre de son frère », dont une sur papier de Rives.</p>
+        <p rend="labelled"><lb/>4o Une épreuve (bégonia dans un vase), essai de photolithographie.</p>
+        <p rend="labelled"><lb/>5° Deux petites cartes-images, petit in-12, pour calendrier, à person¬<lb/>nages d'enfants, avant lettre (commencement de la chromolithographie en<lb/>province).</p>
+        <p rend="labelled"><lb/>6° Deux épreuves, d’essai également, avant lette, in-4° de calendriers<lb/>à personnages. (A: Enfants, papillons et fleurs ; B: embarquement de jeunes<lb/>femmes en costumes 1880), chromolithographies vernies.</p>
+        <p rend="labelled"><lb/>7° Quatre grands sujets reproduisant des tableaux d’un art plus ou moins<lb/>heureux, quelques-unes bordées d’un encadrement chamois. — 1° « Le<lb/>Soldat Krœuter », par A. Bloch, 1892. — 2 « Le Drapeau », par A.<lb/>Bloch, 1893. — 3° « La Barbe du dimanche », par Ortego (galerie artis-<lb/>tique, n° 2). s. d. — 4° Les « Premiers Prix », par Jean Moreau (galerie<lb/>artistique n° 7). Toutes ces pièces portent: «Procédé spécial », « Imp.<lb/>Cassant fils, Editeur».</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>8° Deux très grandes affiches en couleurs de modèles différents du<lb/>peintre Marius Jognarelli pour courses de taureaux, à Toulouse, datées de<lb/>1897; deux autres affiches de grand format: «La Dépêche », (une jeune<lb/>femme en rouge, non signée), et le « Télégramme », par L. Cauvy, 1896.<lb/>Toutes portent en marge « Imp. Cassan fils, Toulouse » ou « Toulouse<lb/>Paris ».</p>
+        <pb facs="0007.xml"/>
+        <milestone unit="page" n="39"/>
+        <p rend="labelled"><lb/>9o Une belle lithographie en noir, litho originale du peintre toulousain<lb/>Baron Foache, format grand in-folio, représentant des villageois aux envi-<lb/>rons de Toulouse, probablement de Saint-Agne, où l’artiste avait sa pro¬<lb/>priété (les femmes ont le chapeau de paille traditionnel de la campagne<lb/>toulousaine). Cette litho, sur Japon, avant toute lettre, signée Foache à<lb/>gauche et numérotée 9, ne porte pas d’autre indication, mais nous savons<lb/>qu’elle a été tirée par la maison Cassan. C’est, avec les reproductions<lb/>d’Albert Durer, les planches vraiment artistiques du lot.</p>
+        <p><lb/>Ce lot n’est pas sans intérêt au point de vue de l’histoire de la lithographie<lb/>et de la chromolithographie à Toulouse.<lb/>La présente note ne se prétend pas exempte d'erreurs, surtout au point<lb/>de vue des dates. Si nos amis et lecteurs pouvaient nous fournir des préci¬<lb/>sions, elles seraient les bienvenues, d’autant plus que le souvenir des<lb/>Cassan doit être conservé aussi en raison de leur intelligence artistique et<lb/>de leurs initiatives régionalistes. C’est eux qui appelèrent Mucha à Tou-<lb/>louse, avant sa notoriété et qui lui confièrent le soin de composer sur leurs<lb/>pierres la belle aficfhe de leur maison, qui figure parmi ses meilleurs œuvres<lb/>et nous ne pouvons oublier que c’est eux qui imprimèrent toutes les repro¬<lb/>ductions d’Edmond Cabié (anciens plans de Toulouse, œuvres de La Fage).<lb/>Enfin, ils eurent à cœeur de s’adresser surtout aux artistes toulousains, de leur<lb/>époque, les Foache, les Fortuné, les Lupiac...</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les Cassan, dans la mesure de leurs forces, ont bien mérité de l'Art<lb/>toulousain.</p>
+        <ab><lb/>J.R. DE BROUSSE.</ab>
+        <p rend="heading"><lb/>AU MUSEE</p>
+        <p rend="heading"><lb/>DERNIERES ENTREES</p>
+        <p rend="labelled"><lb/>I. – Dons de M. Marius Ollier, membre du Comité des T. de T.</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>°Pièces manuscrites sur parchemin:</p>
+        <p rend="labelled"><lb/>A) M. de Lamoignon, garde des Sceaux, délègue M. de Senaux, prési¬<lb/>dent au Parlement de Toulouse, pour le serment du sieur Delpy, Trésorier<lb/>de France en la Généralité de Toulouse, Versailles 15 novembre 1787.<lb/>(Signature autographe et sceau de Lamoignon).</p>
+        <p><lb/>B) Extrait des registres du Parlement:</p>
+        <p rend="labelled"><lb/>M. François de Cambolas est pourvu de l’office de Conseiller à la Cour<lb/>janvier 1684. Signatures<lb/>que tenait M. Jean de Cambolas. Toulouse le 7.<lb/>autographes, dont celle du Conseiller de Mansencal de Sevin</p>
+        <pb facs="0008.xml"/>
+        <milestone unit="page" n="40"/>
+        <p rend="labelled"><lb/>3° Douze photographies anciennes (Delon): Saint-Sernin et ses reli-<lb/>quaires ; cheminée de l’hôtel Bérenguier-Maynier; l’inondation de 1875 et<lb/>reproduction d’une toile d’Henri Rachou de 1881 : trois paysannes toulou¬<lb/>saines dans un intérieur (photo dédicacée par le peintre).</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>3° Affiche imprimée des Prisons de la Miséricorde, année 18.., petit<lb/>in-4° sur papier blanc.</p>
+        <p rend="labelled"><lb/>II. — « Le serpent d’airain » de Lafage, gravé par Ertinger, 1683 (Don<lb/>de M. le Comte Bégouen). — Voisinant avec le même dessin, gravé par<lb/>Daniel Laurès, 1729, édité chez L. Baour, à Toulouse (don de M. A.<lb/>Rodière).</p>
+        <p><lb/>III. — Deux Albums; Dessins d’exécution pour la reconstruction du Pont<lb/>Saint-Michel, par les ingénieurs Vidalot, Courtois, Hivonnait et Le Cornec,<lb/>lithographies par Delor-Chabou (Don de M. Theo. Soubiès).</p>
+        <p><lb/>IV. — Dossier de lithographies de Cassan. (Voir article J.-R. de B.).</p>
+        <figure type="decoration"/>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/>1296 M. Jules SAINT-GERMÈS, 12, rue Pouzonville, présenté par MM.<lb/>Ollier et Saint-Raymond.<lb/>1297 M. Léonce CÈS, 17, rue Saint-Bernard, présenté par MM. Auzoulat<lb/>et Saint-Raymond.<lb/>1298 M. COUDERC, 57, rue Tournefeuille, présenté par MM. Santouil et<lb/>Stiéber.<lb/>1299 M. Jean BAYARD, 29, allée Alphonse-Peyrat, présenté par MM. Ol¬<lb/>lier et Stiéber.<lb/>1300 M. Maurice BOUÉ, 5, rue des Prêtres, présenté par MM. Stiéber et<lb/>Mesplé.<lb/>1301 M. le Dr DUCUINC, 7, allée Frédéric-Mistral, présenté par MM. Stié-<lb/>ber et Dr Escat.<lb/>1302 M. DARNAUD, percepteur, 1, rue Montoulieu-Saint-Jacques, présenté<lb/>par MM. Dupont et J.-R. de Brousse.<lb/>1303 M. Louis HAFFNER, 42, allée du Busca, présenté par MM. D T<lb/>et J.-R. de Brousse.</p>
+        <list>
+          <item>121</item>
+        </list>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>NOUVEAUX ADHERENTS</p>
+        <p rend="heading"><lb/>MEMBRE DONATEUR</p>
+        <pb facs="0009.xml"/>
+        <milestone unit="page" n="41"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Jeux de Mains...</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>LA CAMPE</head>
+        <p><lb/>Nous devons à l'un de nos adhérents les plus fidèles, M. Serres, commu¬<lb/>nication de ces quelques extraits d’un manuscrit de Malliot sur Toulouse,<lb/>publiés naguère dans la Revue des Pyrénées. On y verra que les jeux<lb/>violents furent toujours goûtés des Toulousains et cela explique la passion<lb/>de nos concitoyens pour le fotiball. Nous sommes certains que nos lecteurs<lb/>dont le patriotisme local ne peut qu’être choqué de cette faveur sportive<lb/>américaine ou britannique, seront heureux d’apprendre comment, au bon<lb/>vieux temps, on se cassait la figure à la toulousaine.</p>
+        <p rend="labelled"><lb/>« Le mot campe dérivé de camp acampa signifie à Toulouse chasser,<lb/>faire décamper, repousser au loin. La campe était un exercice guerrier<lb/>souvent meurtrier qui faisait les délices d’une foule de Toulousains de<lb/>tout état &amp; de tout âge. C'était un espèce de combat à coups de pierre,<lb/>dans lequel on ne se servait que de la fronde &amp; de la main. Il y avait<lb/>des campeurs si adroits, qu'ils n’auraient presque jamais manqué leur adver-<lb/>saire, si celui-ci, attentif &amp; leste, n’eut esquivé le coup.</p>
+        <p rend="labelled"><lb/>« Les fuites simulées, les embuscades, &amp; généralement toutes les ruses,<lb/>tous les stratagèmes de guerre étaient mis en usage. Le génie des comman¬<lb/>dants suffisait souvent à une poignée de campeurs adroits &amp; déterminés pour<lb/>leur faire tenir tête à un grand nombre. On ignore l’origine de ce jeu.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Malliot entre dans des détails sur l’animosité qui régna très longtemps entre<lb/>les gens des Ardennes, cette partie de la banlieue que la rivière séparait de<lb/>la ville, &amp; ceux du bourg ; à l’époque de Catel, lorsque les processions des<lb/>rogations se faisaient hors les murs, les jeunes gens formaient des bandes<lb/>ennemies qui souvent en venaient aux mains, les uns criaient vive bourg, les<lb/>autres vive cité. Ils se battaient à coup de pierre, notamment entre la porte<lb/>Saint-Etienne &amp; la porte Montoulieu.</p>
+        <p><lb/>« On a vu des gens avancés en âge &amp; des personnes de distinction com-<lb/>mander les campeurs. Le signal &amp; le cri pour animer les combattants était<lb/>Aban, Aban (en avant, en avant !), le cri de victoire lorsqu’un parti avait<lb/>maltraité l’autre était à l’oustal, c’est-à-dire à la maison.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>« Les haines &amp; les désordres que ces combats occasionnaient, le nombre<lb/>de ceux que l’on y estropiait ou tuait, attirèrent enfin l’attention des capi¬<lb/>touls. Mais ils avaient beau les proscrire avec menaces, on les voyait recom¬<lb/>mencer tous les ans vers la Toussaint, et continuer tous le jours de fête<lb/>après-midi jusqu’à l'été, malgré la main-forte que les magistrats municipaux</p>
+        <pb facs="0010.xml"/>
+        <milestone unit="page" n="42"/>
+        <p rend="styled"><lb/>(Extraits d'un manuscrit de Malliot sur Toulouse).<lb/>y envoyèrent &amp; à la tête de laquelle ils se mettaient. Il arrivait souvent que<lb/>bien loin d’être intimidés, les deux partis se réunissaient &amp; la forçaient de<lb/>se retirer. Pierre de Saint-Sernin, capitoul en 1740, s’étant opiniâtré à les<lb/>poursuivre y perdit un œil. Le parlement rendit alors des arrêts sévères<lb/>contre les campeurs, fit planter des potences sur le champ de bataille. On le<lb/>quitta après les avoir enlevées, &amp; l'on choisit le terrain qui est hors la ville,<lb/>entre Arnaud-Bernard &amp; le Bazacle. Au lieu des potences qui étaient hors<lb/>la porte Saint-Etienne, ceux d’un parti plantaient au milieu du champ des<lb/>drapeaux où étaient des devises moins ingénieuses qu’insultantes pour leurs<lb/>adversaires. Je me contenterai de rapporter une de celles que le parti<lb/>d’Arnaud-Bernard avait choisies. Il avait représenté une jeune homme tenant<lb/>dans sa main la tête d’un âne qui était abattu à ses pieds. Au-dessus du jeune<lb/>homme était écrit David d’Arnaud-Bernard, &amp; sous l’âne Goliath du Ba-<lb/>zacle.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>« La campe s’étant rallumée plus que jamais en novembre 1741, le parle-<lb/>ment rendit un arrêt qui fut publié &amp; affiché le 10 décembre suivant &amp; lu à<lb/>tous le prônes, défendant à toutes personnes indistinctement, de s’attrouper<lb/>&amp; de combattre à coups de pierres en aucun jour ni en aucun lieu de la ville<lb/>faux bourgs &amp; banlieue de Toulouse: Deffendant aussi d’assister aux dits<lb/>combats &amp; de les favoriser à peine du fouet pour la première fois, des<lb/>galères perpetuelles &amp; 300 livres d’amende &amp; d’autre peine arbitraire en<lb/>cas de récidive. Déclarant les pères civilement responsables des condamna¬<lb/>tions d’amendes dommages interets &amp; dépens qui seraient pononcés contre<lb/>les fils: ordonnant que le procès fut fait &amp; parfait aux contrevenants &amp; à<lb/>ceux qui seraient trouvés dans les dits lieux avec la fronde à la main, enjoi¬<lb/>gnant aux capitouls de tenir la main à l'exécution ».</p>
+        <p><lb/>[Le narrateur après avoir constaté que l’effet d’un arrêt si sage &amp; si<lb/>sévère ne fut que passager, &amp; que la fureur pour la campe fut bientôt la même,<lb/>raconte que les écoliers des collèges de l’Esquille &amp; des jésuites se faisaient<lb/>la campe à la fin de chaque année académique. On prit le parti de renvoyer<lb/>dans leurs familles les coupables, &amp; ceux-ci, sévèrement châtiés par leurs<lb/>parents, se dégoûtèrent peu à peu de leur petite campe qui disparut, &amp; cette<lb/>cessation porta atteinte à la grande campe elle-même qui ne compta plus<lb/>pour ses partisans que des artisans &amp; des manouvriers. Les fils des honnêtes<lb/>bourgeois cessèrent par vanité d’y aller; les gens d’un certain ton &amp; d’un<lb/>certain âge rougirent de n’avoir plus à commander qu’à ce qu’ils appelaient<lb/>la canaille, ils n’y assistèrent plus &amp; en 1750 la campe n’était plus qu’un<lb/>souvenir presque oublié].</p>
+        <pb facs="0014.xml"/>
+        <milestone unit="page" n="46"/>
+        <p><lb/>Pourront y prendre part les élèves des deux sexes des écoles et établis-<lb/>sements publics et libres des départements formés par les anciennes pro-<lb/>vinces suivantes : Languedoc, Auvergne, Rouergue, Limousin, Périgord,<lb/>Agenais, Quercy, Comté de Foix et Roussillon.</p>
+        <p><lb/>Demander les conditions du concours, en joignant un timbre de 0 fr. 15,<lb/>à M. le Secrétaire, 45, rue Contresty, Castelnaudary (Aude).</p>
+        <p rend="heading"><lb/>« ASSOCIATION TOULOUSAINE DE PARIS»</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>Le Conseil d’Administration de l' « Association Toulousaine de Paris »,<lb/>est composé pour 1930, de la façon suivante: Président: M. Cruppi Jean,<lb/>ancien ministre; Vice-Présidents: Général Berdoulat, MM. Ballut, Dalies,<lb/>Laurens Justin, Dr Privat, Raynal Gaston, Vergé, Vidal. Paul; Secré-<lb/>taire général: M. Dalby Henri; Secrétaires généraux adjoints: MM. Es¬<lb/>trade Jean et Marmoz; Secrétaires : MM. Belus et Castex Louis; Tréso¬<lb/>rier: M. Cassagnavère ; Trésorier adjoint: M. Gélis Gaston; Administra-<lb/>teurs : MM. Alengry, Bert Auguste, Beyt, Dr Pourguet, Dr Dartigues, Du-<lb/>portal Armand, Favaron, Forestier, Forêt, Fraysse, Gabriel-Tallet, Ga-<lb/>dave,, Gélis Edouard, Henri-Martin, membre de l’Institut; Henriot, Jaus-<lb/>sely, Kœnigs, Labor, Pr. Mestre, Dr Molinery, Moncassin Henri-Raphaël;<lb/>Dr Mont-Refet, Ribet Emile, Rouanet Louis, Pr. Roule, Tournié.</p>
+        <p rend="heading"><lb/>BIBLIOGRAPHIE</p>
+        <p rend="heading"><lb/>PAUL BRESSOLLES (4 juillet 1861 - 29 novembre 1927)</p>
+        <p><lb/>Nous devons à la main pieuse de M. Pierre Bressolles une émouvante<lb/>plaquette consacrée à la mémoire de M. Paul Bressolles, l’éminent avocat<lb/>au Conseil d’Etat et à la Cour de Cassation, dont les attaches toulousaines<lb/>sont connues.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Cette plaquette contient un extrait du discours de Me Hanotin, président<lb/>de l’Ordre, un extrait d’un rapport de M. Alcock, son secrétaire général,<lb/>une notice de M. le Président Jean Labbé, enfin la reproduction d’articles<lb/>nécrologiques du Cri de Toulouse et de la Vie Municipale.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Un beau portrait de M. Paul Bressolles en Sous-Intendant militaire de<lb/>1re classe, en septembre 1928, ouvre ces pages et fait revivre ses traits dans<lb/>la mémoire de ceux qui l’ont connu et estimé.</p>
+        <p><lb/>La Société des Toulousains de Toulouse s’incline devant ce juriste émi¬<lb/>nent, digne continuateur des vieux jurisconsultes toulousains et conservera<lb/>précieusement la notice qui lui est consacrée dans ses archives biographiques.</p>
+        <fw type="quiremarks"><lb/>PM.</fw>
+        <pb facs="0015.xml"/>
+        <milestone unit="page" n="47"/>
+        <ab><lb/>Société d'Editions Occitanes<lb/>37. Ruc de la Baffe<lb/>CASTELNAUDARY (Aude)</ab>
+        <ab><lb/>Pour paraître<lb/>prochainement</ab>
+        <ab><lb/>2</ab>
+        <ab><lb/>Chèq. Postal: Toulouse 17380</ab>
+        <p rend="heading"><lb/>PAR</p>
+        <p rend="heading"><lb/>PROSPER ESTIEU</p>
+        <p rend="heading"><lb/>Majoral du Félibrige, Maître ès Jeux Floraux</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>1 vol. in-8, sur fort vergé bouffant. En souscription au prix réduit de<lb/>12 fr. 50, qui sera porté à 20 fr. en librairie.</p>
+        <p><lb/>Seront tirés, en outre, quelques exmplaires numérotés sur Madagascar, à<lb/>60 fr. et sur vélin pur fil Lafuma, à 50 fr. Les bibliophiles sont priés de<lb/>nous écrire à ce sujet et nous leur adresserons un modèle spécial de Bulletin<lb/>de souscription.</p>
+        <p><lb/>Tous les exemplaires souscrits seront revêtus de la signature de l’Auteur.<lb/>Adresser sans retard à la Société d’Editions Occitanes le Bulletin de<lb/>souscription ci-joint, dûment rempli et signé. Dès que l’ouvrage sera sorti de<lb/>nos presses, il sera expédié franco aux souscripteurs qui nous auront adressé,<lb/>avec leur Bulletin, le montant de leur souscription, soit la somme de<lb/>DOUZE fr. CINQUANTE.</p>
+        <p><lb/>Ceux qui auront oublié de joindre les fonds à leur Bulletin recevront éga¬<lb/>lement LO FABLIÈR OCCITAN, mais contre remboursement, tous frais de re¬<lb/>couvrement à leur charge.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Le moyen le plus efficace pour nos sociétaires, de contribuer à<lb/>la prospérité de la «Société des Toulousains de Toulouse, » est de lui<lb/>procurer des Adhérents nouveaux.</p>
+        <pb facs="0016.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <ab><milestone unit="column" n="1"/><lb/>Trésorier honoraire: A. Coffignal. — Conservateur honoraire: A. Biscons.</ab>
+        <ab type="head"><lb/>Les<lb/>Toulousains de Toulouse</ab>
+        <ab><lb/>SOCIÉTÉ POUR LA PROTECTION DU VIEUX TOULOUSE<lb/>Reconnue d’utilité publique par décret du 10 juin 1927<lb/>Siège social et Musée: 6, RUE SAIN-JEAN (près les Carmes).<lb/>– Administration: 3, RUE LAPEYROUSE –</ab>
+        <p rend="styled"><lb/>Comple de chèques postaux: 13.167 TOULOUSE</p>
+        <p rend="dateline"><lb/>M. STIEBER, trésorier, 6, rue des Prêtres.</p>
+        <p rend="labelled" ana="#swadesh-fr_poit-1241_0.7"><lb/>Membres d'honneur: M. le Duc de Trévise, président de la Sauvegarde de l'Art<lb/>français: M. Henry Puget auditeur au Conseil d’Etat.</p>
+        <p rend="styled"><lb/>Président: J. Rozès de Brousse. — Vice-Présidents: Dr Escat, Jules Chalande. —<lb/>Secrétaire général: Paul Mesplé. – Secrétaire adjoint: André Laurent. – Trésorier:<lb/>M. Fernand Stieber. — Trésorier adjoint: Jean Berniès. — Archiviste et Bibliothé-<lb/>caire: Louis Saint-Raymond. — Conservateur du Musée: Ernest Giscaro.</p>
+        <p><lb/>Conseil d’Administration: MM. Comte Bégouen, Bouffartigues, colonel Delort,<lb/>Paul Dupuy, Paul Feuga, Antoine Gantier, F. de Gélis, Albert Morel, Marius Ollier,<lb/>Auguste Puis, Th. Puntous. de Sevin.</p>
+        <p><lb/>La Société des Toulousains de Toulouse a pour objet de grouper tous ceux qu'inté-<lb/>resse la beauté de notre ville, ancienne ou moderne, qui veulent la conserver et l’accroî-<lb/>tre. Elle s’est toujours tenue au-dessus des partis politiques, bien résolue à ne réunir<lb/>ses adhérents que sur le terrain des intérêts toulousains.</p>
+        <p><lb/>Afin de faire connaître notre ville et ses environs, la Société organise de conférences,<lb/>des promenades, des excursions. Elle collabore avec les diverses sociétés locales, pour<lb/>la défense de notre patrimoine commun: elle intervient auprès des administrations pu¬<lb/>bliques afin de le sauvegarder.</p>
+        <p><lb/>Elle possède un Musée, inspiré du Museon Arlaten.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Ouverte à tous, la Société des Toulousains de Toulouse adresse un appel permanent<lb/>à tous ses compatriotes, afin de se grouper nombreux, dans l’intérêt commun.</p>
+        <p rend="labelled"><lb/>— Conditions d’admission dans la Société des Toulousains de Toulouse: Etre pré-<lb/>senté par deux membres; verser une cotisation minima de 12 francs par an.</p>
+        <p rend="labelled"><lb/>— La cotisation annuelle peut être rachetée par un versement de deux cents francs<lb/>(membres donateurs) ou de cinq cents francs (membres bienfaiteurs).</p>
+        <p rend="labelled"><lb/>— Les adhérents reçoivent gratuitement l’Auta.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le Musée est ouvert gratuitement au public le premier Dimanche de chaque mois,<lb/>de 14 à 16 heures.</p>
+        <note>
+          <p><lb/>IMPRIMERIE LANCUEDOCIENNE, 1, rue de Constantine.</p>
+        </note>
+        <ab><milestone unit="column" n="2"/><lb/>Le Gérant: P. MESPLÉ.</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283616z</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-01-13">1875</date>
+          <idno type="ARK">bpt6k7283616z</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283616z</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>37e Année. — No 3.</fw>
+        <dateline><lb/>13 Janvier 1875</dateline>
+        <ab><milestone unit="column" n="3"/><lb/>ABONNEMENTS:<lb/>Morlaix (ville).. 12 fr. G fr.<lb/>Département... 18<lb/>Hors le Départ. 16<lb/>Les articles déposés et non publiés, ne sont pas rendus.</ab>
+        <ab><milestone unit="column" n="2"/><lb/>Le Journal parait le Mercredi et le Samedi.</ab>
+        <p rend="heading"><lb/>UN NUMÉRO : 10 CENTIMES</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ch<lb/>PaIa</p>
+        <p rend="heading"><lb/>JOURNAL POLITIQUE</p>
+        <p rend="styled"><lb/>Les Abonnements partent des 1" et 15 de chaque mois. — On reçoit les Annonces chez MM. HAvAS, LAFFITE, BULLIEa et Ce, Place de la Bourse, 8, à Paris.</p>
+        <ab><lb/>Tout ce qui concerne la Rédaction du dournal<lb/>doitêtre adressé à M. LUJZEL., Rédacteur en chef,<lb/>e Saint-Yves, No 14.</ab>
+        <ab><lb/>Annonces judiciaires..20<lb/>verses.... 20<lb/>Réclames............ 30<lb/>la pubtieniton du journa tard la vellle</ab>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Tout ce qui concerne l'Administration du Journal<lb/>doit être adresé à BX. IXASLŃ, directeur-Gérant,<lb/>rue de Brest, 36.</p>
+        <p rend="styled"><lb/>L'abonnement fui, le détant de renvoi de doux numéros<lb/>saivants, équivandra à un RECLXMEXT.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>Moriaix. le 13 Janvier 1873</head>
+        <head><lb/>LA SITUATION</head>
+        <p><lb/>Le ministère du 25 juilleta donné<lb/>sa démission et il n'est pas encore<lb/>remplacé; au point de vue parle-<lb/>mentaire, la France, à l'heure ac-<lb/>tuelle, est done sans gouvernement.</p>
+        <p><lb/>Naguère, lorsque tombait un ca-<lb/>binet, le pays apprenait les noms<lb/>des nouveaux ministres en même<lb/>temps que la chûte des vaineus. Au-<lb/><lb/>jourd'hui. il n'en est plus de même,<lb/>et la division de l'Assemblèe est si<lb/>complète, la composition des majo-<lb/>rités si hétérogène, que la forma¬<lb/>tion d'un ministère offre des difficul-<lb/>tés telles qu'une semaine n'est par-<lb/>fois pas de trop pour une taches<lb/>aussi delicate.</p>
+        <p><lb/>D'ailleurs tout n'est-il pas changé?<lb/>ce n'est plus en effet contre de vé-<lb/>ritables questions de gouvernement<lb/><lb/>que viennent échouer les cabinets,<lb/>et il suffit pour les renverser d'une<lb/>simple question d'ordre du jour.</p>
+        <p><lb/>La chûte du ministère Chabaud-<lb/>Latour était prévue, et il n'avait pu<lb/>subsister jusqu'à présent que gràee<lb/>aux longues vacances que s'était<lb/>données l'Assemblée. Plusieurs de<lb/>ses membres s'étaient gravement<lb/>compromis : MM. Tailhand et de<lb/>Cumont notamment étaient devenus<lb/>impassibles, néanmoins une chûte<lb/>pareille pouvait être évitée.</p>
+        <p><lb/>Les conférences de l'Elysée n'a-<lb/>vaient pas amené la fameuse con-<lb/>jonction des centres, mais on y avait<lb/>vu une indice des intentions conci-<lb/>liantes du Maréchal, et on s'atten-<lb/>dait, sinon à une solution immédiate,<lb/>au moins à un rapprochement qui<lb/>aurait détendu la situation. Au lieu<lb/>de profiter des dispositions manifes-<lb/>tées, le ministère s'est obstiné à vou-<lb/>loir séparer les lois constitution-<lb/>nelles, faire une constitution par<lb/>morceaux, faire voter la loi sur le<lb/>Sénat avant celle sur la transmission<lb/>des pouvoirs. C'était là une faute</p>
+        <p><lb/>Avant de créer un Sénat. il fant<lb/>savoir à quelle forme de gouverne-<lb/>ment cette institution doit être adap-<lb/>tée ; procéder autrement serait pué-<lb/>ril. Si, en effet, l'on crée un Sénat<lb/>monarchiste et qu'on décide ensuite<lb/>l'adoption définitive de la République,<lb/>ou sera l'harmonie? si le Sénat au<lb/>contraire, est républicain, et que le<lb/>septennat fasse place à la monarchie,<lb/>comment la soutiendra t-il ?</p>
+        <p><lb/>La véritable question consiste donc<lb/>à régler d'abord la forme du gouver¬<lb/>ment et à y adapter ensuite les dif-<lb/>férentes institutions qu'elle compor-</p>
+        <p><lb/>C'est pour avoir méconnu volon¬<lb/>tairement cette vérité élémentaire<lb/>que le cabinet d'hier a dù mettre sa<lb/><lb/>démission entre les mains du Maré-</p>
+        <p><lb/>Des lois séparées ne font pas une<lb/>constitution. Toutes les parties d'une<lb/>œuvre aussi importante doivent<lb/>être harmoniques, et l'on ne peut<lb/>arriver à ce résultat qu'en procèdant<lb/>avec méthode.</p>
+        <p><lb/>En attendant, la France est in¬<lb/>quiète ; après une année perdue,<lb/>elle se demande ce qui va sortir de<lb/>la crise actuelle, et elle prend de jour<lb/>en jour en dégout le régime parle-</p>
+        <p><lb/>La majorité du 24 mai est désor¬<lb/>mais impossible à réunir; elle n’a<lb/>plus en effet de raison d'être ; for-<lb/>mée en vue du renversement de M.<lb/>Thiers, elle a accompli son œuvre.</p>
+        <p><lb/>L'extrème-droite . n'ayant pas<lb/>trouvé dans le maréchal de Mac-<lb/>Mahon le complaisant qu'elle cher-<lb/>chait, ne peut plus jouer qu'un rôle<lb/>négatif. La coalition est morte, et il<lb/>devient de plus en plus impossible<lb/>au chef de l'Etat de gouverner en<lb/>s'appuyant uniquement sur le centre</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>Que va-t-il faire?</p>
+        <p><lb/>Méconnaissant les enseignements<lb/>du vote d'avant-hier, et ceux que lui<lb/>donnent les électeurs, s'obstinera-t-il<lb/>à choisir ses ministres dans la mino¬<lb/><lb/>rité, les vouant ainsi à des chutes</p>
+        <p><lb/>Nous ne le croyons pas.</p>
+        <p><lb/>Obéira-t-il aux suggestions cou-<lb/>pables de certains journaux qui affec-<lb/>tent de répéter « qu'il ne suffit pas,<lb/>pour sauver la France, des qualités<lb/>qui conviennent dans les jours tran-</p>
+        <p><lb/>Nous croyons trop à la loyauté et<lb/>à l'honnèteté du maréchal pour pen-<lb/>ser un seul instant qu'il puisse son-<lb/>ger à violer la souveraineté de l'As-<lb/>semblée. Mais ces deux hypothèses<lb/>écartées, la question reste entière...</p>
+        <p><lb/>Il est évident qu'un cabinet unique¬<lb/>ment centre gauche ne rallierait pas<lb/>la majorité, et qu'un ministère pris<lb/><lb/>dans ce groupe et dans la droite ne<lb/>pourrait avoir de cohésion.</p>
+        <p><lb/>Il n'y a donc, en écartant la disso-<lb/>lution, qui nous jetterait dans l'in-<lb/>connu, qu’un moyen de sortir de la<lb/>crise que nous traversons en ce mo-<lb/>ment : c'est de faire un dernier appel<lb/>à la raison, à la sagesse, au patrio¬<lb/>tisme du centre droit, et de le con-<lb/>jurer de faire le sacrifice de ses pré-<lb/>férences pour donner à la France la<lb/>satisfaction qu'elle attend depuis si</p>
+        <p><lb/>Il nous parait impossible que les<lb/>esprits modérés de ce groupe, les<lb/>d'Audiffret-Pasquier, les Bocher, les<lb/>Decazes, ne reconnaissent pas enfin<lb/>la nécessité de s'unir aux Dufaure,<lb/>aux Casimir-Périer, aux Laboulaye,<lb/>pour constituer une majorité active<lb/>en ne s'inspirant que du salut de la</p>
+        <p><lb/>Appuyés sur ces hommes respec-<lb/>tés de tous, et dont l'autorité n'est<lb/>pas contestée, le septennat fournirait<lb/>paisiblement sa carrière, et le pays<lb/>attendrait sans effroi l'échéance du<lb/>20 novembre 1880. F.-M. LuzEL..</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p rend="styled"><lb/>Ou lit dans l'Indépendance belge du 8:</p>
+        <p><lb/>Vous savez déjà que le ministère, avant<lb/>de lire le Message, a beaucoup hésité. Etait¬<lb/>il prudent de faire intervenir la chef de l'Etat<lb/>lans la réglementation d'u<lb/>Ne risquait-on pas d'ébranier son autorité?<lb/>Les dispositions de l'extrème droite ne pa<lb/>raissnient pas très-favorables. Un échec était<lb/>à cruindre. Telles étaient les questions posées<fw type="digitisation-artefact"><lb/>eliqueo</fw></p>
+      </div>
+      <div type="article-multicol">
+        <p rend="labelled"><lb/>Farnamtoy De PÉcho de Morlaix.</p>
+        <p rend="heading"><lb/>L'ESCLAVE DE LUXE<lb/> gracen<lb/>r de bia tou a ineureielle: j<lb/>Ritta devint pourpre, et son regard sembla</p>
+        <p rend="labelled"><lb/>ponsieur, je n'ai consenti à rie</p>
+        <p rend="labelled"><lb/><lb/>devenir meilleur</p>
+        <p><lb/>trient dans le salonq</p>
+        <p><lb/>igna le<lb/></p>
+        <p rend="labelled"><lb/>jefen <lb/></p>
+        <p rend="labelled"><lb/>aire eni faite<lb/></p>
+        <p><lb/>l, o</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>— Plaise á Dieu, dit-il avec émotion, que</p>
+      </div>
+    </body>
+  </text>
+</TEI>

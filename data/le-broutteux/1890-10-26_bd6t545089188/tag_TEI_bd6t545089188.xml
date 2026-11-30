@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545089188</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1890-10-26">1890</date>
+          <idno type="ARK">bd6t545089188</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545089188</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.5"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_hat_0.8"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Un Numéro: 10 Centimes.</fw>
+        <fw type="runningTitle"><lb/>DIMANCHE 26 OCTOBRE 1890.</fw>
+        <fw type="runningTitle"><lb/>Numéro 431. (9me Année)</fw>
+        <figure type="decoration"/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/><lb/>ABONNEMENTS<lb/>BRO<lb/>payables d'avance<lb/>In an......6.00<lb/>mois.... 3.00<lb/>ilranger, port en sus</ab>
+        <p rend="heading"><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="styled"><milestone unit="column" n="2"/><lb/>Jmles WATTEEUW, zue Desurmont, 43.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>AVIS</head>
+        <ab><lb/>D'mandez chez tous les<lb/>Libraires, les Marchands<lb/>dtoubac, vin les Gares et les<lb/>Kiosses, l’Armenaque du<lb/>Broutteux 1891.<lb/>Prix 20 centimes.</ab>
+        <p ana="#zabanshenas_hat_0.8"><lb/>Chaquin a s'petite parole à dire, com-<lb/>me de jusse, sot pou cha chi ou ben pou<lb/>cha là.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Tant qu'à la fin, in arrife à parler des<lb/>malhureux.</p>
+        <p><lb/>Tchi qu'ch'est, mi qu'l'ovri, qui sait<lb/>apprécier les misères de la vie. Li qui<lb/>s’a alfos trouvé sans ovrache, sans pain<lb/>et affligi, des fos, pa des tribulations<lb/>d'tous les sortes.</p>
+        <p><lb/>In vint à parler d’in copagnon malate,<lb/>sans ressources, et resté veuf inveuc in<lb/>afant, tous les deux vin l'misère!</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Quo qui va faire, c'malhureux, qui<lb/>dittent tertus!</p>
+        <p ana="#zabanshenas_hat_0.6"><lb/>Y a d'ja gramint d'ma d'gagni pou li<lb/>suffire à li-même, et c'l'afant après?</p>
+        <p><lb/>Bè, c’l'afant ch'n'est mi in tchin, y<lb/>n'd'a in qui dit, je l'peurdros ben à<lb/>m'majon.</p>
+        <p ana="#swadesh-fr_bour-1247_0.5"><lb/>Et mi aussi, y dittent tertus insonne,<lb/>comme in seul homme, chés brafes gins.</p>
+        <p><lb/>Ah! in n’peut pol’coper in dix piches,<lb/>c’mioche, bè, accoutez : si vous volez,<lb/>en va l'tirer au sort.</p>
+        <p><lb/>Bé, qui soitte, qui dittent les copa-<lb/>gnons, mais qu’min qu’ch'est qu’in va<lb/>faire sin compte?</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Jeuons à l'as de tchœur, y n'd'a in qui<lb/>dit.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Nou fait, y a chiinmarchand d'aman-<lb/>des, in jeuera aux dès et tchi qui fera<lb/>l’pus haut d'points y ara l'mioche.</p>
+        <p><lb/>Jeuons le à l'courte broque, ch'est ben<lb/>mi, y dit in aute.</p>
+        <p><lb/>A m'mote, y dit sti qui avot donné<lb/>l’premire idée, qu'in poudrot faire inne<lb/>saquo ben pus simble qu'tout cha.</p>
+        <p><lb/>In va récrire l'nom d'chaquin sur in<lb/>morceau d’papi, in mettra les dix noms<lb/>sin inne castchette, et l’premi qui vu-<lb/>dera ch'étra sti qui condura l'afant à<lb/>s'majon et l'soignera comme si ch'étrot<lb/>l’sen prope.</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Ch'est attindu, y dittent tertus.</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>In passe à l’plache sus l’côté, et sti<lb/>qui sait l’mi récrire, fait de s'pus belle<lb/>main, les dix noms sus dix bïets qui<lb/>met vin inne castchette.</p>
+        <p><lb/>In ervint à l’estaminet, et les dix co-<lb/>marates font inne garde d’honneur à<lb/>l’castchette rinfermant les noms des<lb/>dix bons tchœurs.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Allons, l'pus jomme approche de<lb/>l’urne et vas printe in bïet.</p>
+        <p rend="labelled"><lb/>— Attintion, qu’in li dit, n’in prind<lb/>foque in, pasqui faurot erqueminchi.</p>
+        <p><lb/>Y plonge s’main vin l’castchette et<lb/>ertire in nom. Vous n’savez po l’tcheu?<lb/>sti d’in ovri plafonneu, père de quinze<lb/>afants</p>
+        <p rend="labelled"><lb/>A la bonne heure, qui dit c'brafe<lb/><lb/>» homme, ch'est à mi qui devot ervenir,<lb/>» y fera moncheau inveuc l’z'autes, bah!<lb/>»tchan que l'soupe est faite, inne assitte<lb/>„ d'’pus in n'vot po l’plache, tchan qui<lb/>» n'd’a pou tchinze y n’d'a pou seize.</p>
+        <p><lb/>Et in condujant l’petit mioche à s'ma-<lb/>jon, l’brafe ovri, in l'présintant à s’com-<lb/>pane, li dit :</p>
+        <p rend="labelled"><lb/>— Tin, femme, prind c'Pafant, ch’est<lb/>a nous autes, mêle le inveuc ses frères<lb/>et sœurs, nous avons in afant d'pus. Du<lb/>que l'bon Di invot l'z'ojeaux y invo les<lb/>pateaux.</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>— T'est in brafe, ill' li dit s'femme, les<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <p><lb/>In attind parler tous les jours de si<lb/>rôles d'affaires, in n'vot foque vin les<lb/>mettes : des voleries, d'z'azazinats, des<lb/>ampes et des bras cassés, des batalles<lb/>ménaches, qu'in a sin tchœeur qui<lb/>ertille d plaiji tchan qu’in aprind inne<lb/>pelle action.</p>
+        <p><lb/>Et chi, ch'est acor pus beau, pasque....<lb/>ntait, accoutez, j'm'in va qu'minchi<lb/>queminchemint et vous direz com-<lb/>mi, tehan qu'j'arai fini, que ch'est<lb/>e action d'toute beauté.</p>
+        <p><lb/>Chest ljour d'erpos, in obli ses fati-<lb/>ues de l'semaine, et, tout in chaquin,<lb/>spartie d'cartes d’attaque, in bu-<lb/>spetite chope.... in satchant vin<lb/>inne pipette perdue vin les bruënnes<lb/>fintchie.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>L’SEIZIME</head>
+        <lg>
+          <l><lb/>Et pou chin qui a d'pus fort</l>
+          <l><lb/>In a tiré l'afant au sort.</l>
+        </lg>
+        <p><lb/>Chetot dimanche passé, à Hem.., des<lb/>pagnons ovris, s'trouvottent réunis à<lb/>dijaine vin l'cabaret Corman-<lb/>euscart</p>
+        <p><lb/>partie ill' est finie, in bot l'pairotte<lb/>in rinconte l'petit conte.<lb/>larmes vin l'z'is et j'sus fir que t'es<lb/>m'n'homme.</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <p><lb/>Et ill' l'imbrache pou s'bonne action.</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>L'nouveau afant va s’mêler inveuc<lb/>l'z'autes et jeue sans busï qui vint d'ête<lb/>secouru et sauver de l’misére par la<lb/>Charité, sous les traits d’in paufe ovri<lb/>plafonneu.</p>
+        <p><lb/>Vin l'quart d'heure que nous sommes,<lb/>des parelles actions y sont rares et ch’est<lb/>in bonheur pou l’Broutteux d’povoir<lb/>rinconter in si beau dévouemint.</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <ab><milestone unit="column" n="1"/><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL<lb/>DE LA BROUETTE<lb/>Agence ì aques.</ab>
+        <figure/>
+        <ab><lb/>Paris, 22 Octobre 1890.</ab>
+        <p><lb/>Un savant vient de découvrir le microbe<lb/>du cor aux pieds et conseille la vaccination<lb/>de ce virus sur le nez.</p>
+        <ab><lb/>DURILLON.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>GENEVIEVEde BRABANT<lb/>au Théâte du Risquonstout<lb/>(Suite).</p>
+        <p rend="styled"><lb/>In buque à tout casser sus l'porte.</p>
+        <p rend="heading"><lb/>L'SEIGNEUR</p>
+        <p><lb/>Allez voir qui qui buque.</p>
+        <p rend="heading"><lb/>IN VARLET.</p>
+        <p><lb/>Seigneur, c'est le capitaine des Bou-<lb/>reaux qui demande l’entrée.</p>
+        <p rend="heading"><lb/>L'SEIGNELT</p>
+        <p><lb/>Accordez.</p>
+        <p rend="heading" ana="#zabanshenas_pica-1241_0.6"><lb/>L'CAPITAINE (in sabe sus s’n'épaule).</p>
+        <p><lb/>Seigneur, (y fait tros glichales) Sei-<lb/>gneur, j'ai purgé....</p>
+        <p rend="heading"><lb/>L'SEIGNEUR.</p>
+        <p><lb/>Et bien quoi doncque, dites, vite, le<lb/>misérable il a-t-il expillé son crime in-<lb/>pouvantabe.<lb/></p>
+        <p rend="heading"><lb/>L'CAPITAINE.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Seigneur, (y fait tros glichates) son<lb/>corps déchiré z’en longs beaux vient<lb/>d'ete rue dans la voirie.<lb/><lb/></p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>L'SEIGNEUR (y s'élève).</p>
+        <p><lb/>Voilà d’un débauchu le périlleux nau¬<lb/>frache. Voila le vœu mauvais de la pros-<lb/>périté. Voila le précipize de la passion<lb/>funesse. Voila du chatimont la fin exem-<lb/>pelaire. Il est mort, c’est bien fait, y<lb/>n’ercommencera pus. (Y s’assid).</p>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Vous l'avez dit, Seigneur, à tout péché<lb/>misère et corde!</p>
+        <p rend="heading"><lb/>L'SEIGNEUR (y s'éléfe).</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Ne vous apèloïez pas sur le sort d'un<lb/>infâme qui a payé sa noirte injustize.<lb/>Mais, qu’avez-vous, princèze?</p>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p><lb/>Je sens, la.... comme un fardeau pe-<lb/>sant.... je sens mes sens qui s'éloignent<lb/>de moi.... un voile obcurcit la vue de<lb/>mes yeux.....</p>
+        <p rend="heading"><lb/>L'SEIGNEUR.</p>
+        <p><lb/>Vite, courez sercher les princes de la<lb/>séance; pour sauver mon épouse, je<lb/>donne mes états, vite, vite,</p>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p><lb/>Seigneur, j'ai quéque chose à vous<lb/>dire..., il ne me reste encore que trois<lb/>soupirs.</p>
+        <figure/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>BROUETTE LOCALE</head>
+        <figure/>
+        <p><lb/>In a perdu : in beau tchin d'cache qui<lb/>ratcheur tchan qu’in crie : Porthos.</p>
+        <p><lb/>In a treuvé: Inne paire de lifes d'école<lb/>loi vin in courro.</p>
+        <figure/>
+        <p><lb/>Ch'est Dimanche 26 Octobe, qui ara lieu<lb/>l’belle fête du Dauphin Roubaisien.</p>
+        <p><lb/>Tchi qui ira au Concert ara l’plaiji d’at-<lb/><lb/>tinte Madame Lambert-Foubert, lauréat<lb/>du Conservatoire de Lille ; l'bon tenor, M.<lb/>Pascalin; M. Duhamel ; l'jeune artisse vio-<lb/>lonisse, de Roubaix, déjà ben connu; M.<lb/>Chatteleyn, l'bonne basse solo du chorale<lb/>Nadaud et M. Duhem, in bon fin comique,</p>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>L'orCHESTE LAMOUREuX</head>
+        <p><lb/>Tcheu régal pou l'z'amateurs de l'bel<lb/>musique! Lamoureux donne in concer<lb/>Vinterdi 31 Octobe, à Roubaix, et v<lb/>prie d’croire qu’in ertind d'jà ses plachs<lb/>à l'avanche, savez.</p>
+        <p><lb/>Y ervint d’la Hollande, du qui s’a vua<lb/>clamé, porté in triomphe inveuc d’z’ercet<lb/>tes de quatorze mille francs pou chaqu<lb/>concerts!</p>
+        <p><lb/>Yfaut attinte cha, wetti tcheus morceam<lb/>qui vont jeuer:</p>
+        <ab type="head"><lb/>PREMIÈRE PARTIE.</ab>
+        <p rend="labelled"><lb/>1. Patrie, ouverture (G. Bizet).</p>
+        <p rend="labelled"><lb/><lb/>(Mendelssohn).</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>3. Menuet pour instruments à cordes. (Haendel.</p>
+        <p rend="labelled"><lb/>4. Ballade symphanique (C. Chevillard).</p>
+        <p rend="labelled"><lb/>5. Rhapsodie Norvégienne, 1er mouvement (La)</p>
+        <ab type="head"><lb/>DEUXIÈME PARTIE.</ab>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>1. Les Erennys (fragments), A danse grecque,<lb/>la Troyenne regrettant sa patrie (J. Massenet).</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>2. Ouverture du Vaisseau Fantôme. (Wagner).</p>
+        <p rend="labelled"><lb/>3. Parsi al (fragments symphoniques) A prelud<lb/>-<lb/>B l’enchantement du Vendredi Saint. (R. Wagner)<lb/>4. Les Adieux de Woteau. (Walkirie). (Wagren<lb/>5. Le cortège de Bacchus (Syvia). (Les Delibes)</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>S'adresser, pour les places numérotées, cher<lb/>Jubé, rue de la Gare, et pour les places non(num<lb/>rotées à l'Hippodrome.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Inveuc cha M. Meyer, des Madames<lb/>des Monsis qui vont tchanter et jeuerde<lb/>morceaux extrâ. et pou finir : Le Docter<lb/>Vieux Temps, du célèbre Nadaud, inter,<lb/>prété pa d'z'amateurs du Dauphin.</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Faut po d’mander tcheu fête, hein?</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <figure/>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Vous n'avez jomais été à Comines? ch'es<lb/>in beau p'tit indrot, savez.</p>
+        <p><lb/>Mais faut po aller comme chès copagne<lb/>d'Tourco qui z’ont pris inne voture dimas<lb/>che et l'z'evla partis pou! Comines fros<lb/>battant.</p>
+        <p><lb/>In s'amuse, in rigole, in bot même de<lb/>bouion à l'majon d’in amisse qu'in lrin<lb/><lb/>plie l'terrine d’auter cose..... si ben qu<lb/>momint du départ, y avot in des comarata<lb/>qui floënot sus ses djampes, comme in di<lb/>et pus moïé de l'taire avanchi. Yeet mala<lb/>y dittent chés copagnons, et y s'in <lb/>ben rate tcheur in méd’chin, quiarie<lb/>erwette, et dit in riant : inne boinne <lb/><lb/>vin les draps, y n’y paraftra pus.</p>
+        <p><lb/>In l'saque vin l'voture etin l'metau foss<lb/>Pou l'pus belle, je n'sais po si ch'est lana<lb/>du cahot, mais in m’a dit qu’ses copagnos<lb/>ont tertus rindu leu compte sus l'maa<lb/>qui étot ben apotagé et s'souvenera de<lb/>p'tit voyache à Comines, que ch'est in bar<lb/>p'tit indrot, vous n'avez jomais été?</p>
+        <figure/>
+      </div>
+    </body>
+  </text>
+</TEI>

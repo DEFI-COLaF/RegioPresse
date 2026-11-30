@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511546196</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1849-09-15">1849</date>
+          <idno type="ARK">bd6t511546196</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511546196</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.1"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.2"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nds-nl_0.7"><catDesc>Langue « nds-nl » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="4"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><milestone unit="column" n="5"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>les dernières correspondances, on croit savoir que la publi¬<lb/>cité donnée à la lettre du président de la République, loin<lb/>de faciliter les rapports des cardinaux avec le chef de l’ar-<lb/><lb/>mée française, les a rendus plus froids et plus antipathi¬<lb/>ques. Le pape lui-même est plus mécontent que jamais ; on<lb/>lui attribue cette parole qu’il aurait adressée à M. de Ray<lb/>neval : « Je ne puis pas, je ne veux pas rentrer dans</p>
+        <p><lb/>général Randon à la place du général Rostolan, cette no¬<lb/>mination ne paraît pas douteuse: on assure même que M.<lb/>Randon est parti pour l'Italie. On dit que les fonctions do<lb/>gouverneur de Rome auraient été offertes au général Be¬<lb/>deau qui les aurait refusées. La malheureuse publicité don¬<lb/><lb/>née à la lettre du président porte déja ses fruits ; nous<lb/>croyons qu’on n’est pas encore au bout et nous craignons<lb/>que tout ceci ne finisse par une reculade diplomatique,<lb/>car il nous paraît démontré maintenant que le sacré col-<lb/>lége ne fera pas de concession. On connait la cour de Rome,<lb/>on sait que les Barberousse et les Napoléon ont fini par se<lb/>briser contre la force d'inertie du général en chef des cons¬<lb/>ciences catholiques. Nous croyons que M. de Tocqueville</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>pour instruction de paraitre ignorer l'existence officielle<lb/>de la lettre du 18 août. Le but de ces instructions serait de<lb/>donner au pape le temps de se mettre en communication<lb/>avec les diverses cours et de recueillir l'avis de chacune sur<lb/>la conduite qu’il devra tenir à l'égard de la position inac-</p>
+        <p><lb/>n bi dMDutrre, Ls pid l lique vi eu vacil<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>Dans le monde politique, ou rencontre des hommes dont<lb/>l est difficile d'exprimer l'opinion par un mot. Sont-ils<lb/>légitimistes, Orléanistes, radicaux, matérialistes, Bonapar-<lb/>tistes, socialistes ou démocrates? Nul ne peut le dire: ils<lb/>tiennent de tous les partis à la fois; ils s'en vantent même,<lb/><lb/>A les entendre, c'est la véritable politique de ne pas en<lb/>avoir une déterminée. Ces hommes ignoreat que les par-<lb/>tis représentent ordinairement une idée, et, qu'en politi-<lb/>que, l'idée vraie exclut T'idée fausse; il s'agit seulement de<lb/>choisir entre toutes celles qui se disputent le monde, et non<lb/>de chercher à les concilier, puisque de leur nature elles<lb/>sont inconciliables. Ne voyons-nous pas en France de ces<lb/>hommes qui se posent en trait-d'union des partis, et qui,</p>
+        <p><lb/>luent toute vie, toute initiative; ils détruisent tous les ger-<lb/>mes d'avenir avec leurs continuelles préoccupations de</p>
+        <p><lb/>rsparti.-Cest--dire quils ne sri<lb/>tiers-parti. – Cest-à-dire qu'ils ne sont rien.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>fordent à réclamer le maintien ou le rétablissement des<lb/>anciens impôts. Ils sont presque unanimes en ce qui con¬<lb/>cerne le maintien de l'impôt sur les boissons, par le motif<lb/>que, dans la situation grave des finances de l’Etat, le res¬<lb/>pect des impôts établis peut seul empêcher une banqueroute<lb/>qui effraie les meilleurs esprits, un bouleversement finan¬<lb/>cier fatal au pays, funeste aux classes ouvrières qui atten¬<lb/>dent de l'autorité du travail le maintien de leur existence,<lb/>être faites à la loi sur l'impôt des boissons apporteront de<lb/>notables adoucissemens à sa perception, pénible pour cer¬</p>
+        <p><lb/>Quant à l'impôt du sel et à la taxe des lettres, les opi-<lb/>nions sont partagées, et nous ne pensons pas que des<lb/>vœux formels soient émis en faveur de leur rétablisse-</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>ua trouvé une opposition presque<lb/>unanime au sein des conseils. «Cet impôt, a dit le conseil gé¬<lb/>néral de la Somme, serait sans contredit le plus naturel et<lb/>le plus légitime de tous les impôts, mais ce ne serait qu'a<lb/>deux conditions: la première, c'est que sa base fût toujours<lb/>vraie, ce qui est impossible; la seconde, c'est que ce fût le<lb/>seul impôt, ce qui n'est pas.» Nous doutons que le projet de<lb/>M. le ministre des finances puisse résister à cette réproba-<lb/>tion formidable. Il faudra done chercher autre chose pour</p>
+        <p ana="#zabanshenas_lin_0.6"><lb/>On a généralement critiqué les impôts projetés, mais on<lb/>n’a indiqué aucun moyen de prévenir la terrible catastro¬</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>Il y a eu aujourd'hui un conseil des ministres à l'Elysée. M. le<lb/>général Oudinot avait été invité à s’y rendre pour donner des ex-<lb/>plications sur sa mission, sur ses résultats, sur les dispositions du<lb/>pape et du roi de Naples; car ce souverain joue un très-grand rôle<lb/>dans la politique actuelle de Pie IX. On a beaucoup discuté sur<lb/>l'opportunité et la convenance de la publicité donnée à la lettre<lb/>du président de la République, qui a expliqué lui-même qu'il n’a<lb/>vait pas voulu donner à cette confidence intime mise entre<lb/>nains d’un de ses officiers d’ordonnance le caractère politique qui<lb/>lui a été attribué à tort. Il a été question des embarras que susci<lb/>tait à Rome et en France la malencontreuse publication de la let¬<lb/>tre qui avait pour résultat d’exciter en Italie les mauvaises passion<lb/>et en France de diviser sur un point très-grave le parti modéré,<lb/>en compromettant ainsi la politique de l'ordre au profit des partis<lb/>violens qui relèvent la tête. Quelques ministres ont approuvé le<lb/>l'admettre comme base de la politique à suivre pour terminer<lb/>cette affaire de l'expédition de Rome si maladroitement commer<lb/>cée. Un ministre aurait dit: «Si cette lettre avait été lue dans l'As-<lb/>semblée constituante, elle aurait obtenu l'assentiment de la ga<lb/>che et de la majorité de cette Assemblée, et elle aurait été désap<lb/><lb/>prouvée par la droite; si elle avait été lue avant la prorogation<lb/>l'Assemblée législative, elle aurait été favorablement accueillie<lb/>par la gauche et par la montagne; elle eût été blâmée par la ma-</p>
+        <p><lb/>présient, et</p>
+        <p><lb/>le sein du conseil, que les ministres ine peiuveni continuer de res<lb/>ter dans le même cabinet; l'accord et l'homogénéité même appa<lb/>rente n’existent plus. On se fait des concessions au jour le jour<lb/>mais on est divisé au fond; et ces dissensions intestines prennen<lb/>une telle proportion, le sillon qui sépare les hommes et les politi¬<lb/>ques est devenu si profond que M. Odilon Barrot lui-même pens<lb/>qu'il faut se séparer et qu'une modification ministérielle est indis.<lb/>d'agitation dans les masses, non parmi les ouvriers véritables qu<lb/>ont reconnu qu'ils n’avaient rien à gagner aux révolutions, mais<lb/>Montagnards disent hautement que les divisions du parti modéré<lb/>doivent leur servir. Dans les départemens, on dirait qu’un mot<lb/>d'ordre est parvenu aux frères et amis pour leur rendre des espé¬<lb/>rances à demi éteintes et un courage qui commençait à faiblir. Ces<lb/>hommes, qui ne s'agitent que dans les mauvaises circonstances.<lb/>disent que tout va mieux pour la république démocratique et so¬<lb/>ciale, et que l’hiver ne se passera pas sans qu’elle ait pris sa re-<lb/>vanche; heureusement, le sabre du général Changarnier et la vi<lb/>gilance de l'autorité sont là pour nous rassurer contre ces prophé-<lb/><lb/></p>
+        <p><lb/>Tout le bruit qui s'était élevé au sujet de la leit devoir se calme<lb/>de la république sur les affaires de Rome, paraît devoir se calme</p>
+        <p><lb/>surtout à ceux dont la susceptibilité politique avait été plus spé<lb/>cialement blessée par la publicité officielle donnée à sa lettre, sans<lb/>eur assentiment, que cette lettre était un acte tout particulier<lb/>presque intime, qui ne pouvait engager en rien la responsabilité</p>
+        <p><lb/>sée devait seulement en faire usage dans ses relations particu-<lb/>lières avec les autorités françaises, et très-peu avec les membres<lb/>du gouvernement romain, car il n’avait pas de mission officielle ni<lb/>diplomatique; il n'avait pas reçu mission de faire publier la lettre,<lb/>surtout officiellement. M. le général Oudinot avait eu raison de<lb/>s'opposer à cette publication, ainsi que le général Rostolan qui</p>
+        <p><lb/>en dehors des règles ordinaires de la politique qui ne se renouvelle<lb/>ra pas plus que les Notes communiquées aux journaux, lesquelles<lb/>ne seront publiées qu’avec l’assentiment du conseil des ministres,<lb/>lorsqu'elles pourront engager la responsabilité du cabinet tout en-</p>
+        <p><lb/>erait falt de contraire aux inentions de a majorté de as semblée</p>
+        <p><lb/>parti modéré, qu’il est au pouvoir exclusivement par la volonté<lb/>de toutes les fractions de ce parti, et qu'il perdrait tout appui dans<lb/>la nation, s’il cessait de se diriger d'après ses principes; ce n'est<lb/>pas la montagne qui le soutiendrait ni le parti Cavaignac qui lui<lb/>donnerait son concours. Aucun jeu de bascule politique ne prolon¬</p>
+        <p><lb/>un acte personnel et intime en dehors des actes du gouvernement<lb/>régulier, comme l’expression de pensées justes au fond, quoique<lb/>exprimées en termes peut-être en dehors du langage officiel, en<lb/>un mot, comme un acte parti d'un bon sentiment un peu exagéré</p>
+        <p><lb/>leutre, mais non à ses terines, et qui tenait a ce que le payś connuat<lb/>la position particulière, s’est décidé, sous le bénéfice de ces expli<lb/>cations, à rester dans le cabinet au moins jusqu'à la fin de la pro-</p>
+        <p><lb/>informe quien raison de cet incident et des dissidences ministé<lb/>rielles (sic), la date de la convocation de l’Assemblée législative<lb/>soit devancée. La commission des 25 sera saisie de cette question</p>
+        <p><lb/>En somme, l'agitation soulevée par la lettre du président s'a-<lb/>paise, parce qu'on juge avec plus de sang-froid la portée et les<lb/>conséquences. Le pays a une trop grande confiance dans le prési¬<lb/>dent auquel il a donné les six millions de suffrages du parti de<lb/>l'ordre, pour croire que jamais son élu puisse manquer aux obli-<lb/>gations que cette acclamation nationale lui impose. — Le prési¬<lb/>dent est un homme sage, réservé, prudent et ferme, qui a accepté<lb/>la mission que les amis de l'ordre lui ont conférée, il la remplira<lb/>loyalement et jusqu’au bout. C’est le sentiment général à Paris;<lb/>ne compromettra pas sa parole engagée envers le parti de l'ordre.<lb/>tant une politique contraire aux intéréts de ce parti et de la France<lb/>entiere epeés anreciuesNapeons d ans on produon e<lb/>tous les genres; mais cela est perdu, parce que les haines et le<lb/>ressentimens politiques éparpillent toutes ces richesses morales<lb/>chaque parti en accapare une portion, et il n’en reste plus pour<lb/>service général de l'Etat ni pour la grandeur collective de la pa¬</p>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.7">
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>tisme, de civilisation: ce n'est ni le drapeau blanc, ni le drapeau<lb/>bleu, ni le drapeau rouge, c’est le vrai drapeau de la nation, le<lb/>de pays voudrait sibrer, 'esrta u'il s'abà ndenerdait luimêque<lb/>Mais un pays, et surtout un pays comme le nôtre, ne périt pas..<lb/>Je compte donc sur la Providence et sur la conscience publiqu<lb/>pour réussir dans mon œuvre de réconciliation générale et de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <figure type="decoration"/>
+        <p><lb/>Les évêques qui doivent composer le concile de Paris se</p>
+        <p><lb/>Le concile est convoqué pour le 17<lb/>nion a lieu au séminaire Saint-Sulpice. Les évêques de la<lb/>province de Paris seuls doivent en faire partie. — Il y au¬<lb/>ra peut-être aussi l'archevêque de Calcédoine et deux évê¬<lb/>ques d’une province voisine, qui ont demandé de venir as¬<lb/>sister à cette première assemblée de leurs collégues. Parmi<lb/>les prêtres se trouveront au concile de grands vicaires, des<lb/>théologièns amenés par les évêques et les délégués des<lb/>chapitres de la province. Les supérieurs des congrégations,<lb/>dont le siége est à Paris, seront aussi invités. — Il n’y au¬<lb/>ra pas de cérémonie extérieure. Le temps sera partagé en¬<lb/>tre la prière et le travail. Tout se fera dans le plus profond<lb/>recueillement et avec la gravité que l'église commande<lb/>Point de discussions vaines, point surtout de discussions<lb/>politiques. On ne pourra pas perdre le temps en paroles<lb/>inutiles; car, dans l'espace de huit ou dix jours, voici som-</p>
+        <p><lb/>à établir. — Synodes diocésains. — Rapports des métro-<lb/>politains et des suffragans. — Des évêques. — Des cha¬<lb/><lb/><lb/>Prêtres interdits. – 4° Etudes ecclésiastiques. – Faculté<lb/>Séminaires, institutions et écoles libres. – Ecole des Car¬<lb/>men et condamnation de quelques erreurs contemporai¬</p>
+        <p><lb/>l'outes les matières seront examinées dans<lb/>gations particulières. On vote sur les questions en congré-<lb/>gation générale. Les décrets sont portés par les évêques</p>
+        <figure type="decoration"/>
+        <p><lb/>« En vertu de la nouvelle constitution helvétique<lb/>droits de douanes ou péages sont devenus chose fédérale,<lb/>et tous les droits intérieurs devront être levés contre in-<lb/>demnité et transportés à la frontière. Quant aux péages du<lb/>Hauenstein, la commission douanière, dans une conférence</p>
+        <p><lb/>Par conséquent, nos vins destinés pour la Suissene<lb/>paieront plus de droits qu'a la frontiere, et circuleront 1</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <p><lb/>Nous recommandons aux hommes graves qui ont la</p>
+        <p><lb/>Une molle complaisance pour les rebelles ne fait qu’augmenter<lb/>leur audace, et plus on leur accorde, plus leurs prétentions dérai¬<lb/>sonnables se multiplient. Une multitude séditieuse répand la ter¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <p><lb/>Dans un dîner qui a eu lieu dernièrement à l'Elysée, M.<lb/>Louis-Napoléon Bonaparte a exprimé longuement et hau¬<lb/>Rement son opinion sur la politique qu'il croit la plus avan¬<lb/>tageuse aujourd'hui au tempérament et aux blessures de</p>
+        <p rend="labelled"><lb/>les imputations calomnieuses des uns et le zêle excessif des au<lb/>tres... S'il m’est donné, comme je l'espère bien, de fournir n<lb/>carrière présidentielle, mon pays appréciera l'inébranlable lign<lb/>mets ma gloire et consacre mes efforts, c'est à rassurer les esprits</p>
+        <p rend="labelled"><lb/>ies, ds iteigenes ne uent a u as d<lb/>nemens, ni les courages, ni même les talens supérieurs dans</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.1">
+        <head><lb/>Faculté de Droit de Dijon. – Année scolaire</head>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Le registre des inscriptions sera, conformément ̀l'ancien usage,</p>
+        <p><lb/>lundi 19 novembre</p>
+        <p rend="labelled"><lb/>Code civil. — M. Drevon: mardi, jeudi et samedi, à huit heu-</p>
+        <p rend="labelled"><lb/>nstitutes de Justinien. – M. Lacomme: lundi, mercredi et</p>
+        <p rend="labelled"><lb/>Législation criminelle, et Procédure civile. — M. Ladey:</p>
+        <p rend="labelled"><lb/>midi en hiver, et sept heures du matin en</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>Fandectes. – M. Lacomme: mardi, à trois heures.</p>
+        <p rend="labelled"><lb/>Droit administratif. – M. Serrigny: lundi, mercredi et ven-</p>
+        <p rend="labelled"><lb/>Code civil. — M. Besnard: mardi, jeudi et samedi, à trois heu-<lb/>res</p>
+        <p rend="labelled"><lb/>Droit commercial. — M. Laplace: mardi, jeudi et samedi, à</p>
+        <p rend="labelled" ana="#zabanshenas_nds-nl_0.7"><lb/>irer, et en ée<lb/>of sue</p>
+        <p rend="styled"><lb/>ours approfondi sur les questions Cours de pandectes<lb/>civil.– Cours de droit administratif. - Cours de pandéctes.</p>
+        <p><lb/>Conférences par leçons et argumentation, sous la présidence</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>taire pour interroger les éleves et s'assurer de leurs progrés. I<lb/>en indiqueront ultérieurement les jours et heures, d'après leur</p>
+        <p><lb/>pre les cours de seco de année, àlexeeption du cours de pa<lb/><lb/>es</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/>aux chargés de blé et farine, venant de Tonnerre, St-<lb/>2 venant de Brazey, pour Dijon.— 2 bateaux chargés de tuiles,<lb/>enant de Brazey, pour Dijon. — 2 bateaux chargés de charbon<lb/>pateaux chargés de fûts vides, venant de Paris, allant à Mâcon.—<lb/>pateaux chargés de houille de Givors, 4 pour Tonnerre et 6 pour<lb/>bières et Dijon, allant le long du Canal et en Saône. —1 bateau<lb/>41 bateaux chargés de marchandises diverses, venant de Paris,<lb/>pour Dijon et Lyon, et de Lyon allant à Paris, telles que teintu¬<lb/>es, bois d'Inde, couperose, indigo, huiles, savon, bois d'acajou<lb/>marbre, cuivre, acier, blanc de Troyes, meubles, cacao, plomb,<lb/>zine, etc. — 4 bateaux chargés de plâtre, venant de Pont-de-Pa<lb/>Veuvey, allant à Saint-Jean-de-Losne. — 2 bateaux chargés de<lb/>planches, venant de Besançon, pour Dijon. — 1 bateau chargé de<lb/>pavés, venant de Vandenesse, pour Dijon. — 9 bateaux chargés<lb/>de pierres de taille, venant de Saint-Jean-de-Losne, allant à Plol<lb/>gés de sable, venant de la Saône, pour le chemin de fer de Dijol<lb/>chargé de vinaigre, chargé à Dijon, pour Besançon. —15 bateaux<lb/>chargés de cock, venant de Blanzy, pour le chemin de fer de Di</p>
+        <figure type="decoration"/>
+        <p><lb/>,24 1.</p>
+        <p><lb/>e nomstees radeaux est de 17, donna<lb/>tennags do..............</p>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.2">
+        <p ana="#zabanshenas_frp_0.8"><lb/>Le dépôt du 67e de ligne a quitté Dijon; il est remplacé</p>
+        <p rend="labelled"><lb/>faires étrangères et petite-fille de M. de Tocqueville. ancien<lb/>préfet de la Côte-d'Or, épouse M. de Blic, officier d'artille-</p>
+        <p rend="labelled"><lb/>adresse aux préfets des instructions nouvelles pour réprimer<lb/>les abus et les dangers du colportage et assurer l'exécution</p>
+        <p><lb/>Aux termes de cette circulaire, les colporteurs devront<lb/>justifier à toute réquisition des magistrats et fonctionnai¬<lb/>res publics, et spécialement des juges de paix, des maires.<lb/>adjoints, commissaires de police, agens de police munici-</p>
+        <p><lb/>se fera, de vendre ou de colporter sur la voie publique des<lb/>livres, écrits ou images de quelque nature qu’ils soient;</p>
+        <p><lb/>Ils ne pourront s’opposer à ce que leurs déclaras<lb/>soient contrôtées et à ce qu'on visite scrupuleusement e</p>
+        <p rend="labelled"><lb/>vé, ces jours derniers<lb/>pendu à un arbre de l'allée de la Retraite, près la porte<lb/>Neuve. C’est un jeune charpentier de Dijon; il aurait été<lb/>poussé, pense-t-on, par des chagrins de famille, à se sui-</p>
+        <p rend="labelled"><lb/>Marne, pour l'année 1849, s'ouvrira à Chaumont le 29 oc-<lb/>tobre prochain, sous la présidence de M. Chanoine, conseil-<lb/>ler à la cour d'appel de Dijon, nommé par ordonnance de<lb/>M. le ministre de la justice, en remplacement de M. Dumay,</p>
+        <p rend="labelled"><lb/>rue Saint-Philibert, 51, se fera dimanche 16 du courant, a<lb/>deux heures précises. Plusieurs morceaux de poésie seront</p>
+        <p><lb/>a manifestation pacifique est une pièce à spectacle en trois<lb/>ositions du public. vici la trme orinaire d a pièc</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>huit journaux des plus haut colorés vont criant partout<lb/>que le ministère est vendu à l'étranger, que le chef de l'Etat tra¬<lb/>hit le pays, que la représentation nationale conspire contre le peu<lb/>ple, qu'il y a lieu de décréter tout cela d'accusation, et d'en appe-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>re et la<lb/>marche de la cérémonie. Avis est donné aux clubs de faire ferme<lb/>50,00 la ru. Le reez-vou est sur les boulevards, depuis</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

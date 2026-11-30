@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153710h</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1847-10-16">1847</date>
+          <idno type="ARK">bd6t51153710h</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153710h</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.2"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET CRAEDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><milestone unit="column" n="1"/><lb/>«Le lieutenant-général, gouverneur-général de l'Algérie,</ab>
+        <p><lb/>menace d'une nouvelle révolution, nous nous permet-<lb/>de, qu'il y a en tête de l'article une omission importante<lb/>n'est peut-être pas involontaire, mais que nous som-</p>
+        <p><lb/>brillé des personnages pour lesquels les rédacteurs ha-<lb/>nels de la Réforme gardent un pieux souvenir : les<lb/>aton, les Marat, les Saint-Just, les Couthon, les Robes-<lb/>rre, pourquoi les avoir omis? pourquoi ne pas nous<lb/>ce que cette sympathie n’aurait pas été grande? est-ce<lb/>ir n'aurait laissé dans les esprits qu’une impression de</p>
+        <p><lb/>Restauration. Nous ajouterons même que cette déplora¬<lb/>époque de nos vicissitudes révolutionnaires est incon¬<lb/><lb/>lablement celle que l'opinion a flétrie avec la plus sévère<lb/>rsistance. Vainement les plus illustres écrivains de ce<lb/>ces figures qui s’y montraient au premier rang, pour<lb/>réhabiliter, pour en adoucir les traits hideux et sanglans;<lb/>n'a vu là qu'un caprice de romancier, et pas un homme de</p>
+        <p><lb/>Ainsi, nous le répéterons, ayant à l'appui de notre<lb/>mpris celle de la république; non, il n'y a pas de gou¬<lb/>ation est acceptée comme une arme légitime. M. Ledru¬<lb/>lin regarde tout le monde du haut de sa vertu; eh bien!<lb/>Ledru-Rollin serait bien surpris d’apprendre qu’il y a à<lb/>ptre connaissance, dans le parti républicain, des hommes<lb/>ile regardent comme un intrus dans le camp des com¬<lb/>inistes, et qui, à un jour donné, le traiteraient comme<lb/>communistes traitent les gants jaunes et les talons rou¬<lb/>Un jour, Armand Carrel, qui était alors en prison à<lb/>nte-Pélagie, désespérant de diriger les républicains de<lb/>plors. Les imbéciles furieux désignaient à leur tour Ar¬<lb/>ind Carrel par l'épithète d'aristocrate, et, en cas de nou¬<lb/>e insurrection sur les barricades, promettaient de tirer<lb/>ir premier coup de fusil à son adresse. Et cependant, la<lb/>ibune et le National en 1832 avaient la prétention, com¬<lb/>la Réforme aujourd'hui, d'être les représentans les plus<lb/>ncères de cette opinion qu'on appelle la reine du monde,</p>
+        <p><lb/>Il paraît aujourd'hui certain que l'idée d'avancer l'é¬<lb/>ue de l'ouverture des chambres a été abandonnée. C'est</p>
+        <p rend="labelled"><lb/>M. le lieutenant-général Bedeau a salué sa venue dans</p>
+        <p rend="labelled"><lb/>pied sur le sol d'Afrique, je suis heureux d'être l'organe de la<lb/>population entière pour vous donner la respectueuse assurance<lb/>que vous trouverez ici, comme toujours, le plus sincère dévoue-<lb/>ment, le fidèle souvenir des faits accomplis, et particulièrement</p>
+        <p rend="labelled"><lb/>Mon cher gènéral, j'accepte avec reconnaissance les vœux<lb/>pour l'avenir, et le bienveillant souvenir d'un modeste passé. Jo<lb/>ne puis apporter à l'Algérie ni les brillans services, ni l’expérience<lb/>et les hautes qualités de mes illustres prédécesseurs; mais un dé-<lb/>vouement sans bornes à mon pays, à ses institutions, à l’œuvre<lb/>glorieuse et civilisatrice que la France a entreprise sur cette terre.<lb/>En acceptant la haute et difficile mission qui m’est confiée, et<lb/>m’a profondément honoré, j'ai moins compté sur mes propres for¬<lb/>ces que sur le concours de tous ceux qui m’entourent, sur la va¬<lb/>leur de notre armée, sur le mérite tant de fois éprouvé de ses<lb/>chefs, sur le patriotisme et l'esprit éclairé de la population civile.</p>
+        <p rend="labelled"><lb/>Messieurs, si je puis rendre ici quelques services à la France<lb/>et contribuer, pour ma faible part, à la prospérité de l'Algérie,</p>
+        <p><lb/>Ces paroles, prononcées avec chaleur et d'une voix ferme<lb/>et sonore, ont été accueillies par des cris unanimes de:</p>
+        <p><lb/>Le clergé, le corps consulaire, la magistrature, les diffé¬<lb/>rens services administratifs et les divers corps de l'armée<lb/>ont été successivement reçus par S. A. R., qui a trouvé<lb/>l'occasion d'annoncer au tribunal de commerce la publica-<lb/>tion prochaine de l’ordonnance qui laissera la nomination</p>
+        <p><lb/>Cette heureuse nouvelle a été suivie d'une autre, celle de<lb/>la constitution des municipalités dans les principales villes<lb/>de l'Algérie. Ces deux communications ont été accueillies</p>
+        <p><lb/>A six heures, M. le duc d'Aumale a pris place au dîner<lb/>qu'it avait bien voulu accepter de M. le lieutenant-général</p>
+        <p><lb/>Au dessert, M. le lieutenant-général Bedeau a porté le</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>« Messieurs, le roi donne aujourd’hui le plus éclatant témoigna-<lb/>ce de sa bienveillante et patriotique sollicitude pour la prospérité<lb/>de la France africaine. Le roi a voulu qu’un de ses fils, Mgr. le<lb/>duc d’Aumale, vînt associer son avenir à la difficile et nationale<lb/>direction des intérêts algériens. Nous offrons respectueusement<lb/>au roi l’hommage de notre très-vive et très-profonde gratitude.<lb/></p>
+        <p rend="labelled"><lb/>Confians dans le succès dès à présent garanti par les brillans<lb/>faits d'armes du prince, et plus encore par son habile et bienfai-<lb/>sante administration que le passé nous rappelle, tous ici, Mes-<lb/>sieurs, colons, administrateurs et soldats de l’Algérie, nous pro¬<lb/>mettons à notre nouveau gouverneur-général qu’il nous trouvera<lb/>constamment unis pour mieux assurer le progrès civilisateur de</p>
+        <p rend="labelled"><lb/>C'est par cette union persévérante, c'est par la réciprocité<lb/>d'une confiance inaltérable et sympathique qu'il nous sera donné<lb/>d’accomplir successivement et sûrement la noble tâche que la<lb/>France s’est imposée en Afrique, au profit du monde entier, dans</p>
+        <p rend="labelled"><lb/>Déjà l'illustre maréchal, qui naguère était encore à notre tête,<lb/>a glorieusement commencé cette grande et belle mission par six<lb/>années de victoires, par la réorganisation du peuple conquis, par<lb/>la réalisation des premières conséquences heureuses de la conquê<lb/>te. Le roi lui a donné le plus digne successeur. Remercions-le cor¬</p>
+        <p><lb/>M. Lichtlin, président de la chambre de commerce, a</p>
+        <p rend="labelled"><lb/>«A.S.AR. Monseigneur le duc d'Aumale, gouverneur</p>
+        <p rend="labelled"><lb/>Notre concours ne vous manquera pas, Monseigneur; vous<lb/>pouvez compter sur notre dévouement et sur notre respectueuse<lb/>affection. Ces sentimens sont gravés aujourd’hui dans nos cœurs.<lb/>Nous saluons dans votre venue le commencement d’une ère nou¬<lb/>velle, non moins féconde pour l’Algérie que glorieuse pour la</p>
+        <p rend="labelled"><lb/>ive monseigneur le duc d'Aumale, gouverneur général de</p>
+        <p><lb/>Lorsque les cris répétés de vive le duc d'Aumale! ont</p>
+        <p rend="labelled"><lb/>« Vous avez, Messieurs, accueilli avec chaleur la santé du<lb/>vous avez écouté, avec une bienveillance qui m’a vraiment tou-<lb/>ché, les vœux dont M. Litchlin vous a fait entendre l’expression;<lb/>recevez-en mes remercîmens; tous mes efforts tendront à réaliser<lb/>vos espérances; je voudrais être plus digne d'y répondre; je cher-<lb/>cherai à remplir de mon mieux la tâche difficile de succéder à l'il¬</p>
+        <p rend="labelled"><lb/>Ce que je puis affirmer, Messieurs, c'est que j'ai foi en l'ave¬<lb/>nir de ce pays et dans l'étoile de la France qui désormais préside<lb/> ses destinées. La volonté persévérante de la nation, l'intrépidite<lb/>de notre armée, l'énergie et l'intelligence de nos colons triom<lb/>pheront de tous les obstacles; c'est donc avec confiance que je bois<lb/>avec vous à la prospérité de l'Algérie et à son brillant avenir.»</p>
+        <p><lb/>Ces paroles, du nouveau gouvernenr général, ont excité</p>
+        <p><lb/>M. le duc d'Aumale a fait publier un ordre du jour ainsi</p>
+        <p rend="labelled"><lb/>« En prenant le commandement de l'armée d'Afrique, le gou¬<lb/>verneur-général de l'Algérie croit devoir témoigner à tous les of¬<lb/>ficiers, squs-officiers et soldats qui la composent, combien il est</p>
+        <p rend="labelled"><lb/>il sait depuis long-temps ce que l'on peut attendre de leur dévoue-<lb/>ment au roi et à la France. Confiant dans leur courage, confiant<lb/>dans le mérite éprouvé de valeureux généraux, il ne doute pas<lb/>que le succès ne continue de couronner tant de nobles efforts.</p>
+        <p rend="labelled"><lb/>L’armée, qui vient d’accomplir tant de grandes choses, a salué<lb/>d'universels regrets l'illustre chef à qui elle doit tant de gloire, et<lb/>sous les ordres duquel j’aurais tant aimé à me retrouver encore.<lb/>Qu’il reçoive ici la nouvelle expression du bien vif et bien recon¬<lb/>naissant souvenir que lui conservera toujours l'armée d'Afrique.</p>
+        <p><lb/>Un autre ordre du jour annonce que M. le lieutenant-gé-<lb/>néral Changarnier, mis à la disposition du gouverneur¬<lb/>général de l'Algérie, par décision royale du 17 septembre<lb/>1847, a pris, à partir du 6 octobre, le commandement de la<lb/>division d'Alger, et provisoirement établi son quartier-gé-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_fr_0.2">
+        <p rend="labelled"><lb/>ALGÉRIE. — Le Moniteur algérien du 6 Octobre contient<lb/>setais sur laréceptio fa tae al.le duc d'Aumale dont</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <dateline><lb/>Chaque jour, dit Arnal, dans les Cabinets particuliers, il arrive</dateline>
+        <p><lb/><lb/>explique. Je viens</p>
+        <p><lb/>Mes automates saluent, mangent, boivent et parlent. Ils sont,<lb/>du reste, d’une tenue irréprochable. J’espère pouvoir arriver à<lb/>les faire marcher, car jusqu’à ce jour, malgré la peine que je me<lb/>suis donnée, ils ne marchent pas. Mais ils parlent, ils parlent, que</p>
+        <p><lb/>Quatre de ces automates sont déjà confectionnés. Je les tiens à<lb/>la disposition des patriotes de province qui, n’ayant pas d’orateurs<lb/>sous la main, veulent pourtant se livrer à quelque manifestation</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>La manière de se servir de mes automates est bien simple. Vous<lb/>les placez à la tribune, vous faites jouer un ressort, et les voilà<lb/>partis. La corruption nous déborde. — La France marche vers un<lb/>abîme. – Quand secouerai-je la poussiêre? — Le pays est en-<lb/>chainé au dedans et avili au dehors, — La patrie est en danger.<lb/>Et tout cela articulé avec une sonorité et un accent patriotique</p>
+        <p><lb/>Faut-il maintenant vous faire apprécier les avantages de cette<lb/>utile invention? Grâce à mes automates, les réformistes départe-<lb/>mentaux n’auront plus à craindre les caprices dans le genre de ce¬<lb/>lui dont M. Vivien a donné le déplorable exemple, en refusant<lb/>d’aller manger du veau avec des patriotes, sous prétexte qu’ils ne<lb/>voulaient pas porter la santé du roi. Mes automates ne manque¬<lb/>ront jamais; ils seront accompagnés d’une lettre de voiture et ar¬<lb/>riveront avec la plus rigoureuse exactitude. Et puis, on n’aura à<lb/>craindre ni le manque de mémoire, ni le lapsus linguæ. Ils ne<lb/>diront que ce qu’ils doivent dire: rien de plus, rien de moins.</p>
+        <p rend="labelled"><lb/>Ah! J’allais oublier de vous dire que, dans la prévision des ap¬<lb/>plaudissemens, des oui, oui, non, non, des trépignemens de joie,<lb/>ai pratiqué au cylindre qui se trouve dans l'estomac de chacun<lb/>de mes automates, des,crans qui déterminent des temps d’arrêt,<lb/>pendant lesquels l’enthousiasme patriotique pourra librement se</p>
+        <p><lb/>Inutile d'insister plus long-temps sur l'utilité de mes automa-<lb/>tes réformateurs appelés à remplacer dans les banquets les dépu¬<lb/>tés indépendans, qui n’aurout plus, grâce à moi, qu’à conserver<lb/>pour la session prochaine une éloquence qu’ils gaspillaient si im¬</p>
+        <p rend="labelled"><lb/>P. S. Je joins à ma lettre le tarif de mes automates, emballage<lb/>compris. Les frais de transport sont à la charge des patriotes qui</p>
+        <p rend="labelled"><lb/>—On nie effrontément que M^e Marie ait demandé, au<lb/>banquet d'Orléans, autre chose que le partage des droits<lb/>politiques. N'en déplaise aux contradicteurs, le partage des<lb/>fortunes est tout aussi explicitement réclamé par l'orateur<lb/>radical que le partage des droits politiques, et ce dans le</p>
+        <p rend="labelled"><lb/>Non, non, ils luttent (les bourgeois) contre la fraternité com¬<lb/>me ils luttent contre l'égalité. Partager la fortune, ne serait-ce pas</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p><lb/>On a adressé à l'Etoile et nous nous empressons de re-<lb/>produire la lettre suivante que nous recommandons chau¬<lb/>dement à nos réformistes. Le secret qui vient d'être décou-<lb/>vert de faire de l’éloquence et de l'enthousiasme à la méca¬</p>
+        <p><lb/>Voici ce que c'est: Je suis mécanicien et réformiste, c'est assez<lb/>vous dire que je charme mes loisirs par la lecture des journaux<lb/>patriotes. Il paraît que les banquets qui, soit dit entre nous, me<lb/>paraissaient passés de mode, comme les manches à gigot, sont de-</p>
+        <p><lb/>Quelques députés, parmi lesquels se distingue M. Odilon Bar¬<lb/>rot, poussent le patriotisme jusqu'à aller de ville en ville pour<lb/>communier avec les légitimistes et les républicains, grande et<lb/>sainte communion qui, s’il faut en croire M. Considérant, doit<lb/>déterminer la résurrection de la France. Mais, hélas! tout s’use<lb/>dans ce monde, et quel que soit le zèle ardent des voyageurs de la<lb/>réforme, je crains qu'ils meurent à la peine, et que les patriotes<lb/>des départemens soient réduits à l’éloquence des Gavet du crû.</p>
+        <p><lb/>Pour éviter un tel malheur, voici ce que j’ai inventé, sans ga-<lb/>rantie du gouvernement: grâce à mes connaissances mécaniques,<lb/>l m’a été donné de pouvoir fabriquer quelques automates réfor¬<lb/>mistes qui me paraissent appelés à obtenir un immense succês, et<lb/>dont je pourrais dire, si j'étais moins modeste, que le besoin se</p>
+        <pb facs="0002.xml"/>
+        <p ana="#zabanshenas_fr_0.7"><milestone unit="column" n="1"/><lb/>Le Journal des Débats présente quelques aperçus rela-<lb/>tifs à la session des conseils généraux. Voici quelques-unes<lb/>de ses observations : « La confection d’un code rural est<lb/>peut-être, dit-il, la plus ancienne de toutes les questions<lb/>qui occupent les conseils généraux. Nous commençons<lb/>craindre qu’elle ne soit éternelle. Il faut donc qu’un code<lb/>rural soit un monument plus difficile à élever que le code<lb/>civil lui-même; car tous les gouvernemens qui se sont suc-<lb/>cédé depuis 50 ans ont mis la main à l'œuvre, et le code<lb/>rural est encore à faire. La dernière tentative a été faite<lb/>en 1834, et l’on sait qu’elle n’a pas été plus heureuse que<lb/>les autres. Bref, la question reste entière, et malgré le<lb/>vœux pressans des conseils généraux, Dieu sait quand elle<lb/>sera résolue. Il est pourtant bien à désirer que les travaux<lb/>préparatoires entrepris sur ce sujet à différentes époques<lb/>ne restent pas sans résultat. A ce projet d’un code rural se<lb/>rattache naturellement la question relative à l'embrigade<lb/>ment des gardes champêtres, qui semble reculer plutôt<lb/>qu’avancer, au grand détriment de l’agriculture et de la<lb/>police rurale. Il y a quelques années, cette question obte¬<lb/>nait les honneurs de la discussion parlementaire, et main¬<lb/>Renant il n’y a plus que les conseils généraux qui s’en oc<lb/>cupent. Cependant les vices du régime actuel et les prin¬<lb/>cipes qui doivent servir de base à la réforme semblent éga¬<lb/>lement reconnus. On convient généralement que les gardes<lb/>champêtres, tels qu’ils sont constitués aujourd’hui, ne<lb/>remplissent pas les conditions d’indépendance et de capa¬<lb/><lb/>cité nécessaires à leurs utiles fonctions. On s’accorde éga¬<lb/>lement à penser que le remède serait dans une mesure lé¬<lb/>gislative qui attribuerait au préfet la nomination des gar¬<lb/>des champêtres, sur la présentation du maire, et qui, en<lb/>leur imposant des conditions d’aptitude plus sévères, leur</p>
+        <figure type="decoration"/>
+        <p><lb/>L’article que nous avons publié dans notre dernier nu¬<lb/>méro, relativement à un traité de commerce conclu avec<lb/>la Perse par notre gouvernement, est extrait du Moniteur<lb/>universel. Il a, par conséquent, un caractère tout officiel.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <figure type="decoration"/>
+        <p><lb/>Une vive fermentation règne depuis quelques semaines<lb/>parmi les populations catholiques des cantons des Grisons<lb/>et de Saint-Gall, dont le vote reste encore en suspens, et<lb/>doit donner ou enlever la majorité au parti qui veut la</p>
+        <p><lb/>Des projets de loi présentés au grand conseil de Genève<lb/>donnent au pouvoir une espèce de dictature militaire. Qui¬<lb/>conque du contingent ou de la réserve fera une absence<lb/>sans en avoir obtenu la permission spéciale, encourra qua¬<lb/>tre mois à deux ans de prison, avec une amende de 3 à 10 f.</p>
+        <p><lb/>tion du Sunderbund, à l'expulsion des jésuites et à la ré-<lb/>vision du pacte, vient de s’introduire à Genève; on sait<lb/>qu’elle est déja organisée à Berne, à Lausanne et dans les</p>
+        <p><lb/>D'après les nouvelles les plus certaines, communiquées<lb/>de toutes les parties de la Suisse, dit l'Helvétie, l'espoir du<lb/>Sanderbund repose sur des troubles qui éclateraient dans<lb/>les cantons libéraux, avant la réouverture de la diète,<lb/>troubles qui seraient appuyés immédiatement par des ba-<lb/>taillons de Fribourg, de Lucerne et du Valais. Les prépa¬<lb/>ratifs sont faits, et aussitôt que les grands conseils de St.-<lb/>Gall et des Grisons se seraient prononcés pour des mesures<lb/>coërcitives, le signal serait donné et le Sunderbund pren¬<lb/>drait l'initiative. Ce plan de campagne est fort beau; mais i<lb/>suppose deux choses : l'une, qu'il y aura des mouvemens<lb/>réactionnaires; l’autre, que les gouvernemens liberaux se<lb/>croiseront les bras et n'auront pas la force de les compri¬<lb/>mer et de faire face à leurs ennemis extérieurs. Nous pen¬<lb/>sons que le directoire et les gouvernemens cantonaux sont<lb/>instruits encore mieux que nous de ces plans insensés, et<lb/>que les dispositions sont prises pour les déjouer sur toutes<lb/>les frontières à la fois. Berne mobilise en ce moment 50 ba-<lb/>taillons d'infanterie, formant, avec les carabiniers, l'artil-<lb/>lerie, la cavalerie, un effectif de plus de 50,000 hommes<lb/>Des gardes civiques volontaires s’organisent aussi dans<lb/>plusieurs localités. Argovie fait des armemens non moins<lb/>formidables. Il organise tous ses contingens, jusqu’au</p>
+        <p rend="labelled"><lb/>On lit dans le Constitutionnel neuchâtelois du 9 oc-<lb/>tobre.<lb/></p>
+        <p rend="labelled"><lb/>«La Gazette de Berne annonce que le gouvernement de Neu¬<lb/>châtel a fait acheter à Besançon 3,000 fusils, qu’il destine à être<lb/>envoyés au canton de Fribourg : Ce fait est complètement faux.»</p>
+        <p rend="labelled"><lb/>« A la suite de bruits qui leur annonçaient l'arrivée dans ce pays<lb/>d’armes et de munitions destinées pour le canton de Fribourg,<lb/>des individus appartenant à l’opinion radicale se sont mis, par<lb/>forme de passe-temps, à arrêter les voitures sur les grandes rou<lb/>tes. Au Locle, des pompiers, pris de vin, qui revenaient d’un<lb/>exercice, ont arrêté deux chars que les voituriers ont vigoureu<lb/><lb/>sement défendus et réussi à arracher de leurs mains; une nouvelle<lb/>tentative de les enlever a été faite dans le village même du Locie<lb/>mais déjouée par l'activité de la gendarmerie. La justice informo<lb/>contre cet attentat à la sûreté des routes, dans lequel on nous assure<lb/>que des étrangers au pays ont joué le principal rôle; ils appren¬<lb/>dront bientôt par où on en sort. Ces chars contenaient des objets<lb/>mobiliers. A Fleurier, des voitures ont été arrêtées de la mèmo<lb/>manière par une bande d'individus armés de bâtons; elles conte¬<lb/>naient des marchandises diverses, et entre autres des limes; un char<lb/>chargé de vin mousseux a été arrêté de nuit près de la Cluzette<lb/>les individus qui l’ont assailli ont, malgré la résistance du voitu¬<lb/>rier, ouvert ses caisses de force. La justice informe sur tous ce<lb/>faits, dont les auteurs ne tarderont sans doute pas à apprendre<lb/>que ce n’est pas impunément qu'on viole la libre circulation; le<lb/>Bouvernemen nue minquera sans duutt pas de prendre des me-<lb/>aller au partage des droits politiques? or, les priviléges partagés<lb/>ne sont plus des priviléges. Que deviendraient alors ces rêves de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>Le pape Pie IX vient de créer le régime municipal dans</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Le motu proprio de Pie IX sur l'organisation du consei<lb/>municipal et du Sénat est publié. C’est une grande réforme<lb/>pour Rome, privée depuis si long-temps du bénéfice des<lb/>institutions municipales dont jouissent les autres villes des<lb/>Etats pontificaux. Ce décret est généralement approuvé,<lb/>car il est concu dans des principes libéraux. C’est ainsi,<lb/>par exemple, qu’il enlève aux autorités ecclésiastiques la<lb/>tenue des registres de l'état-civil pour la remeltre aux mains</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <p><lb/>En Espagne, le Fomento du 1^er octobre publie un bando<lb/>du général Concha, capitaine général de la Catalogne, et<lb/>qui déclare en état de blocus toute la frontière de Catalo¬<lb/>gne regardant le royaume de France. Toute personne ve¬<lb/>nant de France en Catalogne, ou passant de Catalogne en<lb/>France, devra faire viser ses papiers par les commandans</p>
+        <p><lb/>Les dernières nouvelles de Catalogne ne sont pas satis-<lb/>faisantes. Le 30 septembre, à trois heures du matin, les<lb/>murailles de Berga ont été escaladées par 600 factieux qui<lb/>sont restés maîtres de la ville pendant six heures. Ils se son<lb/><lb/>emparés des fonds de toutes les caisses publiques, et, en se<lb/>Retirant, ils ont emmené trois riches habitans que sans</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.3">
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Voici une nouvelle qui, toute simple qu’elle peut paraî¬<lb/>tre au premier coup d’œil, n’en est pas moins un fait</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>civilement à Marseille, en 1842, Mille victoria della Ripa<lb/>appartenant à la religion israélite. Jeudi dernier, M. et<lb/>Mme Vecchi, d'après les ordres de S. S. Pie IX, ont reçu<lb/>l'église Notre-Dame-de-Lorette, à Paris, la bénédiction<lb/>nuptiale. Le prix de la dispense a été supprimé. M. Vecchi<lb/>n'a eu à payer que 10 fr. pour frais d'enregistrement. On<lb/>dit que c’est le premier mariage autorisé par l'Eglise, de¬<lb/>puis l'origine du catholicisme, entre catholiques et israé-<lb/>lites, et l'on en infère que le pape n'est pas moins ami du<lb/>progrès dans l'ordre religieux que dans l'ordre pol-</p>
+        <figure type="decoration"/>
+        <p><lb/>satiou, sans aucune demande préalable et sans qu'il ait été rie</p>
+        <p rend="labelled"><lb/>somme de 2,400 fr., comme dans les années précédentes. Cett<lb/>destinée à l'entretien du mobilier de la préfecture, qui n'aura pas</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>vu le rapport de M. le préfet, qui réclame pour la caserne de gen</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p rend="styled"><lb/>eneaina<lb/>général, exa-</p>
+        <p><lb/>Considérant que cette demande est exactement la reproduction<lb/>de celle qui a été présentée par le même officier précédemment,<lb/>et sur laquelle le conseil a pris, en 1843, une décision qui la rej<lb/>tait, maintient sa première décision par les motifs énoncés, et re-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>conseil général, sur la demande du sieur Comparot, menuisier<lb/>Semur, en paiement d'une somme de 121 fr. qui lui serait due<lb/>pour la confection et le placement de deux fenêtres à la caserne<lb/>de gendarmerie de Semur, sur la demande de M. Petit, alors ar¬<lb/>chitecte du département, et sans autorisation préalable; attendu<lb/>que les investigations auxquelles s’est livré l'architecte du départe-<lb/>ment, M. Suisse, établissent que les fenêtres étaient indispensa-<lb/>es au, mon de leu ur ítura, vote, comme dee départe-</p>
+        <p rend="labelled"><lb/>mettre un acte du plus criant arbitraire. Vendredi, au mo¬<lb/>ment où le bateau à vapeur l'Industriel s’apprêtait à re¬<lb/>partir pour Neuchâtel, les passagers étaient déjà à bord, le<lb/>président du conseil d’état Blanchenay est arrivé à bord,<lb/>accompagné du préfet d’Yverdon et d’une escorte de gen¬<lb/>darmerie, et s’est emparé de force du bâtiment; il a donné<lb/>ordre au capitaine de le quitter et d’en remettre le com¬<lb/><lb/>mandement; il a sommé l'équipage de rester à bord, a<lb/>remplacé le pilote par un matelot qui venait d’être renvoyé,<lb/>et a contraint le mécanicien de demeurer à son poste. Les<lb/>passagers ont été renvoyés à Neuchâtel dans une voiture</p>
+        <p><lb/>Leconseil d'état du canton de Vaud s'est emparé de ce<lb/>bateau à vapeur, dans le but de croiser dans les caux du<lb/>lac de Neuchâtel pour intercepter les caisses d’armes desti-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Dès-lors le bateau s’est mis en croisière sur le lac de<lb/>Neuchâtel, arrêtant et visitant les embarcations qu’il ren¬</p>
+        <p><lb/>Le convoi de munitions attendu pour Fribourg s’élève,<lb/>dit-on, à 100,000 kilog. de poudre. Il doit déboucher par<lb/>les Verrières et tout le long de cette route (Val-St.-Sulpice<lb/>et Val-de-Travers); des bandes de radicaux armés atten-<lb/>dent, arrêtent au passage les chars, et les visitent de fond<lb/><lb/>en comble, de crainte qu'ils ne recèlent quelques muni¬</p>
+        <p><lb/>Le bateau est monté par 24 carabiniers, 6 artilleurs et<lb/>une pièce de 4. Le capitaine est un officier de marine qui<lb/>servi dans la marine hollandaise. Voici les Vaudois maî-<lb/>tres du lac et pouvant transporter des troupes en grand</p>
+        <p rend="labelled"><lb/>glio et ses aides-de-camp, le colonel Zurgillen et Pfyffer,<lb/>capitaine d’artillerie, s’apprêtaient à retourner à Lucerne,<lb/>leur voiture fut entourée près de l'hôtel du Faucon par un<lb/><lb/>groupe nombreux d’individus vociférant les plus grossie¬<lb/>res injures et proférant même des menaces. M. de Salis¬<lb/>Soglio sauta de sa voiture, et, allant droit aux plus échauf-<lb/>fés des assaillans, il demanda ce qu’on lui voulait. Pen¬<lb/>dant cette altercation, trois individus armés de batons se<lb/>précipitèrent sur le capitaine Pfyffer, mais celui-ci para les<lb/>coups et renversa même l’un des agresseurs. Le rassem¬<lb/>blement se dissipa alors. Plusieurs arrestations ont eu</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.2">
+        <p><lb/>ches dans les prix de 60 fr. à 140 fr.; 80 pores gras à l fi<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>n^o 5, par une voiture à deux chevaux, conduite par le sieu<lb/>Tribet, quoique graves, ne paraissent nullement dangereu</p>
+        <p rend="labelled"><lb/>bre 1844 est prorogé au 2 octobre 1849. Cet article 5 e<lb/>les voitures de 17 centimètres de largeur de bandes et au</p>
+        <p><lb/>dans la prison de Châlon-sur-Saône, sous la prévention d'a</p>
+        <p rend="labelled"><lb/>precortne, oni a clle quieisti dunssa de duai<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

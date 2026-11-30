@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170818s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1863-03-19">1863</date>
+          <idno type="ARK">bd6t51170818s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170818s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.2"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>Prix des abonnements (payables d'avance):</ab>
+        <figure/>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Administration et Rédaction, place du Palais, 2, à Dijon.<lb/>PROPRIÉTAIRE ET RÉDACIEUR EN CHEF, CharleS NOELLAT.</p>
+        <p><milestone unit="column" n="1"/><lb/>Hors du département, 1 fr. de plus par trimestre.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p rend="labelled"><lb/>la dem<lb/>daction d'une adresse aux Polonais et à<lb/>Langiewiez et la formation d'un comité in<lb/>ternational de souscription, auquel seront<lb/>invitées à adhérer les municipalités de</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>de lord Paimerston, n'hésite pas à déclarer<lb/>quée à Riga, pendant que les vaisseaux<lb/>cuirassés de l'Angleterre iraient à Saint.<lb/>Pétersbourg, sommer le czar de rendre à<lb/>En menaçant Alexandre II d'une nouvelle<lb/>alliance franco anglaise, le Post ajoute que<lb/>les cabinets de Londres et de Paris ne sont<lb/>séparés que par de simples nuances, et que<lb/>l'opinion publique en France aussi bien</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>citude pour la Pologne ; en ltalle, en Suède<lb/>on prépare des manifestations; partout,<lb/>enfin, la nationalité polonaise trouve des<lb/>amis et des défenscurs qui protestent de<lb/>leurs sympathies, soit par des encourage-<lb/>ments énergiquement formulés, soit par d'a-</p>
+        <p><lb/>demande avant tout en ce moment la Polo-<lb/>gne, c'est de l'argent, toujours de l'argent<lb/>et encore de l'argent. L'escentiel n'est pas</p>
+        <p><lb/>Chille et de Cochinchine, apportées par la<lb/>Pays demandent à l'unisson à tous les fu-<lb/>turs candidais de se soumettre à l'ordre de<lb/>choses actuel, un électeur de Valencien-<lb/>Thiers d'avoir à se prononcer. Celuici,<lb/>lui, n'a pas perdu la tradition de sa vie<lb/>pariementaire, et il repousse cette vio-<lb/>lence que l'on voulait exercer contre sa</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p rend="labelled"><lb/>Thiers, en consentant à rentrer dans la vie<lb/>publique, mais je ne puis au sacrifice de<lb/>mes goûis et de mon repos ajouter celui de</p>
+        <p><lb/>pelle celle qu'on fit à Michel de Bourges,<lb/>De Louis Philippe. « Etes vous républicain?<lb/>lui cria une voix. « Le candidat regarda<lb/>son interlocuteur et répondit : « Je suis<lb/>« aujourd'hui ce que j'ai été hier, ce que<lb/>« cela doit vous suffire; si vous ne me<lb/>« deux cs, n t esft. Dans les</p>
+        <p><lb/>sortira jamais de la bouche des candidats<lb/>truchements les organes de la presse of-<lb/></p>
+        <p><lb/>au courant de toutes les nouvelles que<lb/></p>
+        <p><lb/>de M. Larabit sur les pétitions relatives à<lb/>la Pologne a commencé mardi. Le Sénat.<lb/>après avoir écouté M. Bonjcan, M. le vi-<lb/>Poniatowski, a remis la suite des débats<lb/>orateurs inscrits, ainsi que tes explica-</p>
+        <p><lb/>vient de faire un grand pas. Le grand<lb/>meeting de Guidhall, qui a cu lieu le 17<lb/>a voté à l'unanimité une résolution par la-<lb/>de ses rapports diplomatiques avec la Rus-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_lin_0.2">
+        <ab><lb/>Barbe nls véterisire &amp; Genlis.<lb/>UDIONY-EX-PLAINE</ab>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>tère de leurs habitants. la grandeur et la<lb/>générosité de leurs actes. celle de Saint-<lb/>Jeande-Losne est, sans contredit, au pre-</p>
+        <p><lb/>politiques, durant lesquelles le citoyen dis.<lb/>de peur ; son honneur et sa fière indépen-<lb/>danco sont sortis intacts des plus lourds et</p>
+        <p><lb/>exaltée par le dévoûment, devenait une</p>
+        <p><lb/>que tous acceptaient le joug et courbaient<lb/>50la téte, ils la portaient haute, toujours prêts</p>
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <p><lb/>ent, qu'elles viennent de l'étranger ou<lb/>du dedans ; ils se préservent de l'une par<lb/>l'étude et l'application des droits impres-<lb/>criptibles de la liberté ; ils repoussent<lb/>autro avec leur épée de 1636 et de</p>
+        <p><lb/>les autres ce qu'ils veulent pour eux-<lb/>mèmes; aussi chaque fois qu'une nation<lb/>écrasée par le despotisme, s'indigne et<lb/>retrouve son épte égarée, la pétité ville, en<lb/>sentant battre son cœeur, resserre lés liens<lb/><lb/>qui l'unissent solidairement à tout homme</p>
+        <p><lb/>La Pologne mutilée, sanglante, mais<lb/>donnant l'élite de ses énfants pour chas-<lb/><lb/>eer le czar, devait à coup sùr exeiter l'ar<lb/>deur généreuse des Saint-Jean-de-Los nóis...<lb/>Ils n'ont pas calculé les chances de sueces<lb/>ou de revers de ce peuple martyr, les<lb/><lb/>moyens possibles ou non de lui envoyer des<lb/>secours, ils ont entendu son appel, ils y</p>
+        <p><lb/>nation, qui, n'ayant jamais accepté la li<lb/>vréc des rois. des empereurs et des czars,<fw type="digitisation-artefact"><lb/>ce gallican.fr/Bibliothèque nat</fw></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>duire a la délivrance, il fallait un soldat de<lb/>la liberté, un de ces héros voués à l'affran¬<lb/>chisement curopéen, il fallait Maryan Lan-</p>
+        <p><lb/>mère, sentant ses humiliations et souffrant<lb/>de ses douleurs, il comprit dès son enfance<lb/>et partagea, devenu jeune, les hontes et les<lb/>souffrances des autres peuples; en agitant<lb/><lb/>cation: sauver ia Pologne en concourant</p>
+        <p><lb/>et la pratique de la solidarité ioternatio<lb/>nalc qui l'animaient lorsqu'avec le héro,<lb/><lb/>de Varèse, il arrachait l'italie des serres</p>
+      </div>
+      <div type="article-multicol">
+        <p><lb/>pagner par une de mes femmes, je laisserais<lb/>croire qu'on peut me faire injure ; Judith em-</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>à voire désir. Le jour ou vous donnez audience<lb/>aux plus humbles, je me présenterai, et ma<lb/>visite sera à la fois un solut et un adieu. Vous<lb/>n'avez plus besoin de moi. J'ai appelé l'étoile<lb/>sur votre tête; elle est venue s'y poser. Je puis<lb/>rentrer dans mon ombre. Ce hasard qui vous a<lb/>livré mon secret offre un côté dangereux qui<lb/>peut amener des suites regrettables. Je ne veux<lb/>y voir qu'un présage favorable. Le temps est<lb/>proche où l'action interprótera ln parole et la<lb/>commenters en la complétant. Dès ce moment<lb/>mon rôle cesse. Je n'ai pas une voix à me faire<lb/>entendre dans la tempéte. Le dicu des com-<lb/>bais rous dictera le roite et roire courage rous</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>tirer s la soltude ou je priersi pour ros dra¬<lb/>Voire vie, jusqu'à ce jour, a été providentielle<lb/>ment conduite. Je vous suis apparue pour vous<lb/>montrer le chemin que vous cherchiez; je rous<lb/>ai transmis l'âmé de l'Italie qui bat dans votre<lb/>poitrine. Je deviens un instrument inutite. Con¬<lb/>tinuez seul votre route et entrainez les homees<lb/>avec vous. Ne regardez plus derrière vous et<lb/>n'écoutez pas à vos pieds les petites paroles.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545086061</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1884-10-05">1884</date>
+          <idno type="ARK">bd6t545086061</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545086061</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_ina_0.6"><catDesc>Langue « ina » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.5"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Un Numéro: 10 centimes</fw>
+        <fw type="runningTitle"><lb/>Numéro 115. (3me ANNÉE).</fw>
+        <fw type="runningTitle"><lb/>ABONNEMENTS:<lb/>payables d'avance<lb/>3mois. fr.1-50<lb/><lb/>6<lb/>Etranger, port en sus.</fw>
+        <dateline><lb/>DIMANCHE 5 OCTOBRE 1884.</dateline>
+        <figure type="decoration"/>
+        <figure/>
+        <head><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</head>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/>Administration: FRERE-GLORIEUX, Imprimeur, rue de Lille, 18. — Rédaction : Jules WATTEEUW, rue Desurmont, 31</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_wln_0.5">
+        <head><lb/>LA MODE</head>
+        <figure/>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>La mode est un tyran dont rien<lb/>ne nous délivre.</p>
+        <p><lb/>Cheulle semaine, po pus surpris d'vir<lb/>vin les journals, qu’inne anglaisse d'In-<lb/>gueulterre, Mam’zelle King, ill' cachot à<lb/>faire venir la mode des maronnes pou les<lb/>femmes! pus d'jupes ! pus d'ropes! pus<lb/>d'poufs ! pus d'tralalas !</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Allez, allez, Broutteux, taiji vus, qu’vous<lb/>direz tertus; ch’est tout des mintiries,<lb/>cha la. Pure vérité ! j'l'ai lu vin plusieurs<lb/>gazettes. Et pus, in dirot qu’ch’est du<lb/>nouveu! y a lommint qu’les femmes y por¬<lb/>tent les maronnes... à certains côtés.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Mais pou tchangi d’conversation, cau-<lb/>sons inne fos d'chin qu’in appelle la mode.<lb/>Est-ce qui a inne saquo d'pus bizarre sus<lb/>la terre du monde? Tchan qu’in vot les<lb/>gravures d’y a seulemint tchinze ans, in<lb/>dit: qu'mint qui étot permis d's’habii essiu?<lb/>in dirot tut des zozottes et des faijeux<lb/>d’tour. Et vous pinsez qu’tchan qu’in verra<lb/>sus d'z'images, nou binettes d'aujord’hu,<lb/>vin trente ans, qui n'arot po d'quo attra-<lb/>per des mas d’vintes de rire ? In rit d’ja<lb/>euch'teur in erwettant d'certains types, a<lb/>forche qui sont rococos, in dirot qui z'ont<lb/>pris modèie sus d'z'araignés.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>Et chin qui a acor d’pus fort, ch’est qui<lb/>arriffe, que, in met sus sin corps in affaire<lb/>malgré so, pasque ch'est la mode! Que<lb/>Moulez vous? y dittent les p'tités Madames<lb/>an poussant in souspir; il faut bien s'ba-<lb/><lb/>biller au goût du jour pour ne pas être<lb/>ridieer C'est la mouen.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Ah! la mode! in v'la in drôle de jeu!<lb/>Mais au définitif de tut, quoqu'ché qu'la<lb/>mode? y n'a personne qui sarot l'dire au<lb/>jusse. Y n'd'a qui vont réponde que ch'est<lb/><lb/>inne affaire de goût, d'z'autes inne affaire<lb/>de caprice. Mi, j’pinsse que gramint des<lb/>saquos qu'in porte au jour d’aujord'hu in<lb/>n'les met sus sin corps ni par goût, ni par<lb/>caprice, in les met pasque ch'est la mode !<lb/>Ch’est toudis c’mot la qui ervint par<lb/>deseur.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Et ch'n'est po seulemint vin les vète-<lb/>mints ; mais vin les couteumes, l’z’usages,<lb/>ptout cha, y a inne mode, y a inne saquo<lb/>qu’in sut et qu’in dot suvre pou n’po paraîte<lb/>ridicule, à vou motte que ch'n’est po<lb/>drôle, cha?</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>V'la d'ta l'heure qu'in va ête obligi<lb/>d'mingi des saquos qu'in aime po pasque<lb/>ch'est la mode !</p>
+        <p><lb/>Ebé, va ben.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Et ch'est qu'y n'faut po croire qui n'a<lb/>qu'vin les pays civilisés, savez; jusqu'a les<lb/>sauvages y z’ont la mode aussi. Pure<lb/>vérité!</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Chez les nègres d'Guinée, y faut avoir<lb/>des grossés lèffes comme des bords de pot<lb/>d’champe et in nez de l’grosseur de min<lb/>peung, tout raplati sus l'fidjure d'sin visa-<lb/>che, pour ête prope.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Chez les Hottentots, au pus qu'inn<lb/>femme ill' a in gros par derire au pus.<lb/>qu'ill' est belle.</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>A d’z'autes côtés, les sauvaches s'pass'-<lb/>tent d'z'anneaux comme des cherques<lb/>d’tonneux vin leu nez et leu z’orelles pour<lb/>ête à la mode.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Chez les chinoises, est ce que pour ête<lb/>belle y n’faut po avoir in p'tit pid de l'gros-<lb/>seur d'inne goque? au pus p’tit au mi.<lb/>Tchan qu’inne chinoisse ill' ne sait pus<lb/>aller, à forche qu'ill' a ses pids abîmés,<lb/>qu'in peut les mette vin in cafotin, qui faut<lb/>l'tenir in d’sous des bras pou marcher,<lb/>ch'est adan qu'ill' est a la mode! merci<lb/>pratiques !</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>Et in erwettant par derire nous autes,<lb/>même in France, in vot qu’au dix-septième<lb/>siècle y faulot qu'inne femme ill' étot<lb/>grosse et crasse pour ête distinguée, po<lb/>trop lourd, savez? y faulot avoir de l'cra-<lb/>che tout jusse. Et au siècle après, ch'étot<lb/>tout l'contraire; au pus sec au mi, pour ête<lb/>à la mode adan, y faulot beteu vire l’jour<lb/>au travers de sin corps, inveuc inne tchan-<lb/>delle.</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Etvas-t-in dédé, inveuc inne mode essin,<lb/>in povot appeler les femmes à la mode,<lb/>clique-a-z’oches, adan.</p>
+        <p><lb/>Et sous l'Directoire, y faut croire qu'in<lb/>étot po fort vêtu, pusqu’y a inne tchanson<lb/>d'Despréaux, qui dit :</p>
+        <ab type="head"><lb/>Grâce à la mode</ab>
+        <lg ana="#zabanshenas_pica-1241_0.6">
+          <l><lb/>Une chemis' suffit (bis)</l>
+          <l><lb/>Ah! qu'c'est commode,</l>
+          <l><lb/>Une chemis suffit</l>
+          <l><lb/>C'est tout profit.</l>
+        </lg>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9"><lb/>In 1830 ch'étot l'usage, pou les hommes,<lb/>d'ête blancs comme des couque-baques, y<lb/>faulot avoir l’air malade et aller pa les rues<lb/>comme d'z'étiques pour ête à la mode.<lb/>Ebé, j't'ermercie.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Et la coiffure, in v'la acor inne saquo<lb/>qu’ill' a tchangi d'mode !... dire que in 1778<lb/>in n'd’in portet qu’in appelot à la Frégate.<lb/>Ch’étot inne coiffure d’inne hauteur énor-<lb/>me et in haut d'tout y avot in bateau!<lb/>Ch'étot la mode.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Ebé, y n'est po acor trop tard pou vir<lb/>les femmes de Tourco inveuc des p'tités<lb/><lb/>brouettes, essin, in haut d’leu perruque,<lb/>mi j'riro</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Mais, inne saquo que j'busi, ch'est a<lb/>cheulle nouvelle mode qu'in veut faire<lb/>passer d'faire porter des maronnes à les</p>
+        <pb facs="0002.xml"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>t</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>ML TÉLÉGRAPHIQUE SPÉCIAL</head>
+        <head><lb/>Agence Havaque</head>
+        <ab><lb/>DU BROUTTEUX</ab>
+        <ab type="head" ana="#zabanshenas_ina_0.6"><lb/>Paris, le 1or octobre 1884.</ab>
+        <p><lb/>L'académie française, en proie à un<lb/>rhume de cerveau interne, a toussé si fort<lb/>que la coupole de l'Institut, ébranlée,<lb/>s'est lézardée et écroulée sur elle avec<lb/>fracas. Heureusement, personne n'a été<lb/>tué, mais presque tous sont blessés et im-<lb/>potents pour le reste de leurs jours et<lb/>contraints de s’installer avec leurs fau-<lb/>teuils sur le pont des Arts !... espérons que<lb/>la charité viendra les secourir.</p>
+        <ab ana="#zabanshenas_pica-1241_0.6"><lb/>Maddvinte.<lb/>femmes !... Après qu'in n'fait po aller les<lb/>hommes in jupon.</ab>
+        <p><lb/>A vou mode?</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>Ze comprenez pas bien... hon?</ab>
+        <ab type="head"><lb/>PIDAGACHE</ab>
+        <ab type="head"><lb/>L'MARIAGE DE RIGAUBERT</ab>
+        <p rend="labelled"><lb/>(Suite)</p>
+        <ab type="head"><lb/>L'NOTAIRE</ab>
+        <p><lb/>Maintenant, si te volez, nous allons<lb/>parler de sérieusement... hon?Si le zeune<lb/>homme y désirez faire mariaze, l’occasion<lb/>il est entre me mains...Voyez vous? hon?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>Et du qu'ill' est cheulle créature?</p>
+        <ab type="head"><lb/>PIDAGACHE</ab>
+        <p><lb/>Silence, Rigaubert, moderatus! vos<lb/>paroles forment obstacle à la volubilité du<lb/>langage de Monsieur le notaire ci-joint.</p>
+        <ab type="head"><lb/>L'NOTAIRE</ab>
+        <p><lb/>C'être vrai... nous disons que ze l'as un<lb/>servante, que ze l’appellez Mitche... com¬<lb/>prenez? hon?... ce l’est un orpheline de<lb/>père et de mère... ze l'as promis à se papa<lb/>quansqu’il a presque morir, que m’occu-<lb/>per de faîre un petit position... Mitche il<lb/>a un peu de l’arzent, ce zeune homme<lb/>aussi... Mitche bon fille, y parlez fran-<lb/>çais et flamand...hon? Mais te comprenez<lb/>que ze faut prenez de renseignements sur<lb/>ce arçon... hon? et puis ze devez parler à<lb/>Mitche aussi...ze veux pas faire ce mariace<lb/>comme si ze vendre un maison, hon?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Bah! des renseignemints, Pidagache y<lb/>est chi y peut vous in donner qu’a d’main,<lb/>si vus volez. Tchan qu’a mi, j’sais ben chu<lb/>qu’in va faire inveuc les doupes, j'vas<lb/>monter tout d'inne in magasin d’ojeux,<lb/>j'vindrai des djéoles, des coulons, des<lb/>tchins, des pinchons, des tarins. J’arai in<lb/>magasin commey a à Lille vin l'rue d'l'Es-<lb/>tation, quo... Min mon père ch’étot l’pre-<lb/>mi ojeleu d’Roubaix et Tourco.</p>
+        <p><lb/>Je ferai simplement une observation<lb/>synagogue a Monsieur le notaire. Si nos<lb/>regards ne peuvent contempler la per¬<lb/>sonne dite Mitche, et si cette personne ne<lb/>peut envisager, ne fut ce qu’un atome, la<lb/>personne destinée à le protéger dans le<lb/>sentier de la vie conjugale, qu'elles seront<lb/>les impressions réciproques? Si Monsieur<lb/>le notaire pouvait ménager une entrevue.</p>
+        <ab type="head"><lb/>L'NOTAIRE</ab>
+        <ab type="head"><lb/>PIDAGACHE</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Ne pourions nous voir la dite Mitche.</p>
+        <ab type="head"><lb/>L'NOTAIRE</ab>
+        <p rend="styled" ana="#zabanshenas_pica-1241_0.8"><lb/>Mitche?... hon? si, si, ze vas faire venir<lb/>tout suite, (y crie) Mitche! Mitche!<lb/>(o'la qu’in vot rintrer inne grande fille,<lb/>maigre comme in soré, inne vraie planque<lb/>à pain. Tchan qu’ill' fait aller ses d jam-<lb/>pes in dirot in compas, ill' abache s'tête<lb/>pou passer à l'porte.</p>
+        <p rend="styled" ana="#zabanshenas_pica-1241_0.8"><lb/>MITCHE (inveuc inne fine voisse comme<lb/>inne flâte).</p>
+        <p><lb/>Te l'as moi demandé, Meinherr?</p>
+        <ab type="head"><lb/>L'NOTAIRE</ab>
+        <p><lb/>Ce zeune homme ici, y venir pour par-<lb/>ler... il avez besoin, dire un mot particu-<lb/>lièrement... Monsieur Pedaache si te veux<lb/>venir par ici ze l'as quelque çose a vous<lb/>demander, (y s’in vont).</p>
+        <ab type="head"><lb/>RIGAUBERT (in wettant Mitche)</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Cha ch'est inne perche à pos d'chu-<lb/>que !!! (y s'assittent à côté d'l'inne l'aute...<lb/>et n'd'a po in des deux qui overt s'bouque.</p>
+        <ab><lb/>(A suivre).</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <ab><milestone unit="column" n="2"/><lb/>Tourco, à M. Landouzy, à Roubaix. Prix des ! que l'salle est beto finie, sti qui avot fan</ab>
+        <ab type="head"><lb/>BROUETTE LOCALE</ab>
+        <p><lb/>In a perdu : in trousseau d'clefs, in porte-<lb/>feulle, inne pétite liche blanque et in hecto<lb/>d’toubac.</p>
+        <p><lb/>In a trouvé: in tchin roux, in porte-monnaie.<lb/>6 hommes rostes et deux afants.</p>
+        <ab type="head"><lb/>d</ab>
+        <p><lb/>Nous v'la à peine rintrés vin l'saison des<lb/>concerts et in n'd'annonce d'jà d'tous les-côtés.</p>
+        <p><lb/>L'douze d’octobre, à 7 heures, grand con-<lb/>cert offert à les sociétaires et les dames du<lb/>P'tit-Chateau. (Y paraît qu’in va jeuer inne<lb/>pétite opérette au goût d’chic); d’abord, à<lb/>l'semaine qui vint, vous verrez l'programme.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>L'dix-neuf d’octobre, à 8 heures, à l'Hippo-<lb/>drome de Roubaix, in grand concert donné<lb/>pa les Cricks-Sicks et d’z'artisses au limereu<lb/><lb/>un. In verra leus noms, aussi, à l'semaine qui<lb/>vint.</p>
+        <p><lb/>T'chi qui veut acater des cachets à l'avan-<lb/>che, y n'a qu'à aller à Mou J. Rosoor, à<lb/>places: chaises, 5 fr. ; premières, 2 fr. ; secon-<lb/>des, 1 fr.; troisièmes, 0,50 cent.</p>
+        <p><lb/>Y parait qu'cha va ête in concert esplendiffe!</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Mardi au soir, invers dije heures, vin l'rue<lb/>de l'Cloque, v’la qu’in attind tout d’inne is<lb/>cœup in brut incroïabe... bim... boûm... cra...<lb/>cra... craque... bi berli de line... Seigneur dé<lb/>Di, tus les gins rat'cheurtent d’tus les côtés,<lb/>in attind des gins crii : C'hest l'’ergénateur de<lb/>l'filature au lin qui va sauter... in vot des fer-<lb/>nêtes de t'champe s'overt et des voisses flûtées<lb/>d'fimmes, qui dittent: D'où qui a du feu ? In<lb/>vot d'z'hommes in nivette raccourir à leu<lb/>porte in d'mandant: Quo qu’y a?</p>
+        <p><lb/>Vous n’savez po quo qu’ch'étot? In mar-<lb/>chand imbulant d'peunterres frites, qui avot<lb/>tourné trop court l'rue Desurmont in courant<lb/>et les pots d’fer, l'z’etchumoires, l’fourneau,<lb/>tout étot volé les quate fers in l'air... Ch'est<lb/>cha qui avot réveyi tout l’quarti.</p>
+        <p><lb/>In vot par là qu’in p’tit saquo peut alfos<lb/>produre d'grands effets... pa l'temps que </p>
+        <p rend="heading"><lb/>d</p>
+        <p><lb/>Ebé, diminche, aujord’hu quo, 5 octobe,<lb/>y ara d'quo s'amuser ; l'Homme-Cheval §<lb/>t'heur à Tourco, y a des courses et carrousels<lb/><lb/>in voture boulevard Gambetta, pindant que<lb/>l'musique jeura sus l'kiosse de l'plache Thiers,<lb/>à cing heures du soir. D'abord, v'là chi l'pro¬<lb/>gramme des morceux jeués pa l'Harmonie<lb/>Tous quennoise :</p>
+        <figure type="table"/>
+        <ab><lb/>AUBER.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_pica-1241_0.5">
+        <head><lb/>VIEUX DICTONS TOURQUENNOIS</head>
+        <p><lb/>Tchan que l'glaine tchante pus heut que<lb/>l'keu, faut li rabatte sin catchet.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_wln_0.7"><lb/>In connot l'homme pa l'z’actions.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Tchi qui fait magemint craint toudis.</p>
+        <ab><lb/>(a suivre).</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.6">
+        <head><lb/>ATTRAPE!</head>
+        <p><lb/>Monci Tintoin y est maîte-interpreneur,<lb/>y interprind tout chin qu’in veut ben<lb/>faire faire, et vous n'avez po b'son d'ar<lb/><lb/>chiteque, pût !... Monci Tintoin y con<lb/>tout, d’pus l'plure qu’au perlinpinpias<lb/>Ch'est in ars... y n'a posin parel a chint<lb/>lieues à la ronde.<lb/>or</p>
+        <p><lb/>Y vint d'faire inne interprise, per<lb/>long de s'n'indrot, pour inne salle de bar<lb/>ou ben d'concert, pou donner des fêtes<lb/>quo. Si ben, que l'semaine passée, veyan<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

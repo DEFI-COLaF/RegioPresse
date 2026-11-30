@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9605832j</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1911-11-01">1911</date>
+          <idno type="ARK">bpt6k9605832j</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9605832j</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.9"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pap_0.9"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>O Toulouso! Ciulat Maïralo</fw>
+        <fw type="runningTitle"><lb/>SIESIÈMO ANNADO. — No 24</fw>
+        <dateline><lb/>NOVEMBRE-DÉCEMBRE 1911</dateline>
+        <ab><milestone unit="column" n="1"/><lb/>ORGANE DE LA SOCIÉTÉ<lb/>Les Toulousains de Toulouse</ab>
+        <p rend="heading" ana="#zabanshenas_pap_0.9"><milestone unit="column" n="2"/><lb/>Que bufo un cop eado mes</p>
+        <ab><lb/>ADRESSER CE QUI CONCERNE<lb/>L'Auta, la Société et le Musée<lb/>au Président, 3, rue Lapeyrouse</ab>
+        <ab><milestone unit="column" n="3"/><lb/>SECRÉTAIRE DE LA RÉDACTION:<lb/>RAMOUN de la BOLHO<lb/>ADMINISTRATEUR:<lb/>Paul ROUCOLLE</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><lb/>Euvre de patriotisme local, elle s'adresse à<lb/>tous les Toulousains et méridionaux soucieux</ab>
+        <ab type="head"><lb/>AVIS</ab>
+        <p><lb/>La Société « Les Toulousains de Toulouse »<lb/>a pour objet la protection et la conservation<lb/>des monuments, des traditions de Toulouse et<lb/>du pays toulousain, ainsi que le maintien de<lb/>la langue d'Oc.<lb/>de défendre leur patrimoine commun. Elle est<lb/>affiliée au Félibrige, et elle rang d'Escolo.</p>
+        <p ana="#zabanshenas_lin_0.9"><lb/>Réunion générate, le samedi 16 décembre,<lb/>au Sénéchal, vue de Rémusar.</p>
+        <quote><lb/>Adoption des nouveaux Statuts.</quote>
+        <p rend="styled"><lb/>— Le Musée des Toutousains de Toulouse fins-<lb/>tallé Caserne de la Mission) sera ouvert le di-<lb/>manche 10 décembre, de 10 peures à midi.<lb/>charpente, afin de faciliter leur réédification<lb/>dans un lieu approprié.</p>
+        <p><lb/>Ces restes, en dehors de leur valeur his-<lb/>torique et universitaire, présentent un inté-<lb/>rêt artistique considérable ; car d'abord les<lb/>colonnes, en chène massif, sont ornées de<lb/>belles moulures gothiques à la fois vigou¬<lb/>reuses et élégantes ; ensuite elles constituent<lb/>le seul Cloitre civil du Moyen-Age, entière-<lb/>ment en bois, que nous ayons à Toulouse et<lb/>peut-être dans le Midi.</p>
+        <p><lb/>L'intérèt de ces restes est incontestable<lb/>et il a été reconnu, non seulement par tous<lb/>les Archéologues toulousains, mais encore<lb/>par MM. Feuga et Galinier qui y ont fait<lb/>deux visites.</p>
+        <figure type="decoration"/>
+        <p><lb/>La Société des Toulousains de Toulouse<lb/>cèderait volontiers la propriété de ces boise-<lb/>ries à la Ville en vue d'une réédification,<lb/>moyennant une petite subvention annuelle<lb/>qui lui permettrait de développer son (Euvre<lb/>essentiellement toulousaine. La Société,<lb/>qui n'a jusqu’ici reçu aucune subvention de<lb/>personne, estime que la Ville pourrait exa-<lb/>miner le montant à fixer, et elle pense<lb/><lb/>qu'une subvention annuelle de 400 à 500 fr.<lb/>pourrait être accordée, en échange de ces<lb/>pièces, qui ont une grande valeur pour des<lb/>collectionneurs, et en considération des<lb/>services que la Société rend depuis déjà<lb/>six ans par ses œuvres, son journal l’Auta,<lb/>et son Musée.</p>
+        <p><lb/>Ce cloitre, avec sa galerie supérieure,<lb/>devrait être réédifié à peu de frais dans un<lb/>édifice public, autant que possible univer-<lb/>sitaire et pas trop éloigné du quartier de<lb/>Mirepoix (jardin de la Faculté de Droit, les<lb/>cours de la nouvelle Bibliothèque universi-<lb/>taires, des Jacobins-Lycée, de la Caserne de<lb/>la Mission ; à la rigueur, square du Musée,<lb/>abri contre la pluie sur la rue des Arts).</p>
+        <p><lb/>La Société entend expressément ne céder<lb/>les boiseries à la Ville qu'à condition de<lb/>réédification.</p>
+        <ab><lb/>J.-R. de BROCSSE.</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.8">
+        <ab ana="#zabanshenas_frp_0.6"><lb/>Propositions à la Ville.<lb/>décoration gothiques; au premierétage, une relever des dessins des colonnes et de la</ab>
+        <p rend="heading"><lb/>LE CLOITRE Du COLLÈgE dE MIREPOIX</p>
+        <p rend="heading"><lb/>Cession aux Toulousains de Toulouse par le propriétaire.</p>
+        <p><lb/>En 1906, un incendie consumait en partie<lb/>les restes d'un monument peu connu des<lb/>Toulousains et cependant précieux à plus<lb/>d'un titre. Il s'agit de la moitié du cloître du<lb/>Collège de Mirepoix, situé dans la rue du<lb/>même nom, au no 5.</p>
+        <p><lb/>Ce Collège était l'un des nombreux éta-<lb/>blissements fondés par de grands person-<lb/>nages, pour loger gratuitement des étudiants<lb/>pauvres et leur permettre de suivre les<lb/>cours de l'Université. Tous les bâtiments de<lb/><lb/>ces Collèges de Boursiers ont été détruits,<lb/>sau fle Collège de Saint-Raymond, transformé<lb/>en Musée, le Collège de Foix, situé entre la<lb/>rue des Lois et la rue Deville, et le Collège<lb/>de Périgord en bordure sur la rue du Taur<lb/>et dont la Bibliothèque Universitaire a pris.<lb/>récemment possession. Du Collège de Mire-<lb/>poix, il ne restait que la moitié d'un cloitre,<lb/>mais qui présentait un grand intérêt, parce<lb/>qu'il était entièrement construit en bois, et<lb/>parce qu'il datait du début du XVe siècle.</p>
+        <p><lb/>Des quatre galeries, une subsistait entière,<lb/>plus le tiers d'une autre à peu près, formant<lb/>un angle avec la première. C'était un docu-<lb/>ment unique sur l'art de la charpente à<lb/>Toulouse au Moyen-Age ; l'œuvre était ex-<lb/>trèmement soignée, composée de pièces<lb/>s'emboitant avec soin et reliées par des che-<lb/>villes de bois. Les colonnes, octogonales,<lb/>étaient ornées de moulures et de motifs de<lb/>galerie analogue répétait celle du rez-de-<lb/>chaussée.</p>
+        <figure type="decoration"/>
+        <p><lb/>Ces restes correspondaient bien au Collège<lb/>décrit en 1668 par l'Intendant, lors de la<lb/>tournée d'inspection des collèges. Il s'expri¬<lb/>mait ainsi : « Les bâtiments consistent en<lb/>quatre petits corps de logis, bâtis partie de<lb/>brique, partie de torchis, le long desquels<lb/>règne par haut et par bas une galerie pour<lb/>la communication... »</p>
+        <p><lb/>L'incendie avait épargné cinq colonnes et<lb/>une partie des poutres et autres pièces de<lb/>charpente qu'elles soutenaient. Ces vestiges<lb/>Devaient-ils disparaitre à leur tour? L'ané-<lb/><lb/>antissement du Collège eût alors été défini-<lb/>tif. Les Toulousains de Toulouse ont pensé<lb/>qu’il y avait quelque chose à faire. Leur<lb/>Président a obtenu du propriétaire le don<lb/>des restes du Collège à la Société des Tou-<lb/>lousains de Toulouse. M. Sans-Leroy, à qui<lb/>nous sommes heureux de renouveler publi¬<lb/>quement notre reconnaissance pour ce don<lb/>généreux a bien voulu écrire eu Président:</p>
+        <p><lb/>« Il me serait particulièrement agréable<lb/>de sauver de la destruction les restes d'un<lb/>passé glorieux et je ne pense pas qu'ils<lb/>puissent être remis en mains plus sùres que<lb/>des vôtres ».<lb/></p>
+        <p><lb/>De son côté, le Conservateur du Musée<lb/>des Toulousains de Toulouse, M. Gabriel<lb/>Gay, a fait prendre des photographies et</p>
+      </div>
+      <div>
+        <pb facs="0005.xml"/>
+        <fw type="digitisation-artefact"><lb/>gallica.bnf. /Association des Toulousains de Toulouse</fw>
+        <pb facs="0006.xml"/>
+        <ab><lb/>daamssocladon des loulousains de ododse</ab>
+        <pb facs="0007.xml"/>
+        <ab><lb/>Sou gaAocdeoulousadeodlouse</ab>
+        <pb facs="0008.xml"/>
+        <ab><lb/>ce gallica.bnf.fr/ Associaen de voanaeme de</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

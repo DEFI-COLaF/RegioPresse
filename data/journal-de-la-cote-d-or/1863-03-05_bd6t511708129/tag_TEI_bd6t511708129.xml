@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511708129</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1863-03-05">1863</date>
+          <idno type="ARK">bd6t511708129</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511708129</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_viva-1235_0.3"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_vls_0.8"><catDesc>Langue « vls » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>our nal<lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</head>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <figure type="table"/>
+        <p ana="#zabanshenas_vls_0.8"><milestone unit="column" n="1"/><lb/>Prix den abonnementn (payables d'oconce)</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Administration et Rédaction, place du Palais, 2, à Dijon.<lb/>PROPHIÉTAIRE ET RÉDACTEUR EN CHEV, CharleS NOELLAT</p>
+        <p><lb/>Hors du départonent, 1 fr. de plus par trimente</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.3">
+        <head><lb/>Service dléctrique du Journai de la Cóte-d'Or.</head>
+        <p><lb/>L dnur sous et de co</p>
+        <p><lb/>ont passé hier sur le territoire autrichien<lb/>Les gardes-frontières autrichiens ont tiré</p>
+        <p><lb/>insurges a Zmbkonie e Mychkon.<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>dit partout. Le mouvement s'est propagé<lb/>dans la Podlachie et la Lithuanie, ainsi que<lb/>dans le gouvernement de Kalisch, de Plock,<lb/>tokow. Enfin, les patriotes que les télé<lb/>grammes moscovites nous représentaient<lb/>ancus et en fuite, ont remporté trois vic-<lb/>toires sur les soldats du czar, à Malagoszez,</p>
+        <p><lb/>que le mouvement ne diminue pas. II<lb/>l'ordre de détruire les bandes d'insurgés<lb/>par les mesures les plus énergiques et xanx<lb/>reculer derant aucun moyen. Après le pil¬<lb/>lage, l'incendie et les massacres qui ont<lb/>préoédé cette déclaration, on peut s'atten-<lb/>dre à des seènes de carnage et de meurtre<lb/>épouvantables ; mais on peut prévoir aussi<lb/>un redoublement de haine de la part des<lb/>patriotes polonais pour un gouvernement</p>
+        <p><lb/>reille, annonce que la chambre des députés<lb/>ne sera pas dissoute, parce qu'on veut lais¬<lb/>ser la porte ouverte au réglement de la<lb/>question financière pour 1863. Que Guil-<lb/>garde à lui ; derrière la chambre il y a le</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <p><lb/>important. Le Sénat avait autorisé M. Lin¬<lb/>coln à délivrer des lettres de marque pour<lb/>une durée de trois ans et avait voté une lo</p>
+        <p><lb/>de loi relatif à des suppléments de crédit<lb/>pensés pur les ministères de la guerre et de<lb/>la marine pour l'expédition du Mexique,<lb/>ce qui porte à quatre vingt millions la dé<lb/>penseque cette expédition a imposće à l'an.<lb/>née 4862. Ces vingt-cinq millions ont été<lb/>dépensés en dehors des règles prescrites<lb/>par le sénatus consulte du 31 décembre<lb/>1861. et M. Segris consacre une notable<lb/>règies n'eussent pas pu eire observées.<lb/>cette affirmative, et conclut sous le béné¬<lb/><lb/>fice de cette obscrvation, à l'adoption du</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>nat le rappori sur les pétiions conceruant<lb/>les affaires de Pologne. Ce rapport sera lu<lb/>mencera le mardi suivant et que M. Bil¬<lb/>vauit prendra, le lendemain, la parole au</p>
+        <p><lb/>beaucoup d'entrain à Paris, Lyon et Mar-<lb/>seille. Notre département ne voudra pas<lb/>demeurer en arrière dons ces témoignages<lb/>Ee sympathie donnés aux héroiques soldats</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/>sympalhie pour nos frères, un mot de secours</p>
+        <p><lb/>nous avons été témoins de leurs douleurs et de<lb/>leurs espérances. Toutes les fois qu'un tres-<lb/>saillement nouvesu ébranle cette terre hé¬<lb/>roique, nous sentons au plus profond de nos<lb/>a France a toujours été la première dans la<lb/>défense dos droits violés, do la liberté et de<lb/>l'indépendance des nations qui sont ses sccurs.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>scur. Quand nous assistons de loin à ces soènes<lb/>nemi marquant son passage par l'incendie et<lb/>le pillage, par le massaere des femmes, des<lb/>chargée de parler pour elle. Vous représentez<lb/>la France, Sire, faites enteadre sa voix et rous<lb/>étes sur de répondre au senliment populaire de<lb/>cœeurs qui battent toujours pour les causes<lb/>de toutes les opinionis se rencontrent, cha-<lb/>Cochinchine et même que les Mexicains?</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <p><lb/>sainte cause, les vorux et les prières les plus<lb/>humble chaumière comme dans la plus riche</p>
+        <p><lb/>freres d'armes de 1812, tous les cours bat-</p>
+        <p><lb/>offrandes des hommes dévoués de nos contrées,<lb/>serai le plus tôt possib</p>
+        <p><lb/>lieu dernièrement au Corps légishtif́ au sujet<lb/>Chambre à nommer, on s'est naturellement<lb/>blic, de la manière d'entendre et d'oppliquer<lb/>la loi dans celte grave circonsiance, notamment</p>
+        <p><lb/>preiend au droi de precenter ses conlidns et<lb/>Le premier, tout en déclarant ses prétentions<lb/>et nous simons à croire qu'il ne pense pas<lb/>moins libéralement en ce point que ses ora-<lb/>tourbillon qui l'appelait? Elle était comme un<lb/>enfant qui hésite à laisser partir un papillon<lb/>priconnier. Son cœeur se refusait à consentir à<lb/>une générosité poreille. — S'il va à Turin, j'i-<lb/>rai; — je le sauveroi encore; je le dompierai<lb/>par mon amour. Mais il vaut encore micux<lb/>Nous serons suls, nous lirons nos poetes</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <p><lb/>adressées méritent à plus d'un titre d'être</p>
+        <p><lb/>roles, tous aetes en faveur de ces martyrs du</p>
+        <p><lb/>roiques enfants de la liberté, et aux récits des<lb/>larmes aux peux: Pourquoi ne va-i-on pas à<fw type="digitisation-artefact"><lb/>urce gallican.fr/Bibliothèque n</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

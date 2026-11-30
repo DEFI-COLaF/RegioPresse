@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9605585n</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1923-05-01">1923</date>
+          <idno type="ARK">bpt6k9605585n</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9605585n</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pap_0.8"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>NOUVELLE SÉRIE No</fw>
+        <ab><milestone unit="column" n="1"/><lb/>LES TOULOUSAINS DE TOULOUSE</ab>
+        <ab><milestone unit="column" n="3"/><lb/>Mai 1923.</ab>
+        <p rend="heading" ana="#zabanshenas_pap_0.8"><milestone unit="column" n="2"/><lb/>Que bufo un cop cado mes<lb/>ORGANE DE LA SOCIÉTÉ</p>
+        <figure/>
+        <ab><lb/>6, Rue Saint-Jean</ab>
+        <p rend="styled"><lb/>Ce Bulletin et les similaires sont à conserver et à relier dans la série de<lb/>L'Auta dont ils font partie intégrante.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <head><lb/>Le Conventionnel Barrère à Toulouse</head>
+        <p rend="labelled"><lb/>La réunion générale mensuelle aura lieu samedi 26<lb/>Mai à 8 heures 30 du soir au Sénéchal, rue de Rémusat, au fond<lb/>de la cour, à gauche, au second.</p>
+        <list>
+          <item>Causerie de M. Albert Guittard:</item>
+        </list>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>Le Dimanche 27 Mai M. J.-R. de Brousse dirigera une<lb/>visite de la Société au Salon des Artistes Méridionaux.</p>
+        <p><lb/>Rendez vous à dix heures du matin, au Palais des Arts, quai de<lb/>la Daurade.</p>
+        <figure type="decoration"/>
+        <p><lb/>Le 29 avril dernier, M. l'abbé Auriol, président de la Société<lb/>archéologique du Midi de la France, a dirigé avec son érudition<lb/>aimable et distinguée une visite de la Société à la cathédrale.</p>
+        <p rend="heading"><lb/>La Vie de la Société</p>
+        <p rend="heading"><lb/>VISITES ET PROMENADES</p>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#zabanshenas_pica-1241_0.6"><lb/>A l'église Saint-Étienne<fw type="digitisation-artefact"><lb/>sociatior</fw></p>
+        <pb facs="0002.xml"/>
+        <milestone unit="page" n="255"/>
+        <p><lb/>Edifice bien étrange que cette cathédrale, faite de morceaux de<lb/>tous les âges ! En 1211, sur les restes somptueux d’une église car-<lb/>lovingienne, Raymond VI construit la grande nef ; en 1272, l’évèque<lb/>Bertrand de l’Isle commence la construction du cœur, origine d’une<lb/>nouvelle église qui devait remplacer la précedente ; mais les travaux<lb/>s’arrettent à sa mort. L’archevêque Pierre du Moulin édifie le grand<lb/>portail (1449 1451). Au XVIe siècle l’evêque Jean d’Orléans bâtit le<lb/>clocher. Après l’incendie de 1609, on se décide à couvrir le cœur en<lb/>voûte ce qui est exécuté par le grand architecte orléannais Pierre<lb/>Levesville. Enfin après divers embellissements, le XVIIIe siècle<lb/>voit installer les magnifiques grilles en fer forgé d’Ortet (1767).</p>
+        <p><lb/>La Révolution dépouilla complètement la cathédrale de tous ses<lb/>ornements qui, la tourmente passée, furent reconstitués tant bien<lb/>que mal.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>C'est cette église, fruit étrange de tous les siècles, qui déjoua les<lb/>plans d’ensemble les plus savants, qu’on s’est mis en tête d’ache-<lb/>ver (?) de nos jours. Sur l’invitation de notre président, M. l’abbé<lb/>Auriol a expliqué en quoi consistent les nouveaux projets : adjon¬<lb/>ction d’une chapelle accolée à la nef de Raymond VI, construction<lb/>d’une façade en simili gothique sur le coté nord. C’est là un sujet<lb/>dont nous avons assez souvent entretenu nos adhérents et contre le-<lb/>quel nous avons toujours protesté. Aussi avons nous été très heu-<lb/>reux, au cours des dernières explications fournies par M. l’abbé Auriol<lb/>d’entendre le savant président de la Société archéologique formuler<lb/>les plus prudentes réserves sur la nature et les résultats des travaux<lb/>en cours.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head><lb/>Petites nouvelles Toulousaines</head>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>— La Restauration de l'hôtel de Roquettes s'effectue le plus heureusement du<lb/>monde, sous la direction de M. Milloz, le très érudit architecte de la ville. Dans<lb/>le local jadis attribué à notre Société, gisent encore les colonnes du cloître de<lb/>Mirepoix, mais grâce à M. Dubois, le distingué Président du Crédit-Mutuel Agri-<lb/>cole, ces colonnes seront réédifiées et mises en bonne place dans l’hôtel. Que<lb/>M. Dubois soit ici remercié.</p>
+        <p rend="labelled"><lb/>— On a pu remarquer la nouvelle façade en construction à l'angle de la rue de<lb/>Metz et de la rue des Changes. Cette façade, en brique et pierre, se termine par</p>
+        <pb facs="0003.xml"/>
+        <milestone unit="page" n="256"/>
+        <ab><lb/>Chèque Postal: Toulouse CC. 10464<lb/>M. Giscaro, 12, Place des Puits-Clos.<lb/>Vous éviterez les frais onéreux de recouvrement par la poste.<lb/>des mirandes et un toit en auvent du plus heureux effet. Elle est encore l'œuvre de<lb/>M. Milloz. L’architecture touiousaine renait.</ab>
+        <p rend="labelled"><lb/>— Au dernier concours de la Société archéologique, M. Biscons, notre dévoué<lb/>conservateur, a obtenu une médaille d'aigent pour un ensemble de travaux sur<lb/>notre région. Toutes nos félicitations à ce bon travailleur.</p>
+        <p rend="labelled"><lb/>— Nous signalons particulièrement à nos adhérents l'exposition des maquettes<lb/>du sculpteur Abel Fabre, organisée par notre Société, au Salon des Artistes Méri-<lb/>dionaux. Ces maquettes sont charmantes et seront plus tard recherchées comme<lb/>on recherche maintenant les dessins de Soulié.</p>
+        <p rend="heading"><lb/>NOUVEAUX ADHÉRENTS</p>
+        <p rend="labelled"><lb/>1103 M. Escudié, 17 rue Neuve des Châlets.<lb/>Présenté par MM. Auzoulat et Reverdy.<lb/>1104 M. G. Bonneterre, 51, Allées Jean Jaurès.<lb/>Présenté par MM. Ollier et Pierre Rocher.<lb/>1105 M. Pascal Derboghossian, publiciste, 19, rue Pasteur.<lb/>Présenté par MM. J.-R. de Brousse et Chalande.</p>
+        <p><lb/>Cotisation 1923</p>
+        <p><lb/>Beaucoup de cotisations restent encore à percevoir. En les<lb/>adressant directement à notre trésorier :</p>
+        <figure type="decoration"/>
+        <note>
+          <p rend="styled"><lb/>L'Administrateur-Gérant: ROUCOLLE</p>
+          <p rend="styled"><lb/>Imp. La Gutenberg. Toulouse.<fw type="digitisation-artefact"><lb/>n/A<lb/></fw></p>
+        </note>
+        <pb facs="0004.xml"/>
+        <ab><lb/>Demander partout<lb/>Magasin d'Exposition<lb/>Rue Victor-Hugo, I – TOULOUSE<lb/>66, Rue de la Pomme, 66<lb/>Maison fondée en 1780</ab>
+        <p rend="heading"><lb/>MAGASIN VERT</p>
+        <p rend="heading"><lb/>7, Place Esquirol, 7</p>
+        <p rend="heading"><lb/>MERCERIE — BONNETERIE — DENTELLES<lb/>HALL DE LA PHOTO<lb/>PAPETERIE GÉNÉRALE</p>
+        <figure type="decoration"/>
+        <ab><lb/>Plaques, Pellicules, Appareils toutes marques.<lb/>DÉPOT EXCLUSIF DE LA CÉLÈBRE PLAQUE CAPELLI<lb/>Spécialité de toutes sortes de travaux photographiques<lb/>Articles de Bureau, Porteplumes Réservoir Watterman, Onoto, etc.<lb/>44, Rue Alsace-Lorraine — TOULOUSE</ab>
+        <figure type="decoration"/>
+        <ab><lb/>Les TIMBRES-RABAIS (Verts)</ab>
+        <figure type="decoration"/>
+        <ab><lb/>E<lb/>MANUEL &amp;<lb/>Spécialité de Lingerie Fine pour Dames<lb/>TROUSSEAUX-LAYETTES-CHEMISES</ab>
+        <ab><lb/>OLIVIER FRERES<lb/>CONFISEURS, CHOCOLATIERS, DISTILLATEURS<lb/>PLACE OLIVIER – RUE LAFAYETTE<lb/>Specialité de Boites de Luxe pour Baptêmes et Mariages<lb/><lb/>FONDANTS - CHOCOLAT - FRUITS CONFITS<lb/><lb/></ab>
+      </div>
+    </body>
+  </text>
+</TEI>

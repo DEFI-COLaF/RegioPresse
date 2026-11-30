@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Bouil-abaïsso</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k54183334</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Bouil-abaïsso : journaou populari en vers prouvençaous ["puis" journal en vers provençaux, languedociens et comtadins]</title>
+          <publisher>[s.n.] (Marseille)</publisher>
+          <date when="1842-05-28">1842</date>
+          <idno type="ARK">bpt6k54183334</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k54183334</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pap_0.9"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>LO<lb/>Qu lou voou pa lou laisso.</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>GOURNAOU PoPULARI EN VERS PROUVENÇAOUS.<fw type="digitisation-artefact"><lb/>alicqueaio e<lb/></fw></p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_hat_0.9">
+        <ab><lb/>Announci qu'ai changea moun bureou despui Pasquo,<lb/>Resti plus vis-à-vis lou pichoun houstaou noou,<lb/>De vougué s'abouna se quaouqu'on es fantasquo,<lb/>Lou resto coustara cinq soou per chasque vers.Sicou à Castcou-Redoun, numéro vingto-noou.)</ab>
+        <p rend="heading"><lb/>Divendré 28 Mai.</p>
+        <p rend="heading"><lb/>VENTO EN DÉTAL.</p>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Lou Bouil-Abaisso tout en vers</l>
+          <l><lb/>Jouyous, piquan et populari;</l>
+          <l><lb/>Dutertre, Chaix, Camouin, Masvert,</l>
+          <l><lb/>Lou vendran siei soou l'exemplari;</l>
+          <l><lb/>Eis dous Tiàtres per lou creidur</l>
+          <l><lb/>Lou soir tan ben nen farai vendré,</l>
+          <l><lb/>Que lou temps siegué mouel vo dur,</l>
+          <l><lb/>Pareissira chasqué divendré.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>PRIS DEIS INSERTIENS.</p>
+        <lg ana="#zabanshenas_frp_0.7">
+          <l><lb/>Inseraraï leis achats et leis vento</l>
+          <l><lb/>De tout trafic, mariagi, oubjet divers;</l>
+          <l><lb/>Metrai gratis ce que P'esprit invento,</l>
+        </lg>
+        <figure type="decoration"/>
+        <figure/>
+        <p rend="heading"><lb/>ADRESSO DOOU BUREOU.</p>
+        <p rend="heading"><lb/>2mo annado. — N° 69.</p>
+        <p rend="heading"><lb/>PRIS DE L'ABOUNNANEN.</p>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>De moun journaou fixi lou pris</l>
+          <l><lb/>A quatré francs chasqué trimestré,</l>
+          <l><lb/>La Prouvinço coumo Paris,</l>
+          <l><lb/>Poura l'avé chascun es mestré,</l>
+          <l><lb/>L'editour taxo per siei mes</l>
+          <l><lb/>L'abounamen sept francs cinquanto</l>
+          <l><lb/>Quatorzé l'an, et vou proumes</l>
+          <l><lb/>De peis à la saouço piquanto.</l>
+        </lg>
+        <p rend="heading"><lb/>EIS COURRESPOUNDENS.</p>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Courrespoundens, hommé d'intelligenco,</l>
+          <l><lb/>Mi mandes ren que noun siegué alranchi,</l>
+          <l><lb/>Per lou courrié vo per la diligenço,</l>
+          <l><lb/>Car, messiés, senso aquo pouriou gaïré trach</l>
+        </lg>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>—</ab>
+        <lg>
+          <l><lb/>Lou peissoun aboundan, qu'a l'houstaou si ramasso,</l>
+          <l><lb/>Jouint à d’aoutreis envois que mi mandoun en masso,</l>
+          <l><lb/>Mi forçoun de remettre oou numero que vent</l>
+          <l><lb/>L’entièro descriptien piquanto ooutant que vivo</l>
+          <l><lb/>Deis festos qu’aimarieou reveire plus souvent</l>
+        </lg>
+        <lg>
+          <l><lb/>Coumo actour et coumo counvivo;</l>
+          <l><lb/>En Arle, à Tarascoun. Tout ce qu'ai recuilli,</l>
+          <l><lb/>De joyo, d’emoutiens et de puro ambroisio</l>
+          <l><lb/>De poou que restoun dins l'oubli,</l>
+          <l><lb/>Divendre tres de jun foou que ma pouesio</l>
+          <l><lb/>N'en fagué lou sujet d’un long premier Marsio.</l>
+          <l><lb/>En esperan, veici moun ami Pelaboun</l>
+          <l><lb/>Que doou port de Touloun, la villo maritimo,</l>
+          <l><lb/>Ven paga soun tribut en tres noblo victimo</l>
+          <l><lb/>Tristamen gresillado cou soou su de carboun?</l>
+        </lg>
+        <lg>
+          <l><lb/>Mai leissen parla lou poèto</l>
+          <l><lb/>Su l'illustre marin que la Franço regrèto.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>MARSTO.</p>
+        <p rend="heading"><lb/>ELECIO</p>
+        <ab><lb/>su La mouart de La famillo d'urviLlo<lb/>Dins la catastropho de Paris,<lb/>EIS DOUAS CORVETTOS L'ASTROLABO ET LA ZELADO.</ab>
+        <lg>
+          <l><lb/>Geiro coura meis plours, Corvetto glouriouso,</l>
+          <l><lb/>Ameino ta fierta, preni l'habit de doou;</l>
+          <l><lb/>Per la Franço ooujourd'hui, la doulour es affrouso,</l>
+          <l><lb/>Et de s’en counsoura la caouvo es ben coustouso...</l>
+          <l><lb/>S'en counsoura !... jamai, trrou terrible es lou coou.</l>
+          <l><lb/>Et tu, Zelado, ooussi, sa fidelo coumpagno,</l>
+          <l><lb/>Arbouro su teis flancs lou lugubre pavouas,</l>
+          <l><lb/>Duves égalament prendre part à la lagno;</l>
+          <l><lb/>As-ti pas fa deis mars la peniblo campagno?</l>
+          <l><lb/>Eis glaços, souven-t-en, cinglavias touteis douas.</l>
+          <l><lb/>Aves deis oouragans brava touto furio,</l>
+          <l><lb/>De la vaguo escumanto aves dounta l'esfort;</l>
+          <l><lb/>Dirigea per D'URVILLO, homme plen de genio,</l>
+          <l><lb/>D'URVILLO, aqueou marin favouri d'Uranio....</l>
+          <l><lb/>Astrolablo, soun noum fa tressailli toun bord?</l>
+        </lg>
+      </div>
+      <div ana="#zabanshenas_pap_0.9">
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <figure/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>Despacho-te, moun amigo, ma couloumbo,<lb/>ma bello, e vène. — Car ta voix es douço e ta<lb/>faço es bello<lb/>(Cantico di Cantico.)</ab>
+      </div>
+      <div type="article-continued">
+        <lg>
+          <l><lb/>Ah! regretto ooujourd'huei ta perto doulourouso...</l>
+          <l><lb/>Countemplo soun toumbeou su leis bords de Paris;</l>
+          <l><lb/>A l’arrousa de plours mouastro-ti generouso,</l>
+          <l><lb/>Plus triste es toun destin qu’aqueou de Lapérouso,</l>
+          <l><lb/>En nooufrageant, pecaire! oou sen de soun pays.</l>
+          <l><lb/>Sies aqui per long-temps a garda toun veousage;</l>
+          <l><lb/>Oousiras jamai plus su ta banquo-de-quart</l>
+          <l><lb/>Lou plus noble ooufficier dire à soun equipage:</l>
+          <l><lb/>« Leven l’ancre doou port, dispousen lou cordage...</l>
+          <l><lb/>» Uno quatrièmo fes cinglen veqs d’aoutreis mar. »</l>
+          <l><lb/>Despuis l’hurous retour deis regiens glaçado,</l>
+          <l><lb/>Coumo un counvalacen repaouses dins lou port,</l>
+          <l><lb/>Noun countent de la mouffo à teis cable tressado,</l>
+          <l><lb/>Attestant leis longs jours que languisses mouyado,</l>
+          <l><lb/>Foou qu’un triple malheur cargue toun triste sort.</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Tout es enseveli, la flammo devouranto</l>
+          <l><lb/>Estacado eme rage à soun fataou wagoun.</l>
+          <l><lb/>Avido d'estencha la sef la plus ardanto</l>
+          <l><lb/>Et de rendre après tout la scèno noun sanglanto</l>
+          <l><lb/>Jiettet su lou camin sa famio en càrboun.</l>
+          <l><lb/>Durbes vouastreis cahiers, annalos maritimos,</l>
+          <l><lb/>CLIO, munisse-ti d'un funebre burin,</l>
+          <l><lb/>Su la pageo de doou que teis plumos sublimos,</l>
+          <l><lb/>Signoun en lettros d'or, tres illustres victimos ;</l>
+          <l><lb/>D'URVILLO, soun enfant, sa fremo et seis destin.</l>
+          <l><lb/>Geiro coura meis plours, Corvetto gloriouso,</l>
+          <l><lb/>Ameino ta fierta, preni l'habit de doou;</l>
+          <l><lb/>Per la Franço ooujourd'hui la doulour es aſfrouso,</l>
+          <l><lb/>Et de s’en counsoura la cavo es ben coustouso,</l>
+          <l><lb/>S'en counsoura !... jamai, troou terrible es lou coou.</l>
+        </lg>
+        <ab><lb/>PELABON, de Toulon.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>HOUMAGE</p>
+        <p rend="styled"><lb/>A Madamo A. de SIGOYER, ou Couvent.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>A UNO MÈRO.<fw type="digitisation-artefact"><lb/>gallica.bnf.fr / Bibliothèque nation</fw></p>
+        <lg>
+          <l><lb/>I pè dou Crucifix vesè la jouino fillo?</l>
+          <l><lb/>Perque, din sis yu blu, 'quelo larmo que brillo ?</l>
+          <l><lb/>— Plouro de joi davan soun Dieou;</l>
+          <l><lb/>Piei sourit, din si plour. Qu'es bello, ajuniado !</l>
+          <l><lb/>Deya que d’un rayoun dou Ciel es courounado....</l>
+          <l><lb/>Vai faire ou mounde sis adieou.</l>
+          <l><lb/>Es countento! ah! ce que ben leou dindara l'houro</l>
+          <l><lb/>Mounte intrara ou couvent. Sa vieyo mero plouro.</l>
+        </lg>
+        <figure/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Bonno fumo, vous desoula ?</l>
+          <l><lb/>Elou jour vèn, ploura; la niu vèn, ploura 'ncaro!</l>
+          <l><lb/>Mai, perque? vost' enfant trovo la vido amaro,</l>
+          <l><lb/>Et vai l'adouci, lissa-l....</l>
+          <l><lb/>E part; oh! que bonhur, per ello! quetto festo!</l>
+          <l><lb/>Vesen toujou que mai negreja la tempesto,</l>
+          <l><lb/>La couloumbo serco un abri;</l>
+          <l><lb/>Entende l'aragan que s'avanço eme rage,</l>
+          <l><lb/>Volo, volo, se saouvo, hourouso d'un ourage</l>
+          <l><lb/>Mounte se n'en vei tant peri?</l>
+          <l><lb/>Lissa-e despluga sis alo; que fugigue.....</l>
+          <l><lb/>Es tant blanc, l'angeloun! voulé que se saligue</l>
+          <l><lb/>Din nosto fango; e que li plour</l>
+          <l><lb/>Ternigount si beous yu? Noun, noun! Lissa 'quello amo</l>
+          <l><lb/>Se douno touto ou Dleou que l'inspiro et l'enflammo.....</l>
+          <l><lb/>Brûla 'quel encèn ou Signour.</l>
+        </lg>
+        <lg>
+          <l><lb/>— Qu’un air san poutouneje aquello flour amado.</l>
+          <l><lb/>Se passeye tant leou, paoure flour embooumado!</l>
+          <l><lb/>Din noste air impur e mooudi!</l>
+          <l><lb/>Que s'escounde, s'assouste, e creisse e s'espandigue;</l>
+          <l><lb/>Piei qu’un ange, en passant, l'admire e la culigue,</l>
+          <l><lb/>E que la porte ou Paradi....</l>
+          <l><lb/>Mero, l'Esprit de Dieou la sousten, l'accoumpagno!</l>
+          <l><lb/>Lissa-la camina vers la santo Mountagno,</l>
+          <l><lb/>Souto l'alo e l'yu doou bon Dieou.....</l>
+          <l><lb/>E la Reino di Vierge ilamoud'hoou la sonno;</l>
+          <l><lb/>Y'ouvro si bra; ye dit: «Que? vène leou, ma bonno;</l>
+          <l><lb/>«Ve, saras tant bèn emé ieou!»</l>
+          <l><lb/>Oh! que bonhur per vou! Perque doun tant d’allarmo?</l>
+          <l><lb/>Aco n'es pa'n adieou que se di 'me de larmo.</l>
+          <l><lb/>— Quand, dé vosto fillo à ginoun,</l>
+          <l><lb/>Ou ciel, parfum divin, mountara la prièro.–</l>
+          <l><lb/>Voste enfant! pourrie-ti pa prega per sa mèro?</l>
+          <l><lb/>Vous oublidaye? Oh! que noun!</l>
+          <l><lb/>— Li porto dou couven ben leou si drubiguerount.</l>
+          <l><lb/>De cant mysterious din l’air s’entendeguerount,</l>
+          <l><lb/>La mèro veguet lis elu</l>
+          <l><lb/>Que fasien, ilamonn, uno festo esclatanto;</l>
+          <l><lb/>E veguet de courouno i man di viergi santo....</l>
+          <l><lb/>Es desempiei que plouro plu !</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.8">
+          <l><lb/>Bonno Damo, ma Muso ouprès de vous s'en vai;</l>
+          <l><lb/>Voou canta davant vous din soun simple lengage,</l>
+          <l><lb/>E mettre à vosti pè de Dour de soun village.</l>
+          <l><lb/>'me voste beou sourire accuyé soun houmage,</l>
+          <l><lb/>E revendra ver ieou..... countento que noun sai !...</l>
+          <l><lb/>Saint-Rémy.</l>
+        </lg>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>ENVOI.</p>
+        <ab><lb/>J. ROUMANILLE.</ab>
+        <pb facs="0003.xml"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>Embe toutos sas avanturos<lb/>S'imaginé de bien caousi.<lb/>Toutes y fasien proun plési,<lb/>Aimavo Aristido et Socrato;<lb/>Mais coumo per lous imita<lb/>Yavié forço difficulta,<lb/>Prengué per patroun Erostrato.<lb/>Et penetra de son sujet,<lb/>Un soir de la santo semano<lb/>Simounet sort de sa cabano<lb/>Per exécuta soun proujet,<lb/>Prengué las cabros de son cuistre,<lb/>Et las counduiguè sans tambour<lb/>Quaouquos houros avant lou jour<lb/>Per las vignos daou bord daou Vistre.<lb/>Sentes que lou puple barba<lb/>Davan uno talo pitanço<lb/>Plagnigné pas de si courba;<lb/>Et fagué talamen boumbanço<lb/>Qu’avant huech houros daou matin<lb/>Agué vendamia per avanço<lb/>Tres quarts de lego de camin.<lb/>Es inutile de vous dire<lb/>Se lous mestres estoumacas<lb/>En vesen tout aquel fracas<lb/>Prengueroun la caouso per rire.<lb/>Tout lou troupel fougué sesi;<lb/>Et Simounet fouguet aousi<lb/>Per touto la magistraturo,<lb/>Davant lou paple, abasourdi<lb/>D'un crime d'aquelo naturo.<lb/>— Es tus, y dis lou présiden,<lb/>Que sies esta proun impruden<lb/>Per conmettre aquelo soutiso!<lb/>Mais Simounet sans s’estouna,<lb/>Yé dis: «Moussu la terro griso;<lb/>» Es ieou, poudes mi coundamna,<lb/>» Vous lou declare embe franchiso.»<lb/>— «Et digas-mi, quento resoun<lb/>» Vous a pourta, grand poulissoun,<lb/>» En d’uno pareillo imprudenço?<lb/>» Serié-t-i per quaouquo vengenço!<lb/>— « Nanni, moussur.— Et perqué doun?<lb/>— «Per immourtalisa moun noum. »<lb/>Lou juge, per touto sentenço,<lb/>Yé respoundigué : « moun ami,<lb/>» Doute plus de toun innoucenço;<lb/>» Mais per mesuro de prudenço<lb/>» T'enfermaran à Sant-Remi.»<lb/>Ansin si passé l'avanturo,<lb/>Et s’espandigué talamen</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_frp_0.9">
+        <head><lb/>LOU CABRIÉ DE NIMES.</head>
+        <lg>
+          <l><lb/>Moun vieil camarado Simoun</l>
+          <l><lb/>Qu'a d'esprit per uno doujèno ;</l>
+          <l><lb/>Que sa canta coum’uno ourguène,</l>
+          <l><lb/>Et qu'escrieou coumo Salamoun;</l>
+          <l><lb/>Mi racountavo l'aoutre viage</l>
+          <l><lb/>Que dins lou temps de soun jouine age,</l>
+          <l><lb/>Aviè sachu de fu soun gran,</l>
+          <l><lb/>(Home de plumo et de talan);</l>
+          <l><lb/>L’histoiro que m'en vaou vous dire;</l>
+          <l><lb/>Et qu'es pas un conte per rire.</l>
+          <l><lb/>Dins un temps deja fort ancien,</l>
+          <l><lb/>Que las Arenos envahidos</l>
+          <l><lb/>Per las classos las plus maridos</l>
+          <l><lb/>De l’illustre puple nimois,</l>
+          <l><lb/>Qu'es fort aimable et fort coutois,</l>
+          <l><lb/>Mais qu'a la testo un paou laoujieire;</l>
+          <l><lb/>Aou foun d'uno vieillo carieirio</l>
+          <l><lb/>Habitavo un fort mazadié.</l>
+          <l><lb/>Nostre home achetavo et vendié</l>
+          <l><lb/>De cabros de la bello meno.</l>
+          <l><lb/>Et coumo dins soun magasin</l>
+          <l><lb/>N'avié toujour uno centeno</l>
+          <l><lb/>Vouvé pas las nourri dedin;</l>
+          <l><lb/>Car lou fourrage èro proun rare;</l>
+          <l><lb/>Et lou mazadié proun avare.</l>
+          <l><lb/>S'imaginé doun d'hasarda</l>
+          <l><lb/>Vingt francs de pago per annado,</l>
+          <l><lb/>Et la micho chaco journado</l>
+          <l><lb/>Aſin de las faire garda.</l>
+          <l><lb/>Devisté devers Margarido</l>
+          <l><lb/>Un pastre noumma Simounet,</l>
+          <l><lb/>Qu’aviè dessouto soun bounet</l>
+          <l><lb/>Uno cervello bien fournido;</l>
+          <l><lb/>Et que legissié couremmen</l>
+          <l><lb/>Las houros et lou testamen;</l>
+          <l><lb/>Tan ben qu’home de la Prouvenço,</l>
+          <l><lb/>Caouso raro dins aquel temps</l>
+          <l><lb/>Renoumma per soun ignourenço,</l>
+          <l><lb/>Et que disien que la scienço</l>
+          <l><lb/>Ero méro de l'ambitioun.</l>
+          <l><lb/>Simounet qu’avié l'ententioun</l>
+          <l><lb/>D'escrioure soun noun dins l'histoiro,</l>
+          <l><lb/>Per faire vioure sa memoiro</l>
+          <l><lb/>Jusquos à la pousterita,</l>
+          <l><lb/>Faguè per si couvri de gloiro</l>
+          <l><lb/>Lou trait que voou vous racounta:</l>
+          <l><lb/>Dins un bouquin sans couverturos</l>
+          <l><lb/>Que countenié, quoique fumous,</l>
+          <l><lb/>Lon noum de plusieurs Grecs famous</l>
+        </lg>
+        <fw type="digitisation-artefact"><lb/>aia./Biqu </fw>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170732q</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-08-30">1862</date>
+          <idno type="ARK">bd6t51170732q</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170732q</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62° année. — No 104.</fw>
+        <dateline><lb/>Samedi 30 Août 1862.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal</p>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <figure/>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <ab><lb/>Tout ce qui concerne l'Administration et la Rédaction doit être adressé franco à M. Charles NOELXAT.<lb/></ab>
+        <ab><lb/>e</ab>
+        <p rend="heading"><lb/>ADMINISTRATION ET RÉDACTION, PLACE DU PALAT<lb/>es Bureaux sont ouverts tous les jours de 8 à 5 heure,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <figure type="table"/>
+        <p rend="labelled"><lb/>A Turin, le Diritto ayant publié une<lb/>pchamation de Garibaldi, qui appelait les<lb/>de Rome par les Français et les Italiens<lb/>réunis, « puisque déjà maintenant les trou-<lb/>pes italiennes, en se battant contre Gari-<lb/>baldi, protègent le pape, » les feuilles offi-<lb/>cieuses françaises, qui naguère n'avaient<lb/>pas assez de louanges pour le héros légen.<lb/>daire de l'Italie, l'accablent de malédic-<lb/>tions. Elles s'étonnent que Garibaldi n'ait<lb/>pas encore été pris, jugé, condamné et fu-<lb/>sillé pour vouloir cette unité italienne,<lb/>Emmanuel et par tous ses ministres, de-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <figure type="decoration"/>
+        <p><lb/>létat de siége proclamé dans les Deux-<lb/>son prises de toutes parts, le ministère<lb/>volte contre M. Ratazzi; il ne peut mé;<lb/>Des démentis ayant été donnés à la nou-<lb/>avaient donné leur démission pour ne pas<lb/><lb/>combattre Garibaldi, le Diritto publie les</p>
+        <p><lb/>glante et fratricide? Nous ne le voyons pas.<lb/>ner sa capitale à l'Italie, ne so décide enfin<lb/>à sc retirer. Mais saura-1-il sacrifier son<lb/>ambition au repos de son pays? Nous en</p>
+        <p><lb/>Naples, lord Palmerston prononce des dis-<lb/>cours belliqueux. A Melbourne il a dit «que<lb/>le devoir du gouvernement était de mettre.<lb/>l'Angleterre en état de défense. Il faut, tout<lb/>en ne menaçant personne, qu'elle soit as-<lb/>suréc contre les menaces. » Le ministre a<lb/>développé cette ponsée que, « en augmen-<lb/>tant ses moyens de défense, l'Angleterre se<lb/>prémunissait contre toutes les éventualités</p>
+        <p><lb/>tendant à troubler l'ordre public, a établi<lb/>une surveillance sévère, et pris les mesures<lb/>nécessaires pour réprimer immédiatement<lb/>toute tentative coupable. » D'après les ren¬<lb/>seignements qui nous sont porvenus, nous<lb/>croyons qu'il est fait allusion à de vives et<lb/>nombreuses protestations dirigées contre le<lb/>gouvernement espagnol qui a entravé la<lb/>publicité de certains organes démocrati-<lb/>ques qui sortent, selon lui, des bornes des</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>lité. On parle d'un complot qui aurait été<lb/>découvert à Saint-Pétersbourg. La Gallicie<lb/><lb/>n'est pas plus tranquille ; on annonce que<lb/>deux cents arrestations ont eu lieu en deux</p>
+        <p><lb/>sans avoir amené aucun résultat final; mais,<lb/>comme une nouvelle conférence était an¬<lb/>noncée, il est permis de révoquer en doute<lb/>na rupture des conférences mentionnée hier,</p>
+        <p><lb/>coté de Rjeka; les Tures y auraient essuyé</p>
+        <p><lb/>et la dépêche de Southampton, qui nous<lb/>donne eette nouvelle, ajoute que Zarragoza<lb/>n'a pas reparu devant Orizaba. Lo Berthol-<lb/>let a ramené de Tampico quatre captures</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>possible. Les Italiens ne veulent pas plus<lb/>longtemps rester Plémontais. Le Statut,<lb/>dont on parle, ne deviendra une charte</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>e'est lunique condiion d'existence pour<lb/>peut pas. et qu'on ne sait pas quand il le<lb/>pourra, que Garibaldi est si fort contre<lb/>Victor-Emmanuel. C'est parce qu'un peu¬<lb/>dans ses aspirations légitimes, qu'il écoute</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>après tous les services que nous lui avons<lb/>rendus : Dehors les étrangers! Reportons-<lb/>nous donc à 4815 : est-ce que l'Italie n'agit<lb/>pas admettre chez les autres le sentiment<lb/>de patriotisme dont nous sommes possédés</p>
+        <p><lb/>léchi sans doute et exceseil dans ses mani¬</p>
+        <p><lb/>jouer sa couronne sur cette alliance. Que<lb/>faisons nous pour lui en retour? Nous lais.<lb/>sons entendre que nous garderons Rome<lb/>indéfiniment, et nous le destituons ainsi de<lb/>toute force morale, pour la transporter à<lb/>un rebelle dont le roi ne peut se dispenser<lb/>de partager les sentiments au fond du</p>
+        <p><lb/>contre la rébellion, soit! Mais quand nous<lb/>aurons bien mitraillé les Italiens et que<lb/>nous les aurons ramenés à l'obéissance, en<lb/>scra-til plus fort? Nous l'aurons un peu<lb/>plus compromis vis-à-vis de l'Italie, voilà<lb/>tout. Et quel profit en aurons- nous retiré</p>
+        <p><lb/>les alliés quitteraient le sol français : les<lb/>consentirons à ne plus occuper Rome? Il<lb/>nous suffirait de dire à Victor-Emmanuel :<lb/>« Vous entrerez à Rome quand l'Italie sera<lb/>pacifiée et quand le saint-père ne courra<lb/>plus aucun danger, » pour que Victor-<lb/>Emmanuel recouvràt tout son prestige et<lb/>gique qui calmerait toutes les colères et</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>temps qu'on le disc. La note du Moniteur<lb/>et l'on sait du moins d'où ça vient. Mais<lb/>que dire d'un journal qui se donne les airs<lb/>d'être bien en cour, et qui, en chantant la<lb/>que le gouvernement de l'empereur veut</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>lettres datées, l'une de Prunay, commune</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><milestone unit="column" n="3"/><lb/>vieillard de quatre-vingt trois ans qui avait sidérerait une action contre Naples comme</ab>
+        <p><lb/>l'Italie méridionale, et vous pensez, dans<lb/>caractère le plus rassurant. Vous avez par-<lb/>qu'ici, n'avait pas témoigné trop d'enthou¬<lb/>siasme à Garibaldi, se montrera désormais<lb/>pour lui d'une froideur sans égale. Ainsi,<lb/>siége a été très bien accueilli par les Na-</p>
+        <p><lb/>mis un pays en état de siége, c'esi de dé-<lb/>clarer qu'il n'en avait aucun besoin; mais<lb/>MM. Mordini et Fabrizzi le jour de leur ar¬<lb/>rivée à Naples. Il vous souvient, en effet,<lb/>que d'après le télégraphe, ces messieurs<lb/><lb/>ne scraient allés en Sicile que pour exhor-<lb/>ter Garibaldi à la patience et calmer les<lb/>députés de la gauche, en essayant d'exor¬<lb/>ciser Garibaldi, se scront laissé à leur tour</p>
+        <p><lb/>après avoir frappé tant de fonctionnaires,<lb/>n'aille pas atteindre l'armée elle méme ! Si<lb/>vous l'entendez dire, ne le répétez pas,<lb/>N'apprendre et ils ne plaisantent pas avec<lb/>de l'Unita italiana qui ont cu deux duels<lb/>le méme jour: l'un avec l'officier en<lb/></p>
+        <p><lb/>d'Ajaccio est dans les caux de Naples, et ce<lb/>tion est aujourd'hui pleinement confirmé.<lb/>conflit éclaterait à Naples? Agira-t-elle<lb/>contre Garibaldi s'il entre à Naples malgré<lb/>les précupations, et l'on brode à quie<lb/>micux micux. On dit que la France a en,<lb/>Turin pour lui signifier que, s'il ne parve¬</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Prunay, le curéa refusé la sépulture a un tualté, l'Angieterre a déclaré qu'ele con partis a quatre heures après midi, MM. Cial-<lb/>repoussé les sacrements. Le curé a pu se<lb/>croire dans son droit ; nous n'en dirons pas<lb/>autant du maire, qui a cru devoir reléguer<lb/>le défunt dans le coin le plus reculé du<lb/>cimetière, bien loin de l'emplacement ré-<lb/>bras de l'Eglise, oubliant qu'il n'est que le<lb/>représentant de la loi, devant laquelle tous</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>qui, après avoir reçu cependant l'extréme-<lb/>onction à la suite d'unc apoplexie, a paru<lb/>à l'évéque de Séez indigne des honneurs<lb/>funèbres de l'Eglise. Plus de 1,200 person-<lb/>nes ont accompagné M. Prempain à sa der¬<lb/>nière demeure, et sur sa tombe un hono-<lb/>rable médecin de Séez, M. Huette Lacroix,<lb/>a rendu un hommage mérité aux excellen-<lb/>tes qualités du défunt et à la fermeté de<lb/>une violation du principe de non interven-<lb/>tion et qu'elle occuperait la Sicile. Puis,<lb/>comme en pareille matière l'esprit galoppe<lb/>plus vite que les armées, on examine l'é-<lb/>ventualité d'une guerre avee l'Angleterre,<lb/>et l'on regrette que nos vaisseaux soient<lb/>disséminés en Cochinchine, au Mexique et<lb/>partout. Je n'ai pas besoin de vous mettre</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>n'en accusez pas mon zèle, je vous pric.<lb/>Bornez-vous à ne conclure, comme je fais<lb/>moi-même, que Garibaldi est très faible,<lb/>que M. Ratazzi est très fort, et que le télé¬</p>
+        <p><lb/>dances ordinaires, on nous saura gré de<lb/><lb/>cile ci-dessous sont éditées par la correspon¬<lb/>«clations avec le ministère Ratazri. A cq<lb/>titre, et en ce moment, elles valent la</p>
+        <p><lb/>français de la compagnie Valery, le Dis¬<lb/>paccio et le Général-Abatucci, qui station¬</p>
+        <p><lb/>le ou quinze cents volontaires da das<lb/>mille ou quinze cents volontaires, ct a e</p>
+        <p><lb/>torio Emanuele avaient mission de lui bar<lb/><lb/>rer le chemio. Elles hésitèrent très proba¬<lb/>Garibaldi ordonna de faire flotter sur les</p>
+        <p><lb/>a Turio pour prendre des ordres eupéricurs,<lb/>demandant si on devait employer la force.<lb/>La réponse du ministère fut vive et caté-</p>
+        <p><lb/>riva, Garibaldi avait gagné la haute mer et</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>arrivé à Messine le lendemain, a fait arré¬<lb/><lb/>deux navires et a ordonné leur translation<lb/>Gènes, où ils vont passer devant un con</p>
+        <p><lb/>annoncent que l'ordre règne dans cette<lb/>grande ville, malgré la publication de l'é<lb/></p>
+        <p><lb/>députés de la gauche avait cu lieu à l'hôtel<lb/>de Washingion, sous la présidence de M. de<lb/>Boni, qui est, à Naples, le chef du parti<lb/>tation contre l'état de siége, en Sicile, et<lb/>de la faire signer par le plus grand nombre</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>qui étaient arrivés le 26 à Naples, sont re¬</p>
+      </div>
+    </body>
+  </text>
+</TEI>

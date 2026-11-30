@@ -1,0 +1,1174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Bouil-abaïsso</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k6135431r</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Bouil-abaïsso : journaou populari en vers prouvençaous ["puis" journal en vers provençaux, languedociens et comtadins]</title>
+          <publisher>[s.n.] (Marseille)</publisher>
+          <date when="1846-03-28">1846</date>
+          <idno type="ARK">bpt6k6135431r</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k6135431r</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_epo_0.6"><catDesc>Langue « epo » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fur_0.6"><catDesc>Langue « fur » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_kok_0.6"><catDesc>Langue « kok » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>DISSATO 28 MARS 1846.</fw>
+        <fw type="runningTitle"><lb/>SEGOUND VOULUN</fw>
+        <ab><milestone unit="column" n="1"/><lb/>LOU</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>ABOUNAMENTS.</p>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>ESTRANGIERS.</p>
+        <figure/>
+        <lg>
+          <l><lb/>Lou Bouil-Abaisso, écho de gaio pouesio,</l>
+          <l><lb/>Douno que dé peis fins piquant et ben tria,</l>
+          <l><lb/>Din soun largé poiloun et dessu sa grasio</l>
+          <l><lb/>Si couino qué doou fres, jamai d'avaria,</l>
+          <l><lb/>Chasque dissato oou soir parcissé din Marsio,</l>
+          <l><lb/>Seis ragouts succulents soun toujour varia,</l>
+          <l><lb/>Lou prex d'un an, senso rabatre,</l>
+          <l><lb/>Es seje francs l'abounament,</l>
+          <l><lb/>vué lou semostre et tres mes quatre</l>
+          <l><lb/>Dedin Marsio soulament;</l>
+          <l><lb/>Coumo eis départament nen couesto</l>
+          <l><lb/>D'espédia, chacun va soou,</l>
+          <l><lb/>Per timbre, bando, et fres de posto</l>
+          <l><lb/>Metran en sus quaranto soou,</l>
+          <l><lb/>d'ara</l>
+          <l><lb/>Un bon chez lou gerant doou prex de soun escot</l>
+          <l><lb/>Tant leou qu'ooura reçu la féblo redevanço</l>
+          <l><lb/>Li fara parveni sa pourtien dé fricot.</l>
+          <l><lb/>Per lou même courrier reçubra sa quitanço,</l>
+          <l><lb/>Lou tout expédia roundamen et franco.</l>
+        </lg>
+        <lg>
+          <l><lb/>L'on poou din tout pays souscrire em' assuranço,</l>
+          <l><lb/>A Paris, Lien, Bourdeou, la Martiniquo, Argiè,</l>
+          <l><lb/>Loundro, vienno, Berlin, Madrid, Lillo de Franço</l>
+          <l><lb/>Lou Bouil-Abaisso va partout chez l'estrangié</l>
+          <l><lb/>Davé fouesso chalans n'a la fermo esperanço,</l>
+          <l><lb/>Su soun destin futur, crégne pas lou dangié.</l>
+          <l><lb/>Leis abounamens soun facile</l>
+          <l><lb/>Eis burcous dels messageriés.</l>
+          <l><lb/>L'adresso dé moun dommicile</l>
+          <l><lb/>Es couneissudo eis librariés.</l>
+          <l><lb/>Amatours signa doun en foulo</l>
+          <l><lb/>Oouria tort destré négligent,</l>
+          <l><lb/>vias qual fa rolargi moun oulo</l>
+          <l><lb/>Nooures mais qué per vouste argent.</l>
+          <l><lb/>vaoutreis courrespoundents, estimablé coulléguos,</l>
+          <l><lb/>Générous coumpagnouns, escrivans accoumplis,</l>
+          <l><lb/>En manden d'aqcou pei qué la quoue li bouleguos,</l>
+          <l><lb/>Tacha que leis gourbins siegoun pas tan ramplis,</l>
+          <l><lb/>Quand leis adreissaria qué d’un pareoudé leguos,</l>
+          <l><lb/>Vougues ben afranchi lettros, paquets et piis.</l>
+        </lg>
+        <figure type="decoration"/>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>DE AA.</p>
+        <ab><lb/>Ayet Bouil-Abaisso, Pricassos,<lb/>Sacuarun, espinos de Rascassos,<lb/></ab>
+        <ab><lb/>Reito, Cour-boyoun, Narmellados<lb/>Bourrido, Aigo-saou, Remoulados,</ab>
+        <lg>
+          <l><lb/>LUEN DE CASTEOU REOOUN AI PRES Me</l>
+          <l><lb/>E</l>
+          <l><lb/>DE VINGT</l>
+          <l><lb/>TROUVABES LOU BURBOL LA REN DE PLUS FACILE.</l>
+        </lg>
+        <lg>
+          <l><lb/>Journaou de Parie Prouvinço</l>
+          <l><lb/>ner</l>
+          <l><lb/>La misouno vous la mandurat</l>
+        </lg>
+        <lg>
+          <l><lb/>De ges mette de seleta-</l>
+        </lg>
+        <lg>
+          <l><lb/>is, réclamo mar,</l>
+          <l><lb/>Publiados cou darnie verer¬</l>
+          <l><lb/>Etl'artielées méstout en ver</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Coumotoutmeritos</l>
+          <l><lb/>Deis libré ncou hun eute</l>
+          <l><lb/>N'en faralleu compie ren</l>
+        </lg>
+        <lg>
+          <l><lb/>Leis clouchiers an repres seis anciens carrillouns,</l>
+          <l><lb/>Si fa fouesso ooubjets d’art, ournaments, medaillouns</l>
+          <l><lb/>L’usino la plus vasto à peno si fabriquo</l>
+          <l><lb/>De feblos battariés per l'armado d’Afriquo;</l>
+          <l><lb/>L’obus et lou mourtier fan plus gaire esfraia,</l>
+          <l><lb/>Oou found deis arsenaous desperissount rouia,</l>
+          <l><lb/>Chasquo villo de Franço en detail restituo</l>
+          <l><lb/>A seis grands hommes mouarts un buste, uno estatuo</l>
+          <l><lb/>Gloiro, talents, vertus prenount plaço aou souleou:</l>
+          <l><lb/>Litteratours, guerriers, et pintres oou tableou,</l>
+          <l><lb/>Sant-Simouniens, judieous, proutestants, cathouliquos</l>
+          <l><lb/>Figurarant un jour su leis plaços publiquos.</l>
+          <l><lb/>S'ant pousqué si curbi de gloiro en soun vivent</l>
+          <l><lb/>Sount segur de reçubre uno palmo en plen vent.</l>
+          <l><lb/>De l'immourtalita li duerbirant lou temple,</l>
+          <l><lb/>Dejea fouesso pays n’en ant douna l’exemple;</l>
+          <l><lb/>Em’un respect proufound chasquo localita</l>
+          <l><lb/>Pousso un de seis enfants à l'immourtalita.</l>
+          <l><lb/>La souscriptien duberto à grand fraix regenéro,</l>
+          <l><lb/>La noblo illustratien que la Franço venéro.</l>
+          <l><lb/>O ! lou pople fa ben, car l'instant es vengu</l>
+          <l><lb/>D'acourda leis hounnours à taou que sount degu.</l>
+          <l><lb/>Despuis qu’avem revis bria su la colonno</l>
+          <l><lb/>Lou pourtret colossaou doou mignot de Bellonno,</l>
+          <l><lb/>Graço à l'inspiratien doou bouen citoyen THIERS,</l>
+          <l><lb/>L’enthousiasme à pres, et vuci lou pople es fier</l>
+          <l><lb/>D'aver su lou forum un citoyen celebre,</l>
+          <l><lb/>Vo foou que soun counseou sigue mouart vo jalebre.</l>
+          <l><lb/>Mai se voto de founds, se douno lou signaou,</l>
+          <l><lb/>En testo lou proumier de l'elan natiounaou,</l>
+          <l><lb/>Poou que rendre countento uno Cita charmado.</l>
+          <l><lb/>Avem vis, l'an passa, vouta per nouestro armado</l>
+          <l><lb/>Doues estatuos questro à n'un Prince cheri</l>
+          <l><lb/>Qu’un triste evenament, helas! viguet mouri,</l>
+          <l><lb/>Oou mitan d'un camin, d'uno chuto fatalo:</l>
+          <l><lb/>L'uno brio en Argier, l'aoutro à la Capitalo,</l>
+          <l><lb/>Gardado emé respect nuech et jour d'un piquet.</l>
+        </lg>
+        <p rend="heading"><lb/>MARSIO.</p>
+        <p rend="heading"><lb/>AVIS AU PUBLIC,</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Negouçiants et censaous, bourgeois, poples, oouvriés,</l>
+          <l><lb/>Se voulés à lesi douna vouestre espinchado</l>
+          <l><lb/>Sur l'epitro à PUGET, anas eis librariés (1)</l>
+          <l><lb/>Ooutendres per dex soous l’obro touto brouchado.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.9">
+        <head><lb/>LA STATUO DE PUGET.</head>
+        <figure type="decoration"/>
+        <ab type="head"><lb/>A DAVID (D'ANGER.)</ab>
+        <lg>
+          <l><lb/>Pago li lou tribut de la recouncissepo!</l>
+          <l><lb/>Pago li lou tribut de ta recouncissenço</l>
+        </lg>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Epitró à RIQUET, l'aoutour.</ab>
+        <lg>
+          <l><lb/>Quand nouesteis bataillouns franchissient leis frountiéros,</l>
+          <l><lb/>Per coula de canouns manquavians de matiéros ;</l>
+          <l><lb/>Lou brounze èro englouti dins de brasias counfus</l>
+          <l><lb/>Et puis lou lendeman, alounga su d'afus,</l>
+          <l><lb/>Filavount a l'armado, et zoou d'aqui la danso</l>
+          <l><lb/>Mai despuis que la pax, maire de l'aboundanço</l>
+          <l><lb/>Proudiguo à plen fooudieous seis benfas preçious,</l>
+          <l><lb/>Lou terrible metaou prend un aspect gracious.</l>
+          <l><lb/>Eis grand fourneous d’oon vriers restount souvent en panos</l>
+          <l><lb/>Leis goufres redouta vuei coulount de campanos</l>
+        </lg>
+        <lg>
+          <l><lb/>(1) N'avem fa de depots chez Dutertre, Esteloun,</l>
+          <l><lb/>Veouse Camouin, Terris, Chaiæ, Masvert, et Gilleto;</l>
+          <l><lb/>La vento ooura pas lue dins Marsio souleto,</l>
+          <l><lb/>N'en trouvaran tamben à z'Aix coumo à Touloun.</l>
+        </lg>
+        <ab><lb/>Source gallica.bnf.fr/ Bibliotrleque nadenere dance</ab>
+        <figure/>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>gallic.nf./Bibl</ab>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>— Graço oou REY qu’encourageo, ajudo, et contribuo<lb/>Ben leou dins chasque endret veiran uno statuo<lb/>Lou noumbro multiplio, à visto duils s'acrei,<lb/>D'un homme à proubita lou chirurgien LARREY.<lb/>Doun lou fieou vuei segui la noblo et digno traço<lb/>Van dreissa lou pourtret en brounze oou Val de Graço<lb/>La Corso ooura ben leou, l'illustre PAOLI<lb/>Corto soun chier pays vai se n’en ourguili<lb/>L’inimitable ooutour d’histoiro naturello,<lb/>Lou savantas BUFOUN renoumado immourtello<lb/>Dejea fouesso journaous nous ant assegura<lb/>Qu’avant un mes Mountbart lou deou inougura<lb/>Aquel emulatien n’a ren que nous estoune<lb/>En esperen qu’eici lou nouestre si mitoune<lb/>Car foou ben que PUGET un jour ague lou sieou<lb/>Et l’oouren avant poou coumo si va vesieou.<lb/>Un savent trespassa degun lou desavouo:<lb/>CUJAS, l'homme de ley , l'Abbé DE BOURDALOUO<lb/>Soun à Lang'es touis dous, PoIsson à Pithiviers;<lb/>Lons-lou-Saulnier es fier doou Deputa JANVIER.<lb/>L’Abbé DE CHEVERUS, Prelat de raço ancienno ,<lb/>Un mes aprés sa mouart, tant Bourdeou que Mayenno<lb/>L’ant prouva vivament un sincere respè<lb/>En elevant chascun soan estatuo en pè.<lb/>Oou generaou TRAVOT Bourboun, dins la Vandeio,<lb/>D'un mounament guerrier n’executé l'ideio ;<lb/>La plaço doou Perou counservo, à Mountpellier,<lb/>LOUIS-QUATORJE à chivaou, mounarquo cavalier;<lb/>A lou veire dirias qu'es preste à s'ana battre ;<lb/>Et Pau, dins lou bearn, brès doou bouen HENRI-QUATRE,<lb/>N'es pas resta coustier per l’inauguratien<lb/>D'aqueou Rei qu'áoutrefes fasiet l'admiratien;<lb/>Chez seis councitouyens soun estatuo plano.<lb/>Pas luen d’aqui, lectouro à lou marechaou LANNO,<lb/>Valurous counquerant, deis cranos chef la flour,<lb/>Doun la mouart derabet oou grand-homme uno plour;<lb/>L’ant releva tout dret de gingantesquo taillo.<lb/>Diria qu'es dins l'actien oou fouart d'une bataillo,<lb/>L'a jusquo prochi d'eou lou gros boulet fataou ,<lb/>Helas! que li vengué pourta lou cooup mourtaou¬<lb/>JEAN ALTHEN, qu'aduegué la grano de garenço,</ab>
+        <lg>
+          <l><lb/>Beziers à revieouda soun illustre RIQUET;</l>
+          <l><lb/>Manqua ren à la festo amusaments antique,</l>
+          <l><lb/>Farandoulos, gala, bals councours pouetique,</l>
+          <l><lb/>Pendant tres jours entiers per de pople candis,</l>
+          <l><lb/>Leis Archeologiens siguerount aplooudis.</l>
+        </lg>
+        <lg>
+          <l><lb/>Barcelouneto apres l'an millo vue-cent-trento!!!</l>
+          <l><lb/>Oouboura soun tribun su sa plaço aparento</l>
+          <l><lb/>Avant l'aoubo aqueou jour camin et carirouns</l>
+          <l><lb/>Siguerount encoumbra vingt leguos envirouns</l>
+          <l><lb/>Leis braves Mountagnards à l'appel arriverount,</l>
+          <l><lb/>En gardo natiounaous touti se li trouverount,</l>
+          <l><lb/>Dins leis Alpos, l'echo quasi countinuel,</l>
+          <l><lb/>Repetavo lou cri de VIVO MANUEL.</l>
+          <l><lb/>Aqueli bouens paysans soulide democrato!</l>
+          <l><lb/>Proutesterount en corp contro uno chambro ingrato,</l>
+          <l><lb/>Ce qu’en civisme aqui lou pople si counei.</l>
+          <l><lb/>Pousquessians veire ensin rehabilita NEY!</l>
+          <l><lb/>Fusilla lachament per coumplaire eis Cosaquos.</l>
+          <l><lb/>La Franço oourié besoun de lava d’aoutreis taquos....</l>
+          <l><lb/>Tout ce qu’es illustra souto Napouleoun!</l>
+          <l><lb/>Foou qu’en plen air chascun ooutengue un pantheoun!!</l>
+          <l><lb/>Nanto es pa’stado courto à. l'hounour de CAMBRONNO</l>
+          <l><lb/>Oou mitan de Clermount lou brave DESAIX trôno</l>
+          <l><lb/>Strasbourg qu’aviet douna neyssenço oou grand KLEBER.</l>
+          <l><lb/>L’a pas ren ooublida tout coumo GUTEMBERG</l>
+          <l><lb/>En qu l'Uropo deou l'inventien de la presso</l>
+          <l><lb/>Soun inouguratien eicité l’allegresso</l>
+          <l><lb/>Doou mounde intelligent, de toueis leis imprimurs,</l>
+          <l><lb/>Et la vervo et leis chants deis celebres rimurs.</l>
+          <l><lb/>Ben leou lou brounze humain sera dins chasquo villo:</l>
+          <l><lb/>A Conde su Noireou li vient DUMON-DURVILLO;</l>
+          <l><lb/>Auxerro à decerna sa courouno à FOURRIER;</l>
+          <l><lb/>Dunkerquo per Jean BART resté pas en arriér,</l>
+          <l><lb/>Aqueou rude amiraou que la marino plouro,</l>
+          <l><lb/>Qu’eis angles à tant fa passa de laids quarts-d'houro!</l>
+          <l><lb/>Lou pouedount veire eila l’orguil doou matelot,</l>
+          <l><lb/>La mecho en man, tout preste à lança lou brulot.</l>
+          <l><lb/>Hagro per un poèto ello si moustré digno.</l>
+          <l><lb/>N'a pas ren ooublida CASIMIR DELAVIGNO;</l>
+          <l><lb/>CHARTRO à ressuscita lou jouine heros MARCEOU</l>
+          <l><lb/>Que per defendre un pouent si fet metre à mouçeou.</l>
+          <l><lb/>Lamarcho à releva soun chier Duc DE BELLUNO,</l>
+          <l><lb/>Et Brivo à ben sachu de l'infortuna BRUNO</l>
+          <l><lb/>Reprouduire oou burin leis traits à descubert:</l>
+          <l><lb/>Mets poussede tamben lou Marechaou FABERT.</l>
+          <l><lb/>Chascun poou countempla soun visage energique</l>
+          <l><lb/>L'admirable CORNEILLE illustre ooutour tragique</l>
+          <l><lb/>Sus un pouent de Rouen es plaça noblament</l>
+          <l><lb/>A caouques pas plus luen figuro egalament</l>
+          <l><lb/>L’ardento JEANNO-D’ARC à caro noun troublado</l>
+          <l><lb/>Su lou meme terren ounte sigué brulado</l>
+          <l><lb/>Per ordre d’albioun coumo un êtro sourcier</l>
+          <l><lb/>Orleans l'ooura leou sus un friguant courssier</l>
+          <l><lb/>Armado jusqu'eis dents, sabre en man, lanço arriéro</l>
+          <l><lb/>Coumo eis jours que dounta la hordo murtriéro</l>
+          <l><lb/>D'aqueleis ennemis, maouſatans oumbrageous</l>
+          <l><lb/>Qu'en tout tem soun esta de la Franço envegeous</l>
+          <l><lb/>Langres tent DIDEROT de l’anciclopedio,</l>
+          <l><lb/>Et l'ooutour de Tartuffo, immenso coumedio,</l>
+          <l><lb/>MOLIERO, doun leis oues devount estre ben tris,</l>
+          <l><lb/>Soun Buste orno uno fouent oou mitan de Paris.</l>
+          <l><lb/>Tours sus un marbre fin à mes Réné DESCARTO.</l>
+        </lg>
+        <p rend="labelled"><lb/>Nouestre ancien EMPEROUR, l'immourtel BONNAPARTO,</p>
+        <lg>
+          <l><lb/>Brio en Ajacio, soun chier pays nataou,</l>
+          <l><lb/>Grand de sept peds lou mens en faço soun houstaou.</l>
+          <l><lb/>A Versaillo vient HocHO et l'abbé DE L'EsPAsO.</l>
+          <l><lb/>Cahors à ben sachu faire dreissa la baso</l>
+          <l><lb/>D’un large ped d’estaou oou sabraire MURAT,</l>
+          <l><lb/>L’indountable guerrier fidelle ooutant qu’ingrat.</l>
+          <l><lb/>Dins lou meme pays si vit lou Duc D'IsTRIO,</l>
+          <l><lb/>Qu'a versa tant de fes soun sang per la patrio.</l>
+          <l><lb/>RACINO l’es tamben dins la ferté miloun;</l>
+          <l><lb/>Perigueux n’a mes doux, MoNTAIGNO et FENELOUN,</l>
+          <l><lb/>Feur dins lou brave COUMBE à soun homme de guerró</l>
+          <l><lb/>PERMENTIER, l’implantur de la poumo de terro,</l>
+          <l><lb/>Sus un terren choousi figuro à Mountdidier;</l>
+          <l><lb/>Besançoun à ROHAM, PRONOM, Charles NODIER.</l>
+          <l><lb/>Senso ooutourisatien ni Decret de la Chambro</l>
+          <l><lb/>Amiens inaugurat, DUCANGEO emé DELAMBRO.</l>
+        </lg>
+        <p rend="heading"><lb/>m</p>
+        <lg>
+          <l><lb/>N'a ben d'aoutre en arrier. n'ai pas cita lou quart:</l>
+          <l><lb/>LOu generaOuS MARTIN", DE KLEBERGER, JAQUART,</l>
+          <l><lb/>Su tres plaços de Lyen li sount pas en cachéto.</l>
+          <l><lb/>Beauvais despuis tres ans à sa JEANNO D'HACHÉTO;</l>
+          <l><lb/>Mendo à plaça CHAPTAL, Miramoun, MARTIGNAC;</l>
+          <l><lb/>Valenço à CHAMPIONNET, D'HAUTPOUL es à Gaillac.</l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="0003.xml"/>
+        <milestone unit="page" n="361"/>
+        <figure type="decoration"/>
+        <figure/>
+        <ab><lb/>gallica.bnf.f/Bibliothe</ab>
+        <pb facs="0004.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-continued">
+        <ab><milestone unit="column" n="1"/><lb/>Couneissent d’amatours hurous, que nen poussedount,<lb/>Per or ni per argent es rare que leis cedount;<lb/>L'Italio nen a mai qué sa boueno part,</ab>
+        <lg>
+          <l><lb/>Eila moundaou Paris nen counservo à despart.</l>
+          <l><lb/>—Se fouliet detailla leis groupos, leis pinturos</l>
+          <l><lb/>Que Puget à prouduit, emé seis esculturos,</l>
+          <l><lb/>Seis plans de counstructiens, d’oustaous et de veisseous,</l>
+          <l><lb/>Qu’hounorount soun burin, sa plumo et seis pinceous,</l>
+          <l><lb/>Oourieou hesoun de faire uno bravo revisto.</l>
+          <l><lb/>D'aoutré ant dejea descrit de l'immourtel artisto</l>
+          <l><lb/>La foulo de travais à-poou-pres couneissu,</l>
+          <l><lb/>Et tout ce qu’es sourti de soun fertile su.</l>
+          <l><lb/>Moun but n’es pas eici d’escrieoure uno notiço,</l>
+          <l><lb/>— Ai vougu soulament signala l'injustico</l>
+          <l><lb/>Qu’uno grando Cita coumete à soun egard,</l>
+          <l><lb/>Ai vougu, s’es poussible, attira lou regard</l>
+          <l><lb/>Sur un noum oublida, celebre à mai d'un titre.</l>
+          <l><lb/>Se m'estendi trooup luen dessus aqueou chapitre</l>
+          <l><lb/>Ce qu'ai l'espoir qu'un jour, bessai, l'ooutourita</l>
+          <l><lb/>L’acourdara l'hounour qu'a cent cooups merita</l>
+          <l><lb/>Eis vœux que formi vuei se virount pas l'esquino</l>
+          <l><lb/>Enlevarant d’abord la fouent minço et mesquino</l>
+          <l><lb/>Plaçado vis-à-vis d'Alibert, pharmacien,</l>
+          <l><lb/>Soun buste es trooup menu per un grand citoyen</l>
+          <l><lb/>Lou siecle deis progres voou pas, ce qu’es minable,</l>
+          <l><lb/>Foou qu’un emplaçament large et plus counvenable</l>
+          <l><lb/>Li sigué leou choousi dins un risent sejour,</l>
+          <l><lb/>L’artisto à besoun d’èr, reserquo lou grand jour,</l>
+          <l><lb/>Et quand n’a pas groupi, vivent, dedins l’ourniéro,</l>
+          <l><lb/>Mouart lou devount plaça fouero de la sourniéro.</l>
+          <l><lb/>Lou roumpouint doou Prado soun beou countour aplan</l>
+          <l><lb/>Vuei reclamo à grand cris l'homme qu'a fa lou plan.</l>
+          <l><lb/>D’aquelo incoumparablo et bello proumenado</l>
+          <l><lb/>Ounté, quand fa beou tems, la foulo es samenado;</l>
+          <l><lb/>Sabé ben que Puget n’en es esta l’ooutour,</l>
+          <l><lb/>Et Bernex-Philipoun n’es que l'executour.</l>
+        </lg>
+        <p rend="labelled"><lb/>— O! se rendount justiço un jour à sa memoiro,<lb/>Lou veiren oou mitan doou berçeou de sa gloiro,<lb/>Et pusque lou Prado pouarto soun noum dejea<lb/>N'es pas en d’aoutre endret que lou devount lougea.<lb/>dessus aquelo plaço unido et ben boisado<lb/>Basto veguessian leou l'estatuo brounsado,<lb/>D'un homme de soun peou, reflechissés-li doun,<lb/>Ren n’es ooutant proupice, espaçious, redoun.<lb/>Lou Prado, tard vo tem, prendra de counsistanços;<lb/>La peiro et leis escus rapprochount leis distanços;<lb/>Aquel emplaçament, uni coumo un miraou,<lb/>Devendra de Marsio un jour lou pouint centraou.</p>
+        <p rend="heading"><lb/>VI.</p>
+        <lg>
+          <l><lb/>— Municipaous, s’aves d’hounour oou found de l’amo</l>
+          <l><lb/>Farés lou mounument que la villo reclamo ;</l>
+          <l><lb/>Tiracleges doun plus en favour de Puget</l>
+          <l><lb/>Fes vite uno soounado à vouestre gros budget,</l>
+          <l><lb/>Proudigues pas tout l’or doun l’octroi n'es la sourço</l>
+          <l><lb/>A cava de canaous et counstruire uno bourso,</l>
+          <l><lb/>Un hotel per la douano, un bassin d’avant port;</l>
+          <l><lb/>Emé leis arts, tamben, foou si metre en rapport.</l>
+          <l><lb/>Duerbés l'uil : de Long-Champ, la Plano et la Touretto,</l>
+          <l><lb/>Helas! retrouvares Marsio ben paoureto,</l>
+          <l><lb/>Deis prepaous maouvaients fes qu’ooutenguen resoun.</l>
+          <l><lb/>— Mai qué dieou ? vuei de vaoutre ! es quasi pas besoun,</l>
+          <l><lb/>Garda dins lou boussoun un doun gros, vo minime,</l>
+          <l><lb/>Ce que vous demanden n’es qu’un vote unanime,</l>
+          <l><lb/>Es l'ooutourisatien soulament que nous foou,</l>
+        </lg>
+        <lg>
+          <l><lb/>Eis bouens travaiadous li manquo pas de soou.</l>
+          <l><lb/>Tant leou que levarés l'entravadis qu'arresto</l>
+          <l><lb/>Lou public impatient si chargera doou resto</l>
+          <l><lb/>La coumissien à peno ooura fa lou devis</l>
+          <l><lb/>Per amassa l'argent aquo sera leou vis;</l>
+          <l><lb/>Dins chasques lué public farem courre de listos,</l>
+          <l><lb/>Et l’appui generous deis loyaous journalistos</l>
+          <l><lb/>Nous fara pas defaout, d’avanço va saben,</l>
+          <l><lb/>Car sount toujours aqui quand foou precha lou ben,</l>
+          <l><lb/>Leis peços, leis escus, à broc leis veires plooure;</l>
+          <l><lb/>Et n'aves pas besoun, boutas, de vous esmoourre:</l>
+          <l><lb/>La soumo sera lesto, à jour fixe indiqua</l>
+          <l><lb/>Nen siam mai que segurs, aquo poou pas manqua</l>
+          <l><lb/>Se foou leis habitants de la drudo Marsio</l>
+          <l><lb/>Pourtaran de bouen couar chascun uno ustansio,</l>
+          <l><lb/>Coumo an fa la sieis mes per foundre un gros bourdoun,</l>
+          <l><lb/>Se voou pas de la boursso alargua lou courdoun,</l>
+          <l><lb/>— Pouesque lou Magistrat que sageament gouverno</l>
+          <l><lb/>Pas prendre aquesteis vœeux per uno baliverno</l>
+          <l><lb/>Degun à lou poudet coumo cou de leis coumbla;</l>
+          <l><lb/>Oou retour de Paris n’a qu'à faire assembla</l>
+          <l><lb/>Leis noutabilitas dichos Municipalos,</l>
+          <l><lb/>Et puis si vouelount ben douna seis coous d’espalos</l>
+          <l><lb/>Faire un raport, nouma vite uno coumissien,</l>
+          <l><lb/>Siam segur qu'oontendren, emé sa permessien,</l>
+          <l><lb/>Ce que despuis longtemp uno Cita prouspéro</l>
+          <l><lb/>Pleno d’un vieou transport à bras dubert espéro.</l>
+          <l><lb/>Se siam hurous oou pouint de veire restabli</l>
+          <l><lb/>L’homme qu'avient leissa tant de tem dins l’oubli,</l>
+          <l><lb/>Plen d’efusien de couar, la man sur la counsienço,</l>
+          <l><lb/>Diren: « aro Marsio encourageo la scienço!»</l>
+        </lg>
+        <ab><lb/>Jh. DESANAT.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.9">
+        <head><lb/>un darNIer</head>
+        <head><lb/>Avis impourtant.</head>
+        <lg>
+          <l><lb/>Et que lou sang ooura fini sa guerro,</l>
+          <l><lb/>Relançaren en mar la barquo qu’es en terro.</l>
+          <l><lb/>De vers, de sujets noou n’en ai lou plen coco,</l>
+          <l><lb/>Va prouvi l'a quatre ans senso battre la colo.</l>
+          <l><lb/>L'abandouni pas coumo aquo.</l>
+          <l><lb/>Marseile. -Imprimerossy, dirigée parBellande, rue Sainte, 3</l>
+        </lg>
+        <lg>
+          <l><lb/>Vous foou saché, chiers et counstants lectouzs</l>
+          <l><lb/>Que de moun gros voulume, eicoto es l’acabado;</l>
+          <l><lb/>Graci en d’amis zelas, bouens coullabouratours,</l>
+          <l><lb/>Coutents et fiers de vous battre l’ooubado.</l>
+          <l><lb/>Vous faren pas plus soupira ,</l>
+          <l><lb/>Taous qu'an proumes de n'en faire l'empléto</l>
+          <l><lb/>Dins lou courent d’abrieou pouedount fa retira,</l>
+          <l><lb/>Touto la coulectien reliado et coumpléto.</l>
+          <l><lb/>Et puis dins caouque tem d'eici,</l>
+          <l><lb/>Quand d’uno maladié n’oourai plus lou souci,</l>
+        </lg>
+        <ab type="head"><lb/>Ai lou bouchoun à la rigolo,</ab>
+        <list>
+          <item>Jh. DESANAT.</item>
+        </list>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Joousé Desanat, foundatour;</l>
+          <l><lb/>Ancien gérant chef rédactour.</l>
+        </lg>
+        <ab><lb/>gai/Bèque aFrce</ab>
+        <pb facs="0011.xml"/>
+        <figure/>
+        <ab><lb/>GLOESAIRE</ab>
+        <ab><lb/>Explication des mots Provençaux, Languedociens et Comtadins</ab>
+        <ab><lb/>EMPLOYÉS DANS CE VOLUME.</ab>
+        <figure type="decoration"/>
+        <ab><lb/>Apailhount,<lb/>appareilleni.<lb/>Bedigas<lb/>Apereilamoun,<lb/>vers la haut.<lb/>Abarous,<lb/>Apoundudo.<lb/>Bédouido,<lb/>Apoundre,<lb/>Ben agani,<lb/><lb/>Apprivada<lb/>gros soufflet.<lb/>apprivoisé.<lb/>Bendeous,<lb/>Beneranço<lb/>Arnados,<lb/>abondance.<lb/>Abarido,<lb/>faux poids.<lb/>à profusion, en quantité.<lb/>A booudre,<lb/>maintenant.<lb/>Bégagno,<lb/>Arouncas,<lb/>espèce de buisson.<lb/>Beluguegea<lb/>Abrasama,<lb/>Acabado,<lb/>Arrenado,<lb/>achevée.<lb/>béte éflanquée.<lb/><lb/>faire tomber les amandes.<lb/><lb/>Assagea,<lb/>réunion de causeurs en<lb/><lb/><lb/><lb/>Assegure,<lb/>plein air.<lb/>Acantouna,<lb/>Atarguo,<lb/>peul-étre.<lb/>Atroupelado<lb/>Acampa<lb/>Bessouno,<lb/>Bessounado<lb/>accouchement de deux<lb/>Achenido,<lb/>attentive.<lb/><lb/>ce matin.<lb/>Atuvado,<lb/>Adematin,<lb/>jumeaux.<lb/>prendre la gauche d'une<lb/>Avooussonn,<lb/>A man seneque,<lb/>Besuscla,<lb/>escarcelle.<lb/>empressé.<lb/>Gindoussa,<lb/>Agachoun,<lb/>abri pour la chasse.<lb/>petite caresse.<lb/>balancer.<lb/><lb/>regarder.<lb/>Bisconti,<lb/>mécompte.<lb/>Agachar,<lb/>oiseau pie.<lb/>Agaloupa,<lb/>envelopper<lb/>Blanquegea<lb/><lb/>poire fondante.<lb/><lb/>locution qui veut dire:<lb/>Bono mistoquo,<lb/>Agrioto,<lb/>mouiller.<lb/>usé, mesquin.<lb/>Arc de sedo,<lb/>gros tapage.<lb/>arc-en-ciel.<lb/>Boudousquo<lb/>herbage, graine de lu¬<lb/>Anjouvin,<lb/>petitterrain fertilisé dans<lb/>eau bénite.<lb/>Aiga signado,<lb/>Boudenſlé,<lb/>tout ensté<lb/>Alaougeyris,<lb/>la montagne.<lb/>élégamment vétu.<lb/>homme gros et court<lb/>Aluencha,<lb/>Boufairé,<lb/>souffleur.<lb/><lb/>Aluquar,<lb/>Soufavo,<lb/>Amarun,<lb/><lb/>Boufounado,<lb/>plaisanterie.<lb/>petit bavard<lb/>atterrer, nesouffler le mot<lb/>Boufiguo,<lb/>Annelos,<lb/>plante de basilio.<lb/>anneaux.<lb/>Bouléguo,<lb/>assommer.<lb/>Amassoula<lb/>qui va du blanc au noir.<lb/>Améchoulis,<lb/>Boulèga;<lb/>Amistous,<lb/>petit baril.<lb/><lb/>plein de bonté.<lb/>Bounias,<lb/>Amoulouna,<lb/>Bounasso;<lb/>douce température<lb/>écraser quelqu'un de<lb/>Amoundaou<lb/><lb/>grand filet de péche,<lb/>Bourgin,<lb/>Amouelo,<lb/><lb/>coups réitéres.<lb/><lb/>longue corde que l'on<lb/>Bourgine,<lb/>Amoussa,<lb/>soufflet, instrument à<lb/>premierrayon de l'aurore<lb/>jette à un bœuf sau-<lb/>Aoubèto,<lb/>en abondance.<lb/>battre la campagne.<lb/>mesure pour l'avoine.<lb/>Apanaou,<lb/>se taire, ne dire mot.<lb/>piètre grimace.</ab>
+        <list>
+          <item>allouette de moningne.</item>
+          <item>ajuster, attacher.</item>
+          <item>bien inculte.</item>
+          <item>enflamme</item>
+          <item ana="#swadesh-fr_fr_0.9">ouvert tout-à-fait.</item>
+          <item ana="#swadesh-fr_fr_0.9">qui tombe en vétusté.</item>
+          <item>forte, robuste.</item>
+          <item>espèce de raisin.</item>
+          <item>tout-à- l'heure.</item>
+          <item ana="#swadesh-fr_fr_0.9">reléguer dans un coin.</item>
+          <item>à troupeau.</item>
+          <item>ramasser.</item>
+          <item>arbuste de montagne.</item>
+          <item>se brûler légèrement.</item>
+        </list>
+        <lg>
+          <l><lb/>Banareou,</l>
+          <l><lb/>Bancaou,</l>
+          <l><lb/>Baouquo,</l>
+          <l><lb/>Barbelas,</l>
+          <l><lb/>Baragno,</l>
+          <l><lb/>Bardoniouu,</l>
+          <l><lb/>Barroula,</l>
+          <l><lb/>Bargeaquo,</l>
+          <l><lb/>Barquegeaire,</l>
+          <l><lb/>Barricheou,</l>
+          <l><lb/>Bassaquo,</l>
+          <l><lb/>Tasselo,</l>
+          <l><lb/>Babre Pestrado</l>
+        </lg>
+        <list>
+          <item>petithameaude Marseille</item>
+          <item ana="#swadesh-fr_fr_0.9">mettre de linge blanc.</item>
+          <item ana="#zabanshenas_fr_0.8">user par le lavage.</item>
+          <item>gros badaud.</item>
+          <item>bailleur, ourieux.</item>
+          <item>soupe de légumes.</item>
+          <item>grande corbeille.</item>
+          <item>linote, oiseau.</item>
+          <item>allégement. </item>
+          <item>poutre pleine d'huile,</item>
+          <item>éloigné.</item>
+          <item>mauvaise herbesauvage.</item>
+          <item>sot, ignorant.</item>
+          <item>il soufflait.</item>
+          <item>amertume.</item>
+          <item>bavarde.</item>
+          <item>remuer la terre.</item>
+          <item>plein de méche.</item>
+          <item>aimable et bon.</item>
+          <item>paillasse de lit.</item>
+          <item>aiguiser</item>
+        </list>
+        <ab><lb/>Source gallicbn.f/Biblitèque naione de France</ab>
+        <pb facs="0012.xml"/>
+        <figure type="decoration"/>
+        <ab><lb/>plat de poisson avec ail.<lb/>petite poche.<lb/>bord d'une terre.<lb/>vieux bœuf.<lb/>espèce de cerise.<lb/>Debadarnado,<lb/>chercher dispute.<lb/>Débaoussa,<lb/>De canteou,<lb/>qui marche de cóté.<lb/>horrible tempête de mer.<lb/>pour annoncer.<lb/>manger, mastiquer.<lb/>gros tintamarre.<lb/>Chapachoou,<lb/>mauvais charlatan.<lb/>De moun sicard<lb/>chose fendue, cassée<lb/><lb/>D'engavacha,<lb/>qui a perdu la téte.<lb/>plein de saleté.<lb/>Desbaguegea,<lb/>débarrasser.<lb/>petit coin de terre.<lb/>Desbuiado,<lb/>D'escambarloun<lb/>en califourchon.<lb/>Christianno,<lb/>Charmantouno,<lb/>D'escoundoun,<lb/>Descabestra,<lb/>extraordinaire.<lb/>Descaouquillat<lb/>Descourdura,<lb/>Descancelar,<lb/>passer sa fougue.<lb/>Desgargaillat,<lb/>Chicouloun,<lb/>qui n'a plus son bon<lb/>Choupin de chooupinar, froisser, fouler aux pieds<lb/>bruit de l'eausous l'herbe<lb/>capable de rien.<lb/>Desgooubia,<lb/>Desmaoucoura,<lb/>crémaillière.<lb/>Despichous,<lb/>Clusmascle,<lb/>Despouncha,<lb/>Destinbourla,<lb/><lb/>Destraouqua,<lb/>déranger d'un bon somme<lb/>Dostressouna,<lb/>Destrantaia,<lb/>consumer, brûler à force<lb/>homme occupé au pres¬<lb/>Destrignaire<lb/>de bouillir trop.<lb/>soir de vin.<lb/>Caleou, calen,<lb/>Cooussigua,<lb/>Devessado,<lb/>Caligneiris,<lb/><lb/>Dourguetto,<lb/>Dourmiasso,<lb/>Campanegear<lb/>Dourmiouso,<lb/>crouton de pain.<lb/>Caqualegeaire,<lb/>Duganégea,<lb/>Carbounado<lb/>Embabouinado,<lb/>Embaragna,</ab>
+        <figure type="table"/>
+        <lg>
+          <l><lb/>Catamiaoulo</l>
+          <l><lb/>Catounièros,</l>
+          <l><lb/>Catoufaleto,</l>
+          <l><lb/>Cerqua garbéjé,</l>
+          <l><lb/>Cerqua garouillo,</l>
+        </lg>
+        <figure type="table"/>
+        <list>
+          <item>Croyançur,</item>
+          <item>blanc d'Espagne.</item>
+          <item ana="#swadesh-fr_fr_0.8">petit flot de laine.</item>
+          <item>gazouillement.</item>
+          <item>craquement.</item>
+          <item>caractère léger.</item>
+          <item>riboter énormement.</item>
+          <item>frédon d'une caille. maison modeste.</item>
+          <item>plat de terre.</item>
+          <item>Barthélémy.</item>
+          <item>anquiéter, tourmenter,</item>
+          <item>mauvais reste.</item>
+          <item>tout-à coup.</item>
+          <item ana="#swadesh-fr_fr_0.8">laid poisson de mer.</item>
+          <item>terme de mépris</item>
+          <item ana="#swadesh-fr_fr_0.9">cheville, poisson de mer.</item>
+          <item>pièce de deuco liards.</item>
+          <item>porte non clause.</item>
+          <item ana="#swadesh-fr_fr_0.9">précipiter du haut en bas,</item>
+          <item>chercher quérelle.</item>
+        </list>
+        <p rend="heading"><lb/>faire tomber.</p>
+        <list>
+          <item>froidure, bise.</item>
+          <item>remuer fortement.</item>
+          <item>bonne aubaine.</item>
+          <item>fille suspecte.</item>
+          <item>qui est disjoint.</item>
+          <item>flâner, promener.</item>
+          <item>tout éclopé.</item>
+          <item>De guimgamboi,</item>
+          <item>déclamer, vomir.</item>
+          <item ana="#swadesh-fr_fr_0.9">criée, son de trompette</item>
+          <item>culotte, pantalon</item>
+          <item>argent monnoyé.</item>
+          <item>fille d'Arles ou Tarascon</item>
+          <item>Dindouletto,</item>
+          <item>Choouchouvieyo</item>
+        </list>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>gros mangeur de viande.</p>
+        <list>
+          <item>tintement de cloche.</item>
+          <item>volontairement.</item>
+          <item>tapage, bouleversement.</item>
+          <item>Chapoutar,</item>
+          <item ana="#swadesh-fr_fr_0.9">couper à petit morceau</item>
+          <item>Charadisso,</item>
+          <item>grande causerie.</item>
+          <item>débrouiller.</item>
+          <item>en cachette.</item>
+          <item>appeleur d'oiseau.</item>
+        </list>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>couvert de plac.</l>
+          <l><lb/>jeune chèvre.</l>
+          <l><lb/>pierre, pavé.</l>
+          <l><lb/>pipe, brúlegueule.</l>
+          <l><lb/>opulente repétière.</l>
+          <l><lb/>remplir trop, presser,</l>
+          <l><lb/>ayant la vue basse.</l>
+          <l><lb/>étonné, enchanté.</l>
+          <l><lb/>coup de chapeau.</l>
+          <l><lb/>homme léger, plaisant.</l>
+          <l><lb/>plage abritée.</l>
+          <l><lb/>gros escargot.</l>
+          <l><lb/>viande cuite au plat.</l>
+          <l><lb/>paresseux, cheval mort.</l>
+        </lg>
+        <list>
+          <item ana="#swadesh-fr_fr_0.8">époque de la chasse aua</item>
+        </list>
+        <lg>
+          <l><lb/>Cachimbaou,</l>
+          <l><lb/>Cagaraoulo,</l>
+          <l><lb/>Cagatroué,</l>
+        </lg>
+        <list>
+          <item>cept de vigne.</item>
+          <item>dégagé d'un bail.</item>
+          <item>tâter un objet.</item>
+          <item>détraquer, déranger.</item>
+        </list>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>petit coup de vin.</p>
+        <list>
+          <item>Clapooutegen,</item>
+          <item>être difficile.</item>
+          <item>Coumpanegea,</item>
+          <item>détraquer, déranger.</item>
+          <item>Coquo ni moque,</item>
+          <item ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">canne suspendue auplan¬ cher pour soutenir une</item>
+          <item>de lambeaux.</item>
+        </list>
+        <lg>
+          <l><lb/>Cougourdetto,</l>
+        </lg>
+        <list>
+          <item>Fabricant de chaises.</item>
+          <item>Cougourdo,</item>
+          <item ana="#swadesh-fr_fr_0.9">étre mal à l'aise.</item>
+          <item>petite courge.</item>
+          <item>Coumbouri,</item>
+          <item>trognon de choux ou de</item>
+          <item>dénicher, trouver.</item>
+          <item>lampe en fer.</item>
+          <item ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">marcher sur le pied de</item>
+        </list>
+        <lg ana="#zabanshenas_kok_0.6">
+          <l><lb/>Counstrencho,</l>
+          <l><lb/>Courchoun,</l>
+          <l><lb/>Courré la patanteino, vagabonder.</l>
+          <l><lb/>Courrejoun,</l>
+          <l><lb/>Coutilhoun,</l>
+        </lg>
+        <list>
+          <item>rodeuse d'amant.</item>
+          <item ana="#swadesh-fr_fr_0.8">bord de la roubine.</item>
+          <item>bridon d'un áne.</item>
+          <item>petite cruche</item>
+          <item>coin, fruit,</item>
+          <item>enclin à dormir.</item>
+          <item>petit chemin.</item>
+          <item>commencer à pleuvoir.</item>
+          <item>élégant, approprié.</item>
+          <item>ficelle en cuir.</item>
+          <item>embarrassé dans une</item>
+          <item>Cregnenço,</item>
+        </list>
+        <ab><lb/>Soe /Bìqe aeeFe</ab>
+        <pb facs="0013.xml"/>
+        <figure/>
+        <ab><milestone unit="column" n="2"/><lb/>Escardassa,<lb/>Estrechun,<lb/>Escarrabilliat,<lb/>Emboumido,<lb/>Embournia,<lb/><lb/>Embrouya,<lb/>Escluserient,<lb/>Embrutido,<lb/>Embrounca,<lb/>Escoubiaire,<lb/>Empachatieou,<lb/>Escoundudo,<lb/>Escooufestre,<lb/>thym, plante aromatique<lb/>En brassetto,<lb/>mauvais sujet.<lb/>Eseudeloun,<lb/>Encadénado,<lb/>grosse fente.<lb/>Escumarga,<lb/>Encaminaviat,<lb/>Fiela vo fiera,<lb/>il ou elle filait<lb/>Enclaouvar,<lb/>Floutegeavo,<lb/>Enchaienço,<lb/><lb/><lb/>Enfregeouli,<lb/>piocher la terre.<lb/>Espoumpido,<lb/>Estrapiado,<lb/>faire l'emporté, le fou-<lb/>Espargourin,<lb/>Fouguiroun,<lb/>l'âtre de la cheminée.<lb/>Enfestouna,<lb/>Foulastregea,<lb/>Espeluguegea,<lb/>Espeluguegeaire,<lb/>Enfoundados,<lb/>Fouligaoudo,<lb/>Espepiounar,<lb/>fou irréſléchi.<lb/>Espepiounet,<lb/>Fouligaoutras,<lb/>Espinchado,<lb/>Fourniguié,<lb/>Engaougnat,<lb/>Espinchaou,<lb/>Engaoubiat,<lb/>Espillandra,<lb/>plein de fraicheur.<lb/>Engavacha,<lb/><lb/>Esplumassa,<lb/>Fresqueirouso,<lb/>froid, frais, humide,<lb/>Enjoulivaren,<lb/>amant trompeur.<lb/>poussière, vétusté.<lb/>Enpalouſica,<lb/>Esquichaduros,<lb/>eau qui séjourne dans la<lb/>Esquerinchoun,<lb/>caisse au mortier.<lb/>Entandooumen,<lb/>forte ivresse.<lb/>petit vagabond.<lb/>Entrebouli,<lb/>Estampeou,<lb/><lb/>Entrefouli,<lb/>balancé un berceau.<lb/><lb/>Entrepachous,<lb/>vaste filet de péche.<lb/>Entresequado,<lb/>ménager, tirer parti.<lb/>facilité, génie naturel.<lb/>ouie d'un poisson ou face<lb/>Estoumagado,<lb/>Esbriaoudo,<lb/>d'un homme.<lb/>Estournedo,<lb/>soufflet bien appliqué.<lb/>petite rivière du Var.<lb/>Estranglado,<lb/>Garapachoun<lb/>marcher en tapinois.<lb/>Escaoumesso,<lb/>charrier les gerbes.<lb/>Estrapegear,<lb/>Gargamelo,<lb/>Gargameou,<lb/>goulu, gourmand, glou-<lb/>Escarag,</ab>
+        <ab ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="1"/><lb/>ennuyer, fatiguer, dé-<lb/>embarrassant.<lb/>enclin à la paresse.<lb/>se prendre sous le bras.<lb/>qui s'est couvert.<lb/>découragement.<lb/>aujourd'aui.<lb/>imbiber, gonfler.<lb/>éclaboussure.<lb/>plein de festons.<lb/>ils ennugent.<lb/>genre de piocher la terre.<lb/>tromper, donner dumau-<lb/>vais lait à un enfant.<lb/>marais de camargue,<lb/>contrefaire quelqu'un.<lb/>qui a de l'adresse.<lb/>tout noirci.<lb/>revétu de saleté.<lb/>mettre de grains dans un<lb/>distribution de coups.<lb/>meuble tordu plein de<lb/>déchiré en lambeaux.<lb/>ilote, paria, cerf.<lb/>éclaircie de nuage.<lb/>odeur de ce qui est en-<lb/>petite écuelle.<lb/>sonne, courbée.<lb/>mauvais poisson de mer.<lb/>épier, épiloguer.<lb/>vétu en guenille.<lb/>regarder par un trou.<lb/>regarder furtivement.<lb/>couvert de haillons.<lb/>tirer sur un objet.<lb/>nettoyage, éclat de co¬<lb/>presser fortement.<lb/>compression, contusion.<lb/>vers pour pécher à la<lb/>tomber en défaillance.<lb/>gosier est embarrassé.<lb/>serrement de cœeur.<lb/>gratter la paille.<lb/>fouler aux pieds, gratter</ab>
+        <list>
+          <item>embroncher.</item>
+        </list>
+        <list>
+          <item>vous acheminé.</item>
+        </list>
+        <list>
+          <item>ensorceler, jeter un ma-</item>
+        </list>
+        <list>
+          <item>saisi de froid.</item>
+        </list>
+        <list>
+          <item>hérissé, ébouriffé.</item>
+        </list>
+        <list>
+          <item ana="#zabanshenas_fr_0.6">donner de douches. fouler aux pieds. mourant de faim.</item>
+        </list>
+        <list>
+          <item ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8">enfoncé dans la boue.</item>
+        </list>
+        <list>
+          <item>embarrassé.</item>
+        </list>
+        <list>
+          <item>nous enjoliverons.</item>
+        </list>
+        <list>
+          <item>commençons.</item>
+        </list>
+        <list>
+          <item>rhume, tousser.</item>
+        </list>
+        <list>
+          <item>esparterie que l'on met </item>
+        </list>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.9"><lb/>sur les bètes de somme.</p>
+        <list>
+          <item>en attendant. </item>
+        </list>
+        <list>
+          <item>embarrassant.</item>
+        </list>
+        <list>
+          <item>effaroucher.</item>
+        </list>
+        <list>
+          <item>échapper d’un danger.</item>
+        </list>
+        <list>
+          <item>ils éclipseraient.</item>
+        </list>
+        <list>
+          <item>effroi terrible.</item>
+        </list>
+        <list>
+          <item>écumer de rage.</item>
+        </list>
+        <list>
+          <item>fendre, ouvrir trop, per-</item>
+        </list>
+        <list>
+          <item>trouble, épouvante </item>
+        </list>
+        <list>
+          <item>gonſlé, dilaté, mitonné en parlant de pain.</item>
+        </list>
+        <list>
+          <item>mettre en capilotade.</item>
+        </list>
+        <list>
+          <item>constipation.</item>
+        </list>
+        <list>
+          <item>petit écureuil.</item>
+        </list>
+        <list>
+          <item>jeu de carte.</item>
+        </list>
+        <list>
+          <item>crierie, bruit, vacarme.</item>
+        </list>
+        <list>
+          <item ana="#swadesh-fr_fr_0.9">femme engouée, dont le</item>
+        </list>
+        <list>
+          <item ana="#swadesh-fr_fr_0.8">grosses bottes de marais.</item>
+        </list>
+        <list>
+          <item>dissiper, disperser.</item>
+        </list>
+        <list>
+          <item>passage resserré.</item>
+        </list>
+        <list>
+          <item>maigre, sec, inquiet.</item>
+        </list>
+        <p><lb/>comme les poules.<fw type="digitisation-artefact"><lb/>Soce alic./Bileque nae e Fance</fw></p>
+        <lg>
+          <l><lb/>Espoourido,</l>
+        </lg>
+        <list>
+          <item>Esquichament,</item>
+          <item>Esquipagno,</item>
+          <item>fumée insupportable.</item>
+          <item>rosée du matin.</item>
+          <item>tas de fange.</item>
+          <item>tablier de paysanne.</item>
+          <item>poisson de mer.</item>
+          <item>instrument pastoral.</item>
+          <item ana="#swadesh-fr_fr_0.9">époque ou l'on béche la</item>
+          <item>gdteau de ménage.</item>
+        </list>
+        <lg>
+          <l><lb/>Fouguegea</l>
+        </lg>
+        <list>
+          <item>petit gáteau.</item>
+          <item>juron provençal.</item>
+          <item ana="#zabanshenas_wln_0.8">faux juron. nid de fourmi.</item>
+          <item>mangeur avide.</item>
+          <item>homme moqueur.</item>
+        </list>
+        <list>
+          <item>gosier, canal des ali-</item>
+        </list>
+        <figure/>
+        <pb facs="0014.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Gargameou,<lb/>M'amoulounere,<lb/>je m'accroupi, je me<lb/>étre insignifiant.<lb/>Leis trissadouiros,<lb/>M'enbrouncar.<lb/>marcher dans l'eau.<lb/>L'emboutaire,<lb/>je suis arrété par un obs-<lb/>Lendelous,<lb/>profit, bénéfice.<lb/>instrument de péche.<lb/>élançonner un arbre.<lb/>L'enfourquelar,<lb/>morceau de plâtre.<lb/>je crache ma bile.<lb/>L'escaboue,<lb/>troupeau de brébis.<lb/>petit poisson de mer.<lb/>Gol, nard,<lb/>L'estrègne,<lb/>je l'étreint.<lb/>tranche de pain.<lb/>ennivrement.<lb/>L'handouléto,<lb/>Gounflugi,<lb/>Lichafroio,<lb/>Gournaou,<lb/>petit mistral.<lb/>fainéant, vaurien.<lb/>qui est mou.<lb/>remerciment.<lb/><lb/>Grafignado,<lb/>Graouſigneare,<lb/>j'ai égratigné.<lb/>Limassado,<lb/>colère concentrée.<lb/>Gratounegeant,<lb/>Lingoumbaou,<lb/>ver que l'on met à l'ha-<lb/>râpe aux mies de pain.<lb/>Mourniſlouns,<lb/>Lou ceou,<lb/>Mourtinello,<lb/>remarquer avec soin.<lb/>le verre à boire.<lb/>Mourtinous,<lb/>Mouribond,<lb/>Moustegea,<lb/>faire du moux de raisin.<lb/>Loungatieou,<lb/>long dans ses actions.<lb/>faux poids.<lb/>Moustouire,<lb/>montagne de Salon.<lb/>Moustous,<lb/>toul imbibé de moux.<lb/>Handouléto,<lb/>Musclaou,<lb/>Loouroun,<lb/>source de marais.<lb/>Hounourasso,<lb/>honneur extréme.<lb/>Hlamoundaou,<lb/>ver luisant.<lb/>Inchaienço,<lb/>qui a le corps gelé.<lb/>il se plaint comme un<lb/>Joouriflado,<lb/>appel familier de quel-<lb/>chose ointe.<lb/>sorte de mal, mal dans<lb/>Douboura,<lb/>Oougiguere,<lb/>Ourphaneou,<lb/>brouillerie.<lb/>Labechado,<lb/>vent de labais.<lb/>long des cotes de la<lb/>Lagagnous,<lb/>Ourtoulaio,<lb/>Lagremegear,<lb/>il m'approche.<lb/>chaudes larmes.<lb/>terme de maladie.<lb/>mauvais sujet.<lb/>Pachouquar,<lb/>très mauvais sujet.<lb/>La liguéto,<lb/>méchanceté.<lb/>Lambinégea ,<lb/>petit marmot.<lb/>Palinegeo,<lb/>caisse à pétrir le pain.<lb/>éclair, poisson de mer.<lb/>morceau de pierre à ba¬<lb/>Pandecousto,<lb/>potit pain.<lb/>morue sur le gril.<lb/>réver en dormant, faire<lb/>Largiéro,</ab>
+        <list>
+          <item>fente, ouverture.</item>
+          <item ana="#swadesh-fr_fr_0.9">dépourvu de bon sens.</item>
+          <item>tas de fange.</item>
+          <item>lavoir public.</item>
+          <item>m'embroncher.</item>
+          <item>vous m’ennuyez.</item>
+          <item>l'entonnoir.</item>
+          <item ana="#swadesh-fr_fr_0.9">plein d'œeufs de poux.</item>
+        </list>
+        <lg>
+          <l><lb/>M'esbriaoudo,</l>
+          <l><lb/>M'escourtegeavo,</l>
+          <l><lb/>M'espurgui,</l>
+          <l><lb/>Mestregea,</l>
+          <l><lb/>Me teisarieou,</l>
+          <l><lb/>Mouligas,</l>
+          <l><lb/>Mounedie,</l>
+          <l><lb/>Mourbina,</l>
+          <l><lb/>Monrbinous,</l>
+        </lg>
+        <list>
+          <item>m'enlever la peau.</item>
+          <item>trambloter.</item>
+          <item>je me tairai.</item>
+          <item>gens hupés.</item>
+          <item>manger avec avidité. envie de pleurer.</item>
+          <item>l'hirondelle.</item>
+          <item>objet très mince.</item>
+          <item ana="#swadesh-fr_fr_0.9">litière, paille que l'on</item>
+        </list>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>met sous les animaux.</p>
+        <list>
+          <item>avoir la colère.</item>
+          <item>présent de noces.</item>
+          <item>rucine, chien-dent</item>
+          <item>fll gras de cordonnier.</item>
+          <item>monnoyeur.</item>
+          <item>égratignure.</item>
+          <item>ragoût d'escurgot.</item>
+          <item>bisquer intérieurement.</item>
+          <item>seuil d'une porte.</item>
+          <item>espèce de langouste.</item>
+          <item>grattant, gratter.</item>
+          <item>petits gamins.</item>
+          <item>mauvais soulier.</item>
+          <item>moribonds.</item>
+          <item>pret à mourir.</item>
+          <item>clopin-clopan.</item>
+          <item>salir avec du mouo.</item>
+          <item ana="#swadesh-fr_fr_0.9">tournoiement de tête, ver-</item>
+          <item>espèce d'hameçon.</item>
+          <item>oiseau, benéfice.</item>
+          <item>ver luisant, fourrage.</item>
+          <item>découragement.</item>
+        </list>
+        <lg>
+          <l><lb/>Mangeoun,</l>
+          <l><lb/>Maous encoues,</l>
+        </lg>
+        <lg>
+          <l><lb/>Jingoulo,</l>
+        </lg>
+        <list>
+          <item>un fruit mûr,</item>
+          <item ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">stimulant pour les poules</item>
+          <item>grosse veste de berger.</item>
+          <item>ruse, astuce.</item>
+          <item>espèce de béche.</item>
+          <item>fortement, beaucoup.</item>
+          <item>espèce de maladie.</item>
+          <item>Jouventuro,</item>
+          <item>entaille, coche.</item>
+          <item>petite main.</item>
+          <item>démangeaison.</item>
+          <item>Ooubaresto,</item>
+          <item>are à tirer la flèche.</item>
+        </list>
+        <lg>
+          <l><lb/>Maoufatan,</l>
+          <l><lb/>Maougrabiou,</l>
+          <l><lb/>Maou penchina,</l>
+          <l><lb/>Iaramagno,</l>
+          <l><lb/>Marcandegear,</l>
+          <l><lb/>M'arrambe,</l>
+          <l><lb/>Marriassias,</l>
+          <l><lb/>Marridun,</l>
+          <l><lb/>Marmousé,</l>
+        </lg>
+        <list>
+          <item>malfaisant.</item>
+          <item>époque de la Noel.</item>
+          <item>sacre bleu.</item>
+          <item>éminence, tertre élevé.</item>
+          <item>mal peigné.</item>
+          <item>coquillages communs le</item>
+          <item>marchander.</item>
+          <item>salade ronde.</item>
+          <item>riche, opulent.</item>
+          <item>Méditerranée.</item>
+          <item ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.6">qui a les yeux chassieux.</item>
+          <item ana="#swadesh-fr_fr_0.9">souci, cassement de téte.</item>
+          <item>la rejoint.</item>
+          <item ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.9">homme obscur. bavarder, jacasser, par- ler à tort et à travers.</item>
+          <item>fait la nique.</item>
+          <item>perdre de temps.</item>
+          <item>devient pâle.</item>
+          <item>fuir précipitamment.</item>
+          <item ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.8">louer, donner des louan-</item>
+        </list>
+        <ab><lb/>Source gallica..f/Bibliotèque nationle de France</ab>
+        <pb facs="0015.xml"/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>Regourjavo,<lb/>Reguigneou,<lb/>Parangrote,<lb/>Remooumia,<lb/>Parladisso,<lb/>grognement,<lb/>saisir un objet au vol.<lb/>Parpaiounet,<lb/>rester en repos.<lb/>Resta en sisio,<lb/>foldtre, éveillée.<lb/>Revertiguéto,<lb/>Revicouda,<lb/>Revieoude,<lb/>Revocutado:<lb/>petite rive.<lb/>espèce de sourire.<lb/>Nichounegeo,<lb/>petit ruisseau.<lb/>Rigoulejavo,<lb/>Risouléto,<lb/><lb/>poisson de mer.<lb/>fairé un bon somme.<lb/>Roupiado,<lb/>Rougegeo,<lb/>il parait rouge.<lb/>Roumanicou,<lb/>Ped d'estaon,<lb/>petite robe.<lb/>objet de rebut.<lb/>Peiroulado,<lb/>Pendoulado,<lb/>juron familier.<lb/>Sacrebieou,<lb/>Pensatieou,<lb/>bruit, tapage.<lb/>se font beau.<lb/>Pezouillous,<lb/>S'aliscount,<lb/>Sambegea,<lb/>Piatouséto,<lb/>S'amouravount,<lb/>Sa mourié,<lb/>Sanpillarié,<lb/>Sant Crebat,<lb/>Saounous,<lb/>Pimparado,<lb/>Saoussoun,<lb/>S'aprefoundi,<lb/>Pissooulié,<lb/>Pivoutoun,<lb/>Se carcagna,<lb/>Se coungriavo,<lb/>Plouverin,<lb/>Se deboousserount,<lb/>S'espoufar,<lb/>Pooussoux,<lb/>Soou m’inchoou,<lb/>S'embaragnerount</ab>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>petit village de Provence Pooutiravo,<lb/>longue ficelle de péche.<lb/>femme gulante.<lb/>petit papillon.<lb/>linceuil propre à porter<lb/>partie d'une serrure.<lb/>tomber par terre.<lb/>lieux d'aisance.<lb/>mauvais fusil de ren-<lb/>les plus petites pièces.<lb/>pot, espèce de litre.<lb/>pleine marmite.<lb/>poire sauvage, poids sur<lb/>bruit, tapage, criaille-<lb/>pouilleux.<lb/>argent monnoyé.<lb/>grande marmite.<lb/>bois de pin.<lb/>plainte étouffée.<lb/>peu m'importe.</ab>
+        <ab type="head" ana="#swadesh-fr_fr_0.8"><lb/>homme sans capacité.<lb/>retombée d'un dais d'un Pooutio,</ab>
+        <p rend="styled" ana="#zabanshenas_wln_0.8"><lb/>parler continuellement.<lb/>abri pour les troupeaux.<lb/>manière de jouer, cau-<fw type="digitisation-artefact"><lb/>Soue a/Bìe naone e Frce</fw></p>
+        <list>
+          <item ana="#swadesh-fr_fr_0.9">pot d'ordure jeté dans la</item>
+        </list>
+        <list>
+          <item>jeune berger.</item>
+        </list>
+        <list>
+          <item>faire abstinence.</item>
+        </list>
+        <list>
+          <item>trop manie.</item>
+        </list>
+        <list>
+          <item>petit chiſſon.</item>
+        </list>
+        <list>
+          <item>pierre à feu.</item>
+        </list>
+        <list>
+          <item>sommeiller.</item>
+        </list>
+        <list>
+          <item>poltronnerie.</item>
+        </list>
+        <list>
+          <item>trace des pas.</item>
+        </list>
+        <list>
+          <item>pile pour l'eau.</item>
+        </list>
+        <list>
+          <item>humain, piteux.</item>
+        </list>
+        <list>
+          <item>champignon vénéneux.</item>
+        </list>
+        <list>
+          <item>pisser au lit.</item>
+        </list>
+        <list>
+          <item>petit grasset, fifi.</item>
+        </list>
+        <list>
+          <item ana="#swadesh-fr_fr_0.9">faire de gélée blanche.</item>
+        </list>
+        <list>
+          <item>vilain, avare, crasseux.</item>
+        </list>
+        <list>
+          <item>porteuses génoises.</item>
+        </list>
+        <list>
+          <item>poudreux.</item>
+        </list>
+        <list>
+          <item>il regorgeait, il versait.</item>
+          <item>remarquer.</item>
+          <item>espèce de raisin.</item>
+          <item ana="#swadesh-fr_fr_0.9 #zabanshenas_epo_0.6">gros baton de charrette.</item>
+          <item>arbre, arbuste.</item>
+        </list>
+        <figure type="decoration"/>
+        <list>
+          <item>sommeiller.</item>
+          <item ana="#swadesh-fr_fr_0.9">il a bu à la fontainé. ils buvaient à la fon¬</item>
+          <item>veille de la Noel.</item>
+          <item>Se gouspiar,</item>
+        </list>
+        <list>
+          <item>attirer les oiseaux.</item>
+          <item>s'engloutir.</item>
+          <item ana="#swadesh-fr_fr_0.9">se mettre à couvert. se couvrir. se disputer. se préparait. sécheresse, ennui. persécuter. se démolirent. se régaler, jouir. s'évader furtivement. espèce de grive.</item>
+        </list>
+        <figure/>
+      </div>
+      <div type="article-multicol" ana="#swadesh-fr_fr_0.9">
+        <ab><milestone unit="column" n="2"/><lb/>petit galeau au beurre.<lb/>coquillage de Toulon.<lb/>démangeaison.<lb/>quelque chose.<lb/>quêter, quète.<lb/>faiseur de quéte.<lb/>qui a perdu la raison.<lb/>ramasser.<lb/>résidu de vomissement.<lb/>la cendre embrasée qui<lb/>petite provision de bou-<lb/>huguenot montagnard.<lb/>Ragiroou,<lb/>petitruisseau d'arrosage.<lb/>Rampelado,<lb/>fille de mauvaises mœurs<lb/>mare de raisin.<lb/>poisson de mer.<lb/>ribambelle.<lb/>son, résidu de farine.<lb/>d'un âge mûr.<lb/>Ratatouio,<lb/>maurais ragoût.<lb/>Ratopenado,<lb/>chauve-souris.<lb/>Ravassegea,<lb/>réver, faire un songe.<lb/>trainer un objet.<lb/>filet d'eau douce, espèce<lb/>de guangui.<lb/>objet trainé.<lb/>reste d'un repas.<lb/>ravigoter, ranimer, ré-<lb/>induire de mortier.<lb/>récalcitrant, tètu.<lb/>Recartenié,<lb/>Rechinegea,<lb/>plante imaginaire.<lb/>Regardello,<lb/>Reguigna,</ab>
+        <list>
+          <item>briser, mettre en lam-</item>
+        </list>
+        <lg>
+          <l><lb/>Poumino,</l>
+          <l><lb/>Poumpéto,</l>
+          <l><lb/>Pounpounegea,</l>
+          <l><lb/>Pounchier,</l>
+          <l><lb/>Pounchegea,</l>
+          <l><lb/>Pounchoun,</l>
+          <l><lb/>Pouvereou,</l>
+          <l><lb/>Pouvouroux,</l>
+        </lg>
+        <list>
+          <item>champs de pommiers.</item>
+        </list>
+        <list>
+          <item>faire le beurre.</item>
+        </list>
+        <list>
+          <item>poutre servant d'étançon.</item>
+        </list>
+        <list>
+          <item>petito pointe.</item>
+        </list>
+        <list>
+          <item>neige, durs glaçons.</item>
+        </list>
+        <list>
+          <item>pelite prairie.</item>
+        </list>
+        <figure type="decoration"/>
+        <ab><lb/>Qaoucoren,<lb/>Quenouasai,<lb/>Quinquenello,<lb/>Quisto, quistar,</ab>
+        <list>
+          <item>appuyer ferme.</item>
+        </list>
+        <list>
+          <item>banqueroute.</item>
+        </list>
+        <list>
+          <item>faible brulure.</item>
+        </list>
+        <list>
+          <item>objet de rebut.</item>
+        </list>
+        <list>
+          <item>relever un objet par terre</item>
+        </list>
+        <list>
+          <item>qui entraine tout.</item>
+        </list>
+        <list>
+          <item>grapiller. </item>
+        </list>
+        <list>
+          <item>à rebours, à contre-sens.</item>
+        </list>
+        <list>
+          <item>Rebiscoula,</item>
+        </list>
+        <list>
+          <item>recuillir, abriter quelque</item>
+        </list>
+        <list>
+          <item>prét à rire</item>
+        </list>
+        <list>
+          <item>espèce de trébuchet.</item>
+        </list>
+        <list>
+          <item>rechigner.</item>
+        </list>
+      </div>
+      <div ana="#swadesh-fr_fr_0.9">
+        <pb facs="0016.xml"/>
+        <figure type="decoration"/>
+        <ab><lb/>Semoundre,<lb/>Semound,<lb/>près Marseille<lb/>fold̂tre, badin.<lb/>S'emranbaillar.<lb/>effrayé, épouvanté.<lb/>S'enbrialga,<lb/>S'encafournerount,<lb/><lb/>frapper fort.<lb/>trembloter.<lb/>Tabousqua,<lb/>fuir précipitamment.<lb/><lb/>bon courage.<lb/>chercher aveo soin.<lb/>se charge de nuage.<lb/>Talabrune,<lb/>reptile vénimeux.<lb/>Talounado,<lb/>plaisanterie.<lb/>juron marseillais.<lb/>Tamalisso,<lb/>panier pour la vendange.<lb/>Tareiroou,<lb/>contrarieté.<lb/>Tartiflegea,<lb/>la cuve, mis dans un<lb/>se passer la brosse.<lb/>bourdonner.<lb/>Tavanegea,<lb/>Tavanegea,<lb/>s'allonger, s'étendre.<lb/>Tavanegeo,<lb/>Tavanejavo,<lb/>El rodait autour.<lb/>je t'entends.<lb/>Toouzisse,<lb/>temps propice à la se-<lb/>Tempouré,<lb/>Un degout,<lb/>une goutle.<lb/>Tempouri,<lb/>employer un temps por-<lb/>Un paoume,<lb/>pice à l'agriculture.<lb/>Tenchurado,<lb/>ils tombaient en défail-<lb/>Un vira d'uil,<lb/>Tendoulet,<lb/><lb/>relever les manches.<lb/>téte de lit.<lb/>faire de mauvais sang.<lb/>qui va et qui vient.<lb/>chevelure mal peignée.<lb/>si on le découvre.<lb/>bâton de vigne.<lb/>cuvier à lessive.<lb/>grand plat.<lb/>V'embournio,<lb/>se soucie peu.<lb/>Vendumiaire,<lb/>Tiraclegeo,<lb/>homme de vendange.<lb/>vent glacé.<lb/><lb/>Tiraclegea,<lb/>bien remplir le ventre.<lb/>mince branche d'osier.<lb/>Tiro mouelo,<lb/>terme d'amitié.<lb/>que les autres ne veu-<lb/>vrai, véritable, exact.<lb/>Vertadiero,<lb/>Tooulissié,<lb/>fabricant de tuile.<lb/>toit d'une maison.<lb/>grand pot de terre.<lb/>Voulastregear,<lb/>bourdonnement.<lb/>Vounvounegea,<lb/>Tourtoufre,<lb/>stationnaires.<lb/>faire des trous.<lb/>Travaladous,<lb/>travailleurs.<lb/>Treboular,</ab>
+        <figure type="table"/>
+        <list>
+          <item>faire un offre.</item>
+          <item>mont de Sainte-Marthe,</item>
+        </list>
+        <ab><lb/>Trecouelo,<lb/>Trefoulido,<lb/>Tremouelant,<lb/>Tremouelo,<lb/>Tremount,<lb/>Troubaire,<lb/>Tron de ler,<lb/>Tron de padieou,</ab>
+        <list>
+          <item>se prendre.</item>
+          <item>je tressailli d'allégresse.</item>
+          <item>s’enfermèrent dans l'obs-</item>
+          <item>rayonnant.</item>
+          <item>trembloteur.</item>
+        </list>
+        <ab><lb/>S'encagno,<lb/>S'enfaoucha,<lb/>S'ennanerount,<lb/>S'ennevoulit,<lb/>Senti l'uscle,<lb/>S'enubrié,<lb/>Se poumpounegea,<lb/>Se requinquia,</ab>
+        <list>
+          <item>prendre une entorse.</item>
+          <item>soleil couchanl</item>
+          <item>ils s'enfurent.</item>
+          <item>sentir le brûlé.</item>
+          <item>en poussiére.</item>
+          <item>troubadour.</item>
+          <item>il s'énivra.</item>
+          <item>s'égayer, faire le beau. se rafistoler.</item>
+          <item>point d'arrét.</item>
+          <item>juron des paysans.</item>
+          <item>épurer le grain.</item>
+          <item>fort taureau.</item>
+          <item>linceuil pour fourrage.</item>
+        </list>
+        <p rend="styled"><lb/>faire la grimace à cause<lb/>d'un mauvais goût.</p>
+        <list>
+          <item>raisin écrasé sortant de</item>
+        </list>
+        <lg>
+          <l><lb/>S'escoubeta,</l>
+          <l><lb/>S'escourchi,</l>
+        </lg>
+        <ab><lb/>Trufareou,<lb/>Tremountaou,<lb/>Trouncho,</ab>
+        <figure type="table"/>
+        <list>
+          <item>S'escoundre,</item>
+        </list>
+        <p rend="styled" ana="#zabanshenas_wln_0.6"><lb/>prendre unchemin court.<lb/>expectorer, détacher les</p>
+        <list>
+          <item>gros vent de la montagne</item>
+          <item>bourdonnement.</item>
+        </list>
+        <ab><lb/>S'esparlounga,<lb/>S'espassegea,<lb/>S'esquichavo,<lb/>S'estiravo,<lb/>S'estrapavount.<lb/>S'estremavount,<lb/>S'estavanissient,</ab>
+        <list>
+          <item ana="#zabanshenas_wln_0.7">il rode et tournore</item>
+          <item>se pressait,</item>
+          <item>s'allonger.</item>
+          <item>s'allongeait.</item>
+          <item ana="#zabanshenas_fr_0.8">ils se foulaient aux pieds ils s'enfermaient.</item>
+          <item>un soufflet.</item>
+          <item>dans un clin d'œcil.</item>
+          <item>petite tente.</item>
+        </list>
+        <lg>
+          <l><lb/>S'estroupa,</l>
+          <l><lb/>Si coumpanegea,</l>
+          <l><lb/>Si l'encapount,</l>
+          <l><lb/>Si marſisa,</l>
+          <l><lb/>S'inchoou pas,</l>
+          <l><lb/>Si trebuero,</l>
+          <l><lb/>Soouméto,</l>
+          <l><lb/>Soounado,</l>
+          <l><lb/>Saoounous,</l>
+          <l><lb/>Soouraire,</l>
+          <l><lb/>Sounaillo,</l>
+          <l><lb/>Sourgento,</l>
+          <l><lb/>Sourniero,</l>
+          <l><lb/>Souroumbrous,</l>
+        </lg>
+        <list>
+          <item>je t'ennuie.</item>
+          <item>petit escabeau.</item>
+          <item>clair, limpide. clair-veyant.</item>
+          <item>filet de péche.</item>
+          <item>bien tendu.</item>
+          <item ana="#zabanshenas_fur_0.6">roder par cì par là.</item>
+          <item>crier, raisonner.</item>
+          <item>vous aveugle.</item>
+          <item>hésitation.</item>
+          <item>tirailler, differer.</item>
+          <item>que les uns veulent et</item>
+          <item>petite anesse.</item>
+          <item>insecte rampant..</item>
+          <item>bateau pècheur. laveuse d'assiette.</item>
+          <item>tournoiement.</item>
+          <item>banc d’un artisan.</item>
+          <item>appui, consolation. clochette de brobis. sombre, taciturne, lieux obscurs. lieux somóre</item>
+          <item>partie d'escalier</item>
+          <item>butor, imbécile.</item>
+          <item>poisson de mer.</item>
+        </list>
+        <p ana="#swadesh-fr_pica-1241_0.7"><lb/>bourdonnent.<lb/>frapper fort.<fw type="digitisation-artefact"><lb/>o/F</fw></p>
+        <figure type="decoration"/>
+        <figure type="table"/>
+        <figure/>
+      </div>
+    </body>
+  </text>
+</TEI>

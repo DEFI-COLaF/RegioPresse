@@ -1,0 +1,928 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Pays cévenol</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t53903491w</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Pays cévenol : hebdomadaire littéraire, artistique, félibréen, mutualiste, commercial, industriel et d'annonces</title>
+          <publisher>[s.n.] (Alais)</publisher>
+          <date when="1904-12-25">1904</date>
+          <idno type="ARK">bd6t53903491w</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t53903491w</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_ext_0.6"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nrm_0.5"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.4"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_yor_0.6"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>1904-1905<lb/>25 Décembre 1904<lb/>20 Centimes<lb/><lb/><lb/>LE</p>
+        <ab>
+          <stamp><lb/>Pacifiste oo<lb/>eLittéraire</stamp>
+        </ab>
+        <ab><lb/>Régionaliste<lb/>Fólibréen</ab>
+        <figure/>
+        <figure/>
+        <p><lb/>Rédacteur en chef : Roger BRUNEL</p>
+        <list>
+          <item>BUREAUX : Imp. J. BRABO, Square de Sauvages — ALAIS</item>
+        </list>
+        <ab><milestone unit="column" n="3"/><lb/>Directeur-Gérant : J. BRABO<fw type="digitisation-artefact"><lb/>lica.bnf.fr / CIRDC<lb/>Mediatèca occitan</fw></ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_wln_0.7">
+        <ab><lb/>Lou Patèr cevenou..............<lb/>Noel...................... Mme Paul MONJÉ.<lb/>Aux petits enfants.......... Eleno ROUx.<lb/>Nos Femmes........ ........ Edmond GRUET.<lb/>A une inconnue.............. Jacques T....<lb/>La Noço de ma tanto........ Jan CASTAGNO.</ab>
+        <ab><lb/>Portrait de Fréderie Mistral<lb/>Salut des Cévenols à Mistral Roger BRUNEL.<lb/>A la Raço latino............ Fréderi MISTRAL.<lb/>Remerciements............. La Rédaction.<lb/>Tabò (Cant de raço)........ A. ARNAVIELLB.<lb/>Mistral..................... Jean CARRÈRE.<lb/>A Frederi Mistrat.......... B. SÉcURET.<lb/>La Chato aouglo............ J. ROUMANILLE.<lb/>La Vénus d'Arle........ ... Téodor AUBANEL.<lb/>La reina de Saba........... Prosper ESTIEU.<lb/>Balado..................... Fernand CHABRIER.<lb/>Conte de Nouvé.............. Mirèio ARNAVIELLE.<lb/>Une Cévenole............... Charles BOUDON.<lb/>I mascle de la Raço......... Roger BRUNEL.<lb/>Odelette à Mistral.......... Daniel EYSSETTE.<lb/>Mon premier réveillon...... RÉMo.</ab>
+        <p rend="heading"><lb/>SOMMAIRE :</p>
+        <p rend="structured"><lb/>Le CIgne................... Jules VÉRAN.<lb/>Sounet...................... Albert ARNAVIELLE.<lb/>Mireio à Mistral........... Marius JOUVEAU.<lb/>Les caprices du linge....... ELOY-VINCENT.<lb/>Nouvèmbre .................. Lafélibresso LÉOUNTINO.<lb/>Grand' Maman.............. Lucette VALLÉE-VERTE.<lb/>Récerte de Noel............. Edouard MARSAL.<lb/>Souvenir de Noel............ Une CÉVENOLE.<lb/>Paul Gaussen (fin)......... Euclide CARLI.<lb/>Pax....................... L'ESPACNOULET.</p>
+      </div>
+      <div ana="#zabanshenas_frp_0.8">
+        <pb facs="0002.xml"/>
+        <fw type="runningTitle"><lb/>GRAND</fw>
+        <ab><milestone unit="column" n="1"/><lb/><lb/>Eclairage à giorno<lb/></ab>
+        <p rend="heading"><lb/>Café d’Orient</p>
+        <figure type="decoration"/>
+        <ab><lb/>Léopold GAZAY, Propriétaire</ab>
+        <p rend="heading"><lb/>SALONS ET SALLES DE BILLARD</p>
+        <p rend="heading"><lb/>Service spécial de Dépéches</p>
+        <p rend="styled"><lb/>relatant les affaires et les évènements politiques<lb/>de la journée</p>
+        <p rend="styled"><lb/>Pendant les Fêtes de Noël et du Jour de l'an<lb/>ARBRE DE NOEL AVEO JOUETS ET DONS<lb/>pour être distribués aux enfants pauvres de la cité</p>
+        <p rend="heading"><lb/>CONSOMMATIONS dE PREMIER CHOIX</p>
+        <figure type="decoration"/>
+        <p><lb/>Pour cause d’Expropriation<lb/>d’utilité publique, des Immeubles de la</p>
+        <ab><lb/>MAISON CHOTARd<lb/>Grande Baisse de Prix<lb/>sur tous les Articles</ab>
+        <figure type="decoration"/>
+        <ab><lb/>MODES, CONFECTIONS<lb/>LINGERIE</ab>
+        <ab><lb/>Rue d’Avéjan, ALAIS</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>NOUVEAU PHONOGRAPHE</p>
+        <figure/>
+        <dateline><lb/>Maison de vente à Alais :</dateline>
+        <ab><lb/>CARL<lb/>Rue de l'hôtel-de-Oille, 4<lb/>U“ Sabatier<lb/>Rue Saint-Vincent, 16, ALAIS (Gard)<lb/><lb/>Maison recommandée pour<lb/>CORBEILLES DE MARIAGE<lb/>CADEAUX DE FÉTES<lb/>et nouvel An</ab>
+        <figure/>
+        <ab><lb/>HORLOGERIE-BIJOUTERIE<lb/>ORFEVRERIE, JOAILLERIE<lb/>Bronzes d’art et d'imitation<lb/>ARTICLES FANTAISIES<lb/>Porcelaines de Saxe<lb/>TERRES CUITES, ETO. ETO.<fw type="digitisation-artefact"><lb/>te gallica.bnf.fr / CIRDOC - Mediatèca oc</fw></ab>
+        <pb facs="0003.xml"/>
+        <ab><lb/>R</ab>
+        <note type="handwritten"><lb/>.Mistrat</note>
+        <figure/>
+        <p><lb/>à MISTRAL leu grand patrioto,<lb/>à MISTRAL lou grand ciéufadan<lb/>à MISTRAL lou grand aposto di Raço unido e libro,<lb/>Li Felibre et li poucio de la ferro cevenolo mandon soun respeious e fihau<lb/>salut de Nadau, e ié fan oufrèndo dou broui de lausié verd que soun ana culi<lb/>dins lis orto sacrado, pèr-fin de Irena sa glouriouso e resplendènio courouno<lb/>d' «Emperaire de la Pas!»</p>
+        <p rend="styled"><lb/>Ales, la velo de Catendo.</p>
+        <ab><lb/>Roger BRuNel.<fw type="digitisation-artefact"><lb/>rce gallica.bnf.fr/CIRDOC-Mediatèca occitar</fw></ab>
+        <pb facs="0008.xml"/>
+        <milestone unit="page" n="6"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.4">
+        <head><lb/>Balado</head>
+        <head><lb/>pèr uno bello, morto au mès de Mai</head>
+        <lg>
+          <l><lb/>O bello me semblo pas vrai,</l>
+          <l><lb/>Vous tant aimado e tant poulido ;</l>
+          <l><lb/>Vous suavo e puro coumo un rai,</l>
+          <l><lb/>Que la mort vous ague culido.</l>
+          <l><lb/>Car de viéure sias trefoulido ;</l>
+          <l><lb/>Fasias de pantais miraclous.</l>
+          <l><lb/>O roso tout juste espelido</l>
+          <l><lb/>Mouriguès au tèms de las flous.</l>
+        </lg>
+        <lg>
+          <l><lb/>La mort terriblo e porto esfrai</l>
+          <l><lb/>Vous prenguè touto afrejoulido ;</l>
+          <l><lb/>Partiguès un mati de mai,</l>
+          <l><lb/>E desempièi que sès partido</l>
+          <l><lb/>Tout me manco, o pauro manido,</l>
+          <l><lb/>Moun cièl es triste e nivoulous ;</l>
+          <l><lb/>Ounte sès piéusèllo acoumplido?</l>
+          <l><lb/>Moun amo vous sès avalido</l>
+          <l><lb/>Mouriguès au tèms de las flous.</l>
+        </lg>
+        <lg>
+          <l><lb/>Parlant de vous de que dirai,</l>
+          <l><lb/>De que dirai douço apanlido ?</l>
+          <l><lb/>Ah !bièn longtèms iéu plourarai,</l>
+          <l><lb/>Car vous aimère, e dins ma vido</l>
+          <l><lb/>Saguès coumo uno entrefusido,</l>
+          <l><lb/>Un bèu sourrire dins de plous.</l>
+          <l><lb/>Moun amo vous sès avalido,</l>
+          <l><lb/>Mouriguès au tèms de las flous.</l>
+        </lg>
+        <ab type="head"><lb/>MANDADIS</ab>
+        <lg>
+          <l><lb/>Reino, dourmès, car tout s'oublido;</l>
+          <l><lb/>Tout passo, mèmo las doulons.</l>
+          <l><lb/>Mès perqué, bello Margarido,</l>
+          <l><lb/>Mouriguès au tèms de las flous ?</l>
+        </lg>
+        <ab><lb/>Fernand CHABRIER.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.4">
+        <head><lb/>CONTE DE NOUVE</head>
+        <figure type="decoration"/>
+        <p rend="styled" ana="#zabanshenas_wln_0.7"><lb/>Per lous efants d'Alès.</p>
+        <p><lb/>Ero, mous bèus mignots, per la niuè de Calen-<lb/>do, savès, aquelo niuè mistériouso que vous<lb/>proumès tant poulidos surpresos e qu'esperas<lb/>de-longo en tresanant de bonur.</p>
+        <p><lb/>E fasié fre, ben fre. La nèu toumbavo, empour¬<lb/>Rado de tout coustat per aquel vent siblaire que<lb/><lb/>mes l'esfrai dins lou cor. Amount, dins lou cèl.<lb/>l'aviè ges d'estellos.</p>
+        <p><lb/>Mès que vous fai lou tèms ? Dedins vosto bres-<lb/>seto, vosto maire, efantous, vous plaço tout cau-<lb/>dets, e lèu dourmès, bressats per de pantais<lb/>coulou de roso. Pamens, coumo soufris lou<lb/>paure ! Efants, planissès-lou.</p>
+        <p><lb/>Adounc aquelo niué, dins la carrièiro resplen¬<lb/>dento de clarta, au mitan de la foulo que se sar-<lb/>ro afeciounado davans lous estalages luminous<lb/>das magasins, triste, soulet, un ramounaire, un<lb/>pichot nabou passavo...</p>
+        <p><lb/>Moun Diéu, qu'èro pequelet e qu'aviè fre, pe¬<lb/>caire !... De tèms en tèms redisié d'uno vouès<lb/>pietadouso:</p>
+        <p><lb/>— Un pichot sou, per l'amour de Diéu!</p>
+        <p><lb/>Mès dingus l'entendiè, e lou droulet plouravo.<lb/>A la fin, amaluga de lassige, e veguent parti,<lb/>embé la darrièiro persouno, sa darrièro espèro<lb/>anè tout tremoulant, s’acrouchouni dins un can¬<lb/>tounet contro la glèiso.</p>
+        <p rend="labelled" ana="#zabanshenas_ext_0.6"><lb/>— Oh ! belèu, se pensavo, quaucus, aici, aura<lb/>pieta de tèu !...</p>
+        <p><lb/>Dau tèms que là messo de mièjo-niuè se can-<lb/>to, pantaiso noste pichot ramounaire... E vei,<lb/>sai-que, dins sa pensado, l'oustalet ounte un<lb/>Hour sa maire l'embrassè, touto plourouso, e ie<lb/>diguè en penjant sa caisseto subre soun esquino:<lb/>— Adiéu, moun pauvre efant ! La vido es duro<lb/>aici : avèn pas pus de pan !... Vers la Franço<lb/>belèu l'aura mens de soufrenço ; lé pourras ga-<lb/>gna de sòus, e pièi, quand revendras, coumo sa-<lb/>ren urous !..</p>
+        <p><lb/>E vejaqui tres gros mès qu'el a pas vist sa<lb/>maire... Mès fai tant fre que lou paure droulet<lb/><lb/>es tout glaça, e lèu, engourdi, s'endourmiguè<lb/>E toujour, senso molo, la nèu toumbavo, toum-<lb/>bao...</p>
+        <p><lb/>Au grand reloge, douge cops vènou de pica;<lb/>e vojaqui que dau cèl la porto s'es duberto : es<lb/>l'ouro bello que Jèsus vai faire sa tournado sus<lb/><lb/>la terro. Oh ! que sara bèu, lou pichot Rèi<lb/>Darriès el, vestits de raubos lusentos, sous an¬<lb/>jounets portou de descos meravihousos. Oh!<lb/>que n'l'a, dedins, de jougaios ! Que n'i'a, de<lb/>bonbons ! Oh ! que saran countents lous efants<lb/>sages ! E, aquel jour, es endulgent lou bon pi<lb/>chot Jésus, e crese que, pau ou prou, chascun<lb/>n'aura sa part.</p>
+        <p><lb/>Au mitan de soun courtège reiau, Jèsus sour¬<lb/>tis dau cèl. — Oh ! dis, mous anjounets, coumo<lb/>ta terro es frèjo !....</p>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>E lèu la nèu fagué trèvo, l'auro s'amaisè e<lb/>l'estello dau pastre, poulido, lusiguè... B à<lb/>mesuro: que l'Enfant-Jèsus caminavo, pantoufle-<lb/>tos poulidos embè pichots escloupets,que sa man<lb/>la clafi de tout, tombou sus la terro. Que saran<lb/><lb/>douços las surprosos !</p>
+        <p><lb/>E vejaqui que Jèsus devisto, proche lou porge<lb/>de la gléiso, lou pichot ramounaire, espandi<lb/>sus la neu :</p>
+        <p rend="labelled"><lb/>— Oh ! dis, mous anjounets, vesès aquel pau¬<lb/>re drole ! Lou cercave justamen, que sa maire<lb/>es morto de misèro e de doulou. Es rede de fre,<lb/>pecaire ! Ah ! que déu soufri ! Toutaro. quand<lb/>sourtiran de la messo, quauco bono amo poudra<lb/>lou secouri. Mès après, sens sa maire, dequé<lb/>devendra ?... Prenguen-lou embé nautres.</p>
+        <p><lb/>Noun sai se l'éfantou sentiguè la brassado das<lb/>anjounèls ; noun sai se coumprenguè ounte soun<lb/>amo s’envoulavo: mès lou mati, mati, quand<lb/>vers soun cantounet s'avancèrou, avié sas dos<lb/>manetos crousados sus la peitrino, sa caro èro<lb/>sourrisento et tant poulido, que chascun redisiè:<lb/>— Segu qu’èro trop béu per resta sus la terro,<lb/>e iuèi, sai-que lou cèl comto un ango de mai!</p>
+        <ab><lb/>MirèiO ARNAVIELLE.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><milestone unit="column" n="2"/><lb/>Blonde, elle l'est comme un topaze,<lb/>Ou comme une sainte en extase<lb/>Ainsi qu'on voit sur les vitraux<lb/>Quand le soleil pourpre la nue<lb/>Et que l’Eglise est devenue<lb/>Le brasier des ors les plus beaux !</ab>
+        <ab type="head"><lb/>UNE CÉVENOLE<lb/></ab>
+        <p rend="styled"><lb/>Au sculpteur REILLE</p>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Quand je la vis, à la Prairie,</l>
+          <l><lb/>Pure, en son air de rêverie,</l>
+          <l><lb/>Ses beaux yeux songeurs et lointains,</l>
+          <l><lb/>Sa main où vibrait une branche,</l>
+          <l><lb/>Sa robe blanche du Dimanche,</l>
+          <l><lb/>Et l'or de ses ris argentins,</l>
+        </lg>
+        <lg>
+          <l><lb/>Mon cœeur brûla ; l'ame pensive,</l>
+          <l><lb/>Je la suivis, sur cette rive</l>
+        </lg>
+        <lg>
+          <l><lb/>Où murmurent les châtaigniers.</l>
+          <l><lb/>Crois le, sculpteur, sa belle tête</l>
+          <l><lb/>Avait un doux front de poète,</l>
+          <l><lb/>Ses yeux, d'amour étaient baignés!</l>
+        </lg>
+        <lg>
+          <l><lb/>Toi qui sculptas les vierges folles,</l>
+          <l><lb/>De la ligne de ses épaules</l>
+          <l><lb/>Plus douces qu’un beau marbre blanc</l>
+          <l><lb/>Tu ferais quelque songe antique,</l>
+          <l><lb/>Une fille de Bucolique</l>
+          <l><lb/>Une grande Hélène au pas lent...</l>
+        </lg>
+        <lg>
+          <l><lb/>O! ses traits sont mélancoliques.</l>
+          <l><lb/>Des démons, des anges bibliques</l>
+          <l><lb/>Ils ont la douce ambiguité,</l>
+          <l><lb/>Ses regards profonds comme l'onde,</l>
+          <l><lb/>Son flot de chevelure blonde</l>
+          <l><lb/>Lui donnent de la majesté!</l>
+        </lg>
+        <lg>
+          <l><lb/>Laissant un sillon de lumière,</l>
+          <l><lb/>Elle passe, candide et fière,</l>
+          <l><lb/>Comme un lys parfumé d’amour </l>
+          <l><lb/>Elle semble raser la terre</l>
+          <l><lb/>Elle est reveuse et solitaire:</l>
+          <l><lb/>Sculpteur, c'est la Belle de Jour!</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Sphynx d'allégresse ou bien de larmes</l>
+          <l><lb/>Par le mensonge de tes charmes</l>
+          <l><lb/>Prends les cœurs jeunes en tes rêts !</l>
+          <l><lb/>Eveille les premières flammes</l>
+          <l><lb/>Dans le foyer des jeunes âmes,</l>
+          <l><lb/>Cévenole de nos forêts!</l>
+        </lg>
+        <lg>
+          <l><lb/>Phidias aimcrait sa jambe</l>
+          <l><lb/>Plus noble et fine qu’un iambe</l>
+          <l><lb/>Qui va d'un pas sûr et cambré;</l>
+          <l><lb/>Elle a, cette jeune déesse,</l>
+          <l><lb/>Un sein qui semble une caresse</l>
+          <l><lb/>Soulevant le tissu doré!</l>
+        </lg>
+        <lg>
+          <l><lb/>O sculpteur, si j'avais ton goste,</l>
+          <l><lb/>Ce soir, pour croquer, souple et preste,</l>
+          <l><lb/>Cette fille qui dansera</l>
+          <l><lb/>Au bal mutin de la Prairie</l>
+          <l><lb/>Et bercera sa rèverie</l>
+          <l><lb/>Au bras d'un gars, sans embarras,</l>
+        </lg>
+        <lg>
+          <l><lb/>J'en ferais une statuette</l>
+          <l><lb/>Très harmonieuse et coquette,</l>
+          <l><lb/>Un sobre et charmant Tanagra</l>
+          <l><lb/>Une jeune fille légère</l>
+          <l><lb/>Qui viendrait rire et me distraire</l>
+          <l><lb/>Lorsque la Muse boudera.</l>
+        </lg>
+        <ab><lb/>CHARLES BOUDON.</ab>
+        <figure type="decoration"/>
+        <pb facs="0009.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_viva-1235_0.7">
+        <head><lb/>I mascle de la Raço!</head>
+        <p rend="styled"><lb/>An) se me vou </p>
+        <p rend="styled"><lb/>F. MISTRAL.</p>
+        <p><lb/>Aro es vengu lou cop que nous fau parla davans tòuti,<lb/>en counsciènci de nosti dre.</p>
+        <p><lb/>Messiès de Paris, e tu, Gouvèr, noun vous escalustrès !<lb/>N'avèn proun de cala amor de nostis idèio. Sabèn ço que<lb/>voulèn, e l’anan dire en touto leiauta.</p>
+        <p><lb/>« Voulèn d'abord que siégon libro nosti coumuno emé<lb/>« nosti ciéuta. Voulèn que nosto lengo s’ensigno à l’escolo,<lb/>« à coustat de sa sorre germano, la grand françèso. Vou-<lb/>« lèn enfin que i'ague gòs de mesprès pèr elo, valènt-à-<lb/>« dire que siègue counsacrado ouficialamen e messo en<lb/>« plaço d’ounour à l'Universita, pèr soun espandimen<lb/>« soubeiran. E nautri, si fidéus amaire, l'emplegaren<lb/>« dins nosto courrespoundènci, dins nosti pleidejamen e<lb/>« dins nosti demando davans li poudé publi ; n’en bate-<lb/>«jaren nostis endré ; la charraren emè coungoust pèr<lb/>« carriero e campas. »</p>
+        <p><lb/>O mascle de la Raço! o mis ami! o vous qu'avès au<lb/>cor la religioun doú sòn ounte blanquejon lis oussamen<lb/>di rèire, vous qu’avès au prefouns de l'amo l’amour de<lb/>la lengo doú brès, ausissès moun rampèu, car es à nautre<lb/>qu’aparten desenant la glòri de manteni lis us e li<lb/>qualita de la raço, e sarian de fiéu renegaire e bastard<lb/>s’abandounavian lou devé patriau.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Lou revenge de Muret! reclamen lou pèr grand balans,<lb/>mai que siègue pacifi, e sara pamens coumpli lou jour<lb/>que nosto lengo aura lou dre majour de clanti au grand<lb/>soulèu de Diéu. Sabès-ti qu’avèn lou Dre pèr nautri?<lb/>N'aguèn ni crento ni vergougno, mediten, e dins noste<lb/>estrambord patriouti, acaben de counverti lis ome de<lb/>bono fe que l'obro felibrenco es la partido suprèmo que<lb/>fai à l’ouro-d’iuei la raço d’O contro l’escafamen ! Aguèn<lb/>la fe subretout, e nous leissen pas mai abastardi pèr<lb/>aquèli qu’an déja trop débaussa nosto Istòri e nosti<lb/>remembranço. E se nous dison de separatiste, alor res-<lb/>poundren « Respêt pèr nautre ! Lou patrioutisme dis<lb/>Avi, l’acapararen pas tout entié: aman la Franço mai que<lb/>tout, pèr-ço qu’elo nous aparè di Barbare, autre tèms ;<lb/>mai avèn de lèimi revendicacioun à faire valé e voulèn<lb/>pas, sèt siècle après la Crousado d’Amount souto li<lb/>bandiero desplegado dis Arlandié de Lutèço, après la<lb/>«Desfacho esglaiouso», voulèn pas nous vèire trata coume<lb/>uno nacioun de vincu.</p>
+        <p><lb/>A doune fasèn d'acioun, d'acioun vertadiero e fegoundo,<lb/>e pèr la paraulo e pèr la plumo, en prèsicant, en escri-<lb/>vènt ; à la tribuno, à la carriero, préparen lou triounfle<lb/>ufanous de nosto justo Causo.</p>
+        <p ana="#zabanshenas_hat_0.6"><lb/>Tabò! fieú de la terro mairalo ounte pounchejon li<lb/>serre blu!</p>
+        <p ana="#zabanshenas_hat_0.7"><lb/>Tabò! fieú de la terro mairalo ounte bramon li<lb/>gandre fer!</p>
+        <p><lb/>Tabò! fieu de la terro mairalo ount'embausemon<lb/>li pinedo!</p>
+        <p><lb/>L'Estello Patrialo nous espincho, dardant sa lus inmenso:<lb/>leven la «Coupo-Santo » e que s’enaure dins lou cèu<lb/>azuren l'inne sacra de la Frairejacioun:</p>
+        <list>
+          <item>« Conpo Santo,</item>
+        </list>
+        <lg>
+          <l><lb/>rersanto,</l>
+          <l><lb/>Vuejo à plen bord</l>
+          <l><lb/>Vuejo à bor</l>
+          <l><lb/>«E Penavans df</l>
+        </lg>
+        <list>
+          <item>En</item>
+        </list>
+        <ab><lb/>ROok BRUNEL.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.6">
+        <head><lb/>ODELETTE</head>
+        <head><lb/>En l’honneur du grand Mistral</head>
+        <lg ana="#zabanshenas_fr_0.7">
+          <l><lb/>Dans les parfums et dans le vent,</l>
+          <l><lb/>Un matin, vous alliez rêvant</l>
+          <l><lb/>D'amour, — la gloire non pareille,</l>
+          <l><lb/>Et de Mireille.</l>
+        </lg>
+        <lg>
+          <l><lb/>L'amour fait rire et fait pleurer.....</l>
+          <l><lb/>Et vous vîntes à rencontrer</l>
+          <l><lb/>Des manoirs tombés en ruines</l>
+          <l><lb/>Sous les bruines :</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.7">
+          <l><lb/>Les Baux, — triomphe des couchants,</l>
+          <l><lb/>Dans les rayons et dans les chants,</l>
+          <l><lb/>Palais géant de pierrerie</l>
+          <l><lb/>Et de féerie !...</l>
+        </lg>
+        <lg ana="#zabanshenas_pica-1241_0.6">
+          <l><lb/>Une odeur soufflait de lilas.</l>
+          <l><lb/>Et quelqu'un vous dit : «Entrez-là !</l>
+          <l><lb/>Nous vous attendions, soyez nôtre,</l>
+        </lg>
+        <ab><lb/>O cher apôtre.</ab>
+        <lg>
+          <l><lb/>Une vierge, le front pâli,</l>
+          <l><lb/>Mystérieuse, dans l’oubli</l>
+          <l><lb/>Des grandes salles féodales</l>
+          <l><lb/>Dort sous les dalles. » —</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Votre voix alors l’appela</l>
+          <l><lb/>Et la vierge se réveilla.</l>
+          <l><lb/>Puis sa bouche, fraîche corolle,</l>
+        </lg>
+        <lg ana="#zabanshenas_pica-1241_0.6">
+          <l><lb/>— « O joie! il est enfin venu</l>
+          <l><lb/>Le noble poète ingénu</l>
+          <l><lb/>Pour qui j'ai demeuré rebelle</l>
+          <l><lb/>Et toujours belle !</l>
+        </lg>
+        <lg>
+          <l><lb/>Dans tout le pays d’oc vanté</l>
+          <l><lb/>Qu'il aille dire ma beauté,</l>
+          <l><lb/>Ma gloire, qui malgré la vie,</l>
+          <l><lb/>Me fut ravie ;</l>
+        </lg>
+        <lg ana="#zabanshenas_fr_0.8">
+          <l><lb/>Et que ceux qui l'écoutent</l>
+          <l><lb/>Viennent orner de fleurs son front,</l>
+          <l><lb/>Et dans sa main auguste et calme</l>
+          <l><lb/>Mettent la palme ! » —</l>
+        </lg>
+        <lg>
+          <l><lb/>Grâce à vous, la vierge qui dort</l>
+          <l><lb/>Accomplit son beau rève d’or ;</l>
+          <l><lb/>O rénovateur de nos rites,</l>
+          <l><lb/>Vous nous apprites</l>
+        </lg>
+        <lg>
+          <l><lb/>En quelles mains et quel bandit</l>
+          <l><lb/>Elle avait laissé son crédit,</l>
+          <l><lb/>Mais qu'elle était encore reine</l>
+          <l><lb/>Et souveraine.</l>
+        </lg>
+        <lg>
+          <l><lb/>Alors des chanteurs étonnés</l>
+          <l><lb/>Dirent son los en leurs sonnets,</l>
+          <l><lb/>Contre le jaloux de naguère</l>
+          <l><lb/>Firent la guerre.</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Divin Mistral, o Maitre doux,</l>
+          <l><lb/>A toi, dévots, nous sommes tous,</l>
+          <l><lb/>Et ton œuvre, notre Evangile,</l>
+          <l><lb/>N’est pas d’argile.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.6">
+          <l><lb/>Ton labeur immense est sacré,</l>
+          <l><lb/>Comme notre soleil doré</l>
+          <l><lb/>A fait étinceler la neige</l>
+          <l><lb/>De la Norvège.</l>
+        </lg>
+        <lg>
+          <l><lb/>viennent les ombres du tombeau !....</l>
+          <l><lb/>Majestueux et jeune et beau,</l>
+          <l><lb/>Ton front, que la gloire environne,</l>
+          <l><lb/>Ton front rayonne!</l>
+        </lg>
+        <ab><lb/>DANIEL EYSSETTE.</ab>
+        <ab><milestone unit="column" n="1"/><lb/>Dit ces paroles :<lb/><lb/><lb/>Et nul ne l'ignore aujourd'hui,<lb/>C'est votre geste qui conduit<lb/>Le troupeau charmant des poètes<lb/>Au temps des fêtes.<lb/></ab>
+        <pb facs="0010.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>On était bien au chaud sous l'abri de la<lb/>surtout quil a bien défendu le millas.</ab>
+        <ab type="head"><lb/>Mon premier Réveillon</ab>
+        <p><lb/>Cette année-là, — je pouvais bien avoir<lb/>onze ans, — à mon grand chagrin, par<lb/>Ordonnance de M. Mirguet, le médecin de<lb/>Roqueblanche, la messe de minuit me fut<lb/>interdite. La formule médicale qu'avait adoptée<lb/>M. Mirguet était d’application fort simple.<lb/>mais d'une invariable inflexibilité: pour la<lb/>fièvre, les maux de tête, un malaise d'estomac,<lb/>pour un rhume, pour un bobo quelconque :<lb/>repos absolu, diète rigoureuse, tisanes<lb/>chaudes, avec, trois fois par jour, une légère<lb/>prise de bouillon de poule. Je commençais 8<lb/>connaitre la méthode de M. Mirguet, et, dès<lb/>son entrée à la maison, fixé sur mon sort,<lb/>je me résignais d'avance à l'inévitable bouil¬<lb/>lon de poule. Je n y échappai pas cette fois,<lb/>non plus que les autres.....</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Encore s'il n'y avait point eu la privation<lb/>de la messe de minuit! A l'autre Noël, emmi-<lb/>toufflé jusqu’aux oreilles, j'avais été si fier<lb/>de faire claquer, dans le silence de la nuit<lb/>noire et glacée, mes sabots neufs sur le sol<lb/>durci, et de marcher ainsi, de la maison à<lb/>l'église, bravement, sous te rayonnement<lb/>froid des étoiles, — or tissé de neige, suspen-<lb/>dues à l’immense manteau bleu du ciel.</p>
+        <p><lb/>Et du fond de l'église, tout enténébré, où<lb/>la clarté des cierges brûlant autour du<lb/>maitre-autel faisait seulement, de temps à<lb/>autre, flotter des ombres vagues, de quels<lb/>yeux émerveillés je contemplai le pauvre<lb/>enfant Jésus, nu dans la misérable crèche,<lb/>entouré de l’âne et du bœuf qui le réchauf¬<lb/><lb/>Naient de leur haleine ! Et les joyeux noels<lb/>jetés à plein gosier par les voix confondues<lb/>des garçons et des filles, battant d'un bruit<lb/>d'ailes les vitraux ensommeillés, murmurant<lb/>ensuite dans les profondeurs de la voûte,<lb/>comme ferait un écho lointain de chants<lb/>d'oiseaux, le soleil couché, sous l'ombre<lb/>grandissante de la forêt!</p>
+        <p><lb/>De toute la journée, je ne fis que réver<lb/>aux joies perdues de la messe de minuit. Le<lb/>soir tombé, et à mesure que la nuit avançait,<lb/>mon estomac réclamant sans doute, un<lb/>surcroit de mélancolie m'envahissait. Le matin<lb/>même, notre voisine Marion, que chaque<lb/>maison du village requérait pour cette beso-<lb/>gne, les oies saignées, plumées et ouvertes,<lb/>n'avait-elle pas, avec de la belle farine rousse<lb/>de maïs, préparé et tourné le miltas dans le<lb/>gros chaudron de cuivre fumant au-dessus<lb/>d'un feu bleu clair ?</p>
+        <p><lb/>A Roqueblanche, ainsi d'ailleurs qu'à la<lb/>plupart des villages pyrénéens ou cévenols,<lb/>la cuisine est la pièce essentielle de la maison,<lb/>la seule où la famille se réunisse et vive du<lb/>matin au soir. La nôtre était de proportions<lb/>énormes ; sous l'abri avancé de la haute et<lb/>large cheminée, on tenait à huit aisément.</p>
+        <p><lb/>Assis dans mon coin, à la flambée pétil-<lb/>lante de la cheminée, j'avais vu Marion<lb/>s'activer pour la confection du millas, à la fin<lb/>versant au dessus précieusement quelques<lb/>gouttes de jus de citron et de fleur d'oranger,<lb/>ensuite le répandant en une bonne couche<lb/>sur la plus large table qu'une nappe bien<lb/>blanche, toute soupoudrée de farine, recou¬<lb/>vrait. Et le millas était là, et je respirais son<lb/>odeur tentante.</p>
+        <p><lb/>Pourtant, à la nouvelle que Mionette, la<lb/>fille de Marion, veillerait avec moi au coin<lb/>du feu jusqu’après la messe de minuit, j’eus<lb/>le cœur moins gros. C'est que je l'aimais<lb/>bien Mionette, mon ainée d’un an ou deux,<lb/>et je me plaisais particulièrement à voir ses<lb/>grands yeux noirs rieurs se fixer sur les<lb/>miens, cependant que du bout de ces cheveux<lb/>ou de ces lèvres rouges, largement entr'ou-<lb/>vertes sur l'éclat des dents, elle m'effleurait<lb/>la joue, en riant plus fort.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Le dernier coup de la cloche de minuit<lb/>retentit au loin dans le froid du dehors, et,<lb/>silencieux, nous nous serrions avec Mionette<lb/>davantage auprès du feu.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>— Ah! çà, Monsieur le boudeur, dit-elle<lb/>tout à coup, savez-vous que c'est très vilain<lb/>de se mettre le cœur à l'envers comme cà,<lb/>parce qu’on entend pas chanter des noëls à<lb/>la messe de minuit? J'en connais de bien<lb/>jolis, moi aussi. Ecoute.</p>
+        <p><lb/>Et Mionette chanta de toute son âme :</p>
+        <lg>
+          <l><lb/>Canten à plen badal</l>
+          <l><lb/>La bengudo de Nadal.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Es diguens la crécho</l>
+          <l><lb/>Couchat tout dou loung.</l>
+          <l><lb/>Dens lou céu lous anjouns</l>
+          <l><lb/>Jogon dou biouloun.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Lou biou et la mulo</l>
+          <l><lb/>Y aledon dessus</l>
+          <l><lb/>Aqui l'escaufuro</l>
+          <l><lb/>Dou dibin Jésus.</l>
+        </lg>
+        <p><lb/>Chantons à pleine voix — la bienvenue de</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Il est dans la crèche, — couché tout du long.—<lb/>Dans le ciel, les anges, — jouent du violon.</p>
+        <p><lb/>Le bœuf et la mule — lui haleinent dessus. —<lb/>Voila le réchauffement — du divin Jésus.</p>
+        <p><lb/>haute cheminée. La buche de Noel y brûlait<lb/>doucement. Faite d’un tronc de chêne, elle<lb/>était, sans doute, la plus belle du village, et<lb/>la Vierge Marie ne dut pas en choisir une<lb/>autre pour venir s’asseoir dessus et emmail-<lb/>loter l'enfant Jésus, afin de porter bonheur à<lb/>na maison.</p>
+        <p rend="labelled"><lb/>— Oh ! si lon jouait à la Vierge Marie et à<lb/>l'enfant Jésus, dit Mionette en me prenant<lb/>sur ses genoux.<lb/></p>
+        <p><lb/>Et elle me serrait dans ses bras, me dode-<lb/>linait, m'eſlleurant les joues du bout de ses</p>
+        <p><lb/>Mais sur un regard jeté par moi sur la<lb/>table au millas :</p>
+        <p rend="labelled"><lb/>— Il a bien faim son petit Jésus... Attends<lb/>un peu.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Et Mionnette de couper de larges tranches<lb/>et de les étendre sur la braise.</p>
+        <p rend="labelled"><lb/>– Oui, objectai-je timidement, il a bien faim<lb/>l'enfant Jésus; mais que dira M. Mirguet?</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>— M. Mirguet est un méchant qui ferait<lb/>périr de faim l'enfant Jésus. Il ne dira rien,<lb/>et il sera bien attrappé.</p>
+        <p><lb/>Mionette me reprenait sur ses genoux, me<lb/>faisant avec de menus gestes adorables de<lb/>petite mère, avaler de grandes tranches<lb/>de millas doré par le feu, et boire à légers<lb/>coups, un grand verre de vin blanc doux qui<lb/>sentait la frambroise. Elle me serrait plus<lb/>fort dans ses bras, me riait de ses yeux noirs,<lb/>et ses lèvres rouges avaient la saveur déli-<lb/>cate de la noisette fraichement cueillie<lb/>dans le bois, et elles venaient se poser sur<lb/>les miennes. Engourdi d'aise et de sommeil,<lb/>ouvrant et fermant les yeux, je voyais se<lb/>glisser dans la maison, par l'entrebaillement<lb/>du volet, une étoile, et les anges volaient<lb/>tout autour en jouant du violon, et leur musi-<lb/>que réjouissait la Vierge Marie, assise et<lb/>emmaillotant l'enfant Jésus sur notre bûche<lb/>de Noël.<lb/></p>
+        <p><lb/>J'étais, le lendemain matin dans mon lit,<lb/>révant encore la délicieuse musique des<lb/>anges, lorsque la présence de M. Mirguet me<lb/>fit ouvrir les yeux. J’eus un moment de<lb/>crainte. Mon Dieu, s'il allait s'apercevoir !...<lb/>Mais non. M. Mirguet souriait de contente-<lb/>ment, et, gravement, il prononça :</p>
+        <p rend="labelled"><lb/>— Bien, très bien. Voilà les effets excellents<lb/>d’une bonne diète. Aussi, ce matin, l'œil est<lb/>vif, le teint clair, la langue rose. Nous voilà<lb/>bien guéri, tout à fait guéri, et on pourra se<lb/>mettre à table pour y manger le chapon gras<lb/>de Noël.</p>
+        <p><lb/>Le bon médecin que fut, ce jour-là, M.<lb/>Mirguet ! Pour la première fois, j'eus con¬<lb/>fiance en sa médecine.</p>
+        <p><lb/>Parce qu'elle avait été bien sage et s'était<lb/>privé pour moi, de la messe de minuit,<lb/>Mionette fut admise, le soir, à faire honneur<lb/>au chapon gras de Noël. Quel goût eut-il? Je<lb/>n'en ai gardé, je vous l’assure, aucun sou¬<lb/>venir. Mais je me souviens parfaitement que<lb/>j'étais assis à côté de Mionette, que ces grands<lb/>yeux noirs luisaient dans les miens, et que,<lb/>na table levée, jouant à cache-cache dans les<lb/>coins sombres de la cuisine, plus d’une fois<lb/>ses lèvres rouges vinrent se poser sur les<lb/>miennes.</p>
+        <p><lb/>Puis, après, je me souviens qu'il faisait<lb/>bien chaud dans mon lit. Et, par l'entrebail-<lb/>lement du volet, pendant que mes yeux se<lb/>fermaient à moitié, le scintillement argenté<lb/>d'une étoile bleue brillait dans ma chambre,<lb/>les anges jouaient du violon tout autour,<lb/>tandis que, assise sur la bûche de Noẽl, la<lb/>Vierge Marie dodelinait l'enfant Jésus, et<lb/>Mionette était la Vierge Marie, et j'etais<lb/>l'enfant Jésus et l’enfant Jésus recherchait<lb/>toujours les lèvres de la Vierge Marie, et les<lb/>lèvres de Mionette avaient aux miennes la<lb/>saveur délicate de la noisette fraichément<lb/>cueillie dans le bois.</p>
+        <ab><lb/>REMO.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>A la terre qui vous porte et vous nourrit,<lb/>soyez doax et bons : elle vous rendra plus<lb/>heureux et meilleurs.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <pb facs="0011.xml"/>
+        <milestone unit="page" n="2"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.5">
+        <head><lb/>LE CYGNE</head>
+        <p><lb/>Dans le vieux parc aux épaisses futaies.<lb/>parmi les grands ormeaux et les marronniers<lb/>magnifiques, entre les haies épaisses des buis<lb/>et des fusains, Elle allait lentement, comme<lb/>en un rêve sans fin, les yeux levés vers les<lb/>coins d’azur aperçus à travers la feuillée, mê-<lb/>lant sa jeunesse rayonnante à ce passé jauni, et<lb/>sa blancheur — blancheur d’âme, blancheux,<lb/>de teint — aux tons de rouille que le temps<lb/>avait semés partout.</p>
+        <p><lb/>Rien du siècle présent n’était venu troubler<lb/>l'harmonie délicate et voluptueuse du parc<lb/>qu’avaient ordonné des contemporains de<lb/>Watteau. Les allées déroulaient encore sous<lb/>les charmilles leur ruban sinueux. si étroit que<lb/>promeneurs et promeneuses n'y pouvaient<lb/>avancer qu’enlacés ; des pavillons coquets,<lb/>enserrés entièrement sous les plantes grimpan-<lb/>tes, laissaient deviner plutôt que lire sur le<lb/>fronton de leurs portes l'inscription d'autrefois<lb/>aux trois quarts effacée, disant que ces maison¬<lb/>nettes furent jadis les temples aimables de<lb/>l'Amour ; l'eau des cascades qui tombait des<lb/>grottes artificielles riait du rire cristallin et<lb/>moqueur des créatures exquises de la Régen¬<lb/>ce ; les oiseaux, en leurs mélodies plus douces<lb/>où sonnaient des notes de clavecin, semblaient<lb/>chanter des romances de Rameau, et, au mi-<lb/>lieu d’un rond-point qu’entouraient des ton-<lb/>nelles de verdure, un petit Amour tendait son<lb/>arc à demi-brisé...<lb/></p>
+        <p rend="labelled"><lb/>Elle — fermée comme le parc aux rumeurs<lb/>extérieures — ne savait rien de la vie du mon¬<lb/>de, et sa jeunesse s’élevait, droite et pure<lb/><lb/>parmi les lys, comme les lys. Son cœur était<lb/><lb/>à tous ces arbres, à ces fleurs et à son cygne<lb/>favori. Oh ! à son cygne surtout qui sur l'eau<lb/><lb/>tranquille d’un lac mignon promenait avec des<lb/>airs si majestueux sa blancheur immaculée. Ses<lb/>journées, elle les passait presque entières avec<lb/>lui. Pour lui. sa première promenade du ma-<lb/>tin ; dans l'après-midi, c’était auprès de lui<lb/>qu'elle venait reyer ; et, quand la nuit tombait,<lb/>c'était encore à ses côtés qu'elle allait voir se<lb/>refléter dans l'eau les premières étoiles dont le<lb/>ciel se fleurissait.</p>
+        <p><lb/>Lui, obéissait à son appel, et vite sorti de<lb/>l’eau, couché sur le gazon où elle s’était assi-<lb/>se, s’immobilisait paresseusement, abandonné<lb/>aux caresses de son amie. Parfois — quand<lb/>certains jours, les yeux de la jeune fille sem-<lb/>blaient plus doux et son cou plus blanc — i<lb/>senhardissait ; des désirs agitaient son corps<lb/>des frémissements passaient dans ses ailes, et,<lb/>avec des calineries et des grâces d’amoureux,<lb/>il se rapprochait d’elle, appuyait son ventre<lb/>blanc sur son sein, tandis que de son col aux<lb/>plumes douces et tièdes il lui caressait la<lb/>gorge...</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Or, un jour, — l'Automne, avec ses ors et<lb/>ses violets répandus à profusion dans les ar-<lb/>ores, tendaient autour du parc des tapisseries<lb/>somptueuses ; sur le sol, les feuilles mortes<lb/>avaient en se heurtant des bruits de fantômes<lb/>qui se frôlent ; le vent, en passant, disait des<lb/>chansons tristes comme des paroles d’adieu, et<lb/>il y avait dans l'espace de tendres appels<lb/>d'amour, des invitations suppliantes aux joies<lb/>suprêmes — un jour, auprès de son Cygne<lb/>aimé. Elle pleura.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Le Cygne la regardait, semblant l'interroger<lb/>sur le secret de ses pleurs. Qn’en savait-elle<lb/>elle-même ? La veille, pas plus que les autres<lb/>jours, le malheur ne l'avait frôlée de son aile<lb/>noire... Mais depuis la veille cependant, il<lb/>y avait en elle quelque chose de nouveau. Un<lb/>jeune homme était venu qui lui avait murmuré<lb/><lb/>des paroles que personne encore ne lui avait<lb/>dites, qui avait eu un geste jusque-là pour elle<lb/>inconnu. Et ces paroles lui avaient semblé très<lb/>douces et le geste divin : le jeune homme lui<lb/>avait dit qu'elle était belle et lui avait baisé<lb/>la main.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Et voici que rien n'existait plus pour elle en<lb/>dehors de ce souvenir. Auprès d'elle en vain<lb/>le Cygne, avec un froufrou d'ailes gracieux,<lb/>tendait le cou à ses baisers : elle ne pensait<lb/>qu'à la minute suave qu'elle avait la veille, elle<lb/>n’avait qu’un désir la revivre encore.<lb/></p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Et comme s'il avait entendu son appel.<lb/>l'Aimé parut au fond d’une allée. En un instant,<lb/>il fut près d’elle. A son oreille, il murmurait les<lb/>paroles qu’elle aimait, et à ces paroles il en<lb/>ajouta d’autres qu'elle trouva encore plus jolies<lb/>et plus douces ; il prit sa main et la porta à<lb/>ses lèvres, et comme ses yeux lui disaient mer-<lb/>ci, dans ses yeux à lui, une folie passa, et ses<lb/>lèvres abandonnant les doigts souples et fins,<lb/>cherchèrent d’autres lèvres. Mais quand sonna<lb/>le baiser d’amour, le Cygne, poussa un cri<lb/>déchirant, quitta le réve et fila vers sa<lb/>cabane.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Le lendemain, quand elle alla revoir son<lb/>favori aux blanches ailes, ses yeux ne cher-<lb/>chaient plus l'azur à travers la feuillée et son<lb/>regard évitait de sè poser sur les lys.</p>
+        <p><lb/>Arrivée près du lac, elle appela le Cygne.<lb/>Et le Cygne ne vint pas. Elle répéta son ap-<lb/>pel, jeta des mots caressants : le Cygne restait<lb/><lb/>au large.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Et, ni ce jour-là, ni le jour suivant, le Cygne<lb/>ne voulut retourner vers celle qui l'avait trahi.</p>
+        <p><lb/>Mais, le surlendemain, quand, au matin,<lb/>Elle fut arrivée sur les bords du lac, elle vit,<lb/>à la place où elle aimait s’asseoir, le Cygne<lb/>couché qui semblait l’attendre. Elle s’agenouil¬<lb/>la près de lui, le baisa ; le Cygne restait im-<lb/>mobile. — il était mort.</p>
+        <p><lb/>Alors, éperdue de tristesse, Elle courut au<lb/>rond-point où trônait l'Amour à l'arc brisé, et<lb/>aux pieds du dieu elle creusa une tombe.</p>
+        <p><lb/>Quand la tombe fut creusée, Elle alla dans<lb/>le parc faire la moisson des lys, et de ces lys<lb/>elle joncha la tombe.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Puis elle alla chercher le Cygne et l'enterra<lb/>dans la tombe qu’avaient creusée ses mains,<lb/>Sarmi les lys, qu'avaient coupés ses doigts.</p>
+        <p><lb/>Et quand rien ne parut plus sur la terre ni-<lb/>velée du Cygne, ni des lys, Elle clama dans<lb/>des sanglots lamentables la mort des Lys, la<lb/>mort du Cygne — du Cygne ami des blanches<lb/>Vierges!...</p>
+        <ab><lb/>Jules VÉRAN.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.9">
+        <head><lb/>SOUNET</head>
+        <head><lb/>d'AIbert ARNAVIELLE</head>
+        <lg>
+          <l><lb/>Ai escala lou serre à la pouncho dau jour:</l>
+          <l><lb/>Ai vist, coumo lou niéu acatant moun amour,</l>
+          <l><lb/>D'uno néblo d'abriéu l'aubeto amantoulado...</l>
+          <l><lb/>Alor ai davata l'amo descounsoulado.</l>
+        </lg>
+        <lg>
+          <l><lb/>Ai escala lou serre au pica de mièjour:</l>
+          <l><lb/>Qu'èro bèu lou sourel!... Mai lou tèms s'es fa sourne.</l>
+          <l><lb/>Das nivos sus moun front couriè la troupelado ;</l>
+          <l><lb/>E l'astre s'es perdu dins l'oumbro entavetado.</l>
+        </lg>
+        <p rend="styled"><lb/>E lou tron a brama... Das planhs de ma doulou<lb/>La coumbo a ressounti, que disièi : «O calou !»<lb/>O sourel! se partès coumo viéura lou mounde?</p>
+        <p rend="styled"><lb/>Ai ! viéura coumo iéu que, d'amour aréusa,<lb/>Lou malur em'sa niuè sus moun cor s'es pausa!<lb/>Perqué fau que lou jour davans l'oumbro s'escounde !</p>
+        <p rend="heading"><lb/>MIREIO a MISTRAL</p>
+        <ab><lb/>de Marius JOUVEAU</ab>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_viva-1235_0.8">
+          <l><lb/>vène querre à moun tour l'agradivo liéuréio</l>
+          <l><lb/>Que ta man fado porge à noste espandimen,</l>
+          <l><lb/>A nòsti bèu sege an, au galant vestimen</l>
+          <l><lb/>Que nous fai réino e que fai d'Arte uno empirèio.</l>
+          <l><lb/>Tout geste es bèu que nais d'uno enauranto idèio.</l>
+          <l><lb/>Lou tiéu es magistrau que nous fai veramen</l>
+          <l><lb/>coumunia dins la raço, ansin qu'un sacramen.</l>
+          <l><lb/>Grand-prèire, signo-me ! Siéu la bruno Mirèio.</l>
+          <l><lb/>Siéu l'amo dou païs que canto dins toun cor,</l>
+          <l><lb/>La chato que reviéu plus vioo après la mort</l>
+          <l><lb/>Pèr-ço-que toun engèni a sacra sa memori.</l>
+          <l><lb/>E vène pèr t'oufri la saladello en flour,</l>
+          <l><lb/>Iéu qu'ai l'eternita sèmpre jouino d'amour,</l>
+          <l><lb/>A tu qu'as la jouinesso eterno de la glori!</l>
+          <l><lb/>«Per la Festo Vierginenco»</l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="0012.xml"/>
+        <milestone unit="page" n="10"/>
+        <ab><milestone unit="column" n="1"/><lb/>Iroundello,<lb/>Tant fidelo<lb/>T'envas.<lb/>Ai las !<lb/>Flour poutido<lb/>Soun culido<lb/>Adieu,<lb/>L'estiéu!<lb/>Frejo es l'auro,<lb/>E vai, pauro!<lb/>De vers<lb/>Liver<lb/>L'auceliho<lb/>Que bresiho<lb/><lb/>Soun viéu<lb/>Pièu-piéu<lb/>Mau-grat plueio<lb/>E li fueio<lb/>A rou<lb/><lb/>Per soù<lb/>Tambèn, aro,<lb/>Las! se sarro<lb/>Lou cor<lb/>E dort.<lb/>Pèr, cresèire,<lb/>Enca veire<lb/>Pantai<lb/>De Mai,<lb/><lb/>Por entèndre<lb/>Lou cant tendre<lb/>D'amour<lb/>Toujour</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <head><lb/>GRAND·MAMAN</head>
+        <head><lb/>A Roger Brunel, admirateur du grand Misiral.</head>
+        <p rend="labelled"><lb/>— Une caresse, Grand'Maman, et faisons la<lb/>paix, je serai gentille.</p>
+        <p rend="labelled"><lb/>– Des promesses, toujours des promesses.</p>
+        <p rend="labelled"><lb/>— Gentille tout plein, Grand'Maman !</p>
+        <p rend="labelled"><lb/>— En apparence oui, mais...</p>
+        <p rend="labelled"><lb/>— Puisque je te promets.</p>
+        <p rend="labelled"><lb/>— Fi-donc Mademoiselle, qui à l'insu de<lb/>ses parents, laisse déborder son cœur dans<lb/>un impertinent journal...</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>— Le Pags Cévenol, mais pourquoi le traiter<lb/>ainsi?</p>
+        <p rend="labelled"><lb/>— Parce qu'il chante trop l'amour, ton<lb/>cécenoi.</p>
+        <p rend="labelled"><lb/>— Comme tous les Cévenols,Grand'Maman!</p>
+        <p rend="labelled"><lb/>— Qu'est-ce, Mademoiselle, c'est ainsi que<lb/>vous promettez d'être gentille?</p>
+        <p rend="labelled"><lb/>— Pardon, pardon, ne vous mettez pas en<lb/>courroux, je n’écrirai plus (que le Ciel pardon-<lb/>ne ce petit mensonge), mais de grâce, laissez<lb/>votre doux regard me sourire, Grand'Maman,<lb/>et sous ce ciel d’un bleu bien pur, parsemé<lb/>d'étoiles, laissez Lucette à vos pieds, admirer<lb/>vos cheveux d’un blanc plus pur encore,<lb/>qu’un diamant auréole. En vrai fille d’Arles<lb/>vous n’avez point voulu quitter ce beau<lb/>costume que Mistral a chanté et vos yeux<lb/>noirs, sous ces épais bandeaux, laissent devi-<lb/>ner que vous fûtes une jolie Mireille.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>— Enjoleuse, qui sait parler au cœur de la<lb/>Grand'Mère et réveiller la vieille Alésienne<lb/>qui se sent encore une âme jeune ! Oui, Arles,<lb/>la tortueuse, où j'ai appris à bégayer le beau<lb/>Provençal, car c'est beau, le Provençal, ma<lb/>pichouno.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>— Je sais et raison de plus pour être un<lb/>peu plus clémente envers « mon impertinent<lb/>journal» qui est de votre avis à ce sujet!</p>
+        <p rend="labelled"><lb/>— Gamine. va !... Sais-tu que j'ai connu<lb/>Mistral tout jeune?</p>
+        <p rend="labelled"><lb/>— Je sais, Grand'Maman, et vous m’en<lb/>parliez souvent au moment de son triomphe.<lb/>je me rappelle qu'un soir, un beau soir pareij<lb/>à celui-ci, j'étais petite alors, j'étais sur vos<lb/>genoux et vous demandais : Que représentent<lb/>donc toutes ces étoiles aux dimensions et<lb/>lueurs multiples? Ce sont autant de mondes<lb/>m’avez-vous dit, des mondes qui selon leur<lb/>mérite et la volonté aidant, tournent et<lb/>rayonnent en imitant la grande lueur, mai-<lb/>tresse suprême des nuits,qui à l’horizon surgit.</p>
+        <p rend="labelled"><lb/>— En effet, fillette et je citais la lune<lb/>présidant à ce concert lumineux.</p>
+        <p rend="labelled"><lb/>— C'est ainsi chez les hommes me dites-<lb/>vous, chacun à sa façon rayonne:</p>
+        <p><lb/>Le grand Mistral au milieu des poètes,<lb/>vous étes-vous écriée.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>— Aujourd'hui, sous ce même ciel je dis<lb/>mieux, ma mignonne, la lune n'est que l'ombre<lb/>de Mistral, Mistral lui-même, Mistral roi du<lb/>Midi, poète Soleil, luira à l'aurore, tandis que<lb/>pâliront ombres et poètes!</p>
+        <p rend="labelled"><lb/>- Une caresse, Grand'Maman, la paix est<lb/>signée!</p>
+        <p rend="styled"><lb/>LUCETTE DE VALLÉE.VERTE.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.3">
+        <head><lb/>Les Caprices du Linge</head>
+        <p><lb/>Cétait un réveillon paisible entre artistes<lb/>mûris par bon nombre d’années de lutte dif-<lb/>ficile. La joie spéciale des clameurs sans ob-<lb/>jet, qui fait de la nuit légendaire une nuit<lb/>de ripailles désordonnées, y était remplacée<lb/>par cette gaité harmonieuse qui donne lieu<lb/>d'apprécier la personnalité des vins rares et la<lb/>saveur des souvenirs curieux. Un moment<lb/>vint où le romancier Locuste Calamis mani-<lb/>festa l'intention de raconter quelque chose. On<lb/>goûtait la nature de son esprit et l'on connais-<lb/>sait la singularité de son existence ; le silence<lb/>se fit.</p>
+        <p rend="labelled"><lb/>— Du temps que ma vie était bornée d'un<lb/>côté par la fontaine Saint-Michel, de l'autre<lb/>par la statue du Maréchal Ney, je fréquentais<lb/>quelques écrivains qui n’écrivaient jamais et ne<lb/>souffraient pas qu'on leur parlât de faire autre<lb/>chose ; bohêmes au sens véritable du mot, car<lb/>aucune espèce de talent ne doublait leur pré-<lb/>tention ; ils avaient trop à s’occuper de la mi-<lb/>nute présente pour songer à prendre souci du<lb/>lendemain.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Tous étaient remarquables par les nombreux<lb/>moyens qu'ils possédaient de vivre sans res-<lb/>sources et par leur persistance à porter des re-<lb/>dingotes qui s'adaptaient mal aux contours de<lb/>leurs omoplates.</p>
+        <p><lb/>Théophose Maisange était le plus sympathi-<lb/>que d’entr’eux. Il travaillait rarement, par<lb/>crainte d'être au-dessous de lui-même, di-<lb/>Sait-il, mais il ne blâmait pas les ouvrages<lb/>d'autrui. Il avait publié jadis dans des revues<lb/>du quartier juste ce qu'il faut pour mériter le<lb/>titre de poète. Je l’aimais beaucoup et il me le<lb/>rendait bien, encore qu’il fût, en principe, en-<lb/>nemi de toute restitution.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Un matin, je dormais comme une calme<lb/>sous-préfecture. Il entra dans ma chambre et<lb/>m'éveilla pour m'emprunter un faux-col.</p>
+        <p><lb/>Je me contentai de lui dire:</p>
+        <p rend="labelled"><lb/>« — Dans le placard, à gauche, en bas. »</p>
+        <p><lb/>Et je me rendormis. De sorte que j'eusse<lb/>pu croire à quelque cauchemar peu pénible<lb/>sans ce qui advint par la suite.</p>
+        <p><lb/>Un autre matin, en effet, Théophose Mai-<lb/>sange me réveilla de la même façon, mais dans<lb/>un but très différent, Cette fois-là j’ouvris un<lb/><lb/>œeil prudent, et de cet œil je vis deux choses<lb/>stupéfiantes.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les deux mains de Maisange étaient tendues<lb/>vers moi. Dans l’une mon faux-col luisait.<lb/>Dans l’autre, six petits faux-cols en papier<lb/>s'étalaient.</p>
+        <p rend="labelled"><lb/>— Voilà, dit-il, gravement. — J'avais mis<lb/>ton faux-col dans ma commode. L'endroit lui<lb/>a plu, il y a fait des petits. Je te les apporte<lb/>ainsi que l'honnêteté me le commande. »</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Quelques jours plus tard, à peu près à la<lb/>même heure, Théophose Maisange pénétra<lb/>dans mon garni, m'informa qu'il venait m'em-<lb/>prunter une chemise, la prit sans attendre mon<lb/>assentiment, l’enveloppa dans un journal qui<lb/>parait tous les jours et s'en alla, non sans me<lb/>gratifier d’un sourire</p>
+        <p><lb/>La disparition de ma chemise me contraria<lb/>fort, parce que je ne possédais que deux che-<lb/>mises à cette époque.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Des jours passèrent. La chemise ne revenait<lb/>pas. Je ne voyais plus Maisange.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Peut-être avait-il quitté le boulevard et les<lb/>établissements circonvoisins pour des raisons<lb/>qu'il n'y a pas lieu d’approfondir.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Un soir pourtant je le rencontrai dans une<lb/>brasserie où les étudiants ont l'habitude de<lb/>pousser, à une certaine heure de la nuit, des<lb/>purlements que rien ne motive. Comme, après<lb/>les politesses d’usage, il demeurait muet sur le<lb/>sort de ma chemise, j'eus la hardiesse de lui<lb/>demander ce qu'elle était devenue.</p>
+        <p rend="labelled"><lb/>— Ah ! ta chemise ...— me répondit-il d'u¬<lb/>voix profondément triste. « L’atmosphère de<lb/>ma commode ne convenait pas à son tempéra-<lb/>ment. Elle est morte. »</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>J'en conclus aussitôt que si le propre des<lb/>poètes est de prêter des sentiments aux objets<lb/>inanimés, le propre d’un homme prudent est<lb/>de ne rien prêter aux poètes.</p>
+        <ab><lb/>A. ELOY-VINCENT.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>NOUVEMBRE</p>
+        <figure type="decoration"/>
+        <ab><lb/>LEOUNTINO.</ab>
+        <pb facs="0013.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8">
+        <head><lb/>Rêverie de Noël</head>
+        <p><lb/>Par une belle soirée de décembre, assis<lb/>sur la terrasse du Château d’Eau, je<lb/>m’enivrais des senteurs des garrigues que<lb/>m'apportait la froide bise venant du Pic<lb/>Saint-Loup. La ville s’endormait dans les<lb/>Siédeurs des foyers pendant qu’aux alen¬<lb/>ה<lb/>tours veillaient dans l'ombre, comme les<lb/>yeux d’Argus, les lumières des faubourgs<lb/><lb/>et, plus loin, celles des mas où l’on procédait</p>
+        <p><lb/>De ce panorama terrestre, bientôt mes<lb/>regards se portèrent vers les mille lumièr es<lb/>d’en haut, et je me mis à contempler<lb/>l'espace sidéral. J'étais absorbé, anéanti, à<lb/>la vue de ces mondes innombrables que le<lb/>Créateur a semés dans un désordre si<lb/>admirablement ordonné. Je sondais par la<lb/>pensée ces espaces sans limite, lorsque<lb/>soudain, comme un trait lancé par un<lb/>vigoureux archer, je me sentis emporté vers</p>
+        <p><lb/>Ses constellations m'entouraient ; de<lb/><lb/>noute part c’était le ciel tel que nous le<lb/>voyons d’ici-bas seulement sur notre tête;<lb/>l'aspect n’avait point changé, sinon que je<lb/>voyais au-dessous de moi une étoile de<lb/>plus, la terre que je venais de quitter;<lb/>semblable aux autres planètes, elle se<lb/>perdait au milieu de cette poussière<lb/>étincelante qui gravissait autour de moi<lb/>jusqu’à des distances incommensurables.</p>
+        <p><lb/>La force ascendante qui m'enlevait allait<lb/>toujours croissant, et sans cesse à mes yeux<lb/>émerveillés apparaissaient de nouveaux<lb/>astres différents de grosseur, de couleur et<lb/>d’éclat, décrivant leurs orbes immenses</p>
+        <p><lb/>Depuis longtemps, le soleil qui nous<lb/>éclaire n'était qu'un point dans l’insondable<lb/>abime. Dieu ! Quel spectacle inénarrable<lb/>m’apparut alors ! Une masse énorme et<lb/>toute incandescente surgit tout à coup;<lb/>c'était une comète partie des protondeurs<lb/>éthérées. Le ciel parut un instant embrasé,<lb/>et bientôt ce foyer de lumière passant<lb/>rapide comme un éclair n'était plus au loin</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Je montais, je montais toujours avec une<lb/>rapidité vertigineuse, et de nouveaux<lb/>soleils autour desquels évoluaient, à des<lb/>millions de lieues; leurs planètes respectives<lb/>passaient au loin comme une pluie de<lb/>flammes pour s'engouffrer dans le vide<lb/></p>
+        <p><lb/>La vitesse avec laquelle j'étais maintenant<lb/>emporté était inappréciable et dépassait<lb/>ême ce que nous pouvons concevoir des<lb/>ritesses du son et de la lumière. Cependant<lb/>le sentiment de la durée était étrangement<lb/>développé en moi. Cent ans s’étaient<lb/>écoulés depuis que j'avais quitté la terre;<lb/>cent ans plus tard je montais encore dans</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Les siècles succédaient aux siècles, et je<lb/>montais toujours au milien d’un tourbillon<lb/>de mondes sans cesse renouvelés En<lb/>même temps, une tranformation surna¬<lb/>turelle s’opérait en moi ; la matière inhé¬<lb/>rente à la nature humaine semblait se<lb/><lb/>dêtracter de mon être, qui par contre se<lb/>développait en intelligence à mesure que je<lb/>m'élevais vers de plus hautes régions.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>La solitude commençait à se faire autour<lb/>de moi, car les soleils et leurs planètes,<lb/>s’espaçaient de plus en plus. A la lumière<lb/><lb/>qui s’éteignait insensiblement succéda une<lb/>nuit profonde bientôt suivic d’une nouvelle<lb/>aurore qui augmenta graduellement. Alors<lb/>m'apparurent dans un splendide rayonne-<lb/>ment de lumière, des légions d’anges et<lb/>d’archanges qui sans avoir forme cor-<lb/>porelles paraissaient cependant richement<lb/>vêtus. Ils descendaient d'un vol rapide et<lb/>Meurs voix chantaient en chœur ces strophes</p>
+        <lg>
+          <l><lb/>Du haut des régions éternelles</l>
+          <l><lb/>Archanges, déployons nos ailes,</l>
+          <l><lb/>Volons vers les cités qu'habitent les humains</l>
+          <l><lb/>Nous a dit : Tout péché s’efface!</l>
+          <l><lb/>Paix aux hommes de toute race</l>
+        </lg>
+        <p><lb/>Versez à leurs enfants des dons à pleines mains</p>
+        <lg ana="#zabanshenas_frp_0.7">
+          <l><lb/>Que tu sois riche ou prolétaire</l>
+          <l><lb/>Sois heureux, ange de la terre ;</l>
+          <l><lb/>Voici venir vers toi ton frère, ange du ciel.</l>
+          <l><lb/>Pour vous, espoir de la famille,</l>
+          <l><lb/>Le sabot va semplir des cadeaux de Noel.</l>
+        </lg>
+        <lg ana="#zabanshenas_fr_0.7">
+          <l><lb/>Avec ses plus tendres caresses</l>
+          <l><lb/>..En ce jour mémorable où son étoile a lui,</l>
+          <l><lb/>Il veut que votre part soit grande.</l>
+          <l><lb/>En retour l'Enfant-Dieu demande</l>
+          <l><lb/>Vos cœurs à son cœur en offrande,</l>
+          <l><lb/>Pour vous, c'est peu donner et c'est beaucoup</l>
+        </lg>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Ces messagers célestes disparus, j'en-<lb/>tendis encore repercutés par de lointains<lb/>échos leurs chants mélodieux suivis des<lb/>angéliques paroles qui retentirent sur<lb/>Bethléem au jour de la Nativité : Gloria,<lb/>in excelsis Deo, pax hominibus bonœ</p>
+        <p><lb/>A ce moment la clarté était devenue si<lb/>intense que mes yeux de mortel avaient<lb/>peine à en soutenir l'éclat. Elle fut pour<lb/>moi comme un flambeau qui me révélait<lb/>les points les plus obscurs de la science<lb/>humaine ; je les vois dépouillés à toute<lb/>erreur. Toutes les beautés de la nature que<lb/>l’homme, grâce à sa divine origine, a pu<lb/>saisir, m'envahissaient dans leur entière<lb/>pureté ; tous les secrets que le savant<lb/><lb/>cherche en vain dans l’étude se dévoilaient<lb/>an à un. Les plantes me livraient le secret<lb/><lb/>de leur vie ; les mers, leurs richesses<lb/>inacessibles. J'analysais la structure des<lb/>cristaux précieux cachés dans les pro¬<lb/>fondeurs de la terre et suivais les étapes de<lb/>leur formation. L’inconcevable puissance<lb/><lb/>du fluide électrique se décomposait à mes<lb/>yeux et je m’expliquais sans peine les<lb/>phénomènes qui en découlent. Plus d’abs-<lb/>traction pour moi ; les problèmes les plus<lb/>insolubles ne m’étaient qu’un jeu : la<lb/>quintescence de tout le savoir humain se<lb/>dégageait devant mon esprit épuré des<lb/>choses de la terre. Les molécules in¬<lb/>saisissables qui constituent les éléments<lb/>connus et inconnus à nous, devenaient<lb/>palpables ; l’atôme se faisait géant. Je<lb/>saisissais parfaitement le mystère de la vie<lb/>organique. De déduction en déduction je<lb/><lb/>sentis alors que je me rapprochais en<lb/>quelque sorte da sanctuaire de la création,<lb/>et bientôt, sans doute, j'allais atteindre au<lb/><lb/>foyer de notre origine divine, j’allais<lb/>assister à la formation d'une âme.</p>
+        <p><lb/>Je planais au sein d’un fluide inconnu à<lb/>la terre où se mêlaient aux parfums les<lb/>plus subtils toutes les gammes de la<lb/>radiation spectrale ; des effluves d'harmo-<lb/>nie qu’aucune oreille humaine n'a jamais<lb/><lb/>perçues, jaillissent de toutes parts. Du<lb/>milieu de ces célestes accords je distinguais<lb/>nettement des voix d’amis, des parents<lb/>depuis longtemps disparus. Puis, spectacle<lb/>sublime"! je voyais d’innombrables légions<lb/>d’êtres qui furent nos semblables sur la<lb/>terre, monter en cercles immenses, et, de<lb/>leurs rangs s’étendant à l'infini, éclataient<lb/>des chants d’allégresse où l’Hosanna<lb/>alternait avec le triomphant Te Deum.<lb/>Autour de cette multitude de bienheareux<lb/>qui avaient souffert en lear vie terrestre,<lb/>évoluaient d’interminables théories d’enfants<lb/>qui furent à leur tour victimes de la</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>J’étais au seuil du Paradis. Pénétrant<lb/>plus avant dans la Patrie commune à tous<lb/>les peuples croyants sans distinction de<lb/>race ni d'époque, j'allais vraisemblable-<lb/>ment voir apparaître cette Puissance qui<lb/>commande à tous et dont tout ce qui existe<lb/>dans l'Univers entier est la manifestation<lb/>cet Etre qui renferme tout en Lui, cette<lb/>Ame des âmes auprès de laquelle tout ce<lb/>qui m’environnait n’était encore qu’infini-<lb/>ment petit ; Dieu enfin, allait-il se</p>
+        <p><lb/>A cette pensée je me sentais défaillir.</p>
+        <p><lb/>Hélas ! non, je ne devais pas Le com¬<lb/>prendre ; un lien de la vie animale me<lb/>rattachait encore à la terre que je devais<lb/>bientôt revoir, car tout à coup la cloche du<lb/>garde annonçant la fermeture du Peyrou<lb/>mit fin à cette sublime vision. Ces concerts<lb/>qui vibraient dans mon cerveau, ces<lb/>parfums, ces couleurs, se condensèrent<lb/>soudain en un météore flamboyant, terri-<lb/>fiant, qui m’enveloppe et m’entraine dans</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Une seconde suffit pour accomplir un<lb/>trajet qui, dans mon esprit avait duré des</p>
+        <figure type="decoration"/>
+        <p><lb/>Revenu à moi-même, je jetai un regard<lb/>de regret vers la voûte étoilée et, fixant<lb/>alors la belle Sirius que je considérai<lb/>comme l’Etoile des Rois Mages, je me<lb/>dirigeai vers l'église prochaine où m'appe-<lb/>lait un joyeux carillon de Noël.</p>
+        <p><lb/>Durant la messe de minuit, en écoutant<lb/>les chants liturgiques mêlés à la voix des<lb/>orgues, je me sentis transporté de nouveau<lb/>dans les régions éthérées, et au moment de<lb/>-<lb/>rElévation je crus même voir s'ouvrir les</p>
+        <figure/>
+        <figure type="decoration"/>
+        <pb facs="0014.xml"/>
+        <fw type="numbering">12 ב</fw>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <head><lb/>SOUVENIR DE NOEL</head>
+        <lg>
+          <l><lb/>Je m'étais installée pour lire au coin du feu,</l>
+          <l><lb/>— Je n’avais pas compté sur le papillon bleu</l>
+          <l><lb/>Qui dansait follement dans les flammes de l'âtre</l>
+          <l><lb/>Et qui m’intéressait bien plus que le bellâtre</l>
+          <l><lb/>Dont dix pages du livre expliquaient le renom</l>
+          <l><lb/>D'homme à la Mode et de... bibelot de salon !....</l>
+          <l><lb/>... Joli papillon bleu !... Je délaissai mon livre</l>
+          <l><lb/>Pour songer. — J’aurai bien voulu le faire vivre</l>
+          <l><lb/>Ce papillon joli que la flamme, en dansant</l>
+          <l><lb/>Faisait tantot de pourpre ou d'azur ravissant!</l>
+          <l><lb/>Je révais ! C'est folie. Les beaux papillons bleus</l>
+          <l><lb/>Auraient trop froid, l'hiver, et seraient malheureux.</l>
+          <l><lb/>C'est pour cela, bien sûr, que Dieu reprend leurs ailes ;</l>
+          <l><lb/>Et, mêlant leur poussière aux neiges éternelles,</l>
+          <l><lb/>Pait briller leur blancheur de ces multiples feux,</l>
+          <l><lb/>Que projettent l'été, les beaux papillons bleus !....</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Tandis que je révais au papillon, la flamme</l>
+          <l><lb/>Que je n’attísais plus, doucement, comme une âme,</l>
+          <l><lb/>Achevait de donner sa dernière lueur.</l>
+          <l><lb/>— On était bien ainsi. — J'imaginais, sans peur</l>
+          <l><lb/>Et tout en souriant, des visions effroyables</l>
+          <l><lb/>Les squelettes sanglants ; démons épouvantables</l>
+          <l><lb/>Furies tout en feu, echappées d’enfer;</l>
+          <l><lb/>Lorsque j'étais enfant, l'interminable histoire</l>
+          <l><lb/>Que ma tante contait à son jeune auditoire,</l>
+          <l><lb/>Parmi lequel j'étais la plus tremblante, hélas !</l>
+          <l><lb/>— Dieu ! comme on était sage, et comme on parlait bas</l>
+          <l><lb/>Le soir, en se couchant dans la grand'chambre rouge ;</l>
+          <l><lb/>Et comme on avait peur que le rideau ne bouge</l>
+          <l><lb/>Pourtant on était brave : Un grand signe de croix,</l>
+          <l><lb/>Les revenants partaient, et nous dormions tous trois.</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>De ces jours disparus, j'évoque la mémoire.</l>
+          <l><lb/>Soudain, le souvenir me revient d’une histoire</l>
+          <l><lb/>Que ma tante disait, en ce soir de Noël</l>
+          <l><lb/>Le dernier qu'elle vit. Depuis lors. c'est du Ciel</l>
+          <l><lb/>Qu'elle veille sur nous ; plus à notre côté</l>
+          <l><lb/>Comme ce soir dont le souvenir m'est resté</l>
+          <l><lb/>Si cher et si vivant, qu’il me semble, à cette heure</l>
+          <l><lb/>Etre assise tout près d'elle dans sa demeure,</l>
+          <l><lb/>Comme en cette veillée si douce de Noël,</l>
+          <l><lb/>Tandis qu'elle contait son «Histoire du ciel</l>
+          <l><lb/>— Oh ! qu’'elle était jolie l'histoire ! et merveilleuse !</l>
+          <l><lb/>Et comme on s'endormit, ce soir, l'âme joyeuse !....</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>« C'était pendant la nuit, où le Petit Jésus</l>
+          <l><lb/>Descendait du ciel bleu pour naître dans l'Etable.</l>
+          <l><lb/>Il pleuvait, je crois bien. Il neigeait, c'est bien plus !</l>
+          <l><lb/>Bref ! il faisait un temps affreux, épouvantable!</l>
+          <l><lb/>Et le petit Jésus, si frêle, si mignon.</l>
+          <l><lb/>Couché sur de la paille au fond d'une humble crêche</l>
+          <l><lb/>Vagissait doucement. Sur son petit menton</l>
+          <l><lb/>ב</l>
+          <l><lb/>Sa maman venait de poser sa lèvre fraiche,</l>
+          <l><lb/>Et son papa Joseph, quittait son vieux manteau</l>
+          <l><lb/>Pour mieux couvrir du froid ce nouveau né si beau !</l>
+          <l><lb/>C’était nuit dans l'étable ; on entendait le vent</l>
+          <l><lb/>Faire un grand bruit dehors. Ca faisait peur. L'Enfant</l>
+          <l><lb/>Jésus qui sommeillait sur le sein de sa Mére</l>
+          <l><lb/>En frissonna soudain, et, levant sa paupière</l>
+          <l><lb/>Il regarda Marie, Joseph, puis s’endormit.</l>
+          <l><lb/>Et sa chère Maman, tristement, lui sourit !»</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>« Qu'est-ce donc qu’on entend? Quels sont ces chants si doux,</l>
+          <l><lb/>Dit Joseph à Marie. — « Pan, pan, pan, ouvrez-nous! »</l>
+          <l><lb/>Et tandis que Marie, craintive, prend l'Enfant</l>
+          <l><lb/>Dans ses bras. Joseph ouvre... et ce que l'on entend</l>
+          <l><lb/>D'Harmonie dans les airs, réveille tout à fait</l>
+          <l><lb/>Le tout petit Jésus. Il écoute, on dirait,</l>
+          <l><lb/>Le cantique d’amour, et l'hymne des louanges</l>
+          <l><lb/>Que là-haut, dans le ciel, ont entonné les Anges !..</l>
+          <l><lb/>— Mais voici que Joseph ayant ouvert la porte,</l>
+          <l><lb/>Des pâtres se font voir, et chacun d’eux apporte</l>
+          <l><lb/>Dans le fond de son sac, pour donner à l'Enfant</l>
+          <l><lb/>Ce qu'il a de plus cher, et lui fait le présent !</l>
+          <l><lb/>— Et le petit Jésus tend sa menotte blanche</l>
+          <l><lb/>Au pâtour qui lui donne une petite branche</l>
+          <l><lb/>De gui. C'est sa fortune. Et l'Enfant-Dieu sourit</l>
+          <l><lb/>Au pâtre qui lui met des sabots et lui dit :</l>
+          <l><lb/>«Pour quand tu seras grand !» Et la Maman caresse</l>
+        </lg>
+        <lg>
+          <l><lb/>Le tout petit dernier qui fait cette promesse</l>
+          <l><lb/>De venir chaque jour partager son pain noir</l>
+          <l><lb/>Avec cet Enfant qui vient de naître ce soir !</l>
+          <l><lb/>Mais des pas, à nouveau, semblent se faire entendre.</l>
+          <l><lb/>Des voix parlent tout près : on ne peut les comprendre..</l>
+          <l><lb/>Que veut dire cela ? et d’où vient tant de bruit?</l>
+          <l><lb/>— Dans l’étable, il fait jour. Au dehors, il est nuit:</l>
+          <l><lb/>D'où vient cette clarté splendide, radieuse ?...</l>
+          <l><lb/>Que viennent faire, ici, la robe merveilleuse</l>
+          <l><lb/>Et la couronne d'or des Mages d'Orient</l>
+          <l><lb/>— Jésus ouvre les yeux, et ce regard d'Enfant</l>
+          <l><lb/>Fait tomber à genoux ces grands Rois de la terre.</l>
+          <l><lb/>Oh ! comme leur splendeur fait valoir la misère</l>
+          <l><lb/>De cet humble réduit où, cette nuit d'hiver</l>
+          <l><lb/>Dieu fait naître son Fils, pour sauver de l'enfer</l>
+          <l><lb/>Aussi bien le grand roi, que le petit pâtour</l>
+          <l><lb/>— Les Mages, en priant, sont restés jusqu'au jour.</l>
+          <l><lb/>Puis, laissant leurs trésors, au pied de cette crèche</l>
+          <l><lb/>Où Dieu, Petit Jésus, dort sur la paille fraiche,</l>
+          <l><lb/>Ils sont partis, la-bàs, vers leur lointain pays.»</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>« Il neigeait, mes enfants, je crois vous l'avoir dit.</l>
+          <l><lb/>Il faisait toujours froid, oh ! bien froid, dans l'étable,</l>
+          <l><lb/>Si froid que, tristement, de sa voix adorable</l>
+          <l><lb/>La Maman de Jésus fit entendre un souhait</l>
+          <l><lb/>« Ah ! s’il faisait soleil, ça nous réchaufferait!</l>
+          <l><lb/>« Vous n'auriez plus si froid, mon cher petit Jésus!</l>
+          <l><lb/>Moi, je pourrais chanter... hélas ! je ne peux plus.</l>
+          <l><lb/>Mème pour vous bercer !</l>
+          <l><lb/>Que vois-je ? Le soleil!</l>
+          <l><lb/>Mais oui ! un beau rayon qui vient tout droit du ciel</l>
+          <l><lb/>Sans doute !... Mais ce chant qui vous endort, Jésus,</l>
+          <l><lb/>D'où vient-il, dites-moi ? Vrai ! mon cœur est ému:</l>
+          <l><lb/>Un rayon de soleil, comme je le désire.</l>
+          <l><lb/>Puis un chant très joyeux, alors que je soupire.</l>
+          <l><lb/>Bénissez-les tous deux, dit à son Fils. Marie. » —</l>
+          <l><lb/>Et tandis que joyeuse, en son âme elle prie,</l>
+          <l><lb/>L'auteur de la chanson qui remplissait l'étable</l>
+          <l><lb/>Du bruit étourdissant d’un refrain, comparable</l>
+          <l><lb/>Au concert que feraient ensemble dix pinsons,</l>
+          <l><lb/>S'arrêta de chanter, et sans plus de façons</l>
+          <l><lb/>Près de Jésus s'en vint, gentiment, reposer.</l>
+          <l><lb/>Et Marie, vit alors sur l'Enfant se poser</l>
+          <l><lb/>Le rayon de soleil . . ..</l>
+          <l><lb/>La petite cigale,</l>
+        </lg>
+        <lg>
+          <l><lb/>L'avait emprisonné dans sa voix musicale,</l>
+          <l><lb/>Et lorsqu'elle entendit le désir de Marie</l>
+          <l><lb/>Elle accourut porter ce qui faisait sa vie ! —</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>« C'est pour ça, mes enfants. que le jour de Noël</l>
+          <l><lb/>On voit toujours briller un rayon de soleil !»</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_pica-1241_0.6">
+          <l><lb/>N'est-elle pas jolie et touchante l'histoire</l>
+          <l><lb/>Qu'en ce soir de Noël, gravé dans ma mémoire,</l>
+          <l><lb/>Ma tante nous disait, heureuse, à la veillée !...</l>
+          <l><lb/>— Je me souviens encor que j’étais éveillée</l>
+          <l><lb/>Lorsque, passé minuit, elle vint dans la chambre</l>
+          <l><lb/>Arranger nos souliers que Noẽl allait prendre</l>
+          <l><lb/>Pour garnir des joujoux qu’on avait mérité,</l>
+          <l><lb/>« Tante, réponds-moi donc ? dis-moi la vérité !</l>
+          <l><lb/>Tu ne nous a pas dit, ce qu'était devenue</l>
+          <l><lb/>La cigale ? Dis-moi, est-elle revenue</l>
+        </lg>
+        <lg>
+          <l><lb/>« Non ma petite enfant, elle est restée la-bàs.</l>
+          <l><lb/>C'est pour cela, chérie, l'hiver qu'on n’entend pas.</l>
+          <l><lb/>Sa bruyante chanson toute faite en soleil :</l>
+          <l><lb/>Comme elle l'a donnée au Jésus de Noël.</l>
+          <l><lb/>Elle reste avec lui Elle chante et protège</l>
+          <l><lb/>Par sa chaleur Jésus du froid et de la neige,</l>
+          <l><lb/>Et puis.. C’est déj tard ! Allons il faut dormir,</l>
+          <l><lb/>Et peut-être qu'aussi vous la verrez venir</l>
+          <l><lb/>Avec l’Enfant Jésus, pendant votre sommeil</l>
+          <l><lb/>Si vous pensez à elle, et vous révez du ciel !</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Je ne me souviens pas de ce que je révais</l>
+          <l><lb/>Cette nuit de Noẽl. Mais je me souviendrai,</l>
+          <l><lb/>Toujours, et chaque fois, qu'assise devant l'âtre</l>
+          <l><lb/>Ma rèverie suivra la flamme d’or bleuâtre,</l>
+          <l><lb/>Oû dansent follement les papillons de feu,</l>
+          <l><lb/>De ce temps disparu. où, ce m'était un jeu</l>
+          <l><lb/>D'écouter, en tremblant. plus d'une histoire affreuse,</l>
+          <l><lb/>Que nous contait, ma tante ; et celle plus joveuse</l>
+          <l><lb/>Que nous avions nommée : « Une Histoire du Ciel »</l>
+          <l><lb/>Et qu'à mon tour, je viens vous dire pour Noël.</l>
+        </lg>
+        <ab><milestone unit="column" n="1"/><lb/><lb/>CEVENOLE</ab>
+        <pb facs="0015.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>ENTRE VIDO E MORT</head>
+        <p><lb/>Ce n'est plus le poète chantant son ciel<lb/>d’azur, son soleil d’or, c’est en plein<lb/>réalisme que nous voguons. C’est l’homme<lb/>en face de ceux qu’il a connus et dont il<lb/>retrace la vie avec le fardeau de leurs<lb/>bonnes ou mauvaises actions, fustigeant le<lb/>vice sous toutes ses formes venant échouer<lb/><lb/>là sous la pierre qui le recouvre, avec la<lb/>même inscription flatteuse aussi bien poun<lb/><lb/>da mémoire du méchant que pour celle du<lb/>bon. Dernière vanité ! dernière hypocrisie!</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>A part quelques idées du IIIe chapitre, où<lb/>l'on sent l'influence d'une philosophie faite<lb/>de spiritualité, on voit percer dans bien<lb/>des passages l'ennui et le dégoût de la vie.</p>
+        <p><lb/>Il semblerait que dans Camisos e Cour-<lb/>deliès, récit comique qui parut deux ans<lb/>après, le poète ait voulu se ressaisir, faire<lb/>effort sur lui-mème en revenant à la<lb/>« galejado », mais, si ce conte fut écrit<lb/>pour dérider les fronts, le rire, chez son<lb/>auteur, avait perdu le séjour des lèvres.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Camiso e Courdeliès fut son chant du</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Le mal physique qui suit tonjours les<lb/><lb/>grandes douleurs morales, fit bientôt de<lb/>tels ravages chez l’exhubérant poète des<lb/>Mirages qu’il devint l’ombre de lui-même<lb/>et tristement il s’éteignit en 1893.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Dans les feuilles éparses, laissées par<lb/>Paul Gaussen, j'airetrouvé quelques poésies<lb/>inédites d’une réelle valeur. La plupart.<lb/>malheureusement sont inachevées. Voici la<lb/>dernière, en date de 1893, l’année de sa<lb/>mort. Elle porte l’empreinte brutale de<lb/><lb/><lb/>l'agonie. C'est le cri du poète qui se sent<lb/>inévitablement entrainé vers l’abime in-<lb/>sondable, c'est le dernier jaillissement<lb/>d'une pensée encore vivace dans un corps</p>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Pamens sièi à la fin, moun Dièu!</l>
+          <l><lb/>Lou mau me derrabo à la terro ;</l>
+          <l><lb/>Es aqui dins moun sé, catiéu,</l>
+          <l><lb/>Que m'esgraufigno embé coulèro.</l>
+          <l><lb/>Lou mau me derrabo à la terro!</l>
+        </lg>
+        <lg>
+          <l><lb/>L'aragno que grifo moun cor,</l>
+          <l><lb/>L'aragno, un briéu, s'es endourmido.</l>
+          <l><lb/>Tant leu ai vist un caud rai d'or</l>
+          <l><lb/>Per ma fenestro entre-drouvido.</l>
+          <l><lb/>L'aragno, un brieu, s'es endourmido.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>Ai ausit gaiet parauli,</l>
+          <l><lb/>D'aucels trepavou sus un aubre.</l>
+          <l><lb/>Coumo se fai qu'a trefouli</l>
+          <l><lb/>Moun estre pu fres que lou maubre?</l>
+          <l><lb/>D'aucels trepavou sus un aubre.</l>
+        </lg>
+        <lg>
+          <l><lb/>Tout d'un cop, d'amour coumoula,</l>
+          <l><lb/>Ai ris au sourel, as piéutaires,</l>
+          <l><lb/>E de mous iuèls an regoula</l>
+          <l><lb/>Sai-que mous darniès plous aimaires !</l>
+          <l><lb/>Ai ris au sourel, as piéutaires.</l>
+        </lg>
+        <lg>
+          <l><lb/>Mistèri divin! a crida,</l>
+          <l><lb/>A crida ma vouès arauquido ;</l>
+          <l><lb/>Diéu, es tus que fas desbourda</l>
+          <l><lb/>Dins un cors mort tal flot de vido ?</l>
+          <l><lb/>A crida ma vouès arauquido.</l>
+        </lg>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Mès dins iéu rounco un bru secas,</l>
+          <l><lb/>La tous a brandi moun cadabre :</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/>Le Félibre Pau GAUSSEN</head>
+        <head><lb/>M. Kuclide CARLI</head>
+        <p rend="labelled"><lb/>(Suite et ſin)</p>
+        <p><lb/>Bien d'autres poèmes seraient à citer<lb/>C'est de la poésie dans toute son essence,<lb/>et, pour résumer cette œuvre, je ne<lb/>saurais rappeler mieux à propos l’ex-<lb/>pression dont se servit Joséphin Soulary,<lb/>le prince des sonnettistes : « Quand je relis<lb/>Li Mirage, un nouveau charme s’ajoute à<lb/>mes impressions premières. Ce livre est<lb/>doux à lire, doux à toucher, doux à<lb/>regarder.»</p>
+        <p><lb/>Paul Gaussen, après le succès de son<lb/>dernier ouvrage et tout en savourant la<lb/>joie intérieure que lui causait sa répu¬<lb/>Nation grandissante, abandonne quelque<lb/>temps la plume pour le pinceau. C’était<lb/>encore un nouveau talent inné chez lul<lb/>puisque quelques-uns de ses tableaux, des<lb/>paysages, — à part la théorie du dessin qui<lb/>lui faisait défaut, — ont de la perspective et<lb/>dénotent une certaine science du coloris.</p>
+        <p><lb/>Nous arrivons à une date pénible pour<lb/>le poète. En avril 1888 il perdait sa femme,<lb/>nous pourrions dire sa collaboratrice, son<lb/>Egérie Madame Gaussen, quoique d’une<lb/>instruction médiocre, avait su, par la<lb/>lecture, par la fréquentation du milieu<lb/>intellectuel où avait vécu son mari, et avec<lb/>cette facilité d’assimilation qu’ont plus<lb/>particulièrement les femmes, Madame<lb/>Gaussen, dis-je, avait su acquérir un sens<lb/><lb/>artistique tout primesautier. C'est avec un<lb/>jugement toujours sûr qu'elle parlait d'une<lb/>œuvre littéraire.</p>
+        <p><lb/>C’est elle qu’Aubanel dénomma dono<lb/>Viouleto d'or et à laquelle il a dédié bien<lb/><lb/>des jolies pièces dont quelques-unes<lb/>figurent dans les œuvres de l’auteur de la<lb/>Vénus d'Arles.</p>
+        <p><lb/>La mort de sa femme, qui lui laissait<lb/>cinq enfants en bas âge, fut un effondre-<lb/>ment pour le pauvre Gaussen, effondre-<lb/>ment contre lequel il ne trouva pas en lui<lb/>la forte volonté pour réagir.</p>
+        <p><lb/>Les palmes d'officier d'académie qui lui<lb/>furent décernées lors des fêtes de l'inau¬<lb/>guration du buste du marquis de la Fare-<lb/>Alès, l'auteur des Castagnados, ramenè-<lb/>rent en son cœur un peu de satisfaction,<lb/>mais ce fut un éclair, la tristesse reprit le<lb/>dessus et lui, si jovial d’ordinaire, dont la<lb/>bouche s’ouvrait toujours pour le mot<lb/>comique, devint d’un pessimisme léopar¬</p>
+        <p><lb/>On le voyait durant de longues heures,<lb/>errant dans les allées du cimetière. Ce fut<lb/>nà, sans doute, que la muette contempla¬<lb/>tion des épitaphes lui suggéra l’idée de son<lb/>livre Li pèiro bavardo, qui parut en 1890,<lb/>et dont l'impression est due à la générosité<lb/>d'un autre ami des lettres, le félibre alaisien<lb/><lb/>Edouard Crouzat.</p>
+        <p rend="styled"><lb/>L'épitaphe est la dernière des vanités de</p>
+        <ab><lb/>OXENSTIERN</ab>
+        <p><lb/>Telle est l'épigraphe qui figure en tete<lb/>de cet ouvrage en vers où l'on ne sent déjà<lb/>plus la vigueur du Gaussen des Mirages.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <ab><milestone unit="column" n="1"/><lb/>E lèu de roucas en roucas,</ab>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>Lou Paisan es à l'Umanita ço que<lb/>la Raçino es à l'Aubre.</p>
+        <lg>
+          <l><lb/>Ma pensado a gagna lou vabre.</l>
+          <l><lb/>La tous a brandi moun cadabre.</l>
+        </lg>
+        <lg>
+          <l><lb/>Doulent ai vis lou sourel coulc.</l>
+          <l><lb/>Se deman mourissièi a l'aubo ?</l>
+          <l><lb/>Chasco jour de vido en treboul</l>
+          <l><lb/>Es un som que la mort me raubo</l>
+          <l><lb/>Se deman mourissièi a l'aubo ! (1)</l>
+        </lg>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Quoique l'œuvre de notre majoral ne<lb/>soit pas aussi féconde que celle des Aubanel,<lb/>des Félix Gras et de tous les grands<lb/>félibres qui ont élargi le fécond sillon,<lb/>d’abord creusé par Mistral, elle n'en a pas<lb/>moins un caractère de jeunesse, de vie, de<lb/>tendre sentimentalité qui la met à un bon<lb/>rang parmi toutes celles que le beau ciel du<lb/>Midi a fait éclore.</p>
+        <p><lb/>Paul Gaussen a été par dessus tout un<lb/>descriptif. Dans ses sonnets, dans ses<lb/>contes, dans ses Mirages, c’est à la riche<lb/>nature des environs d’Alès qu'il emprunte<lb/>ses plus riants tableaux. C’est avec une<lb/>juste vision du beau qu’il chante sur sa<lb/>lyre les aubes pâles, les fleurs de Mai, les<lb/>ruisseaux limpides, les mésanges bleues,<lb/>de soleil blond.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Son style est d’un sensitif, et sa muse,<lb/>ainsi qu'il l’a chantée, fille des bois touffus<lb/>et des nuages en feu, ne porte ni robe d’or,<lb/>ni manteau de pourpre, ni ceinture de</p>
+        <lg>
+          <l><lb/>Es vestido d'azur ; emé de prouvençalo</l>
+          <l><lb/>Soun front es courouna.</l>
+          <l><lb/>Sus soun péu brun, a mes l'argentino cigalo</l>
+        </lg>
+        <ab><lb/>Qu’un rai fai zounzouna.</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>De plus, ce poète né du peuple s'est fait<lb/>lui-même, et ce n’est pas là son moindra<lb/>nérite, étant donné la lourde misère qui<lb/>ramène, par trop souvent vers la terre, des<lb/>rèves partis pour le ciel. Ce qui lai a<lb/>manqué, ce ne sont pas des ailes pour voler<lb/>mais l’essor du premier vol qui lui aurait<lb/>peut-être permis d'atteindre de plus hautes<lb/>sphères, si le destin, comme à tant d’autres,<lb/>Sui avait souri dès le berceau.</p>
+        <p><lb/>Mais si Gaussen n’est pas l'étoile qui<lb/>éclaire de haut et de loin l’horizon immen-<lb/>se, il est la luciole dont la phosphorescente<lb/>lueur attire et charme l'œil du rèveur et des<lb/>amoureux dans les nuits d’été.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Rendons à son talent bien personnel le<lb/>juste tribut d’admiration dû au félibre qui<lb/>a aimé et chanté, lui aussi, son beau pays<lb/>d’Alès, au félibre dont l’œuvre, quoique<lb/>régionale, est venne s’ajouter à celle de<lb/>tous les poètes de race qui complète si<lb/>harmonieusement le patrimoine intellec-<lb/>tuel de cette grande nation : la France.</p>
+        <ab><lb/>ECCLIDE CARLI.</ab>
+        <figure type="decoration"/>
+        <pb facs="0020.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>Monsieur LOCQUETTE,<lb/>Veuillez agréer, Monsieur, avec mes remerciements, mes salutations empressées.<lb/>Un superbe Calendrier est offert gracieusement à tout acheteur<lb/>Alais, le<lb/>190</ab>
+        <p rend="heading"><lb/>PHARMACIE NORMALE<lb/>ALAIS — Place de l'Abbaye — ALAIS<lb/>CH. LOCQUETTE<lb/>Pharmacien de 1° classe<lb/>Membre de la Société Chimique de Paris</p>
+        <p rend="heading" ana="#swadesh-fr_poit-1241_0.5"><lb/>MAISON VENDANT LE MEILLEUR MARCHÉ DE TOUTE LA RÉGION</p>
+        <p><lb/>J’étais toujours souffrante, j'avais des maux de tête continuels, j'étais lasse, fatiguée toute la<lb/>journée. Une personne de mes amies qui avait pris de votre Vin fortifiant me l’avait fortement conseillé.<lb/>J’en ai pris un litre. Je sens que cela m'a fait beaucoup de bien. Veuillez m’en expédier 2 litres, ci-inclus<lb/>un mandat-poste de 9 fr. 85, port compris.</p>
+        <p rend="heading"><lb/>Monsieur.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Ma jeune fiile souffrait beaucoup tous les mois. 3 bouteilles de votre Vin lui ont rendu la santé<lb/>et la fraicheur. Depuis elle ne ouffre plus du tout. Je vous autorise à publier cette lettre si bon vous semble.<lb/>Recevez, Monsieur, mes remerciements.</p>
+        <ab><lb/>Le véritable Vin tonique et fortifiant de la PHARMACIE NORMALE ne se trouve qu'à la Pharmacie<lb/>Place de l'Abbaye, chez M. LOCQUETTE, Pharmacien<lb/>REFUSER LES IMITATIONS</ab>
+        <ab ana="#zabanshenas_lin_0.6"><lb/>Grands Magasins<lb/><lb/>TAIIISAILAIIS<lb/>24 et 26, Rue de la République — ALAIS<lb/>Seuls et uniques de la Région possédant un assortiment considérable de toutes Marchandises:<lb/>Lainages fantaisie, Soieries, Toiles,<lb/>Confections et sur mesure pour hommes, dames et enfants, Chaussures, Chapellerie<lb/>Modes, Lingerie et Layettes, Bonneterie<lb/>Meubles et Ameublements<lb/>Choix immense en articles de ménage, Fourneaux et Cuisir ières<lb/>à des prix réels de bon marché<lb/>Ooir en ce moment à l'occasion des Fêtes leur grande Exposition de jouets, dont P'instatation<lb/>rend le choix des plus faciles aux Acheteurs</ab>
+        <figure type="decoration"/>
+        <note>
+          <p><lb/>Vu pour la légalisation de la signature ci-contre:</p>
+        </note>
+        <ab><milestone unit="column" n="2"/><lb/>Mine ... La Grand Combe.</ab>
+        <ab><lb/>Signature légalisée.</ab>
+        <ab ana="#zabanshenas_yor_0.6"><lb/>Mme... à Saint-Ambroix.</ab>
+        <figure type="decoration"/>
+        <note>
+          <p rend="styled"><lb/>Le Maire,<fw type="digitisation-artefact"><lb/>gallica.bnf.fr/ CIRDOC - Mediatèca</fw></p>
+        </note>
+      </div>
+    </body>
+  </text>
+</TEI>

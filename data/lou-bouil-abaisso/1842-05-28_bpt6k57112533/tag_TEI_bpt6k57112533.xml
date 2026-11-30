@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Bouil-abaïsso</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k57112533</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Bouil-abaïsso : journaou populari en vers prouvençaous ["puis" journal en vers provençaux, languedociens et comtadins]</title>
+          <publisher>[s.n.] (Marseille)</publisher>
+          <date when="1842-05-28">1842</date>
+          <idno type="ARK">bpt6k57112533</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k57112533</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>PRIS DEIS RISMATIENS.</ab>
+        <p rend="heading"><lb/>LU<lb/>Qu lou voou pa lou laisso,</p>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="2"/><lb/>souce ac./Bibloque deFrance</ab>
+        <figure/>
+      </div>
+      <div type="article-multicol">
+        <dateline><lb/>Divendré 28 Mai.</dateline>
+        <p rend="heading"><lb/>VENTO EN DÉTAL.</p>
+        <lg>
+          <l><lb/>Lou Bouil-Abaisso tout en vers</l>
+          <l><lb/>Jouyous, piquan et populari;</l>
+          <l><lb/>Dutertre, Chaix, Camouin, Masvert,</l>
+          <l><lb/>Lou vendran siel soou l'exemplari;</l>
+          <l><lb/>Eis dous Tiâtres per lou creidur</l>
+          <l><lb/>Lou soir tan ben nen faral vendré,</l>
+          <l><lb/>Que lou temps siegué mouelvo dur,</l>
+          <l><lb/>Pareissira chasqué divendré.</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Inseraral leis achats et leis vento</l>
+          <l><lb/>De tout trafic, mariagi, oubjet divers;</l>
+          <l><lb/>Metrai gratis ce que l'esprit invento,</l>
+          <l><lb/>Lou resto coustara cinq soou per chasque vers.</l>
+        </lg>
+        <figure/>
+        <p rend="heading"><lb/>ADRESSO DOOU BUREOU.</p>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Announci qu'ai changea moun bureou despui Pasquo,</l>
+          <l><lb/>Resti plus vis-à-vis lou pichoun houstaou noou,</l>
+          <l><lb/>De vougué s'abouna se quaouqu'nn es fantasquo,</l>
+          <l><lb/>Sicou à Castcon-Redoun, numéro vingto-noou.)</l>
+        </lg>
+        <p rend="dateline"><lb/>2mo annado. — No 69.</p>
+        <p rend="heading"><lb/>PRIS DE L'ABOUNNAMEN.</p>
+        <lg>
+          <l><lb/>De mouu journaou fixi lou pris</l>
+          <l><lb/>A quatré francs chasqué trimestré,</l>
+          <l><lb/>La Prouvinço coumo Paris,</l>
+          <l><lb/>Poura l'avé chascun es mestré,</l>
+          <l><lb/>L'editour taxo per siel mès</l>
+          <l><lb/>L'abounamen sept francs cinquanto</l>
+          <l><lb/>Quatorzé l'an, et vou proumes</l>
+          <l><lb/>De pels à la saouço piquantó.</l>
+        </lg>
+        <p rend="styled"><lb/>EIS COURRESPOUNDENSI</p>
+        <lg>
+          <l><lb/>Courrespoundens, hommé d'intelligenço,</l>
+          <l><lb/>Mi mandes ren que noun. siegué afranchi,</l>
+          <l><lb/>Per lou courrié vo per la diligenço,</l>
+          <l><lb/>Car, messiés, senso aquo pouriou gaïré trach</l>
+        </lg>
+      </div>
+      <div type="article-multicol">
+        <fw type="digitisation-artefact"><lb/>JOURNAOU POPULARI EN VERS PROUVENÇAOUS.</fw>
+        <head><lb/>MARSIO.</head>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Lou peissoun aboundan, qu'a l'houstaou si ramasso,</l>
+          <l><lb/>Jouint à d'aoutreis envois que mi mandoun en masso,</l>
+          <l><lb/>Mi forçoun de remettre oou numero que vent</l>
+          <l><lb/>L'entièro descriptien piquanto coutant que vivo</l>
+          <l><lb/>Deis festos qu'aimarieou reveire plus souvent</l>
+        </lg>
+        <lg>
+          <l><lb/>Coumo actour et coumo counvivo;</l>
+          <l><lb/>En Arle, à Tarascoun. Tout ce qu'ai recuilli,</l>
+          <l><lb/>De joyo, d'emoutiens et de puro ambroisio</l>
+          <l><lb/>De poou que restoun dins l'oubli,</l>
+          <l><lb/>Divendre tres de jun foou que ma pouesio</l>
+          <l><lb/>N'en fagué lou sujet d’un long premier Marsio.</l>
+          <l><lb/>En esperan, veici moun ami Pelaboun</l>
+          <l><lb/>Que doou port de Touloun, la villo maritimo,</l>
+          <l><lb/>Ven paga soun tribut en tres noblo victimo</l>
+          <l><lb/>Tristamen gresillado cou soou su de carboun.</l>
+        </lg>
+        <lg>
+          <l><lb/>Mai leissen parla lou poèto</l>
+          <l><lb/>Su l'illustre marin que la Franço regrèto.</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>ELECO</p>
+        <lg>
+          <l><lb/>SU LA MOUART dE La FAMILLO D'URVILLO</l>
+        </lg>
+        <p rend="heading" ana="#zabanshenas_mwl_0.9"><lb/>Dins la catastropho de Paris,</p>
+        <p rend="heading"><lb/>EIS DOUAS CORVETTOS L'ASTROLABO ET LA ZELADO.</p>
+        <lg>
+          <l><lb/>Geiro coura meis plours, Corvetto glouriouso,</l>
+          <l><lb/>Ameino ta fierta, preni l'habit de doou;</l>
+          <l><lb/>Per la Franço ooujourd'hui, la doulour es affrouso,</l>
+          <l><lb/>Et de s’en counsoura la caouvo es ben coustouso...</l>
+          <l><lb/>S'en counsoura!... jamai, trrou terrible es lou coou.</l>
+          <l><lb/>Et tu, Zelado, ooussi, sa fidelo coumpagno,</l>
+          <l><lb/>Arbouro su teis flanes lou lugubre pavouas,</l>
+          <l><lb/>Duves égalament prendre part à la lagno;</l>
+          <l><lb/>—</l>
+          <l><lb/>As-ti pas fa deis mars la peniblo campagno?</l>
+          <l><lb/>Eis glaços; souven-t-en, cinglavias touteis douas.</l>
+          <l><lb/>Aves deis oouragans brava touto furio,</l>
+          <l><lb/>De la vaguo escumanto aves dounta l'esfort;</l>
+          <l><lb/>Dirigea per d'URVILLO, homme plen de genio,</l>
+          <l><lb/>D'URVILLO, aqueou marin favouri d'Uranio....</l>
+          <l><lb/>Astrolablo, soun noum fa tressailli toun bord?</l>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

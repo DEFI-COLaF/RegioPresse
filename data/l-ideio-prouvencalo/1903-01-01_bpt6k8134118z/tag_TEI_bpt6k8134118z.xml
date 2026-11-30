@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Idèio prouvençalo</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8134118z</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Idèio prouvençalo : journal mensuel littéraire franco-provençal ["puis" journal franco-provençal, littéraire, régionaliste]</title>
+          <publisher>[s.n.] (Marseille)</publisher>
+          <date when="1903-01-01">1903</date>
+          <idno type="ARK">bpt6k8134118z</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8134118z</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_ext_0.8"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_na"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_vep_0.6"><catDesc>Langue « vep » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_hat_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>UN SOU</fw>
+        <fw type="runningTitle"><lb/>TROISIÈME ANNÉE. — N° 25.</fw>
+        <fw type="runningTitle"><lb/>1" JANVIER 1903.</fw>
+        <dateline><lb/>P. Foncin (Les Pays de France).</dateline>
+        <lg>
+          <l><lb/>Ame moun vilage mai que toun vilage,</l>
+          <l><lb/>Ame ma Prouvenço mai que ta prouvinço,</l>
+          <l><lb/>Ame la Franço mai que tout</l>
+        </lg>
+        <p ana="#zabanshenas_fr_0.7"><milestone unit="column" n="1"/><lb/>Seul le Fédéralisme peut préserver la démocratie<lb/>d'une déviation morbide vers le Césarisme.</p>
+        <ab><milestone unit="column" n="3"/><lb/>Pélix Gnas (Li Carbounie)</ab>
+        <p rend="heading"><lb/>Journal Franco-Provençal, Littéraire, Régionaliste</p>
+        <p rend="heading" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="2"/><lb/>paraissant les 1e et 15 de chaque mois.</p>
+        <figure type="table">
+          <head><lb/>ABONNEMENTS</head>
+        </figure>
+        <ab><lb/>RÉDACTION &amp; ADMINISTRATION<lb/>MARSEILLE, 24, Rue Paul, 24<lb/>Adrester toute correspondance et cople,<lb/>a M. CÉment GALICIER, Dirocteur</ab>
+        <ab><lb/>SERVICE DES ANNONCES<lb/>M. Joseph-Emmanuel ORSONI<lb/>3, PLACE DU MARCHE SAINT-LAZARE, 3<lb/>On tralte de gré à gré.</ab>
+        <ab><lb/><lb/>Ideio Prouvençalo<lb/>SES LECTEURS, A SES AMIS</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.7">
+        <ab><lb/>En toutei, Bouen An, Pas, Joio e Santa!</ab>
+        <ab type="head"><lb/>BOUEN AN!</ab>
+        <p><lb/>En toutei, Pas, Joio e Santa!</p>
+        <p><lb/>A cha v'un s'amoulounon su noueste front leis an,<lb/>e, de mai en mai, fouero pèr l'enfanço, aubo neis-<lb/>sento e resplendento e pèr la jouvenço qu'es dins lou<lb/>plen flourejamen de soun ort, fan tira lei camin que<lb/>menon de-vers leis autoune, aqueleis isclo d'or de la<lb/>vido.</p>
+        <p><lb/>Basto! fau camina e coumpli, routo fasento, la<lb/>messien que nous es dounado de samena de-longo<lb/>un pau mai de bounta e d'amour su la terro. Ensin,<lb/>quand clantira nouestro ouro s'endourmiren satisfa<lb/>e nouestei subre-vivent auran un pau mai de boue-<lb/>nur.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>En toutei voulounta e couragi!</p>
+        <p ana="#zabanshenas_ext_0.8"><lb/>Bounta, Béuta, Verita, vaqui lei tres tôco de la<lb/>vido. Malurous es aquéu que l'oublido.</p>
+        <p><lb/>Guerro à la laideta, à la cativiè, au vici, au Vedéu<lb/>dor!</p>
+        <p><lb/>Bouen An! leitour, ami e counfraire de nouestei<lb/>lucho santo.</p>
+        <p><lb/>Aco 's lei souvèt courau de l'Idèio, journalet qu'emè<lb/>l'ajudo de toutei, intro vuei dins sa tresiemo annado<lb/>e que graci à Dièu, pièu, piéu de-longo viéu.</p>
+        <ab><lb/>Per lei Redatour de l'idèio Prouvençalo,</ab>
+        <ab><lb/>Clément GALICIER.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Souvet</p>
+        <lg ana="#zabanshenas_hat_0.7">
+          <l><lb/>Leitour de l'Ideio</l>
+          <l><lb/>léu, vuei, te souvète</l>
+          <l><lb/>Pèr la bello annado</l>
+          <l><lb/>Dès-e-nou-cent-tres</l>
+          <l><lb/>Tout ço que desires</l>
+          <l><lb/>Sus aquesto terro,</l>
+          <l><lb/>Siegue pèr ti prochi</l>
+          <l><lb/>Siegue pèr li tiéu.</l>
+        </lg>
+        <lg ana="#zabanshenas_hat_0.6">
+          <l><lb/>Mai ço que moun amo</l>
+          <l><lb/>Pèr dessus tout bèlo,</l>
+          <l><lb/>„</l>
+          <l><lb/>Es que nous ajudes,</l>
+          <l><lb/>Coume l'an passa,</l>
+          <l><lb/>A mena </l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <ab><lb/>STETORA.</ab>
+        <ab type="head"><lb/>UN ANCÉTRE DE LA TARASQUE</ab>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_vep_0.6">
+          <l><lb/>Lagadigaden</l>
+          <l><lb/>La Tarasco,</l>
+          <l><lb/>Lagadigadèn</l>
+          <l><lb/>La Tarasco</l>
+          <l><lb/>De Casteu.</l>
+          <l><lb/>Leissas-la passa</l>
+          <l><lb/>La vieio masco,</l>
+          <l><lb/>Leissas-la passa,</l>
+          <l><lb/>Que vai dansa.</l>
+        </lg>
+        <p><lb/>Il n'y a pas bien longtemps que, tout en me prome-<lb/>nant par une de ces belles après-midi ensoleillées<lb/>dont l'automne, généralement si beau en Provence,<lb/>s'est montré cette année si avare, je me surpris à<lb/>fredonner ce refrain de la farandole du Bon roi René.<lb/>Cela m'amena à appesantir ma pensée sur la persis-<lb/>tance et la netteté de la tradition populaire qui, depuis<lb/>des siècles et des siècles, transmet aux générations<lb/>successives le souvenir d'un animal extraordinaire<lb/>qui aurait jadis ravagé les bords du Rhône et dont la<lb/>Tarasque actuelle serait la naive représentation et je<lb/>me mis à réfléchir à l'origine de cette tradition.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Sortit-elle un jour de toutes pièces de l'imagination<lb/>des hommes et faut-il ne voir en elle qu'un mythe<lb/>religieux ou philosophique? Faut-il, avec les Bollan¬<lb/>distes, admettre que la Tarasque, comme tous les<lb/>dragons légendaires du moyen-âge et le serpent de<lb/>la Bible, représente simplement l'esprit du mal ?<lb/>Faut.il, avec Dupuy et Lenoir (1), y trouver l'expres-<lb/>sion figurée de la victoire du printemps sur l'hiver,<lb/>ou de la lumière sur les ténèbres ? Faut-il, avec d'au-<lb/>tres savants, y voir l'emblême des ravages de la mer</p>
+        <p rend="labelled"><lb/>(1) Memoires de lAcademie cetique, t.I. p. 14 20.<lb/>et des fleuves débordés (1), ou la personnification des<lb/>fièvres de marais, dont l'introduction de la vigne et<lb/>l'usage du vin auraient eu raison ? Faut-il enfin, avec<lb/>les auteurs sacrés, y voir le triomphe du catholicisme<lb/>sur le paganisme?</p>
+        <lg>
+          <l><lb/>Que, soulo e perdudo,</l>
+          <l><lb/>Au mitan dis erso</l>
+          <l><lb/>A tengu lou cop.</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.6">
+          <l><lb/>Aro qu'a fa 'n viage,</l>
+          <l><lb/>Mau-grat la chavano</l>
+          <l><lb/>E lis escaufestre</l>
+          <l><lb/>De l'an que finis,</l>
+          <l><lb/>Aro que sa coco</l>
+          <l><lb/>S'es ben esprouvado</l>
+          <l><lb/>E qu'en Mar Latino</l>
+          <l><lb/>Chascun la couneis,</l>
+        </lg>
+        <lg>
+          <l><lb/>Pèr que pousquen, nautri,</l>
+          <l><lb/>lé douna la formo</l>
+          <l><lb/>Que t'aven proumesso</l>
+          <l><lb/>Tre qu'aurian de bos,</l>
+          <l><lb/>Adus-nous de mounde</l>
+          <l><lb/>Fin qu'emé l'ajudo</l>
+          <l><lb/>De touti devengue</l>
+          <l><lb/>Un béu bastimen.</l>
+        </lg>
+        <p><lb/>Ne convient-il pas plutot de chercher dans la réa-<lb/>lité des choses une origine moins idéalisée de cette<lb/>tradition et de reconnaitre, avec Fréminville (2), les<lb/>prototypes de la Tarasque actuelle dans les crocodiles<lb/>ou leurs congénères qui ont dù autrefois infester tous<lb/>les fleuves de la France? La légende dorée de Jacques<lb/>de Véragine ne dit elle pas que la Tarasque, qui han¬<lb/>tait un bois situé entre Arles et Avignon, était un<lb/>monstre semblable à un poisson à partir de la moitié<lb/>du corps, plus gros qu'un bœeuf. plus long qu'un che-<lb/>val, dont la gueule était garnie de dents énormes et<lb/>que ce monstre était venu par mer de la Galatie en<lb/>Asie, où il avait été engendré d'un serpent marin?<lb/>A défaut d'autres autorités, cette description serait<lb/>déja suffisante pour inciter à penser que la Tarasque<lb/>a dù avoir autrefois une existence réelle ; mais, pour<lb/>corroborer cette opinion, la paléontologie va nous<lb/>donner un argument absolument imprévu.</p>
+        <p><lb/>Aux époques reculées où vivaient, sur la terre<lb/>encore en pleine exubérance prolifique, les Ichtyo-<lb/>saures, les Plésiosaures, les Mégalosaures, les Igua¬<lb/>nodons formidables et fantastiques, existait une fa-<lb/>mille de gigantesques reptiles rangée sous le nom<lb/>génèrique de Dinosauriens et parmi lesquels un savant<lb/>américain, O. C. Marsh, a classé les Cératopsidés ou<lb/>animaux à front cornu, découverts par lui. C'est<lb/>dans l'Amérique du Nord, sur le versant ouest des<lb/>montagnes rocheuses, au milieu de gorges profondes<lb/>et désertes et dans les puissantes assises lignitifères<lb/>qui recouvrent les marnes et les calcaires coquilliers<lb/>de la période crétacée, que M. Marsh a rencontré les<lb/>ossements de ces étranges reptiles. A l'aide de ces<lb/>ossements, le sujet le plus intéressant de la famille,<lb/>le Triceratops, a pu être reconstitué dans son entier.</p>
+        <p><lb/>Voici la description de cet extraordinaire saurien,<lb/>d'après un travail publié, en 1891, dans la Science<lb/>française, par M. I.-H. Mayoux:</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Le Tricératops mesurait dix mètres de longueur et<lb/>sa tête seule avait deux mètres. Son crâne, fort large<lb/>à la partie postérieure, se terminait par un museau<lb/>en forme de coin et par un bec corné et coupant<lb/>comme celui des oiseaux. Sa mâchoire était, en<lb/>outre, armée de dents puissantes. Au-dessus des yeux<lb/>s'élevait une paire de cornes qui n'avaient pas<lb/>moins de trois pieds de haut ; une troisième beaucoup<lb/>plus petite se dressait sur le nez. Les os de la partie<lb/>postérieure de la tête s'étendaient en une large crète<lb/>semblable a une collerette recourbée en bas et sur<lb/>les có̂tés et garnie, sur tout son pourtour, de pointes<lb/>aigues. Le corps était également protégé, sur toute la<lb/>surface du dos, des flancs et de la queue, par une<lb/>armature de plaques osseuses développées dans</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>(1) Eugène SALVETTE. Des sciences occultes, note A.<lb/>(2) Mémoires des Antiquaires de France, i. X. p..8.<fw type="digitisation-artefact"><lb/>ce gallica.bnf.fr/ Bibliothèques de Marseille</fw><lb/>l'épaisseur des téguments et pourvues d'une pointe<lb/>saillante à l'extérieur. Les quatre membres, à peu<lb/>près de même longueur, étaient courts et trapus et<lb/>terminés par des doigts munis de griffes acérées. La<lb/>queue, qui finissait en pointe et dont la longueur dé-<lb/>passait le tiers de celle de l'animal entier, était énorme<lb/>et massive et ses coups devaient être terribles.</p>
+        <pb facs="0002.xml"/>
+        <fw type="runningTitle"><lb/>LIDEIO PROUVENÇALO</fw>
+        <p ana="#zabanshenas_fr_0.6"><lb/>On voit tout de suite les ressemblances qui existent<lb/>entre cet animal et la représentation actuelle de la</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Ces ressemblances sont-elles l'effet d'une simple<lb/>coincidence? Les dimensions, la charpente, l'aspect<lb/>fantastique du monstre Tarasconnais ne sont-ils pas<lb/>plutôt la traduction du souvenir vivace d'un de ces<lb/>Tricératops, dernier spécimen d'une espèce indigène<lb/>en voie de suprème disparition. ou venu peut être de<lb/>fort loin, comme le veut la légende dorée, et dont la<lb/>vue avait tellement impressionné les hommes de<lb/>l'époque que, d'age en age, l'effroi des premiers jours<lb/>s'en était perpétué avec une vigueur capable d'impri-<lb/>mer aux descriptions du monstre une fixité à peu</p>
+        <p><lb/>Il peut, au premier abord, paraitre singulièrement<lb/>hasardé de conclure d'un animal antédiluvien retrouvé<lb/>en Amérique à la Tarasque des bords du Rhône. Je<lb/>ferai observer à ce sujet que la période crétacée n'a<lb/>pas seulement exercé son action sur la formation du<lb/>nouveau continent, mais qu'elle agissait en même<lb/>temps en Burope, où la roche blanche, tendre et tra-<lb/>çante qu'on appelle la craie se déposait en bancs<lb/>immenses, qu'on rencontre cette matière en France,<lb/>notamment en Picardie, dans la Champagne, dans la<lb/>Beauce et sur les côtes de Provence, et que, de la<lb/>ressemblance entre les phénomènes géologiques des<lb/>deux continents, on peut logiquement déduire la<lb/>ressemblance des deux faunes, étant donné surtout<lb/>que le climat de nos régions, comme aussi la con-<lb/>formation des lieux étaient bien différents de ce qu'ils</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>On m'objectera peut-être qu'on n'a pas trouvé chez<lb/>nous d'ossements semblables a ceux de Marsh. C'est<lb/>vrai, mais la paléontologie est loin d'avoir dit son<lb/>dernier mot et ce qu'on n'a pas découvert jusqu'a pré-<lb/>sent peut fort bien constituer la surprise de l'avenir.)</p>
+        <p><lb/>Cela fait que j'incline fortement à voir dans la<lb/>vieio masco de Tarascon (1) un portrait presque pho-<lb/>tographique d'un des Tricératops de Marsh et dans<lb/>cet animal quasi-fabuleux, qu’il fut autochtone ou<lb/>nomade, un ancêtre direct de la grand'mère, comme<lb/>les Tarasconnais appellent aujourd'hui familièrement</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Et enfin, pour en revenir à la question du mythe,<lb/>J'ajouterai qu'il peut très bien se faire que la religion</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>() Sur les sceaux de Tarascon aux XI et XII. siècle, la<lb/>Tarasque est représentée sous les traits d'un dragon, dont<lb/>Mietter de T'histoire de Procence. S D'A,<lb/>et la philosophie trouvant dans la mémoire des<lb/>hommes un type réel s'adaptant à leurs fins, s'en<lb/>soient purement et simplement emparé pour donner</p>
+        <p><lb/>Là-dessus, content d'avoir peut-être, nouveau<lb/>d'Hozier, élucidé un point de la généalogie de la<lb/>Tarasque, je termine en formulant l'espoir de revoir,<lb/>un jour ou l'autre, les jeux si pittoresques du cératop¬<lb/>sidé provençal qu'on nous a donnés en 1891 et d'ad-<lb/>mirer encore ses chevaliers en culotte courte, bas de<lb/>soie et chapeau Henri IV. dansant devant le monstre<lb/>conduit en laisse par sainte Marthe et faisant volter<lb/>la pique et le drapeau, en entonnant en chour le<lb/>Sameux refrain de la farandole du Bon roi René:</p>
+        <figure type="decoration"/>
+        <p><milestone unit="column" n="1"/><lb/>Mai qu'or e glori, pas santa gau, fan lou fougau<lb/>Qu'ai plus ma boueno e santo maire </p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.7">
+        <head><lb/>ma maire</head>
+        <lg>
+          <l><lb/>Es Nouvè, vuei, per iéu, pecaire,</l>
+          <l><lb/>Laissas-mi parla d'elo, ruei! mr</l>
+        </lg>
+        <lg>
+          <l><lb/>Boueno autant qu'uno Madouno!</l>
+          <l><lb/>Mai que d'un coup nous disié :</l>
+          <l><lb/>« S'enrichis un couer que douno!»</l>
+        </lg>
+        <lg>
+          <l><lb/>Lei Nouvésoun triste despuei</l>
+        </lg>
+        <lg>
+          <l><lb/>« Pregas, enfant, coumo iéu.»</l>
+        </lg>
+        <lg>
+          <l><lb/>Es Nouvè vuei, per iéu, pecaire,</l>
+          <l><lb/>Qu'ai plus ma boueno e santo maire:</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/>LOU PAN DOU PECAT</head>
+        <p rend="styled"><lb/>Drame en einq actes, en vers, par TuÉODORE AUDANEL.</p>
+        <p rend="styled"><lb/>Librairie Flammarion, Aubertin et Rolle, éditeurs.</p>
+        <p><lb/>Ce drame, représenté aux fêtes latines de Montpel-<lb/>lier le 28 mai 1878, consacra par un triomphe inter<lb/>national l'existence d'un nouveau théâtre provençal.<lb/>Cest l'histoire éternelle et toujours nouvelle de<lb/>l'adultère, mais réchauffée et rajeunie aux sources<lb/>vraies de la nature dans sa plus rustique et sa plus</p>
+        <p><lb/>Il vient enfin d'être révélé au grand public sous la<lb/>direction de Me Legrè, exécuteur testamentaire d'Au-<lb/>banel, par la librairie Flammarion, qui complète ainsi<lb/>la publication des œuvres complètes du grand poète</p>
+        <p><lb/>Le sujet du Pan dou pecat est des plus émon¬</p>
+        <p><lb/>Une sémillante Arlésienne, Fanette, mariée très<lb/>jeune à un riche cultivateur de la Crau, plus âgé<lb/>qu'elle, est délaissée inconsciemment au bout de<lb/>quelque temps par son mari dont elle a eu trois en-</p>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>Per une ilho d'Arte es piel afastigous,</l>
+          <l><lb/>E mé semblo perèu que n'es pas de moun age</l>
+          <l><lb/>De langui, de pati coume aco; lou courage</l>
+          <l><lb/>Me manco; un amarun sourne me pren alor;</l>
+          <l><lb/>Ennegris mi pensado e me furo lou cor...</l>
+          <l><lb/>Ob! d'estré tant souleto, es marrit : Vène folo</l>
+          <l><lb/>De vèire ounte ma tèsto en revassejant volo;</l>
+          <l><lb/>E mi pantai, lou jour soun piei, de fes que l'a,</l>
+          <l><lb/>Enca mai que la niuech, estrange a pantaia!</l>
+        </lg>
+        <p><lb/>Au milieu de cette solitude « Au found d'un esten¬<lb/>dard, d'estoublo, de pradello, de blad... » l'apparition<lb/>du jeune gardien de chevaux camarguais, Veranet.<lb/>«mestrejant coume un rèi li cavaloto blanco », fait</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_hat_na">
+        <ab><milestone unit="column" n="2"/><lb/>/</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

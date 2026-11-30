@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170744x</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-09-27">1862</date>
+          <idno type="ARK">bd6t51170744x</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170744x</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_bcl_0.8"><catDesc>Langue « bcl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.2"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62e année. — No 116.</fw>
+        <dateline ana="#zabanshenas_bcl_0.8"><lb/>Samedi 27 Septembre 1862.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <figure type="table"/>
+        <figure type="table"/>
+        <ab><lb/>ar <lb/>Hors du département, 1 fr. de plus par 1</ab>
+        <p rend="styled"><lb/>ADMINISTRATIOS ET RÉOACTIO<lb/>is Bureaux sont euverts tous les purs de 8 à 5 heures<lb/>Tout ce qui concerne l'Administration et la Rédsction doit átre adressé franco à M. Charles NOELLAT.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <dateline><lb/>du Journal de la Cóte Or.</dateline>
+        <figure type="decoration"/>
+        <p><lb/>tion importante de la part du gouverne¬<lb/>ment. Que fera-l? on l'ignore encore. Mais<lb/><lb/>il est certain qu'en présence des derniers<lb/>événements qui se sont passés en Italie, en<lb/>face des désirs de l'opinion publique qui<lb/>réclame depuis si longtemps et avec tant<lb/>d'instance une solution, une communication<lb/>prochaine ne saurait tarder de nous faire<lb/>de l'Etat au snjel de la question romaine.</p>
+        <p><lb/>belle-sceur avec le roi de Portogal, aurait<lb/>annonce qu'en recevant les autorités, le<lb/>prince, dans un discours très mesuré, mais<lb/>très ferme, a fait allusion à unc prochaine<lb/>solution favorable de toutes les affaires de</p>
+        <p><lb/>M. Etienne Arago a recu de Garibaldi la</p>
+        <p rend="labelled"><lb/>Reste la balle, maintenant. On attend, pour<lb/> doo e e o </p>
+        <p><lb/>de l'emporter are M. de Bimarck. Le parti<lb/>de la Croix gardera-t-il longiemps le pou-<lb/>voir sans trébucber ? Nous ne le croyons<lb/>n. Le premier acte de nouvesu cabinet<lb/>serait l'ajournement de la Chambre, afin<lb/>d'élaborer un soi-disant nouveau projel de</p>
+        <p><lb/>du Nord. Le général Mac-Cellan a rem-<lb/>porté a Hagerstown, dans le Maryland,<lb/>une victoire décisive sur les confédérés.<lb/>rejetés au dela du Potomac. Le président<lb/>Lincoln peut encore frapper un coup plus<lb/>décisif et qui alteindra plus sùrement les<lb/>esclavagistes; il n'a qu'à proclomer l'é,</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>nouvelles de la Vera Cruz du 4er septembre;<lb/>elles confirment la rupture de Juarez avec<lb/>Doblado. Celui-ci a donné sa démission et<lb/>a été remplacé par Juan de la Fuente. Les<lb/>villes de San-Blas et Manzanilla se sont<lb/>prononcées pour l'intervention étrangère.<lb/>Les ministres étrangers au Mexique ont<lb/>protesté contre les brochures injurieuses</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.2">
+        <figure type="decoration"/>
+        <p><lb/>crime! Vous étes un misérable</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>venel et des deux dépéches diplomatiques<lb/>qui la suivent, aurait été décidée hier, à la<lb/>suite du conscil des ministres. — On nous<lb/>assure que, soit dans cette réunion, qui a<lb/>eu licu sous la présidencelde M. le ministre<lb/>d'Etat, soit en dehors du conseil, une très<lb/>vive discussion se scrait engagée entre les<lb/>ministres, à l'occasion des affaires d'Italie</p>
+        <p><lb/>restait fidèle à la politique mème de l'em-<lb/>percur, aurait demandé par dépéche. à Biar¬<lb/>ritz, l'autorisation de publier la lettre que<lb/>Sa Majesté lui a écrite à la date du 20 mai<lb/>dernier, en mème temps que sa dépèche au<lb/>marquis de La Velette, et la réponse de no-</p>
+        <p><lb/>monde officiel, est que la publication de ces<lb/>documents, dans lesquels le gouvernement<lb/>français constate lui-même l'échec qu'il a<lb/>éprouvé, malgré ses bonnes intentions et<lb/>ses efforts persévérants auprès du gouver,</p>
+        <figure type="decoration"/>
+        <p><lb/>dan</p>
+        <p><lb/>caserne ; puis, lorsque le fiacre eut disparu.<lb/>il rebroussa chemin, et revint jusqu'à la<lb/>jonction de la rue du Rocher et de celle de<lb/>la Pépinière, faisant à mi-voix cette ré¬</p>
+        <p><lb/>la pluie qui redoublait, il s'élança au debors<lb/>et descendit la rue Laffite d'un pas rapide.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>la rue du Rocher, dépassa la place de La-<lb/>borde, et s'arrèta devant une maison élc-<lb/>véc de deux étages sculement, qui n'avait</p>
+        <p rend="labelled"><lb/>Tu m'arréteras devant le passage du<lb/>sotell.</p>
+        <p><lb/><lb/>esa poche, et l'introduisit dans la serru-</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>se referma sur le major. qui se trouva dans<lb/>une obscursité complète, à l'entrée d'un<lb/>corridor étroit et humide. Mais sans dou-<lb/>te ce chemin lui était dès longtemps fami¬<lb/>fier, car il s'avança d'un pas assuré, et at-<lb/></p>
+        <p rend="labelled"><lb/>jor durant le trajet, vous étes un niais!<lb/>Vous laissez échapper votre fortune : tant<lb/>pis pour vous! Je ne la laisscrai point</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p ana="#zabanshenas_frp_0.8"><lb/>nal Durando, sor les événements dont l'ita.<lb/>de la part des divers gouvernements de</p>
+        <p><lb/>nement anglais a déja formulé sa réponse.<lb/>Le cabinet britannique a rédigé une note</p>
+        <p><lb/>n'a pas été encore remisc, mais se trouve<lb/>actuellement dans les mains de lord Cowley.<lb/>Elle traduit dans les termes diplomatiques<lb/>les réclamations qui se font jour en ce mo-<lb/>ment, dans les mectings tenus à Londres<lb/>et dans les principales villes du Royaume-</p>
+        <p><lb/>aussi que M. de Bismarck se réserve, pour<lb/>son entrée au ministère, de répondre lon-<lb/>nement romain, n'est que le prélude d'unc<lb/>mesure au moyen de laquelle l'empereur<lb/>va chercher à dégager sa responsabilité des<lb/>jeter les csprits dans un plus grand désor-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>longs commentaires l'effet des documents<lb/>nons, pour aujourd'hui, à cette seule ob-<lb/>servation. L'empercur a écrit sa lettre le<lb/>20 mai dernier : « Il y a, disait-il alors.<lb/>urgence à ce que la question romaine re¬<lb/>çoive une solution définitive. » Cette ur-<lb/>gence est autrement impérieuse aujour-<lb/>d'hui qu'au mois de mai, tout le monde le<lb/>sent, et, en publiant sa lettre dans le Mo-<lb/>niteur, l'empereur prouve qu'il le sent</p>
+        <p><lb/>raison, la publication du Moniteur ne peut<lb/><lb/>avoir d'autre but que de préparer les esprits</p>
+        <p><lb/>nous tromper en affirmant que ce parti est<lb/>pris. L'immobilité de la cour de Rome l'a<lb/>rendu inévitable. Entre l'Europe, qui lui<lb/>reprocho une intervention trop prolongée.<lb/>et le gouvernement pontifical, qui se refuse<lb/>à toute transaction, la France n'a qu'uné<lb/>seule attitude à prendre : laisser l'Italie</p>
+        <p><lb/>de sommations insolentes, de menaces qui<lb/>ne peuvent atteindre l'honneur de notre,<lb/>drapcau. Fidéle à son origine populsire,<lb/>fidèle à ces antécédents qui l'ont toujours<lb/>montré disposé à seconder les aspirations<lb/>nationales, l'empereur ne consultera, qu'on<lb/>en soit sùr, à l'heure de ces décisions su-<lb/>prêmes, qu'un seul avis, celui de l'opinion<lb/>publique, qui remporte toujours en défini¬<lb/>tive, ainsi qu'il l'a dit lui-même, la dernière</p>
+        <p><lb/>propone t il en informant offcielement le<lb/>monde entier et de l'excès et de l'inutilité<lb/>de son bon vouloir? Pourquol ce solennel<lb/>aveu d'impuissance, le second depuis huit<lb/>mois? Et comment interpréter cette inser?<lb/>tion au Moniteur, si ce n'est comme une<lb/>mise en demeure, comme un avertissement<lb/>au saint siége, et comme la préface d'une<lb/>ierochaine évacuation de Romo? On ne cons-<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>: de</p>
+        <p><lb/>voir du gouvernement est tracé, et tracé<lb/>par lui-méme. L'empereur déclare que le<lb/>saint siége et l'Italie ne peuvent co-exister<lb/>qu'en se réconciliant, qu'en se faisant des<lb/>concessions réciproques. Rome repousse<lb/>toute réconciliation et déclare qu'elle ne<lb/>fait pas de concession: tout ou rien: telle</p>
+        <p><lb/>neli que si le saint siége n'acepte pas unc<lb/>transaction. l'empereur avisera à sortir<lb/>d'une position qui fausserait sa politique,<lb/>Le cardinal Antonelli répond que le saint-<lb/>siége ne transige pas. Par conséquent l'em-<lb/>pereur va aviser à sortir de cette position</p>
+        <p><milestone unit="column" n="3"/><lb/>environ, puis il se trouva devant une nou-<lb/>velle porte qu'il ouvrit comme la première.</p>
+        <p><lb/>sonnage se trouva sor le seuil d'un réduit<lb/></p>
+        <p><lb/>par la lucur d'une lampe à abat jour. Au<lb/>milicu se trouvoit une table sur laquelle</p>
+        <p><lb/>personnes, qui paraiscaient altendre l'ar</p>
+        <p><lb/>appartenir à la closse élevée de la société,<lb/>et leur réunion dans cette cave cut paru<lb/>bizarre, si la soc̀ne qui suivit ne l'eut ex¬</p>
+        <p rend="labelled"><lb/>dons de vous avoir fait attendre. Nous de-<lb/>vrions être en séance depuis minuit, et</p>
+        <p rend="labelled"><lb/>qui s'était placé à la droite du major, que</p>
+        <ab><lb/>purce gallica.nf.fr/Bibliothèque<milestone unit="column" n="4"/><lb/>égal cette tois, répondut lo malor, et la</ab>
+        <p><lb/>ce qui était un indice de sa présidence. et</p>
+        <p><lb/>d'elles, le jeune homme qui avait émis<lb/>cette observation que les nuits étaient lon<lb/>gues en décembre, étala devant le prési¬</p>
+        <p rend="labelled"><lb/>sociation, que nous avions appelée l'Axsu-<lb/>rance des héritages, a fonctionné pendant<lb/>deux années. Nous sommes tous gens du<lb/>meilleur monde, et le sort, qui nous a rui<lb/><lb/>nés individuellement, est le seul coupable.</p>
+        <p><lb/>tionné régulièrement: nous avons cu de<lb/>bonnes et de mauvaises fortunes, nous<lb/>avons traversé des heures critiques et couru<lb/>de grands risques. Moi, personnellement,<lb/>- Cest vral. Mois cela nous est bien j'al joué ma téte; vous, comte, vous avez</p>
+      </div>
+    </body>
+  </text>
+</TEI>

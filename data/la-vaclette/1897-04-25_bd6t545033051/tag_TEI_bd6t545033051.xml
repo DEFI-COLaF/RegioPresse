@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Vaclette</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545033051</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Vaclette : journal humoristique, drôlatique, excentrique, non politique, rédigé en patois de Lille</title>
+          <publisher>[s.n.] (Lille)</publisher>
+          <date when="1897-04-25">1897</date>
+          <idno type="ARK">bd6t545033051</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545033051</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_ace_0.6"><catDesc>Langue « ace » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_kok_0.9"><catDesc>Langue « kok » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div ana="#swadesh-fr_fr_0.9">
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>No 299.</fw>
+        <fw type="runningTitle"><lb/>S CENTIMES.</fw>
+        <fw type="runningTitle"><lb/>Le Numero</fw>
+        <dateline ana="#zabanshenas_kok_0.9"><lb/>Dimanche 25 Avril 1897.</dateline>
+        <fw type="numbering">6m. Année</fw>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>ABONNEMENTS<lb/>Aucun article personnel, immoral ou politique n'est inséré.<lb/>LILLE et environs: Un an, 2 fr. 50; Six mois, 1 fr. 25<lb/>L'ABONNEMENT SE PAIE D'AVANCE.<lb/>Autros Départemonta: 8 fr. &amp; 1 fr. 50.</ab>
+        <ab><milestone unit="column" n="2"/><lb/>ADMINISTRATION<lb/>20, Rue des Fossés, 20 (près la Mairie).<lb/>amène dins m' service une malheureux aveugle qui<lb/>voyait pas clair : il avait eu ses yeux brûlés et on<lb/>avait z'té d' l'eau d'sus et s' vue s'était éteinte.</ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_pica-1241_0.9">
+        <head><lb/>LES R'MEDES<lb/>POPULAIRES</head>
+        <p rend="labelled"><lb/>(Suite et Fin)</p>
+        <p><lb/>OU' l' dogt blanc, continue l'homme, vous<lb/>allez au marchand d' couleurs, vous li<lb/>d'maindez pou' tros sous d' couleur verte,<lb/>vous trimpez vo' dogt là-d'dins pindant<lb/>vingt minutes et quand vous l' retirez ...</p>
+        <p rend="labelled"><lb/>— l' n’est pus blanc, il est vert, que j' réponds,<lb/>cha, j' vous cros bién, mais, in attindant, j' n’ai<lb/>point l' remède pou' min pied.</p>
+        <p rend="labelled"><lb/>— Autindez! .. Un n' séquoi qui fait gramint<lb/>souffrir, ch'est les cors aux pieds, eh ben ! On gué¬<lb/>rit cha in quinze jours, avec eun' fique; d'aut's<lb/>mettent d' l'ail; on prétind qu'un poreau cuit dins<lb/>du lait battu, ch'est meilleur.</p>
+        <p><lb/>Pou' les dints, t'nez, in fait d' remèd's, i'n' n'a<lb/>des chints et des chints: frottez-vous les gensifs<lb/>avè d' l'iau sédative, ou bien avé du savon noir,<lb/>mélaingé à du chuq candi fondu dins eun' castrole<lb/>in cuivre rouche sur un réchaud cauffé au coke<lb/>von prétind, et cha dot ête vrai, qu'in mettant eun"<lb/><lb/>cuiller d' moutarde derrière s'n orelle, cha calme<lb/>aussitôt l' douleur.</p>
+        <p ana="#swadesh-fr_pica-1241_0.6"><lb/>Mais, ch'est vrai, ch' n'est point à vos dints qu'<lb/>vous avez du ma. Tiens ! J'y pinse, vous n'êt's<lb/>point sujet aux migraines?</p>
+        <p><lb/>Ah! Pou' l' migraine, faits tout chin qu' vous<lb/>wNodrez, pernez d' l'antipyrine, des drogues tant qu’<lb/>vous porrez, cha n' vaudra jamais chin que j' vas<lb/>vous dire: Fait's cuire eun' mulette d' mouton dins<lb/>un litre d' cognac, avé du persil, d’s échalott's, du<lb/>Mhym, du laurier et quèqu’s clos d' girofle, appli-<lb/>quez-vous cha su' l'estomac et vous m'in direz des<lb/>nouvielles.</p>
+        <p><lb/>Ainsi, pou’ les yeux, vous veyez des gins qui<lb/>coll'ront de l' viante crute qui s' les lav'ront avé d'<lb/>Piau d' pleuve ou du lait battu, qui mettront d’sus,<lb/>des limachons d' cave, eh ben ! N'y-a qu'un simple<lb/><lb/>mède à faire et cha n' coûte presque rien, ch'est<lb/>eun' recette que m' gra-mère ell' tenot d' sin taion.</p>
+        <p rend="labelled"><lb/>— Ch'est bon, ch'est bon, que j' réponds, j' n'ai,<lb/>point b'soin d' connoit' cha.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>— Au contraire, monsieur Babenne, un bon<lb/>consel n' nuit jamais : Pernez eun' conque-baque<lb/>bien caude, l' pus caude possible, ch' n'est jamais m' gampe dreite.<lb/>trop caud, fait's-le r'froidir et mettez-le su' vos<lb/>reins.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Quoi ! Su' mes reins, que j' m'écrie in riant.<lb/>Et cha m' fra du bien à mes yeux ?</p>
+        <p><lb/>Ah ! Pardon, je m' trompe, ch' remè le-là ch'est<lb/>pou' les tours de reins. Non, pou' les yeux, v'la<lb/>chin qu'l faut faire:</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Vous s' procurez donze vessies d' maquériaux,<lb/>vons les fait's cuire dins du bouillon d' vian, avec<lb/>eun' pincée d' riz et eun' cuiller de moutarde,<lb/>ajoutez-y de l' graine de lin, un verre de cidre, un<lb/>p'tit peu d'savon noir, des feull's de mauves, siept<lb/>grains d'aioës, des p'lures d'oranche, un gros mor-<lb/><lb/>ciau d' chuq blanc, eune onche d' chicorée, eun'<lb/>demi-boule de p'tit blanc, un morciau d'amidon,<lb/>enn' jatte d' lait battu et un cmnon d' bière, fait's-<lb/>in un cataplasse que vous mettrez dins de l' toile,<lb/>bleusse et appliquez-le su' vo' joue.</p>
+        <p><lb/>J'ai incore d'aut's remed's: pou' l's intorses, les<lb/>coulants d'air, l' rhume d' cerveau, l' torticolis...</p>
+        <p rend="labelled"><lb/>— Assez! m'n ami, avé tous vos r'mèdes, vous<lb/><lb/>m' rindez pus malate qu'avant. T'nez ! Fait's-me un<lb/>grand plaisi, ch'est de m' flanquer la paix.</p>
+        <p rend="labelled"><lb/>— Ah ! Ch'est ainsi qu' vous me r'merciez d'<lb/>mes consels, s'ècrie le r'bouteux d'occasion, eh ben!<lb/>Monsieur Babenne je n' dis point cha pou' vous<lb/>froisser au contraire, mais vous et's jolimint un<lb/>imbécile.</p>
+        <p><lb/>In intindant ch' l'injure, min sang n' fait qu'un<lb/>tour, m' figure m' pique comme si que j' ven'ros<lb/>de r'chevoir eun' claque, je m' lève, j'attrape min<lb/>particulier pa' les deux épaules, je l' conduis jus,<lb/>qu'à l' porte et j' li invo, dins sin compartimint d'<lb/>quatrième classe, un cop d' pied bien sinti.</p>
+        <p rend="labelled"><lb/>. . . . . . . . . . . .</p>
+        <p><lb/>Chinq minut's après, eun' voiture s'arrêtot in<lb/>face de m' mason : ch'étot l' docteur Bodhau qui<lb/><lb/>m' traitot pou' min pied ?</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Ln bien! qu'' dit in arrivant, et ce pied.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.8"><lb/>— Ah! cha va, monsieur l' docteur, vettiez, et<lb/>défaijant eun cauchette, j' li moutre l'extrémité de</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Mais, si je ne me trompe pas, qu'il ajoute,<lb/>c'est an pied gauche que vous aviez mal ?</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>— Tiens ! Ch'est vrai, que j' réponds, eh ben !<lb/>pou' m' tromper à ch' point-là, ch'est eun' preuve<lb/>que j' sus guéri</p>
+        <p rend="labelled"><lb/>— Voyez-vous, mon traitement, comme il est<lb/>sonverain. Et là-d'sus il a parti fin contint, sans<lb/>savoir que j'avos alleumé m' pipe avé s'n ordon-<lb/>nance de la velle.</p>
+        <p><lb/>L'vrai, l' seul remède qui m'avot guéri, ch'est<lb/>l' cop d' pied donné, dins m' colère, au fameux<lb/>méd'cin guérit-tout, qui m’avot imbêté pindant<lb/>deux heures, in n' me donnant point l' moyen d'<lb/>soutager m' douleur.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Chin qui vous prouve qu' les r'méd's les pus<lb/>simples sont souvint les meilleurs.</p>
+        <ab><lb/>Jean BABENNE.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>LES AVENTURES DE CASCANBOIS</p>
+        <p rend="heading"><lb/>L' CHIRURGIEN-OCULISTE</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>FAMEUSE opération des oreilles que<lb/>z'avais faite à l'hospital des malades de<lb/>Lièze, avait révolutionné l' monde médi¬<lb/><lb/>cal, l'monde cirurzical et même l' monde<lb/>oculistal pour les maladies des yeux des zens qui<lb/>ont du mal.</p>
+        <figure/>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.7"><lb/>Mais ca avait aussi révolutionné l'monde des affli-<lb/>zés. De tous les pays ils venaient se faire opérer, pot<lb/>d' fer blanc ! Z'étais d'une adresse extraordinair'mint<lb/>merveilleuse et de l' façon que j' faisais, l' guérison<lb/>elle allait touzours vite. Quand z' coupais les deux<lb/>zambes à une malheureux, z’étais sûr qu'au bout d'<lb/>quinze zours il aurait été sur ses pieds.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Donc, comme te comprinds avec certain'mint, m'<lb/>popularité elle était connue aux quat' coins d' la<lb/>boule qu'on appelle l' monde de l'univers.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.9"><lb/>Un zour, c'était en... ça, z' m'in rappelle plus, on</p>
+      </div>
+      <div type="article-continued" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.9">
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>C'était une Cinois, qu’il avait zamais v'nu en Bel-<lb/>zique, mais il avait appris dins s' pays un p’tit peu d'<lb/>Français, et, zustemint, moi z' connais tout’s les<lb/>nangues quand c' qu'on les parle en Français.</p>
+        <p><lb/>C'est vrai, sais-tu, nom de zo! Ze suis pas une</p>
+        <p><lb/>Ze reharde cet pauvre diable et puis, z' dis à lui :<lb/>Si qu' te veux, on va essayer d' vous guérir.</p>
+        <p><lb/>L' lind'muin, ze l' fais v'nir dins l' salle d'opérations<lb/>ousque z' venais de couper vingt-sept bras, dix-huit<lb/>zambes, quatorze pieds et des doigts et des mains<lb/>que ze m'en rappelle plus. Alors, ze dis à m' Cinois</p>
+        <p rend="labelled"><lb/>— Ah! non, ze veux pas, qu'il répond, ze veux</p>
+        <p><lb/>Ils sont dróles comme ça; les Cinois, mais ils sont</p>
+        <p><lb/>Alors, ze prinds m's outils, z'enlève ses yeux dehors<lb/>de son tête, ze les mets dans une plat d'arzent et ze<lb/>reharde : il y avait une p'titt' peau qui était poussée<lb/>au-dessus de çaque ceil et, sitôt qu' z'ai eu r'tiré c'<lb/>petitt' peau, z'aperçus des yeux admirablemint ado-<lb/>rables et claies comme de l' cristal de roce, pot d' fer<lb/>planc ! Ils me rehardaient avec un tendresse infiai,<lb/>Ah ! Ces yeus-là ils étaient vivants et ils ne demain-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Ze les remis donc avec délicatesse dins les trous<lb/>de l's orbitres d' min Cinois, puis z' lui fis bander ses</p>
+        <p><lb/>Le lind'main, d'vant tous les cirurziens, tous l's<lb/>oculistes, tous les minisires et même le roi Liopold,<lb/>nom de zo ! in personne, ze fis venir min malade<lb/>dans un salle grande... Ah ! 2' peux pas dire, mais</p>
+        <p><lb/>Alors, ze priai l' ministre de l' Destruction Publique<lb/>de r'tirer l' baindeau et l' ministre do l' Destruction</p>
+        <p><lb/>A cet momint, malgré l' calme que te m' connais,<lb/>min cœur faisait des batt'mints comme l' balancier<lb/>d'une horlos que; c'était l'seul bruit qu'on intindait<lb/><lb/>dans ce salle sitencieuse ousque personne n' disait</p>
+        <p><lb/>Mais voila qu' tout-a-coup l' Cinois il reharde<lb/>devant lui, et puis sur les côtés, et puis derrière, et<lb/>puis il met ses mains sur ses z’noux et il rit, pot d'<lb/>fer blanc ! comme un fou qui a perdu son tête.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Ze m'approce; il riait encore plus fort. Enfin, ze</p>
+        <p rend="labelled"><lb/>- Mais quoi c' que vous qu' t'as à rire, espèce</p>
+        <p rend="labelled"><lb/>— C'est tell'mint qu' t'es drole tertous, qu'il dit.<lb/>On m’avait bien dit qu' des Flaminds c'était drôle,<lb/>mais ze savais pas qu'ils marçaient sur leur tête. Ab!<lb/>Quand c' que z' vas être retourné, faudra que z' dise</p>
+        <p><lb/>Ze comprenais rien à ça, quand c' que subit'mint,</p>
+        <p ana="#zabanshenas_wln_0.6"><milestone unit="column" n="2"/><lb/>Ah ! n'y-a rien d'étonnant; c'est d' mon faute, z'ai</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>l' n'y-a qu'a défaire ses chabots et courir à pieds</p>
+        <p><lb/>C'est comme ça qu' pour lui tout l' monde il avait</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <figure type="decoration"/>
+        <p><lb/>ES Fiêtes d' Paques, malgré l' température,<lb/>nières. D'abord, l' samedi, les mariaches<lb/>n'ont point manqué, et j' vous assure qu'<lb/>cn etot curieux d' vir l's invirons de l'Mairie, oùl<lb/>tous l's invités étott'nt cachés-perdus ; l' preuve<lb/>ch'est qu'on n'a vu s'in aller avé les voitures d'eun<lb/>noce qui n'étot point l' leur. Espérons qu' tous cheuss'<lb/>qui ont fait ch' grand sacrifice s'ront heureux, et<lb/>cavaill'ront pou' l'honneur et l' prospérité française<lb/>L' Dimanche, l' Lundi, bielles journées aussi et les<lb/>sociétés ont pu s'in donner à cœur-joie, car à ch'<lb/>qu'i' parait qui s'a jué a Lille pus d'un wagon d'œufs<lb/>durs ; partout, dins les guinguettes et les tapis, les<lb/>jux ont été leu' train et j' n’os'ros même point dire<lb/>chin que d' ceriains in ont maingé, d' chés ués;<lb/>ch'est vrai qu' ch'a fait couler la bière, m' dijot un<lb/>de l' société des Lièvres. Cha n' m'étonne point,<lb/>surtout quand on avale soixante-quinze pots in eun<lb/></p>
+        <figure/>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Infin, rions, cantons, pindant ch' temps-là s'oblie<lb/>l' chagrin et l' temps s’in va tout d' même aussi vite<lb/>qu' les qu'vas des courses du Bos d' la Deûle. Là<lb/>aussi, on pout dire qu'i' n’y avot du monde et qu'<lb/>tout a bien réussi quoi qu' j'in intindos un qui dijot<lb/>in sortant : J' n'ai point en d' plaisi, i' n' n'a point<lb/>an seul qui a pris un billet d' parterre! In v'la un<lb/>qui aime bien sin prochain i' li faut deux tros gambes</p>
+        <p><lb/>L' retour étot magnitique aussi et on peut dire qu'i'<lb/>n' manquot point d' voitures, j'allos dire des carrettes,<lb/>Ah ch'est vrai que je n' me s'ros point trompé, car j'in<lb/>ai vu aussi. Point des carrettes à quiens, savez. Ni<lb/>des carrettes à bras. Nin, non, eun' bielle carrette à<lb/>Carette, tout in bambou et chinois'ries, ch' qui fait<lb/>croire qu'un d' chés jours on n' sara pus dins queu<lb/>pays nous sommes, car tout vient à l' mode des autes<lb/>pays. Ve tiez les nouvielles masons, ch'est l' même,<lb/>on dirot d'un côté l'Espagne, d' l'aute côté l'Hollande,<lb/>l' biau pays d' Cascaubois ; infin, cha fait du cang'-</p>
+        <p><lb/>Da reste, quand vous vodrez vir un n' séquoi d'<lb/>biau et du dernier goût, vous n’arez qu’à v'nir a<lb/>Tartagroboor admire, 1 Hotel de Ville et cheull' des</p>
+        <figure type="decoration"/>
+        <p><lb/>Min garchon m' raconte qu'à s'n école, pindant l'<lb/>leçon d' cathéchisme, l' professeur a d'maindé à sin<lb/>p'tit comarate d' côté, chin qu'i' fallot faire pou' s’</p>
+        <figure type="decoration"/>
+        <p><lb/>Lundi matin, d' bonne heure, min chochon Victor,<lb/>faijant l' tour de s' cour a vu v'nir à ses pieds eun<lb/>bielle fumelle de mouchon li déposer un œuf bien</p>
+        <figure type="table"/>
+        <lg ana="#zabanshenas_nrm_0.9">
+          <l><lb/>ch'est qu' je n' connos point eun couvelse</l>
+        </lg>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.3 #zabanshenas_nrm_0.8">
+        <p><lb/>OUR vir quèqu'un bien inflounié, i' fallot<lb/>sûr mint vir l' bielle-mère d' min voisin<lb/>Franços, dimanche passé, et pourtant, ch'est<lb/>eun' bonne femme que madaim Laplanche.</p>
+        <figure/>
+        <p><lb/>Ch'est vrai qu'i' faut dire aussi qu'il étot un d'mi<lb/>quart avant siept heures et qu' cheull' femme n’étot<lb/>incore qu'à mitan nettyée pour aller à l' messe et fair<lb/>ses dévotions; on passe tant d' temps, l' matin,</p>
+        <p><lb/>Avec cha qu' sin biau-garchon il est tout tendre<lb/>aussi ! Quand i'n'a point tros quat' grands g'nefs dins l'<lb/>vinte avant d' quemincher s' journée, il est pire que l'<lb/>diable, ch' capon d' bochu ! Et justemint, l' faut<lb/>croire que cha n'allot qu'à mitan bien ch' matin-la,<lb/>car i' faijot eun' mine, on arot dit un ours. Alors,<lb/>cha vous explique l' vie qu'i' faijot et l' tiête que<lb/>Pauline, s' bielle-mère, ou madaim' Laplanche, si</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>— Ah ! Vous n' s'rez point gêné de m' faire dev'nir<lb/>sotte ou de m' faire morir étique, allez, vous, del<lb/>façon qu' vous y allez ; dijot cheull' pauv' femme in<lb/>arringeant ses ch'veux. Si ch'est pour cha qu' vous<lb/>m'avez fait rester avec vous l' jour que vous avez<lb/>marié m' fille Henriette, vous aritt’s gramint mieux<lb/>fait de m' laicher tout seu' dins min p’tit guernier<lb/>qu' je r'grette, uch' que j'étos si heureusse quand<lb/>m'n homme i' vivot. Tandis qu’ichi, j' suis pire<lb/>qu’un quien au mitan d'un ju d' quilles. Mais l' bon</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.8"><lb/>— Vous in avez incore pour longtemps à m' faire<lb/>des esbrouffes comme cha, réplique Franços in grat-<lb/>tant à s' tiêto ? Vous fritt's gramint mieux d' vous<lb/>dépêcher, et d'aller querro min déjeuner avant d'<lb/>partir à l' messe ; et comme aujord'hui ch'est les<lb/>Pàques, vous m'acat'rez eun' bofte d' sardines.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Vous savez bien qu' ch'étot tout ch' qu'elle demain-<lb/>dot, cheull' femme, de s'in aller, car au déflnitif, i'</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_pica-1241_0.6">
+        <head><lb/>THOMAS BONNOSELLE ET DE S' FEMME</head>
+        <figure type="decoration"/>
+        <p><lb/>EL EXISTE dins l's invirons d' Bousbecques,<lb/>point lon d' Werwicq-Sud, un p'tit hameau<lb/>app'lé La Blandrisse ; n'y-arot p't-ête là tros<lb/>chints habitants, si l's animaux porrott'nt<lb/>compter, d'après l' récins'mint d' l'ainnée passée,<lb/>mais in r'tirant chés derniers, cha diminue l'<lb/>population des tros quarts. Ch'est là qu’habite<lb/>Thomas Bonnoselle, avé s' femme, s' biell'-mère<lb/>et ses tros infants, deux garchons et eun' fille, l'<lb/>dernière incore à l' totote, chin qui prouve qu'elle</p>
+        <p><lb/>Un n' séquoi qui vous étonn'ra peut-ête, mais<lb/>qui est pourtant l' vérité, ch'est que ch' l'homme<lb/>et cheull' femme n'ont jamais bougé d' leu villache<lb/>et n’ont, naturell'mint, ni l'un ni l'aute, jamais<lb/>voyagé in qu'min d' fier. l's n'y arott'nt peut-ête<lb/>même jamais été, si l' marrainne du P'tit Philippe,<lb/>l' pus vieux des infants, qu'elle vient de s' placher<lb/>nouviell'mint à Lille, comme servante, dins eun'<lb/>grande mason, n'arot écrit pou' l's inviter à v'nir<lb/>à la foire, uch' qu'i's verront des séquois à s'in<lb/>rapp'ler tout l' long d' leu' vie. T'nez, d'ailleurs,</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_ace_0.6"><lb/>Je mai la min à laplu me pourre voudir queu ge suit tan<lb/>bonne santai en cervisse dans un bonserre visse ousque g<lb/>peupa bougé telle man queu madam elle est défissile pourre<lb/>lé cervante mai cette une méson qu'on mange bien. Ge ma<lb/>bitut ge vous drez voirre mon fileulle dont àcquit gé étai ma<lb/>reine pourre lam brassé et vous ossi. Ge pérez vautre voi<lb/>iage ci vou venai vou meu fou raie plaie sir insi queu Louis<lb/>ai vautre petite Marianne qui a six mois et deux mie.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Ge vous ambrace deu tou mon queur. heures et</p>
+        <p rend="heading"><lb/>uat<lb/>rame au neu, mé cé pala.</p>
+        <p><lb/>Au r'chu d' cheull' lette (ch'étot l' première<lb/>qu'l' r'chevot d' puis qu'il étot au monde), Thomas<lb/>Bonnoselle n' savot quoi pinser, et s' femme,<lb/>Félicité, restot tout ébahie, car i's n' sav'nt point<lb/>lire ni l'un ni l'aute. Infin, grâce au maite d'école,<lb/>eune heure après i's appernott'nt chin qu'elle con-<lb/>t'not et, su'l' soir, ir's déci Ltnt à faire ch grand</p>
+        <p><lb/>Cha, ch'étot eune affaire que ch' voyache ; eune<lb/>affaire pus grande que nous autes pour partir in<lb/>Amérique. Malgré que l' temps n' manquot point,<lb/>puisqu'i's avottentr'chu l' lette l' mardi et qu'i's n<lb/>devoit'nt partir que l' Dimanche suivant, Félicité</p>
+        <p><lb/>Quand j' dis valisse, vous d'vez bien pinser que<lb/>j' veux dire sin painnier. Là-d'dins, i' fallot mette<lb/>des pichous et des loques pou' povoir r'canger ch'<lb/>petit; des tartinnes et un morciau d'lard pou<lb/>mainger dins cheull' grande ville ; infin, un tas</p>
+        <p><lb/>Comme de jusse, tout l'hameau savot qu' Félicité<lb/>et Thomas allott'nt faire un grand voyache.</p>
+        <p><lb/>V'là ch' fameux jour arrivé. A quatre heures<lb/>du matin, tout l' monde est sur pied, car i' faut<lb/>faire eune heure et d'mie d' quemin avant d' trouver<lb/>eun' gare. Thomas s'in va d'un bon cœeur ; Félicité<lb/>n'est point du même : tout in s'éloingnant, elle se<lb/>r'tourne toudis du côté de s' mason, comme pou<lb/>s' demainder si elle le r'verra. Les deux infants,<lb/>Philippe et Louis, sont fin joyeux et march'nt<lb/>derrière leu' père, qui porte l' painnier ; l' mère</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.9"><lb/>On arrive à cheull' gare. Là, l' brave homme a s'<lb/>première avinture: comme on veut li faire payer</p>
+      </div>
+    </body>
+  </text>
+</TEI>

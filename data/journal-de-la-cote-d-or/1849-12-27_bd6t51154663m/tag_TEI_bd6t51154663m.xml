@@ -1,0 +1,414 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51154663m</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1849-12-27">1849</date>
+          <idno type="ARK">bd6t51154663m</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51154663m</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_cat_0.7"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.1"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_na"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_lat_0.0"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.0 à moins de 0.1</catDesc></category><category xml:id="zabanshenas_lin_0.9"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_ltz_0.2"><catDesc>Langue « ltz » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.2"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_viva-1235_0.3"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.4"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wol_0.9"><catDesc>Langue « wol » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE POLATIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE,</p>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>position embarrassante et embarrassée qui rappelle le sort<lb/>malencontreux de l'âne de Buridan. L'assemblée reconnaît<lb/>qu'ils se sont bien baitus dans les journées de juin. Le gou¬<lb/>vernement rend hommage à leur dévouement; et cependant,<lb/>quand il s'agit de les récompenser, comme le voudrait la<lb/>proposition de M. de Clary, les plus graves difficultés se<lb/>présentent On ne peut leur être favorable sans nuire à d'au-<lb/>tres intérêts et sans manquer aux lois établies, et puis, par<lb/>une singularité bizarre, les gardes mobiles déplaisent par<lb/>un côté ou par un autre à toutes les fractions de l'assemblée.<lb/>La droite leur reproche in petto, ou du moins ne leur par-<lb/>donne pas facilement leur origine révolutionnaire. A ses<lb/><lb/>yeux, ce qui est sorti des barricades et a contribué au ren-<lb/>versement de la monarchie, ne rachètara pas facilement ce<lb/>péché originel. La Montagne garde rancune aux mobiles<lb/>pour la part qu'ils ont prise à la répression de la révolte de<lb/><lb/>juin 1848. Les socialistes sont convaincus quei, si la garde<lb/>mobile s'était jetée dans les rangs de l'insurrection, le géné-<lb/>ral Cavaignac et l'assemblée constituante n'auraient pas te-</p>
+        <p><lb/>pour la garde mobile, mais ils sont arrêtés par la loi sur<lb/>l'état des officiers et par celle sur l'avancement. Ils<lb/>craignent de mécontenter l'armée en donnant aux gardes<lb/>mobiles des grades qui ne pourraient leur être accorcés<lb/>ב</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p ana="#zabanshenas_fr_0.6"><lb/>get de 1850. Cette mesure était urgente, indispensable: aussi<lb/>la Montagne n'a-t-elle pas manqué de repousser la demande<lb/>du gouvernement, s’inquiétant peu de laisser en souffrance</p>
+        <p><lb/>sée cette fois encore à donner au pays la preuve évidente<lb/>de son inintelligence et de son manque absolu de patrio-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>me l'ennemi de celui qui la cultive. Il perçoit, dit-on, sans<lb/>travail, le fruit du travail d'autrai, et les admirables produc-<lb/>tions de la nature sont interdites à celui auquel sa part des<lb/></p>
+        <p><lb/>de haine n’a-t-il pas servi à exalter les passions de pau¬<lb/>vres gens qui, avec un peu de bon sens, peuvent si facile¬<lb/>ment y reconnaître une folie insensée, ou un piége crimi¬</p>
+        <p><lb/>La propriété, c'est le prix du travail, c'est le travail fait qui<lb/>serta rendre de nouveaux travaux plus productifs. Ce nou-<lb/>veautravail rend à l'ancien une part de la peine qu'il a prise</p>
+        <p><lb/>La terre est sans valeur la où elle n'est 'deco<lb/>pourvue de bâtiments, de routes, de débouchés, de cloes,</p>
+        <p><lb/>Mais que représente done entre les mains du propriétaire<lb/>ce travail accumulé? En d'autres termes, quelle part la<lb/>travail nouveau, facilité par celui qui l'a précédé, vient-il<lb/>lui rendre? Quelques chiflres à cet égard présentent des</p>
+        <p><lb/>térêt charitable et social qu'il y aurait à lui faciliter les<lb/>moyens de devenir propriétaire, on suppose naturellement<lb/>la plus petite propriété, celle à laquelle s'applique le tra¬<lb/>vail d'une famille, et qu'on peut fixer à un hectarede bonne<lb/>terre à peu pres. An ménage d'ouvrier rural est à l'aise s'il<lb/>possède un hectare et le cultive tout en faisant encore ail¬</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>férence y a-t-il entre celui qui en est propriétaire et celui qui<lb/>n'en serait que le locataire? Deux à trois journées de travai<lb/>par mois, suivant la qualité de la terre. Ce compte est facile<lb/>à faire. Le prix de la terre suit un peu celui de la journée du<lb/>travail. Trois journées à 1 fr. 50 cent. ou 4 fr. 50 cent., mul-<lb/>tipliées par douze mois, font 54 fr. C'est un prix très-élevé<lb/>pour presque toute la France. Deux journées feraient 36 fr.,<lb/>ce qui serait un prix beaucoup plus général; une journée<lb/>même ferait 18 fr. Dans la moiné de la France, les terres<lb/>-</p>
+        <p><lb/>Ainsi, pour une ou deux journées a navan par mois,<lb/>un ouvrier peut avoir ioutes les jouissances du propriétaire,</p>
+        <p><lb/>chal, sa journée a bien plus de valeur; il lui faut une por-<lb/>at te moinqdie enct au, et ces jpurdnúes peuvent etre données</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>seignement primaire, tel qu'il a été amendé par le conseil<lb/>d'Etat, à qui l'assemblée nationale l'avait renvoyé dans sa</p>
+        <p><lb/>comme il l'était dans le projet de la commission. La révocation<lb/>céc que par des ordonnances individuelles délibérées en conseil<lb/>des ministres. Les membres élus par leurs collègues, archevèques,<lb/>membres de l'Institut, conseillers d'Etat, membres de la cour de<lb/>cassation, etc., seront renouvelés par tiers tous les deux ans. Le<lb/>conseil supérieur devra compter quinze membres au moins pour<lb/>prononcer sur les matières dont le jugement lui est soumis en</p>
+        <p><lb/>dans chaque département. Il a rétabli une académie par ressort<lb/>de cour d'appel. Il y en aura donc 27, comme avant le décret de<lb/>M. Vaulabelle; mais il y aura une académie de plus toutes les fois<lb/>que le ressort de l'académie renfermera plus de trois départe-<lb/>ments. Il y aura un conseil académique par académie: le recteur<lb/>en sera le président. Le conseil sera formé à peu près comme il<lb/>l'est actuellement; il comprendrait de plus trois membres de l'en-<lb/>seignement privé et un membre, par chaque département du res-<lb/>sort de l'académie, élu par le conseil général, dans son sein ou</p>
+        <p><lb/>ciale qu'exigeaient en effet les conditions particulières où la capi¬<lb/>tale est placée. L'inspection de l'instruction publique est confiée<lb/>aux inspecteurs généraux, aux inspecteurs d’académie, aux ins-<lb/>pecteurs de l'instruction primaire, aux comités départementaux<lb/>et aux comités cantonaux ou à leurs délégués pour l'instruction<lb/>primaire. Les inspecteurs généraux devront avoir le grade de li¬<lb/>cencié et cinq années d'exercice au moins dans les fonctions qui<lb/>ries différentes. Il y aura, par département, un inspecteur de l'ins-</p>
+        <p><lb/>sur la moralité, l'hygiène et la salubrité. L'inspection pourra por-<lb/>ter aussi sur l'enseignement; mais, dans ce cas, elle n'aura pour<lb/>but que de vérifier si l'enseignement est contraire à la morale, à<lb/>la constitution et aux lois. Tout chef d'établissement qui aura,<lb/>deux fois dans l'année, refusé de se soumettre à l'inspection, sera<lb/>exposé à voir son établissement fermé, sur la plainte adressée par<lb/>cerne l'enseignement primaire, les changements proposés par le</p>
+        <p><lb/>gouvernement et celui de la commission, a été fort étendu. Outre<lb/>les matières qui y sont habituellement et nécessairement com-<lb/>prises, il pourra renfermer encore l'arithmétique appliquée aux<lb/>opérations pratiques, les éléments de l'histoire et de la géogra¬<lb/>phie, des notions des sciences physiques, d'agriculture, d'indus-<lb/>vrie, d'hygiène, l'arpentage, le dessin linéaire, le chant et la gym¬<lb/></p>
+        <p><lb/>Les autorités préposées àl'instruction primaire er les n<lb/>mité de département et le comité cantonal, sans compter lesin<lb/></p>
+        <p><lb/>du président du tribunal civil, du procureur de la République,<lb/>ment désigné par le ministre, et enfin, de l'inspecteur, qui sera<lb/>secrétaire. Il se réunira au moins une fois par mois, et adressera<lb/>un rapport aunuel sur l'état de l'instruction primaire. Il donnera</p>
+        <p><lb/>département déterminera le nombre des membres qui le doivent<lb/>nation. Le sous-préfet et le sous-inspecteur de l'arrondissement<lb/>ont droit de convoquer le comité cantonal quand ils le jugent con¬</p>
+        <p><lb/>la surveillance lui est spécialement confiée. Le curé et le pasteur<lb/><lb/>seront chargés particulièrement de surveiller l'enscignement relies</p>
+        <p><lb/>tout grand propriétaire a besoin de travaux de plantations,<lb/>de clôture, d'irrigations, à cette époque de l'année ou le<lb/>travail de la culture est suspendu. Ce travail, qu'il le de-<lb/>mande à ses ouvriers habitnels, auxquels il aura donné à<lb/>toyer à long terme quelques hectares dont le prix lui sera<lb/>ainsi payé. Pour l'un comme pour l'autre, ce sera tout bé-<lb/>nefice. Pour la société, elle pourrait y trouver la paix, en<lb/>fortifiant les liens qui unissent toutes les classes de la</p>
+        <ab><lb/>DENIS DENOIST D'ASY,</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>13 et 14 de ce mois. M. le général de Castelbajac est nomme<lb/>envoyé extraordinaire et ministre plénipotentiaire auprès<lb/>de S. M. l'empereur de Russie, en remplacement de M. le</p>
+        <p><lb/>potentiaire près S. M. le roi de Wurtemberg, est nommé en<lb/>la même qualité auprès de S. M. l'empereur d'Autriche, en</p>
+        <p><lb/>M. de Persiguy e nommé envosé exiraordinaire et mi¬<lb/>particulière, et il y aura dans chaque arrondissement un comité</p>
+        <p><lb/>de capacité ou le diplome d'un grade universitaire. La commis-<lb/>sion d'examen chargée d'accorder les brevets de capacité sera</p>
+        <p><lb/>sur l'avis du comité de département, aux aspirants qui justifient<lb/>avoir enseigné d'une manière satisfaisante, durant trois ans au<lb/>moins, dans les écoles publiques ou privées, autorisées à recevoir</p>
+        <p><lb/><lb/>octeur et de l'avis du comité départemental. Le préfet dressera,<lb/>sur la proposition des inspecteurs, la liste des candidats qui, rem-<lb/>plissant toutes les conditions exigées, peuvent être nommés, et la</p>
+        <p><lb/>et pourra choisir, soit parmi les laïques, soit parmi les membres<lb/>des associations religieuses vouées à l'enseignement et reconnues<lb/>par l'Etat, pourvu qu'ils remplissent les conditions légales. Le<lb/>préfet, qui nomme les instituteurs, pourra les révoquer aussi, de</p>
+        <p><lb/>ni industrielle; il ne pourra accepter de fonctions salariées sans<lb/>l'autorisation du préfet, sur l'avis de l'inspecteur et du comité<lb/>départemental. L'instituteur révoqué ne pourra point exercer,<lb/>pendant trois ans, dans la même commune. La suspension provi¬<lb/>soire peut être prononcée par le maire, le sous-préfet, l'inspec-<lb/></p>
+        <p><lb/>où les stagiaires seront autorisés, soit par les écoles normales<lb/>primaires qu'avait détruites le projet de la commission, et que le<lb/>conseil d'Etat propose de maintenir. Un réglement d'administra-<lb/>tion publique fixera tout ce qui concerne les écoles des, stagiaires<lb/></p>
+        <p><lb/>conseil munieipal de</p>
+        <p><lb/>netion gi<lb/>dressée par le maire, sur l'avis du conseil municipal, et arrêtée</p>
+        <p><lb/>Le traitement des instituteurs sera au moins de 600 francs, le<lb/>traitement fixe de 200 fr. sera complété jusqu'à cette somme par<lb/>la rétribution scolaire et la subvention de l'Etat. — La rétribution<lb/>sera mensuelle. Elle sera fixée par le préfet, de l'avis du conseil<lb/>municipal et du comite cantonal; elle pourra être rendue annuelle,<lb/>et la perception en proauira les remises ordinaires aux receveurs.<lb/>de retraite et une caisse de secours pour les instituteurs. — Le<lb/>projet du conseil d'Etat contient un chapitre spécial pour les<lb/>écoles de filles et les salles d'asile, qui sont aujourd'hui placées<lb/>sous le régime de simples ordonnances; pour les écoles d'adultes<lb/>et d'apprentis, ete. Les salles d'asile seront réglées par un décret</p>
+        <p><lb/>d'État s'éloigne un peu moins de celui du gouvernement et de la<lb/>commission. – Pour élever un établissement d'instruction secon¬<lb/>daire, il laudra qu'on ait fait cinq ans de stage, et qu'on présente le<lb/>diplome de bachelier ès lettres ou un brevet de capacité délivré<lb/>par un jury spécial nommé par M. le ministre dans chaque dépar-<lb/>tement, sur la présentation du recteur. Ce jury sera composé de<lb/>sept membres. — Les certificats d'études seraient abolis, et cette<lb/><lb/>mesure, qu'a déjà sanctionnée un décret du président de la Répu¬</p>
+        <p><lb/>seraient maintenues; mais on ne pourrait en établir de nouvelles<lb/>sans l'autorisation du gouvernement. — Les directeurs seraient</p>
+        <p><lb/>L'enseignement des colléges communaux serait déterminé par<lb/>le ministre en conseil supérieur, sur la proposition du conseli<lb/>municipal et sur l'avis du conseil académique, suivant les besoins<lb/>ou les usages des localités.—Le ministre ne pourrait retirer l'em¬<lb/>ploi à aucun professeur ou régent sans l'avis de la section perma-<lb/>nente. Les conditions de stage seraient déterminées par un règle-<lb/>ment d'administration publique. – Le ministre en conseil supé-<lb/>rieur désignerait les livres permis faux établissements publics et</p>
+        <p><lb/>ves particulièrement aux récompenses que peuvent recevoir les<lb/>instituteurs primaires.—Pour ce qui concerne l'enseignement su-<lb/>périeur, le conseil supérieur de l'instruction publique conserve-<lb/>rait les attributions du conseil actuel de l'Université, jusqu'à ce<lb/>nistre plénipotentiaire en mission extraordinaire auprès de</p>
+        <pb facs="0002.xml"/>
+        <p ana="#zabanshenas_frp_0.6"><lb/>potentiaire près de son A. R. le grand duc de Bade, est nom<lb/>mé en la même qualité auprès de S.M. le roi de Wurtem-</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Madrid, est nommé en voyé extraordinaire et ministre pléni-</p>
+        <p><lb/>Veuillot une lettre curieuse du maréchal Bugeaud, dans la-<lb/>quelle l'illustre homme de guerre expose, avec son bon<lb/>sens et sa franchise ordinaires, une des principales plaies<lb/>de notre société, une des causes les plus actives des enva-<lb/>hissements du socialisme. Cette lettre n'ayant encore été<lb/>publiée dans aucun journal, nous croyons utile de la repro-</p>
+        <p rend="labelled"><lb/>pu lutter contre la folie et les mauvaises passions prêchées dans<lb/>les clubs, dans la presse, et surtont dans les cabarets et les ban-<lb/>quets. C'est une épidémie enragée. Je prévoyais cette réaction.<lb/>n n'a pas su profiter des circonstances pour la prévenir. Le<lb/><lb/>toujours, a été molle, égoïste, imprévoyante et lâche. Elle méri-<lb/>être punie de son apathie, honteuse sous tous les rapports. Les<lb/>vainqueurs seront également punis, et une autre réaction ne tar-<lb/>dera pas à se faire, si, comme je le crains fort, les rouges et les</p>
+        <p rend="labelled"><lb/>intitulée: Les Conclusions du Socialisme. Pourquoi ne me l'avez-</p>
+        <p rend="labelled"><lb/>pas encore du salut de mon pays. Quoique moins religieux que<lb/>vous, j'ai foi dans la Providence. Si nous sommes minorité, nons<lb/>aurons plus beau jeu qu'auparavant pour faire de la propagande;</p>
+        <p rend="labelled"><lb/>rieusement à la raison. Les campagnes, faisant mal leurs affaires,<lb/>autre situation; que les grains, le vin, les bestiaux et toutes les<lb/>denrées se vendraient mieux. Elles verront le contraire, et elles</p>
+        <p rend="labelled"><lb/>huit petits départements qui avoisinent Lyon Croiriez-vous que<lb/>les rues les plus commerçantes de la seconde ville du royanme<lb/>ont voté pour les socialistes? Cela vous étonnera. En voicila cause,<lb/>elle est bien triste, car elle prouve une démoralisation profonde<lb/>de tout point. Les négociants et les marchands de ces rues, par<lb/>suite de la secousse de février, sont très-mal dans leurs affaires:<lb/>ils doivent beaucoup ; ils espèrent qu'un bouleversement les dis-<lb/>pensera de payer leurs dettes, et leur permettra de faillir avec<lb/>mes qui ont fait ce calcul, un industriel très-habile, qui a refait<lb/>cinq ou six fois sa fortune, à force de talent et d'activité. Il s'était<lb/>toujours montré ami de l'ordre, et il s'est présenté chez moi, dans<lb/>les premiers jours de mon arrivéc, pour me féliciter, avec tout le<lb/>mondé, de l'attitude que j'avais prise. Eh bien! il vient d'employer<lb/>toute son influence, qui est grande, à faire voter pour la républi-<lb/>que ronge et socialiste: c'est que, une sixième ou septième fois,</p>
+        <p rend="labelled"><lb/>de la raison, et appuyons-nous sur la constitution et le préside<lb/></p>
+        <p ana="#zabanshenas_lin_0.9"><lb/>pas été perdus. Les hommes qui, dans la politique, la litté-<lb/>rature, la science, représentent avec le plus de distinction<lb/>et d'influence les grands intérêts d'ordre et d'améliorations<lb/>productives, ont voulu tenter de lutter contre la propagande<lb/>socialiste. Le Messager de la Semaine, publié par ce<lb/>comité, contient sur la religion, la politique, la littérature,<lb/>les arts, les sciences, l'agriculture, des articles souvent si-<lb/>gnés par les noms les plus illustres, et destinés à combattre<lb/>les fausses et mensongères idées du socialisme, les moyens<lb/><lb/>de réaliser utilement les améliorations les plus favorables<lb/>aux classes laborieuses. Le prix de cette revue (8 fr. par an(</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>nouveile, qui a comblé de joie la population romaine, à été<lb/>affichée sur tous les murs de la ville. Le monde chrétien</p>
+        <p><lb/>vernement une confiance absolue, et que c'était la cause de<lb/>son hésitation. On cite de lui, à cet égard, le mot suivant:<lb/>M. Baraguay-d'Hilliers lui disait: « Le gouvernement<lb/>français vous garantit...– Et qui me garantira le gouver-<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <p><lb/>pauvres n'a rien négligé pour rendre cette fête brillante et<lb/>productive. Un double orchestre, un éclairage splendile,<lb/>tout porte à croire que cette soirée, toujours fixée au samedi</p>
+        <p><lb/>nouvelle aux personnes que MM. les commissaires n'au-<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>quait anjourd'hui mercredi, à 9 heures du matin, 3 degrés</p>
+        <p rend="labelled"><lb/>tion publique et des cultes, a décidé que l'époque et l'objet<lb/>du concours qui devait s'ouvrir le 1^er mai prochain devant<lb/>la faculté de droit de Dijon, seraient ultérieurement déter-</p>
+        <p rend="labelled"><lb/>bestiaux de boucherie, institué à Lyon, aura lieu, en 1850,<lb/><lb/>sur le marché de cette ville, à la même époque que par le</p>
+        <p><lb/>veurs qui présenteront des janimaux lau conconts, devront<lb/>ê re rendus, avec leurs bestiaux, a Lyon, le lundi saint, à 8<lb/>heures du matin au plus tard, afin de les faire inscrire par</p>
+        <p><lb/>vés à Lyon des la veille, pour faciliter les opérations pré-</p>
+        <p rend="labelled"><lb/>de Beaune, qui devait avoir lien le 21 décembre, a été ren¬</p>
+        <p rend="labelled"><lb/>chantaient et colportaient, sans autorisation, sur la place</p>
+        <p><lb/>correctionnellement, et quatre individus, qui s'étaient fait le<lb/>plus remarquer dans les groupes, ont été traduits devant le<lb/>tribunal de simple police. Le siége du ministère public était<lb/>craint de se constituer le défenseur des prévenus, et de blâ-<lb/>mer, en pleine audience, la gendarmerie d'avoir exécuté la</p>
+        <p><lb/>prenons qu'il a été suspendu de ses fonctions par un arrêté</p>
+        <p rend="labelled"><lb/>noyé dans la Saône, à Chalon-sur Saône. Il est de taille<lb/>moyenne, ayant une cicatrice au-dessous de l'œil droit, vêtu<lb/>d'un habit-veste et d'un pantalon de même drap, couleur mar-<lb/>liers et bas, un bandage d'hernie; linge marqué à la lettre<lb/>B. Il a sur lui une clef d'armoire, une tabatière en zinc, sur<lb/>laquelle est un Napoléon en relief, des lunettes dans un étui</p>
+        <p><lb/>donner sur ce malheureux vieillard, sontinstamment priées<lb/>de les adresser à M. Bonnamy. sellier à Beaune (Còte-d'Or)</p>
+        <p><lb/>soient moins nombreux: car les spéculateurs, qui doivent<lb/>naturellement chercher à payer moins cher, ont reçu plus<lb/>d'offres. Au demeurant, les blés continuent de se payer de<lb/>17 à 18 50, selon la qualité et la provenance, et les avoines<lb/>de 1075 à 11 50. Il semble qu'il y ait un peu plus de de-<lb/>man les sur ces derniè es. Si le vent du nord, qui a succédé</p>
+        <p rend="labelled"><lb/>nommé Antoine Détang, a été trouvé pendu, à l'aide de son<lb/>monchoir de poche, aux barreaux de la porte de sa cellule.<lb/>Ce misérable, qui venait d'être condamné par la cour d'as-<lb/>sises à 15 ans de travaux forcés, comme coupable d'assassi-<lb/>nat, avait refusé de prendre son repas au retour de l'au-<lb/>dience, disant qu'il ne voulait plus manger, qu'il se laisserait<lb/>mourir de faim. A dix heures du soir, il avait été visité par<lb/><lb/>le gardien-chef, qui l'avait trouvé profondément endormi,<lb/>et le lendemain à 6 heures du matin, ce n'était plus qu'un<lb/></p>
+        <p><lb/>ration, la commune de Demigny, où il exerçait la profes¬</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>décembre: Le 13 décembre, un étranger nommé Marchal<lb/>descendit à Tonnerre, chez Benjamin Bourgeois, aubergiste.<lb/>Il déclara être de Chalon. Après avoir très-bien dîné, Mar-<lb/>chal demande une chambre, un bon feu, et prie l'aubergiste<lb/>de ne pas le déranger avant le len lem in neuf heures. Bien-<lb/>tôt après on entendit une forte détonation; les époux Bour-<lb/>geois crurent qu'il s'agissait d'un souhait de fête à l'un de<lb/>leurs voisins, eline s'en préoccupèrent pas davantage. Le<lb/>len demain matin, à l'heurejdite. (M. Benjamin monte chez le<lb/>voyageur; il n'ent pas plutôt ouvert la porte de la chambre<lb/>que ce dernier occupait, qu'un spectacle affreux frappe sa<lb/>vue. Marchal était dans la position d'un homme assis; la<lb/>tête, détachée du reste du corps, était horriblement fracassée;<lb/><lb/>la mâchoire, le nez, les yeux, le crâne, tout était dispersé; la<lb/>cervelle tapissait les murs! On découvrit un écrit dans le-<lb/>quel ce malheureux confessait ses torts. On assure que dans<lb/>cette lettre it dénonce ses complices. Un autre billet jconte-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p rend="labelled"><lb/>nistre des finances vous a fait connaitre sa ferme volonté de ré-<lb/>primer toutes les menées hostiles au gouvernement que pour-<lb/>raient se permettre des agents placés sous ses ordres. Il m’appar¬<lb/>tient de signaler particulièr ment aux employés des postes les</p>
+        <p rend="labelled"><lb/>ruraux, doivent rester étrangers à toutes les menées des partis. Ce-<lb/>pendant j'ai appris, qu'au mépris des injonctions si formelles de<lb/>ma circulaire no 10, du 22 avril dernier, quelques-uns d'entre<lb/>eux se permettent de colporter des imprimés qui n'ont point pas-<lb/>sé par les bureaux de poste; déjà ceux qui m'ont été signalés, ont<lb/>attiré sur eux la juste sévérité de l'administration; elle est bien<lb/>résolue à ne pas conserver dans son sein des hommes qui trahis-<lb/>sent ainsi doublement sa confiance, d'un coté en abusant de leur<lb/>caractère public pour exercer une influence coupable, d'un autre<lb/>côté en frustrant les droits du trésor, par le transport d'imprimés</p>
+        <p rend="labelled"><lb/>s ma cireulaire no 10, dont</p>
+        <p rend="labelled"><lb/>beaucoup de facteurs de distribuer des calendriers; l'administra-<lb/>tion continue à autoriser, par exception, cette distribution. mais<lb/>j'y mets la condition formelle que ce seront de simples calendriers<lb/>contenant exclusivement les mois, les jours et les indications as-<lb/>tronomiques; la distribution de toute autre publication leur est</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>assurer la plus stricte obéissance à ces prescriptions; si elles<lb/>étaient méconnues, vous vondriez bien en donner immédiatement</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <p><lb/>4e bataillon dans le 1^er régiment de la légion étrangère, pour rece-<lb/>voir une partie des hommes de la garde nationale mobile de Pa-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>M. le ministre de la guerre: M. le général Lebreton tourne la<lb/>liffiuté ; iuntr s ctit pas. Que propose-t-il l'ajournemen</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>l'impôt des boissons n'était pas possible (tout le monde au<lb/>fond est d'accord à cet égard), puisqu'une enquête doit être<lb/>ouverte sur la question de savoir s'il sera conservé, changé<lb/>ou modifié, n'était-il pas plus simple, au lieu de douze jours<lb/>de débats où l'on a plus cherché l'agitation que la lumière<lb/>de voter immédiatement sur cette question préjudicielle?<lb/>C'était du temps, du bavardage et 500,000 francs d'épar-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>auquel on a donné le nom de mois napoléonien, compre-<lb/>nait plusieurs des anniversaires les plus importants. parmi<lb/>ceux qui se rattachent à l'histoire de l'empereur et de sa</p>
+        <p><lb/>Wesiphalie. – 2 décembre 1804, couronnement et sacre de<lb/>décembre 1808, Napoléon entre à Madrid. – 10 décembre<lb/>1848, élection du président actuel de la République. – 13<lb/>15. décembre 1840, arrivée des cendres de l'empereur aux<lb/>Invalides. — 16 décembre 1809, divorce de Napoléon avec<lb/>Joséphine. — 18 décembre 1812, Napoléon rentre à Paris,<lb/>à son retour de Moscou. — 23 décembre 1806. Napoléon<lb/>bat les Russes à Garnovo. — 24 décembre 1800, explosion</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>vembre dernier, un épouvantable désastre est survenu.<lb/>Le magnifique bateau à vapeur le Louisiana quittait la le¬<lb/>vée, à destination de Saint-Louis, à l'instant même où les<lb/>steamers Storm et Boston arrivaient du haut du fleuve. Les<lb/>bâtiments étaient côte à côte, tous les trois combles de pas-<lb/>i<lb/>sagers, lorsque tout-à coup une effroyable explosion a llieu<lb/>à bord du Louisiana; les deux chaudières venaient d'écla-<lb/>ter Le bateau a été littéralement broyé en morceaux; les<lb/><lb/>deux autres ont été fortement endommagés, et 1,200 person-</p>
+        <p><lb/>désespérée qui glaça tout le monde d'horreur, et lorsque la<lb/>fumée et la vapeur commencèrent à se dissiper, la scène du<lb/>désastre offrit unspectacle impossible à décrire.Les bâtiments<lb/>en lambeaux, la lutte des malheureux près de se noyer, le<lb/>râle des mourant:, paralysèrent un instant tout le monde.<lb/>Des membres humains étaient épars dans toutes les direc-<lb/>tions, et la levée était jonchée de cadavres défigurés et de</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>Falloux à Nice y avait été l'occasion de démonstrations indécentes<lb/>de la part des ronges de cette vilte. Mieux renseignés aujourd'hui,<lb/>nous pouvons affirmer que toute cette histoire n'était qu'un con-<lb/>te; qu'il paraît vrai que cinq patriotes s'étaient en effet réunis en con<lb/>ciliabule pour organiser une démonstration pacifique et populaire,<lb/>mais qu'après avoir vu les témoignages de respect et de considé-<lb/>ration avec lesquels M. de Falloux a été universellement accacilli<lb/>C'est l'intention de ces honnêtes gens qui, passant pour le fait aux<lb/>yeux de leurs amis des Basses-Alpes, a vraisemblablement servi de</p>
+        <pb facs="0003.xml"/>
+        <fw type="runningTitle"><lb/>Journal de la Côte-d'Or.</fw>
+        <ab><milestone unit="column" n="3"/><lb/>Une Cour et un petit Jardin avec allée de Gray, n° 17, à M. Lefoulet fils, qui l'habite;</ab>
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.4">
+        <head><lb/>Située à Dijon, rue Chandronnerie, n^o 8,</head>
+        <p><lb/>Le samedi 29 décembre 1849, à midi, en l'é-</p>
+        <p><lb/>D’un rez-de-chaussée, formant de vastes<lb/>magasins; d'un premier étage, de greniers,</p>
+        <p><lb/>dronnerie, au midi les héritiers Tarnier, au<lb/>levant M. Vaspard, et au couchant le sieur</p>
+        <p><lb/>avoué, rue Chaudronnerie, n^o 3; et, pour<lb/>tous renseignements, soit à lui, soit à M. Co-<lb/>quet, avoué, place Saint-Michel, n° 27; soit terme.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>TERRES ET VIGNES<lb/>Situées sur le finage de Dijon, près Belle-<lb/>M. Ségur d'Aguesseau descend tranquillement de la tribune.</ab>
+        <ab type="head"><lb/>Etude de Mo PERREAU, notaire à Dijon,</ab>
+        <p><lb/>Le samedi 12 janvier 1849, heure de mi,<lb/>à Dijon, en l'étude et par le ministère de M</p>
+        <p rend="labelled"><lb/>Art. 1er. Es Saunières, 1 hectare 2 ares 85</p>
+        <p rend="labelled"><lb/>S'adresser, pour voir les vignes, au sieur<lb/>Lapuange Roma, vineron à Bellevue; et, le dimanche 30 décembre 1849, à midi.</p>
+        <p><lb/>M. Mauguin: Je regarde l'ingratitude comme la plus mauvaise</p>
+        <p><lb/>l'amendement du général Lebreton en le modifian</p>
+        <p><lb/>M. F. de Lasteyrie, membre de la commission, combat l'amen-</p>
+        <p><lb/>M. le général Tartas propose c un amendement. M. V<lb/>combat l'amendement de M. le général Lebreton.<lb/>.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>MM. Clary, (d'Hautpoul, Ferdinand Barrot, Delarochejacquelin.</p>
+        <p><lb/>L'Assemblee, consultée, renvoie toutes les propositions à la<lb/>M. Ch. Lagrange a la parole pour des interpellations au minis-</p>
+        <p rend="labelled"><lb/>tre de l'intérieur. Dans la première partie de mon discours, je<lb/>vous parlerai de la position des blessés de février... Vous savez les<lb/>services qu'ils ont rendus à la France.... (Oh! oh!) à la liberté....<lb/>(Oh! oh!) La France a acclamé la République de février.</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Estancelin: La France l'a subie.. (Clameurs à gauche; à</p>
+        <p rend="labelled"><lb/>M. le président: M. Estancelin, vous n'avez pas le droit d'inter-</p>
+        <p rend="labelled"><lb/>M. Ch. Lagrange: Des récompenses ont été promises. Depuis<lb/>deux ans elles sont attendues. Je demande qu'on fasse, pour les<lb/>combattants de février, ce qu'on a fait pour les combattants de</p>
+        <p><lb/>Je laisse maintenant les combattants de février pour recom-<lb/>mander les blessés, les veuves et les orphelins des braves qui ont<lb/>succombé. Depuis neuf mois on les fait attendre. Les secours qui</p>
+        <p rend="labelled"><lb/>M. Estancelin: Je demande la parole sur le rappel à l'ordre. M.<lb/>Louis Blanc, dans une des dernières livraisons de l'ouvrage pé-<lb/>riodique qu'il publie, dit lui-même que la France a subi la Répu-<lb/>blique avec stupeur... J'ai eru pouvoir dire de même. Quant aux<lb/>paroles qui m'ont été adressées par M. Lagrange, je réponds que<lb/>je ne reçois de leçon de personne. Ailleurs, s'il l'entend ainsi....</p>
+        <p rend="labelled"><lb/>M. le Ministre de l'intérieur déclare qu'il a distribué, en faveur<lb/>des combattants, des blessés, des veuves et des orphelins de fé-<lb/>vrier, toutes les sommes qui ont été mises à sa disposition par la<lb/>constituante et la législative. Les blessés ont été euvoyés aux eaux<lb/>thermales aux frais du gouvernement; des secours ont été dis-<lb/>tribués; quant aux veuves et aux orphelins, ils sont en petit</p>
+        <p rend="labelled"><lb/>M. Ségur d'Aguesseau: Dût la Montagne se soulever encore<lb/>contre moi, je n'abandonnerai les intéréts sacrés que j'ai embras-<lb/>sés. La République acclamée le 4 mai, n'a aucun rapport avec la<lb/>République du 24 février. Ceux qui ont fondé celle-ci auraient<lb/>voulu le succès de l'attentat du 15 mai. (Clameurs à gauche.)</p>
+        <p><lb/>Ce sont eux qui ont fait les journées de juin... (Nouvelles cla-</p>
+        <p rend="labelled"><lb/>Je déclare que mon intention est de réserver tonte entière le<lb/>cause des militaires qui seuls, au 24 février, ont défendu l'ordre<lb/>et les lois (clameurs à gauche); qui seuls ont mérité une récom-<lb/><lb/>pense nationale. (Nouvelles clameurs à gauche.)</p>
+        <p rend="labelled"><lb/>M. Ch. Lagrange: M. d'Aguesseau a dit que ceux qui avaient<lb/>fait la révolution de février étaient les ennemis les plus acharnés<lb/>de la République vraie et de la constitution... Il est dit dans le<lb/><lb/>reglement que les représentants qui adressent des injures à leur</p>
+        <p rend="labelled"><lb/>M. d'Aguesseau: Je déclare qu'il n'y a rien de personnel à<milestone unit="column" n="2"/><lb/>pour tous autres renseignement, audit notaire</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <ab><lb/>Un autre corps de bâtiment en aile sur la M^e Chevalier, notaire, chargé de la vente.</ab>
+        <ab type="head"><lb/>Etude de M^e ROUGET, notaire à Dijon, rue Etude de M^e VIRELY, notaire à Dijon, rue savoir:</ab>
+        <p rend="structured"><lb/>En l'étude et par le ministère de M^e Virely, le</p>
+        <p><lb/>Cette Maison se compose d'un corps de bâ-</p>
+        <p><lb/>Et un troisième corps de Bâtiment au fond</p>
+        <p><lb/><lb/>2,000 fr. et 1,600 fr. à placer à rente via-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_viva-1235_0.3">
+        <ab><lb/>Etude de M^e CHEVALIER, notaire à Dijon,</ab>
+        <p><lb/>La quatrième, rue Chancelier-Lhôpital,</p>
+        <p><lb/>de Gray, no 1,</p>
+        <p><lb/>En l'étude et par le ministère de Me Cheva-<lb/>lier, notaire à Dijon, place des Cordeliers, 3,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><lb/>M. F. Barrot réfute toutes les assertions de M. Lagrange.<lb/>M. Desmousseaux de Ginré interpelle M. le ministre de l'inté<lb/>rieur sur l'affaire du tombeau de l'empereur. On sait que le pro-<lb/>jet de loi à ce sujet a été retiré au moment même où le rapport</ab>
+        <ab type="head"><lb/>CORRESPONDANCE PARTICULIERE.</ab>
+        <p><lb/>L'anique nuit de noël, si célèbre chez nos ancêtres, n est plus<lb/>connue à Paris que par les souvenirs de ceux qui ont vécu sous<lb/>la restauration. On sait qu'à partir de 1830, la messe de minuit a<lb/>été supprimée. Maintenant il n'y a plus de réveillon.</p>
+        <p rend="labelled"><lb/>-Nous craignons hien que les débats irritants qui ont eu lieu<lb/>hier à l'assemblée à l'occasion des crédits employés au monument<lb/>de l'Empereur aux Invalides, n'amènent une rupture entre les<lb/>deux grands partis de l'ordre qui jusqu'à présent ont, par leur<lb/>union, tenu le socialisme en échec. A Dieu ne plaise que nous<lb/>ayons la pensée d'établir un bill de complaisance ou de compli-<lb/>cité aux dilapidateurs, s'il y en a. Mais il nous semble que la com-<lb/>mission et le rapporteur, M. de Luy nes, auraient du montrer plus<lb/>d'égard à M. Duchâte, surtout quand M. Duchâtel n'a pas été mis<lb/>en demeure de s’expliquer. S'il y a rancune légitimiste contre<lb/>l'ancien ministre de Louis-Philippe, le moment est assez mal<lb/>choisi. Les socialistes nous guettent; nous sommes à la veille de<lb/>l'élection des trente; si on se divise, le triomphe des ennemis de</p>
+        <p rend="labelled"><lb/>Anjourd hu, iau passage de l0péra, le 500, qui avait fermé<lb/>hier au parquet à 91 95, était, à 2 heures, à 92 25.<lb/>est intolérable. Ils sont traités comme des malfaiteurs. Je suis con<lb/>eu que parmi eux il est des innocents... (Oh! oh!) On les<lb/>Nraite comme des voleurs, des repris de justice... (Eh bien!)<lb/>Comme des assassins, enfin!.. (Eh bien!) J'en connais un bie<lb/>petit nombre... Mais j'ai des certificats qui attestent que parmi<lb/>les 400 qu'on a gardés comme repris de justice, il y a de bons</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>A l'ép que où je demandais l'amnistie g' nérale, M. le généra<lb/>Lamoricière avait reconon lui-même qu'il y avait d'honnêtes ou¬<lb/>vriers parmi ceux qu'on a gardés. Ne fût-il qu'un innocent parmi</p>
+        <p><lb/>tion ont expié le crime de juin. Il n'y a plus de raison de les-</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>ne tou-<lb/>jours, l'hilarité de l'Assemblée, l'ordre du jour est adopté.</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>vement MM.F. Barrot, Deluynes, legénéral Fabvie, Disaory, c.</p>
+        <p><lb/>L'Assemblée décide que le rapport sera imprimé; elle décide<lb/>également, au milieu d'une vive agitation, que l'opinion de la mi¬</p>
+        <figure type="decoration"/>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.2">
+        <p><lb/>a pour dépendances un grand clos en nat</p>
+        <p><lb/>1^o Celle place d'Armes, à M. Mermilliod,</p>
+        <p><lb/>cent, no 15, à M. Jablonski, rue Verrerie,</p>
+        <p rend="labelled"><lb/>3o Celle rue de la Préfecture, n^o 108, au</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Et, pour tous les renseignements, audit</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>Etude de Me DURANDEAU, successeur de</p>
+        <p><lb/>Le dimanche 30 décembre 1849, à midi, en</p>
+        <ab type="head"><lb/>Maison et Terrain</ab>
+        <p><lb/>Situés à Dijon, faubourg d'Ouche, près le<lb/>pont de Larrey, à l'angle de la route de Cor¬</p>
+        <p><lb/>Cette proprété se compose de deux mai-M^o Gatiois, motairo</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.1">
+        <figure type="table"/>
+        <p><lb/>Le cours des bœeufs s'est légèrement amélioré; quelques bœufs</p>
+        <p><lb/>Les veaux se traitaient de 45 c. à 60 e. le demi-kilog., suivant</p>
+        <p><lb/>Le cours moyen des moutons était de 57 e. à 58 c. le demi-kil.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lat_0.0">
+        <p rend="styled"><lb/>MARCHANOISES. — Huile de .50<lb/></p>
+        <list>
+          <item>Espria. pee et courant du mois, 58 fr. 50 c.</item>
+        </list>
+        <figure type="table"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>Les journaux du Havre sont remplis de détails intéressants con¬<lb/>cernant le départ de soixante travailleurs, sur le navire le Jacque<lb/>Laffitte, pour la Californie, qui vient d'être opéré par la société</p>
+        <p><lb/>Aucune expédition n'avait encore été faite dans des conditions<lb/>aussi heureuses. Les actionnaires et les travailleurs doivent se fé¬<lb/>liciter de s'être adressés à elle: ces derniers viennent, par la lettre<lb/>suivante, d’exprimer leur reconneissance à M. Hochgesangt, di-</p>
+        <p><lb/>Les associés-travailleurs de la Californienne quitteraient avec<lb/>peine la France, s'ils partaient sans vous exprimer leur reconnais¬<lb/>sance pour les soins que vous aves apportés à l'organisation de la<lb/>société et ceux dont vous avez entouré leur départ, et les vœux<lb/>qu’ils forment pour la réussite d'une entreprise à laquelle vous<lb/>aurez si largement contribué. Comptez sur notre concours et notre<lb/>onion pour assurer, dans la proportion de nos forces, un succès<lb/></p>
+        <p><lb/>Recevez, monsieur le directeur, P'assurance de notre estime et<lb/>de notre confance.—Signé : Duport jeune, Grassat, Brizevin,<lb/>pert, délégués des travailleurs, partant sur le navire le Jacques</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p rend="styled"><lb/>Le dimanche 30 décembre 1849, à midi, à Di-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>boutique, deux chambres et cuisine au rez-<lb/>de-chaussée, avec petite cour, caves et gre-</p>
+        <p><lb/>Me Gallois, notaire, avec lequel on pourrait<lb/>saiter avant le jour fixé pour l'adjudication.<lb/></p>
+        <ab><lb/>En l'étude et par le ministère de M^e Gallois,</ab>
+        <ab type="head"><lb/>Située à Dijon, rue Notre-Dame, no 20,</ab>
+        <p><lb/>Elle se compose de plusieurs logements au<lb/>rez-de-chaussée, même répétition au premier<lb/>étage, avec mansardes, caves, greniers, écu-<lb/>De longs termes pourront être accordés sons d'habitation, un grand magasin, deux<lb/>autres plus petits, chambre à four et lieux<lb/>d’aisance; un grand terrain propre à bâtir, et<lb/>cour devant el derrière les bâtiments, et d’un<lb/>jardin. Elle a quatre entrées de portes co-<lb/>chères, et elle est close de murs de toutes</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Par sa position et son étendue, elle est pro-</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>M. Soyer, qui l'habite, et, pour tous rensei-<lb/>gnements, à Mo Morel, avoué, rue Berbisey, 6,<lb/>et à M^e Durandeau, notaire, dépositaire du</p>
+        <pb facs="0004.xml"/>
+        <ab><milestone unit="column" n="3"/><lb/>La compagnie délivre des actions contre des</ab>
+        <fw type="runningTitle"><lb/>Journal de la Côte-d'Or.</fw>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head><lb/>Etudes de Me PERREAU et VERROLLOT,</head>
+        <p><lb/>quinze lots, au gré des amateurs, le samedi<lb/>29 décembre 1849, heure de midi, à Dijon,<lb/>par le ministère de M^es Perreau et Verrollot,<lb/>notaires en ladite ville, en l'étude dudit M^e</p>
+        <p><lb/>constructions, est desservie par trois grandes<lb/>cours et un fort beau jardin. Elle comprend<lb/></p>
+        <p><lb/>Par son étendue, elle peut servir à plusiems<lb/>grands établissements industriels, indépen-<lb/>dants les uns des autres, avec de très-beaux<lb/>jardins; dans le cas de division en quinze lots,<lb/>cette propriété offre aux constructeurs des</p>
+        <p><lb/>S'adresser, pour visiter la propriété, à M.<lb/>Violle père, qui l'habite, et, pour tous rensei¬<lb/>gnements, à M^e Perreau, dépositaire du cahier</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head ana="#swadesh-fr_pica-1241_0.7"><lb/>Etude de M^o PETITJEAN, notaire à Dijon,</head>
+        <p rend="labelled"><lb/>En l'étude et par le ministère de M^e Petitjean,</p>
+        <ab type="head"><lb/>Situées sur le territoire de Dijon, désignées</ab>
+        <p ana="#swadesh-fr_pica-1241_0.7"><lb/>Savoir: 1^o Aux Crais-de-Pouilly, 51 ares<lb/>42 centiares, joignant de nord M. Boutreux,<lb/>de midi M. Guillemin et M. Cabel, de levant<lb/>le chemin de Bellefond, et de couchant M.</p>
+        <p rend="labelled"><lb/>2^° Aux Charmes-de Pouilly, 34 ares 28 cen-<lb/>tiares, joignant de levant M. Bélorgé et la<lb/>veuve Garnier, de couchant les terres de la<lb/>ferme de M. Régnault, de nord M. Gar-<lb/>nier, et de midi les terres de ladite ferme.<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>la ferme de Lamotte, territoire de Messigny.</p>
+        <p><lb/>ou à M. Marion, à Dijon, rue Porte-d'Ouche,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <head><lb/>Etude de M^e BELIME, notaire à Vitteaux.</head>
+        <head><lb/>Le dimanche 13 janvier 1850, à une heure</head>
+        <p><lb/>Cette propriété, appelée le Moulin-Lévé-<lb/>que, est située à Vitteaux, au centre même<lb/>de la ville, sur la grande route de Dijon à<lb/>Paris. Elle se compose d'un moulin à blé à<lb/>deux tournants mis en mouvement par une<lb/>seule roue, propre à moudre pour le com¬<lb/>merce, avec bluterie à chand et bluterie à<lb/>froid; d'une huilerie et d'un battoir également<lb/>mus par l'eau; d’un lavoir pour les moutons;<lb/>de vastes bâtiments d'habitation, d'exploita-<lb/>tion et d’hébergeage; et de deux grands ver-<lb/>gers parfaitement clos et d’un excellent rap¬<lb/>port. Le tout s'amodierait facilement plus de<lb/></p>
+        <p><lb/>S'adresser, pour les renseignements, soit à<lb/>M. Chantemède, propriétaire du moulin; soit<lb/>audit M^e Belime, avec lesquels on pourra<lb/>traiter à l'amiable avant le jour fixé pour les demi, de race Tarbes.</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>DÉPARTS 0 MINES 'OR CALIFORNIE,</p>
+        <p><lb/>Le premier départ, de soixante travailleurs, organisés en Association mutuelle, vient d'avoir lieu, du Havre, sur le navire le Jacques Laf-<lb/>fitte, du port de sept cents tonneaux, sous le commandement du capitaine Casper.–Cette expédition, organisée par les soins de la société la<lb/>Californienne, et dont les bénétices seront partagés entre ses actionnaires et ses travailleurs, a emporté dix machines à amalgamation, per-<lb/>ectionnées, pour le lavage de l'or payées 28,000 fr.; cinq cornues en fonte pour la distillation, trente creusets avec leurs fourneaux, des<lb/>ingotières, sondes, outils de menuisèrie, charpenterie, mines, serrurerie; un matériel considérable d'exploitation, une grande quantité de<lb/>vivres et de provisions. Les travilleurs sont partis pour la Californie avec les membres de l'administration<lb/>MM. Gaillard, anc. maire de St.-Grégoire (Charente- MM. Fournier, de Nîmes (Gard), sous-ingénieur;</p>
+        <p rend="styled"><lb/>D'après dés hases consciencieusement établies, une action de cent francs doit, chaque année, rapporter un bénéfice égal à son</p>
+        <p rend="styled"><lb/>es les compagnies anglaises et françaises qui soit<lb/>propriétaire de terrains aurifères en Californie.</p>
+        <p><lb/>rent ux actitatiaires sédentaires eur part entière</p>
+        <p><lb/>Des voyageurs arrivés récemment de la Cali-</p>
+        <p><milestone unit="column" n="2"/><lb/>De 100 travailleurs chacun, qui vont avoir lieu, l'un d'Anvers, - et l'autre du Havre, sur<lb/>le navire le Grétry, du port de 600 tonneaux, affrété par la compagnie la Californienne, rue de</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p rend="styled"><lb/>Vente de Propriètés, de Fonds de commer-</p>
+        <p><lb/>chaque arrondissement et dans chaque can-</p>
+        <p><lb/>dre dans la société un intérêt au moins égal à</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>autre huitième payable en un billet à trois<lb/>mois, et le reste sera prélevé sur les appoin¬</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_viva-1235_0.9">
+        <p rend="labelled"><lb/>ETUDE DE NOTAIR ́,e<lb/>Franc, chef-lieu de canton, arrondissement<lb/>de Tonnerre. S'adresser à M^me veuve Bijard.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_ltz_0.2">
+        <p rend="styled"><lb/>D'Erard, Pape, Blondel, Hatzenbuler, Jel-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_frp_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p rend="styled"><lb/>Rue Piron, n^° 20, prés la place Saint-Jean,</p>
+        <p><lb/>rez-de-chaussée, est composé d'une boutique,<lb/>d’une arrière-boutique, et de deux magasins à<lb/>la suite, dont la superficie est de 174 mètres;<lb/>il est propre à tous genres de commerce.</p>
+        <p><lb/>étage; il est composé de six pièces, aisances et</p>
+        <p><lb/>quatre roues, possédant lout ce qui constitue<lb/>une bonne et commode voiture, six places,<lb/>siége de derrière fermé par un vasistas, la<lb/>voie, légèreté, etc., etc., à 500 fr. au-dessous</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <ab><lb/>ABEILLES.—14 paniers A VENDRE, à Etude deM^e MOLLAND, avoué à Dijon, rue</ab>
+        <p rend="labelled"><lb/>un JOLI CHEVAL hongre, à deux fins, de<lb/>taille moyenne, robe noire, âgé de six aus et</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>des criées du tribunal civil de Dijon, le jeudi<lb/>27 décembre 1849, heure de une après midi,<lb/>tunes de quatre à cinq eent mille francs, en quel-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>equitter comptant neuf ou donze actions de cent<lb/>francs, qui servent à leur passage; ils doivent</p>
+        <p><lb/>S'adresser à M. CH. HOCHGESANGT. directeur général de la compagnie la Californienne, rue de Trévise, 44. Paris.</p>
+        <note>
+          <p rend="styled"><milestone unit="column" n="4"/><lb/>DIJON, IMPRIMERIE DE DOUILLIER, RUE DES GODRANS, 41.</p>
+        </note>
+        <p rend="heading"><milestone unit="column" n="5"/><lb/>La compagnie la Californienne est la seule de tou-, fornie, et actuellement a Paris, ont réalisé des for- marchandises propres à l'exportation; ellese char-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <ab><milestone unit="column" n="6"/><lb/>Mise à prix, cent vingt-cinq fr., ci 125 fr.<lb/>Mise à prix, cent quatre-vingt-quatre francs</ab>
+        <ab type="head"><lb/>Etudes de M^es COQUET, avoué à Dijon, et<lb/>E.SAGLIER, avoué à Châtillon-sur-Seine.</ab>
+        <p rend="styled"><lb/>Situés sur le finage de Vanvey, canton et ar-</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>L'adjudication aura lieu à Vanvey, au do-<lb/>et par le ministère de M^e Noël, notaire, le</p>
+        <p><lb/>Cette vente a été ordonnée par jugement<lb/>sur requête rendu par le tribunal civil de<lb/>première instance de Dijon le 31 août 1848,</p>
+        <p><lb/>épouse en secondes noces de M. Pierre Clé-<lb/>ment, boucher, demeurant ensemble à Recey¬<lb/>sur-Ource, et dudit sieur Clément: agissant<lb/>ladite dame, en qualité de tutrice, et son mari<lb/>comme cotuteur, de François-Philippe-Arthur<lb/><lb/>Laignelet, enfant mineur issu du premier ma¬<lb/>riage de Mme Clément avec François Laigne-</p>
+        <p><lb/>pour eux, Me Coquet, avoué près le tribunal<lb/>civil de première instance de Dijon, y demeu¬<lb/>rant, place Saint-Michel, et Me Saglier, avoué<lb/>près le tribunal civil de première instance de<lb/>Châtillon-sur-Seine, y demeurant, rue au</p>
+        <p><lb/>En conséquence, il sera procédé à la vente<lb/>des immeubles ci-après désignés, aux jour,<lb/>lieu et heure ci-dessus indiqués, par le minis-<lb/>tère de Me Noël, notaire à Vanvey, commis<lb/>par le jugement prédaté, à l'extinction des<lb/>feux, au plus offrant et dernier enchérisseur,<lb/><lb/>en détail et sur les mises à prix fixées par le¬<lb/>dit jugement; en présence de M. Pierre Lai-<lb/>gnelet, négociant, demeurant à Dijon, subrogé<lb/>tuteur dudit mineur, où lui dûment appelé.</p>
+        <p><lb/>vey, 20 ares 20 centiares de terre, tenant d’un<lb/>côté à Alexis Aubertot, d'autre à un contour,<lb/>d'un bout à François Aubertot, d'autre à un</p>
+        <p rend="labelled"><lb/>2.Es Fagots, 9 ares 60 centiares, tenant d'un<lb/>côté à Tilquin, d'autre aux bois communaux,</p>
+        <p rend="labelled"><lb/>tiares, tenant d'un côté au chemin de Villotte,<lb/>d'autre à celui du fourneau de Maisey, d'un<lb/>bout au sieur Tilquin, d’autre à Pauldresse.</p>
+        <p rend="labelled"><lb/>4. En Champ-Loison, 21 ares, tenant d’un<lb/>côté à Degrond-Fondard, d'autre à Lemoine<lb/>et Logerot, d'un bout au Chemin-Haut, et d'au¬</p>
+        <p><lb/>5. Es Laumes, 7 ares 20 centiares, faisant<lb/><lb/>crosse, tenant d'un côté à Rigollot, d'autre à<lb/>Petit-Armand, d'un bout à des aboutissants,</p>
+        <p><lb/>Mise à prix, trois cent vingt-quatre francs,</p>
+        <p><lb/>tenant d’un côté à Quinet, d’autre à la veuve<lb/>Laignelet, d'un bout à Gravinot-Voullemier,</p>
+        <p><lb/>7. Au bas du Champ-Loison, 7 ares 30 cen¬</p>
+        <p rend="labelled"><lb/>tiares, tenant d'un côté à Louis Brissebarre,<lb/>d'autre à Petit-Armand, d'un bout au même,</p>
+        <p><lb/>tiares en friche, tenant d'un côté et d'un bout<lb/>aux bois communaux, d’'autre à Jean Roi¬</p>
+        <p rend="labelled"><lb/>nant d'un côté à Alexis Aubertot, d'autre à<lb/>Petit-Armand, d'un bout aux fausses rivières,</p>
+        <p><lb/>Mise à prix, quarante-cinq francs, ci 45 fr.<lb/>10. En Champ-de-1 Homme-Mort, 6 ares<lb/>70 centiares, tenant d'un côté à Matthieu Pous-</p>
+        <p><lb/>Mise à prix, quarante-six francs cinquante</p>
+        <p><lb/>Degrond, d'autre à Quincy, d'un bout à une<lb/></p>
+        <p><lb/>Mise à prix, quatre-vingt-neuf francs ving!¬</p>
+        <p><lb/>12. Au Champ-de-l'Homme-Mort, 18 ares<lb/>50 centiares, tenant d'un côté à Robert, d'au¬<lb/>tre à Bricot-Gommier, d'un bout à Degrond-</p>
+        <p><lb/>Mise à prix, trente-cinq francs, ci 35 fr.<lb/>tenant d'un côté à Jean Roignot, d'autre aux<lb/>héritiers Bricot, d'un bout aux fausses ri-</p>
+        <p><lb/>tenant d'un côté à Rigollot, d'un bout au che-<lb/>min des Prés-Hauts, d'autre aux fausses ri-<lb/></p>
+        <p ana="#zabanshenas_wol_0.9"><lb/>Mise à prix, soixante-douze francs, ci 72 fr.</p>
+        <p><lb/>tiares, tenant d'un côté aux héritiers Buretey,<lb/>d'autre à Nicolas Verdin, d'un bout à un con¬</p>
+        <p ana="#zabanshenas_wol_0.9"><lb/>Mise à prix, quarante francs, ci 40 fr.</p>
+        <p><lb/>16. Es-Còtes-Saint-Phal, 20 ares 30 centia-<lb/>res, tenant d'un côté et d'un bout aux héri-</p>
+        <p><lb/>17. Eu Champ Rabot, 13 ares 20 centiares,<lb/>tenant d'un côté à Chamey, d’autre à Brisse-</p>
+        <p><lb/>18, Proche la Terrasse et Puisoires, 10 ares<lb/>20 centiares, tenant d'un côté à Hippolyte</p>
+        <p ana="#zabanshenas_cat_0.7"><lb/>19. Es-lautes-Farces, 16 ares, tenant d'un</p>
+        <p rend="labelled" ana="#zabanshenas_wol_0.9"><lb/>Mise à prix, dix-neuf francs, ci 19 fr.</p>
+        <p rend="labelled"><lb/>20. En Forêt, 21 ares, tenant d’un côté a<lb/></p>
+        <p><lb/>2 fr. 50</p>
+        <p rend="labelled"><lb/>21. Es Parties, 12 ares 10 centiares, <lb/>crosse, tenant d'un côté à Hudelot, d'antre</p>
+        <p><lb/>Mise à prix, deux cent soixante-dix francs,</p>
+        <p rend="labelled"><lb/>22. Es Trousselles, 4 ares 35 centiares, te-<lb/>nant d'un côté à Quinet, d'autre à Rigollot,</p>
+        <p rend="labelled"><lb/>nant d'un côté à Rigollot, d'autre à Lemoine.</p>
+        <ab><lb/>MM. Van Combrugghe, de Gand (Belgique), comp-</ab>
+        <p rend="styled"><lb/>d'embarquement)</p>
+        <p rend="styled"><lb/>fices de la première expedition, devant être arrêtée</p>
+      </div>
+    </body>
+  </text>
+</TEI>

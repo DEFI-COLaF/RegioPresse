@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511707082</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-07-05">1862</date>
+          <idno type="ARK">bd6t511707082</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511707082</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Samedi 5 Juillet 1862</fw>
+        <ab ana="#zabanshenas_wln_0.8"><milestone unit="column" n="2"/><lb/>me, et a ́gre éal pertenement muet-</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ourna</p>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire Commerciale et Industrielle</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARIS, JEUDIS ET SAMEDIS.</p>
+        <ab><lb/>tecaire.</ab>
+        <p rend="heading"><lb/>ADMINISTRATION ET RÉDACTION PLACE DU PALAIS, 2, A DUON.<lb/>Les Bureaux sont ouverts pos les jours de 8 à 5 heure</p>
+        <p rend="styled"><lb/>Tout ce qui concerne 'Administrollo et la Rédsein do éiro adresś frane ̀M. Charles NOELLAT.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>Germanique et Française; il exprime si bien<lb/>nos propres vues, que nous avons cru de-<lb/>voir nous dispenser de publier la seconde<lb/>partie de notre travail sur la question. En<lb/>cédant la place à un écrivain aussi autorisé<lb/>que M. Neffizer, nos lecteurs n'auront rien</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>sion sur les affaires du Mexique. Mais est-ce bier<lb/>bre a écouté et applaudi: mais elle était dans<lb/>l'impaissance alcolue de donner une expression</p>
+        <figure type="decoration"/>
+        <p><lb/>ment sévère, que si l'on pouvait aller au¬<lb/>delà des strictes injonctions édictées par le<lb/>texte même de la loi, toute interprétation<lb/>deviendrait une aggravation de pénalité,<lb/>et l'arbitraire se substituerait à la légalité.<lb/>Cette réflexion nous est suggérée par l'ar-<lb/>ticle que publiait hier le Temps, au sujet de<lb/>la situation faite à quelques-uns de nos con-<lb/>frères de la presse parisienne. Cette feuille.<lb/>par l'organe de M. Clément Duvernois.<lb/>nal des Villes et des Campagnes, paraissant<lb/>trois fois par semoine, n'avait pu obtenit<lb/>Nautorisation de devenir quotidien. Le<lb/>décret de 1852 ne s'applique pas aux chan,<lb/>gements qui peuvent survenir dans la pé<lb/>riodicité d'un journal ; cette périodicité<lb/>du gérant, par une simple déclaration faite<lb/>devant l'autorité compétente, en vertu de<lb/>l'article 6 de la loi du 18 juillet 1828 qui<lb/>règle la matière. Dans ces dernières an¬<lb/>nées, plusieurs feuilles de province ont pu<lb/>augmenter leur périodicité, sans autorisa-<lb/>tion préalable, par une simple déclaration<lb/>faite au secrétariat de la préfecture de leur<lb/>département. Or, comme nous ne saurions<lb/>admettre que l'on ne permit pas à Paris ce<lb/>qui existe dans les départements, nous at-<lb/>le journel des vile et de Copee<lb/><lb/>e de toute obscurié. M. Billanit a rappel</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>sances pendant la durée des négociations. Aucune<lb/>des trois ne répugasit à un changement de régime<lb/>nationaux n'y étaient point subordonaées: ces<lb/>ligne et devaient étre obtenus, en tont état de<lb/>fusque dans l'intéricur. Quant au changement de<lb/>Eridemenent, ainsi que l'a fait observer M. Jules<lb/>Favre, le gourernément français avait été mos<lb/><lb/>terait pas à rapparition des foroes alliées sur le<lb/>geroit contre lui à la simple vue do notre drapeau.<lb/>tant que si cette nation épuisée ne trouvait plus</p>
+        <p><lb/>sions à rearerser Jusrez et à faire parler le</p>
+        <p><lb/>devant l'élu de la majorité qu'ils auront à produir<lb/>gouvernement ne trouve le moyen d'interdire au<lb/>nous ne dirons pas une nouvelle force.<lb/>mais une dernière illusion, dans les ré-<lb/>contes manifestations du pape et des évé-<lb/>ques. S'appuyant sur ces deux manifestes,<lb/>plein d'une haine aveugle contre les ten-<lb/>dances généreuses dè notre époque, les<lb/>avocats du passé, les défenscurs du pape-<lb/>roi, les professcurs de l'obscurantisme.<lb/>lancent contre nous l'anathèmé et nous<lb/>accusent de vouloir remplacer le droit par<lb/>la force brute, la justice par l'arbitraire,</p>
+        <p><lb/>ples, de nous stigmatiser en retournant<lb/>contre nous, comme une arme terrible,<lb/>le nom de révolutionnaires dont nous<lb/>nous glorifions, et il est, nous devons le<lb/>croire, bon nombre d'abonnés de la Ga-<lb/>zette et de l'Union qui se font de nous et<lb/>de nos confrères la méme idée que les vieil-<lb/>les femmes et les enfants de cortains can-<lb/>tons catholiques se font des protestants,<lb/>qu'ils se représentent avec de grands veux<lb/>éraillés, de longues dents et des oncles</p>
+        <p><lb/>Révolution, dont on cherche à faire un<lb/>épouvantail. La Révolution domine le<lb/>monde. Rion n'est stable; tout est sujet a<lb/>dhaagement, et surtout chez l'homme qui<lb/>a reçu le germe d'un développement in-<lb/>défini. L'immobilité répugne à la nature,<lb/><lb/>et nos adversaires sont eux. mèmes des ré-</p>
+        <p><lb/>unes s'accomplissent suivant les lois nor<lb/>males de l'humanité ; elles consistent à mar<lb/><lb/>cher en avant, en fécondant le terrain par¬<lb/><lb/>couru, à faire du progrès réalisé un mar-<lb/>che-pied pour attcindre un progrès nou-<lb/>veau. Ce sont là les révolutions naturelles<lb/>celles qui murissent la société et ses desti-<lb/>nées, celles qui font vivre les peuples, ét<lb/>nous sommes les hommes de ces révolu-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>sont les révolutions en arrière, celles qui<lb/>ont pour but de combattre les droits de<lb/>tous pour éterniser les priviléges de quel-<lb/>ques-uns, et de faire remonter violemment<lb/>à l'humanité le cours des temps, afin de<lb/>l'immobiliser ensuite dans le cerele étroit<lb/>Honoré, engcffrat les deux laquais, appla-<lb/>tit le cocher poudré, pulvérisat l'attelage,<lb/>anéantit tout le monde enfin, — excepte<lb/>lui et cette fée mignonne qu'il emporterait<lb/>de petites dents fines, d'une transparence<lb/>laiteuse et séparées comme les perles d'un</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Guérac avait fait sentinelle pendant trois<lb/>heures; il le contempla donc et l'eût con-<lb/>templé sans se plaindre jusqu'à la consom<lb/>mation des siècles. L'infortuné ne se blasait<lb/>pas sur ce point de vue; depuis deux mois<lb/>il se le procurait ainsi quotidiennement, par<lb/>le soleil ou la brume, par vent, pluie ou<lb/>gréle. C'était naif, chevaleresque et malsain,<lb/>mais c'était de l'amour, et à Dicu ne plaise</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>vraient en gémissant, et la voiture s'en-<lb/>fonçait sous la voûte et la douce vision</p>
+        <p><lb/>Tout à coup, Raoul surprit un incident</p>
+        <p><lb/>rière, regarda si nul ne l'observait et, rou-<lb/>gissante, émue, interdite, elle adressa un<lb/>signe mystérieux à un possant qui la saluait</p>
+        <p><lb/>homme s'cnivra d'extase ; des vagues de<lb/>flamme déferlèrent contre son cœur ; l'ad-<lb/>miration, les désirs, le désespoir, l'appré<lb/>hendèrent à la gorge et l'étouffèrent à de¬<lb/>mi... le désespoir surtout ! Hélas ! Raoul<lb/>n'était-il pas un inconnu pour cette ex¬<lb/>quise créature?... l'avait-elle seulement<lb/>remarqué ?... soupconnait-elle seulement<lb/>qu'il y eût, quelque part, sur le globe, un<lb/>gentilbomme intitulé Raoul Guérac de la</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>rut dans l'hôtel ; les portes se refermèrent<lb/>à grand bruit, et Raoul se réveilla immo-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>après, il volait sur les traces de ce compé-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>blanches de jalousie, il le suivit d'abord<lb/>pour étudier sa démarche ; puis, mena-<lb/>cant et terrible, il gagna du terrain et se<lb/>retourna pour scruter sa physionomie et</p>
+        <p rend="labelled"><lb/>sans reproche, c'était au moins la centième<lb/>en deux mois), oh! vingt ans de ma vie</p>
+        <p><lb/>r rien. Elle souriait toujours. N'est ce tremblement de terre engloutit la rue Saint-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>attaquent la Révolution avec un redouble¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><milestone unit="column" n="3"/><lb/>parapluie volumineux, un gilet de couleur<lb/>violente, une chaine d'or à son gousset,<lb/>une épingle d'or à sa cravate, des boutons<lb/>d'or à ses manchettes et des bagues d'or à<lb/>ses dix doigts. Il transpirait abondamment,<lb/>comme il convient à un bomme gros et<lb/>court, et s'épongeait avec un mouchoir plus</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>d'ailleurs, il possédait quarante einq ans,</p>
+        <p rend="labelled"><lb/>s'est troublée !... Qu'a-t-elle de commur</p>
+        <p><lb/>ble, choisissant ses pavés, flânant aux<lb/>vitrines, examinant les jolies filles d'un<lb/>air paterne et les laiderons d'un air indul-<lb/>gent. A quinze pas à la ronde, il sentait le</p>
+        <p rend="labelled"><lb/>Je suis jeune et beau, élégant et svelte.<lb/>spirituel et fat ; pour réussir en amour.<lb/>que me manque-t-il ?... Rien. Et j'idolàtre<lb/>une femme, et j'épuiserais mon sang pour<lb/>baiser le cordon de sa bottine !... mais je<lb/>ne lui ai pas été présenté ; donc, elle ne<lb/>sait pas si j'existe! En revanche, voici un<lb/>animal hideux, grossier, vulgaire, ridicu-<lb/>Or, le quidam n'avait pas de physiono. lement vétu, évidemment stupide, qui joue dience</p>
+        <ab ana="#zabanshenas_frp_0.8"><lb/>ouce gallica.b.f/Biblioteque hato<milestone unit="column" n="4"/><lb/>ua róle dans sa vie et qui, en la saluant,<lb/>la fait rougir et frissonner! Est ce juste, co-</ab>
+        <p><lb/>qui n'en poursuivit pas moins sa route, le</p>
+        <p rend="labelled"><lb/>l'ami de cet idiot! On ne cache rien à un<lb/>ami ; celui-là me raconterait le passé, le<lb/>présent, les rèves, les caprices, le carac-<lb/><lb/>tère de madame de Logel ; il servirait de<lb/>marchepied à mon amour ; il me présente-<lb/>rait à elle, enfin ! O destinée !... pourquoi<lb/>ne m'as tu pas fait l'ami de cet imbéci¬</p>
+        <p><lb/>am dans le sillage du bienheureux pie</p>
+        <p><lb/>a son tour, déreloppe les extravagances.<lb/>Sachez, en outre, que Raoul était naturel-<lb/>lement un peu fou. Par degrés, son front<lb/>se dérida, s'illumina, resplendit. Il poussa</p>
+        <p rend="labelled"><lb/>de devenir son ami ?... Rien. Deven</p>
+        <p rend="labelled"><lb/>lion de pardons... Seriez-vous assez bien-<lb/>veillant pour m'octroyer une minute d'au-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

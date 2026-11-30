@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72836463</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-05-08">1875</date>
+          <idno type="ARK">bpt6k72836463</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72836463</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>37e Année.— No 36.</fw>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <dateline><lb/>8 Mai 1875</dateline>
+        <ab><milestone unit="column" n="3"/><lb/>Tout ce qui concerne l'Administration du Journal<lb/>Mortaix (ville).. 112 fr. 6 fr.<lb/>doit être adressé à M. ENASENE. directeur-Géran</ab>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>UN NUMÉRO 10 CENTIMES</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Lcho<lb/>orlaix</p>
+        <p rend="heading"><lb/>JOURNAL POLITIQUE</p>
+        <p rend="styled"><lb/>Les Abonnements partent des 1e et 15 de chaque mois. — On reçoit les Annonces chez MM. HAvAs, LAPFITE, BULLIER et 6e, Place de la Bourse, 8, à Paris.</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Tout ce qui concerne la Rédaction du Journal<lb/>doit être sdressé à M. X.UIZEL., Rédacteur en chef,</p>
+        <p rend="styled"><lb/>suivants, équivaudra à un EL</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <head><lb/>Moriaix, le 8 Mai 187s</head>
+        <p><lb/>La question des élections au Sénat<lb/>est à l'ordre du jour et la plus impor¬<lb/>tante du moment. Comme on le sait,<lb/>les délégués des Conseils municipaux<lb/>y doivent jouer un rôle prépondé-<lb/>rant, par leur nombre; aussi les mu-<lb/>nicipalités, celles des moindres com-<lb/>munes, comme celles des plus<lb/>grandes, doivent-elles s'en préoceu-</p>
+        <p><lb/>Nous appelons leur attention sur<lb/>les réflexions suivantes que publie le<lb/>Temps sur le choix qu'elles auront à<lb/>faire, dans un délai assez rapproché</p>
+        <p><lb/>Dans le discours si remarquable et s<lb/>sensé qu'il a adressé aux électeurs de Belle-<lb/>ville, M. Gambetta s'est préoccupé de l'in<lb/>convénient, peut-être passager, mais en ce<lb/>moment incontestable, qu'il y aurait à choi-<lb/>sir comme delégué sénatorial le maire de<lb/>la commune. En effet, le maire est aujour-<lb/>d'hni nommé par le gouvernement; il re-<lb/>présente donc le gouvernemen non la com-<lb/>mune, et il votera non pas suivant les intérêts<lb/>et les sentiments de la commune, mais sui-<lb/>vant les indications de son supérieur hiérar<lb/>chique, le préfet. De là résulte une véritable<lb/>incompatibilité entre la fonetion et le man¬<lb/>dat : le maire ne saurait être à la fois l'homme<lb/>du gouvernement qu'il sert comme le gou<lb/>vernement veut étre servi, et l'homme de<lb/>la commune qu'il doit représenter comme<lb/>elle entend être représentée; la confusion<lb/><lb/>est naturelle, nécessaire quand il s'agie<lb/>d'administration; bien mieux, c'est cette<lb/>confusion méme qui caractérise, qui spe<lb/>cialise le rôle du maire dans la commune et<lb/>dans l'Etat; mais ici, c'est la commune,<lb/>non le gouvernement, qui est en jeu, c'est<lb/><lb/>commune qui doit figurer, delibérer et vo-<lb/>ter au chef-lieu par Forgane d'un delégue<lb/>élu à cet effet, et s'il était permis en poli-<lb/>tique de pousser un argument à bout, on<lb/>pourrait dire que même le maire choisi par<lb/>le conseil municipal, quand les lois d'ex-<lb/>ception auront pris fin, fera encore un assez<lb/>mauvais candidat : d'abord il lui serait trop<lb/>facile de s'imposer comme tel par l'asceu-<lb/>dant tiré de la situation acquise et de l'au¬<lb/>torité publique dont il est en partie le dé¬<lb/>tenteur et dans bien des cas l'unique organe;<lb/>il a beau ne dépendre à l'origine que de ses<lb/>collègues, il a barre sar eux dès qu'il lui<lb/>ont donné l'investiture : il s'est élevé par<lb/>leurs mains, mais il n'en est pas moins évi-<lb/>dent qu'il les domine, et de plus en plus,<lb/>grùce à la force administrative dont il pro¬<lb/>fite et qui le grandit en l'affermissant.</p>
+        <p><lb/>Ainsi, la candidature du maire, posée ou<lb/>non par le maire lui-mème, est fatalement<lb/>une sorte de candidature officielle, et nous<lb/>avons trop souffert de cette triste pratique<lb/>pour ne pas la proscrire en termes géné-<lb/>raux, fût-ce sous la forme la plus innocente<lb/>et la plus anodine. Puis il faut songer que<lb/>le maire, qu'il soit d'ailleurs désigné par le<lb/>gouvernement ou par le conseil, doit le<lb/>plus souvent sa nomination à des considé-<lb/>rations exelusivement locales qui n'ont rien<lb/>à faire dans le scrutin sénatorial et qu'il<lb/>importe au contraire d'écarter pour partici-<lb/>per convenablement à la formation d'une<lb/>assemblée nationale. On objectera que les<lb/>conscillers municipaux sont dans ce même<lb/>cas: c'est juste, mais rien ne prouve que la<lb/>majorité et la minorité ne se reconstitueront<lb/>pas sur de nouvelles bases en vue de l'élee<lb/>tion du délegué, et des lors rien ne garantit<lb/>la cotrespondance intime qu'il importerait<lb/>d'assurer entre le conseil dans l'accomplis<lb/>sement de sa mission politique et le maire.<lb/>qui l'on confierait l'exécution d'un mandat<lb/>électoral. Or, il est nécessaire, surtont au<lb/>début de la nouvelle institution, de bien<lb/>marquer la haute et particulière significa-<lb/>tion de l'appel fait aux conseils municipaux<lb/>pour la constitution de la seconde chambre.<lb/>lils perdent en quelque sorte, pendant toute<lb/>la période de l'incubation sénatoriale, leur<lb/>humble caractère de pouvoir communat pour<lb/>destinées générales de l'Etat. Jusqu'à ce<lb/>noment, ils géraient modestement les mo-<lb/>destes affaires de leur village : les voici<lb/>tout à coup qui interviennent collective¬<lb/>mentdans le gouvernement général du pays;<lb/>c'est une carrière qui s'ouvre et qui exige<lb/>des habitudes, des mœurs, des manières<lb/>d'être et d'agir absolument nouvelles: le<lb/>prefet, le maire, Capulet, Montaigu, n'e-<lb/>xistent plus désormais pour le conseil ; c'est<lb/>la plus importante de nos assemblées, c'est-<lb/>à-dire le premier corps de l'Etat, qu'il s'a-<lb/>git d'établir, en se penétrant des prétérences<lb/>de la commune en ce qui touche les intéréts<lb/>de la France. Les conseillers municipaux<lb/>ont aujourd'hui charge d'âmes : on leur a<lb/>fait l'honneur de les considérer comme les<lb/>meilleurs de leur collège électoral; qu'ils<lb/>soient les meilleurs, en effet, c'est-à-dire les<lb/>plus réfléchis, les plus patriotes, et,<lb/>point de vue des passions et des luttes lo<lb/>cales, les moins municipaux; qu'ils regardent<lb/>le maire non comme un ami qui s'impose<lb/>en tout cas, mais comme un indifférent dont<lb/>il vant micux se pusser, si ou lui trouve un<lb/><lb/>équivalantaussi capable et plus désintéressé.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <figure type="decoration"/>
+        <p><lb/>Voici d'apres le Temps, les dispositions<lb/>arrétées par M. le garde des sceaux, en ce<lb/>qui touche l'élection du Sénat.</p>
+        <p><lb/>do Lae conseit municipal sera présiee<lb/>ler<lb/>rmation du burean de rasse</p>
+        <p><lb/> recevront la même indem-</p>
+        <p><lb/>Il ressort des informations administrutivos<lb/>transmises au Gouvernement qu'une recru-<lb/>descence notabie s'est fait sentir, depuis<lb/>affaires. On constnte égnlement, au point de<lb/>apaisement dans les</p>
+        <p><lb/>Le conseil des ministres s'est réuni mardi<lb/>à une heure de l'après-midt</p>
+        <p><lb/>Au cours des délibérutions, M. le garde<lb/>des sceaux a du communiquer à ses colle-<lb/>gues le projet de loi orgamque sur le Sénat.</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>On assure au Tomps que M. Dufaure in<lb/>duira dans la nouvelle loi sur la prev<lb/>prticle supprimant l'état de siége,<lb/>disederrui du qu dttiberation spéciale sur</p>
+        <figure type="decoration"/>
+        <p><lb/>Le rapport de la commission de perma¬<lb/>l'installation des deux Chambres<lb/>à Versailles est à la veille d'être terminé. Ce<lb/>apport conclut à l'adoption des plans de<lb/>M. de Joly. On eroit que l'Assemblée rap-</p>
+        <figure type="decoration"/>
+        <p><lb/>pal do l'ans dot nommer son <lb/>  Pars doit nommer so</p>
+        <figure type="decoration"/>
+        <p><lb/>L'ouverture du sulon des artistes refusés</p>
+        <p><lb/>nor de<lb/>rs desi</p>
+        <ab><lb/>ource aic./Biboeque aioe e Face</ab>
+      </div>
+      <div type="article-multicol">
+        <p><lb/>FEULLLETOM DE l'Écho de Morlaix.</p>
+        <p rend="heading"><lb/>ASSOCIATION BRETONNE</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>CONGRES DE MORLAIX</p>
+        <p rend="heading"><lb/>Monsments de Morlaix. - Edifices relgieax</p>
+        <p><lb/> grand porteil, il<lb/>euioment</p>
+        <p><lb/>qui reunit ee<lb/>drois inncriptio<lb/><lb/>Hon, et nous somm</p>
+        <lg>
+          <l><lb/>ACCa O T mAE AC N</l>
+          <l><lb/>OE NOC NOVUM OFUS DEDIT. n PE.</l>
+        </lg>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Pour favest, et on peut traduire sins<lb/>Bri<lb/></p>
+        <list>
+          <item>NELCC XXII M. N. so Callort</item>
+        </list>
+        <p><lb/> fulle de cancel etan last</p>
+        <p><lb/><lb/><lb/>CIN<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

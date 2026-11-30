@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Bugadiera</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135572f</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Bugadiera : giournal critic e satiric en lingua nissarda ["puis" giournal nassional nissart]</title>
+          <publisher>[s.n.] (Nice)</publisher>
+          <date when="1876-11-26">1876</date>
+          <idno type="ARK">bpt6k8135572f</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135572f</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_cat_0.6"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_roh_0.6"><catDesc>Langue « roh » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>5ma Annada — No 56.</fw>
+        <fw type="runningTitle"><lb/>Dimeneghe 26 Novembre 1876.</fw>
+        <ab><milestone unit="column" n="1"/><lb/><lb/><lb/>CRIICA<lb/><lb/><lb/>RSechofe<lb/>Nassional</ab>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <p rend="heading"><lb/>Tiournal</p>
+        <p><lb/>Pareisse cada Dimeneghe.</p>
+        <p rend="dateline"><lb/>Pareisse cada Dimeneghe.</p>
+        <ab><lb/>NICENA AMAZON<lb/>IRRVENTIBUS TVRCIS OCCVRRIT<lb/>EREPTOQUE<lb/>VEXILLO TRIUMPHUM MERUIT<lb/>MDXLIN</ab>
+        <ab ana="#zabanshenas_roh_0.6"><milestone unit="column" n="3"/><lb/>Sieu SEGURANA — antica Bugadiera;<lb/>Sieu la terrour — dai Turc e Musulman;<lb/>Viva tougiou — la Nissarda Bandiera;<lb/>E per lu trait — hai la massola en man.</ab>
+        <ab><lb/>UN NUMERO 10 SENTIMA</ab>
+        <p rend="styled" ana="#zabanshenas_cat_0.6"><milestone unit="column" n="2"/><lb/>s'adressar Dessenta de la Caserna,N</p>
+        <ab><lb/>UN NUMERO 10 SENTIMA</ab>
+        <p rend="heading"><lb/>Bulletin non-politico.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.9">
+        <head><lb/>QUESTION INODORE ET D'HYGIENE</head>
+        <p><lb/>Lou mieu amic e compatriota Barba<lb/>Martin, m'ha mandat su d'achella ente-<lb/>ressanta ch estion un lonc article che sieu<lb/>urouva de publicar.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Lorsque la ssience éclaire l'ignorant, lorsque<lb/>dégagée de tout mobile d'intérét, elle n'a pour<lb/>but que d'instruire le peuple, le prémunir contre<lb/>les dangers de la routine, le guider sur la voie<lb/>de l'honneur, lui signaler ses besoins, son devoir<lb/>et son droit — je la considère alors comme un<lb/>astre vivificateur, Dans ce cas l'ignorant doit<lb/>aveuglement s'incliner devant la science. Evitons<lb/>cependant les extrèmes, car la science qui ne<lb/>saurait les éviter égare au lieu d’éclairer..<lb/>Exemple: Sous le Directoire et le Consulat, il<lb/>existait à Nice, une Société de savants, composée<lb/>de philosophes, de professeurs de mathématique,<lb/>de géographie, chimie, histoire naturelle, etc.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Parmi eux se trouvait une célébrité qui a rendu<lb/>de grands services au pays. J'ai nommé le doc-<lb/>teur Fodéré. Il soutint que si la chair de nos pois-<lb/>sons était molle, moins exquise et moins délicate<lb/>des autres plages, cela provenait uniquement dé<lb/>l'usage établi d'engraisser nos terres par les pro-<lb/>fait-on ailleurs de ces produits? — On les jette<lb/>à la rivière. — Où va la rivière? — A la mer.</p>
+        <p><lb/>Si cet aréopage d'hommes lettrés eût été com-<lb/>posé d'ignorants, cette proposition eût été certes<lb/>jugée absurde, inepte ; mais en sa qualité de sa-<lb/>vant, le docteur Fodéré fit un long discours, très-<lb/>applandi, argumenta, prouva si bien que le pro-<lb/>cédé d'engraisser nos terres était l'unique cause<lb/>de l'infériorité de la chair de nos poissons, que la<lb/>majorité en fut convaincue. Dans ce dernier cas<lb/>l'ignorant, doit-il s'incliner devant la science?<lb/><lb/>Je ne le pense pas.</p>
+        <p><lb/>Aujourd'hui la Socièté Hygiénique de Nice,<lb/>déclare d'une manière absolue, unanime, que le<lb/>mode de vidanger nos latrines est contraire à la<lb/>Salubrité. Notez qu'elle passe sous silence, et<lb/>Sour cause, que dans notre ville se fait le mouil-<lb/>lage des stockfics et morues, bien plus nuisible<lb/>à la santé publique que l'odeur de la gadoue.<lb/>Serait-ce donc parce que l'eau qui sert au mouil¬<lb/>lage du poisson salé, ne donne aucune prise à<lb/>la spéculation? Evitons les extrêmes sans quoi¬<lb/>la science fait l'office d'éteignoir.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>La science est fille de l'observation et de l'ex-<lb/>opérience. Que nous enseigne l'observation? Que<lb/>nous enseigne l'expérience?</p>
+        <p><lb/>La première nous dit, que ce que nous croyons<lb/>un bien, est souvent l'excés du mal et ladeuxième<lb/>pnous dit que ce que nous croyons un mal est<lb/>souvent un grand bien. Ceci établi, serait-ce<lb/>une indiscrétion, une inconvénance envers MM.<lb/>les hygiénistes de leur poser cette question?</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Un individu dort dans une chambre dans la-<lb/>quelle se trouve un vase de nuit complétement<lb/>garni ; cette atmosphère sera sans doute désa-<lb/>ngvxerementaires humains. Onllui dit qu'en gréable, mais elle ne sera pas nuisible à la santé. legala, moussu lou Prefet, moussù lou</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_viva-1235_0.9">
+        <head><lb/>VESUBIA E VAR</head>
+        <p><lb/>Lu giournal de la località si son occu-<lb/>pat, la semana passada, d'una reunion<lb/>offissièla, ch'embe rason, ha augut luec-<lb/>en una salla de la nouostra Communa,<lb/>relativamen a la chestion de la Vesubia<lb/>e dou Var.</p>
+        <lg>
+          <l><lb/>Ses escriç e parlat, diç enfin tan de cauva,</l>
+          <l><lb/>Ch'auran mai de virtù che la planta de mauva;</l>
+          <l><lb/>Planta, ch'en parlan clar, non fa ni ben, ni maù,</l>
+          <l><lb/>Couma lu remédin dou famous mestre Arnau!</l>
+        </lg>
+        <p><lb/>Si trovavon present en achella seansa</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>— Le méme individu dort dans une chambre,<lb/>dans laquelle se trouvent des bouquets de fleurs ;<lb/>cette atmosphère sera tres-agréable à Podorat,<lb/>mais elle sera sanscontredit trés-malsaine.— soit<lb/>par la pesanteur de l'air, soit par le malaise<lb/>qu'elle a provoqué.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Pourquoi donc MM. les hygiénistes qui savent<lb/>cela mieux que moi, ne prescrivent-ils pas la cul-<lb/>ture des fleurs? Est-ce pour éviter les extrêmes?..</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Qu'on évite donc aussi les extrêmes, relative-<lb/>ment à notre agriculture.</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>A dimeneghe che ven lou segont para-<lb/>grafo; pregan lu mieu letour, d’estre<lb/>endulgent per lou stil de Barba Martin,<lb/><lb/>amic de..</p>
+        <ab><lb/>CATTARINA LA BUGADIERA</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

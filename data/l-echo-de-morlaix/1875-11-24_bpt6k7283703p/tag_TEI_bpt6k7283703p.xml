@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283703p</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-11-24">1875</date>
+          <idno type="ARK">bpt6k7283703p</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283703p</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_viva-1235_0.3"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>37e Année. — N° 93.</fw>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <dateline><lb/>24 Novembre 1875</dateline>
+        <ab><milestone unit="column" n="3"/><lb/>Morlaix (ville).. 12 fr. G fr.<lb/>Hors le Départ'. 168</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>UN NUMÉRO 1O CENTIMES<lb/>orlaix</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>JOURNAL POLITIQUE</p>
+        <p rend="styled"><lb/>Les Abonnements partent des !" et 15 de chaque mois. — On reçoit les Annonces chez MM. DoxcarL et BULLIEn, Place de la Bourse, 35, Rue Vivienne.</p>
+        <ab><lb/>Annonces judiciaires.. 20c.<lb/>Réclames............ 30</ab>
+        <p rend="styled"><lb/>Tout ce qui concerne la Rédaction du Journal<lb/>doit être adressé à MY. LCZEEN., Rédacteur on chef,</p>
+        <p rend="styled"><lb/>Tout ce qui concerne l'Administration du Journal<lb/>doit être adressé À MY. MXASE.E, directeur-Gérant</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.8"><lb/>L'abonnement fni, le détant de reavoi de deux numeros<lb/>suivants, équivaudre à un REXOUVELAXMXXT.</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.</p>
+        <p rend="styled"><lb/>On est prie dde la publientien du journai. tard la voille</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.3">
+        <head><lb/>Morlaix, 10 24 Novembre 1873</head>
+        <p><lb/>Le glas funèbre tinte depuis quelques<lb/>jours à Versailles. C'est que l'Assemblée<lb/>est à l'agonie. L'Assemblée du 8 février<lb/>1871 se meurt, et bientôt l'on pour-<lb/>ra dire qu'elle est morte. En! bien que<lb/>Dieu lui fasse paix, car si nous n'avons<lb/>pas lieu de la regretter, nous ne la maudis-<lb/>sons pas non plus. A travers beaucoup de<lb/>défaillances regrettables et de mauvais vou-<lb/>loir, elle a eu aussi ses bons moments et a<lb/>fait quelques bonnes choses. Que ce ne<lb/>soit pas de son plein gré et qu'elle ait eu<lb/>la main foreée par les circonstances, nul<lb/>ne l'ignore; mais enfin elle a constitué la<lb/>République, et c'est quelque chose. A nous<lb/>maintenant de la conserver, de la perfec-<lb/>tionner et de l'asseoir sur une base solide.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Sentant leur fin approcher, nos législa-<lb/>teurs se sont mis en retraite, pendant deux<lb/>ou trois jours, pour se préparer, dans la<lb/>méditation et le silence, à paraitre devant<lb/>leurs juges, — je veux dire leursélecteurs,<lb/>car cette pensée fait trembler plus<lb/>d'un d'entre eux. On peut dire que voici la<lb/>dernière semaine de l'Assemblée. Nos re-<lb/>présentants peuvent bien rester encore<lb/>quinze jours, trois semaines, un mois<lb/>même à Versailles, et on pent être sùr<lb/>qu’ils y resteront le plus longtemps qu’ils<lb/>pourront, — mais il n’en est pas moins<lb/>vrai que pour la fin de la semaiue ils au-<lb/>ront fini leur œuvre et le jugement du pays<lb/>sera définitivement fixé sur leur compte.<lb/>Selon toute probabilité, pour samedi soir<lb/>ils auront fini avec la loi ćlectorale, avec<lb/>la réprésentation de l'Algerie et des colo-<lb/>nies, et la loi sur la presse, — qui sera ou<lb/>retirée entièrement ou réduite a deux ou<lb/>trois articles que l'on retiendra, — enfin<lb/>avec l'état de siege et le choix des 75 séna-<lb/>teurs inamovibles. Cela fait, il ne restera<lb/>plus rien à l'ordre du jour, et nos hono¬<lb/>rables pourront faire leurs malles et pren-<lb/>dre congé de leurs bons fauteuils de la<lb/>Chambre des séances, que plus d'un, hélas!<lb/>ne reverra que dans les reres.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>L'Assemblée élue le 8 février 1871<lb/>flotté depuis sa réunion à Bordeaux entre<lb/>des programmes contradictoires. Libérale<lb/>au commencement, lor qu'elle elaborait la<lb/>loi des conseils généraux, elle s'est rejetée<lb/>vivement en arrière, le jour ou elle orga-<lb/>nisa le gouvernement de combat, d'impo-<lb/>pulaire memoire. Elle ne demandait qu'à<lb/>restaurer la monarchie, et c'est une cons-<lb/>titution républicaine qu’il lui a fallu voter,<lb/>par la force des choses. Elle détestait<lb/>l'Empire, dont elle avait proclamé la dé¬<lb/>cheance, et elle n'a pa obtenir quelques<lb/>succes anti-républicains qu'en appelant à<lb/>son secours les bonapartistes, et avec des<lb/>majorités éphémeres, aventureuses et par-<lb/>fois anonymes, comme dans le vote du 11<lb/>novembre, sur le mode de votation.</p>
+        <p><lb/>L'heure des résolutions définitives a<lb/>enfin sonné : il faut en prendre résolument<lb/>son parti. L’Assemblée veut-elle finir en<lb/>Assemblée constituante et libérule, ou en<lb/>Assemblée de combat? Ses derniers actes<lb/>vont décider de la réputation et de l'estime<lb/>dont elle jouira dans l'histoire. Nous ne<lb/>renonçons pas à tont espoir de la voir re-<lb/>venir sur le scrutin d'arrondissement, cet<lb/>acheminement à la candidature officielle, et<lb/>nous ne doutons pas qu'elle rendra justice<lb/>à l'Algérie et à nos autres colonies, en<lb/>traitant leurs habitants comme de bons et<lb/>dignes français qu'ils sont, et en ne faisant<lb/>pas contre eux d'exceptions blessantes et<lb/>imméritées. Enfin, nous croyons qu'elle<lb/>écartera et l'état de siège et le projet de<lb/>loi draconnienne sur la presse qui n'aurait<lb/>jamais du se produire sous le patronage de<lb/>M. Dufaure. Nous le répétons : les votes<lb/>qui vont être émis dans le courant de cette<lb/>semaine sont d'une importance capitale :<lb/>que nos représentants y songent bien, en<lb/>S'approchant du scrutin, et qu'ils soient<lb/>bien convaineus que leurs electeurs leur en<lb/>tiendront compte, et cela a courte éché-</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <head><lb/>ECNOS ET NOUVELLES POLITIQUES</head>
+        <p><lb/>munquer à la discretion qui s'impo</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>voir donner des Indications d'u<lb/>générai sur les travaux des<lb/><lb/><lb/>them pour prépurer une liste sénatoriale de<lb/></p>
+        <p><lb/>Les délégués ont eu, samedi, une pre¬<lb/>mière séance chez M. Jules Sim</p>
+        <p><lb/> ur <lb/>Jules Simon</p>
+        <p><lb/>On disente dans les couloirs sur l'éléva-<lb/>Tadoption par la commission des Trente de<lb/>anra un député par 75,000 hubitant</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>e sujet difforent benucoup entre elles. Quel-<lb/>etait alopié par l'A ec<lb/>mblée, le nombre des<lb/>dépulés serait accru de 91; d'antres lxent à<lb/>146 l'uugmentation qui en résulterait.</p>
+        <figure type="decoration"/>
+        <p><lb/><lb/><lb/><lb/> u</p>
+        <p><lb/> par lAbles<lb/>pro</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/><lb/><lb/>mée dans les bureaux, retirerait le projet de<lb/>loi sur la presse. Si cela était, ajonte<lb/>ne la commission est saisie par<lb/>la même loi de la question de létat de siège,<lb/>elle déclarernit retenir ce titre et ferait<lb/>rupport concluant à la levée de l'état de siege<lb/>dans tous les départemonts et au maintie<lb/>pur et simple de la législation actuelle sur la</p>
+        <p><lb/>On n distribué samedi un assez grand<lb/>nombre d'amendements à la loi électorale.<lb/>voici ceux qui nous semblent avoir le plus</p>
+        <p><lb/>Amendement signé par 194 membres<lb/>des gauches, tendant à faire rendre aux con-<lb/>seils municipaux l'élection des maires et</p>
+        <p rend="labelled"><lb/>mendement de M. le marquis de<lb/>Plane, article 21. Les quatre colonies aux-<lb/>elles il a été accordé des sénateurs par la<lb/>loi du 25 fevtier 1875, relative à l'organi-<lb/>ation du Sénat, nommere</p>
+        <p rend="labelled"><lb/>Art. 21. Supprimer larticle 21 voté en</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/><lb/>le remplacer par la disposition suivante</p>
+        <p rend="labelled"><lb/> La présente loi est applicable aux colo-<lb/>nies actuelloment représentées à l'Assem¬<lb/>» bles nationnte, lesquelles nomment chra-</p>
+        <p rend="labelled"><lb/>Amendoment de MM. Tostelin, Beau-<lb/>ragruphe S de l'articte 14: «Les arrondis<lb/><lb/>entś dont la populntion dépasse 75,000<lb/>pabitants nommeront un député de pe<lb/>75.000 habitants ou fraction de 75,000. » Le<lb/>reste comme à l'article du pr</p>
+        <p ana="#zabanshenas_viva-1235_0.9"><lb/>Co dormer amendomont ut e<lb/>d'augmenter d'environ 80 le nomé des<lb/>inembres de la prochaine Assemblèe</p>
+        <ab type="head"><lb/>Les Finanon de IEmpúre d'Allemagns</ab>
+        <ab type="head"><lb/>et celles de la Répiblique Française.</ab>
+        <p><lb/><lb/><lb/>ont, par suite d'une mauvaise<fw type="digitisation-artefact"><lb/>ce alic.bque aioe e Frace</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

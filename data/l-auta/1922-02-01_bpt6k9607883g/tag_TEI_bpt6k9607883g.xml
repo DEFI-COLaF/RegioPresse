@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9607883g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1922-02-01">1922</date>
+          <idno type="ARK">bpt6k9607883g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9607883g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_rup_0.7"><catDesc>Langue « rup » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_frp_0.9">
+        <div ana="#swadesh-fr_fr_0.9">
+          <pb facs="0001.xml"/>
+          <fw type="runningTitle"><lb/>NOUVELLE SÉRIE No 45</fw>
+          <ab>
+            <stamp><lb/>Février 1922</stamp>
+          </ab>
+          <ab><lb/>Que bufo un cop cado mes<lb/>ORGANE DE LA SOCIÉTÉ<lb/>h. 30<lb/>Ordre du Jour:<lb/>Causerie de M. BOUFFARTIGUES.<lb/>M. J.-R. de Brousse fait une causerie sur :</ab>
+          <ab><lb/>LES TOULOUSAINS DE TOULOUSE</ab>
+          <list>
+            <item>Ce Bulletin et les similaires sont à conserver et à relier dans la série de L'Auta dont ils font partie intégrante.</item>
+          </list>
+          <figure type="decoration"/>
+          <p ana="#zabanshenas_fr_0.6"><lb/>Réunion générale mensuelle le 18 Février<lb/>du soir, au Sénéchal, rue de Rémusat, au premier.</p>
+          <list>
+            <item>Le Musicien Louis Deffès</item>
+          </list>
+          <p rend="styled" ana="#zabanshenas_rup_0.7"><lb/>Un membre tu bureau fournira quelques explications historiques<lb/>et artistiques.</p>
+          <p rend="labelled"><lb/>Le Dimanche 19 Février, visite de l'École Vétérinaire, sous<lb/>la conduite de son directeur M. Besnoit.</p>
+          <p><lb/>Rendez-vous à l'entrée de l'École Vétérinaire à 10 heures et demie<lb/>du matin.</p>
+          <figure type="decoration"/>
+          <p rend="heading"><lb/>La Vie de la Société</p>
+          <p rend="heading"><lb/>RÉUNIONS</p>
+          <figure type="decoration"/>
+          <list>
+            <item>21 Janvier 1922. Présidence de M. J. R. de Brousse.</item>
+          </list>
+          <p><lb/>Le Général Dupuy et la 32me demi-brigade</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

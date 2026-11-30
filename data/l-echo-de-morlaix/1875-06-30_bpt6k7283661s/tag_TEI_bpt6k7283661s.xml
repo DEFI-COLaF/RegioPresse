@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283661s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-06-30">1875</date>
+          <idno type="ARK">bpt6k7283661s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283661s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_bret-1244_0.2"><catDesc>Langue « bret-1244 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_ina_0.9"><catDesc>Langue « ina » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_rup_0.1"><catDesc>Langue « rup » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>37e Année. — No 51.</fw>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <ab><milestone unit="column" n="3"/><lb/>30 Juin 1875</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>UN NUMÉRO 10 CENTIMES<lb/>Morlaix<lb/>cho</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>JOURNAL POLITIQUE</p>
+        <p rend="styled"><lb/>i concerne la Rédaction du Journe<lb/>doit être adressé à MY. MMJZEY., Rédacteur en chef,</p>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Tout ce qui concerne l'Administration du Journal<lb/>doit être adressé à M. MEASENE, directeur-Géran<lb/>L'abonnement ani, le détant de renvoi de deux numéros<lb/>suivants, équivaudra à un RESOCVELLEMENT.</p>
+        <p rend="styled"><lb/>Les articlexs déposés et non publiés, ne sont pas rondus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><lb/>Morlalx, le 30 Juin 1875</ab>
+        <ab type="head"><lb/>QUE LE TEMPES EST PRÉCIEUX POUR</ab>
+        <p><lb/>Le temps de l'Assemblée, ou plutot de la<lb/>nation, est si précieus et on est si disposé<lb/>à le perdre, qu'on ne saurait trop sévère-<lb/>went en regler l'emploi.<lb/></p>
+        <p><lb/>Pas une minute ne peut désormais appar-<lb/>tenir à la politique proprement dite.</p>
+        <p><lb/>C'est ee que n'a pas compris l'honorable<lb/>vice-président du conseil, lorsqu'il est venu<lb/>détourner l'Assemblée de son cruvre cons-<lb/>titutionnelle et la provoquer à un combat<lb/>hors de propos, dont le prix, fût-ce la chute<lb/><lb/>de M. Buffet lui-même, ne vaut pas, en ee<lb/>moment, la peine d'être obtenu et ne tente<lb/>Cest, au contraire, ce qu'ont parfaite¬</p>
+        <p><lb/>ment compris les gauches, lorsque, devant<lb/>une provocation dont le moindre tort était<lb/>l'être intempestive, elles ont garde un si-<lb/>lence au moins aussi hantain que la provo¬<lb/>calion elle-mème, silence significatif qu'on<lb/><lb/>peut traduire ainsi: Permettez-nous de rous<lb/>oublier, rous et ros défis, pour ne nous sou-<lb/>renir que de la natiun et de nos decoirs. Nos<lb/>devoirs consistent surtout à faire taire nos<lb/>griefs, et à appliquer nos principes, c'est-a-<lb/>dire à hâter l'heure ou la souveraineté popu¬<lb/>lairesera remise en possession d'elle-mème.</p>
+        <p><lb/>Vous voudriez faire juger votre politique<lb/>par le Pariement. Nous voulons, nous, la<lb/>faire juger par la nation.</p>
+        <p><lb/>eousin<lb/>voquez expire. Lx tribunal devant lequel<lb/>nons vous citons a toujours compétence.</p>
+        <p><lb/>D'ailleurs, vous vous trompez d'heure,<lb/>de question, de tout. Au terme où nous<lb/>sommes parvenus, il ne s'agit pas de savoir<lb/>qui sera ou ne sera pas ministre dans un<lb/>Assemblée qui meurt. I1 s'agit uniquement<lb/>de savoir quand le souverain se substituera<lb/>pour une action nouvelle, sous un régime<lb/>Houveau, à des réprésentants dont la pro-<lb/>longatin de pouvoir serait une véritable</p>
+        <p><lb/>Que le parti républicain, persistant dans<lb/>sa patriotique sagesse, limite, autant qu'il<lb/>est en lui, l'oruvre de l'Assemblée, à l'aché-<lb/>vement de la constitution! Qu'il laisse la<lb/>responsabilité de luttes stériles à qui vou¬<lb/>drait les provoquer, dans l'espoir d'en béné-<lb/>ficier! Sans doute, il est facheux qu’une<lb/>constitution ne rencontre pas un gouverne¬<lb/>ment animé de son esprit. Sans doute, il<lb/>vaudrait mieux que les élections imminen¬<lb/>tes ne se fissent pas sous l'action de l'admi¬<lb/>nistration qui a l'estime et la protection de<lb/>M. Buffet. Mais, il faut savoir accepter les<lb/>situations les plus ditliciles et en triompher.<lb/>D'ailleurs, les préfets et les maires insti¬<lb/>tués par M. de Broglie et si malencontreu-<lb/>sement maintenus après le 25 fevrier, ne<lb/>sont pas tout, et les électeurs sont bien<lb/>quelque chose. Et puis. M. Buffet, en cou-<lb/>vrant de sa protection, lui, ministre de la<lb/>République, les ſonctionnaires du gouver-<lb/>nement républicain, a contracté par cela<lb/>même, devant le pays, une obligation ri¬<lb/>gourense, I1 s'est engagé, en quelque sorte,<lb/>an nom du personnnel pour lequel il s'est<lb/>porté fort, à ce que ce personnel se mon-<lb/>trât, par ses actes, digne de l'estime qui le<lb/>continue daus ses fonctions.</p>
+        <p><lb/>Donc, nulle diversion politique qui puisse<lb/>nous detourner du bat constitutionnel.</p>
+        <p><lb/>entre l'Assemblée actuelle et le fatur Con<lb/><lb/>grès, se répartit ainsi</p>
+        <p rend="labelled"><lb/>l'Assemblée actuelle, pour unique tà-<lb/>che, l'achèvement de l'organisme gouver-<lb/>mental, qui marquera la fin de la législa-<lb/>lature, la mise en vigueur de la constitu¬<lb/>tion, l'avénement électoral du futur congrès;</p>
+        <p><lb/>A celui-ci, la politique proprement dite<lb/>et la législation. — l'unc et l'autre auvre<lb/>ayant pour instrument perfectionné le sy.<lb/>tème des deux Chambres, qui a été décrété<lb/>comme nécessaire par un vote solennel.</p>
+        <p><lb/>L'intervention de la nation dans ses pro-<lb/>pres affaires, après une si longue interrup-<lb/>tion de l'exerciee de sa souveraineté, voilà<lb/>désormais l'unique devoir de l'Assemblée.</p>
+        <p><lb/>L'Assemblée ne peut accomplir ce devoir<lb/>qu'en disparaissant.</p>
+        <p><lb/>portantet lemotrs oire de ses acie</p>
+        <ab><lb/>(Bien Publie).</ab>
+        <ab><lb/>FEutLEEToa E Rcho de Morlaix,</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>La note suivante a été rédigée hier soir<lb/>fin de la séance publique, par les comités<lb/>directeurs des gauches, réunts dans le pre-</p>
+        <p><lb/>Les burcaux des trois<lb/>gauche se sont réunis pour déſibérer su<lb/>prendre en vue de hîter les<lb/>ex de l'Assemblée et d'arriver à la dis-<lb/>ce devoir est de déliberer saa<lb/>ne pas embarrasser les diseussions par des<lb/>le servent qu'à retarder<lb/>les solutions, sans éelairer utilement les débats</p>
+        <p><lb/>onde. Il est devenn indis-<lb/>te, non de l'imposer, ma<lb/>bureaux de la gauche</p>
+        <p ana="#zabanshenas_ina_0.9"><lb/>put eru que le moment était<lb/>testion de dissolntion e</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>hantement qu'ila laissent :<lb/>de conduite la responsabilit<lb/>beruit devant le pays<lb/>consciemment suns donte, la dissolution de</p>
+        <figure type="table"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <head ana="#zabanshenas_pica-1241_0.6"><lb/>Séance du jouli 94 Juin</head>
+        <p><lb/>repris la discussion du pre<lb/>dero<lb/><lb/><lb/><lb/><lb/></p>
+        <p rend="labelled"><lb/>aire iu les pratiques de</p>
+        <p><lb/>M. Foucher</p>
+        <p><lb/>, a u</p>
+        <p><lb/>regrel qdu maréc<lb/><lb/><lb/>do la chaneeller<lb/>12 fevrie<lb/></p>
+        <p><lb/> sinq premiers paragar le ministre des<lb/></p>
+        <p><lb/><lb/><lb/>a da </p>
+        <p><lb/>rote <lb/>adoptée à une forte majorité, et la néance <lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_bret-1244_0.2 #zabanshenas_rup_0.1">
+        <head><lb/>ASSEMBLÉE NATIONALE</head>
+        <p rend="styled"><lb/>Sćance du Mercredi 23 Juin 1875.</p>
+        <p><lb/>de fer à la compagnio Paria-yon-Médi-<fw type="digitisation-artefact"><lb/>e alican./Biblitèque nationae eF</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

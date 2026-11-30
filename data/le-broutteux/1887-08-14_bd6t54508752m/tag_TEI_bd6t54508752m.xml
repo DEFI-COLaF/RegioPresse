@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54508752m</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1887-08-14">1887</date>
+          <idno type="ARK">bd6t54508752m</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54508752m</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.1"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.6"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Un Numéro : 10 Centimes.</fw>
+        <fw type="runningTitle"><lb/>Numéro 264. (6me Année)</fw>
+        <dateline><lb/>DIMANCHE 14 AOUT 1887</dateline>
+        <figure/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</ab>
+        <ab><milestone unit="column" n="2"/><lb/>Jules WATTEEUW, rue Desurmont, 43.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.7">
+        <head><lb/>NORD</head>
+        <quote><lb/>C'est du Nord aujourd’hui que<lb/>nous vient la lumière.</quote>
+        <p><lb/>Les gins du Midi tchantent leu beau<lb/>solé, leus vins, leus produts, leu beau<lb/>pays, quo, ch’est d’z'ojeux qui s’croit-<lb/>tent vin l’pus belle djéole du monte, et<lb/><lb/>qui chufeltent l'air ben connu : La na-<lb/><lb/>lure a donné la force au Nord et... l'esprit<lb/>a Midi.</p>
+        <p><lb/>Faut les laichi dire; y sont vin l'pays<lb/>des Gascons et des Marseillais.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Mais nous autes, vin l'Nord, sans<lb/>vanter, in laiche parler l'erlommée<lb/>d'nou commerce, d'l'industrie. In peut<lb/>et inveuc raijon, leu moutrer nou pro-<lb/>duts couronnés vin l'monte intir. Sous,<lb/>rapport de l'esprit, du talent, in a qu'les<lb/>noms cèlèbes d’z'afants du Nord à citer.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9"><lb/>Ah! nou beau pays du Nord est ben,<lb/>erprésinté, allez.</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Les pus beaux chefs-d’œufs qui orn'-<lb/>tent les monumints d'Paris, l’capital du<lb/>nonte, sot l'Opéra, l’Arc de Triomphe,<lb/>te., est-ce que ch'n'est po fait par Car-<lb/>aux, Crauck, Guillaume, Abel de<lb/>jol, etc., etc., tous afants de Valen-<lb/>iennes.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6"><lb/>Est-ce que les peintes comme Carolus<lb/>ran, Breton, Harpignies, Wertz,<lb/>sont po du Nord. Y est vrai d'dire que<lb/>priomphe du musée du Louvre ch'est<lb/>Rubens, des Van Dyck, des afants<lb/>Flandre... l’Nord d'aujordhu.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>st-ce que pou l'musique, in n'a po<lb/>brenne et toudis et toudis les<lb/>eux Midi?</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>Est-ce que les premis prix d'Rome<lb/>y n'vintent vo d'par chi? Après Broutin.<lb/>Charpentier, v'là Edgard Boutry, qu'à<lb/>Lille, in li fait inne réception explendiffe<lb/>comme grand prix d'Rome, esculpture.</p>
+        <p><lb/>Et pou l’commerce et l'industrie tchi<lb/>qui osero adjamber sus l'départemint<lb/>du Nord.</p>
+        <p><lb/>Pou l'commerce de tissus du qui<lb/>n'd'a inne même à Roubaix!</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Du qu’vous irez cachi des négociants<lb/>comme à Tourco qui ont d’z’afants in<lb/>Amérique, in Océanie, vin tous les<lb/>tcheus d’la terre, pou trouver de l’laine<lb/>et faire de l’sayette qu'in fera vou ca-<lb/>potes et vous ropes. bellés Madames.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>A Armintires, in fabrique de l’toile<lb/>universelle pou faire des qu'miches pou<lb/>tertus et s'femme,</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_frp_0.8"><lb/>Est-ce que l’industrie du fié d'lin n'est<lb/>po erprésintée tout partut pa l'ville de<lb/>Lille.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>In agriculture, ch'est l’premi d'France:<lb/>froment, seigle, avoine, pos, pétraches,<lb/>houblon, toubaque, paturages manifi-<lb/>ques!</p>
+        <p><lb/>L'départemint du Nord compte 21<lb/>mines au carbon, des carrires de ma-<lb/>bre et des mines de fer.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>In y fabrique l’porcelaine, les tissus,<lb/>les mécaniques, les verres, les cristaux,<lb/>l’acier en barre, etc., etc., etc.,</p>
+        <p><lb/>In exporte l’chanvre, l’chuque, les<lb/>gu'veux, les viantes salées, jusqu'à des<lb/>brouettes que l'Broutteux invo vin tous<lb/>les pays du globe terresse.</p>
+        <p><lb/>Ah! si in n'a po d'z'orateurs politiques<lb/>comme vin l'Midi, in n'a po sus l'cons-<lb/>cienche d’avoir s’mer des troubles pa<lb/>l'parole et d’avoir créé des djerres civi-<lb/>les pa des discours.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Ah! si l'écho de l'tchampe des dépu-<lb/>tés sarot nous rèpéter les paroles de<lb/>l’z’afants du Nord quiont si ben défindu<lb/>l’z'intérèts du commerce, in verrot les,<lb/>tcheus discours qui z'ont produt l’pus<lb/>d’effets... des bons, ben attindu.</p>
+        <p><lb/>Ah! si les gins du Midi ont l’sang pus<lb/>caud, l’tête pus près du bonnet, comme<lb/>in dit, tant pisse; nous autes, gins du<lb/>Nord, in les busie pus lonques, chin qui<lb/>n'est po pus mal.</p>
+        <p><lb/>Si vous avez l'vin, nous, autes in a<lb/>l'boinne birre.</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Et comme in afantqui pourmenne fin<lb/>hureux et fin fir de vir s'ma mère ben<lb/>prope et ben habiï, nuus autes in est<lb/>firs de nou province si riche, si indus-<lb/>trieuse, si commerçante, erlommée pou<lb/>s’population d’ovris sicourageux, com¬<lb/>me eusses aussi sont firs d'ête l'z'afants<lb/>du Nord.</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9 #zabanshenas_hat_0.6"><lb/>Roubaix s'prépare à erchevoir les socié¬<lb/>tés qui z'ont ben voulu réponte à l'appel<lb/>pou l’grand Festival de dimanche 14 et<lb/>lundi 15 août. Y a des primes esplendiffes<lb/>offertes à les chefs et les sociètés. Pusque<lb/>tros chints sociétés vont courir la chance.</p>
+        <p rend="styled" ana="#zabanshenas_pica-1241_0.9"><lb/>Tant qu'à l'réception qu'in leu prépare,<lb/>ill' tra digne de l'z'afants d'Roubaix.....<lb/>comme lours.</p>
+        <ab><milestone unit="column" n="3"/><lb/>JULES WATTEEUW.</ab>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL<lb/>DE LA BROUETTE</head>
+        <p rend="styled"><lb/>Agence à uaques.</p>
+        <figure/>
+        <p rend="dateline"><lb/>Paris, 10 Août 1887.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Le Broutteux est décoré de l'ordre du<lb/>grand Lacet NIAPAKVOUSAUTES-<lb/>KIANORA.</p>
+        <ab><lb/>BOUM.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>L'GaRCHON RIGAUBERT</head>
+        <p rend="labelled"><lb/>(Ein).</p>
+        <p rend="styled"><lb/>Mitche itl'est assis vin in pré... à côté<lb/>d’Poupoutche qui sogne les vaques. Ri¬<lb/>gaubert et l'champête femm'tent pipette<lb/>in rincontant leu conte.</p>
+        <ab type="head"><lb/>RIGAUBERT.</ab>
+        <p><lb/>In sarot dire, v'là chi in oti que j'sus<lb/>forchi de l'mette sus ceinse, au vert,<lb/>quo, comme in jomme poulain, pou li<lb/>s’erfaire, et in n’peut pus li arrachi inne<lb/>parole, si fait y dit toudis abs.... abs....<lb/>abs... abs.</p>
+        <ab type="head"><lb/>L'CHAMPETE (à Poupoutche).</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Ce n'est pasabsinthe que vous voulez<lb/>dire?</p>
+        <ab type="head"><lb/>POUPOUTCHE.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Vous m'en payez un verre?</p>
+        <ab type="head"><lb/>MITCHE et RIGAUBERT.</ab>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Y a parlé !... y a parlé!... ch'est l'pre-<lb/>mire belle parole qui dit. (Y dans'tent<lb/>à l'intour).</p>
+        <ab type="head"><lb/>RIGAUBERT.</ab>
+        <p><lb/>A vou mote que cha n'arot po été<lb/>trisse, n’avoir qu’in garchon pou mingi<lb/>ses p'tites écolomies, in l'ainvoï au long<lb/>et au larque faire ses étuffes. Ete apoti¬<lb/><lb/>tchaire d'pus l'coupet de l'tête qu'à les<lb/>dogts d’pids, et erpéri pou li sogni les<lb/>vaques et faire des boutchets d'pichau-<lb/><lb/></p>
+        <ab type="head"><lb/>L'CHAMPETE.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Le doigt de Dieu!! On ercherche<lb/>souvent au lointain le bonheur quifleu-<lb/>rit sous vos pas, si qu’au lieu d’envoyer<lb/>votre fils à Paris ou dans un autre lieu<lb/>perdu, vous l’ussiez laisser pousser sous<lb/>les regards maternels; il eut fait votre<lb/>joie et consolation pour le restant des<lb/>jours qu’il vous reste à courir. Plût à<lb/>Dieu qu'ill' le fesse.</p>
+        <ab type="head"><lb/>POUPOUTCHE.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Ainsi-soit-il !!.. On dirait du veau!</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.8">
+        <head><lb/>MAm'Zelle croupioN</head>
+        <p rend="labelled"><lb/>(Suite).</p>
+        <p rend="styled"><lb/>Tus l'z'héritis y font inne vie ! ch'est à<lb/>tchi qui criera l'pus fort. Cousine Piquau¬<lb/>nez ill' araque du fu. Mon onque Coura¬<lb/>pied y tape inveuc sin baton sus l'taffe du<lb/>notaire in dijant qui va tuer l'ichin d'vant<lb/>vudi. Parrain Dutata y défait s’bottine<lb/>pou li l'clatchi conte l'orelle du tchin, et y<lb/><lb/>crittent tertus au pus fort.</p>
+        <ab type="head"><lb/>L'NOTAIRE.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Voyons, voyons,pas de scandale dans<lb/>mon étude ou foi de Crasaclet, article<lb/>premier : je vous expulse... 967 : toute<lb/>personne pourra disposer par testa-<lb/>ment, soit sous le titre d’institution<lb/>d’héritier, soit sous le titre de legs, soit<lb/>sous toute autre dénonciation propre à<lb/>manifester sa volonté. Code civil, 913,<lb/>1035, 1039, 1076.</p>
+        <ab type="head"><lb/>PARRAIN DUTATA.</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Ch'étot in sans tchœur!</p>
+        <ab type="head"><lb/>COUSINE CLACDUBEC.</ab>
+        <p><lb/>In sans pomen!</p>
+        <ab type="head"><lb/>MON ONQUE COURAPIED.</ab>
+        <p><lb/>In inochint!</p>
+        <ab type="head"><lb/>L'NOTAIRE.</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Il était en capacité du 901; pour faire<lb/>une donation entre vifs ou un testament<lb/>il faut être sain d'esprit. Code 489, 502,<lb/>2045.</p>
+        <ab type="head"><lb/>MAM'ZELLE CROUPION (ill' élèfe ses<lb/>is au paradis).</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Godelive, du haut des cieux, vois ma<lb/>disgràce, fais par ta grâce, fais que je<lb/>chasse l’enfer de ces lieux.</p>
+        <ab type="head"><lb/>ParRain DutATa.</ab>
+        <p><lb/>Taiji-vus, espèsse d'apothéose!</p>
+        <ab type="head"><lb/>L'NOTAIRE.</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6"><lb/>Il n'y a pas captation, il y a usufruit<lb/>579, établi par la loi ou la volonté de<lb/><lb/>l’homme. 384, 917, 949, 1403, 1422 1428,<lb/>454h.... Mam'zelle Croupion est usufrui-<lb/>dère.<lb/></p>
+        <ab type="head"><lb/>MON ONQUE COURAPIED.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Y est récrit cha là?</p>
+        <ab type="head"><lb/>L'NOTAIRE.</ab>
+        <p><lb/>Certainement 578 code 587, 1568.</p>
+        <ab type="head"><lb/>MON ONQUE COURAPIED.</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Eh bé, cha n'conte po, essin, ill' n'a<lb/>jomais été fruitière de sa vie, ill n'a<milestone unit="column" n="2"/><lb/>jomais tcheuilli d'fruts que pou les me<lb/>te vin s'bouque sans dints.</p>
+        <p rend="styled"><lb/>Caique.... caïque... caique ! caique</p>
+        <p rend="styled" ana="#zabanshenas_pica-1241_0.7"><lb/>(Ch'est ma tante Frambroisse qu’ill<lb/>attrapé l'tchin pa les deux orelles et qu'ill<lb/>tire d'quo li arrachi l'tete jus).</p>
+        <p rend="heading"><lb/>MAM'ZELLE CROUPION (ill' tape in<lb/>veuc sin paraplu).</p>
+        <p><lb/>Scélérate! buveuse de sang! Tne<lb/>t'nez.</p>
+        <p><lb/>Volière d'héritances modseeescrot<lb/><lb/></p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Article unique, ique... ique : Sortez<lb/>(Les clercs arriftent, in les met terlig<lb/>sus l'pavé). In dirot intour, tous les tchins<lb/>ratcheurtent par derrire l'tchin Mamzelle<lb/>Croupion, ill' a du ma assez d'ervingz<lb/><lb/>lhériti... o.. o... ...<lb/>les tchins.</p>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.1 #zabanshenas_pica-1241_0.9">
+        <head><lb/>Acor in prix d’Rome<lb/></head>
+        <p><lb/>L'population d'Lille a erchu Edgara<lb/>Boutry comme in erchot in afant vi<lb/><lb/><lb/>pusque à l'couronne artistique de s'ville<lb/>natiffe. J'laiche l'parole à min comaral<lb/>Bout-d'Fil, l'chansonni Lillos.</p>
+        <lg>
+          <l><lb/>In apprenant qu’Edgar, aux Biaux Arts,</l>
+          <l><lb/>ielle</l>
+          <l><lb/>Gagnée pa sin talent, sur cheus des aut's pays</l>
+          <l><lb/>Viv Lille! incor inn' fos, ville qu'on aime et</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.8">
+          <l><lb/>Pou ses infants artistes autaremie </l>
+          <l><lb/>Viv Edgar, viv' Boutry, Preer</l>
+        </lg>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>I1 a bien mérité des Arts et de s'Patric.</p>
+        <ab><lb/>BOUT-DFIL</ab>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>L'TCHIN.</p>
+        <p rend="heading"><lb/>TANTE FRAMBOISSE.</p>
+        <p rend="heading"><lb/>L'NOTAIRE.</p>
+        <ab><lb/>(A suire).</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

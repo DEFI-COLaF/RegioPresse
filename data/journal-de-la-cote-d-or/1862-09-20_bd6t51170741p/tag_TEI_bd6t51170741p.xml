@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170741p</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-09-20">1862</date>
+          <idno type="ARK">bd6t51170741p</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170741p</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_bcl_0.7"><catDesc>Langue « bcl » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62e année. — No 113.</fw>
+        <fw type="runningTitle"><lb/>1018 FRANCS PAR AN.</fw>
+        <fw type="runningTitle" ana="#zabanshenas_bcl_0.7"><lb/>Samedi 20 Septembre 1862</fw>
+        <head><lb/>ournal<lb/>Feuille Politique, Littéraire, Commerciale et Industrielle<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.<lb/>ADMINISTRATION ET RÉDACTION, PLACE DU PALAIS, 2, A DIJON.<lb/>rs Bureaux sont ouverts tous les jours de 8 à 5 heures</head>
+        <p rend="styled" ana="#zabanshenas_frp_0.6"><milestone unit="column" n="2"/><lb/>Toi c qui concern Admsrn Ron dó r frno M. Carlo NOA.<lb/>courte durée; de telle sorte que, sans ré-<lb/>courir à la dissolution, le gouvernement<lb/>pourra convoquer les électeurs vers décem.<lb/>de Blois, le Corps législatif serait convoqué<lb/>le 10 décembre, et dissout après une cour¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <figure type="decoration"/>
+        <p><lb/>n'ait lieu qu'à l'expiration légale des pou¬<lb/>tant de vue cette grave question. Il ne<lb/>faut pas attendre que le Moniteur ait parlé</p>
+        <p><lb/>a fait connaitre son opinion sur la blessure<lb/>balle n'était pos entrée dans la blessure.<lb/>léole intéricure, en découvrant l'articula-<lb/>oureux, l'inflammation a cesé et la plaic<lb/>parait regarder la guérison comme assu-</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>l'Italie prend des proportions considérables<lb/>en Angleterre. Le 17 a cu lieu à Birmin-<lb/>gham, sous la présidence du maire. un meo<lb/>« et son espoir sincère que le héros vivra<lb/>« dante. » a adopté unc adresse à lord</p>
+        <p rend="labelled"><lb/>« en mecting, reconnaissant librement et<lb/><lb/>* portants déjà rendus par le gouverne</p>
+        <p><lb/>lord John Russell : 4o D'intervenir auprès<lb/>de l'empereur des Francais pour l'évacua-<lb/>tion immédiate de Rome; 2^o d'user de son<lb/>influence pour que Garibaldi et ses compa-<lb/>gnons ne soient frappés d'aucune peine.<lb/>par suite de leur tentativo, qui tendait à<lb/>remédier à la situation malheureuse résol.<lb/>tant pour l'Italie de l'occupation de Rome.</p>
+        <p><lb/>autre meeting à l'effet de témoigner des<lb/>sympathies anglaises pour Garibaldi et de</p>
+        <p><lb/>Garibaldi et ses compagnons soient rendus<lb/>à la liberté, le cabinet Ratazzi persiste dans<lb/>sa résolution. Le procès aura licu; mais<lb/><lb/>Garibaldi à Reggio ou en Sicile, à cause de<lb/>P'enthousiasme des populations méridiona-<lb/>les, on le fera comparaitre devant la Cour</p>
+        <p><lb/>M. Ratazzi est sourd à tous les avis:<lb/>moyens de compression lui ont réussi; il<lb/><lb/>erreur que lorsqu'il sera trop tard. Cest<lb/>ainsi qu'il a décidé que l'état de siége se¬<lb/>rait maintenu à Naples pendant quelque<lb/>temps encore, et qu'en Sicile il ne scrait<lb/>levé qu'après l'épuration des fonction-</p>
+        <p><lb/>action légitimo cléricale dontil a tout à crain¬<lb/>dre, le ministère Rattazi court les risques<lb/>les plus sérieux. Selon les expressions d'u¬<lb/>ne correspondance gouvernementale de Tu-<lb/>rin, adressée à l'agence Bullier, a l'hésita<lb/>« tion du ministère à sc prononcer sur<lb/>« vatrice. Les progrès qu'ils ont faits ont<lb/>« chance de nouvelles élections; il a acquis<lb/>« la conviction qu'elles seraient, sinon en-<lb/>« grande partie. On a méme renoncé à<lb/>« prononcer la clòture de la session, parce<lb/>« blic connait ces hésitafions, et reproche<lb/>« au cabinet son défaut d'entente et de ré-<lb/>« solution. M. Conforti, qui avait annoncé<lb/>« quelques modifications dans le person¬</p>
+        <p><lb/>scin de la Chambre des députés prussienne.<lb/>comme nous l'avions fait pressentir, n'ont<lb/>pas abouti. Notre dépèche de ce matin nous<lb/>des ministres de la guerre et des finances<lb/>se confirme et qu'une crise ministérielle</p>
+        <p><lb/>parait abandonné. Cest le plus soge parti<lb/>son point de vue. De nouvelles élections<lb/>auraient envoyé peut étre un plus grand<lb/>nombre de députés libéraux à la Chambre,<lb/>et alors le roi se serait vu dans la nécessite<lb/>d apaiquerou de provoquer une révolution.</p>
+        <p><lb/>dans le Monténegro. de routes miltires<lb/></p>
+        <p><lb/>des nouvelles intéres</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p><milestone unit="column" n="1"/><lb/>n </p>
+        <p><lb/>ese orns du é d <lb/>téte baissée et recueillis, Dupuytren, Le-<lb/>franc et P'ecelésiastique, quelques vieux sol¬<lb/><lb/>mandant, puis le personnel de l'Hôtel-Dieu<lb/>et de nombreux groupes d'étudiants. Les<lb/>élèves de Dupuytren avaient, d'un acco.d<lb/>spontané, voulu reodre les derniers devoirs</p>
+        <note ana="#zabanshenas_nrm_0.9">
+          <p rend="labelled"><lb/>venaiont ers paroles ses yeux hagards,</p>
+        </note>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>va! Si to n'étais pas venu ee soir. je serais<lb/>parti sans t'embrasser... des batailles ! des<lb/>boum!.. enfoncé les Autrichiens!... vive</p>
+        <p><lb/>Il s'arréta court. Apres cr-t-il <lb/>oiblement: De l'air! — cri-t-l —<lb/></p>
+        <p><lb/>du dans la tombe, on l'entoura, chacun lui<lb/>tren s'ogenouilla sur, la terre fralchement</p>
+        <p><lb/>mourir, aura vu cela. Oui, le vieux Keffer<lb/>vous embrass... Ah! je meurs content...</p>
+        <p rend="labelled"><lb/>asisté au couronnement de ton œeuvre;<lb/>l'intérieur, tu l'avais vu miné et près de<lb/>s'écrouler sous le poids de sa coupole fas-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>lard, dont la téte, un instant soulevée par<lb/>un violent effori, retomba lourdement sur</p>
+        <p><lb/>cortége silencieux passait à travers Paris.<lb/>En téte marchait un groupe de jeunes gens;<lb/>c'étaient des étudiants en médecine ; quatre</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>pondance de Paris, à la date du 19 sept.:</p>
+        <p><lb/>toires me viennent de toutes parts sur les<lb/>deux grandes questions à l'ordre du jour.</p>
+        <p><lb/>na question italienne et celle des élections.<lb/>Il se passe ici un fait significatif et que j'ai<lb/>besoin de préciser, afin que vos lecteurs<lb/>toutes, de l'incertitude des informations,<lb/>les grands corps de l'Etat, dans les sphères<lb/>me aucune parole souveraine n'a encore,<lb/>tranché le différend, chacun des deux par-<lb/>tis met en avant tour à tour les nouvelles<lb/><lb/>qui lui sont favorables : ces nouvelles trou¬<lb/>lendemain. Aujourd'hui on parle avec,<lb/>oeaucoup d'insistance d'un changement mi¬<lb/>nistériel correspondant à un triomphe des<lb/>partisans du pouvoir temporel. M. Laity.<lb/>qui représente éminemment le maintien du<lb/>pouvoir temporel, arriverait aux affaires<lb/>fédération. Vous savez que les bruits de<lb/>hangements ministériels me trouvent d'or-<lb/>dinaire assez sceptique, je n'ai donc pas<lb/>besoin de faire mes réserves. Cependant<lb/>l'opinion des ministres actuellement en<lb/>fonctions est tellement notoire, que leur<lb/>retraite parait probable, dans le cas où le<lb/>gouvernement français ferait enfin nette-<lb/>ment connaitre sa pensée dans lesens d'une</p>
+        <p><lb/>et tout le monde considère qu'il n'y aura<lb/>pus de aissotution prématurée ; ce n'est pas<lb/>une raison pour que les bruits de dissolu¬<lb/>tion ne reviennent pas demain sur le tapis..<lb/>des candidatures libérales, il vaut mieux<lb/>temps de comprendre deux points princi-<lb/>paux et décisifs: 4^o qu'il faut voter; 2<lb/>qu'il faut trouver et soutenir des candida-<lb/>cinq ans ne s'est pas dit que tout irait mieux<lb/>si la Chambre se faisait plus énergiquement<lb/>l'écho des sentiments du pays ?Cette plainte<lb/>les plus opposés. Quand les députés ont été<lb/>nommés. leur succès se comprend, on fai-<lb/>sait de la politique négative; aux prochai-<lb/><lb/>nes élections on demandera et on aura le<lb/>droit de demander des gens qui fassent de<lb/><lb/>Na politique active. Il y a urgence pour une</p>
+        <p><milestone unit="column" n="3"/><lb/>dirigeait de son côté. Le docteur serra la<lb/>main de Dupuytren et s'enfuit sans lever la</p>
+        <p><lb/>puytren regarda encore une fot derriere<lb/>lui. Une forme noire était agenouillée sur la<lb/>tombe du commandant ; il reconnut l'abbé.<lb/>Ce dernier, au bout de quelques minutes.<lb/>se releva, murmura des paroles consacrées.<lb/>cueillit une fleur qu'il mit dans son bré-<lb/>viaire, fit le signe de la croix et s'éloigna.</p>
+        <p><lb/>Dupuytren lui tendit la main : — ,<lb/>monsieur l'abbé, lui dit-il d'une voix atten</p>
+        <p rend="labelled"><lb/>me voilà en état de supporter le voyage, je<lb/>retourne à ma cure. Dimanche mes parois-<lb/>siens priecront le bon Dieu pour l'ami de ce-<lb/><milestone unit="column" n="4"/><lb/>célébrités contiouèrent de le mesurer à<lb/>leur taille. C'est le lot de certains hommes<lb/>de ressembler à ces œuvres immortelles<lb/>qui ne sont comprises que de quelques uns.<lb/>Comme elles, ils ont besoin qu'on les ex-<lb/>plique à la foule et qu'on fasse jaillir de<lb/>leurs actes des qualités qu'on ne soupçonne</p>
+        <p><lb/>ber tout à coup et par aventure au milieu<lb/>de l'existence à part qu'il avait fait éclore<lb/><lb/>sans le savoir ; à peine avait-il pascé, mais<lb/>en réveillant des souvenirs éteints et en</p>
+        <p><lb/>dient Dupuyiren. La révolution de juillet<lb/>cer à s'asscoir à la chambre des Pairs, de</p>
+        <p><lb/>cérement altsché, tout en confondant ses<lb/>espérances. lui fournit l'occasion de prouver<lb/>qu'il n'était pas étranger à la véritable</p>
+        <p><lb/>puyiren lui éerivit ; &amp; Sire, grace en pen¬<lb/><lb/>tieà vos bienfaits, je possède trois millions;<lb/>je vous en offre un: je destine le second à<lb/>ma fille, et je réserve le troisième pour</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283649b</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-05-19">1875</date>
+          <idno type="ARK">bpt6k7283649b</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283649b</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_ast_0.9"><catDesc>Langue « ast » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>37e Année. — No 39.</fw>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <ab><milestone unit="column" n="1"/><lb/>Les Abonnements partent des 1e et 15 de chaque meís. — Ou reçoit les Annonces cher MM. HavAs. LAPFITE, BULLIP et C^r, Place de la Bourse, 8, à Paris.<lb/>L'abonnement ani, le dśaut de renvoi de deur nustros<lb/>suivants, équivandra à un EXT.</ab>
+        <p rend="heading"><lb/>UN NUMÉRO 10 CENTIMES</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>JOURNAL POLITIQUE</p>
+        <ab><lb/>Tout ce qui concerne la Rédaction du dournal<lb/>doit être adressé à ME. EXJXEX., Rédacteur en chef,</ab>
+        <ab>
+          <stamp><lb/>On est prié de de ls nuhllenilen du jourpul. tard la veilie</stamp>
+        </ab>
+        <p rend="styled"><milestone unit="column" n="3"/><lb/>Tout ce qui concerne l'Administration du Jouraal<lb/>doit être adressé à M. MYASR.NE, directeur-Géran</p>
+        <p rend="styled"><lb/>Les articles déposés et non publiés, ne sont pas rendus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <head><lb/>Moriaix, le 10 Mai 1873</head>
+        <p><lb/>ce mois, sur la ques<lb/>tion de la suppression des élections par¬<lb/>tielles, a cause une certaine joie parmi les<lb/>ennemis de la République, qui se sont em¬<lb/>pressés de crier que l'ancienne majorité du<lb/>25 février, celle des lois constitutionnelles,<lb/>était déjà rompue. Ce vote a, eu effet.<lb/>quelque chose d'irrégulier et d'inattendu.<lb/>L'extrème gauche. les légitimistes et les<lb/>bonapartistes ont voté contre la suppression<lb/>des élections partielles, tandis que les<lb/>autres portions de l'Assemblée, avec tous<lb/>les ministres, votaient dans le sens contraire.<lb/>celui qui a prévalu. Quoiqu'il en soit, ceux<lb/>qui s'applandissent de ce resultat s'aperce-<lb/>vront bientôt, au premier scrutin important.<lb/>que leur joie était prématurée et que la<lb/>majorité, loin d'avoir perdu quelque chose,<lb/>pendant les dernières vacances, est, au con-<lb/>traire. revenue a Versailles plus compaete<lb/>et plus forte qu'auparavant, meme numé-<lb/>riquement. Pourtant, la gauchea eu tort de<lb/>S'endormir un pen, depuis le 25 février, sur<lb/>un succés encore incomplet, et il est bon,<lb/>il est urgent même qu'elle travaille à s'as¬<lb/>surer les positions déjà acquises, à les for-<lb/>tifier et à les rendre inexpugnables, car<lb/>l'ennemi, qu'elle le sache bien, ne s'endort<lb/>pas. lui, et saura profiter des moindres</p>
+        <p><lb/>On a, d'ailieurs, exagéré limportance et<lb/>la portee de ce vote. Personne ne doute<lb/>plus, ni á Versailles, ni dans le pays, que<lb/>la Chambre actuelle ne touche au terme de<lb/>son mandat et toute la question est, pour<lb/>les uns, de l'amener à bref délai, et, pour<lb/>fles autres, de le reculer le plus possible, de<lb/>-<lb/>quelques mois, quelques jours, quelques<lb/>heures mème. Le gouvernement n'a pas<lb/>fait connaitre son opimon ; mais il faut re-<lb/>counaitre aussi que personne ne le lui a<lb/>demande. Du reste, était-il bien nécessaire<lb/>qu'il fit une déclaration à ce sujet? Il doit<lb/>é̂tre clair pour tout le monde que la sup-<lb/>pression des elections partielles implique<lb/>les élections générales à la fin de la session<lb/>et la Chambre a sans doute voulu faire en¬<lb/>trer, dès à présent, le pays dans la période<lb/>de calme et de retraite qui doit condoire a<lb/>la dissolution. L'idée que la Chambre actu¬<lb/>elle pourrait survivre à la session en cours</p>
+        <p><lb/>Les journaux monarchistes crient déja<lb/>à la révision et croient y trouver l'arme<lb/>terrible qui doit avoir raison définitivement<lb/>de la République. Mais là encore ils se font<lb/>illusion, et les républicains ne craignent<lb/>nullement cette arme et croient, au<lb/>contraire, qu'elle leur sera favorable pour<lb/>l'amendement de certains points de leur<lb/>constitution. La république revisable a été<lb/>votée, mais cette forme de gouvernement<lb/>ne sera installée et en fonction que le jour<lb/>où les deux Chambres qu'elle comporte<lb/>siègeront. Jusque la, nous sommes encore<lb/><lb/>dans le provisoire, c'est-a-dire dans un état<lb/>qui est défini, mais qui n'est pas complet.<lb/>Or. personne, sauf les adversaires de la<lb/>constitution, c'est-à-dire les révolution¬<lb/>naires, dans le sens vrai du mot, n'a intérêt<lb/>à ce qu'une pareille situation se prolonge,<lb/>et, pour qu'elle prenne fin, il faut nommer<lb/>un sénat et renouveler la Chambre des dé¬</p>
+        <p><lb/>Des lors, la dissolution a perdu le care<lb/><lb/>tère dangereux que lui attribunient cer-<lb/>taines gens, et c'est le devoir de tous les<lb/>bons citoyens de la souhaiter et de la pré¬<lb/>parer aussi prompte que possible,</p>
+        <p><lb/>L'Assemblée nationale à consacré encore<lb/>la séance de samedi à la discussion du pro¬<lb/>jet sur les caisses d'épargne et de prévo-<lb/>yance. L'article 3 a été repousse finalement,<lb/>comme l'avait été la veille, l'article 2, de<lb/>sorte que la commission a été obligée de<lb/>retirer son projet de P'ordre du jour. L'As-<lb/>semblée n'a eu ensuite qu'à lever la séance,</p>
+        <p><lb/>Trois seances ont donc été perdues, et<lb/>cela au debut d'une session qui doit être la<lb/>dernière de cette législature et qui.<lb/>outre, sera forcément courte, à cause de<lb/>la session d'aout des conseils généraux Il<lb/>n'y a pourtant pas de temps á perdre, quand<lb/>tant d'autres lois restent à discuter dont<lb/>l'urgence éclate aux yeux de tous. Oui, le<lb/>lendemain du jour où, selon l'expression de<lb/>M. Ernest Picard. l'Assemblée est entrée<lb/>de son plein gré dans la «période de dis-<lb/>solution», il devient indispensable pour<lb/>elle de régler son ordre du jour de telle<lb/>sorte que pas une séance, pas une heure ne<lb/>puisse être depensée inutilement.</p>
+        <p><lb/>Le Journal officiel a publié samedi matin<lb/>un décret qui rapporte, en vertu de la loi<lb/>votée le 13 mai, le décret de convocation,<lb/>pour le 30 mai prochain, des électeurs du</p>
+        <p><lb/>Les nouvelles les plus rascurantes arrivent<lb/>de tous côtes concernant le maintien de la<lb/>paix. Le prince Gortschakoff a adressé au<lb/><lb/>prince Ortoff, ambassadeur de Russie à</p>
+        <p rend="labelled"><lb/>,l'empereut<lb/>" vous charge de faire savoir au maréchal<lb/> de Mac-Mahon que rien ne menace la<lb/>. France, et que la paix ne court absolu¬</p>
+        <p><lb/>D'un autre côté, la Gazette de Carieruhe,<lb/>du 13 mai, publie une dépèche du prince,<lb/>Gortschakoff disant que : « l'empereur de<lb/>Russie a quitté Berlin avec la conviction<lb/>» intime que les dispositions y sont des<lb/>plus conciliantes et que les instructions<lb/>* données par le gouvernement allemand<lb/>» à ses agents sont les plus propres à gu¬<lb/>« rantir le maintien de la poi</p>
+        <ab><lb/>PeoiLAErON DE l'Echo de Marlaix.</ab>
+        <ab><lb/>ASSOCATION BRETOAAE</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>il parait décidément que nous l'avons<lb/>échappé belle et que M. de Bismarck était<lb/>tout prét de lancer contre la France un<lb/>million de soldats allemands desireux de<lb/>nous rançonner mieux que jamais. Heu-<lb/>reusement que l'attitude ferme et résolue<lb/>de f'empereur de Russie et de l'Angleterre<lb/>en faveur de la paix ont en raison des vel-<lb/>leités belliqueuses du grand chancelier,<lb/>dont l'idée fixe semble étre l'humiliation<lb/>et l'abaissement complet de la l'ane,</p>
+        <p ana="#zabanshenas_ast_0.9"><lb/> pouro eu parier ns alatu</p>
+        <p><lb/> e Morning-Poitns le jour-<lb/>tsorning-Post</p>
+        <p><lb/>⟦é la vérite dea peut-être difficilemen<lb/><lb/>reupae anglé dans la crise que vient de<lb/>traverser l'Europe. Il est malheureux que le<lb/>bruit d'une guerre possible ait été désigu<lb/>que le bruit était sans fondement. De plus,<lb/>le gouvernement ayant déclaré « qu'il<lb/>avait plus de motif de craindre que la paix<lb/>pé tout naturellement à dire qu'il n'<lb/>avoit rien dans toute cette affaire et que tout<lb/>cela était un coup d'agiotage ou une éluen-<lb/>bration de journaliste</p>
+        <p><lb/>Nous désirerions vivement que cette ma-<lb/>toir fut correcte; mais nous re¬<lb/>grettons d'être obligés de dire qu'elle<lb/>la vérité et tous les détails de ce qui est ar¬<lb/>rive, il ne mettra pas en doute l'exactitude</p>
+        <p><lb/>On peut, en outre, considérer comme cer-<lb/>la crise a été beaucoup plus grave<lb/>qu'on ne l'a supposé généralement. En di¬<lb/>tant que certain parti, en Allemagne, a exer¬<lb/>ur le gouvernement de<lb/><lb/>qu'il ne serait nig<lb/>udent d'attenire, pour linévie<lb/>tuble conflit avec la France, que celle-ci ait¬<lb/>d'est pas précisément trompé ; mais on s'est<lb/>rcarte beaucoup de ce qui est la vénté vraie<lb/></p>
+        <p><lb/>Les choses ont été bien au-dela. L'Alle¬<lb/>été littéralement sur le point de<lb/>daire marcher ses troupes sur la France. E<lb/>de n'était pas là une de ces résolutions aussi<lb/>que prises. L'affaire avare<lb/>lté plus mûrement refléchie qu'on ne se l'i¬<lb/>magine. Depuis très-longtemps, le gouver-<lb/>nement allemand prenait toutes ses disposi-<lb/>de l'annee prochaine; mais le vent changeat<lb/><lb/>ordre fut donné de tenir tout pret pour pou¬<lb/>preer<fw type="digitisation-artefact"><lb/>ce gaicarqu aioae e Fa</fw></p>
+      </div>
+      <div type="article-multicol">
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>CONGRES DE MAT</p>
+      </div>
+    </body>
+  </text>
+</TEI>

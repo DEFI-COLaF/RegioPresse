@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511543306</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1852-10-30">1852</date>
+          <idno type="ARK">bd6t511543306</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511543306</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE POLITIQUE, LITTERAIRE, COMMERCIALE ET INDUSTRIELLE,</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>songe à mettre à exécution divers plans de nature a amélio<lb/>rer la navigation intérieure et à établir des lignes de com-<lb/>munication par cau, dont elle a déjà fait élaborer les</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>verses lignes de navigation que l'administration a fait étu-<lb/>dier, et qui complètent le grand réscau des voies naviga-<lb/>bles de France ; mais il y a naturellement à choisir parmi<lb/></p>
+        <p><lb/>nere, et entre Leménil et Souillac ; le canal de jonction de<lb/>la haute Dordogoe avec la Loire supérieure, destiné à éta¬<lb/>blir une communication directe entre Bordeaux et Siras-<lb/>bourg; la jonction de la basse Dordogne à la basse Loire,<lb/>par la Vienne et le Clain; les canaux de jonction de la<lb/>Loire à la Manche par la Mayenne, la Sarthe et l'Orne; le<lb/>canal de Marans à Nantes, destiné à combler une lacune<lb/>dans la ligne de navigation qui longe les côtes de l'Océan;<lb/>le canal de Marseille à Bouc, complément naturel de celui<lb/>d'Arles á Bouc; les canaux de jonction de la Saône à la Mar-<lb/>ne et à la Moselle ; des grandes et des petites Landes, pour<lb/>établir une communication entre le bassin de l'Adour et ce¬<lb/>lui de la Garonne; les canaux de la Vienne au Cher et à<lb/>PAllier; de Tarascon à Arles, de la Creuse au Cher; le ca-<lb/>nal de la Sambre à l'Escaut; le canal de jonction de la<lb/>Saône supérieure au Rhin supérieur; l'amélioration de la<lb/>navigation de la Marne entre Dizy, extrémité inférieure du<lb/>canal latéral récemment construit, et le confluent de la<lb/>Seine ; le canal de jonction des houillères de la Sarre au ca-<lb/>nal de la Marne au Rhin; les canaux de Vesoul et de Lons-<lb/>le-Saulnier à la Saône; de Dole à Salins; d'Arbois à Dole;<lb/>de la Vilaine à la Mayenne; de la Sarthe à l'Eure par l'I¬<lb/>ton; de la Loire au Rhône par Saint-Etienne. Les études de<lb/>ce canal ont démontré la possibilité d'établir la jonction du<lb/>Rhône et de la Loire par une ligne navigable qui desservi¬<lb/>rait les bassins houillers de Rive-de Gier, Saint-Etienne et<lb/><lb/>Firminy; le canal latéral à P'Arros et à l'Adour; le canal de<lb/>jorction de la Charente à la Seudre; l'amélioration des ri-<lb/>vières de P'Ain, de la Drôme, du Dropt, du Ciron, de la Ley-<lb/>re, du Moron, de l'Hérault, de la Lèze, de la Bidouze, de<lb/>PAveyron, de la Corrèze, de P'Adour, du Gave, de la Vezère,</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Cet ensemble de lignes couvre tout le territoire et s'étend<lb/>aux localités les plus reculées; il pourvoit aux besoins de</p>
+        <p><lb/>ſer laissera une partie de ces études sans réalisation; mais<lb/>celles qui tendent à relier de grands centres, et qui devien-<lb/>nent des artères transversales aux grandes voies fluviales<lb/>déjà établies, ou qui ont pour objet l'amélioration de la na¬<lb/>vigation en lit de rivière, celles-la conservent tout leur in-<lb/>oa<lb/>Boniſate.</p>
+        <p><lb/>sujet des faits signalés dans le dernier consistoire papal, et<lb/>reprochés au gouvernement de la Nouvelle-Grenade: « Les<lb/>séminaristes ont, dit-il, été expulsés de leur pieuse demeure,<lb/>et contraints de retourner vivre dans le monde au nom de<lb/>la liberté. » Est ce aussi au nom de la liberté que le grand-<lb/>duc de Toscane a fait condamner à la prison, avec travaux<lb/><lb/>forcés, deux ctoyens qui avaient lu la Bible en langue</p>
+        <p><lb/>ruissellent de toute part; la Californie n'est pas en Californic: elle<lb/>est à Paris, entre la ruo Vivienne, la rúe des Filles Saint-Thomas<lb/>et la ruc Notre-Dame-des-Victoires. Vous connaissez cet édifice<lb/>carré au fronton gree (sans colembourg), au péristyle grandiose,<lb/>entouré sur toutes ses faces d'une admirable colonnade aux cha-<lb/>pitcaux corinthlens. D'une heure à 3 heures viennent s'entosser<lb/>dans ce monument tout ce que Paris renferme de gens pressés<lb/>d'arriver à la fortune. C'est assez vous diro combien la fonte doit<lb/>ètre grande. Dans cet immense bozar, vous étes étourdi d'obore<lb/>par un murmure confus qui vous brise les tempes. Vous entendez<lb/>des voix humaines; mais ce sont des mois inarticulés, des sons<lb/>confus. Vous voyez des individus qui s'apostrophent avec anima-<lb/>tion un carnet à la main. Bh bien ! cos individus vendent et achè-<lb/>tent par centaines de millions du 41j2 p. 010, du 3 p. 00, des<lb/>fonds romains, des fonds espagnols, des fonds hollandais, des fonds<lb/>piémontais ; ils achètent, ils revendent le Nord, le Lyon, le Stras¬<lb/>bourg, le Saint-Germain, le Cherbourg, le Dijon, les jonissances<lb/>le Palais de Cristal, les docks Louis-Sapoléon, le Guadalquivir,<lb/>les mines dela Loire, Avignon, et la Grande Combo. Ils achètent<lb/>et ils vendent la banque de France et les comptoirs d'escompte, les<lb/>canaux, les obligations de la ville, le crédit foncier, la caisse by¬<lb/>pothécaire; ils vendent du zine de la Vieille-Montagae, des tissus<lb/>de lin, dos lits militaires. Ils vendent et achètent des actions de</p>
+        <p><lb/>prodoiroit le totat additionné des operations qui sont interites.<lb/>un scul jour sur les carnets réunis des agents de change ou des<lb/>coulissiers.— J'ai trois mille nords! — Je les prends!— Je<lb/>vends vingt mille, cinquante mille, cent mille franes de rente.—<lb/>Je les achète. — Voilà le perpétuel échange de paroles que vonx<lb/>entendez dans ce vaste lupanar de la richessc. Mais, direz-vous,<lb/>ils sont donc tous millionnaires, pour achetee ainsi et vendre des<lb/>valeurs considérables et de toute nature. Erreur! quelquefois ce<lb/>lui qui vous achète vingt-cinq mille francs de rente ne sait pas<lb/>S'il aura do quoi diner. A còté des opérations séricuses se trouve<lb/>l'opération à termo, où vous trouvez un acheteur qui n'a pas le<lb/>capital nécessaire pour payer ce qu'il achète, et un vendeur qu<lb/>n'a point en portéfcaile l'action, le coupon de rente qu'il s'engage</p>
+        <p><lb/>est mêmo d'autant plus ordonte, que c'ost à peu pres la senle à<lb/>avons vu, avant 1808, le fossé et la culbute aa bout du stceple-<lb/>chose de la hausse et de la boisse. Mais à ces div erses épogoes<lb/>la place n'était pas encombrée comme elle l'est aujourd'hui, et les<lb/>actions de chemin de for n'avaient pas atteint les cours fabuleux<lb/>nu'elles ont atteints aujourd'hui. L'appétit de la primo s'est déve-<lb/>loppée de la façon la plus pantagruélique. Ontre les entreprises<lb/>industrielles courantes, et déjà cotées au parquet, ou circulant<lb/>dans le gouffre de la coulisse, on parle d'ono mulitude de grande<lb/>ou de petites affaires qui vont affluer sur la placo et tendro icurs<lb/>omorces oux capitalistes. Il n'y a pas un banquier à Paris à qui on<lb/>ne vienne proposer tous les jours de mettre en actions du sel, du<lb/>cuivre, da fer, du feu, du soufre, des minerois, des produits chi-<lb/>miques, des gaz, des tronçons de chemins de for, des charbons,<lb/><lb/>monnaie à la bourse de Paris. Les tripolages du temps de Law.<lb/>sur lesquels M. de Voltaire a écrit de piquantes pages, n'étoient<lb/>qu'un jeu d'enfant à còlé des trésors de papier qui servent aujour.</p>
+        <figure type="decoration"/>
+        <p><lb/>présager, on est effrayé de l'immense catstrophe fi noncière que<lb/>pourrait survenir. Un employé do la banque me disait encore co<lb/>matin : La crise de 1818 a été terrible; et cepeudont, à cette épo-<lb/>que, la bonque de Fronce en a été quitte pour la peur, elle n'a<lb/>rien perdu. Aujourd'hui, si unc crise séricuse sarveuait, elle a c<lb/>dépót pour 80 millions d'actions de chemins de fer, qui n'ouraient<lb/>pas plus de valcur que les assignats de 93. Ce que la banque do<lb/>France éprouveroit de dommoge, tous les établissements de finanec,<lb/>de commeree et d'industrio en épronveraient, le contre coupsurune<lb/>échelle plus ou moins vaste. Je ne parlo pas des individus qui<lb/>s'étant couchés riches, se réveilleraient ruinés; leur nombre scroit<lb/>incaleulable; car. dans les crises de ce genro, le ricochet se pro-</p>
+        <p><lb/>Abon entendeur, salui! Spéculateurs, soyez p<lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><milestone unit="column" n="3"/><lb/>Un correspondant de l'Indépendance belge lui écrit de Pa-<lb/><lb/>ris?</p>
+        <p><lb/>la poste, le bilt de falre part suivan, libhographié dans un<lb/>padre noir, avec une urne funéraire, larmes, etc., et intitulé:</p>
+        <lg>
+          <l><lb/>Au grond convoi de votre fille</l>
+        </lg>
+        <p ana="#zabanshenas_fr_0.6"><lb/>l'envoi de ces vers par la poste; mais ce qui est vrai, c'est<lb/>qu'ils existent depuis 1804 ; ils furent composés à l'occasion<lb/>du couronnement de l'empereur Napoléon, etont souvent été</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol">
+        <p rend="labelled"><lb/>íasectes arrondis, blanchàtres, véritable atome animalisé, dont le<lb/>nomgénérique est ciron. Or, il me passa tout à coup par la tète de<lb/>étudier quelques instants. L'inscete allait, venait, courait, P'arrè¬<lb/>Rien de plus évident que, se sent́ant toin de son milieu ordinaire,<lb/>do son monde, de sa patrie, il était inquict et agité. Pauvre ani¬<lb/>malcule, dis-je en moi-mème, qui es-tu? quo vas-tu devenir?<lb/>pùas-tu commencé ta frèle existence? quel en sera le terme?<lb/>Noss n'en savons pas plus que toi à oct égard sur nous-mémes, et</p>
+        <p><lb/>det d'orgueil, m'éblouit et m'exalte. Tout à ccup, en véritable<lb/>miner un instant la vic, les actions, en un mot, la destinée de cet<lb/>tensis une plume à la main, je la plaçai brusquement au-devana<lb/>de linsecte conrant au haxard. Le ciron s'arrèta tout court, le<lb/>iaconnu, mais imminent, il hàta ses pas, et mes ycux ne pouvoiene<lb/>plus distinguer l'agitation de ses petites pattes, tant leur mouve-</p>
+        <p><lb/>servation, je resssisis ma plume et j'enfermerai l'animalcule dans<lb/>na cerele d'enere, caricux de savoir le parti que prendrait cet in-</p>
+        <p><lb/>a eiron sur son chemia</p>
+        <p><lb/>Il réfléchissait, puisqu'il hésita à franchir le corele noir, vrai<lb/>dans sa frayeur du souffle qui menaçait de l'emporter, puisqu'il<lb/>hátait sa marche, présumant que le danger passé pouvait repa-<lb/>raître, puisqu'il sentait que cette immense surfaco blanche sur<lb/>laquelle il était perdu, égaré, était un pays inconnu, couvert de<lb/>montagnes, véritable désert ou il ne devait rien espérer pour sa</p>
+        <p><lb/>de sens; mais comment concovoir lour efroyable potitesel et<lb/>pourtant l'organe auditif́ est sensible peut-ètre a la dix-millième<lb/>partie d'ane onde sonore; les ycux ne sont pénétrés que par ur<lb/>globule de lumic̀re, etc., et ces sensations ont suffi pour détermi-<lb/>un mot, l'instinct, la raison des bétes, pour l'engager à prendre<lb/>un parti, pour fuir un danger actuel et puissant. Nous le savons, le<lb/>grand et le potit ne sont ricn en cux-mnémes; ils n'ont de réalité</p>
+        <p><lb/>rang qu'il doit occuper dans l'échelle animalo. Le ciron, tont ci-<lb/>ron qu'il est, est un étre complet dans son genre; son économio<lb/>est fabriquée, disposée pour que sa vie parcoure les phoses div er-<lb/>ses desa duréo; son corps est un tout organiquo qui vit, qui<lb/>conspire, selon l'expression d'Hlippocrate, pour un but déterminé,</p>
+        <p><lb/>visceres les fonctions de la nutrnion, de l'osimilation, sy fout<lb/>régulièrement; peut-être mème le ciron est-il un animal cornas-<lb/>sier, peut-étre mème se nourrit-il d'atomes animés ; car remar-<lb/>quons bien que, dans l'échelle de l'onimalité, il y a infiniment<lb/>plus d'animaux ou d'animalcules ou-dessous qu'au-dessus du ci-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>daits; il en est qui tiendraient quelque chose comme quatre mil-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>La digestion du ciron annonce aussi et incontestoblement une<lb/>circulation, un cour quelconque, des vaisscaux, mais aroc ee<lb/>ayant philosophé, » il franch<lb/>ses mouvements. J'eus bean, dans la suite, tracer autour de luv<lb/>de nouveaux ccreles, petits, moyens, à larges diamètres: en rai-<lb/>son de l'expérience qu'il avoit acquise, il les franchit hardiment,</p>
+        <p><lb/>Alors jo le soumis à un autre tourment d'expérimentation;<lb/>que voulez-vous? Je voulais savoir jusqu'où s'éteadroit ma su¬<lb/>préme puissance sur ce ciron qui so défendait si bien, tout en lui</p>
+        <p><lb/>papier, je souflai dessus aveo forco; le ciron s'arróto; bicn plus,<lb/>voulant braver l'ouragon, il se cramponno, à l'aide de ses griffe-<lb/>microscopiques, dons l's anfractuosités du papier; de mémoire de</p>
+        <p><lb/>Un moment après, bien assuré quo la tourmente étar Fce<lb/>il reprit sa couric, et mème d'une manièro ossez rapice, </p>
+        <p><lb/>minateur, je redoublai de violenco par mon souffe, je lançai l'in-<lb/>fortuné ciron dans l'espace et je ne le revis plus, pensant néan-<lb/>moins, honteusement fier de mon pouvoir, qu'un ètre infiniment<lb/>au-dessus de moi, dans l'ordre des puissonces hiérarchiques de<lb/>lunivers, avoit proboblement aussi le droit, peut-êtro la volonté<lb/>de me livrer à ces effroyables malleurs qui écrasent si souvent</p>
+        <p><lb/>ques de ce grand événement ne tardèrent pas à se présenter à<lb/>tions diverses, son courage dans la lutte, me donnèrent beaucoup</p>
+      </div>
+    </body>
+  </text>
+</TEI>

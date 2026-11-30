@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Aiòli</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135990r</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Aiòli : que vai cremant tres fes pèr mes / baile dóu journau : Folcò de Baroncelli</title>
+          <publisher>F. de Baroncelli (Avignoun)</publisher>
+          <date when="1801-04-17">1801</date>
+          <idno type="ARK">bpt6k8135990r</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135990r</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pap_0.3"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>PROUMIERO ANNADO, No F</fw>
+        <fw type="runningTitle"><lb/>DIVENDRE, 17 D'ABRIEU 1801.</fw>
+        <lg>
+          <l><lb/>Nautri, li bon Prouvençau,</l>
+          <l><lb/>Au sufrage universau,</l>
+          <l><lb/>Voutaren pèr loli</l>
+          <l><lb/>E faren l'aiôli.</l>
+        </lg>
+        <ab><milestone unit="column" n="3"/><lb/>Vidoun, Vidau,<lb/>Segound la vido<lb/>Lou journau.<lb/>Prouvèrei de meinounie</ab>
+        <ab><milestone unit="column" n="1"/><lb/>F. MISTRAL.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>QUE VAI CREMANT TRES FES PÈR MES</p>
+        <figure/>
+        <figure type="decoration"/>
+        <figure type="table"/>
+        <ab ana="#zabanshenas_viva-1235_0.8"><lb/>BURÉU DE REDACIOUN<lb/>E D'ABOUNAGE:<lb/>M. Folce DE RAnONCELAI,<lb/>au palais deu Roure,<lb/>EN AVIGNOUN</ab>
+        <figure type="decoration"/>
+        <ab><lb/>Baile dou journau:<lb/>Folcò DE RARONCKLLI.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.6">
+        <ab><lb/>La tombée.<lb/>Lou mèstre de la Manecantarié, ié disien<lb/>l'abat Micou. Un pichot liounés, la tèsto en<lb/>pouncho, la faci blavo coume uno toumo de<lb/>caiat, que de-longo fretavo si man e nous<lb/>venié ansin emé l'acènt canut: « Les Gones,<lb/>s'agit pas de chôser ni de pas faire, faut faire.»<lb/>Dóumaci se fasié pas grand besougno. Pourta<lb/>la crous à dos man e li candelié de prouces-<lb/>sioun, servi la messo dou grand e dóu pichot<lb/>coustat, boufa l'encensié sènso brula la den-<lb/>sello de nòstis aubo, — ah ! gusas d’encensié,<lb/>me n'a fa bagna de camiso, pèr lou manda,<lb/>lou recassa, jouga coume se dèu d’aquéu<lb/>viro-bouquet, gros viro-bouquet d'argènt !<lb/>— Tout acò, Moussu Micou nous l'ensignavo;<lb/>tambèn à canta l'antitòni e si respons, à s'au-<lb/>boura tout-d'un-tèms en quilant entre dos<lb/>genufleissioun « O Domine !... Heu mihi!»<lb/>E, vous responde qu’ère fièr, quand moun<lb/>tour venié de canta « Heu mihi!»</ab>
+        <ab type="head"><lb/>sub tuum prasidium.</ab>
+        <ab type="head"><lb/>La MANECANTARIÉ</ab>
+        <ab type="head"><lb/>SOUVENI</ab>
+        <p><lb/>Dou tèms qu'ère clerjoun à la Manecantarié<lb/>de Sant-Pèire, de Lioun, —soulamen quaranto<lb/>an d'acò, pauri foutrau que sian de leissa fugi<lb/>la vido, de pas la retène émé li det, li dènt,<lb/>l'agripamen de tóuti nautre, — d'aquéu tèms<lb/>dounc de mi pichòtis annado, de fes que f'a,<lb/><lb/>dins un balans de campano dimenchalo, dins<lb/>Fóudour d'un tros de pan signa qu'un de mi<lb/>drole adus à l'oustau, me revènon d'envoulado<lb/>de souveni: aucèu de primo, coume se dis en<lb/>Camargo.</p>
+        <p><lb/>S'ensajave de n'arrapa quauquis-un pèr lou<lb/>fin bout de sis aleto e de vous li manda, —<lb/>piéu! piéu! tóuti viéu, — pèr li leitour de<lb/>PA?</p>
+        <p><lb/>Anen! dau!</p>
+        <ab type="head"><lb/>Li vèspró.</ab>
+        <p><lb/>Dimenche, tres ouro. Pas forco mounde<lb/>dins la glèiso. Emé si subrepelis blanc ami-<lb/>douna de fres, tóuti rede d'empesaduro, lou<lb/><lb/>rabat de sedo que ié coutigo lou mentoun, —<lb/><lb/>en semano lou rabat èro de sargeto negro,<lb/>brouda de perlo blanquinello, — li clerjoun<lb/>e tènon asseta dins lou Cor, di dous coustat<lb/><lb/>dóu grand-autar, souto li pupitre en ferre di<lb/>cantaire. Fai sourne, fai negre. Darrié li vei-<lb/>riau pinta de blu lou cèu liounés se devino,<lb/>embrumassa, tout en aigó. E iéu, paure cici<lb/>niejournen elsila dins lou nord de Franço, me</p>
+        <p rend="styled"><lb/>Messiés li coulabouradou e courrespoundent de<lb/>rAioli. qu'avien pèr abitudo de manda sis article<lb/>à M. Frederi Mistral, soun prega, à parti d'aro,<lb/>de lis espedi tout dre au burèu dóu journau.<lb/>Moussu e Madamo Mistral, despièi lou 14 d'a-<lb/>briéu, soun parti pèr l'Itali - ounte dévon via-<lb/>geja, cresèn, un parèu de mes. Mai T'Aioli, de<lb/>tèms en tèms, reçaupra de si nouvello.</p>
+        <p rend="styled"><lb/>En atendent, M. Anfos Daudet, l'iluetre c galoi<lb/>roumansié, en bon prouvençau qu'es, voulènt<lb/>countribui à l'espandido e au trelus de nosto fueio<lb/>prouvençalo, mando vuei à lAloli, en lengo<lb/>prouvençalo, lou bouniquet moussèu que vai segui.<lb/>E de mai nous proumet, pèr plus tard, un outre<lb/>estudi entitula Mi Pou, encaro mai descouloupa.<lb/>Emé d'ajudo ansin pèr boulega la pasto, l'Alòli,<lb/>es tout vesible que noun pou que reûssi.</p>
+        <ab><lb/>FOLCÒ DE BARONCELLI.</ab>
+        <p><lb/>En mai, au calabrun, avans de quita l'escolo,<lb/>li clerjoun cargavon si subrepelis e descendien<lb/>pèr lou Sub tuum dins la capello de la Vierge.<lb/>Ges de lume. Lou mes de Mario s'atubavo<lb/>qu’uno ouro plus tard. Dins lou grand chut<lb/>de la glèiso sourno e deserto, rèn se vesié que<lb/>Nou blanc di roso blanco en nevadisso sus<lb/><lb/>l'autar, lou blanc di mousselino agrouvado en<lb/>round pèr prega: rèn s'ausié que nòsti voues<lb/>d'enfant, clarinello, vierginenco, que sènso<lb/>canta vounvounavon dins l'Escur embauma :<lb/>Sub tuum prasidium confugimus...</p>
+        <p><lb/>Mistèri, prefum, blancour. Coume vaiqu'après<lb/>tant d'annado, aquelo preguiero de tastoun<lb/>dins la capello de la Vierge m'adus coume un<lb/>fremin de femo, uno óudour de bouquet<lb/>nouviau?<lb/>vese penecant sus moun sèti de bos, emé li<lb/>saume de Dàvi pèr bressolo... mn... mn... mn...<lb/>Tout-d'un-cop uno trounadisso espetis dessus<lb/>ma tèsto, la voues de l'abat Albert, un gros<lb/>segoundàri que, la cabesso entre li man, li det<lb/>caviha dins lis auriho, bramo coume un brau :<lb/>In exitu Israel de Ægypto, domus Jacob de po-<lb/>pulo barbaro... o.</p>
+        <p><lb/>Oh! d'aquéu barbaro! Aquéu tros de latin<lb/>ferra que passavo en petarradant sus ma bar-<lb/>reto, que fre, quelo pòu me fasié! Oh ! lou Lioun<lb/>negras, lou Lioun dóu neblas, di babaroto !<lb/>Emai iéu, pecaire! auriéu vougu m’enfugi<lb/>liuen, bèn liuen de soun « populo barbaro »!</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.1 #zabanshenas_pap_0.3">
+        <head><lb/>LOU TERRAIÉ D'ARAMOUN</head>
+        <p><lb/>En esperant qu'emé lou beu tèms revéngon mai li voto.<lb/>li lucho emé li joio, voulès que léu vous charre un pau<lb/>dóu Terraié? Nèro un de luchaire, aquéu ! e di fièr e di<lb/>roumavage. li tambour rampelavon</p>
+        <lg>
+          <l><lb/>Quau voudra lucha,</l>
+          <l><lb/>Que se presènte !</l>
+          <l><lb/>Quau voudra lucha,</l>
+          <l><lb/>Que vèngue au prat!</l>
+        </lg>
+        <p rend="labelled" ana="#zabanshenas_frp_0.9"><lb/>Vous parle aperaqui d'uno setanteno d'an, - quau<lb/>se presentavo dins lou round? Ero lou Terraié. E quand,<lb/>pièi, la musico jougavo l'er di joio, quau anavo querre<lb/>la cherpo o la tasso d'argent ? Lou Terraié é de-longo lou<lb/>Terralé. A Beu-Caire, à Tarascoun, en Avignoun, à Ni-<lb/>mes emai en Arle, l'empourtavo sus tóuti ; éro lou ga¬<lb/>gnaire de la lucho, à tóuti li grandi voto de Prouvenço e<lb/>de Lengado.</p>
+        <p><lb/>De soun noum d'oustau s'apelavo Louiset Martin; mai<lb/>coume de soun mestié éu fasié de terraio, li gènt noun ié<lb/>disien que lou Terraié, e aquéu subre-noum l'es plus<lb/>toumba. Nascu, vers la fin dóu darrié siècle, au vilage<lb/>d'Aramoun, l'a leissa 'no reputacioun d'ome fort, coume,<lb/>dins lou Coumtat dirian Meissounié, sabés? aquéu Meis-<lb/>sounié que pourtavo sa carreto quand li miòu voulien.<lb/>pas tira. Pichoutet, garru, rablot, ben pres, ben estampa,<lb/>t'avié de bras poupu, t'avié d'espalo de ferre em'un con-<lb/>tet d'acié! Sentié soun Ercule ! Ero tout de nér, moun<lb/>ome ! emé soun er tant-sié-pau bounias, avié lou flò de<lb/>Diéu dins lou pitre. Vous ai di que fasié de terraio. Ab!</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Rèn s'oublido, rèn se perd, d'aquéu bèu<lb/>proumié de la vido. Lis èr de vèspro e de<lb/>messo, lou biais de l'encensié e di dos bureto,<lb/>l'uno pèr lou vin, l'autro pèr l'aigo, tout co<lb/>que l'abat Micou nous ensignavo, m'en souvène<lb/>encaro au-jour-d'iuei; e lou dimenche matin,<lb/>quand lou clouchié de Santo-Cloutido ma,<lb/>vesino campanejo, m'aparèis lou cartounié<lb/>mounte rejougnian, dins la sedo d'un papié,<lb/>lou barretoun de velout de la grand messo.<lb/>Mi soulié brounza, mounte soun ? Quau a vist<lb/>mi long debas negre? « Allons, les gones, la<lb/>tombée !... » nous crido Moussu Micou.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>A Lioun se disié La tombée lou darrié de la<lb/>messo, aquéli gros balalan que rounflavon<lb/>dins lou pichot escalié en viseto de la Mane-<lb/>cantarié, mounte li clerjoun, touti en velout e<lb/>en dentello, brave coume d'angelot, barrulavon<lb/>en se mandant de bon cop de pèd.</p>
+        <ab><lb/>AnfOS DAUDET.<fw type="digitisation-artefact"><lb/>gallica.bnf.fr / Bibliothèque</fw></ab>
+        <lg>
+          <l><lb/>Au mes d'abriéu</l>
+          <l><lb/>Te deleuges par d'un fréu;</l>
+          <l><lb/>Au mes de mai,</l>
+          <l><lb/>Enca noun sai;</l>
+          <l><lb/>Au mes de jun,</l>
+          <l><lb/>Prengues counsèu de degun.</l>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

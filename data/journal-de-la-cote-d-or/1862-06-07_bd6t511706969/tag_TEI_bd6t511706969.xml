@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511706969</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-06-07">1862</date>
+          <idno type="ARK">bd6t511706969</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511706969</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_lij_0.6"><catDesc>Langue « lij » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.7"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>10 18 FRANCS PAR AN.</fw>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal de la</p>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <ab ana="#zabanshenas_fr_0.6"><milestone unit="column" n="2"/><lb/>Tout ce qui concerne l'Adminlstrstion et la Rédoction don être sdreses franco à MT. Charlos NOELLAT.<lb/>bonnet de nuit sur ses yeux et dormit du et les gendarmes. L'oncle et le neveu bu¬</ab>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>ADMINISTRATION ET RḰOACTION, PLACE DU PALAIS, 2, A DIION.<lb/>Les Bareaux sont oxteris tous les jeurs de 8 à 5 heures</p>
+        <ab ana="#zabanshenas_lij_0.6"><lb/> <lb/>o do d́paremen, e de ps p</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><lb/>eures de Rome du juia portent qu</ab>
+        <figure type="table"/>
+        <p rend="structured"><lb/>antes,er nous transmet</p>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>d</p>
+        <p><lb/>cussion sur</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>    <lb/>confnce du pays. e mioce</p>
+        <p rend="dateline"><lb/>BOME, 5 jui</p>
+        <p><lb/>Ear. le pape a sccordé une audience<lb/> et trs d<lb/> et trois d'trict</p>
+        <p><lb/>our et deux cent foixante dix<lb/>deux cent soixante-dix-</p>
+        <p rend="labelled"><lb/>de dos ne </p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>egowin</p>
+        <p rend="labelled"><lb/>oresur lot d'Autriche est close Ils ont ee</p>
+        <p><lb/>M. Minghetti dit que la tentative projetée<lb/>organisé, nous pourrons parler haut et<lb/>l'Europe nous écoutera. » Trois orateurs<lb/>ont appuyé la demande d'une enquéte, et<lb/>nient que le ministère pessède la confiance</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Italiens devient un encouragement pour<lb/>tion marque le pas, il marche à son but. A<lb/>de prètres accourent de tous les points où<lb/>la cour pontificale comple des adhérents,<lb/>organisent des manifestations en faveur de<lb/>l paraté t pioille et nt des ovtions</p>
+        <p><lb/>réconcilier avec les patriotes. Remonter le<lb/>courant, e'est précipiter Victor-Emmanuel<lb/>et la dynastic dans des dangers inévita-<lb/>à la conquéte de Rome et de Venise, c'est<lb/>marcher à l'unité italienne. M. Ratazzi<lb/>ments sur lesquels elle appelle particulière<lb/>est une protestation des commissaires fran-<lb/>pour objet, de la part du Mexique, de ven-<lb/>profit de qui que ee soit, tout ou partie des<lb/>terraios, propriétés ou revenus formant le<lb/>gage sur lequel reposent les créances que<lb/>Le second document est une réponse du<lb/>la protestation de MM. les commissaires ne<lb/>l'empechera pas de conclure des traités ou<lb/>conventions auxquelles elle se réfère, au¬<lb/>tant qu'il le jugera convenable et qu'il en¬<lb/>trera dans ses facultés, attendu qu'il usera,<lb/>en cela, d'un droit inhérent à la souverai-</p>
+        <p><lb/>nications, c'est que le traité dont il est<lb/>question devrait étre conciu avec le cabinet<lb/>de Washington. Du reste, une dépéche de<lb/>notre ambassadeur aux Etats-Unis, vient<lb/>de dénoncer officiellement au président<lb/>Lincoln le manifeste adressé au gouverne¬<lb/>ment mexicain par MM. Jurien et de Sali-<lb/>gny, plénipotentiaires français. La ques-<lb/>tion, comme on le voit, se pose au Mexique<lb/>de plus en plus entre la France et les Etais-</p>
+        <p><lb/>merique</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>, </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>gueurs de la détention préventive soient<lb/>abrégées. Voici la conciusion de cel ar¬</p>
+        <p><lb/>disons, au nom de la constience poblique : Trois<lb/>tionnel, ni mise en libert́ définitive, eest trop<lb/>question du pouvoir temporel ; après avoir<lb/>établi que ce pouvoir, invoqué par l'Eglise<lb/>comme la garantie de son indépendance, se<lb/>trouve en conflit avec le droit que récla-<lb/>ment les Romains de se donner un gouver¬</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Le saiat- père est donc inéritablee <lb/></p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>d'hui sur toutes les autres questions dans la</p>
+        <p><lb/>che à lextension plus ou moins grande que roce-</p>
+        <p><lb/>patriotisme. Il y a sons doute tel momest dons</p>
+        <p><lb/>rues de notre confrére de Bordeaux. La<lb/>défaite de Juarez, l'entrée de nos troupes<lb/>des soldats de la France, voilà des points<lb/>sur lesquels désormais tout le monde n'a<lb/>plus qu'une pensée. Mais il reste toujours<lb/>coter l uege qu'on fera de e irlompbe.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>Dives qu'on va faire chez lui une visite do¬<lb/></p>
+        <p ana="#zabanshenas_viva-1235_0.7"><lb/>du Pergle comene le comple des emaigres<lb/>et des traltres. Tu apprendras de moi à sui-</p>
+        <p><lb/>du peu à peu l'audace qui d'abord le servait<lb/>dans ses entreprises. La révolution l'ef-<lb/>frayait. Tout entier à l'heure présente, il<lb/>tremblait pour ses biens, si récemment ac-<lb/><lb/>quis, et pour sa vic. Esclave misérable de<lb/>la peur, il masquait d'un reste d'audace sa<lb/>mortelle inquiétude. Il aurait voulu faire<lb/>sa paix avec le passé, il aurait sacrifié vo¬<lb/>lontiers la République au soin de sa propre<lb/>vie; mais la destinće le poussait en avant<lb/>malgre lui. Il craignait de perdre la faveur<lb/>des clubs, de laisser à d'autres l'utile mo-</p>
+        <p rend="labelled" ana="#zabanshenas_lin_0.7"><lb/>comité révolutionnaire du département.</p>
+        <p rend="labelled"><lb/>étonné d'apprendre l'ucage que j'ai fait de</p>
+        <p><lb/>tion. Le comité révointionnaire jugera ma<lb/>conduite. Quoi qu'il arrive, j'aurai fait<lb/>mon devoir. J'offre ma vic à la Républi-<lb/></p>
+        <p rend="labelled"><lb/>Je suis le gardien don lexemple<lb/>Barré. Je ne véux pas donnor l'exemple</p>
+        <p><lb/>rire sec et strident comme le bruit d'un fu¬</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>Citoyen administrateur, dibi, je suis sommel des justes.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.3">
+        <p><lb/>lons politiques de tout ce qui a trait aux<lb/><lb/>pélerins de la canonisation romaine. Je<lb/>n'exagérais pos en vous disant que la ca-<lb/>moment à un tohu-bohu belliqueux vérita¬<lb/>blement indescriptible. Les avis les plus<lb/>étranges sont ouverts dans les salons, har-<lb/>dis de la prélature romaine, au premiet<lb/>rang desquels se place le salon du cordina<lb/>Altieri. C'est là que trône M. Veuillot, et<lb/>qu'il inspire l'épiscopet des deux mondes.<lb/>Le pape, avec son imperturbable placidité.<lb/>accueille avec un sourire tous les avis, re¬<lb/>mercie d'un mot gracieux et d'une béné-<lb/>diction onctucuse le donneur de conseils,</p>
+        <p><lb/>des rétements ecclésiastiques, les efforts<lb/><lb/>des petits abbés brùlant de se faire voir au<lb/>premier rang et d'arracher un regard des<lb/><lb/>personnages haut placés; puis les émissai¬<lb/>res réguliers ou interlopes de tous les can-<lb/>didats politiques en disponibilité ; enfin le<lb/>visiteurs de passage, moitié touristes, moi¬<lb/>ué pélerins, convaincus qu'ii est bien porte<lb/>de se mèler ostensiblement à l'aristocra¬<lb/>tie du pouvoir temporel, et enfin les femmes<lb/>curicuses de splendeurs, de proiestations,<lb/>de zouaves et de cardinaux, et vous aurez<lb/>une idée du mouvant et bizarre panorama<lb/>qui s'offre dans ce moment à Rome à</p>
+        <p><lb/>une pompe et des attentions exceplionnel.<lb/>les, était, dit-on, porteur d'une lettre auto¬<lb/>graphe de l'empereur. Le personnel déjà<lb/>énorme de l'épiscopat présent à Rome, va<lb/>s'accroitre prochainement, si je m'en rap-<lb/>porte à une version aujourd'hui accréditée,<lb/>et d'après laquelle le gonvernement italien<lb/>aurait levé l'interdit prononcé contre les<lb/>évèques, italiens qui croiraient devoir se<milestone unit="column" n="3"/><lb/>leur patriote que toi. Signe l'ordre. Je ma</p>
+        <figure type="decoration"/>
+        <p><lb/>à peine les portes de l'orient lorsque la<lb/>belle Louise de Dives s'habilla pour aller<lb/>retrouver son père. Les rossignols chan¬<lb/>taient sur la cime des arbres de l'avenue.<lb/>les fauvettes gazouillaient dans la forét voi-<lb/>sine, les grands bœeufs muets à l'ocil doux<lb/>et triste qui semble regretter l'amour.<lb/>paissaient tranquillement dans les prairies:<lb/>toute la nature semblait pleine de bonheur<lb/>et de sécurité. Seule, Mue de Dives, agitée<lb/>d'une vague inquiétude, n'avait pu dormir.<lb/>Elle craignait pour Roland, elle craignait<lb/>encore plus pour son père ; le moindre<lb/>bruit l'effrayait et lui paraissait étre l'a-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>oendant de ce sauvage. Il boissait les yeux<lb/>devant le regard impérieux de Rodolphe.</p>
+        <p rend="labelled"><lb/>drai te chercher avec les gendarmes et la<lb/>garde nationale. (Tiens-toi prét à prendre<lb/>le commandement, dit le paillasse. Il faut<lb/>que l'expédition soit terminée à dix heures.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>méle. La Providence travaille pour moi.<lb/>Le marquis va résister. On le prendra, on<lb/>le guillotinera avec son oncle. Je m'en lave<lb/>aura peur et se jettera dans mes bras en<lb/>et, si je puis arracher sa fortune aux mains<lb/>de la nation, ec sera la plus riche héritière<lb/>du département et unc épouse adorable.<lb/>Tout va bien. Fasse seulement le ciel que<lb/>cet odicux paillasse ait la téte cassée dans<lb/>l'expédition de demain; mon bonbeur sera</p>
+        <p rend="labelled"><lb/>dit il en l'embrassant, je le vois à tes yeux<lb/>qui sont mois vifs qu'à l'ordinaire. Chasse<lb/>les mauvais rèves. Roland ne court aucun<lb/>risque jusqu'à demain, et ce soir nous le</p>
+        <p><lb/>se trompent l'un l'autre, feignirent une<lb/>gaieté extraordinaire. Ils déjeùnèrent avec<lb/>Roland, qui riait franchement de la triste.<lb/>figure que devaient faire le lendemain Barré<lb/>rent à la santé du roi Louis XVII, et priè-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

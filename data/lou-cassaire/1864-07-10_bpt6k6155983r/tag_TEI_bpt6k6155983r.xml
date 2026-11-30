@@ -1,0 +1,315 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Cassaïre</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k6155983r</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Cassaïre : eis bouèneis pèços prouvençalos et à tout escrit francès sur la Prouvençou / [dir. Marius Feraud]</title>
+          <publisher>M. Feraud (Marseille)</publisher>
+          <date when="1864-07-10">1864</date>
+          <idno type="ARK">bpt6k6155983r</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k6155983r</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.1"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>TROISIEME ANNEE.</fw>
+        <fw type="numbering">(N° 132)</fw>
+        <ab><milestone unit="column" n="1"/><lb/>Eis bouèneis Pèços prouvençalos et à tout Escrit francès sur la Prouvenço.<lb/>Hononé de a haute approbation de S. A. I. le Prince Louis-Lucien BONAPARTE.</ab>
+        <ab>
+          <stamp><lb/>10 JUILLET</stamp>
+        </ab>
+        <p rend="heading" ana="#zabanshenas_nrm_0.6"><milestone unit="column" n="2"/><lb/>parAIsSant tous les samEDIs Au soiR.</p>
+        <ab><lb/>PRIX DU NUMÉRO :<lb/>Pour Marseille, 10 centimes.<lb/>Hors Marseille, 15 centimes.<lb/>Les manuscrits déposés ne seront<lb/>pas rendus.<lb/>Pour les Abonnements et Commandes au-dessus de 1 fr., adresser la somme en un bon de poste; au-dessous de 1 fr., en timbres-poste. (Aff.)</ab>
+        <figure type="table">
+          <head><lb/>ABONNEMENT:</head>
+        </figure>
+        <ab ana="#zabanshenas_pica-1241_0.6"><lb/>On s'abonne à Marseille,<lb/>Chez M. FERAUD, libraire- éditeur,<lb/>Quai du Port, 32.<lb/>Pour toute l'Algérie, s'adresser chez M. Reverté-<lb/>gat, rue de la Banque, 8, à Alger.</ab>
+        <p rend="heading"><lb/>BRAVO! MARIETTO..</p>
+        <lg>
+          <l><lb/>Uno moudisto jouvenetto,</l>
+          <l><lb/>Degourdido et ben poulidetto,</l>
+          <l><lb/>Que sortiet d'en pensien d'Azai,</l>
+          <l><lb/>Un jour, anant faire un assai</l>
+          <l><lb/>Un pauc luench de sa chambretto,</l>
+          <l><lb/>Li prend de faire lou kakai...</l>
+          <l><lb/>S'anaves leou chez ta cousino?</l>
+          <l><lb/>Asso, puis dis, nen fasses ren,</l>
+          <l><lb/>Bessai nen auries pas lou tems ;</l>
+          <l><lb/>Pourtant sies ben uno couquino,</l>
+          <l><lb/>Es quand la cavo ti chacrino</l>
+          <l><lb/>eue per forço, ti nen souvent.</l>
+        </lg>
+      </div>
+      <div type="article-continued">
+        <lg>
+          <l><lb/>Se dins lou found de ta toupino</l>
+          <l><lb/>Aguesses vegea toun esquino</l>
+          <l><lb/>Avant de sorti la maisoun,</l>
+          <l><lb/>Aro ti sentries pas besoun</l>
+          <l><lb/>De courre coumo uno galino</l>
+          <l><lb/>Faire toun uou dins un cantoun.</l>
+        </lg>
+        <lg>
+          <l><lb/>S'enfilo en caminant de caire</l>
+          <l><lb/>Per si descargar doou farçun,</l>
+          <l><lb/>Intro dins un vaste coumun,</l>
+          <l><lb/>S'enhausso leis raubo, et pecaire!</l>
+          <l><lb/>Dins un cantoun fach sonn affaire</l>
+          <l><lb/>En cresent que l’aviet degun:</l>
+        </lg>
+        <lg>
+          <l><lb/>Dous jouvenas la regardavount,</l>
+          <l><lb/>Per la mies veire si poussavount,</l>
+          <l><lb/>Accoudas sur un fenestroun,</l>
+        </lg>
+        <figure type="decoration"/>
+        <ab><lb/>5oe ai./Bibèuenaio</ab>
+        <pb facs="0002.xml"/>
+        <milestone unit="page" n="634"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.1 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="2"/><lb/>-</ab>
+        <ab type="head"><lb/>Regardaví se de ma petto<lb/>Nen aviaz proun per touteis dous.</ab>
+        <ab type="head"><lb/>SALMIGONDIS</ab>
+        <lg>
+          <l><lb/>Que lou français vaguo si fare fiche,</l>
+          <l><lb/>Ei ny prou beou, ny prou fin, ny prou riche;</l>
+          <l><lb/>Et désormais ma favello sera</l>
+          <l><lb/>Lou proubençal, viel jargoun restaura.</l>
+          <l><lb/>Fau lou saper per estre un galant ’omme,</l>
+          <l><lb/>Et s'en serbir defonera coumo at home,</l>
+          <l><lb/>Fauto de quoi passariaz, esti-vouà,</l>
+          <l><lb/>Per un singeas nouma l'oume-di-bouà.</l>
+          <l><lb/>Coumo un phénix rèniscut de so cendre,</l>
+          <l><lb/>Aqueou glottà nouvel eslan va prendre</l>
+          <l><lb/>Per s'élevar din li regioun de l'er</l>
+          <l><lb/>Fino à toucar li lume de silver.</l>
+          <l><lb/>I have abbris qu'à Paris dovo sera</l>
+          <l><lb/>Anda zibar sous son formoz habit,</l>
+          <l><lb/>Un corp sabèn de maggior accabit,</l>
+          <l><lb/>En lou vésent a més bas lou sombrèra.</l>
+          <l><lb/>Et qu'illamount meinber, ioulé, Wouman,</l>
+          <l><lb/>En l'aoudivènt fasion bruzir lei man.</l>
+          <l><lb/>Jeuse, mein Got, din paou vedremo, certa,</l>
+          <l><lb/>Lou proubençal ricounèissut, ben vist,</l>
+          <l><lb/>Et si parlant del Nan al Pe de l'Ertha,</l>
+          <l><lb/>Narud (4) va voou, Narud qu’a tout prévist</l>
+          <l><lb/>Tendra per el touta routa duberta.</l>
+          <l><lb/>Se las gornals que si trobon prètout</l>
+          <l><lb/>Vis-à-vis d'el manquon d'intélligènza</l>
+        </lg>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>(1) Du sanscrit, la raison humaine personnifiée.</p>
+        <ab><lb/>Polyeucte FIGANIKRE.</ab>
+        <p rend="styled"><lb/>Cotignac (Var).</p>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>e gallica.bnf.fr / Bibliothèque nation<lb/>scne<lb/>Dourbient d'huils gros coumo lou poung;<lb/>Touteis dous dau plesir bavavount<lb/>De veire aqueou poulit mourroun.<lb/>qu’on a voulu nous adresser, quelle que fut d’ailleurs la vivacitè<lb/>de la rédaction; nous ne craignons ni la discussion, ni la plai-<lb/>santerie, ni l'épigramme. Grâces à Dieu, nous sommes en fonds<lb/>pour y répondre; nous ne voulons ni supporter ni répondre des<lb/>insolences. Qu'on se le tienne pour dit.</ab>
+      </div>
+      <div type="article-multicol">
+        <lg>
+          <l><lb/>Badavount coumo un emboutaire</l>
+          <l><lb/>Et meme que, de la furour,</l>
+          <l><lb/>Aurient resta 'qui tout lou jour,</l>
+          <l><lb/>Talament duvient se li plaire,</l>
+          <l><lb/>Que seis nas, pa'nca tabacaire,</l>
+          <l><lb/>Sentien ren de la bouano audour.</l>
+        </lg>
+        <lg ana="#zabanshenas_mwl_0.9">
+          <l><lb/>Quand seis tripayos sount vegeados,</l>
+          <l><lb/>Et seis raubos sount abeissados,</l>
+          <l><lb/>Si reviro sus soun travai,</l>
+          <l><lb/>Eis filhos coumo eis maridados.</l>
+          <l><lb/>Coustumo en voguo que noun sai,</l>
+        </lg>
+        <lg>
+          <l><lb/>Dins la villo coumo au villagi,</l>
+          <l><lb/>Eis casteous coumo eis cabanouns,</l>
+          <l><lb/>Dins leis bouas et dins leis vallouns,</l>
+          <l><lb/>Si soou que lou sexo a l'usagi,</l>
+          <l><lb/>Quand a fini soun capoutagi,</l>
+          <l><lb/>De veire s'a bouano façoun.</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg ana="#zabanshenas_viva-1235_0.6">
+          <l><lb/>En cresent faire merevilho,</l>
+          <l><lb/>Leis lourdas vant prochi la filho</l>
+          <l><lb/>Et li dient coumo dous marrias:</l>
+          <l><lb/>— Madameisello, se vouliaz</l>
+          <l><lb/>Nous dire, sus vouastro pautio,</l>
+          <l><lb/>Per que moutif regardaviaz?</l>
+        </lg>
+        <lg>
+          <l><lb/>Leslo coumo uno chinchourletto,</l>
+          <l><lb/>Li respouande: — Siaz ben curioux,</l>
+          <l><lb/>Pourtant, pusque nen siaz jalous,</l>
+          <l><lb/>Coumo m'appelount Marietto,</l>
+        </lg>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.6">
+        <p><lb/>Venons-en enfin au livre de M. Damase Arbaud : c’est ici le cas<lb/>de rappeler que MM. les Félibres sont punis par où ils ont pé¬<lb/>ché. M. Damase Arbaud ne songeait guères à eux; lorsqu’ils ont<lb/>eu l'outrecuidance de l’attaquer dans leur almanach en lui re¬<lb/>prochant de ne s'être pas rallié à leur orthographe ou pour mieux<lb/>dire à leur absence d'orthographe. De là pour l'auteur la néces-<lb/>sité de justifier sa manière d'écrire et de prouver l’absurdité de<lb/>l'agression; c'est ce qu’il a fait daus une lumineuse dissertation<lb/>placée en tête du volume. Toutes les aberrations de l'école avi¬<lb/>ynonaise y sont signalées, suivies pas à pas, discutées l’une après<lb/>l'autre et stigmatisées avec une impitoyable logique.</p>
+        <p><lb/>MM. les Félibres ont voulu faire table rase et mettre à nèant<lb/>tout le passé de la langue; ils suppriment les œuvres des trou-<lb/>badours en se proclamany bien haut leurs successeurs immédiats;<lb/>ils ne tiennent compte ni des publications de Raynouard et de<lb/>Rochegude, ni des traités spéciaux édités par MM. Arnoult et<lb/><lb/>Guessard, ni des travaux des savants allemands Adrian, Mahn,<lb/>Sachs, Diez, ni des livres imprimés, ni de cette immensité de ma-<lb/>nuscrits qui dorment encore dans les dépôts publics et dont M.<lb/>Magloige Giraud, dans les Capitouls de la Cadière, et M. Octave<lb/>Teissier, dans les criées de Toulon, ont donné de si curieux spé-<lb/>cimens ; ils suppriment toutes les 'grammaires des langues néo¬<lb/>latines, et autre autres la grammaire provençale de L. Masse,<lb/>grammaire catalane de Puiggari, la grammaire gasconne de Cena<lb/>Moncaut, la grammaire niçarde de Miceu; tout cela pour eux es<lb/>aussi nul que le dictionnaire d’Honnorat dont M. Roumanil<lb/>faisait en 1847 un si brillant éloge.</p>
+        <p><lb/>A leur point de vue, la langue proveuçale n'existe que depuis<lb/>qu'elle a été accommodée à la félibrenque. Tel est l'assaisonne<lb/>nement qu’ils prétendent infliger à tous ceux qui s'occupent t<lb/>provençal. Il y a plus encore, par un procédé sans nom et que<lb/>l'on aura de la peine à croire, ils n'ont pas craint, en réimpri-<lb/>mant les Noëls de Saboly et le Galoubet de Iacinthe Morel, d<lb/>changer non-seulement l'orthographe, mais de modifler le stylee<lb/>les phrases de ces deux auteurs. Monsieur Damase Arbaud appelle<lb/>cela une profanation; il n'est aucun de ses lecteurs qui ne sit<lb/>disposé à y appliquer une qualification plus énergique.</p>
+        <p><lb/>Que vont répondre les Félibres à M. Damase Arbaud ? Desin-<lb/>jures probablement, s'il faut en juger par le passé. Nous serioms<lb/>heureux cependant de nous tromper et de connaitre les raisors<lb/>plus ou moins spécieuses sur lesquelles ils étayent leur système.<lb/>Nous ne parlons pas pour l'excellent M. Gaut ; il ne lui a pas<lb/>fallu de raisons à lui ; il s'est laissé séduire par le mirage de lu<lb/>niformité, sans autrement y entendre malice</p>
+        <p><lb/>La remarquable dissertation de M. Arbaud, bien qu'elle nou<lb/>ait détourné quelques instants, ne nous fera pas perdre de u<lb/>la partie essentielle de son volume; les chansons qu'il a recueillies</p>
+      </div>
+      <div>
+        <pb facs="0003.xml"/>
+        <milestone unit="page" n="635"/>
+        <fw type="runningTitle"><lb/>LOU CASSAIRE.</fw>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_frp_0.6">
+        <head><lb/>La CamPANo</head>
+        <head ana="#zabanshenas_hat_0.9"><lb/>A moun ami Mation Lacroix.</head>
+        <lg>
+          <l><lb/>Qu'aime que dinde la campano</l>
+          <l><lb/>Siegue lou souer ou lou matin ;</l>
+          <l><lb/>Qu'aime aquel soun clar, argentin,</l>
+          <l><lb/>Sus la capello de la Plano,</l>
+          <l><lb/>Quand l'Agelus pico: tin-tin.</l>
+          <l><lb/>Qu'aime que dinde la campano!</l>
+        </lg>
+        <lg>
+          <l><lb/>Qu'aime que dinde la campano....</l>
+          <l><lb/>Un fruch qu'es pas jamai maca,</l>
+          <l><lb/>— L'ideio — l'anave raca</l>
+          <l><lb/>Dins lous beous jardins de Massano (1).</l>
+          <l><lb/>D'aquit quand l'ausissiei pica,</l>
+          <l><lb/>Ah! que l'aimave la campano!</l>
+        </lg>
+        <lg>
+          <l><lb/>Ah! que l'aimave la campano...</l>
+          <l><lb/>Ai souveni qu'un pouli jour,</l>
+          <l><lb/>Sus l'herbo tendro, à la frescour,</l>
+          <l><lb/>Ere soul eme ma galano,</l>
+        </lg>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.8"><lb/>(1) Village 'nte soun nascus Estello e Nemorin, e que se trobo<lb/>pas ben iuen d'Alais.<lb/>sont autant de monuments populaires sauvés d’un éternel oubli.<lb/>Il était grand temps que ce travail se fit, car dans peu d'années<lb/>sans doute, il serait devenu impossible ; tout change, tout se mo¬<lb/>difie rapidement et bientôt les souvenirs eux mêmes auront dis¬<lb/>paru. Grâces soient rendues au ministre intelligent qui l’a com-<lb/>pris ! Honneur au savant qui s’est dévoué avec tant d’abnégation<lb/>à ces recherches si longues, si difficiles et parfois si rebutantes!</p>
+        <figure type="decoration"/>
+        <ab><lb/>Le Gérant.</ab>
+        <lg>
+          <l><lb/>Tant pys por elx. Mai pourrant, dopo tout,</l>
+          <l><lb/>D'oun'altre flanc mettre en trabal lor scienza.</l>
+          <l><lb/>Car quan darèn sorta di pot-pourrit,</l>
+          <l><lb/>Per adjudar i povéros d'esprit</l>
+          <l><lb/>Manquarem pô, per maniéra cortésa,</l>
+          <l><lb/>De ne baylar la traducioun francésa.</l>
+        </lg>
+        <ab><lb/>UN NOUVEÙ FELIBRE.</ab>
+        <p rend="dateline"><lb/>Santa-Reparada.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <head><lb/>Petite Correspondance.</head>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Une lettre nous étéadressée d'Apt par un de Messieurs les mem-<lb/>bres de la commission des Jeux Floraux ; elle a pour objet de<lb/>provoquer des explications sur les témoignages contradictoires re¬<lb/>latées dans la dépêche de M. le Maire d’Apt du 19 juin dernier.</p>
+        <p><lb/>Etranger à ce débat, comme nous l’avons déjà dit, nous ne pou-<lb/>vons émettre d'opinion; il ne nous appartient même pas de servir<lb/>d'organe à une demande d’explications. C’est aux personnes que la<lb/>lettre de M. le Maire met en présence, à les donner si elles le jugent<lb/>à propos. Notre honorable correspondant voudra bien nous excuser<lb/>si nous ne reproduisons pas sa missive.</p>
+        <p rend="labelled"><lb/>— Nous avons reçu de notre excellent ami M. Gaut une lettre<lb/>que nous publierons au prochain numéro.</p>
+        <ab><lb/>Le Gérant, FÉRAUD.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_fr_0.3">
+        <ab ana="#swadesh-fr_fr_0.8"><milestone unit="column" n="2"/><lb/>VIENT DE PARAITRE<lb/>Chez. M. Makaire, imprimeur-libraire à Aix, rue Pont-Moreau,<lb/>CHANTS PoPULAIRES<lb/>DE LA PROVENCE<lb/>recueillis et annotés par Damase ARBAUD,<lb/>Correspondant du ministère de l'instruction publique pour les tra¬<lb/>vaux historiques, etc., tome 2, enrichi d’une<lb/>ÉTUDE SUR L'ORTOGRAPHE PROVENÇALE.<lb/>Beau volume format charpentier, 250 pages, avec musique,<lb/>Prix, 2 fr., franco par la poste, 2 fr. 40 c.<lb/>-</ab>
+        <lg>
+          <l><lb/>Chez M. FÉRAUD, libraire, quai du Port, 32.</l>
+        </lg>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Quand, ie diguere moun amour.</l>
+          <l><lb/>Alor picavo la campano.</l>
+        </lg>
+        <lg>
+          <l><lb/>Alor picavo la campano.....</l>
+          <l><lb/>Sa voues me disiet : «Vai, crentous!</l>
+          <l><lb/>Siegu'n pauquet mai azartous.»</l>
+          <l><lb/>Et sus la gauto de ma Jano</l>
+          <l><lb/>Peteron dous grosses poutous,</l>
+          <l><lb/>E piei se taise la campano.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>E piei se taise la campano...</l>
+          <l><lb/>E lou souer lou pu viel paren</l>
+          <l><lb/>Nous diguet: « Vous maridaren.</l>
+          <l><lb/>– Ah ! coumo Janetto ero crano! –</l>
+          <l><lb/>« Aquel jour à branle mettren</l>
+          <l><lb/>« Nosto pequeletto campano. »</l>
+        </lg>
+        <lg>
+          <l><lb/>Un mes se taise la campano.....</l>
+          <l><lb/>Lou sort à Jano nen vouguè:</l>
+          <l><lb/>Uno malautié la prenguè,</l>
+          <l><lb/>E maugra lous souens, la tisano,</l>
+          <l><lb/>Moun amiguetto mouriguè</l>
+          <l><lb/>Coumo picavo la campano.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>Adiou la noço. La campano</l>
+          <l><lb/>Saguè messo à pichot balant;</l>
+          <l><lb/>Janetto, abihado de blanc.</l>
+          <l><lb/>Ero pu blanco que la lano.....</l>
+          <l><lb/>Tout ero prest, un capelan</l>
+          <l><lb/>Venguè quand piquè la campano.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Picavo plané la campano....</l>
+          <l><lb/>En marchian tout lou mounde dis</l>
+          <l><lb/>Douçomen lou De profundis....</l>
+          <l><lb/>L’enterèron souto un platano,</l>
+          <l><lb/>E soun amo an'en Paradis</l>
+          <l><lb/>Sus las alos de la campano !</l>
+        </lg>
+        <p rend="heading"><lb/>DEPOT<fw type="digitisation-artefact"><lb/>que naioe e Frace</fw></p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

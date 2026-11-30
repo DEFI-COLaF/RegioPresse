@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Occitania</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t547574487</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Occitania : organ mesadier de la joventut occitanista</title>
+          <publisher>[s.n.] (Narbona)</publisher>
+          <date when="1936-04-07">1936</date>
+          <idno type="ARK">bd6t547574487</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t547574487</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.2"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_cat_0.9"><catDesc>Langue « cat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>De petito patrio se parlavo jamai,<lb/>Erian de palrioto prouvençau avans lout.</head>
+        <p rend="styled" ana="#zabanshenas_cat_0.9"><milestone unit="column" n="1"/><lb/>organ mesadier de la joventut occitanista</p>
+        <p rend="styled"><lb/>REDACCIONS D'ESTRUCTURACION.<lb/>Boulevard Barba<lb/><lb/>de<lb/>La Torre Pellis, Piemon</p>
+        <ab><milestone unit="column" n="3"/><lb/>en l'Estat francés. 25 cent<lb/>espanhol. 15 cent<lb/>en l'Estat francés.. 5 francs<lb/>cspanhol. 2 p. 30</ab>
+        <p rend="styled"><lb/>Compte Courant Postal 210.05 Montpelher - CAMPROUX, Prof., D' d'Occitania, 12, carriera Violet le.Duc, Narbopa</p>
+        <ab><lb/>En Lenga Federala</ab>
+        <ab><milestone unit="column" n="2"/><lb/>La paraula</ab>
+        <p rend="heading" ana="#swadesh-fr_fr_0.9"><lb/>La Rhénanie et nous</p>
+        <p rend="heading"><lb/>dels avans-correires</p>
+        <p ana="#zabanshenas_viva-1235_0.9"><lb/>questión del vin, Louvis A. de Roque-<lb/>Ferrier lavià ja dich dins Le Felibrige<lb/>latin en 1897. Sem segurs que nostres<lb/>legeires tiraran las conclusions que cal<lb/>d'aquele tros qu'anam citar: soleta un<lb/>Govern Lengadociàn aurià poscut e<lb/>Tant que sarà en Paris que se tracta¬<lb/>ràn los afaires del vin, naltres Lenga-<lb/>docians sarem los c...., come disia</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>nanie. On sait moins qu'après la guer¬<lb/>re, un mouvement autonomiste Rhé-<lb/>nan dirigé par le docteur Dorten, s'éle-<lb/>va qui fut très populaire et puissant.<lb/>Ce troisième mouvement rhénan fut<lb/>sur le point d'aboutir à la constitution<lb/><lb/>d'un état rhénan. Aujourd'hui tout le<lb/>monde est d'accord pour reconnaitre<lb/>en France que l'état rhénan eut été<lb/>pour nous la meilleure des garanties<lb/>contre la Prusse. Mais. à cette époque<lb/>esprit de nos dirigeants, imbu de la<lb/>mystique centraliste comme toujours,<lb/>ne comprit pas l'intérêt de ce mouve-<lb/>ment autonomiste sur le Rhin. Ils en<lb/>obèirent d’autant plus facilement aux<lb/>invitations anglaises. L'Angleterre, en<lb/>effet, craignait, et craindrait toujours,<lb/>une France centralisée et puissante,<lb/>en face d'une Allemagne divisée et</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><lb/>un Etat rhénan, il faudra former aussi seulement une réelle fédération euro-<lb/>un Etat occitan. Attention ici, si nous péenne sera possible, car il ne s'agira<lb/>parlons d'Etat c'est parce que nous plus alors de lutte sournoise et hypo-<lb/>ralité» terme employé pour la Genera rières. Travaillons à ce réveil, nous<lb/>Cette entente est-elle possible ? L'An- veut simplement dire «Restons forts<lb/>une hégémonie impossible. Dans cette podrà definitivament luchar per lo vin.</ab>
+        <p><lb/>reconnaitre que d'autres tentatives de<lb/>ce genre échoueront également à cause<lb/>précisément de l’Angleterre. Mais sup-<lb/>posons que l'Angleterre, un jour à ve-<lb/>nir, laisse faire ; est-il souhaitable de<lb/>voir se former un état rhénan en face</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>ne se posent jamais. Je crains bien<lb/>que l'on ne soit obligé de répondre non,<lb/>si l'on réfléchit un tant soit peu, et si<lb/>l'on juge avec impartialité. Et pour-<lb/>quoi ? La question est délicate ; car<lb/>chaque citoyen de France, aimant la<lb/>Paix, s'imagine que la France est le<lb/>pays du monde le plus pacifique. Ou¬<lb/>vrons les yeux. Depuis l'arrivée des<lb/><lb/>Francs en Gaule que voyons-nous ? Un<lb/>petit peuple minuscule qui occupe une<lb/>partie de la France du Nord et qui peu<lb/>à peu par les guerres successives qu'il<lb/>mène crée un état puissant. Quand la<lb/>Prusse nait, elle imite les rois de<lb/><lb/>France ; les conquètes françaises de<lb/>l'Empire créent l'Allemagne. Dans ces<lb/>conditions on peut fort bien se deman¬ publique soit préparée á accepter l'in-<lb/>der si, devant une Allemagne divisée,<lb/>non pas le peuple ou les peuples de<lb/>France, mais le Gouvernement de Paris<lb/>ne serait pas à nouveau tenté de pour-</p>
+        <p><lb/>נ<lb/>n'avons pas de mot plus commo¬<lb/>de. Il ne s'agit point d'un Etat comme<lb/>la France et l'Allemagne actuelles qui<lb/>sont des « Etat » indépendants et) au-<lb/>tarchiques ; nous devrions dire « Géné-<lb/>litat de Catalogne, « région autonome »</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Tout le monde est d'accord pour re-<lb/>connaitre qu'une entente franco-alle-<lb/>mande assurerait la paix de l'Europe.<lb/>Tout le monde sait ce qu'est la Rhé- gleterre est trop vigilante pour que<lb/>nous le croyions. Admettons-en la pos-<lb/>sibilité. Cette entente pourrait-elle se<lb/>maintenir équitablement ? Nous ne le<lb/>croyons pas : Berlin et Paris, chacun<lb/>de son côté, chercherait à s'assurer<lb/>lutte hypocrite, nous craignons que la<lb/>France ne se transforme peu à peu en<lb/>province germaine. Par ailleurs ce bloc<lb/>France-Allemagne ne serait-il pas gri-<lb/>sé par sa puissance ? Ne se laisserait-il<lb/><lb/>pas aller à un réve de conquéte euro¬<lb/>péenne? Les autres nations plus faibles<lb/>ne se grouperaient-elles pas pour faire<lb/>bloc contre le plus fort ? Peut-on sé¬<lb/>rieusement songer à la Paix dans de</p>
+        <p><lb/>occitans ? Rien, sinon la destruction<lb/>simultanée des centralismes prussiens<lb/>La tentative rhénane échoua. Il faut idées lédéralistes, on nous approuve<lb/>généralement, mais on a peur pour la<lb/>France. Fédérer la France c'est l'affai-<lb/>blir. Peut-être. Aussi nous ne récla-<lb/>mons pas une fédération d'Etats indé-<lb/>pendants, mais simplement une fédé-<lb/>ration de régions autonomes. C'est là<lb/>croyons-nous, un stade obligatoire de<lb/>la nouvelle Europe. Selon nous la Fé-<lb/>dération Européenne ne pourra vivre<lb/>que le jour où les grands empires au-<lb/>ront cessé d'exister. Ce jour-là nous<lb/>pourrons avoir une fédération euro-<lb/>péenne d'Etats indépendants. En atten-<lb/>dant ce jour lointain, nous devons<lb/>être sur nos gardes. Sous prétexte de<lb/>hâter notre idéal, évitons de le laisser<lb/>exploiter par des ambitieux. Cepen-<lb/>dant, tout en maintenant une force<lb/>nécessaire en face d'un impérialisme<lb/>impatient, préparons l'opinion a la<lb/>formation d'un esprit largement oppo-<lb/>sé à l'orgueil centraliste. Faisons en<lb/>sorte que si, un jour, l'occasion est à<lb/>nouveau donnée à la France, de voir<lb/>se former un Etat Rhénan, l'opinion<lb/>trafédéralisme français. Et cela dépend<lb/>des minorités nationales de France<lb/>qui devront avoir à la fois un sens<lb/>profond de leur personnalité et la<lb/>conscience de leur indépendance avec<lb/>les autres patries de la France. Alors<lb/>crite entre impérialismes camouflés,<lb/>comme nous l'avons trop vue à la So-<lb/>ciété des Nations. Seul le réveil des<lb/>nationalités réelles peut détruire les<lb/>centralismes fauteurs d'ambitions guer-<lb/>autres, Occitans de France, en essayant<lb/>de collaborer avec les nationalités alle-<lb/>mandes aujourd'hui muettes, ce qui ne<lb/>veut pas dire « affaiblissons la France<lb/>en face de la force, mais travaillons<lb/>par l'esprit, à la formation d'une opi¬<lb/>nion qui ne soit plus stupide, un jour<lb/>à venir, au point de méconnaitre la<lb/>volonté d'une Rhénanie autonomiste.<lb/>Pour cela créons une volonté autono¬<lb/>miste occitane. Le jour venu, ce sera<lb/>l'union de ces volontés convergentes</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>toute notre âme, que la bétise de l'es¬<lb/>prit centraliste qui naguère se moqua<lb/>des Rhénans, ne cause une fois de plus,<lb/>la plus épouvantable des guerres que<lb/>sous ayons jamais vue</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.9">
+        <p><lb/>carretas varalhoun sos lous camis ounte se</p>
+        <p><lb/>dau tems d'ara ? Quau es aquel que s'es pas<lb/>ra blanca m'a levat de la pauricira e de<lb/>l'abouriment ; es l'encausa que dise pas pus:<lb/>le la terra assecutat per las gents de lei ou</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>es de levá lou capel davans lou que faguet<lb/>sus lou mau passat ni sus aquel que pot veni</p>
+        <p><lb/>paures. era per nous dire : — «Derevesis-te</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>cing ans epagat de dech milharses de mise-</p>
+        <p><lb/>Sarremassiran pas un cop de mai, que la<lb/>per tout faire en vilas dau Nord ou d'Africa<lb/>amas dempioi que çai l'a de vis de vignas,<lb/>toumbara pas à quaranta lou lendeman dé la</p>
+        <p><lb/>Malteses, Italians. Arabes ou Berbers, geats<lb/>de touta mena e de touta pariadura, plantoun<lb/>d'onrdres sans comte c. chaca tres ans que</p>
+        <p><lb/>Quand, graça á l'avansa dau sourel, à</p>
+        <p><lb/>negouciant de Bercy, que fal de vi sans vi¬<lb/>de Paris, qu'à força de trafis e de mès<lb/>fach perdre lou goust dau Sent-Jorg</p>
+        <p><lb/>ounte se crompa encara de vi de Lengadoc !</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>pararà. dins mens de quatre ou cinq ans,<lb/></p>
+        <p><lb/>A parieira malurança avès pas qu'un reme<lb/>di: l'ourganisacioun regiounala de las com<lb/>tre las talhas e lous emposts que voudran sus<lb/>sas cgas e sas miolas, soun jardinage, sous<lb/>olis e sous ferres, la França gardant tou me¬</p>
+        <p><lb/>cheja, es pas dich que siegue à la mema mi-</p>
+        <p><lb/>d'empot, pas qu'una moda de toundre la lana<lb/>la mema poula, la Franca de las cinq parti-</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>de Malteses ou d'italians, cinq miliouns de</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>PAustralia ou la Guyana, voujá sus lous port</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Planchou per nous sauvà de la tresenca crisa</p>
+        <figure type="decoration"/>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_bour-1247_0.2 #zabanshenas_frp_0.3">
+        <p><lb/>brand, e develo quauquis agissènço<lb/><lb/>dou Ministre di P.T.T. que se fai<lb/>partit... e de ço que mandon vo rece¬</p>
+        <p><lb/>nalisto di poste ouficiau ! E li mémbre<lb/>founio soun fourça d'acepta si deci-</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>E mant d'entre eli volon demissiouna<lb/>pulèu que de resta d'esclau, e d'èstre</p>
+        <p ana="#zabanshenas_mwl_0.9"><lb/>foundadou de Radio-Vitus, la basti-</p>
+        <p><lb/>1.300.000 francs d'avanço, e que lou<lb/>poste de Muret, que cousté 15 miliouns</p>
+        <p><lb/>vóu counèisse ço que l'interesso pas<lb/>E d'abord ais reprochis que se sont dins soun despartamen, saché fourça- de patz, i aguet, en Aiemània, un boiee<lb/>e dis autri que soun pancaro desvela.</p>
+        <p><lb/>èstre fourça d'entre-teni, coumo lou<lb/>child, emé si satelite ! L.a Radio-ouci-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.9">
+        <figure type="decoration"/>
+        <p><lb/>festejam ongàn es lo de sos primièrs</p>
+        <p><lb/>cala del temps de Francés 1° ; nï ajèt<lb/>una autra, creada en 1599, e que lo<lb/>rèi Enric IV ajudêt ambe lo produt de<lb/>l'impost sus la sal. Una 3ènca s'engim-<lb/>bet al sègle XVIII, que s'atudèt à la<lb/>Revolucion. Una lènca enfin, fosquèt<lb/>creada al comensament del sègle XIX,<lb/>e ajet demèst sos membres Viennet e</p>
+        <p><lb/>e Literària, espelida un pauc mai tard,<lb/>fosquèt engimbada lo 28 d'octobre de<lb/>1834. Son burèu, constituit lo 5 d'abrilh<lb/>de l'an d'aprep, botèt à son cap Jaume<lb/>Azais, qu'èra jà conescut per sos libres<lb/>.<lb/>e sa bolegadissa. Un de sos primièrs<lb/>travalhs fosquet de durbir sos concor-<lb/>ses als poetas del terraire, que canta<lb/>van en lenga d'Oc, e ajèt atal un grand<lb/>espandiment. Jansemin, Vestrepain e<lb/>forsa d'autres poetas occitans d'alavèts,<lb/><lb/>tosquèron guierdonats per ela. Tamben<lb/>Mistral i volguet anar, e es dins l'acam-<lb/>pada del 5 de mai de 1864 qu'i debanèt<lb/><lb/>son «Oda als trobaires catalans », obra<lb/>que devia anar dret al cor de nostres<lb/>fraires, e sagellar per totjorn una amis-</p>
+        <p><lb/>citan de la Respelida, e la litson que</p>
+        <p><lb/>faits de tot temps als joves, escotatz<lb/>la manhifica responsa d'aquela colha<lb/>de joves : dos ans aprèp son espelida<lb/>durbissia sos concorses à la lenga nos-<lb/><lb/>tra, mentre que doas vielhas institu-<lb/>cions dormissian encara. Es en 1859<lb/>que la Catalonha reviudèt sos antics<lb/><lb/>Jocs Florals, e es pas qu'en 1895 que<lb/>l'Academia dels Jocs Florals de Tolosa<lb/>donèt sa primièra flor per la lenga oc-<lb/>citana ; e jà en 1836 la Societat Arqueo-<lb/>logica guierdonava d'obras en lenga</p>
+        <p><lb/>joves de la Societat Arqueologica s'apu-<lb/>sus lors ainats, e al loc d'inhorar tot<lb/>de l'obra de lors réires, cercavan tot<lb/>al contra à s'assabentar sus so qu'avian<lb/><lb/>fait, e à assabentar los autres : l'exem¬<lb/>ple de Gabrièl Azais, lo filh de Jaume<lb/>queologic (del grec Archaios — vielh)<lb/>.<lb/>n'es una prova requista. E la causida<lb/>de Jaume Azais (nascut en 1778), jà<lb/>membre de l'anciana academia bezie-<lb/>renca, coma capiscol, n'es una autra.<lb/><lb/>Los joves de fet an sempre aimat de<lb/><lb/>donar per basi à lor vanc l'esperiment</p>
+        <p><lb/>logica coronèt res que d'obras poeticas,<lb/>pr'acò cal reconèisse so que devem<lb/>à la poesia. Los poetas an contribuit<lb/>à mantene demèst lo pople l'amor de<lb/>vejatz Jansemin ! E son de poesias que<lb/>caupón nostras teorias, que nos mos-<lb/>tran lo camin que devem seguir : parli<lb/>de Mireia, de Calendau, de l'Oda à la<lb/>rassa tatina, de l'Oda als trobaires cata-</p>
+        <p><lb/>de Bezièrs, seguissetz la via que vos<lb/>mostra del det, e sovetam li longa vida</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.9">
+        <p><lb/>dins vostre endrech ; 2e Un cop las<lb/><lb/>afichrs en man, las portar a l'empegaire<lb/>manicipal o a una agenci d'aficnaige se</p>
+        <p><lb/>nal en popier de colcr. Adoncas, avem<lb/>bezonn de saupre quant d'afichas se</p>
+        <p rend="labelled"><lb/>r'aficna sará en son dialecte o en</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article">
+        <head><lb/>AMBLE del CALAM</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.9">
+        <ab><milestone unit="column" n="2"/><lb/>Hitler proclama que la Terra vira e la pat l'escasença per afavorir aquel bolec</ab>
+        <p><lb/>vida tabén. D'empertot n'avem ausit<lb/>ra ! La guerra! Los jornals franceses<lb/>an, totes acampats, eigrejat la paur<lb/>dins los cervels. Perquè ? Fins ara, ai<lb/>legit, dins la prensa francesa, los diver-<lb/>ses parlaments qu'Hitler a mandat a<lb/>son pòble. E m'es pas jamai aparegut<lb/>qu'aquel òme siega particulariament<lb/>catiu, e m'a semblat pro intelligent.<lb/>A nòstre simple avejaire, nos sembla<lb/>que la Renania es terra alamanda e,<lb/>aladonca, qu'aquò's perfectament logic<lb/>que i aja sus, de soldats alamands.<lb/>E, tapauc, nos sembla que l'après-la-<lb/>guerra podià pas perdurar fins a l'aca-<lb/>bament del mond. Aquò se sabià bén.<lb/>Alavetz, perque se tarabustar se coma<lb/>l'acte d'Hitler era uno desmargadura<lb/>o una causa imprevista ? A mon idea,<lb/>aurem pas la guerra d'aqui a leu. l a,<lb/>per aquò, força rasons de logica e d'in-<lb/>terès. Praquò, se la mort a pas 'ncara<lb/>salit de son cros, çaquelà la descarada<lb/>guerra amenaça, e veirem, beleu segur<lb/>tornamai, la sang e l'incendi, e lo poble<lb/>d'Occitania anarà, encara un cop, se<lb/>faire crebar la pel per lo rei de França.<lb/>Perqué ? Quora la guerra acabada,<lb/>l'om aurià pogut creire que los omes<lb/>anessen boscar las encausas d'un pariu<lb/>Lo reine de l'intelligència, coma aquel<lb/>de Dius, es pas 'ncara d'aqueste mond!<lb/>L'asunament dels alihats, tant corts<lb/>d'ideas coma d'anma, impauset al ven-<lb/><lb/>çut, qu'era l'Alemania, una patz bestia<lb/>e umilianta, taplàn coma aurià pogut<lb/>o faire un rei barbar o un imperator<lb/>de temps passat. Primier enganament<lb/>psicologic. Pauc après lo sonat pache<lb/>revolucionari e federalista, e mai un<lb/>bolec separatista renàn. Un menaire<lb/>Escrive aquest article, just coma de póble, intelligent e avisat, aurià aci-<lb/>e engimbrar una federacíon renana.<lb/>a laquala una Alsacia livra aurià pogut<lb/>s'apondre ; e, atal, om aurià anequelit<lb/>lo gros monolit de l'esperit guerrejaire.</p>
+        <p><lb/>leu qu'un principi! La Nacion, l'espe¬<lb/>rit nacionalista, que la representa, dins<lb/>lo mond, la França, aquel eime<lb/>nacionalista aurià sul còp agantat una<lb/>mortala daguejada, pel mai grand be-<lb/>nestre de la libertat. Aquò, podià pas<lb/>lo concebre, lo paure cervel estrech<lb/>del francés. Coma un borgès, abestit<lb/>e regde, fuguet lo pache de patz e,<lb/>vint ans après aquò, l'òm ausis las<lb/><lb/>òrnhes, o sirenas d'alarma, ensajar<lb/><lb/>lors bramaments, anonciant atal que<lb/><lb/>la guerra es tornamai a nostra porta.<lb/>Malanh de Dius, quora aquò quitarà?</p>
+        <p><lb/>tabén, quitaràs de te fisar a un govern<lb/>de tres o quatre testas que te menan,<lb/>sensa ton consentiment. Aquò quitarà,<lb/>quora te daissaràs pas pus empestelar<lb/>per las paraulas e lo nacionalisme.<lb/>Quora n'aimaràs que ta patria (ton ter-<lb/>raire) e bandiràs las nacions : França,<lb/>Alemânia, Itàlia, etc., etc., que son<lb/>nascudas de l'esperit malaut, de la<lb/>folor, de la rapacitat, de l'orguelh d'unas<lb/>cabessas demasiadas. Aquò quitarà<lb/>quora, per ton intelligència e ta volon-<lb/>tat, seràs esdevengut digne d'èsser<lb/>libre. Quora impausaràs, a tos me-<lb/>naires, lo libertari federalisme, lo res-<lb/>pech de ta lenga materna, d'un caire,<lb/>tòri, non pas d'una lenga dicha nacio-<lb/>nala, mai, sibèn, d'una lenga interna-<lb/>cionala. Ai dich ! E, abansieu, fuguet<lb/>dich: « Patz als òmes de bona volon-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_viva-1235_0.9">
+        <p rend="labelled"><lb/>à mand d'estre estampat, a pas posent<lb/>naisser, amor de las dificultats econo-</p>
+        <p><lb/>Lo nostre Almanac Occitan espelirà<lb/>pas ongàn. Pr'acó servam lo manescrit<lb/>qu'anam adobar e amelhorir encara,<lb/>lo vertadièr Almanac Occitan qu'avem</p>
+        <p><lb/>trobar aici nostre gramaci lo mai coral<lb/>Mercejam mai que mai nostres amics<lb/>lonha, de Gasconha, de Peirigord,<lb/>d'Auvernha, de Lemosin, de Nissa,<lb/>à far del libre un vertadiè florège oc-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.9">
+        <p><lb/>de paisen. Es la filha d'aquela terra</p>
+        <p><lb/>Es qu'an debrumbat lo plaser que tra-<lb/>pa lo paisan quand vei levar lo blad o<lb/>lors ancians per que n'an debrembat</p>
+        <p><lb/>Nos-autris ne siam fièrs de portar<lb/>aquel nom, e sabèm que los que char-<lb/>rits per el. Lo paisan es un ome brabe,<lb/>oneste e valent qu'aima soun pais e sa<lb/>tèrra. Acò's la vertat e aquela idèa de<lb/>nostra dinhetat paisana, debem pas</p>
+        <p><lb/>citania. Occitania es coma una estèla<lb/>que lusis e qu'esclaira lo camin a se-<lb/>guir per faire trionfar aquel crid dels</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

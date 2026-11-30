@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170735z</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-09-06">1862</date>
+          <idno type="ARK">bd6t51170735z</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170735z</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_bcl_0.8"><catDesc>Langue « bcl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#zabanshenas_bcl_0.8"><lb/>Samedi 6 Septembre 1862.</fw>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</head>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <ab><lb/>les représcntaloas avaient exclus<lb/><lb/>noire; car à cette époque comme aujour- vice, saisit le prince par l'épaule gauche</ab>
+        <figure type="table"/>
+        <p rend="styled"><lb/>ADMINISTRATION ET RÉDACTION, PLACE DU PALAIS,2<lb/>q3 Burceux sont ouserts tous les jours de 8 à 5 heures</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Tout ce qui concerne l'Administration et la Rédaction doit être adressé francs à M. Charles NOELLAT.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><milestone unit="column" n="1"/><lb/>credi dans le conseil des ministres au sujet loir avant tout l'Union. Il a dit qu'il détrui-<lb/>de l'italie. S'il faut l'en croire, le statu quo<lb/>serait prolongé à Rome quelque temps en¬<lb/>core, et on se scrait contenté de féliciter le<lb/>cabinet italien de sa victoire sur le parti<lb/>d'action. La même feuille nous apprend que<lb/>M. Thouvenel avait proposé une note dans<lb/>tion devait avoir un terme immédiat, mais<lb/>Public a pu étre instruit de choses qui se</ab>
+        <p><lb/>du Louvre, M. Ratazzi ne touchera pas à<lb/>Rome, ce ne sera pas lui qui fermera la<lb/>les adroits et qu'après tout ce n'est jamais</p>
+        <p><lb/>sur la situation de la Péninsule.</p>
+        <p><lb/>vernement grec de ses réformes et du réta-<lb/>l'angieterre s'oppocerait à tout acte agres-</p>
+        <p><lb/>xante dix Arméniens et leur évèque ont<lb/>été massacrés par les Tures. Les Arméniens</p>
+        <p><lb/>trés agite. Dans le dernier combat qui s eu<lb/>dernier s'était uni aux Druses contre les</p>
+        <p><lb/>à la date du 26 août; ellés n'annoncent<lb/>prennent une certaine activité dans le</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>même politique. Eh bien! la France ne<lb/>trouve pas cette explication satisfaisante.<lb/>Ce que le gouvernement a fait ne l'a pas<lb/>pas, et c'est là ce qui la fatigue. Elle ne</p>
+        <p><lb/>devant sa volonté. Levé avant le jour, il<lb/>rait ou conterverait l'esclavage, entière.<lb/>ment ou en partie, s'il croyait, par un de<lb/>ces moyens, pouvoir maintenir l'Union. Un<lb/>meeting en faveur de la guerre devait avoir</p>
+        <p><lb/>ment arrivées à Paris, un conseil de<lb/>décidé que si la France, comme cela pa¬<lb/>les renforis annoncés, la résistance devien-<lb/><lb/>rité mexicaine transporterait alors dans<lb/>une autre résidence le siége du gouver;</p>
+        <p><lb/>en termes très forts contre les mesures,<lb/><lb/>Cruz. — L'opinion publique à Mexico était<lb/>vane, que 4,000 hommes de troupes fran-<lb/><lb/>nir dans des affoires si considérables; les<lb/>mouvements aventureux de patriotes exci-<lb/>tés, exaltés par plusieurs années de désirs,<lb/><lb/>d'attente, d'espérance, ne sont pas faits<lb/>pour troubler les délibérations d'une diplo¬<lb/>sì pour la faire varier dans ses décisions.<lb/><lb/>Ces mouvements étaient dans la nature<lb/>humaine, et, de plus, ils étaient une con-<lb/>séquence de la situation mêmne qui se pro¬<lb/>une aussi simple vérité : si donc ils ont<lb/>laissé les passions s'exciter au point de<lb/>nous faire courir le risque de nous voir<lb/>car nous nous sommes assez mélés aux in-<lb/>téréts de l'Italie, pour que nous nous re-<lb/>gardions comme solidaires), c'est que, sans<lb/>doute, ils avaient prévu les effets de ce<lb/>mouvement et que, dans leur pensée, ils<lb/>ne sauralent, en aucun cas, modifier leurs<lb/>Ils doivent donc n'y voir qu'une péripétie,<lb/>qu'un accident et rien de plus. Que les en-<lb/>nemis de l'Italie en prennent prétexte pour<lb/>faire revivre toutes les déclamations réac-<lb/>tionnaires ; qu'ils dressent devant les ima¬<lb/>ginations les fantômes de l'anarchie et de<lb/>la révolution; qu'ils saisissent ce moment<lb/>l'esprit de parti, cola se conçoit, ils sont<lb/>par position, peuvent connaitre le fond des<lb/>choses, ne doivent, ni par leurs actes, ni<lb/>par leurs paroles, ni mème par leur 'si-<lb/>mais cherché leur salut que dans l'exces<lb/>l'on se prononce nettement sur l'Italie elle.<lb/>méme; que l'on proclame hautement que<lb/>de l'Italie. La France a intérét à être en-<lb/>gagée sur ce point, elle croit que. si elle<lb/>promis, et il lui est bien permis de mettre<lb/>militaire; elle veut se dégoger de la res.<lb/>ponsabilité que bcaucoup d'italiens font<lb/>nommé chirurgien en chef de l'Hôtel-Dieu.</p>
+        <p><lb/>mant sur lui seul la lourde tâche du ser-<lb/>vice chirurgical de cet immense hospice.<lb/>qui comptait parfois jusqu'à trois cents ma-<lb/>lades; il consacrait à la visite des salles<lb/>trois grandes heures, pendant lesquelles il<lb/>ment. Après la visite, venait une leçon<lb/>rations importantes, puis les consultations<lb/>infatigable, le soir il faisait une seconde vi-<lb/>site à l'Hôtel-Dicu, après quoi il rentrait<lb/>chez lui, ouvrant encore sa porte aux ma¬</p>
+        <p><lb/>théàtres. Depuis longtemps sa position de<lb/>fortune s'était améliorée; il n'avait plus à<lb/>compter avec le pain quotidien, cet obstà-<lb/>cle souvent invinciblo contre lequel<lb/>échouent tant de brillantes intelligences.<lb/>les envieux, les incapables, tous reux qui<lb/>ne pardonnent ni au talent ni au succěs,<lb/>allèrent partout, critiquant et déehirant<lb/>celui qu'en des régions plus élevées on sa-<lb/>lusit déjà du nom de maltre. Dupuytren<lb/>s'émut de ces pelites lachetés ; il eut cette<lb/>faiblesse de ne pas dédaigner des rancunes<lb/>à dessein propagées : son esprit en res-<lb/>sentit un contre coup funeste; son corac-<lb/>tère s'assombrit, il devint violent, impé-<lb/>rieux; son zèle et son activité redoublèrent;<lb/>mais ses subordonnés, dans lesquels il vit<lb/>bientôt des ennemis, trouvèrent en lui un<lb/>véritable despote. Subordonnés, disons.<lb/>nous, car jugeant des autres par lui-même,<lb/>qui ne put jamais supporter de chef, il ne<lb/>voulut jamais ni adjoints ni suppléants, et<lb/>le conseil général des hopitaux dut féchir pris et n'a rien laissé au cocur.</p>
+        <p><lb/>puytren ; vie brillante à la surface, au fond<lb/>pleine d'amertume; vic où le travail a tout</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>s'il ne peut pas montrer faite cette unité<lb/>sublime et insensée : son rôle comme hom-</p>
+        <p><lb/>ni même celui de M. Ricasoli, et plus que<lb/>jamais l'Italie devra pleurer. après la mort<lb/>de son premier homrie d'Etat, la défaite de<lb/><lb/>blent la Péninsule ; elle voudrait qu'il fût<lb/>bien entendu, qu'après la guerre civile, il<lb/>ne reste qu'une seule question à résoudre<lb/>leurs, le sentiment qui animait la France<lb/>en 1839, au début de la guerre, alors que<lb/>l'Italie était invitée à se rendre libre,<lb/>avec notre concours, des Alpes à l'Adriati-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <p><lb/>un arrêté qui enjoint de fermer les cafés et<lb/>les cabarets pendant les offices dans toutes<lb/>de la ville de Troyes. C'est revenir aux<lb/>temps où il y avait une religion d'Etat, et<lb/>où les signes extéricurs du culte catholique<lb/>étaient obligatoires. Mais nous nous de<lb/>mandons pourquoi la piété préfectorule n'a<lb/>pas jugé à propos de s'exercer sur la ville<lb/>de Troyes. Les motifs qui ont provoqué sa<lb/>décision existent aussi bien pour le chef-lieu<lb/>que pour Arcis-sur Aube, Bevy, Bar ou No¬<lb/>gent-sur Seine. Les commerçants de ces<lb/>villes supportent comme ccux de la rue<lb/>Mayenne les charges de l'Etat; ils ont un<lb/>droit égal à exercer libreinent leur com</p>
+        <p><milestone unit="column" n="3"/><lb/>famille fut un malheur de plus attaché à son<lb/>existence, et plus d'une fois il dut demander<lb/>aux apres jouissances d'études obstinées<lb/>l'oubli des chagrins domestiques ; plus<lb/>d'une fois aussi, il se créa des réves d'am-<lb/>bition folle, croyant étouffer en son cœcur<lb/>des bonheurs entrevus, quelque chose<lb/>comme les calmes émotions du foyer au<lb/>seuil duquel viennent mourir le monde et<lb/>ses décevantes agitations. Mais souvent son<lb/>cocur se brisait en lui ; l'athlète robuste,<lb/>l'homme de fer, le chirurgien endurci pre-<lb/>nait son front à deux mains, repoussait<lb/>brusquement le livre ouvert et pleurait à<lb/>chaudes larmes, prêt à donner toute sa<lb/>gloire en échange d'une affection sincère.<lb/>vement licu trois fois par semaine, le lundi<lb/>le mercerdi et le vendredi. On donnait te<lb/>Carnacal de Venise, le Rossignol et les Noces</p>
+        <p><lb/>licu, en face de la bibliothèque, à l'endroit<lb/>où s'élève maintenant cette graciouse fon¬<lb/>taine qui forme le centre du square de la</p>
+        <p><lb/>bruyante, animée. Des personnages impor¬<lb/>tants, des toilettes brillantes s'y faisaient<lb/>remarquer. Le duc et la duchesse d'Orléans<lb/>attiraient l'attention, áinsi que le duc et la</p>
+        <p><lb/>mitié de Boyer, qui avait toujours espéré<lb/>en faire son gendre. Dupuytren n'eùt pas<lb/>demandé mieux, sans doute, et cependant<lb/>il refusa ; et quand refusa-t-il? la veille du<lb/>jour fixé pour le mariage, sans méme don-<lb/>ner d'explication. Une pareille conduite<lb/>devait faire crier à l'ingratitude, et pour-<lb/>tant elle avait toute la valcur d'un grand<lb/>acte de délicatesse, déterminé par la ré-<lb/>pugnance qu'éprouvait Mlle Boyer à céder</p>
+        <p><lb/>princesse, l'invite à y monter et lui dit<lb/>qu'il ne tardera pas à la rejoindre. En<lb/>même temps, il se retourne pour rentrer<lb/>au théâtre. Alors, un homme, venant du<lb/>cóté de la rue de Richelieu, passe rapidement<lb/>entre le factionnaire et un valet qui rele¬<lb/><lb/>de Glermont-Lodève, gentilhomme de ser-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>gras, le Grand Opéra jouait par extraordi-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

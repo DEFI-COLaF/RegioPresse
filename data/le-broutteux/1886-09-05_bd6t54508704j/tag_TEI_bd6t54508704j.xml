@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54508704j</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1886-09-05">1886</date>
+          <idno type="ARK">bd6t54508704j</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54508704j</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lat_0.8"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-25">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Un Numéro 10 Centimes.</fw>
+        <fw type="runningTitle"><lb/>DIMANCHE 5 SEPTEMBRE 1886</fw>
+        <fw type="runningTitle"><lb/>Numéro 215. (5e ANNÉE)</fw>
+        <figure/>
+        <p><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="styled"><lb/>Jules WATTEEUW, rue Desurmont 31</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.1 #zabanshenas_pica-1241_0.7">
+        <head><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL</head>
+        <head><lb/>DE LA BROUETTE</head>
+        <p rend="styled"><lb/>Agence à vaques.</p>
+        <figure/>
+        <ab type="head"><lb/>Boulogne-sur-Seine, 30 Août 1886.</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>La Cœcilia Roubaisienne remporte les prix<lb/>suivants :</p>
+        <p><lb/>Prix d’honneur.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Premier prix de lecture à vue.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Premier prix de quatuor.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Premier prix d'exécution avec félicitations<lb/><lb/>du jury.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>« Les Français, surtout dans le Nord, ne<lb/>» comprennent pas la musique et ne l'aiment<lb/>»pas. »</p>
+        <p><lb/>Ch'est l'Figaro d'Paris qui a dit cha là,<lb/>savez.</p>
+        <ab><lb/>MADDVINTE.</ab>
+        <p><lb/>Au muséum in li offre s'n'estatue<lb/>installée au mitan des plantes, des<lb/>obiets d'science et d'art qui z’ont fait<lb/>l'objet d’ses études pindant beteu ses<lb/>chint ans d’existence!</p>
+        <p><lb/>J'n'ai peur que d'inne saquo, ch'est<lb/>qui vont l'faire mourir de jo, c'pauvre<lb/>homme qui n’demandot po tous chés<lb/>honneurs.</p>
+        <p><lb/>Chin ans! tout d'même, tchan qu'in<lb/>y busie ben.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Chin qui prouffe que ch'est po l'étu-<lb/>de et l'traval qui fait morir et qu'mal¬<lb/>gré tous les méchants temps que c’l'.<lb/>homme a traversé, malgré l'séjour de<lb/>da capitale, l'z'occasions, c’savant, tout<lb/>intir à ses découvertes, à su conservé<lb/>s’santé et inseigner inveuc in esprit<lb/>estraordénaire jusqu'à chin ans!!!</p>
+        <p><lb/>Chin ans ! a c’temps la y ara lom-<lb/>mint qu’in ara pus ma a ses dints.</p>
+        <p><lb/>Quo qu'vous in pinsez?</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <head><lb/>L'GARCHON RIGAUBERT</head>
+        <p rend="labelled"><lb/>(Suite.)</p>
+        <p rend="styled"><lb/>Rigaubert y paie sin compte in bertonnant et y<lb/>vude de l'hôtel pou cachi du logemint. Y s'adresse à<lb/>in agent d'police.</p>
+        <ab type="head"><lb/>L'AGENT</ab>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Les hôtels ne manquent pas, mais si<lb/>vous allez à Douvres, je vous conseille de<lb/>prendre le paquebot ce soir, il y en a un qui<lb/>Sen va tout à l’heure; vors traverserez la<lb/><lb/>Manche par un beau temps.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Tcheu manche?</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.7">
+        <head><lb/>L'AGENT</head>
+        <ab><lb/>COURSES<lb/>D<lb/>TOURCOING</ab>
+        <p ana="#zabanshenas_lat_0.8"><lb/>Dimanche 5 et Lundi 6 Septembre</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.6"><lb/>Cha va ête inne des bellés courses qui a<lb/>jamais eu vin l'Nord.</p>
+        <p><lb/>Y a là des gu'veux comme Hoppy-Home,<lb/>Spadois, Vif-argent, Reswaz, Hardy, que cha<lb/>file comme l'éclair, l’temps d'serrer ses is et<lb/>l'z'overt, y sont disparus.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Ch’est là qui faut vir des cavalis, d'z'équi-<lb/>paches, des bellés madames in tolette et tut<lb/>la bertantaine.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Y ara des plaches à chinquante centi-<lb/>mes, vin la plaine, au dessus des<lb/>yotures.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Dimanche à 2 heures et Lundi à 3 heures.</p>
+        <p><lb/>Bé !... le détroit.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Y faut muchi vin inne manche et ch'est<lb/>étrot? qu'mint que j'vas faire min compte<lb/>inveuc tous mes patchets; cha dot ête difficile<lb/>de passer?</p>
+        <ab type="head"><lb/>L'AGENT</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Mais pas du tout, vous ferez comme les<lb/>autres.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Et y n'arot po moié d'aller à pids ou ben<lb/>in voture?</p>
+        <ab type="head"><lb/>L'AGENT</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7"><lb/>En voiture? jamais personne ne l'a fait.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Ch'est pasque y gagn'tent pus d'doupes<lb/>inveuc leus bâteaux, faut croire. Et pas du qui<lb/>faut aller pour vir cha là?<lb/></p>
+        <ab type="head"><lb/>L'AGENT</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Pour aller au paquebot?... suivez cette<lb/>voiture qui passe ici, elle y va.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Bon, merci. (y tcheur par derire l'voture, y<lb/>met ses bagages par derire, y grippe sus l'voture sans<lb/>d'mander lpermission ety alleume s'pips.)</p>
+        <ab type="head"><lb/>L'CONDUCTEUR</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Qu'est-ce que vous faites?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Jfinque toubaque.</p>
+        <ab type="head"><lb/>L'CONDUCTEUR</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Hein?... vous n’vous génez pas, vous, par<lb/>exemple.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Du qui à gène n'a po d'plaiji, j'ai putchi<lb/>aller chi qu'aller d'pids.</p>
+        <ab type="head"><lb/>L'CONDUCTEUR</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6"><lb/>Qu’est-ce qu’il baragouine, celui-là?... où<lb/>allez-vous?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Mi, j'vas in Ingueulterre... vus volez v'nir<lb/>inveuc.</p>
+        <p rend="styled"><lb/>(A Suivre)</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>BROUETTE LOCALE</head>
+        <p><lb/>In a perdu : in beau perrotchet qui s'a in-<lb/>volé d’inne majon du tcheun de l'rue d'Tour¬<lb/>nai et d'l hôtel de ville.</p>
+        <p><lb/>In rouleu d'musique perdu vin l'car, in<lb/>porte monnaie vin l'gare de Roubaix.</p>
+        <p><lb/>In a treuvé : vin l'rue de l'cloque, in live de<lb/>messe, in beau formulaire martchi H. L. sus<lb/>l'couvertuie.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.8">
+        <figure/>
+        <p><lb/>Saclé raseu d'Figaro d'Paris, qui dit qu'vin<lb/>l'Nord in n’connot po la musique et v'la acor<lb/>chés matins d'Roubaignos qui ervinn tent plois<lb/>d'sous inne kerque d’lauris.</p>
+        <p><lb/>Vive l'Cécilia Roubaisienne! Vive m'n'a-<lb/>misse Paul Fournier directeur! saclé copagnon,<lb/>vas, t'iras long. ch'est l'Broutteux qui l'a dit.</p>
+        <p><lb/>A vou motte que ch'n'est po ben d'vir tous<lb/>chés ziques erchus in triomphe au mitan des<lb/>ffeurs et des couronnes, intourés de l'grande<lb/>Harmonie, de l'Fanfare Delattre, l'z'Enfants<lb/>d'la Lyre d'Watterlos et d'z'autes et aco<lb/>d'z'autes, l'Avenir, l'Choral Nadaud, la Pa-<lb/>triote, les Joyeux dormeurs, les Mélomanes,<lb/>l'z’Amis-Réunis, l’Alliance Chorale, la Rou-<lb/>baisienne, etc., etc. Et chin qui a d’pus beu,<lb/>ch'est qu’les Roubaignos, soldats in garnisom<lb/><lb/>à Paris, ont invoi inne belle couronne am<lb/>vaintcheurs de Boulogne-sur-Seine.</p>
+        <p><lb/>Vive l'Cécilia Roubaisienne!</p>
+        <p><lb/>Vive Paul Fournier!</p>
+        <list>
+          <item>Répétons sans cesse, sans cesse répétons:</item>
+        </list>
+        <list>
+          <item>Bravo Cécilia, Bravo copagnom.</item>
+        </list>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><milestone unit="column" n="3"/><lb/>« gambadant dans les paniers d'œufs, renver</ab>
+        <figure/>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>V'la in artigue pris vin inne gazette de Paris?</p>
+        <p><lb/>« Hier le quartier si pàisible du quai du<lb/>« Louvre était en émoi :</p>
+        <p rend="labelled"><lb/>« Un habitué de la Brasserie de l'école.<lb/>« lisait tranquilement un journal, lorsque,<lb/>« tout a coup, on le vit se lever la bouche<lb/>« démesurément ouverte, les yeux écarqui¬<lb/>« lés. Culbuter les tables, enfiler le quai, puis<lb/>« la rue du Pont-Neuf fut l'aftaire de quel</p>
+        <p rend="labelled"><lb/>« ques secondes. Arrivé aux halles le voila</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>« sant les mottes de beurre.</p>
+        <p><lb/>« Un portefaix, qui venait d'être renversé<lb/>« par cette bourrasque lui envoie un formi-<lb/>« dable coup de poing sous le menton. Im¬<lb/>«médiatement la figure de l'individu reprend;<lb/>« son état normal.</p>
+        <p rend="labelled"><lb/>« Ebé, va bien, dit-il.</p>
+        <p rend="labelled"><lb/>« On se dirigea vers la brasserie ou on ent<lb/>« l'explication:</p>
+        <p rend="labelled"><lb/>« Le pauvre diable s'était démonté la ma¬<lb/>« choire en lisant une ganiousette du Brout»<lb/>« teux.</p>
+        <figure/>
+      </div>
+    </body>
+  </text>
+</TEI>

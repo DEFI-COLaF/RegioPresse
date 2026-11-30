@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51154755d</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1848-08-01">1848</date>
+          <idno type="ARK">bd6t51154755d</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51154755d</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="3"/><lb/>Fruille Politique, Littéraire. Commerciale et Industrielle,</ab>
+        <p rend="styled"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>resque tous les journaux s'accordent à reconnaitre que.<lb/>s son rapport sur la proposition Proudhon, M. Thier<lb/>lé admirable de vigueur et de lucidité. Il a fait ressortin<lb/>une logique foudroyante tout ce qu'a de coupable</p>
+        <p><lb/>e rapport est, sans contredit, lœuvre la plus saillante.<lb/>lus remarquable qui ait été, depuis longtemps, appor¬</p>
+        <p><lb/>a Gazette des Tribunaux contient, et sur le projet et<lb/>lerappor ,unq anlalysae parfaite que nous n'avons pas</p>
+        <p><lb/>Avant de reprendre la discussion du décret relatif aux clubs<lb/>I. Proudhon. Tout le monde se rappelle que cette proposi¬<lb/>erentes sur l'Etat, le tiers de leur revenu. Par exemple, vo<lb/>Les deux mille francs que le décret vous enlève seront divi<lb/>lui-même. Ce n'est pas tout. Si votre bail est de trois ans, le<lb/>ier sera autorisé à le prolonger de trois ans de plus. Voila<lb/>le respect des contrats. Mais de quoi vous plaindriez-vous</p>
+        <p><lb/>de rente ou de créances hypothécaires, quinze cents millions<lb/>l'Etat. M. Barbès, dans sa fameuse journée du 15 mai, ne<lb/>erdu. Avec sa part de quinze cents millions, l'Etat n'a plus<lb/>qu'il calculera de manière à se mettre à l'abri de ces inven-<lb/>aurait un effet rétroactif puisqu’elle annulerait tous les con-<lb/>sur l'avenir. Elle ne frapperait que sur les contrats passés<lb/>à rien de bien sérieux en déclarant que sa proposition ne<lb/>iquera pas aux contrats passés après le 15 juillet, et il espère</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <head><lb/>Du projet de loi sur les transmissions par successions et et pour les immeubles, à</head>
+        <p><lb/>L'une des causes principales du malaise qu'éprouve la<lb/>société vient de ce que le principe du gouvernement actuel<lb/>semble établi contre le capital (ou la propriété sous toutes<lb/>les formes), et avoir pour but de le detruire. Cette ten¬<lb/>dance se remarque notamment dans le rapport de M. Gar¬<lb/>nier-Pagès qui, dans le compte-rendu de sa gestion commé<lb/>membre du gouvernement provisoire, chargé du ministère<lb/>des finances, a dit à l’Assemblée nationale qu’elle aurait<lb/>l'immortel honneur d'avoir établi-l'impôt progressif; elle<lb/>le remarque principalement dans le projet de décret sur<lb/>les droits d'enregistrement à établir dans les transmissions</p>
+        <p><lb/><lb/>qui aurait pour résultat d'empêcher toute formation de ri¬<lb/>chesse et de détruire promptement toute richesse acquise.<lb/>Or, la richesse ou le capital n'est rien autre chose aujour¬<lb/>d'hui que le travail multiplié par le temps, c'est-à-dire tout<lb/>ce qu'il y a de plus respectable et de plus légitime dans<lb/><lb/>l'ordre moral et civil. On comprend que le principe de<lb/>l'impôt progressif puisse être admis dans une société aris-<lb/>tocratique, reposant sur le droit d'aînesse, comme l'Angle¬<lb/>terre; mais en France, où le Code civil morcelle toutes les<lb/>fortunes par l'égalité du partage entre les enfans, l'impôt<lb/><lb/><lb/>progressif est un non-sens et une aberration d’esprit; c'est<lb/>agir comme les gouvernemens despotiques de l'Asie qui,<lb/><lb/>s'emparant du capital à mesure qu'il se produit, arrivent à<lb/>cette conséquence que tous les individus ne travaillent que<lb/>pour ne pas mourir de faim et tombent dans un état de<lb/>probablement que les propriétaires et les capitalistes seraient</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>C'est sur cette proposition que M. Thiers a présenté<lb/>au nom du comité des finances, le rapport le plus lumineux<lb/>et le plus justement sévère. Nous n'avons pas besoin de dire que<lb/>le rapport conclut au rejet de la proposition. Le comité des finan¬<lb/>ces a été unanime. Pour nous, en écoutant M. Thiers, avec ce<lb/>plaisir que produit toujours le langage de la raison dans une bou¬<lb/>douloureux, celui de voir un grand talent employé à combattre de<lb/>pareils sophismes. Nous nous demandions par quelle fatalité no-<lb/>tre pays avait pu en venir à ce point que des hommes graves ju¬<lb/>geassent nécessaire de réfuter en plein parlement, avec toutl<lb/>pareil d'une discussion solennelle, la théorie de la spoliation et de<lb/>la violation des contrats. Un mot n'aurait-il pas suffi? Suppose<lb/>la proposition de M. Proudhon convertie en loi : de deux fer-<lb/>miers, l'un se prévaut de la loi et garde entre ses mains le sixiè¬<lb/>ne de son fermage, l’autre juge qu’avant tout, il doit examiner son<lb/>contrat de bonne foi; malgré le décret, il paie intégralement sor<lb/>propriétaire. Des deux, quel est l’honnête homme? Mais puisque<lb/>l'opinion est assez pervertie chez nous pour que les principes éter¬<lb/>pouvaient l'être par un orateur plus capable de les mettre dans<lb/>tout leur jour que M. Thiers. Son rapport est un chef-d’œuvre.<lb/>L'ironie la plus piquante y relève des calculs sans réplique; le<lb/>bon sens et la société sont vengés! M. Proudhon s’est plaint, à<lb/>l'ordinaire, de n’avoir pas été compris. Nous verrons si M. Prou-<lb/>dhon se fera mieux comprendre samedi, jour que l'Assemblée a</p>
+        <p><lb/>Le projet de loi sur les successions et donations aboutit<lb/>à établir une sorte de confiscation générale sur toutes les<lb/>fortunes considérables, et il entraînerait la ruine de toutes</p>
+        <p><lb/>En ligne directe, le droit actuel sur les succes<lb/>Il serait eleve, sans distinction des meubles ou des im-</p>
+        <ab><lb/>0 fr. 25 c. par 100 est,</ab>
+        <p><lb/>meubles, de 1 fr. à 6 fr. pour cent francs, suivant l'impor-<lb/>tance des successions; c'est-à-dire qu'il pourrait être vingt-<lb/>quatre fois plus élevé qu’aujourd'hui pour les meubles, et<lb/>six fois pour les immeubles, non compris l’augmentation</p>
+        <p><lb/>Pour les successions collatérales, le droit varie aujour-<lb/>d'hui, suivant le degré de parenté et la nature de l’acte,</p>
+        <p><lb/>D'après le nouveau tarif, il s'élèverait de 6 fr. à 20 fr.,</p>
+        <p><lb/>Quant aux donations entre-vifs, en ligne directe, le droit</p>
+        <p><lb/>Et si les donations contiennent un partage ente<lb/>fans ou descendans, le droit est réduit, pour les</p>
+        <p><lb/>En ligne collatérale et entre personnes non parentes, le<lb/>Kr. 50 à 9 fr.</p>
+        <p><lb/>Voici maintenant quels seraient ces droits d'après le</p>
+        <p><lb/>En ligne directe, sans distinction de meubles ou d'im-</p>
+        <p><lb/>roit de<lb/>tion de 1 fr. 50 c. p. cent sur les donations immobilières<lb/>droit qui ne se perçoit pas aujourd'hui en collatérale ni<lb/>entre étrangers; 2° le décime de guerre ou le dixième, éta-<lb/>bli depuis l'an VII, et qui a continué de subsister depuis la<lb/>paix, suivant cette maxime de Loyseau, qu'en France, le</p>
+        <p><lb/>Ainsi, par exemple, sur les donations les plus élevées,</p>
+        <figure type="table"/>
+        <p><lb/>mais déduites, quand il s'agit de liquider le droit de mu¬<lb/>ation sur les successions ou les donations. Or, on sait que<lb/>la plus grande partie des propriétaires sont grevés de det¬<lb/>Res. On peut en juger par le chiffre des hypothèques qui¬<lb/>s’élève à environ 13 milliards, et par le nombre de succes-<lb/>sions acceptées à bénéfice d'inventaire, acceptation qui em-</p>
+        <figure type="decoration"/>
+        <pb facs="0002.xml"/>
+        <p><lb/>Quand un proprietaire, jouissant en apparence d'une<lb/>grande fortune, viendra à mourir, ses héritiers seront<lb/><lb/>donc obligés de payer de 6 fr. 60 c. à 22 f. par cent f..<lb/>outre les dettes; et si la succession est obérée, ce sont les<lb/>créanciers qui regarderont le fisc prélever ces droits, à leur<lb/>détriment, sur une fortune que le Code civil déclare être<lb/>leur gage, et que la loi fiscale, sous le prétexte de se ga¬<lb/>N'avions-nous pas raison de dire que le projet propose</p>
+        <p><lb/>d'établir une véritable confiscation? Nous nous trompions<lb/>cependant; l'ancienne confiscation n’avait jamais lieu au<lb/>préjudice des créanciers. Le fise, qui prenait les biens, se<lb/>chargeait au moins de payer les dettes; l’ancienne confis¬<lb/>cation n’avait lieu que contre les criminels; la protection<lb/>nouvelle serait universelle contre toutes les fortunes; seu¬<lb/>lement, elle entamerait davantage les fortunes élevées; le<lb/>crime aujourd'hui serait d'être riche. Et nous nous van-<lb/></p>
+        <p><lb/>Ce n'est pas tout: les droits de successions sont payables<lb/>dans les six mois; il faudra que le proprietaire vende ses<lb/>biens pour payer le droit de mutation ; le fisc arrive qui<lb/>perçoit 6 fr. 05 c. par 100 fr., non compris le droit pro¬<lb/>portionnel dû au notaire, si la vente est volontaire; et les<lb/>droits proportionnels de greffe, d’avoués, et cette myriade</p>
+        <p><lb/>Supposons que les circonstances soient calamiteuses, et<lb/>ce n’est pas une hypothèse chimérique, il arrivera que les<lb/>propriétaires vendront à vil prix, et que toute la valeur<lb/>de leurs biens passera en paiement de droits. Si la loi était<lb/>adoptée, et que les grands propriétaires vinssent à mourir</p>
+        <p><lb/>Nous ne craignons pas de le dire, le projet de loi don:<lb/>nous parlons, s’il était adopté, serait plus funeste à la so-<lb/>cieté que les journées de juin dernier, de néfaste mémoire,<lb/>parce qu’un principe pernicieux, permanent, est plus dom¬<lb/>mageable qu’une insurrection passagère; il serait plus fu¬<lb/>neste que la proposition faite par M. Proudhon de pren¬<lb/><lb/>dre aux propriétaires et aux créanciers le tiers de leurs<lb/>loyers et de leurs créances, parce que tout le monde voil<lb/>les conséquences de cette proposition et n'aperçoit pas celles<lb/>du projet sur les successions et donations. Qu’auraient-<lb/>donc fait de plus à tous les détenteurs du capital les insur-<lb/>gés du 15 mai et du 23 juin, s’ils avaient réussi dans leurs<lb/>coupables projets? Il vaudrait mieux, pour les propriétai-<lb/>res, payer le milliard demandé par les àdhérens de Barbès<lb/>et de Sobrier, que de voir adopter un pareil projet de loi.</p>
+        <p><lb/>Le Journal des Débats ne dira pas à la République: sup<lb/>portez-les, car c’est de leurs entrailles que vous êtes sortie.<lb/>Peu importe l'inconséquence des hommes. Il vaut mieux</p>
+        <p><lb/>Qu’on nous délivre des sociétés secrètes, cause inces¬<lb/>sante de désordre et de sédition, et T'on ne demandera pas<lb/>au pouvoir d’aujoud’hui ce qu’il était hier. Peut-être sera¬<lb/>t-il plus habile que son prédecesseur à les détruire, car i</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>Trois séances ont êté consacrées par cette commission a</head>
+        <p><lb/>La Gazette des Tribunaux, dans son appréciation de la<lb/>dernière séance de l’Assemblée nationale, se félicite du<lb/>nouveau succès des efforts tentés par l'extrême gauche pour<lb/>élever, à l’aide d'une manœuvre qui ne manquait pas d'ha-<lb/>bileté, des barricades légales destinées à rendre impossible<lb/>l'application des dipositions déja votées du projet sur les<lb/>clubs. Le décret est sorti des décisions de l’Assemblée tel<lb/>qu’il avait été présenté et avec toutes les garanties salu¬</p>
+        <p rend="labelled"><lb/>L'Univers parait goûter assez peu la nouvelle loi sur les<lb/>clubs. Il demande pourquoi l’on punit les societés secrètes?<lb/>Les citoyens sont -ils tenus de rendre compte au gouverne¬<lb/>ment de tout ce qu'ils disent, de tout ce qu'ils font? Cons-<lb/>pirer, voler, assassiner, sont choses défendues à tous les<lb/>citoyens, associés ou non. Parler sciences, littérature<lb/>beaux-arts, doit être permis aux individus réunis ou iso-<lb/>lés. Le projet s'applique à toute espèce de réunion: le mo¬<lb/>nopole seul échappe à la censure. Trois amis ne pourront<lb/>pas se rencontrer sans faire à l'avance leur déclaration à<lb/>l'autorité municipale. L'Univers ajoute qu'il y a une idée<lb/>désatreuse qui domine tout notre droit social, c'est que la<lb/>société se compose d’individus, tout le reste étant factice et<lb/><lb/>arbitraire. La société se compose de familles, d’associations,<lb/>de communes, de provinces; ce sont là les unités de diffé-<lb/>rente nature et de différente grandeur, dont la sommité</p>
+        <p><lb/>L'Union ne partage pas l'avis de ceux qui auraient voulu<lb/>que la proposition Proudhon fût rejetée sans discussion.<lb/>Elle pense que les controverses de la presse ne suffisent pas<lb/>pour détromper les esprits. Les journaux ne vont point<lb/>partout où penètrent les minces imprimés employés par la<lb/>propagande communiste à répandre l’axiôme fameux du<lb/>mattre : la propriété, c’est le vol. Un large débat contra<lb/>dictoire devant l'Assemblée, une décision solennelle sont<lb/><lb/>nécessaires encore après la séance de mercredi. Il ne faut<lb/>pas perdre de vue que nous avons à combattre les mau¬<lb/>vaises passions et les appétits désordonnés, non-seulement<lb/>dans la législature, mais encore dans les conseils électifs<lb/>des départemens et de la commune. La société est attaquée<lb/>à tous les degrés de la hiérarchie administrative gouver¬</p>
+        <p><lb/>Le National est fort mécontent de la séance qui, selon<lb/>lui, a été lourde, pénible, embarrassée. Le projet de décret<lb/>sur les clubs lui pèse. Il répète que ce n’est qu’un décret<lb/>de circonstance. L’Assemblée lui paraît céder à des ter-<lb/>reurs exagérées; le souvenir encore tout palpitant des<lb/>journées de juin domine évidemment la discussion, et lur<lb/><lb/>ôte un peu de ce sang-froid sans lequel on ne fait guère de</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>Le Journal des Débats déclare qu'il ne réclamera pas<lb/>contre l’article qui interdit et punit les sociétés secrètes,<lb/><lb/>parce que, sous tous les gouvernemens, elles sont un foyer<lb/>d'intrigues et de conspirations, une école de dépravation<lb/>politique et morale. C'est dans les sociétés secrètes que se<lb/>sont formées pendant dix-sept ans les sectes sauvages qui,<lb/><lb/>après avoir renverse la monarchie constitutionnelle, au<lb/>nom de la République, veulent aujourd’hui renverser la<lb/>société. Les aveux que l’on a entendus prouvent assez que<lb/>Na monarehie avait raison de proscrire les sociétés secrètes</p>
+        <p><lb/>entendre les développemens des delegués des bureaux sur<lb/>la question du droit au travail. Il est vrai que cette ques¬<lb/>tion avait surtout divisé les bureaux; sept d’entre eux se<lb/>sont prononcés en faveur du droit au travail, tel qu'il a<lb/>été établi dans le préambule du projet de constitution, e<lb/>huit l'ont repoussé. Cette opinion a été soutenue par MM.<lb/>Thiers, Berryer et Duvergier de Haurane, au nom de<lb/>leurs bureaux. Le droit au travail a été défendu par MM.</p>
+        <p><lb/>Les délégués ne doivent plus donner devant la commis-<lb/>sion de développemens que sur les questions principales<lb/>du projet de constitution, relatives à l'election du président<lb/>de la République, au système des deux chambres et au con¬<lb/>seil d’état politique, sur lesquelles nous avons déjà publié,<lb/>lors de la discussion dans les bureaux, quelques opinions<lb/>importantes. Sur les autres questions, les délegués se bor¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>On croit donc que la commission pourra terminer l'au¬<lb/>dition des délégués dans la semaine prochaine, et que son<lb/>nouveau travail sera soumis à l'Assemblée, au plus tard, du</p>
+        <p><lb/>Le comité des affaires étrangères, après avoir consacré<lb/>plusieurs séances à la discussion des affaires extérieures,<lb/>a charge plusieurs de ses membres de lui faire des rapports<lb/>sur les questions principales qui préoccupent en ce mo¬<lb/>ment l'opinion publique en Europe. M. Drouyn de Lhuys<lb/>traitera la question espagnole; M. d'Aragon, celle d’Italie;<lb/>M. Xavier Durrieu s’occupera de la Russie; M. Edmond de<lb/>Lafayette, de la Moldavie et de la Valachie; M. Jober, de<lb/>l'Autriche et des pays slaves; M. Payer, de la confédéra-<lb/>tion germanique; M. de Voisin, de l’Orient; M. Necke-<lb/>en, de la Prusse et de la Pologne prussienne, et enfin M.</p>
+        <figure type="decoration"/>
+        <p><lb/>Rien n'est triste et burlesque comme ce pêle-même de noms<lb/>ortis, les uns des barricades de février, des sociétés secrètes o<lb/>de l'arrière-boutique des feuilles démocratiques; les autres, des<lb/>ateliers de leur père, des coulisses de théâtres ou même des anti-<lb/>chambres, pour aller représenter cette pauvre France à l'étran<lb/>l'étaient là, c'est le laisser-aller, l'aplomb avec lequel le mimistre<lb/>lympien, la bouche presque divine, comme disait M. Jules Fa-<lb/>vre (qui, par parenthèse, s’en voyait récompensé le lendemain<lb/>ar une sous-secrétairerie d’Etat), improvisait des ambassadeurs,<lb/>des chargés d’affaires et des consuls. Louis XIV et Napoléon, dan<lb/>toute leur gloire, n’ont jamais si bien fait. Il est vrai que M. de<lb/>Lamartine ne créait que des excellences d’un jour, des souverai¬<lb/>netés éphémères qui souvent n'allaient pas jusqu'à l'éclosion. L'un<lb/>s’est vu ambassadeur vingt-quatre heures, juste le temps de com<lb/>nander son costume chez M. Sentis, l’heureux tailleur qui a bien<lb/>e droit maintenant d’habiller la diplomatie républicaine. L’autre.<lb/>en moins d’un mois, a figuré comme titulaire de deux ou trois<lb/>ostes différens, sans quitter Paris, où il restait, faute de savoit<lb/>'il devait prendre la route d’Italie ou d’Allemagne. Ainsi M. Be¬<lb/>noît-Champy, nommé d'abord chargé d'affaires à Florence, se<lb/>voyait remplacé peu de jours après par M. de Boissy, et envoyé<lb/>grand-duc de Toscane, près duquel il a été accrédité un momen<lb/>omme ministre plénipotentiaire, sans que sa nomination soit<lb/>pourtant annoncée jusqu’ici au Moniteur. Ce n’est pas tout : un<lb/>troisième ministre et envoyé extraordinaire. M. de Reyneval, ce-<lb/>ui-ci était un bon choix, a été nommé, le 13 juin, à Florence par<lb/>a commission exécutive; mais, après avoir été ballotté d’un poste<lb/>l'autre, il va décidément à Naples; c’est le respect qu'on a aux<lb/>affaires étaangères pour la mémoire de M. de Rayneval, l'ancien<lb/>cabinet de M. Molé. Il paraît qu’en définitive, le poste de Florence</p>
+        <p><lb/>Le Moniteur a, du reste, traduit plusieurs fois d'une façon<lb/>pouffonne les hésitations et les singulières bévues de M. de La<lb/>martine et du gouvernement provisoire. On lisait un jour dans les<lb/>feuilles officielles : « M. Suau de Varennes (un libraire réfugié <lb/>Bruxelles et condamné à Paris) est nommé consul général à Smyr<lb/>ne, en remplacement de M. Pichon; » puis, quelques jours plus<lb/>tard: « M. Pichon est nommé consul général à Smyrne, en rem<lb/>nais le Moniteur n'a été aussi malin. Pourtant la même chose est<lb/>arrivée pour Guatemala, où M. Patorni a d’abord remplacé, sur<lb/>le papier s’entend, M. Baladère comme chargé d'affaires et consu<lb/>Baradère a remplacé M. Patorni en la même qualité. C'est l'aus-<lb/>tère M. Louis Blanc qui avait exigé de M. de Lamartine cette<lb/>femme n'a pu défendre contre les réclamations de gens trop scru¬</p>
+        <p><lb/>M. Alletz, un grand ami admirateur de M. de Lamartine. M. Al¬<lb/>letz est un homme bienveillant, un écrivain estimable, mais peu<lb/>redouté. M. de Lamartine a été stoïque : il a sacrifié le consul<lb/>néral de Gênes et donné sa place au frère de M. Jules Favre, M<lb/>Léon Favre, qui, dit-on, n’a pas fait de très-bonnes affaires dans<lb/>le commerce de Lyon. Est-ce encore une dette qu'on acquittai<lb/>envers M. Jules Favre, l'inventeur de la bouche presque divine!<lb/>Il faut le croire; car, précédemment, M. de Lamartine avait déja<lb/>nmé M. Léon Favre au consulat général de New-Yorck; mais<lb/><lb/>les républicains de la veille aiment mieux aller respirer l'air de la<lb/>noble Italie que l’atmosphère démocratique de l’Amérique du<lb/>nord. Que M. Alletz le pardonne au chantre de Jocelyn; il n'est<lb/>as le seul de ses anciens amis dont le vertueux ministre ait signé<lb/>la révocation, en leur offrant des ambassades pour l'époque d<lb/>présidence de la République. En grand révolutionnaire, M. de</p>
+        <p><lb/>fils de Mme Niboyet, la directrice d’un journal ridicule, La Vo<lb/>a été nommé chancelier de première classe à Honolulu. Il a</p>
+      </div>
+    </body>
+  </text>
+</TEI>

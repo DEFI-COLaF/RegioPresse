@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Camel</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t536795578</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Camel : risoulhé artistiqué ["puis" risoulié artistic]</title>
+          <publisher>[s.n.] (Besiès)</publisher>
+          <date when="1923-02-15">1923</date>
+          <idno type="ARK">bd6t536795578</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t536795578</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.2"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_glg_0.7"><catDesc>Langue « glg » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_glg_0.7">
+      <div type="article" ana="#swadesh-fr_bour-1247_0.2 #zabanshenas_glg_0.7">
+        <div>
+          <pb facs="0001.xml"/>
+          <dateline><lb/>Costo Cinq soùs</dateline>
+          <ab><lb/>(C.I.D.O.<lb/>BELIERS</ab>
+          <ab><lb/>FOUNDAT EN 1904. — No 21</ab>
+          <ab><lb/>15 DE FEVRIÉ 1923</ab>
+          <ab><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/>-<lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/>Soaste<lb/>י<lb/>slique<lb/><lb/><lb/><lb/><lb/>as<lb/><lb/><lb/><lb/>cado<lb/><lb/>vinzen<lb/>Directou:<lb/>Emile BARTHE<lb/><lb/>Gansen<fw type="digitisation-artefact"><lb/>rca./CIRDOCedta occa</fw></ab>
+          <pb facs="0008.xml"/>
+          <figure type="decoration"/>
+          <p rend="heading"><lb/>LAIO EL VIE</p>
+          <figure type="maths">
+            <formula>Noc Ballco</formula>
+          </figure>
+          <ab><lb/>ANiS dEL CAMeL<lb/>LAVAGNE &amp; Cie<lb/>BEZIERS</ab>
+          <ab ana="#swadesh-fr_fr_0.9"><lb/>CHAUSSURES<lb/>Rue de la République, 27<lb/>BÉZIERS<lb/><lb/>Maison vendant Bon Marché<lb/>et absolument de Confiance</ab>
+          <p><lb/>Lous amatous de libres rares,<lb/>ancians, litteraturo, pouesio, musi-<lb/>co, graburos, etc.</p>
+          <figure/>
+          <p rend="styled"><lb/>Serou seroits a souèt</p>
+          <p rend="heading"><lb/>Enco de</p>
+          <ab><lb/>gaStOn ViNaS<lb/>Oustal de la Remenbranso<lb/>Abengudo de la Republico, BESIBS</ab>
+          <figure type="decoration"/>
+          <ab><lb/>BRASSERIE GÉNÉRALE DU MIDI<lb/>BEZIERIS</ab>
+          <figure type="decoration"/>
+          <ab><lb/>C.I.0.0.<lb/>BETIEnS<fw type="digitisation-artefact"><lb/>purce gallica.bnf.fr/ CIRDOC - Mediatèca occitana</fw></ab>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

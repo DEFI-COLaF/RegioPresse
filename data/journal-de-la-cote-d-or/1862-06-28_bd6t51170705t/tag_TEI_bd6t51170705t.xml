@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170705t</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-06-28">1862</date>
+          <idno type="ARK">bd6t51170705t</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170705t</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Samedi 28 Juin 1862.</fw>
+        <ab><milestone unit="column" n="2"/><lb/>Tout ce qui concerne l'Administration et la Rédsction doit étre adressé france à M. Charles NOELLAT.</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal</p>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <p rend="heading"><lb/> D<lb/>das Bureaux sont oucerts tous les jours de 8 à 5 heure</p>
+        <p><lb/>nent, 1'fr. de plus pat <lb/>Hors du département, 1 fr. de plus par tricccte.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>mais la résolution des Serbes a augmenté.</p>
+        <p><lb/>es passeports entre l'Italié et l'Angleterre,</p>
+        <p><lb/>« mettra pas que l'on donne les choses<lb/>ment désignée en ces termes: «Courtisa-<lb/><lb/>« assise sur la béte, et présentant sa cou-</p>
+        <p><lb/>des et pour servir au ravitaillement du<lb/>nistre de France, M. Barrot, est parti pour</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>le général O'Donnell à la reine semble</p>
+        <p><lb/>de l'Armée, donnant sur la situation des</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.6">
+        <p><lb/>question préstable est mosée. aucré nn</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>Il y aura encore deux ou trois séances au</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>d'hier au Corps législatif. Je crois que ni<lb/>la hauteur de ce qu'on attendait d'eux en<lb/>fond méme de leur argumentation contra¬<lb/>dictoire vous trouverez bon que, pour mille<lb/>causes, dont la première est que cela ne<lb/>me regarde pas ici, je n'en dise pas un<lb/></p>
+        <p><lb/>crainte de la dissolution s'est fait si sou-<lb/>lement dans les conversations particuliè-<lb/>res, mais dans les débais même de la<lb/>Chambre pour qu'on doive prendre ces ter-<lb/>rieux. Je persiste à croire que la prochaine<lb/>ra s'introduire des modifications importan-<lb/>tes dans le rôle et dans la procédure, si ce<lb/>mot pent servir, du Corps législatif. Les<lb/>étre supprimés, et la tribune rétablic. On<lb/>tendre, que la nécessité de parler de son<lb/>banc entrainait, pour les députés à pou-<lb/>du tout. C'était peut-être là une raison<lb/>facile ou plus habile de se taire; mais en-<lb/><lb/>fin, on a été frappé de cet inconvénient. Ss<lb/>les débats de l'adresse étaient supprimés.<lb/>cette suppression aurait pour corollaire lo<lb/>gique le rétablissement de la responsabilité<lb/>ministérielle qui, n'entrant pas dans la Con-<lb/>stitution, n'est pas du domaine de la dis<lb/>cussion permise: mais cette institution<lb/>semble gagner plus de chances à mesure<lb/>que le chef de l'Etat sent le désir de parta-<lb/>ger sa responsabilité. Quand méme je pour-<lb/>rais trahir ici le secret de toutes mes in-<lb/>formations et citer mes auteurs au fur et à<lb/>mesure, je serais très embarrassé pour<lb/>donner une source à celles ci ; néanmoins</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.9">
+        <p><lb/>jourd'hoi au sujet de l'ftalle. Les rapports<lb/>du cabinet italien avec l'opposition seraient<lb/>de plus en plustendus. Le parlement n'ayant<lb/>gouvernement lui a demandé un vote d'au¬<lb/>torisntion provisoire pour six mois. La<lb/>chambre, d'sccord en cela avec sa commis-<lb/>sion, ne voudrait accorder que quatre mois.<lb/>qu'il faisait dépendre, en cette occasion,<lb/>d'un nouveau vote d'absolue confiance le<lb/>sort du cabinet. Les lettres d'Italie assurent<lb/>que M. le ministre ni la chambre ne sont<lb/>disposés à céder. Il y a au bout de tout écla,<lb/>si la chambre ne cède pas, la retroite du<lb/>ministère Ratazzi ou la dissolution de la<lb/><lb/>chambre. J'aimerais micux la dissolution<lb/>de la chambre, qui ne me semble, pas plu¬<lb/>que le ministère, de force à porter en ce<lb/>moment les destinées suprêmes de l'Italie.<lb/>Les cnrolements clandestins continuent, on<lb/>ne sait pour quelle destination et dans quel<lb/>but. La manière dont s'est ébruitée l'affaire<lb/>de Brescia a réduit les enróleurs au silence le<lb/>plus obstiné. On affirme cependant que les<lb/>garibaldiens qui se trouvaient encore à Pa-<lb/>ris sont partis à pou près tous depuis une</p>
+        <p><lb/>à bcure qu il et, sioon eibcielemnent du<lb/>moins de manière à ne pouvoir s'y mé¬<lb/>prendre, qu'il n'y a aucune concession à<lb/>espérer du gouvernement pontifical sur<lb/>aucune espèce de sujet. On a beaucoup dit<lb/>que le roi d'Italie avait insisté pour obtenir,<lb/>par l'intervention de la France, l'éloigne¬<lb/>ment de François II. Non seulement l'ex-<lb/>roi de Naples ne quitterait pas Rome, mais<lb/>d'ici à quelque temps il y grouperait au¬</p>
+        <ab><milestone unit="column" n="3"/><lb/>ource gallica.bnf.fr/ Bibliothèque natio<lb/>douleur, et puis le sillet de la locomotive<lb/>annonçant le signal du départ arrivait jus-<lb/>fion de revenir sur ses pas? Il jugea pru-<lb/>du Roi chauffait un bateau prét à appareil-<lb/>railway qui le dirigcait rapidement vers<lb/>Londres. Il descendit au centre des plus<lb/>beaux quartiers de la ville, dans Bow-Street,</ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.8">
+        <figure type="decoration"/>
+        <p><lb/>der des distractions à la patrie du spleen et<lb/>des brouillards; mais un amoureux mal-<lb/>beureux est rarement bien inspiré. Octave<lb/>en fit bientôt l'épreuve. Après avoir visité<lb/>quelques-uns des monuments les plus re¬<lb/>nommés de l'immense cité, tels que l'ab-<lb/>baye de Westminster, l'église de Saint-Paul-<lb/>Sydenham.Palace ou le théâtre de Covent-<lb/>Garden, incendié depuis, il trouva d'une<lb/>monotonie triste et sèche tous ces froids<lb/>visages de traſiquants qui s'agitaient autour<lb/>de lui. Au lieu de s'épanouir, son cocur se<lb/>resserrait do plus en plus ; il craignait pour<lb/>sa santé. Alors il revint en France, en se<lb/>promettant d'éviter à Rouen toute rencon-<lb/>tre indiscrète avec la famille de M. Lehar¬<lb/>Sever et oublia un moment son afliction<lb/>dans ces ateliers du travail. Mais, le soir,<lb/>quand il fut livré à ses méditations et à ses<lb/>conjectures, il ne put s'empêcher de sonder<lb/>l'abime de sa doulcur. Il la trouva plus pro-<lb/>fonde encore depuis qu'il foulait aux pieds<lb/>le mème sol que la femme de ses rèves, et<lb/>il ne put résister au désir de se transporter<lb/>vers les lieux qu'elle habitait, comme si<lb/>leur vuc, pleine d’un souvenir bien cher,</p>
+        <p><lb/>n'était pas complète. Octave s'arréta en<lb/>face de la maison de M. Leharpeur. Que<lb/>d'émotions ne dut- il pas éprouver en aper-<lb/>cevant les fenètres du salon éclairé par la<lb/>lumière des bougies? Sans aucun doute,<lb/>Eugénie était là avec sa mère, près de son<lb/>rival, peut étre assis à cette méme place<lb/>beureux. Poignante incertitude! Cruelle<lb/>appréhension !Il chercha à surprendre une<lb/>ombre derrière les rideaux fermés, à saisir<lb/>quelques sons du piano que la jeune fille<lb/>avait coutume de faire résonner chaque<lb/>som : il ne vit rien, il n'entendit rien. Un<lb/>silence profond, un calme insolite régnaient<lb/>dans l'appartement. Après quelques minu-<lb/>tes d'une observation infructueuse, Octave,<lb/>craignant d'être surpris dans cette attitude<lb/>tant pour revenir sur ses pas. A cet effet,<lb/>vard qui lui est perpendiculaire pour at-<lb/>teindre le quai. Soudain une voiture passa<lb/>près de lui, il s'effaça pour lui faire place,<lb/>mais quelque vite que fût l'allure du cheval,<lb/>elle ne le fut point assez pour empecher le<lb/>jeune homme d'être frappé d'une circons<lb/>tance singulière. Ce cheval, particularité<lb/>bizarre, avait les extrémités complétement<lb/>blanches, et ses quatre balzanes haut-<lb/>du gaz sur le fond obscur de la rue. Plus<lb/>lui qu'il avait vu stationner unc semaine<lb/>avant à la porte de la maison Leharpeur.<lb/>Il le suivit de l'oil et remarqua qu'il tour¬<lb/>nait du coté de la petite rue qui conduit aux<lb/>geait-elle, à parcille heure, dans cet endroit<lb/>désert? Octave voulait le savoir. Pour lui,<lb/>cette fantaisie n'avait rien d'étrange. Il<lb/>s'enfonça aussi dans la petite ruc, n'aperçut<lb/>rien d'abord, et distingua enfin à l'extré-<lb/>mité opposée et à quelque distance de la<lb/>tre jambes blanches au repos. Déjà le cou¬<lb/>que mot d'ordre, il a'béaita pas à pené<lb/>trer dans le jardin et se jeta derrière un<lb/>massif de verdure. Céder à cette tentation<lb/>avait quelque chose de si extraordinaire<lb/>dans les évolutions du coupé, qu'Octave y</p>
+        <p><lb/>résultat. Faut-il continuer eet espionnoge<lb/>indiscret. Presque honteux de son action.<lb/>le jeune homme se dispose à so retirer<lb/><lb/>quand le cheval hennit à la porte mème.<lb/>Le passage n'est plus libre. Tout à coup un<lb/>léger bruit s'élève non loin de lui. Octave<lb/>écoute plus attentivement. Est-ce le bruit<lb/>du vent dans la charmille? Mais non, le<lb/>ments, le sable même crie sous les pas des<lb/>promeneurs. Puis, la conversation s'anime,<lb/>un gémissement sort de la bouche d'une<lb/>semme. C'est une supplication à laquelle on<lb/>ne cède pas, car elle s'écrie avec désespoir:<lb/>Octave a reconnu la voix d'Eugénie, et<lb/><lb/>se précipite en frissonnant du csté d'ou<lb/>part cette plainte déchirante, et il aperçoit<lb/>un homme qui entralne avec lui Mademoi¬<lb/>selle Leharpeur, égarée par la terreur e</p>
+        <p><lb/>niere à étre confondu avec l'ombre de<lb/>la muraille, et parvint, sans éveiller<lb/>Il la poussa; elle céda sans résistance</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Pays cévenol</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t53903560p</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Pays cévenol : hebdomadaire littéraire, artistique, félibréen, mutualiste, commercial, industriel et d'annonces</title>
+          <publisher>[s.n.] (Alais)</publisher>
+          <date when="1906-04-29">1906</date>
+          <idno type="ARK">bd6t53903560p</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t53903560p</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_ibo_0.9"><catDesc>Langue « ibo » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0004.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>En vente à la<lb/>Alais. - Imprimerle J. Brabo, Square de Sauvages.</ab>
+        <figure type="decoration"/>
+        <ab><lb/>Etude de Mo Jean FESQUET</ab>
+        <p rend="heading" ana="#zabanshenas_ibo_0.9"><lb/>Avoué à ALAIS, ruo d'Avéjan, 30<lb/>(Successeur de M' FALCOU (En face le Comptoir National d'Escompte de Paris).</p>
+        <p rend="heading"><lb/>TE</p>
+        <ab><lb/>PAPETERIE NOUVELLE<lb/>PLACE DE L'ABBAYE<lb/>ALA</ab>
+        <note>
+          <p rend="styled"><lb/>ra pour la légalisation de la signature ci-contre:</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <head ana="#swadesh-fr_pica-1241_0.7"><lb/>Etude de M^o Henri BARNOUIN<lb/>Avocat-Avoué à ALAIS</head>
+        <head><lb/>EXTRAIT</head>
+        <head><lb/>DE DIVORCE</head>
+        <p><lb/>o Tribunsl t daairss Mai mil neu<lb/>e Tribunalcivil d'Alais a prononcé le</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Entre et au profit de Monsieur Jean. Victorin<lb/>MONNIER, mineur, demeurant à Alais, quartier,<lb/>de Montaud, admis au bénéfice de l'assistance<lb/>judiciaire par décision du bureau d'Alais, en date<lb/>du dix Octobre mil neuf cent quatre ayant Me</p>
+        <p rend="styled"><lb/>Henri BARNOUIN pour avoué,</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Et à l'encontre de Marie-Jeanne DERO-<lb/>CLES, épouse MONNIER, sans résidence ni<lb/>domicile connu en France.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>Pour extrait certifé conforme par l'avoué sous-<lb/>signé et celui de Jean-Victorin MONNIER.</p>
+        <p><lb/>Alais, le quatre Mai mil neuf cent six.</p>
+        <ab><lb/>Visé: BARNOUIN.</ab>
+        <ab><lb/>Alcide BLAVET.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Etude de Mo Henri BARNOUIN<lb/>Avocat-Avoué à ALAIS</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/>EXTRAIT</head>
+        <head><lb/>de Jugement de</head>
+        <head><lb/>SÉPARATION DE BIENS</head>
+        <figure type="decoration"/>
+        <p><lb/>anis le Tribunl Ciril d'Alsis a pronono<lb/><lb/>la séparation de biens</p>
+        <p><lb/>Entre et au profit de Madame Lóonie BOuS-<lb/>SEROLLES, épouse FAURE, demeurant à Alais,<lb/>rue Ferréol, 5, admise au bénéfice de l'assistance<lb/>judiciaire par décision du bureau d'Alais, en data<lb/>du vingt-sept janvier mil neut cent six, ayant M:<lb/>Honri BARNOUIN pour avoué,</p>
+        <p><lb/>Et à l'encontre de Monsieus Louis FAURE,<lb/>demeurant à Alais, son mari, et le sieur Albora,<lb/><lb/>ב<lb/>GUEIDAN, syndic de la faillite de ce dernier.</p>
+        <p><lb/>Pour extrait certiflé conforme par l'avoué sous-<lb/>soussigné et celui de Léonie Bousserolles, épouse</p>
+        <p><lb/>Alais, le deux mai mil neut cent six.</p>
+        <ab><lb/>Visé : BARNOUIN.</ab>
+        <ab><lb/>Alcide BLAVET.</ab>
+        <note>
+          <p rend="styled"><lb/>Le Directeur -Gérant: J. BRABO.</p>
+        </note>
+      </div>
+    </body>
+  </text>
+</TEI>

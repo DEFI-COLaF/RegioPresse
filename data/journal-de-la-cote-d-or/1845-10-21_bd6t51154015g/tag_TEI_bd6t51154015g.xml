@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51154015g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1845-10-21">1845</date>
+          <idno type="ARK">bd6t51154015g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51154015g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-20">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="5"/><lb/>sabonne à Dijon, au bureau, place d'Armes, 4. – Tout ce qui concerne la rédaction doit être adressé dirsctement au Rédacteur en che),<lb/>tout le reste doit être remis au Gérant. – Le Rédacteur en chef ainsi que le Gérant ne reçoivent que des lettres affranchies.</ab>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>POOIELSTL TIQUE, LITTÉRAIRE, COMMEROAAES ET INDUSTRIELLE.</p>
+        <p rend="heading"><lb/>Paraissant les Mardis, Jeudis et Samedis.</p>
+        <p rend="heading" ana="#zabanshenas_hat_0.9"><lb/>24 FRANCS PAR AN, 12 francs pour 6 mois, 6 fran pou mois.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="4"/><lb/>NOTA. Le bureau d'abonnement est ouvert de 9 heures du matin à 5 heures du soir.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-continued">
+        <p><lb/>ain, il est allé dans la matinée visiter les travaux<lb/>ensuite reçu le conseil municipal et la commission<lb/>gée par le commerce de lui présenter une péti-<lb/>M. le ministre s’est hautement prononcé en fa-<lb/>du maintien de l'ancien projet, approuvé en<lb/>ndue avec quelque zèle, peut dès à présent être<lb/>ardée comme complètement gagnée. Les travaux<lb/>lêtre poussés avec activité, et le tronçon de Dijon<lb/>âlon sera sans doute livré à la circulation au</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>nins de fer nous ont valu, de la part du Journal<lb/>Saône-et-Loire, une réponse que nous mettons plus</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>arquer à notre confrère qu'il a eu tort de sen pren-<lb/>sur les moyens de contrebalancer les influences<lb/>traires à nos intérêts, en complétant le système<lb/>pour engager nos concitoyens à s’y opposer, mais<lb/>re modestie sera obligée de souffrir qu’on nous en</p>
+        <p><lb/>frère qu'il nous prête des vues diamétralement<lb/>conséquences qu’il en a tirées contre nous sont<lb/>ention ce que nous avons écrit à ce sujet. Il n’eût<lb/>action, aux conclusions qu’il a prises, il en est<lb/>tres qui expriment positivement des idées toutes<lb/>érentes de celles qu’il nous suppose. Qu’il veuille<lb/>bien prendre la peine de relire nos articles, et notam-<lb/>ment celui du 9 octobre, et il verra que tout ce que<lb/>nous avons dit peut se résumer dans ces paroles, que<lb/>nous adresserions aux Dijonnais : « Vous comptez être<lb/>« sur le point obligé de rencontre des rails-ways de<lb/>« Paris à Lyon, de Paris à Mulhouse et de Marseille<lb/>« à Mulhouse; détrompez-vous. De nouveaux embran¬<lb/>« chemens relieront bientôt entre elles ces diverses<lb/>« lignes, et vous laisseront dans l’isolement. Dijon ap¬<lb/>« partient à la grande ligne de Marseille à Dunkerque<lb/>« et à Bruxelles; faites donc tous vos efforts pour at-<lb/>« teindre Vitry. Toute la question dijonnaise est là.<lb/>« L'Yonne vous enlèvera peut-être le transit direct<lb/>« entre Paris et Lyon; mais vous enlèverez aussi a<lb/>« l'Yonne et à Paris lui-même le transit entre les deux</p>
+        <figure type="decoration"/>
+        <p><lb/>En un mot, la prétention stupide d'empêcher les dé-<lb/>partemens voisins d'obtenir les chemins de fer qui les<lb/>intéressent n’a jamais été manifestée pas nous. Nous<lb/><lb/>nous sommes borné à recommander à nos concitoyens<lb/>l’exécution du rail-way de Dijon à Vitry, et pour sti-<lb/>muler leur zèle, pour éveiller leur sollicitude, nous<lb/>leur avons parlé de l'activité qui règne autour de nous¬<lb/>Après un examen plus attentif, le Journal de Saône-<lb/>et-Loire reconnaîtra, nous n'en doutons pas, qu'il<lb/>s'est trompé et sur les sentimens des Dijonnais en gé<lb/>néral et sur les nôtres en particulier. Notre justifica-<lb/>tion repose sur la bonne foi de notre confrère; c'est<lb/></p>
+        <p><lb/>Voici maintenant l'article que nous avons annoncé:</p>
+        <p><lb/>Depuis quelque temps, la ville de Dijon manifeste<lb/>des inquiétudes nouvelles à propos de certains chan¬<lb/>gemens médités relativement au passage des chemins<lb/>de fer dans ses murs, et à l'emplacement que doivent<lb/><lb/>y occuper les embarcadères. Les journaux de cette<lb/>ville s’agitent, élèvent la voix avec insistance, et ré-<lb/>clament à grands cris la formation d'un comité local<lb/>des rails-ways. On indique d’avance à ce comité les<lb/>fonctions qu’il aura à remplir. Il lui faudra non-seu-<lb/>lement étudier avec soin les dispositions qui seraient<lb/>le plus favorables aux intérêts de la cité, agir avec<lb/>énergie près de M. le ministre des travaux publics pour<lb/>obtenir qu’aucun changement ne soit introduit dans<lb/>les projets primitivement formés, mais il aura encore<lb/>pour mission de surveiller les desseins des villes riva-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Ces inquiétudes ne sont pas dépourvues de fonde-<lb/>ment, et nous pensons que les manifestations actuel-<lb/>les sont la suite d’un plan habilement tracé depuis<lb/>long-temps, et qui pourtant ne saurait complètement<lb/>réussir. En dépit d’une mauvaise situation géogra¬<lb/>phique, Dijon, par une incompréhensible faveur, a<lb/>obtenu d'être le point d'intersection de trois lignes<lb/>des plus importantes : celle de Paris à Lyon, celle de<lb/>Paris à Mulhouse, et celle de Mulhouse à Lyon. Mais<lb/><lb/>on comprend que, dans un avenir plus ou moins rap¬<lb/>proché, le percement du Mont-Affrique sera effectué,<lb/>et que Dijon ne se trouvera plus sur la ligne princi¬<lb/>pale de Paris à Lyon. On comprend que l'embranche¬<lb/>ment de Dôle à Châlon, si justement réclamé par cet-<lb/>te dernière ville, déshéritera Dijon du transit de Mul-<lb/>house à Lyon. On comprend enfin que l’embranche¬<lb/>ment très-probable de Troyes à Besançon par Gray<lb/>enlèvera à Dijon le transit de Paris à Mulhouse. En<lb/>présence de ces événemens, qu'il est facile, qu'il est<lb/>naturel de prévoir, Dijon se plaint et voudrait y met-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Quelle est donc la valeur de ces plaintes? Nous<lb/>avouons qu’elles ne sauraient nous attendrir, car el¬<lb/>les sont dictées par le plus complet égoïsme. En effet,<lb/>l'ancienne capitale de la Bourgogne s'inquiète non pas<lb/>d'un malheur qui la menacerait, mais bien de ne pas<lb/>avoir une assez grande part au bienfait qui doit résul¬<lb/>ter des chemins de fer, ou plutôt de ne pas accaparer<lb/>ce bienfait tout entier. N’est-ce donc pas assez que,<lb/>faisant violence aux nécessités géographiques, le<lb/>gouvernement et les chambres aient doté Dijon de<lb/>trois têtes de lignes importantes, qui rationnellemeut<lb/>auraient dù suivre une autre direction? N'est-ce pas<lb/>pas assez que Dijon soit rélié aux deux capitales de<lb/>la France et aux principales villes manufacturiéres<lb/><lb/>du Rhin? Dans ce double fait, n’y a-t-il pas une assez<lb/>grande faveur? n’y a-t-il pas tout un avenir de ma¬<lb/>gnifiques espérances? Avec de semblables avantages,<lb/>nous concevons que les habitans de Dijon, que les<lb/>journaux de cette ville déploient une nouvelle activi¬<lb/>té, fassent de grands efforts pour attirer chez eux<lb/>ou faire naître dans leur pays des industries nouvel¬<lb/>les, auxquelles les chemins de fer promettent le plus</p>
+        <p><lb/>Nous concevons que cette citè, déjà si favorisée<lb/>point de vue agricole, aspire encore à devenir un im¬<lb/>portant centre commercial. Mais pourquoi vouloir<lb/>édifier sa prospérité sur la ruine des autres? Ces<lb/>mots: « surveiller les projets des localités rivales, »<lb/>n'impliquent-ils pas l'aveu formel de l'intention où<lb/>vous êtes de vous opposer de tout votre pouvoir à l'é-<lb/><lb/>tablissement des utiles embranchemens dont nous par¬<lb/>lions plus haut? Faudra-t-il, pour donner satisfaction<lb/>à votre étroit égoïsme, que dix villes soient privées<lb/>d'un chemin de fer, quand vous en avez trois? Fau¬<lb/><lb/>dra-t-il qu’un onéreux surcroît de parcours soit im-</p>
+      </div>
+      <div type="article-multicol">
+        <p ana="#zabanshenas_fr_0.6"><lb/>petite et brune, avec ce teint chaud et doré des</p>
+        <p><lb/>près le départ mystérieux de son mari, qui devait<lb/>révolte; et, cruelle alternative, elle ne devait plus<lb/>combat terrible, impitoyable, comment ferait-i</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>ne, Léontine était pate, étiolée comme ces pau-<lb/>comne qui ne sont pas venues au soleil.<lb/>. de Béral, qui était le plus intime ami du marquis<lb/>aane qa<lb/>d'Arvincourt, n'avait jamais approuvé l'insurrection<lb/>vendéenne. Presque toujours absent de France depuis<lb/>1830, il écrivait continuellement au marquis des lettres<lb/>pleines de bon sens et d'affection, pour le détourner, au-<lb/>tant que possible, d’une vaine et dangereuse entreprise<lb/>De son côté, M. d’Arvincourt avait fait tout au monde<lb/>pour entraîner son jeune ami dans le parti de l'insurrec-<lb/>tion royaliste, mais ses efforts étaient demeurés infruc-</p>
+        <p><lb/>Eléonore, seule et pensive, s'abandonnait aux plus dé-<lb/>solantes réflexions. Le bruit du vent et l'orage qui gron¬<lb/>dait au-dehors augmentaient encore sa morne tristesse<lb/>On entendait au loin les grands arbres séculaires du<lb/>parc ployer et gémir sous l'ouragan. De larges éclairs<lb/>bleuâtres illuminaient par moment les vitres du château<lb/>tonnerre se répercutaient lugubrement dans les galeries</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Eieonore, pâle et silencieus, était danssa chanen<lb/>coucher, assise au chevet d’un petit lit de palissanurn</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>De temps à autre, elle se penchait vers ce lit, et d'une<lb/>main tremblante elle entr'ouvrait les rideaux. Puis elle<lb/>contemplait sa fille avec amour et sollicitude, elle la bai¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>On aurait pu voir peu-à-peu les larmes déborder de<lb/>ses paupières, et alors, comme frappée d'une réflexion<lb/>triste et navrante, elle se laissait retomber sur son fau-<lb/>teuil avec découragement: des mots entrecoupés s'é-</p>
+        <p rend="labelled"><lb/>Malheureuse! disait-elle avec désespoir, c'est Dleu</p>
+        <p><lb/>L'orage continuait de gronder avec violence. Les rou¬<lb/>lemens du tonnerre bruissaient dans la cheminée com-<lb/>me un fracas d'artillerie, et la marquise frissonnait à</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>fait entendre. Bleonores<lb/>cour. Un bruit de chevaux se fait entendre. Elonns <lb/></p>
+        <p rend="labelled"><lb/>-Ah! si c'était mon mari! dit-elle, Dieu! quel bon-<lb/><lb/>heur<lb/>sortant précipitamment de sa chambre, elle ouvre</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>une fenêtre qui donne sur la cour et voit deux cavaliers<lb/>qui descendent de cheval. La femme du jardinier, tenant<lb/>une lanterne, éclairait les nouveau-venus. L’un d’eux<lb/>est enveloppé d’un manteau de voyage : Eléonore croit</p>
+        <p rend="labelled"><lb/>core; il n’y aura pas de sang répandu cette nuit</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>fandis qu'elle parlait de la sorte, on montait l'esca</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Fout-à-coup Eléonore jette un cri de saisissement:</p>
+        <p><lb/>Ce jeune homme est fort pâle; ses habits sont couverts<lb/>de poussière et de boue. On voit sans peine qu’une émo¬<lb/>tion violente et profonde agite son cœur, mais il n’ose</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>Au nom du ciel! dit M. de Béral à voix basse! con¬</p>
+        <p rend="labelled"><lb/>Venez vite, Eléonore, murmure-t-il d’une voix<lb/>tremblante. Ne restons pas sous ce vestibule.... Il y a ici<lb/>peut-être des yeux qui nous regardent, des oreilles qui<lb/></p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>Et, lui prenant une main, il l'attire avec douceur<lb/>vers un petit salon voisin dont la porte est entr’ouverte.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>garde avec une expression de tristesse et d’amour indi-</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Mais, n’en pouvant dire davantage, il laisse tomber</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>La marquise elle-même n'avait pas la force de parler.</p>
+        <p rend="labelled"><lb/>Eléonore, quel langange! quel regard froid et sé-</p>
+        <p rend="labelled"><lb/>vère! Oh ! vous me brisez le cœur! Je vous en conjure,<lb/>nou fe parlez pas de ce ton cérémonieux... Pai tant</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <p><lb/>D’intéressans détails sur l’affaire de Sidi-Brahim<lb/>nous sont apportés par la France algérienne. Voici<lb/>Le que raconte ce journa, sous la dictée du caporal</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>« Il ne restait plus de notre beau bataillon que 83<lb/>hommes, sous les ordres du capitaine Géraux et du<lb/>lieutenant Chappedelaine, laissés à la garde des baga-<lb/>ges pendant l’action. Le docteur Boragutti et l'inter-<lb/>prète Lévy s'y trouvaient. Le capitaine de Géraux<lb/>voyant tout perdu, songea à mettre sa troupe à cou¬<lb/>vert et le dirigea sur le marabout de Sidi-Brahim, à un<lb/>quart d’heure sur la droite. Sa retraite ne se fit pas<lb/>sans combat; il perdit cinq hommes. La porte du ma¬<lb/>rabout étant très-basse, les hommes escaladèrent les<lb/>murailles; une partie des bêtes de somme purent en¬<lb/>trer dans la cour, qui présentait un carré contenant<lb/>20 hommes sur chaque face. Chaque homme avait<lb/>quatre paquets de cartouches, et, comme on avait<lb/>abandonné les sacs, il y avait très-peu de vivres. Il</p>
+        <p rend="labelled"><lb/>Le capitaine me fit monter sur le marabout, au<lb/>milieu des balles ennemies, pour planter un drapeau<lb/>formé de la ceinture rouge de M. Chappedelaine et de<lb/>mon mouchoir bleu. Ce drapeau devait avertir la co¬<lb/>lonne du colonel de Barral que l'on savait à trois<lb/>lieues. Je descendis, puis je remontai avec une lunette<lb/>et regardai dans la campagne sans rien voir. Bientôt le<lb/>marabout fut entouré par la cavalerie ennemie. Abd-el-<lb/>Kader envoya un prisonnier sommer M. de Géraux de<lb/>se rendre. On répondit qu’on ne voulait pas se rend re<lb/>Il fit écrire une lettre par un de ses chefs et la fit por¬<lb/>ter par un cavalier arabe, qu’on laissa approcher<lb/>après l'avoir fait descendre de cheval. La lettre disait<lb/><lb/>que, si l'on ne se rendait pas, l'émir ferait couper la<lb/>tête à tout le monde. Le capitaine de Géraux répondit<lb/>que les Français mouraient, mais ne se rendaient pas.<lb/>Une deuxième lettre fut apportée. Elle avait été écrite<lb/>par l'adjudant Thomas, fait prisonnier. Il disait qu'ils<lb/>étaient 82 prisonniers, au nombre desquels se trou¬<lb/>vaient 4 clairons et M. Larrazet, lieutenant. Abd-el¬<lb/>Kader lui faisait dire que si les Français ne se ren¬<lb/>daient pas, il les aurait plus tard. On fit la même ré¬<lb/>ponse. Enfin une troisième lettre en arabe fut appor-<lb/>tée. Elle disait la même chose, et M. de Géraux ré¬<lb/>pondit encore que les Français se battraient jusqu'à<lb/>la fin, et que si l'ennemi voulait, il n’avait qu’à com¬<lb/>mencer; nous étions tous prêts et bien résolus jusqu'au</p>
+        <p rend="labelled"><lb/>« Cette réponse fut à peine reçue que le feu commen¬<lb/>ça sur les quatre faces, le mur était haut de 4 pieds.<lb/><lb/>Le feu et le jet des pierres dura cinq quarts d'heure:<lb/>on se battait à bout portant. Abd-el-Kader se retira et<lb/>alla camper à 10 minutes du marabout, il était 2 heu-<lb/>res. Jusque-là, il n’y avait eu que le sergent Styart de<lb/>blessé à la joue droite. Nous avons dû tuer beaucoup<lb/>posé au commerce du Midi, du Nord et de l'Est, pour<lb/>que vous ayez l’avantage de voir les convois traverser<lb/>vos murs ou y stationner? De tels desseins sont dan¬<lb/>gereux pour ceux qui les forment, car jamais ils ne<lb/>sauraient réussir, et le temps qu'on passe à les conce-<lb/><lb/>voir, les efforts qu’on fait pour les mettre à exécution,<lb/>se dépensent en pure perte, puisqu’ils s’attaquent à<lb/>une cause que protégent la justice et la vérité. Nous<lb/>admettons, à la rigueur, que l'avidité qu’on manifeste<lb/>à Dijon ait pu trouver place dans la pensée de quelques<lb/>hommes qui ne voient rien au-dessus de l'intérêt lo¬<lb/>cal; mais ce que nous ne saurions comprendre, c’est<lb/>que des journaux se soient trouvés pour défendre de<lb/>pareilles prétentions : ils auraient dû s’en abstenir<lb/>avec soin, sinon par libéralisme, sinon par esprit de<lb/>justice, du moins à cause de l'impossibilité absolue du</p>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/> e de escoe qu'un homne da cœur ne peut</ab>
+        <p rend="labelled"><lb/>souffet , Lsouffe, eroyre,-allus donus je n'aivaz<lb/>quelque pitié de mes tourmens! si vous compreniez ce<lb/>qui se passe au fond de mon cœur, vous ne seriez pas</p>
+        <p rend="labelled"><lb/>C'est vous qui êtes sans pitié, Eléonore! vous avez</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>Vous ne deviez pas revenir en France avant cinq ans,</p>
+        <p rend="labelled"><lb/>son de m'accuser, j'ai manqué à ma parole.. Mais, hé-<lb/>las! quand je vous ai fait ce terrible serment, savais-je<lb/>moi-même combien je vous aimais !... J’étais fou!.<lb/>votre désespoir et vos craintes..... Il fallait bien m'éloi-</p>
+        <p rend="labelled"><lb/>vomme d'honneur!... vous</p>
+        <p rend="labelled"><lb/>tenir !.. l'ai fui loin de vous, Eléonore, j'ai quitté<lb/>France, j’ai entrepris de longs et pénibles veyages. Hé¬<lb/>as! pourriez-vous oublier les sacrifices que j’ai faits<lb/>votre repos, à votre honneur?... Mon devoir et le nom<lb/><lb/>que je porte m’ordonnaient de rester en France... je de-<lb/>vais partager les périls de mes amis, ou du moins les<lb/>empêcher de courir à leur perte à travers ces folles et<lb/>téméraires entreprises que je déplore. Eh bien! pour-<lb/>tant, je suis parti pour vous obéir; j’ai laissé dire à</p>
+        <p rend="labelled"><lb/>passée dans cette chambre même entre Léonce et M.</p>
+        <p><lb/>oublié, vous non plus?.. Cestvrai, M. d'Arvincourt ma<lb/>cette fois traité bien rudement; il m’a dit devant vous.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>Une lettre de Mostaganem, datée du 4 octobre,<lb/>donne des détails intéressans sur le brillant fait d’ar¬<lb/>mes du à la présence d’esprit et à l'intrépidité du<lb/>colonel Tartas, dont les journaux d'Afrique ont déjà</p>
+        <p rend="labelled"><lb/>zane, le général Bourjolly s'est mis en route pour Bel-<lb/>Assel, en prescrivant au colonel Tartas d’éclairer sa<lb/>marche et de pousser en avant. Après quelques heu¬<lb/>res de marche, le colonel fut informé que Bou-Maza<lb/>de monde. L’attaque recommença de la part des Ka¬<lb/>byles à coups de fusils et à coups de pierres. La nuit<lb/>on tira peu. Le lendemain 24, à 10 heures, Abd-el¬<lb/>Kader revint avec ses cavaliers et ses fantassins. Il<lb/>tint sa cavalerie éloignée et fit attaquer par son in¬<lb/>fanterie. Nous avions passé la nuit à faire des demi¬<lb/>créneaux aux murs et nous avions coupé nos balles<lb/>en quatre ou en six. Nous nous sommes presque cons¬<lb/>tamment battus jusqu’au lendemain à 2 heures après<lb/>midi. Alors Abd-el-Kader fit sonner la marche de la<lb/>cavalerie par un de nos clairons prisonniers, le nom-<lb/>mé Arrieu, qui est le plus fort. — Il ne laissa autour<lb/>du marabout que trois postes d’observation, de 150<lb/>hommes chacun, composés des Ouled-Djenane, des</p>
+        <p rend="labelled"><lb/>à avoir faim et soif ; nous avions eté réduits à boire<lb/>de l'urine mêlée avec un peu d’eau-de-vie et d’absin¬<lb/>the. On fit le complot de partir dans la nuit ; mais<lb/>comme les factionnaires s’étaient rapprochés et postés<lb/>de six pas en six pas, nous avons cru devoir rester la<lb/>nuit. Les Arabes nous disaient que si nous voulions, ils<lb/>nous donneraient de l'eau à boire et bien des galettes<lb/>à manger. A sept heures, on s'est préparé à partir.<lb/>Nous avons franchi le rempart, les officiers en tête,<lb/>pour courir sur le premier poste à la baïonnette, et nous<lb/>'avons enlevé de suite. Trois factionnaires eurent seu¬<lb/>lement le temps de tirer. La colonne se mit en marche.<lb/>en carré de tirailleurs; elle reçut très-peu de coups de<lb/>fusil, les hommes étaient très-faibles et très-fatigués<lb/>Elle marcha jusqu'à vis-à-vis le village des Ouled-Zeri,<lb/>de l'autre côté du ravin, sans avoir plus de quatre<lb/><lb/>blessés. Arrivés à la pointe du plateau, on a formé le<lb/>carré pour se reposer, et nous avons vu alors les Ou¬<lb/>led-Zeri sortir de leurs demeures avec leurs fusils et</p>
+        <p rend="labelled"><lb/>environnans descendaient aussi dans le ravin pour<lb/>nous couper. Ils avaient été prévenus par deux cava¬<lb/>liers. Il était plus de huit heures, nous étions pressés<lb/>en queue par 2,000 Kabyles, et l’on pensa que le plus<lb/>sûr moyen était de fondre par la ligne la plus courte<lb/>sur les Arabes qui nous barraient la route. On des-<lb/>cendit, toujours en gardant la même formation: au<lb/>milieu du ravin, on reforma le carré, et là il y eut<lb/>beaucoup des nôtres tués. Les Arabes pouvaient tirer<lb/>sur nous à loisir de tous côtés: nous avions épuisé notre<lb/>dernière cartouche. Enfin, on gagna le bas du ravin<lb/>et on forma un troisième carré dans les figuiers; nous<lb/>n’étions plus que 40 hommes, notre brave lieutenant<lb/>M. Chappedelaine avait été tué entre le 2^e et le 3^e car¬<lb/>ré; aum ilieu du dernier étaient encore debout le capi¬<lb/>taine, le chirurgien et l’interprête. Les Arabes étaient<lb/>tellement nombreux, qu’une tuerie générale allait<lb/>avoir lieu. Alors, ne prenant conseil que de notre dé¬<lb/>sespoir et résolus à vendre chèrement notre vie,<lb/>près nous être encouragés et dit un dernier adieu,<lb/>nous nous précipitâmes sur les Arabes à la baïon-<lb/><lb/>nette, nos officiers toujours en tête: 14 ont pu se<lb/>faire jour et être recueillis bientôt par la garnison de<lb/>Djemmâa, qui venait à nous. Deux sont tombés morts</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>M. de Béral 'élance vers l faut que je l'embrasse<lb/>l faut que je la voie ! il faut que je l'embrasse</p>
+        <p><lb/>de la suivre. Ils montent l'escalier silencieusement;</p>
+        <p><lb/>un nuage passe sur ses yeux. Il chancelle et s'appu</p>
+        <p><lb/>  p q <lb/>emmenait avec lui sous l'escorte d'environ<milestone unit="column" n="2"/><lb/>res flots de sang.... Eh bien! je me-<lb/>suis tû !.. je me suis contraint !.. Vous savez pourquoi?..</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>Bupir. Ce n'était pas vous le plus cruellement offensé,<lb/>peut-être</p>
+        <p rend="labelled"><lb/>ai violé ma promesse, je suis revenu à Borville plus<lb/>tôt que je ne devais..... Mais vous pouvez me croire.<lb/>Eléonore, c’est l’amitié, plus encore que l’amour, qui<lb/>me conduisait ici. Je venais pour détourner M. d’Arvin¬<lb/>court de la plus folle des entreprises, je venais pour le</p>
+        <p rend="labelled"><lb/>M. le marsuis n'a pas roulu me eroire; oui, malge<lb/>mes prières et mes larmes, il a quitté ce chateau. Main-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>ne pas comprendre que la Vendée n'est plus aujourd' hui<lb/>comme en 93 !... Le marquis d’Arvincourt est l’honneur<lb/>et le courage mêmes, mais c'est l'opiniâtreté en person<lb/>ne. I! croit, le malheureux! que la bravoure suffit pour</p>
+        <p rend="labelled"><lb/>mais héroijque ; jadmire, 'algre moi, cet enthousiasme<lb/>sauvage, ce glorieux fanatisme... Avouons-le pourtant,<lb/>Eléonore, cette ame si fortement trempée ne sympathise<lb/>tendre. Une pareille union n’était pas celle qu’on aurait<lb/>dù choisir pour votre bonheur!... Hélas! hèlas! vous</p>
+        <p rend="labelled"><lb/>amer, est-ce que je puis Pêtre? Oh! si vous saviez! dans<lb/>mon cœur le remords ! dans ma vie la douleur ! Epouse</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p rend="labelled"><lb/>et de M. le gouverneur-général, M. l'abbé Creusa<lb/>suite d'Abd-el-Kader, lui parler, et essayer de le co</p>
+        <p rend="labelled"><lb/>heu Luprment poux nous, dans les circonstancsa<lb/>que vont surtout penser les Arabes? Abd-el-Kad<lb/>est trop adroit pour ne pas profiter de l'arrivée<lb/>comme venant lui faire des propositions de la part<lb/>la France. Il lui sera d'autant plus facile d’abuser</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

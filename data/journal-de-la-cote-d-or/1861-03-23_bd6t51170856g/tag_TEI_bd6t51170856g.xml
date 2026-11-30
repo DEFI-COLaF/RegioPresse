@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170856g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1861-03-23">1861</date>
+          <idno type="ARK">bd6t51170856g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170856g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_roh_0.9"><catDesc>Langue « roh » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>reame Ponaque, Enteraire, Commerciale et Industrielle</p>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>de départ un projet de M. Aimé Boutarel. qui, tout en tionne en conséquence à cette place, maigré son peu<lb/>cés dans la mémorable lettre de l'Empereur au mi¬ derait un pouce de terre dans les Deux-Siciles. Aujour¬<lb/>«l'ai l'honeur d'appeler confidentiellement rote<lb/>pouvant naitre de la complexité des questions où ce pré¬ doyen des facteurs de l'empire. Cet agent devait sa 1<lb/>blicité elles sont entourées et de quelle indépendance s'étcignait, dans un pavillon situé à Sanvie, une veuve<lb/>ra de Paris à Rouen pour 7 fr. 50 et de Paris au llavro prérogatives qui s'y rattachent, le sentiment du deroir<lb/>l'emporte pour nous sur toute autre considération et mielle de Mme reuve L... pour y opérer une apposition<lb/>en présence des démarches et des invitations dont ils auruit déposé sous terre, dans un endroit retiré du jar.<lb/>ont été l'objet de la part de l'évéché. Mais je crois sa- din, unc somme de 17,500 franes. Lo juge de paix<lb/>voir ausst que quolques uns, ayant d'anciens rapports lit aussitôt accompagner de la servante, qui, prenant<lb/>aura permis de reprendre des rapports dont ses actes qu'elle seule était dans la confidenco de sa maitresse,<lb/>d'importance relative. Deux batiments de guerre de la et les cages où on les tenait captivos. Le lion effracé<lb/>seille au moment de l'annexion; le roi François II et des forêts, unissant leurs voix à celle de la tempête<lb/>français, ce qui fut fait. Le consul sarde intervint chez les habitants du voisinage une panique à peu près</ab>
+        <p ana="#zabanshenas_frp_0.8"><lb/>ment adoptés sans amendement. On en est arrivé<lb/>à la question romaine, question toujours brû-<lb/>hnte et qui donnera lieu, sans doute, à une ar-</p>
+        <p><lb/>croire l'Indépendance belge, ce n'est pas avant<lb/>parti relativement au retrait de nos troupes du</p>
+        <p><lb/> démision. M. de Cvour est chargé de recons-</p>
+        <p><lb/>trichiennes se concentrent sur le Mincio et sur le</p>
+        <p><lb/>sovie; mais on voit qu'elles commencent à lassen</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>s en plus<lb/>la guerre. Le sud a décrété la levée d'une ar</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>e coeur de confondre une auvre pleine d'artifices et de<lb/>e tre esprit, à votte sapesse et à voire constance épis-</p>
+        <p rend="labelled"><lb/>réception, l'Empereur n'aurait pas dissimulé, diton,<lb/>quel point il était peu sympathique à l'attitude du<lb/>parti réactionnnire et ultra-catholique. Apròs avoit<lb/>félicité un sénateur qui avait parlé dans un sens anti¬<lb/>clérical, il se serait tourné sers M. de H..., un autre<lb/>nembre du Sénat qu'on ne s'attendait guère à trouver<lb/>dans le comp religietx et homme d'esprit d'ailleurs.<lb/>Vous, M. de Hea, aursit dit S. M., je no vous remereie<lb/>pas! — On fait ce qu'on peut, Sire, aurait répondu le<lb/>sénateur interpellé. — Soit; mais on pourrait faire<lb/>mieux, autait répliqué S. M. Puis, passant au marqui<lb/>de B^r'», très-connu par son opposition tapageuse dans<lb/>l'ancienne Chambre des Pairs, l'Empereur lui auraic<lb/>dit: On revient donc toujours à ses premiers amours:<lb/>S. M., qui se serait contentée de répondre qu'en tout</p>
+        <p><lb/>n croit que l'affaire de Mgr l'évèa riendra la<lb/>déférée au conseil d'Etat, comme d'abus, viendra la</p>
+        <p><lb/>lar, directeur de la Presse et ancien associé de M. Mi¬<lb/>ès. Ce mandat n'a pu être mis à exécution encore;<lb/>mais en se dérobant aux poursuites, 31. Solar aurait<lb/>fait savoir au juge d'instruction qu'il n'entendait nul-<lb/>lement fuir la justice et qu'on pourait être assuré de d'appréciation chacun jouit a leur égard.</p>
+        <p><lb/>so produit de nouveau; on croit d'autant moins à cette<lb/>rumeur qu'on représente ce changement comme une<lb/>concession au Saint Père. M. de Persigny étant fort en-<lb/>gagé dans la politique démocratique dont le prince<lb/>Napoléon reprósente auprès do Trôno la plus vive ex-</p>
+        <p><lb/>scrait nultement impliquée dans l'affaire Mirès, bien<lb/>d'infanterie de l'armée de Paris, vient de recevoir l'or¬ qu'il s'agisse néanmoins de finances, et qu'ellesoit tou. où l'érèque d'Orléans, en cessant ses hostilités; nous</p>
+        <p><lb/>On remarque que la nécessité de publier toutes les sculs ont amené la rupture.<lb/>discussions de l'Adresse sans pouvoir en retraucher<lb/>aucune partic crée aux journaux de province des ém-<lb/>barras tels que beaucoup ont été obligés de tronquer<lb/>ces comptes-rendus: l'autorité se montre très-tolé¬<lb/>rante, et tont fait croire que le sénatus-consulte tom¬</p>
+        <p rend="labelled"><lb/>réunie à l'hôtel du Loavre pout discuter la question<lb/>des brevets d'invention. La discussion a eu pour point<lb/>L'Ami de la religion publie un bref adressé par maintenant le système des brevets, tend à faire tom-</p>
+        <p><lb/>Ce projet a donné lieu à une discussion animée.<lb/>Lassemblée a décidé qu'une commission serait char-<lb/>gée de lai présenter à une prochaine séance un rap¬</p>
+        <p><lb/>dans unc séance précedente, la re ton saira</p>
+        <p ana="#zabanshenas_lin_0.6"><lb/>traite aux principes de la liberté de transactions énon¬</p>
+        <p><lb/>fériorite viss-vis le commeree étranger.</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>éfer du Loirot dont il a été question dans les joore,<lb/></p>
+        <p rend="labelled"><lb/>« Pour quiconque s'inspire, dans l'observation des<lb/>faits, d'un réel dévouement à l'empereur, l'attitude de<lb/>l'évèque d'Orléans apparait, avec les caracières de la<lb/>plus claire évidence, comme empreinte d'one hostilité<lb/>politique qui ne laisse plus aucune place aux illusions</p>
+        <p rend="labelled"><lb/>«S'il s'agissait simplement de discussions religieu- dernier moment il a rempli ses fonctions.<lb/>ses, tout le monde sait de quelle entière liberté de pu-</p>
+        <p rend="labelled"><lb/>la compagnie du chemin de fer de Rouen vient politiques, un érèque offre un drapeau aux ennemis laquelle elle avait placé toute sa confiance. Conformé¬<lb/>du gouvernement auquel il doit son siége et toutes les</p>
+        <p rend="labelled"><lb/>tionnaires ont déjà ainsi compris leur ligne de conduite</p>
+        <p rend="labelled"><lb/>ler que le gouvernement de l'empereur compte sur<lb/>leur déxouement exclusif et nu saurait, dans le casac-<lb/>tuel, admettre de semblables hésitations jusqu'au jour</p>
+        <p rend="labelled"><lb/>«le vous prie, monsieur X.... d'ossurer, en ce a<lb/>vous concerne, l'exécution de la présente dépéch.</p>
+        <p rend="labelled"><lb/>— L'association pour la réforme commercialo s'est dance belge: « La substitution de la monarchie de Sa-<lb/>voie á la dynastie des Bourbons vient de donner lico<lb/>en France à un épisode assez piquant et que je men¬<lb/>ber les inventions dans le domaine publio, en rému¬ marine napolitaine se trouvaicnt dans le port de Mar¬ se prit à rugir, et ses terribles compagnons du désert<lb/>donna ordre de les fairo vendro à des commerçanis<lb/>avait eu lieu après la réunion du royaume de Naples au<lb/>première instance; dans les éléments de l'affaire était<lb/>intervenue l'appréciation du ministèro des affaires<lb/>étrangères de France, qui s'était prononcé pour que la<lb/>vente fût reconne valable tant que François Il possé-<lb/>d'hui, le concul sarde en appelle devant la cour d'Aix.<lb/>Qu'elle est hautement préjudiciable aux meilleurs l'apprends que M. Berryer a quité Paris pour aller<lb/>plaider en faveur de François Il, et l'on comprend les<lb/>Qu'en entravant le développement des échanges, elle déreloppements passionnés qu'une pareille cause peut</p>
+        <p rend="labelled"><lb/>l'arrondissement d'Isoire, au tirage qui a eu lieu ces<lb/>jours-ci: une jeune fille figurait dans le contingent.<lb/>La confusion datait de vingt ans sur les registres de la<lb/>monicipalité; elle avait été enregistrée sous le nom de</p>
+        <p><lb/>mère a comporu à sa place: elle a soutenu que sa fille<lb/> <lb/>n'était pas un garçon, et elle en a offert au jury des<lb/>preures pertinentes; nonobstant, elle a du mettre la<lb/>main dans l'urne pour la régularité des opérations;<lb/>elle l'a fait vaillamment, et elle a cu la chanco d'ame-</p>
+        <p rend="labelled"><lb/>nomination à l'administration de M. Necker. Jusqu'au</p>
+        <p rend="labelled"><lb/>octogénaire, dont les héritters demeurent à Paris. Elle<lb/>« Mais lorsque, se plaçant sur le terrain des passions n'avait pour compagne qu'ane brave servante, dans<lb/>ment à la loi, dans le délai voulu, le juge de paix du<lb/>canton nord, ussisté de son greffier, se présenta au do¬<lb/>de scellés. Il fut reçu par la domestique qui l'aida dans<lb/>aveu des plus importants. D'oprès elle, Mme seuve L...<lb/>elle-même une béche, enleva quelques mottes de terre<lb/>«S'il en est ainsi, il nous appartient de leur rappe-jusqu'à une profondeur de 50 centimètres, et mit à nu<lb/>un pot de grès, qui, vórification faite, renfermait exac-</p>
+        <p><lb/>On ne saurait trop louer l'honorable conduite de cette<lb/>servante dont la probité est d'antant plus méritoire,<lb/>les héritiers eux-mêmes ignorant complétement l'ex.</p>
+        <p rend="labelled"><lb/>Saint-Servan, le commencement de la tempète des 12<lb/>et 13 mars. Des dompteurs avaient exposé la veille. au<lb/>Le préfet du Loiret : LE PaovoST DE LAUNAY. » regard des curieux, touto uno golcrie d'animaux féro-<lb/>ces, parmi lesqueis ſiguraient au premier ranguun<lb/>beau lion d'Afrique, un tigre, deux hyènes, des ours,<lb/>des loups, etc. Le repos des dangereuses bêtes, expo-<lb/>sées au souffle le pius impétueux de la tourmente, fut<lb/>soudain troublé par une rafale qui renversa la roiture<lb/>mugissante, un horrible concert s'ensuivit, qui causa<lb/>générals. Quelques-uns ne se crurent pas en súreté au<lb/>l'honneur de vous conduire jusqu'à votre tente. Là.<lb/>ous procéderons à l'inventaire,<lb/>Je n'avals pas perdu un mot de tout ce dialogue, et</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <figure type="decoration"/>
+        <p><lb/>place de Rome en remplacement de M. le général de</p>
+        <p rend="labelled"><lb/>réclamer contre les paroles que M. le misistre a pro¬<lb/>soncées dans la séance du 14, relatixement à une au-<lb/>torisation de publier un journal qui lui avait été re¬<lb/>fasé. M. Chassin déclare ignorer les raisons mystérieu-<lb/>ses du refus qui ne lui a point été notifié; la róticence<lb/>ministérielle étant de nature à faire planer sur son ho-<lb/>corabilité des soupçons dont il ne peut permeure á<lb/>personne de fournir le prétexte, il a estime qu'ilest de<lb/>so droit et de son devoir d'exiger que M. le ministre</p>
+        <p rend="labelled"><lb/>l Saint-Père à l'évéque d'Orléans, à l'occasion de sa</p>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>démentis que nous ne pourrions relorer, mais dans respectifs, par la discussion de l'adresse. On dit égale-<lb/>pu arriver si les terriblos animaux. brisant les plan- ciflque seront rappelés, ainsi que les troupes du Texas<lb/>et du Mexique. Les commissaires du Sud n'ont pas été cher dans les parties peu éloignées du centre des ter¬<lb/>baut personnage aurait remis à ce sujet un rapport à tain nombre de maisons soient abattues et remplacées<lb/>L'interrogatoire de M. Mirès parait terminé, et il par le décret du 24 novembre n dic<lb/>périale spéciale militaire, va à Grenoble remplacer le le paragraphe 17 et sur l'amendement présenté à ce<lb/>Gazette de Savoie, que ce temps est favorable á la vI. L'Angleterre a tort de craindre que notre occupation<lb/>tements sont délégués à cet effet pour s'entendre avec notre mission en Syrie. Il espère que la commission<lb/>rez-de-chaussée ; ils montèrent aux étages supérieurs</ab>
+        <p><lb/>perdirent pas la téte; aidés de quelques soldais du<lb/>fort de la Cité, ils relerèrent la voiture, et les ani¬<lb/>maux reprirent bientót leur tra quillité. Malbeureu¬<lb/>sement dans cette opération, un des courageux mili-<lb/>taires s'étant trop approché des barreaux de la cage de<lb/>lion, la bête cruelle lui enleva une oreille, et, lui por¬<lb/>tant sur la tête ses griffes redoutables, la lui déchira<lb/>au point qu'il fut en un instent couvert de sang. On<lb/>ait que ses blessures inspirent de vives inquiétudes. On<lb/><lb/>tremble lorsque l'on songe aux malheurs qui auraicot</p>
+        <p rend="labelled"><lb/>autre objet de négociation, tenu très-secret jusqu'à pré¬<lb/>de Rome et peut-être même de la Vénétie, si l'italie, et<lb/>avant elle M. de Cavour et leroi Victor-Emmanuel con<lb/>sentaient à un sacrificedétermiué au profit de la France,<lb/>et pour lequel celle-ci aurait déjà l'assentiment de<lb/>la Russie. Il ne nous est pas permis de préciser davan- circulaire aux préfets pour les inviter à lui faire ce<lb/>tage nos indications sous peine de nous exposer à des<lb/>les cercles politiques où l'on est au courant du rérita-<lb/>ble état des choses, et surtout à Londres où le gourer-<lb/>nement a un grand intérêt à surveiller les événements,<lb/>on comprendra facilement à quelles éventualités nous</p>
+        <p><lb/>nous pourrons être alors plus explicites, et bien des<lb/>tergiversations qui marquent la politique de la Fran<lb/>à Rome, les conclusions d'une nouvelle publication de<lb/>M. de la Guéronnière, deviendront alors intelligi-</p>
+        <p rend="labelled"><lb/>collecteurs du denier de saint Piere, comme ayant<lb/>demandé l'aumône sans autorisation et malgré les ré¬<lb/>glements de police. Il y a eu appel devant la Cour de<lb/>Bruxelles, qui vient de décider que le fuit en question</p>
+        <p rend="labelled"><lb/>certain nombre de citoyens ont protesté auprès de<lb/>prince Gortschakoff contre l'expression de quelques in-Cenis elle est à une hauteur d'au moins quatre pieds :<lb/>dividus dont l'empereur s'est servi dans son rescrit en<lb/>rappelant les signatures innombrables dont l'Adresse<lb/>était revêtue. Le prince a répondu qu'il ne recevrait<lb/>plus à l'avenir de nouvelles sigoatures : qu'il considé¬<lb/>rerait comme rebelles ceux qui en recueilleraient, e<lb/>la représenté au prince que de nouveaux signes d'agi-<lb/>tation passionnée rendsient nécessaire la prompte<lb/>qublication des réformes promises confidentiellement</p>
+        <p rend="labelled"><lb/>la Maternité de Moscou, des suites d'un accouchement<lb/>laborieux. L'enfant survécut à peine à la mère. Le mu¬<lb/>sée de Moscou les réclama et lcur donna l'hospitalité<lb/>dans un immense bocal à esprit de vin, au milieu des<lb/>curiosités qu'il possede déju. Le mari de la défunte,<lb/>qui , en perdant sa femme, avait perdu une source de<lb/>profitablo spéculation, ne voulut pas d'une pareille sé-<lb/>pulture pour sa chèro moitié. Il la réclama et finit par<lb/>l'enlever à la science en exhibant les titres de propriéte<lb/>que son contrat lui avait donnés. Il ne faudrait pas<lb/>croire cependant que ce fût pour l'envoyer au cime¬<lb/>tière; loin de là. Il pensa que la mort ne faisait qu'a¬<lb/>jouter un attrait de plus au phénomène qu'il montrais<lb/>autrefois vivant, et il s'est remis à courir les foires avec<lb/>sa compagne, qui lui rapporte tout autant et lui coûte</p>
+        <p rend="labelled"><lb/>ment comme inexact le bruit répondu par certains<lb/>journaux que les cabinets étrangers auraient fait par¬<lb/>venir des conseils au gouvernement russe concernant<lb/>l'attitude à prendre en présence des événements qui<lb/></p>
+        <p><lb/>aurait levé la prohibition concernant l'importation et</p>
+        <p><lb/>disent que le décret impérial concernant l'émancipa-</p>
+        <p rend="labelled"><lb/>aujourd'hui M. Massari dans la Chambre des députés<lb/>n'ont pas eu lieu, M. le comte de Cavour ayant an¬<lb/>noncé la démission entière du ministère. M. le comte<lb/>nistère suívant les éléments du nouveau reyaume. L'in¬<lb/>tention du gouvernement, a ajouté le ministre, est de<lb/>supprimer tout caractère politique dans les ronseillers<lb/>de la lieutenance de Naples, et de réformer cette lieu<lb/>tenance, en la soumettant au gouvernement central,</p>
+        <p><lb/>Les autres interpellutions et les séances de la Cham¬des calculs et des chiffres qu'il avait choisi.</p>
+        <p><lb/>cordant unc pension visgùre de 10,000 f. par an au gé-</p>
+        <p><lb/>composer un nouveau cabinet, dans lequel entreraien<lb/>des hommes importants des différentes parties de 11.<lb/></p>
+        <p rend="labelled"><lb/>ra à une modification et non a un changement com-</p>
+        <p rend="labelled"><lb/>et les ours briser leurs entraves et se répandre dans les S. M. a chargé le comte de Cavour de recomposer le Il s'est fait un mouvement considérable dans la popu¬ nous rappelons mêmedans notre jeunesse avoirentendo</p>
+        <p rend="labelled"><lb/>Convention de Virginie propose la séparation. L'envoi<lb/>de renforts au fort Sumter est décidé ; d'après l'opi-<lb/>nion du général Scott, cette mesure pourra être réali-<lb/>sée avec peu de perte. Tous les navires de l'Océan Pa-</p>
+        <p rend="labelled"><lb/>quelques jours il serait question du rétablissement de</p>
+        <p rend="labelled"><lb/>naitre l'impression produite dans leurs département<lb/>ment qu'après le votc du budget, le Corps législatif se-<lb/>ra disous; mais ce dernier bruit ne doit être accueitli</p>
+        <p rend="labelled"><lb/>«D'iei à quelque temps, les faits se dessineront micux, et de M. Athanase Coquerel, président du consistoire de</p>
+        <p rend="labelled"><lb/>fet de police. On porte à cent environ le nombre de<lb/>personnes arrétées en méme temps que lui, et parm<lb/>lesquelles se trouvent, dit-on, des Italiens venant de putés au Corps législatif.»</p>
+        <p rend="labelled"><lb/>sont succédé presque sans interruption. Les montagnes<lb/>de la Savoie sont couvertes de neige, et sur le mont<lb/>un ouragan qui s'est élevé lundi a occasionné de nom-<lb/>breux désastres. Un voiturier a été enlevé par un coupe<lb/>de vent avec sá voiture attelée de six mulets. Cham-<lb/>béry est envahi par un vrai déluge. On prétend, dit la</p>
+        <p rend="labelled"><lb/>nent, assure-t-on, de décider que les titres antérieurs<lb/>à 1790, qui se trouvent au greffe des cours impériales<lb/>pus ce titre : Une femme à Pesprit de vin, la Ga¬et des tribunaux de première iustance, scraient réunis<lb/>aux dépôts des préfectures. Les archivistes des dépar-</p>
+        <p rend="labelled"><lb/>la cour impériale de Lyon à un mois de prison et 100<lb/>francs d'amende, pour avoir exposé en vente des bi-</p>
+        <p rend="labelled"><lb/>roque ses actionnaires en assemblée générale pour le<lb/>que M. Ferdinand de Lasseps viendra lui-même rendre<lb/>compte des résultats de son dernier séjour en Egypte,<lb/>de la marche des travaux et de l'impulsion qui leur a</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/> contribuable le droit de nommer ceux qui votent sens et l'honneur de la France. (Marques d'approbs<lb/>Les paragraphes 13,14,15 et 16 du projet d'Adresso jours des solconités religieuses, et Monseigneur y as<lb/>M. Nogent-Saint-Laurent se plaint des déflances de tionnements de MM. Merklin-Schutz.. Dans ses divers<lb/>H. Baroche dit que tout le monde est d'accord pour angélique, et jouées par M.Batiste qui possède un siyle<lb/>M. Billault déclare que le gouvernement poursuivra paru longue, et, lorsque M. Batiste a joué son premie<lb/>Un amendement proposé par M. Lelut, et regrettant plus belle que l'on puisse entendre dans une église<lb/>Dans la séance du 21 mars, la discussion commence tous les effets possibles de toute espèce d'orchestre,</ab>
+        <p><lb/>graphe 12. Cet amendement, présenté par MM. Jules<lb/>Favre, A. Darimon. E. Picard, Hénon et E. Ollivier,</p>
+        <p><lb/>« quiétude aux entreprises immodérées de l'admi-<lb/>nistration municipale dépourvue de frein et de con-</p>
+        <p rend="labelled"><lb/>spirituel et pressant, qu'il est facheux que la popula-<lb/>tion parisienne ne participe d'aucone maniére par ses<lb/>votes au contrôle des affaires de la ville. Il regreite<lb/>qu'on se soit laissé entrainer peut-être dans ces der-<lb/>niers temps á faire abus do la loi d'expropriation. Ap<lb/>pliquée en des proportions trop vastes, cette loi pour-<lb/>rait arriver à faire de la propriété l'exception et le<lb/>privilége, de l'expropriation la règle et le droit usucl.<lb/>Dans ce discours semé de traits , il a fait lo procès à<lb/>l'administration munieipale, dont il a dépouillé le</p>
+        <p rend="labelled"><lb/>plus uccessible. C'est de la politique que fait l'amen¬<lb/>dement, j'en vais faire aussi, dit-il; le préopinant a<lb/>Turin, 20 mars. Le ministère a donné en entier toresque. Il a dit: Quand nous rendrez-vous Paris? Eh<lb/>bien! voici ma réponse : Nous ne vous le rendrons pas</p>
+        <p><lb/>eabinet. Ou assure que le comte de Caour se-tues par centainer. On cherche a metre a coté des tra-I a toujours éé cité comme un instrument cpi<lb/>vaux que l'on dénonce de grandes souffrances qui en de cette époque et comme l'un des miellleuis existante<lb/>La fête de Garibaldi a été célébrée partout sans su. mentée de 500,000 ámes. A quoicela a-t-il tenu ? Paris<lb/>est devenu le contre des chemins de fer qui rayonnent vers<lb/>La Banque d'Angleterre a réduit le taux de son toutes les grandes contrées de l'Burope. Ce mouvement<lb/>avait été prévu. Comment loger ces 800,000 nouveaux<lb/>Washington, le 9 mars. Le Congrès du Sud a habitants? Pour cela il ne faut pas moins de 15 3̀ 16,000 encore incomplètes, et Monseigneur l'évé̀que de Dir<lb/>nez qu'il ait fallu pour cela un mouvement considéra- tonte l'importance de la musique religieuse, tout l'é<lb/>268,904 habitants et 40,723 malsons. Aujourd'hui, il y<lb/>a à Paris 1 million 737,985 habitants et 56,050 mai-<lb/>sons. Ainsi, il a été bátí en dix ans à Paris 15,323 mai¬<lb/>sans. Il ne suffisait pas d'agrandir Paris, il fallait cher-<lb/>Il à fallu percer de grandes voles pour cela. Nous ap¬<lb/>prochons du moment où les loyers vont baisser. (Hlar-<lb/>On assure que M. de Persigny vient d'adresser une bre. Pour que le bon marché des loyers existe, il faut facteurs, et la commission, chargée de reconnaftre ces<lb/>bre n'est pas encore atteint; mais il s'élère déja a</p>
+        <p><lb/>L'amendement suivant est présentépeard, Heto<lb/>phe 17 par MM.J.Favre, A. Darion, E. Picard, Reo<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.8"><lb/>régimemilitaire, et privée,ainsi quenos colonies, dins-<lb/>litutions représentatives, et du droit d'envoyer des dé- peut toucher l'orgue comme l'on touche un piano,</p>
+        <p><lb/>M. J. Favre prononce sut la</p>
+        <p><lb/>vre, puis l'amendement est rejeté, et le paragraphe 17</p>
+        <p><lb/>numin développe un amendement dans un sens plus grand compositeur que surprenant exécutant. Il am</p>
+        <p><lb/>l'Angleterre et n'admet pas que nous quittions la Sy-<lb/>rie à l'époque fixée, si le calme n'y est pas rétabli.<lb/>en Syrie puisse lui couper la route de l'Inde. Notre a vivement impressionné l'auditoiro. La Commumion e</p>
+        <p><lb/>maintenir le patronage séculaire de la France sur les<lb/>chrétiens d'Orient. Il trouve le paragraphe de l'Adresse<lb/>satisfaisant. Nous remplirons, dit-il, jusqu'au bout<lb/>verra alors si son mandat est rempli. Toute attaque dans la première partie : ils ont certainement du ta</p>
+        <p><lb/>que le droit des gens n'ait pas été respecté en Italie, est</p>
+        <p><lb/>sur le paragraphe 25, relatif à la question romaine. Ce<lb/>paragraphe a donné licu à trois amendements; l'un<lb/>d'eux, présenté par M. Joles Pavre, demande le retrait preints d'un charme saint, que nous ne comprenons pa</p>
+        <p><lb/>de l'unité italienne, et le gouvernement de l'empereur<lb/>pour n'avoir pas gardé une pusillanime neutralité. Ré¬<lb/>pondant au discours de M. Keller, il dit qu'il a été sur-<lb/>talie des motifs dont le nom n'aurait pas du être pro¬<lb/>noncé dans la Chambre. (Nombreuses approbations.)</p>
+        <p><lb/>tient qu'il serait impolitique de maintenir à Rome l'e<lb/>comme capitale ; le maintien du statu quo est impos¬</p>
+        <p><lb/>tholique et libérale. Il veut la papauté sans abus et la<lb/>liberté italienne sins utopies. Il soutient que les inté<lb/>l'a suivi sur le terrain pouvoir temporel. Il combat l'unité italienne qu'il Mallard (Louis). de Dijon; 2^e Aichel (Loui) s</p>
+        <p><lb/>bilité de s'isoler de l'italie ; l'ítalie doit comprendre<lb/>également l'impossibilité de s'isoler de la papauté. L<lb/>rôte de la Prance est de réconcilier l'italie et la Pa-<lb/>de bâtisses. En 1851, il y avait à Paris 1 million clat que lui donnent les sons magoifiques de l'orgo<lb/>ter d'on grand nombre de jeux et de le refaire, en un</p>
+        <figure type="decoration"/>
+        <p><lb/>Madeleine, était venu pour faire entendre cet instre-<lb/>ment dont toutes les richesses étaient encore inconnues<lb/>dans notre ville. Il ne faut pas s'imaginer que l'on<lb/>l'orgue. C'est peut-être à cause de cette croyance que<lb/>peut se faire une idée de toutes les ressouices que de<lb/>bonnes orgues possèdent et de tout le parti que l'om<lb/>peut tirer de cet instrument, soit comme hormonie,<lb/>soit commo mélodie, soit comme exécution, soit sur-</p>
+        <p><lb/>voix celeste, aux voix humaines, aux pédales de fonds</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>tuyaux; il aurait été réparé et refait à nouf en 1787.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.5 #zabanshenas_frp_0.3">
+        <p rend="labelled"><lb/>Micber (Lou L'or<lb/></p>
+        <pb facs="0003.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>  d 0 </ab>
+        <figure type="table"/>
+        <p><lb/>ocela ren</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/> de vulga,</p>
+        <p><lb/> par te nouresu trattde fr. 0c.), nous dans n sens ou dns<lb/>eque potsible det</p>
+        <p><lb/>tient au commerce de la Bourgoane, qui y trouve le<lb/>plus assuré et le plos étendo de ses débouchés. Avec<lb/>une diminution de droits, nos vins de grand ordinaire,<lb/>de la Belgique, y trouveraient sans nul doute un plsce-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>merciments à Votre Excellence des actires rechercbes<lb/>qu'elle a bien voulu faire auprès du gouvernoment an¬<lb/>glais, pour obtenir une modification du tarif des vins</p>
+        <p><lb/>ren! prochainement étre couronnées de succès, et la<lb/>Bourgogne reut, dès aujourd'hui, vous en témoigner<lb/></p>
+        <p><lb/>d'Or et de Saône-et-Loire, a été accueillie par le mi-</p>
+        <p rend="labelled"><lb/>nombreuses afires. Le béal, quoique fort cher, seste<lb/>ires-bien vendu; vaches, chevaux, etc., s’enlevaient.<lb/>Les cochons valaient de 1 fr. 15 5 1 fr. 20 le kil.; les</p>
+        <p><lb/>60: Forge, de 18 fr. 50 4 19 fr. 50.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>clairsge domestique los hulles de schiste, Cotie indus¬<lb/>trie est derenue même assez importante pour qu'a<lb/>Paris on fasse venir des schistes d'Ecosse. Cependant<lb/>de grares inconvénients s'opposaient à ce que ce mode<lb/>d'éclairage prit toute l'importance qu'il mérite. C'était<lb/>d'avoir une odcur infecte et persistante, de laisser<lb/>échapper des flocons de suie pendant la combustion;<lb/>l'impossibilité avec cela de conserver l'huile sans alté-<lb/>ration. Des chimistes de Lyon ont fait disparaitre ces<lb/>inconvénients. Aussi on ne doute plus que l'usage de<lb/>l'éclairage au schiste ne se répande; avec ces huiles, la<lb/>dépense est juste moitié moindre qu'svec les huiles or-</p>
+        <p rend="labelled"><lb/>foire aux bestiaux. La temps était magnifique; aussi<lb/>a-i-elle été très-animée. Le marché aux grains, qui se<lb/>50 c. les 100 kil., et l'ordinaire à 4 fr. le double-déca.<lb/>aitre. — Sur le marché aox bestiaux, les porcs gras se<lb/>sont enlevés rapidement à 90 c. le kil. et même au-</p>
+        <p rend="labelled"><lb/>ouvert lundi au marché de Vaise, est cortinement lo<lb/>le système nouveau sera mis en pratique dans toute On en comptait 25 de la race clarolaise ou nivernaise<lb/>Une malle, que l'on suppose avoir été volée uo 27 de la race bourbonoaise, dauphinoise, limousinq<lb/>purs. — Il y avait, en outre, cinq concurrents pour<lb/>autant de bandes de borufs, de quatre animaux a<lb/>moins. Les exposants étaient au nombro de 31 pour le<lb/>département de Saône-et-Loire, 16 de la Nièvre, 18 de<lb/>oques et au péril de sa vie, trois de ses camarades en tements de la Loire, de l'iere, du Rhone, de la Haute<lb/>Saône et du Doubs. — La Bresse, qui a vendú dans ces<lb/>quatre derniers mois près de 1,500 bocufs pour la coz<lb/>sommnation des pays voisins, ne figurait à ce concours</p>
+        <p rend="labelled"><lb/>personoes, celle des chasseurs. On sait que la bécasse<lb/>se tire à l'affût dans les lisières goutteuses des bois<lb/>que les canards, les sarcelles et autres gibiers d'eau<lb/>fous voudrez bien nous permettre, avant que le sont attendus pareillement sur le bord des étangs ou<lb/>té franco-belge soit signé, de vous adresser de rivières, le matin avant le lever du soleil, le soir après<lb/>son coucher, pendant la période de temps où il n'es<lb/>le qui touche le plus directement aux intérêis de la pas ploin jour, aussi où il n'est pas nuit complète; c'es<lb/>le crépuscule ou l'aurore. Eh bien ! le législateur, qui<lb/>a défendu la chasse de nuit, a-t-il aussi prohibé la<lb/>chasse à l'affût, le soir ou le matin? En d'autres ter¬<lb/>hectolitre. En outre, les villes araient des tarifs mes, la nuit commence-t-elle après le coucher du so-<lb/>leil pour ne cesser qu'à son lever? Un arrêt très-bien<lb/>mpagnes, les vins n'étaient soumis qu'au droit fixe motivé de la cour de Lyon, du 24 janvier 1861, a tran¬<lb/>ché la question en faveur des chasseurs. Cette décision<lb/>Le gouvernement belge, ayant supprimé les octrois, nous parait l'emporter sur les jugements contraires<lb/>qui ont le tort de supprimer tout à fait les droits du<lb/>crépuscule. Il résulte de cet arrèt les propositions sui<lb/>vantes qui nous paraissent devoir être unanimement</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>«La disposition de la loi de 1844, qui inter<lb/>« chasser pendant la nuit, ne doit s'appliquer que</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Ebonchés dans les campagnes que dans les villes, est « puscule ne peut être considérée comme la nuit ; et<lb/>Sous avons pensé, monsieur le ministre, que la Bel- « lois astronomiques qui précisent le moment exact de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>niti) des preliminaires de la paix de Villafrancs, et<lb/>dont les clauses, couvent inroquées, sont la plupari<lb/>du temps ignorées ou oubllées par ceux qui en arguent<lb/>reur des Français, et</p>
+        <p><lb/>fout en restent sous la couronne de l'empereur d'Au-<lb/><lb/></p>
+        <figure type="decoration"/>
+        <p><lb/>éle recurs aux armes, pour que les dues de Toscsne<lb/>ii generate et ue conttuti donntun</p>
+        <p><lb/>dintroduire dans ses Etats les réformes nécessires<lb/>et de séparer administrativement les Légations du res-</p>
+        <p><lb/>d'autre, aux personnes compromises s rocasion des<lb/>perniers óvènements, dans le territoire des parties bel-<lb/></p>
+        <p rend="labelled"><lb/>cur des Français, il a été convenu ce qui suit</p>
+        <p rend="labelled"><lb/>Les deux souverains favoriseront la formation d'une</p>
+        <p><lb/>Français ses droits sur la Lombardie, à l'exception de<lb/>forteresses de Mantoue et de Peschiera, de manière<lb/>que la frontière des possessions autrichiennes partirait<lb/>du rayon extrème de la forteresse de Peschiera, et s'é<lb/>tendrait en ligne droite le long du Mincio jusqu'à le<lb/>Grazie; de là à Szarzarola et Susana au Pó, d'où les<lb/>accrue par les dernières pluies, a de. frontières actuelles continueront à former les limites<lb/>de l'Autriche. L'Empereur des Français remettra le</p>
+        <p ana="#zabanshenas_roh_0.9"><lb/> eptaun us la courone de lemcer da</p>
+        <figure type="decoration"/>
+        <p><lb/>rent dans leurx Etats, en donnant une amnistie géné-<lb/></p>
+        <p><lb/>d'autre aux personnes compromises à l'occasion des<lb/>derniers événements dans les territoires des parties</p>
+        <p rend="labelled"><lb/>Signé : VRANÇOIS-JOSEPH (m. p.); SAPOLXON (m. p.)<lb/>perniéres Nouvelles.<lb/><lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <p rend="labelled"><lb/>Hunziker ; Mozart (40 et dernier article), par M. Johan-<lb/>nès Weber; Joteph des Neiges, traduit de Berthold<lb/>Auerbach, par Marie d'Asa; L'histoire de la philosopiio<lb/>dans l'école hégélienne et dans lécole éclectique, par M.<lb/>Frédéric Morin; Bulletin libliographique et critique<lb/>Courrier scientifique et littéraire ; Chronique pari¬</p>
+        <p><lb/>éditcurs à faire paraitre à l'avenir tous les quinze<lb/>jours, par livraison de 160 à 200 pages, sans augmen-<lb/>cation de prix, cette excellente revue. On s'abonne;<lb/>Paris, passage Saulnier, 7. Prix de l'abonnement. Dé-<lb/>partements : un an, 46 fr.; six mois, 24 fr.; trois mois,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>or le tresique eretnement de oot en Rons ; mis<lb/>on verra par la lecture de l'acte d'accusation que tout</p>
+        <p><lb/>M. le procureur général Bonafous occupe le siege<lb/>ninistère publie. Mo Mathieu de Ventaton, bátonnier<lb/>de l'Ordre du barcau de Grenoble, est au banc de la</p>
+        <p><lb/>l'une figure auer distingués; il porte une barbe blan-<lb/>che; on voit la trace de la blessure qu'il s'est faite en<lb/>se tirant un coup de pistolet. La balle, qui s'est logée<lb/>dans les fosses nesales, n'a pu être extraite. Au moyez<lb/>d'un appareil d'argent qu'on a pu lui appliquer dans<lb/>l'intéricur de la bouche, Il peut parler d'une manière</p>
+        <p rend="labelled"><lb/>des fonctions publiques à l'ile de la Róunion, fut ad-<lb/>mis à la retraite, et vint habiter avec sa famille dans<lb/>le département de l'Icère, où il fit l'acquisition d'une<lb/>propriété situéc à Auberive-en Royans. Il avait laissé<lb/>une de ses filles mariée dans la colonie, et amené avec<lb/>lui sa femme, créole d'origine, et deux autres filles<lb/>dont l'une Athénafs Reynaud, femme d'Hippolyte Gar-<lb/>dilanne, conservateur des hypothèques, à Saint-Denis<lb/>(Réunion), vivait depuis quelque temps séparée de son</p>
+        <p rend="labelled"><lb/>sinage de nombreux rapports de socisté, etait d'un ca¬<lb/>ractère ardent et absolu. Violent et difficile dans ses<lb/>rapports de famille, il s'abandonnait sans mesure aux<lb/>passions déréglées qui, chez lui, survivaient méine a<lb/>l'áge mûr, poursuivant indifféremment de ses obses-<lb/>sions les domestiques de sa maison, les femmes de ses</p>
+        <p rend="labelled"><lb/>einte de ses ccuvres. Il avait noué des relations plus<lb/>suivies avec la couturière de sa femme. La jalousie de<lb/>celle ci s'en était alarmée; des froissements intérieurs<lb/>survinrent; les époux se séparèrent. La femme reprit<lb/>le chemin de son pays. Regnaud resta seul en France<lb/>avec Athénais Gardilanne et l'enfant de celle-ci placée</p>
+        <p><lb/>emps auprès d'unc de ses amies, fut rappelée par<lb/>son père. Gónéralement aimée pour sa bonté, pour<lb/>ses manières affables, pour son catactère doux et<lb/>sympathique, elle ne vivait pas avec son père en<lb/>aussi bonne intelligence. L'état de gêne de Reynaud,<lb/>qui s'aggravait par ses désordres, son esprit impérieux,<lb/>'opposition de leur caractère, tout contribuait à ren-<lb/>dre pénibles leurs rapports d'intérieur, plus tendus<lb/>chaque jour. Athénais Gardilanne étsit insoucieuse<lb/>et légère: séparée de son mari à la suite d'un éclat<lb/>violent, elle n'avait apporté depuis dans sa conduite<lb/>i plus de prudenco ni plus de réserve. Ses relations<lb/>père ne les avait ignorées ni à la Réunion ni en France.<lb/>Dans un voyago fait avec elle et un de ses voisins, il<lb/>avait, dit-il, surpris ce dernier dans la chambre de sa<lb/></p>
+        <p rend="labelled"><lb/>ue, dans le courant de 1860, une lalcon nourelle<lb/>sétablit entre Athénais Gardilanne et un jeune rece-<lb/>reur de l'enregistrement, récemment placé au Pont-<lb/>en-Royan. Gustave Lobinhes profitait des absences du<lb/>père pour avoir dans la maison de celui-ci des entre¬</p>
+        <p rend="labelled"><lb/>parrenu à séduire une jeune femme amie de sa fille,<lb/>qui, après avoir d'abord résisté aux sollicitations du<lb/>vicillard, avait succombé, victime à la fois d'une sorte<lb/>de violence et d'une satisfaction d'amour-propre de se<lb/>roir recherchée par un homme qu'elle regardai.<lb/>ion. Cette jeune femme était de la part de Reynaud<lb/>l'objet d'une passion extrême qui se traduisait par<lb/>une correspondance très-expressive, depuis qu'elle<lb/>avait qulté le Pont-en-Royan pour habiter Valence.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <ab><lb/>rles Lomars sé sont traiés de tis fe à i75 fr. 75 c et comme supéricor à elle par l'intelligence et la posi</ab>
+        <p rend="labelled"><lb/>ant réglement d'adminisiration pablique pour l'exé¬</p>
+        <p rend="labelled"><lb/>commes à même de pouvoir affirmer que le rappel su-<lb/>bit du générat Cialdini à Turin coincide avec des rap¬<lb/>ports reçus par le gouvernement sur le mouremen<lb/>des troupes autrichiennes le long de nos frontières et</p>
+        <p rend="labelled"><lb/>de toutes les dettes publiques des anciens Etais de la</p>
+        <p rend="labelled"><lb/>vient d'adresser aux autorités placées sons ses ordres<lb/>une circulaire qui ne montre pas le gouvernemen<lb/>russe comme décidé à aller très-loin dans la voie des<lb/>concessions. M. Muchonoff ordonne aux paysans de dé¬<lb/>noncer et de livrer leur seigneur, quand ils amont la</p>
+      </div>
+    </body>
+  </text>
+</TEI>

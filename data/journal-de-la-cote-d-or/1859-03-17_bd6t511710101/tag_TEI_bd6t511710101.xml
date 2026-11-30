@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511710101</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1859-03-17">1859</date>
+          <idno type="ARK">bd6t511710101</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511710101</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_yor_0.6"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_yor_0.7"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><lb/>tége partont le bon droit, ou la confondre avec les am.</ab>
+        <p><lb/>ie et des colonies se<lb/>les solutions extrèmes qu'on obtient sur les<lb/>champs de bataille. Le gouvernement autri¬<lb/>chien continue d'envoyer dans la Gallicie et<lb/>dans les autres provinces slaves ou allemandes<lb/>de l'empire les régiments italiens, sur la fidé-<lb/>lité desquels il ne croit pas pouvoir compter</p>
+        <p><lb/>gleterre sont l'objet de manifestations très-<lb/>sympathiques, auxquelles participent toutes<lb/>les classes de la socièté. Le lord-maire de<lb/>Londres à ouvert une souscription à leur bé¬<lb/>néfice. Ils vont se rendre en Piémont. On as-<lb/>sure d'autre part que Poorio et les autres con-<lb/>damnés napolitains ont été informés par le<lb/>comte de Cavour que tous les secours d'ar-<lb/>gent dont ils pourront avoir besoin seront mis<lb/>à leur disposition, et que les exilés traver-<lb/>seront la France pour se rendre en Piémont.</p>
+        <p><lb/>mode d'évacuation des Etats romains. Le car-<lb/>dinal Viale-Prela doit remplir à Vienne une</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>tontes les tentatives faites pour remettre à flot<lb/>les grands vaisseaux de ligne coules bas dans<lb/>mais on est parvenu à remettre à flot quél-<lb/>ques bâtiments plus petits. On a commencé<lb/>à faire sauter les grands bâtiments sous l'eau<lb/>quelques habitants de Sébastopol soient reve-<lb/>nus, la ville parait toujours très-déserte et le<lb/>commerce est tout à fait nul. La ville comp-<lb/>zait jadis 45,000 habitants; elle en contient à<lb/>bois construites par les Frar. ¡ais servent d'ha-<lb/><lb/>raires des Français et des Anglais sont en bon<lb/>etat à Sébastopol et à Balaclava.L. <lb/></p>
+        <p><lb/>mes les plus délleats comme aux intérets les plus élevés<lb/>surgit tout à coup dans le monde politique. Le gouver-<lb/>de vigilance. Il ne se préoccupe de la situstion inquié-<lb/>tante de l'italie que pour la résoudre, de concert avec<lb/>ses allés et daus l'intérét du repos de l'Europe. Est-il<lb/>cifiquement les difficultés et de prévenir les complica-</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>autitude si calme par les alarmes les plus irréfléchies. Sur<lb/>une simple présomption que rien ne justifie et que tout<lb/>repousse, les préjugés s'éveillent, les défances se pro-<lb/>pagent, les passions se déchainent : une sorte de croisa-<lb/>de contre la France est entamée dans les chambres et<lb/>dans la presse de quelques-uns des Etais de la Confédé<lb/>ration. Ou l'accuse d'entretenir des ambitions qu'elle a<lb/>désavouées, de pré, arer des conquétes dont elle n'a pas<lb/>besoin, et l'on s'efforce, par ces calomnies, d'effrayer<lb/>l'Europe d'agressions imaginsires dont la pensée n'a</p>
+        <p><lb/>peut dire qu'ils n'ont rien oublié ni rien appris. Ils se<lb/>sont endormis en 1813, et ils se réveillent, après un som-<lb/>meil d'ua demi-siècle, avec des sentiments et des pas-<lb/>çaires qui veulent absolument défendre ce que personne</p>
+        <p><lb/>ss scies, s priocipes et le sentimer de la mjorte de<lb/>drait le rendre l'objet, il aurait le droit d'en é̂tre blessé<lb/>core une atteinte à l'indépendance de sa politique. En<lb/>le Rhin à propos d'une question qui ne menace pas<lb/>puissance curopéenne, ne tendrait à rien moins qu'à loi<lb/>contester le droit de faire sentir son influence en Burope,<lb/>et de défendre ses propres interéts, même avec la plus<lb/>extrème modération. C'est là une prétention qui serait<lb/>blessante, si elle pouvsit être sérieuse. La vie d'une<lb/>grande nation comme la France n'est pas enfermée dans<lb/>ses frontières ; elle se manifeste, dans le monde entier,<lb/>por l'action solutaire qu'elle exerce au profit de sa puis-<lb/>sance nationale, en méme temps que pour l'avant ge de<lb/>la civiication. Quand une nation renonce à ce rôle, elle</p>
+        <p><lb/>bitions qui le menacent, c'est méconnaitre également le<lb/>rôle qui appartient à la France et la modération dont<lb/>l'empereur a donné tant de preuves depuis que le peuple<lb/>Srancais l'a élevé à la responsabilié du pouvoir suprème<lb/>tre lui. Que serait-il arrivé si, en montant sur le trone,<lb/>il avait apporté les sentimenis écroits et les souvenirs ir-<lb/>rités auxquels ou fait appel aujourd'hui pour le reudre<lb/>suspect, au lieu de le rendre l'allié le plus intime de<lb/>l'Angleterre, comme le lui conseillaient les intéréts de la<lb/><lb/>civilisation, il fût devenu son rival, comme semblaient<lb/>le lui commander les vivalités sécubires e<lb/>ples? Au lieu d'accuefllir les hommes de tous les partis,<lb/>il eut repoussé avec déflance les serviteurs des anciennes<lb/>dynasties. Au lieu de roffermir et de colmer l'Europe, il<lb/>Peût ébranlée, en rachetant, au prix dé sa sécurité et de</p>
+        <p><lb/>voulu, sans raison, renouveler, dans uue ère de paix et<lb/>de civilisation, les guerres et les conquetes du premier<lb/>empire, il n'eit pas été de son temps, et il ett sinsi en¬<lb/>couru le plus grand blàme qui puisse atteindre un chef<lb/>de gouvernement. Onne règne pas avec gloire, quand on<lb/>obéit à des rancunes et à des haines. Il n'y a de gloire<lb/>véritable pour un souverain que celle qui se fonde sur<lb/>l'appréciation généreuse des besoins de son pays et sur</p>
+        <p><lb/>lamière par tant d'actes décisifs de la politique de l'em¬<lb/>percur. Devant cette situation si nette el si franche,<lb/>l'Europe se sentira affermie dans sa sécurité, et ceux<lb/>qui veulent l'effraver et la tromper éprouveront peut-</p>
+        <p><lb/>sent de ces vagues rumeurs et de ces allaques injustes:<lb/>elle ne rend pas toute l'Allemagne responsable de l'erreur<lb/>ou de la malveillance de quelques manifestations qui ré¬<lb/>pondent plutôt à de mesquins ressentimenis qu'à des<lb/>craintes sérieuses. Le patriotisme allemand, quand il<lb/>n'esi pas obscurci par des préventions, sait tres-biea dis-<lb/>tinguer entre les devoirs qui l'obligent et les préjugés<lb/>qui légarent. L'Allemagne n'a rien à craindre de nous<lb/>pour son indépendance; nous devons attendre d'elle au-<lb/>tant de justice pour nos intentions que nous avons de<lb/>sympathie pour sa nationalité. C'est en se montrant imn-<lb/>partiale qu'elle se montrera prévoyante et qu'elle servira</p>
+        <p><lb/><lb/>pour faire entendre à vienne de bons conseils, au mo¬<lb/>ment même où quelques agitateurs cherchaient à pas-<lb/>sionner et à coaliser contre nous la confédération ger¬<lb/>manique. Cette attitude réserrée du cabinet de Berlin est<lb/>certainement plus avantageuse à l'Allemagoe que l'em¬<lb/>portement de ceux qui, en faisant appel aux rancunes et<lb/>aux prejugés de 1813, s'exposent à irriter en France le<lb/>sentiment national. Le pcuple français a la susceptibilité<lb/>de son honneur, en même temps que la modération de<lb/>sa force, et si on l'excite par la menace, on le calme par</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MD, D E SADES.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>profondie, le sénat a été appelé à s'en occuper à propos<lb/>de pétitions qui lui out été adressées de différents points<lb/>du pays, et le bulletin de la séance de samedi nous ap-<lb/>prend qu'apres une longue discussion, à laquelle ont pris<lb/>part un grand nombre d'orateurs, le sénat, sur le rap<lb/>port de M. Ch. Dupin, a prononcé, à la majorité de 110<lb/>nistres que la question intéresse à des titres divers. Voilà<lb/>qui est d'un bon augure pour l'opinion et pour les doc-<lb/>trines que nous défendons, dit M. Burat dans le Consti-</p>
+        <pb facs="0002.xml"/>
+        <p rend="labelled"><lb/>Alexandre II, qu'on attend au palais impérial de Fon¬<lb/>tainebleau, est né le 21 septembre 1827. I1 est marié à la<lb/>princesse Alexandra Josefowna de Saxe-Altembourg,</p>
+        <p rend="labelled"><lb/>Malmesbury aurait notifié au représentant de PAutriche<lb/>que l'accumulation croiscante des troupes impériales en<lb/>italie constitue un danger flagrant, et qu'elle s'accorde<lb/><lb/>mal avec les déclarations pacifiques et les assurances<lb/>conciliantes du cabinet de Vienne. L'ambascadeur autri-<lb/><lb/>chien aurait, dit-on, répondu que l'attitude du Piémont<lb/>faisait une loi à son gouvernement de se tenir prét pou<lb/></p>
+        <p rend="labelled"><lb/>enfants des morceaux d'étoffe ou de ruban de couleur<lb/>violette, groseille ou rose des Alpes. Il entre dans les<lb/>matières qui servent à obtenir ces couleurs de P'acide<lb/>prusique, poison violent auquel on ne peut opposer au-</p>
+        <p rend="labelled"><lb/>M. Broustel. M. Chaine a été tué, et M. Bronstet blessé.<lb/>Ce dernier a été mis en état d'arrestation. La cause de</p>
+        <p rend="labelled"><lb/>Cowley doit étre de retour à Paris demain ou après-de¬</p>
+        <p rend="labelled"><lb/>d'être témoin d'uu essai de philanthropie appliquée,<lb/>dont l'heureux résultat inspirera, nous l'espérons, des<lb/>imitateurs. M. Helgerad a rassemblé 160 ouvriers, tous<lb/>sourds-muets; il leur a appris lui-même l'état de compo-<lb/>siteur, et aujourd'hui cette imprimerie silencieuse fonc-<lb/>tionne à merveille. On ne saurait trop applaudir à l'idée<lb/>qu'a eu M. Nelgerad d'uliliser ainsi des malheureux si<lb/>cruellement traités par la nature; le roi de Wurtemberg<lb/>la récompensé cette belle innovation par une médaille<lb/>d'or décernée au chef de l'Imprimerie des sourds-muets.</p>
+        <p rend="labelled"><lb/>gares consommés en France; des calculs faits sur les do-<lb/>cuments officiels donnent, pour 1856, les chiffres sui-</p>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>des Etats-Unis, pour la France, une machine à fabriquer<lb/>des fers à cheval. Elle fournit 3,600 fers par jour, tandis<lb/>qu'un bon forgeron, aidé de plusieurs ouvriers, n'en peut<lb/>guère fabriquer que 70 à 80 dans le même espace de</p>
+        <p rend="labelled"><lb/><lb/>ianc<lb/>année. Ce sentiment se manifeste clairement dans les<lb/>journaux de Vienne et dans les correspondances datées<lb/>de cette ville, et la dernière note du Moniteur ne semble<lb/>pas avoir produit à cet égard l'effet qu'elle surait du<lb/>tuéeà Vienne a léventualité d'une guerre, et qu'elle n'en</p>
+        <figure type="decoration"/>
+        <p><lb/>est arirée s un pomnt qui rend de plus en plus dicicile</p>
+        <p rend="labelled"><lb/>trembiement de terre du 16 décembere 1857, dont les ef¬<lb/>fets ont été si désastreux, le sol de ce pays semble ne pas<lb/>pouvoir se rasseoir, car deux secousses très-violentes,<lb/>qui heureusement n'ont causé aucun dommage, se sont<lb/>encore fait sentir à Cosenza, en Calabre, et dans la com-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>éruption depuis plus de dix-huit mois, continue à jeter<lb/>à la partie inférieure du cone, une masse énorme de lave<lb/>dional de la montagne, de sorte que la belle route cons-<lb/>qu'a l'observatoire météorologique situé au bas du cone,<lb/>se trouve aujourd'hui coupée sur quatre points difſérents.<lb/>Néanmoins jarais le Vésuve n'a altiré un aussi grand</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>dien iide et detorste ereee. dn oorste aesi<lb/>cain, qui, dit-on, avait reçu la veille de fort mauvaises<lb/>nou relles relativement à ses intéréis, s'est précipité, et<lb/>présence d'une foule de voyageurs de divers pays, dans<lb/>un courant de la lave, où son corps a été presqueinstan-</p>
+        <p rend="labelled"><lb/>Louis-Philippe, allait tous les ans à Randan avec sa fa-<lb/>maitre de poste, espèce d'Auvergnat, ne doutant de rien<lb/>et d'un laisser-aller sans pareil. Las enfants de Louis-<lb/>Philippe jouaient très-volontiers avec lui, lui faissient<lb/>des niches et lui sautaient même sur le dos, en sorte que</p>
+        <p><lb/>quelques autres personnages de sa commune pour aller<lb/>en députation à Paris, pour des intéréts relatifs à Aigue¬<lb/>perse. Rien de plus pressé d'aller trouver le roì et de lui<lb/>dire en lui frappant sur répaule: . Eh ben! vous en</p>
+        <p><lb/>nembres de la députation: « Je vous invite à diver ce</p>
+        <p><lb/>non; pour moi, je dine chez mon cousia qui m'a invité<lb/>le premier. Je suis bien faché: je ne veux pas lui faire</p>
+        <p rend="labelled"><lb/>coûte rien, vous, de rester à Paris; je m'en vais demain;</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>15 dit que les ministres de la guerre des divers Etats de<lb/>eńsiesn de neuctests enconere ed erne, d</p>
+        <p rend="labelled"><lb/><lb/>e de noelles de Nen Xo, da 63, 26 do-</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Suivant les dernières nouvelles du Mexique, les com,<lb/>oandants des escadres angiaise et française auraient e<lb/></p>
+        <p rend="labelled"><lb/>date du 13 annoncent que des volontaires vénitiens ve¬<lb/>mant par mer sont attendus dans les ports du Piémont, et<lb/>que le géneral Cialdini organisera les divisions de vo¬<lb/></p>
+        <p><lb/>titre: Aidons-nous, et nous serons aides, dans lequel il<lb/>exprime avec conflance la similitude des intéréts de la</p>
+        <p><lb/>que la neutralité de la Russie est subordonnée à la nen¬<lb/>tralité du gouvernement anglais. Il dénonce d'aileurs</p>
+        <p rend="labelled"><lb/>malles de Calcutta et de la Chine avec 1,300 balles e</p>
+        <p><lb/>Canton, et exprime nettement la défance de l'ambassa-</p>
+        <p rend="labelled"><lb/>à Alexandrie avec les membres délégués du conseil ad-<lb/>ministratif du canal de Suez, a été immédiatement reçu<lb/>par le vice-roi. La commission va partir avec les ingé¬<lb/>nieurs et l'entrepreneur pour reconnaitre la ligne des</p>
+        <p rend="labelled"><lb/>grafa annonce que le Mexique a donné pleine satisfac-<lb/>tion à l'Espagne en consentant à rétablir les traités avec<lb/>cette puissance, à châtier les coupables et à réparer les<lb/>dommages causés aux Espagnols suivant l'estimatiom</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <ab><milestone unit="column" n="2"/><lb/>Et n'es que soua flourits talomen, talomen,</ab>
+        <p ana="#zabanshenas_frp_0.7"><lb/>répondre à l'appel de charité de ce poëte, dont le nom a<lb/>eu tant de retentissement, et dont les poésies sont si po-<lb/>pulaires dans toute la partie méridionaie de la France.<lb/>Cette soirée a-t-elle répondu à l'attente de tous les audi¬<lb/><lb/>teurs? Nout dirons sincèrement, non. Quand M. Jas¬<lb/>min déclame ses odes, ses poëmes écrits dans cette<lb/>langue méridionale, si riche en rimes, on sent que ses<lb/>poesies doivent étre fort belles; mais personne, à quel-<lb/>ques exceptions près, ne pent les compreudre. Cest une<lb/>mélodie harmonieuse dont l'esprit ne peut saisir le sens.<lb/>et qui naturellement a moins de charmes. Quand M. Jas¬<lb/>min reut les traduire en françsis avec cet accent, ce ſeu,<lb/>ces gestes de tout homme du Midi, alors ses poésies per-<lb/>traduites n'ont plus le même mérite, et quaed il s'a<lb/><lb/>de vers, il y manque la formerythmée qui est un élémen<lb/>principal de la beauté. Quoiqu'il en soit, dans les son.<lb/>venirs, dans les poëmes, dans les charmantes plaintes et<lb/>de sentiment, on a distingué surtout tant de cirur, que<lb/>ce poete, si justement célèbre, a été vivement apphudi</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>mur, M. Bouillet, sous-préfet d'issengeaux, en remple</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>et ses élèves, 5 f.; de Neuvelle -1.-Grancey, 3 .90;d<lb/>Champdôtre, 3 6.25; de Tréciun, 3 L.15; de villey-5<lb/>36.75; de vernois let. vesvres, 21.; de Véronet, 9f</p>
+        <p><lb/>Aléko. Ce bambin est dans la maison depuis plusieurs</p>
+        <p rend="labelled" ana="#zabanshenas_yor_0.6"><lb/>Bernard impatienté contre lui-mème; et, je le répète,</p>
+        <p><lb/>gnait qu'un empressement médiocre au nouveau venu,<lb/>se mit à rire d'une voix èche, assez pareille à une cre-<lb/>celle enrhumée. Le cher homme vivait presque exclusi<lb/>vement des générosités de madame Alma Peskari, dont<lb/>semblant de logis à la ville; il habitait en réalité le chà-<lb/>teau de Posken. Madame Peskari avait à sa charge un<lb/>médecin, comme d'autres ont un aumonier. Ce n'est pas<lb/>qu'elle entretint une confiance illimitée dans ses pro¬<lb/>messes; mais il lui présentait toujours la guérison d'o-<lb/>finka sous un aspect possible, et elle ne se fût pas par-</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>pathie universelle pour les étrangers qui se montraient<lb/>chez sa protectrice. Il tremblait qu'ils ne diminuassent<lb/>sa part de prolit et d'influence; aussi lançait-il, par-des-<lb/>sous le verre de ses lunettes, des ceillades très-peu ami<lb/>esles à notre compatriote. Non que ce chétif praticien<lb/><lb/>fût un méchant homme ; ee n'était qu'un pauvre diable</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>il allait vivre quelque temps, pour connaitre ces particu-<lb/>larités; mais l'impression qu'il produisait au médec'n ne<lb/>lui échappait pas, et sans éprouver pour lui une aversion<lb/>aussi prononcée, il se sentait prédisposé à lui étre désa<lb/>gréable. Ses façons mesquines, son ton aigre-doux avec<lb/>lui, servile avec madame Alma, l'empressement qu'il<lb/>avait déjà mis plusieurs fois à lui faire des réponses im-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>il, que jai le bonbeur d'exciter la gaité de monsieur le</p>
+        <p rend="labelled"><milestone unit="column" n="3"/><lb/>facies aplati, de leurs lèvres lippues et de leur cherelur</p>
+        <p rend="labelled"><lb/>explique qu'il existe certaines races humaines, marquée<lb/>se rescemblent à la première vue, ce petit garçon appor<lb/>tient à une branche de l'espèce humaine qui a égalemet</p>
+        <p rend="labelled"><lb/>pellent gitanos, les Allemands zingari, et qui pare set</p>
+        <p rend="labelled"><lb/>tatioa qui n'amuse personne ici.. mais je ne suis pa<lb/>gigantesques et touffus entourait comme un lémicycle.<lb/>c'était la résidence de madame Alma Peskari, veuve d'un<lb/>riche boyard, et qui avait hérité dans le canton de la<lb/>de Bourberain, 1 f.; de Mornay, 3 f.; de Licey, 2f.70; de<lb/>Seine sur-Vingeaune, 4 f. 50; de Fontaine-Françsise</p>
+      </div>
+      <div type="article-multicol">
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>oubliait aisement, grace à la compagnie de son neveu et<lb/>de sa petite cousine, qu'elle n'avait pas d'enfants ; une<lb/>nombreuse famille eit elle valu la tendresse dont ils la</p>
+        <p><lb/>éclaiant costume de montagnard, dont il paraissait très-<lb/>fier, et qui faisait resortir le caractère étranger de<lb/>ses traits, tenant à la fois du Nêgre, de l'Arabe et du</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>maitres qu'il manifesta sa joie par des gambades sans<lb/>fin, des eris et des jappements plus pareils à ceux d'un<lb/>King-Chartes en gaité qu'à ceux d'une créature hu-<lb/>maine. Puis s'approchant, à force de culbutes, d'Ojinka,<lb/>il fléchit un genou et lui boisa la main avec une expres¬</p>
+        <p><lb/>le resarda ionsiemps avec alenion, chercha à rapeler<lb/>un souvenir lointain, et se frappa le front, dépité contre</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>muniqué le sens, dans son langage muet, à sa cousine,<lb/>qui joignit gracieusement ses petites mains en regardant<lb/>Bernard. Cette invocation était irrésistible; elle n'avait</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>— Gest qu'il y a dans cette partie de votre voy-,<lb/>reprit Aléko, une particularité qui sura pour elle en</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>dis-je. Mais observez seulement ce qui va se passer sur<lb/>ses traits. Je lui d's que vous avez été arrèté par<lb/></p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>sine, s'arrétant tout à coup, chancelant sur ses jambes,<lb/>et forcée de s'appuyer sur son épaule, manifesta une im-<lb/>pression auesi terrible que soudaine. Pois se redressant<lb/><lb/>avec force, les lèvres pales, la prunelle ardente, non<lb/>plus comme celle d'un ange, mais comme celle d'une<lb/>ponthère, elle quitta le bras de son cousin, prit avec<lb/>énergie la main de Bernard, lui montra le clel, qu'elle</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>plus surpris de son agitation. Elle vous demande comme<lb/>une grace de lui répéter ce que vous m'avez dit à moi-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>L'habitstion apparaisceit au boui d'une vaste pelouse,</p>
+      </div>
+      <div type="article-continued" ana="#zabanshenas_fr_0.7">
+        <pb facs="0003.xml"/>
+        <p rend="labelled"><lb/>Aois aux contribuables. Le buree de l'Ecel<lb/>es contributions directes est transtersne de l'Ec</p>
+        <p rend="labelled"><lb/>nies du main, que les aimanachs nous feront entrer<lb/>⟦Eers, poiriers et les lilas bour geonaent et montrent leurs<lb/>deuillage, étalant ainsi leurs beaux habits printanniers<lb/><lb/>pour saiuer la bienvence du printemps de l'année 1859,</p>
+        <p><lb/>N. Dupnquier, id., à Mimeure, 100 f.; à M. Grivez, id.,</p>
+        <p rend="labelled"><lb/>les foréts situées sur les territoires des communes de<lb/>villaines-en-Duesmois et Magny-Lambert, à l'effet de<lb/>es propriétés voisines. Le premier jour, deux sangliers<lb/>pat été tués, et le lendemain cinq autres. Parmi ces san-<lb/>lesquelles on a trouvé 36 petits saugliers. Huit jours</p>
+        <p rend="labelled"><lb/>veur, près Pontailler, dans un bátiment appartenant à</p>
+        <p rend="labelled"><lb/>u aux enchères publiques, à la Bergerie impériale se<lb/>bd́liers de la race soyeuse de Mauchamp, ainsi que des</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>ment au milicu des vignes, où il venait de preodre son</p>
+        <p rend="labelled"><lb/>arecleurs mobiliers, et plus de trente têtes de bétail,<lb/>cheraux et vaches. La perte s'élève à 45 mille francs.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/>portant promulgation de la déclaration signée cutre la<lb/>France et la Belgique, pour la laxe des dépêches télé¬<lb/>graphiques éclrangées entre bureaux- frontières des deux</p>
+        <p rend="labelled"><lb/>mitistre de la guerr, 730 milsires, condamnés a di-<lb/>verses peines par des consells de guerre, ont éprouvé les</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>peine, et les 321 autres une rédoction dans la durée de</p>
+        <p rend="labelled"><lb/>nsissance de S. A. I. Napoléon-Bugène-Louis-Jean-Jo-<lb/>seph, fils de LL. MM. l'empereur et l'impératrice des</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>en faveur des sccurs de charité, a été assassiné, et un<lb/>prètre français, chapelain de la légation française, a éte</p>
+        <p rend="labelled"><lb/>chorales de Paris, six mille chanteurs des orphéons de<lb/>France exécuteront, dans le Palais-de- l'industrie, douze<lb/>choeurs d'encemble choisis parmi les chefs- d'auvre des<lb/>nité musicale, le président de l'ascociation des sociétés<lb/>chorales de Paris a invité les représentanis de la presse<lb/>parisienne à un banquet qui devait avoir lieu samedi<lb/>chez Véfour. Le vers de Casimir Delavigne n'a jamais<lb/><lb/>été plus à la mode. S'agit -il d'un concert à donner ? ban-<lb/>quet; d'un opéra à représenter? bonquet; d'un chemin</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>quel lord John Russell promettrait, dans le cas de la for-<lb/>mation d'un nonveau cabinct, le ministère des finances a<lb/>M. Bright, les colonies à M. Gibson, le bureau des Indes<lb/>à M. Ayrton, le commerce à M. Roebuck, et les travaux</p>
+        <p rend="labelled"><lb/>le comte de Malmesbury, répondant à loni Clarendon,<lb/>a déclaré que l'Angleterre avait prévenu le Hanovre que<lb/>le payement des droits du stade cessera le 1a août pro-<lb/>chain. Le Hanovre objecte que la cessation des droits<lb/>doit avoir lieu le 10 décembre. Las négociations conti¬<lb/>oneront encore, mais dans tous les cas le payement des</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>e par les canlons</p>
+        <p><lb/>té toutes leurs caisses et leurs papiers à Sondrio, chef-</p>
+        <p rend="labelled"><lb/>Berlin, le 16 mars. On mande de Munich, à ladhte<lb/><lb/>du 15, que la chambre bavaroise, dans une séance non<lb/>poblaque, a voté à l'umanimité un crédit militaire extra<lb/>ordinaire. En outre la chambre a approuvé, à la majorité<lb/>de 103 voix contre 27, les termes d'une adresse propo-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Marseille, le 15 mars. Les nouvellesdune <lb/>12 apprennent que le roi a subi l'opératioo un .</p>
+        <p rend="labelled"><lb/>Obligations. Paris à Lyon et Méditerranéc, 293 f. 75.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <p><lb/>orba; poisson, gibier, légumes, fruits, vins du pays et de</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>sexécute par une profusion d'esclaves, qui n'a d'égale</p>
+        <p><lb/>re, et ne vous préparera pas une aigulère ni une ca<lb/></p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>foire de chevaux et de bestiaux. Il y a été présenté 200<lb/>pas dépansé 500 fr. On a, en outre, acheté 10 juments<lb/>poulinières, au prix de 300 à 500 fr.; 20 chevaux de<lb/>trait, de 300 à 600 fr.; 15 poulains d'un an, de 100</p>
+        <p><lb/>de 52 à 55 f. Sur 300 vaches laitières, 15 environ se sont<lb/>conde qualité vendus de 35 à 40 f.; 260 petits pores de 3<lb/>à 6 mois valsient de 35 à 48 f.; 150 laitonsont été cédés</p>
+        <p rend="labelled"><lb/>diverses personnes qu'on croit bien renseignées, des<lb/>dera ia concession de cette ligne avec une garantie de a<lb/>mortissement. En outre, le chemin de fer de Dole à la<lb/>frontière suisse, par Mouchard et Pontarlier, tel qu'il:<lb/>été concédé à la compagnie de Lyon, serait exécute</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><milestone unit="column" n="2"/><lb/>Le dot dterentie, soumis d une échelle secrohane</ab>
+        <p><lb/>les esprits solent évidemment plus rassurés, et les tran-<lb/>Gest à peine s'il y a quelques changements dans les<lb/>cours, et la spéculation est aussi immobile que la con¬</p>
+        <p rend="labelled"><lb/>depuis quelques jours et font de grands efforts pour re-<lb/>lever les cours ; mais les acheteurs sont de plus en plus<lb/>rares, de sorte que la cole reste la même, encore les prix</p>
+        <p><lb/>récoltes en terre; mais ce n'est pas un mal, pourvu que<lb/>la température ne s'aboisse pas au dela de certaines li<lb/>mites, car la terre n'a pas été assez purgée cet hiver. Lev<lb/>plantes sont déjà fortes et serrées: c'est ce qui engage</p>
+        <p rend="labelled"><lb/>hausse de 1 f. par sac. Il est vrai que la boulangerie est<lb/>fort peu disposée à accepter cette hausse comme défini<lb/>tive; mais la cote s'est améliorée tant au disponible qu'Y<lb/>livrer, ce qui a eu pour résultat de diminuer considéra-</p>
+        <p><lb/>aux cours cotés: son, 10 f. 50 à 11 f.; recoupettes ordi-<lb/>naires, 10 à 10 f. 50; fines, 10 f. 50 à 11 f.; remoulages,</p>
+        <p rend="labelled"><lb/>bateaux de vin de Bourgogne, et d'un beteau de vin de<lb/>Chinon. Les chemins de fer ont apporté une très-forte<lb/>quantité de vios du vidi, très- péu du Miconnais et de la<lb/>Bourgogne. La situation est toujours calme; cependant</p>
+        <p rend="labelled"><lb/>que la marchandise est fort rare sur le marché; mais les<lb/>demandes ne sont pas nombreuses et les magisins son<lb/>bien pleins. Ou reste à 100 f.50 pour les hulles de colza</p>
+        <p><lb/>surlne, 150 f a frold, 198 150 6, huile de cotra dis<lb/>pooible, 88 f.50, huile de lin, 81 f.; cameline, 84 83f.</p>
+        <p><lb/>colza, 97 f.; lin, 92 f.; olive surfine, 198 f. 50 à 20 4̀ f.</p>
+        <p rend="labelled"><lb/>1/2, 60 à 62 6.; dito extra, 64 ̀ 65 f.; Liancourt, 38a 40 f.<lb/>pays (ordinaire), 33 à 35 f.; dito gros, 37 à 38 f.; flageo<lb/>lets, 50 à 60 f.; suisses blancs, 35 à 36 f.; dito rouges,<lb/>31 à 35 f.; Chartres rouges, 46 à 50 f.; haricois nains<lb/>36 à 38 f. Lentilles de Gallardon, l'hect. 112, 100 à 120 f.;<lb/>dito de Lorraine, 95 à 120 f.; triées, 120 f.; belles trićes,<lb/>140 f. Pois verts normands, l'heet. 112, 67 f.; dito de<lb/>Dreux, 48 f.; dito de Lorraine, 60 f.; dio ordinaires<lb/>52 f. — pois cassés, petits Dreux, 52 f.; gros Dreux,<lb/>66 f.; Noyon, 72 à 75 f. — Pois blancs Clamart, 130 à</p>
+        <p rend="labelled"><lb/>bruts que pour les sucres raffinés. Les aflaires sont au<lb/>calme plat, et la consommation restreint chaque joul<lb/>davantage ses achats déja très-bornés. On cote à Paris<lb/><lb/>la bonue de indigène, 138 f., et lesraffinés quatre cassons,</p>
+        <p><lb/>tient les cours comme suit: Bonne te des Antilles, 130 f.;<lb/>Réunion, 136 f.; Maurice, 136 f.; Porto-Rico et Cuba,</p>
+        <p><lb/>n'y a sur le marché ni offres ni demandes; on a scule-<lb/>ment traité quelques faibles porties pour l'exportation<lb/>Les raffinés sont dans la même position, et on cote no-</p>
+        <p><lb/>le marché d'exportation; il s'est vendu de 36 f. à 39 f.<lb/>parla dernière loi des sucres, va, au 1er juillet de cette<lb/>année, subir une nouvelle dimninution et disparaitre com¬</p>
+        <p rend="labelled"><lb/>sidérables, les cours se sont maintenus avec la plus<lb/>grande fermeté; mais les transactions sont généralement</p>
+        <p ana="#zabanshenas_yor_0.7"><lb/>marqués: Brésil lavé, 234 f. à 278 f.; non lavé, 214 f. à<lb/>242 6.; Halti, 238 f. à 226 f.; Costa-Rica, 245 f. à 260f.;<lb/>Ceylan natif et trié, 234 f. à 250 f.; Ceylan plantation,<lb/>260 f. à 295 f.; Java, façon Demerari, 280 f. à 290 f.;</p>
+        <p><lb/>bon de 300 f. à 310 f.; Ceylan matif, 218 f. à 250 f.;<lb/>Ceytan plantation, 285 f. à 300 f.; Java, 265 C. à 300 f.<lb/>Padang, 254 f. à 260 f.; Hafti, 212 f. à 250 f.; Bordeaux<lb/>tient les Santiago à 291 f., les Guayra à 271 f., les Costa¬<lb/>Rica à 267 f., les Java à 265 f., les Padang à 242 f. 50,</p>
+        <p rend="labelled"><lb/>lière. On cote cette semaine la vente de 49 llerçons Caro¬<lb/>line à 29 f.50; 1,700 sacs Bengale de 10 f. 75 à 11 f. 25,<lb/>140 balles Rangoon travaillé à 14 f. 75, et 110 sacs Java<lb/>travaillé à 18 f. 50, à Pacquitté. A Marseille, on a vendu</p>
+        <p rend="labelled"><lb/>46 f. les 50 kil., — quelques lots insignidanis en cassées<lb/>amères à 67 f. 25 et 68 f. — Quant aux douces, elles<lb/>restent offertes à ces derniers prix. La floraison des aman¬<lb/>diers a eu licu par un temps à soubait, et les apparences</p>
+        <p rend="labelled"><lb/>grés, les 100 kil., 17 f.; id. 53 degrés, 15 f. 50. Poudre<lb/>d'os, les 100 kil., 9 à 10 f. Plâtre, 3 f. 75. Goano du<lb/>Pérou à la Villette, id. 32 à 33 f. Phosphate de chaux,<lb/>les 100 kil., 6 f. Nitrate de soude brut, les 100 kil.,<lb/>48 f.; id. de potasse, id. 90 à 102. Sulfate d'ammonia-</p>
+        <p rend="labelled"><lb/>100 kil., 28 à 30 f.; id. ordinaire, 26 à 27 f. Fécule verte,<lb/>14 à 15 f. Amidon de Paris, 68 à 72 f.; id. de province,</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>sont calmes, et on reste tranquille en présence d'un ave-<lb/>nir incertain. Le peu de demandes qui existe sont pour<lb/>les racines dont les prix par suite sont plus fermes que<lb/>ceux des poudres.— 37 à 37 f. 50 racines rosés, 47 3</p>
+        <p rend="labelled"><lb/>pendant les qualités supérieures deviennent rares; eu<lb/>revanche, les communes sont abondantes. On cole : Ga.<lb/>tinais ordinaires, 150 à 155 f. les 100 kilogr.; fins, 160<lb/>à 175 f.; dito, 180 à 190 f.; miel de pays et de Picar<lb/>die, 130 à 140 f.; miel d'Argence, 130 à 180 f., selon</p>
+        <p><lb/>soffisants, achète peu et à des prix très-bas. Il a prix<lb/>quelques miels de pays de 110 ̀ 115 fr. les 100 kilogr.</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>qu'ils ont acquise. On les cote de 78 à 80 f. en gros fûts,<lb/>et 83 à 85 f. en pelits fûts; miels rouges de Normandie<lb/>85 f. les 100 kil.; à Bordeaux, miel des Landes, 70 f. les</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>cote les pures, de 500 4̀ 505 f. les 100 kilos, hors bar-<lb/>rières; les cires blanches à 575 f. Les ruches sont encore<lb/>peu demandées. En Normandie, on eût cédé quelques<lb/>unes à 15 fr. Les premières fleurs apparaissent dans le</p>
+        <p rend="labelled"><lb/>nord, la brasserie a cessé ses achats, qui n'ont pas été<lb/>très-importants cette année. A Bousies, les 50 kilos se<lb/>traitent à 100 fr. En Belgique, Alost est ossez animé,<lb/>mais Poperinghe est colme. Les cultivateurs n'offrent que<lb/>très peu. ce qui les rend maîtres de la situation. Prix,</p>
+        <p rend="labelled"><lb/>rentes ne soni pas ac<lb/>lives, mais les prix se maintiennent fermes. Les trèfles<lb/><lb/>violets, ter choix, se traitent de 142 à 147 f. les 100<lb/>kilos; les ordinaires, de 135 à 140 f. La vesce vaut de as<lb/>à 4à f. l'hect. — Comme les besoins des cultivateurs sone<lb/>pressants, à cause de la sécheresse de l'année dernière,<lb/>qui a fait manquer les prairies artificielles, on se rejette<lb/>sur le sainfoin, moins cher que les antres graines. Cet</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>térébeothine, 90 f.; résine, tre qualité, 9 f.; résine,<lb/>2cq., 8 f.50; brai en barriques, 10 f.; goudron fin, la<lb/>barrique, 40 f.; dito commun, 34 f. les 100 kllogr., fut</p>
+        <p rend="labelled"><lb/>le kil., 1 f.70 a 1 f. 90, métis, 2 (,2 f.20; mérinos, 2f<lb/>20,2 f.50; agneaux communs, 21. 10,2 f. 30; métis, 2f.<lb/>35,3 f.; mérinos, 3(., 3 f. 20; lavée à dos, commune<lb/>3 f. 60, 3 6. 80; 2*, a f. 75,5 f. 25; 1°, 5 f. 40,5 f. 60;<lb/>agneaux 2e, 3 f. 40,3 f. 80; 1e 4̀ f. 75, 5 f. 25; la né<lb/>noire, 4 f.,5 f.; lavée à chaud 3e, A f.50, 5 f.;2. 5 f. 75,<lb/>6 f.; 1re, 6 (.50,7 C.; prime, 8 f., 9 f.; agneaux communs<lb/>1r, 6 f. 75,7 f. 50; écouailles communes, 3 f.50, à f.;</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>tenteurs d'Etampes et d'Orléans à vendre. Les sorte¬<lb/>fines se sont traitées sur le pied de 8 f. 25 le kilo, lavées<lb/>̀ fond. Les mérnes sortes araicat, au comencement de</p>
+        <figure type="table"/>
+      </div>
+    </body>
+  </text>
+</TEI>

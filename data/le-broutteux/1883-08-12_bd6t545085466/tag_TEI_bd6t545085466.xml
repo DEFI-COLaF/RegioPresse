@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545085466</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1883-08-12">1883</date>
+          <idno type="ARK">bd6t545085466</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545085466</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_cors-1241_0.8"><catDesc>Langue « cors-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Numéro 55. (2me ANNÉE).</fw>
+        <fw type="runningTitle" ana="#zabanshenas_fr_0.7"><lb/>ABON<lb/>payables d'avance<lb/>3mois frJ-50<lb/>6<lb/>Etranger. port en sus.</fw>
+        <ab><milestone unit="column" n="2"/><lb/>Un Numéro: omes</ab>
+        <ab><milestone unit="column" n="3"/><lb/>DIMANCHE 12 AOUT 1883.</ab>
+        <figure type="decoration"/>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Hy a des betises<lb/>qu'ua homme d'esprit<lb/>acheterait„<lb/>MOISENON<lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="styled"><lb/>Administration : FRERE-GLORIEUX, Imprimeur, rue de Lille, 20. — Rédaction : Jules WATTEEUW, Grand'Place, 20</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <head ana="#swadesh-fr_poit-1241_0.7"><lb/>L' Z'EAUX D' LA LYS</head>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>a juste vingt-ans, cheull' semaine,<lb/>qu' les deux villes de Roubaix et Tour¬<lb/><lb/>coing y ont inauguré l' distribution des<lb/>aux de la Lys, 15 Aout 1883.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>L' samedi, in Te Deum solennel étot<lb/>tchanté et l' bénédiction des eaux avot<lb/>lieu: à Roubaix pa M. Maës doyen de<lb/>St-Martin et à Tourcoing pa M. Philippe<lb/>vicaire général; tous les deux, y ont rindu<lb/>nommage à les magistrats et à l’ingénieur<lb/>Directeur qui avot su m' ner à bonne fin<lb/>inne parelle interprise.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>L' lindemain, diminche, a tros heures<lb/>après-dîner, y a pu d' chinquante sociétés<lb/>d' musique et d' Pompis qui ont été pas¬<lb/><lb/><lb/>sées in ervue. Les musiques s' sont in<lb/>d'allés jeuer au festival de Roubaix, sus<lb/>des kiosques établis à les plaches Saint-<lb/><lb/>Martin, Noter-Dame et la Liberté. Adan,<lb/>'musique des Guides de Belgique s’a fait<lb/>applaudir à tout briji vin les gardins d’M.<lb/>Mimerel; malhurusemint, y a tellement<lb/>tché d' l'eu qu' tus les gins y ont été for-<lb/>chis d' courir invo avant la fin du Con¬<lb/>cert. In aro dit qu'ch' étot l'fête des<lb/>eaux d' tus côtés; l'beau carrousel qui,<lb/>devot avoirlieu à Tourco, y a été impêchi<lb/>égalemint pa l' pleuffe.</p>
+        <p><lb/>L'même jour, Diminche, y avot in tir<lb/>à la cibe installé inter les deux villes; les<lb/>Pompis se n' d'ont donné tout leu seu.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>In outre de cha, y avot des grands Tirs<lb/>à l’ perche, à Roubaix, à Tourco, in tir<lb/>au fusil à les francs tireurs, et des jeux<lb/>populaires vin tous les quartis.</p>
+        <p><lb/>L' mardi, avot lieu à Tourco, l' pose de<lb/>premire pirre du monumint commémo-</p>
+        <p><lb/>ratif de l' batalle de Tourco in 1794.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>L' Préfet, l' conseiller d'état, l' maire<lb/>deeane, autorités, l' musique benfait.<lb/>mulicipale, l' z'Orphéonisses Criks-Sicks,<lb/>etc. étottent présints. L' maire de Tourco<lb/>étant malade, à sin lit, y a été rimplachi<lb/>par M. Jules Leblanc, adjoint, qui a fait<lb/>in discours que M. L' Préfet y a répondu.<lb/>L' même jour, l' décoRaion d' la légion<lb/>d' honneur étot ermise à MM. Roussel<lb/>Defontaine maire de Tourco et M. Ernoult<lb/>Bayard maire de Roubaix.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Les courses d' Roubaix, y ont eu lieu<lb/>malgré l' méchant temps qui a fait et<lb/>l'Diminche suvant 23, les sociétés d’chant<lb/><lb/>v’nues au concours, faijeottent l’défilé sus<lb/>l' grand marché d' Tourco, par devant<lb/>l' jet d’eau qui inveyo inne gerbe à inne<lb/>hauteur extraordinaire... et l' concours a<lb/>queminchi.</p>
+        <p><lb/>L' z'amateurs de musique s'rappell'tent<lb/>acor c’ beau concours, du qu’in a vu des<lb/>sociétés belges comme Bruges et Ixelles<lb/>s' disputer l' premi prix.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Infin, l' souvenir d' ches bellés fêtes est<lb/>resté vin l’mémoire d’tous les ceux qui y<lb/>ont assisté. Mais aussi, in fêtot l’inaugu-<lb/>ration d’in système appelé à rinde les pus<lb/>grands serviches à l’industrie d' Roubaix<lb/>et d' Tourco.</p>
+        <p><lb/>Tchan qu'in busi, qu'a l'époque, tous<lb/>l' z’industriels étottent forchis d’faire des<lb/>puches artisiens, vin leu majon, qu' cha<lb/>leu couto des prix fous et qui arrivo, acor<lb/>des momints, qui follot arrêter faute d'eau,<lb/>ou ben d’accidint! Au jour d’aujord’hu,<lb/>sti qui veut monter in établissemint, ou<lb/>ben l' petit maîte qui a b'son d' l'eu pour<lb/>aliminter s’machine, y n’a pus à s’otchuper<lb/>d' rin; y a tout chin qui li faut sous la<lb/>main. In peut dire, que sans cha, Tourco<lb/>n'aro ni peignages ni grands établisse-<lb/>mints du même genre.</p>
+        <p><lb/>Vin des villes industrielles, comme<lb/>Roubaix et Tourco, ch'étot in véritable<lb/>Si cha n'a po été sans misère, que ceux<lb/>qui z’avottent résolu l’projet n’dont v’nu<lb/>à bout, y faut voir aujord’hu tcheu beaux<lb/>résultats! L'établissemint, d’abord dirigé<lb/>par M. Varennes, M. Rynckieviez, et au-<lb/>jord’hu pa M. Binet, compte 741 abonnés:<lb/>464 pou Roubaix et 276 à Tourco. L'cana-<lb/>lisation qui étot d’ 30 kilomètres in 1864,<lb/>est euch' teur de 70 kilom. L’consomma-<lb/>tion qui étot, adan, d’4000 m. cubes par<lb/>jour, est actuellemint d'18000 m. cubes.</p>
+        <p><lb/>Les bénéfices net, en 1882, éttottent<lb/>d’ 149,811,86.</p>
+        <p><lb/>Wetti, tcheu beau résultats! po seule-<lb/>mint au pont d' vue des doupes, mais des<lb/>serviches rindus.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Aussi, faut vir l'bel établissemint ins-<lb/>tallé à Bousbecques! les 3 machines,<lb/>Louise, Eugénie, Cóline, qui fournittent<lb/>par jour, 14,186 m. cubes industriels.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Infin, l’organisation, l' surveillance qui<lb/>règne vin l'serviche des Eaux, fait l'pus<lb/>grand honneur à sin Directeur, M. Binet.</p>
+        <p><lb/>Tchan qu’a les réservoirs, que tous les<lb/>gins admirent, y n’ont qu’un seul défaut<lb/>ch’est d’ête trop p'tits; y n' peuttent con-<lb/>tenir qu' 2000 m. cubes, tandis qui faut<lb/>in distribuer 10,000 par jour! au derni<lb/>accidint qui a arrivé, tchan qui a in greu<lb/>tuyeu qui a sauté, si l' pompe à vapeur<lb/>des pompis n’arot nin v'nu pour aspirer<lb/>l'eau et permette à l'z’ouvris d'réparer l'ac-<lb/>cidint, l'z’établissemints arottent du arrêter<lb/>pindant 2 jours! et cha, faute de provi¬<lb/>sion d’eau vin les réservoirs, trop p'tits.</p>
+        <p><lb/>Infin, ch'est inne chose facile à réparer,<lb/>mais chin qu’in n' dot po oblii, ch'est les<lb/>noms des gins qui z’ont rindu in parel<lb/>serviche à leu pays, ch'est l' conseil muli-<lb/>cipal de l'époque, qui, in créant d' z'éta-<lb/>blissemints comme l' z’eaux d' la Lys, et<lb/>l' gaz, volot faire profiter la ville, avane<lb/><lb/>l'z'actionnaires d'n'importe tcheull'société</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <head><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL</head>
+        <ab><lb/>DU BROUTTEUX.</ab>
+        <p rend="styled"><lb/>Agence à vaques</p>
+        <figure/>
+        <p rend="styled"><lb/>Paris, 8 Août 1885.</p>
+        <p><lb/>Un savant a découvert un remède radi-<lb/>cal contre l'invasion du choléra ; au fur et<lb/>à mesure qu’une province serait atteinte,<lb/>il la ferait disparaître au moyen de la<lb/>Dynamite.</p>
+        <p><lb/>L'académie lui décerne le prix Montyon<lb/>breveté sans garantie du gouvernement.</p>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>Maddvinte.<lb/>étrangère. Aussi, in extrait de la conven-<lb/>tion d' 1859, qu' Monci Binet cite vin sin<lb/><lb/>rapport d'1882, dit : en créant le service<lb/>municipal des eaux, les conseillers ont<lb/><lb/><lb/>fait œuvre de sagesse, ils voulaient « évi¬<lb/>ter toute spéculation, toute antagonismo<lb/>entre une société cherchant à tirer le meil-<lb/>leur parti possible des fonds engagés, et<lb/>deux villes industrielles ayant besoin d'ob-<lb/>tenir l'eau au plus bas prix; ils réser-<lb/>vaient aux consommateurs tout le bénéfice<lb/>qu’auraient fait les actionnaires d'une<lb/>concession privilégiée; ils n'avaient au-<lb/>cun but de spéculation et désiraient sauve-<lb/>garder les intérêts de la caisse municipale.</ab>
+        <p><lb/>Aussi, honneur aux magistrats!</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Honneur, surtout, à M. Jules Leblanc<lb/>l' promoteur d' cheull' belle interprise;<lb/>non-seulemint sin passage, comme adjont,<lb/>à l’administration, a laichi sin nom vin<lb/>les archives de la ville comme in bon<lb/>souvenir, mais l' serviche qui a rindu à<lb/>l'Industrie, li a fait mériter l'erconnais-<lb/>sance d' tous ses concitoyens.</p>
+        <ab><lb/>JULES WATTEEUW.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <ab><milestone unit="column" n="1"/><lb/>RIGAUBERT</ab>
+        <ab type="head"><lb/>M. FADASSE</ab>
+        <ab type="head"><lb/>IN VOYACHE A PARIS.</ab>
+        <ab type="head"><lb/>Souvenir de l'Exposition.</ab>
+        <p rend="labelled"><lb/>(Suite).</p>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <ab type="head"><lb/>Comment vous appelez-vous?</ab>
+        <p><lb/>Rigaubert.</p>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <p><lb/>Et puis?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <ab type="head" ana="#swadesh-fr_pica-1241_0.7"><lb/>Et pus ch’est tut... Tin! danisse.</ab>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <p><lb/>Je ne saisis pas bien... .'où venez-vous?</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>D' Tourco... si j’aros busii in jeu essin,<lb/>po d' dangis, j'aros pus cha rester à<lb/>m' majon.</p>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Qu'est-ce qu'il raconte donc? quel est<lb/>ce langage?.... Je ne comprends absolu-<lb/>ment rien, faites entrer l'individu qui l'ac- braire comme in afant!<lb/>compagnait, peut-être me fera-t-il com-<lb/>prendre..... in fait rintrer M. Fadasse.</p>
+        <p><lb/>Monsieur le Magistrat :</p>
+        <p><lb/>Je saisis avec empressement cette<lb/><lb/>occasion, pour vous témoigner toute la<lb/>répugnance que j’éprouve en me voyant<lb/>devant vous, comme le plus ignoble des<lb/>scélérats! Mais, d’un autre côté, je ne vous<lb/>cacherai pas non plus, l’émotion qui m’en¬<lb/>vahit, car, comme professeur de langues<lb/>étrangères, nous ne sommes pas de ceux<lb/>qui dans les circonstances telles que celles<lb/>ou nous sommes momentanément placés,<lb/>croiraient devoir exercer sur l’opinion de<lb/>leurs concitoyens une influence par trop<lb/>décisive.</p>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Permettez Monsieur..... Permettez, ne<lb/>vous étendez pas davantage sur ce sujet;<lb/>ce n'est pas ce qui nous préoccupe en ce<lb/>moment.....</p>
+        <ab type="head"><lb/>M. FADASSE</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>C'est pour nous un droit, nous irons<lb/>plus loin, c’est un devoir de nous abste-<lb/>nir en pareille occurence et nous n’ap-<lb/>prendrons rien à personne, en disant avec<lb/>Marcus Tulipus Ciceron, qu’il est des<lb/>temps intertains ou une réserve prudente<lb/>est plus fertile en résultats fructueux<lb/>qu’une agressive témérité....</p>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <p><lb/>Permettez Monsieur.... vous n'êtes pas<lb/>ici pour vous moquer de la justice.... Je<lb/>vous préviens que si vous continuez sur<lb/>ce ton, je vous ferai mettre au violon....<lb/>Comment vous appelez-vous?</p>
+        <ab type="head"><lb/>M. FADASSE.</ab>
+        <p><lb/>Antonius Fadasse de Régalamo, prési-<lb/>dent de la société des langues étrangères,<lb/>trésorier du comité de surveillance des<lb/>intérêts locaux, secrétaire archiviste du<lb/>comité de disinfection publique, corres-<lb/>pondant de la société des vidanges locali¬<lb/>sées, délégué cantonal de la chambre<lb/>synagogue, commissaire de..... (on frappe<lb/>à la porte).</p>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <p><lb/>Entrez.</p>
+        <ab type="head"><lb/>UN AGENT</ab>
+        <p><lb/>M. le Commissaire.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Nous avons mis la main sur le type<lb/><lb/>qui a mené au restaurant l’individu-ci pré¬<lb/>sent.... il a témoigné le désir de venir<lb/>jusqu’au Poste pour s'expliquer.</p>
+        <ab type="head"><lb/>LE COMMISSAIRE</ab>
+        <p><lb/>Faites entrer.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Evarisse rinte avec l' pantalon d'Rigau¬<lb/>bert sous l' bras.</p>
+        <ab type="head"><lb/>RIGAUBERT</ab>
+        <p><lb/>Evarisse !... min cousin !... m'maronne!<lb/>mes doupes, tcheu bonheur! ben vite<lb/>Evarisse, condus mo ben vite à l’estation<lb/>du qu'min d' fer, pour l'amor de Di!....<lb/>que j' min voiche ben vite à Tourco,<lb/>j' n’ai nin invie d' laichi mes oches à<lb/>Paris... tcheu crox!... tcheu punition !...<lb/>tcheu belle exposition! J' sins que j' vas</p>
+        <ab><lb/>A suivre.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.5">
+        <head><lb/>VIEUX DICTONS TOURQUENNOIS</head>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Du corps déchind les branques.</p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Y pleut ichi comme la val.</p>
+        <figure type="decoration"/>
+        <p><lb/>Y grandit acor; s' tête ill' passe ses<lb/>ch'veux.</p>
+        <ab><lb/>A suivre.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>BROUETTE LOCALE.</p>
+        <p><lb/>In a perdu: in porte-monnaie in tchur rouge,<lb/>in tchin blanc, deux bracelets in or, in porte¬<lb/>monnaie noir, in pardessus et in porte-monnaie.</p>
+        <p><lb/>Y a in Monci, qui avot perdu in byet d' bar<lb/>que d' chinquante francs, in vudant du bureu<lb/>des postes. Hureusemint, qu'in brave homme<lb/>lommé Gilbert, employé au télégraphe, l'a<lb/>trouvé; l' Monci n'étot po aćor à s' majon que<lb/>l' byet li étot rindu; cha, ch'est ben, Gilbert.</p>
+        <p><lb/>In a treuvé : in liche noirte qu’il a acore se<lb/>dints d' lait, et tros boulis vin les rucheux.</p>
+        <p ana="#zabanshenas_wln_0.6"><lb/>In a vole : inne brouette et un capeu montant.</p>
+        <p ana="#zabanshenas_cors-1241_0.8"><lb/>In a perdu in paraplu à l'Egliche Noter¬<lb/>Dame.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.9"><lb/>Bonne récompinse à tchi qui l' rapportera<lb/>l' majon du Broutteux.</p>
+        <p><lb/>In sarot dire, tchan qu'in a bu inne paire de<lb/>chopes, tcheu tous drôles d'idées qui pass'tent<lb/>vin l' tête des gins?</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Mardi, à douze heures in nut, deux vis gar¬<lb/>chons y ont parié d' s'in d’aller tous les deux<lb/>à Mouscron pou faire au pus vite... à sti qui<lb/>arot été butchi l' premi à l' porte du pavillon.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Y sont invo, tous les deux, l'in d'in côté l'aute<lb/>de l'aute, inveuc chaquin deux temons, et....<lb/>in n' d'a pus intindu parler.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8"><lb/>Du diable qui trottent ben?</p>
+        <p><lb/>In a treuvé, sus l'champ d'foire, in andivida<lb/>la mitan mort! In pinsot qu' ch'étot d'avoie<lb/>avalé des grinques, po ad'tut, in s'a aperçut<lb/>qui étot comme étouffé, in a frotté sus sin vinte<lb/>et tout d'inne in cœeup c' l'homme a fait in sou<lb/>pir comme in cœup d'canon et y a pu parler<lb/>inne mioche. Y a dit, qu'avot mingi d' treup?<lb/>s' n'idée, qu'y pinsot; y avot fait l' pari d'ming»<lb/>pou 6 sus d' peun' terres tous, boulants, 12 sus<lb/><lb/>d' pâté, 6 pains français, 12 omnibus, in quar¬<lb/>teron d'œufs et inne tcheuche de pain d'épiche<lb/>d' vingt sus pou sin dessert ! y dit qui l'a fait!</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>Ch'est beut ête pou cha, qui a été si malade,<lb/>ene</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.8"><lb/>In dit que l'choléra y est sus la terre, et<lb/>qu' pou n' po l'attraper y n' faut po n'd'avoit.<lb/>peur. Y a inne métchenne de Tourco, qu'ill<lb/>n'a po eu peur d'avoir l' choléra, mais il a fait<lb/>les sennes de l'avoir, chin qui a fait peur<lb/>P'z'autes.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>V'la cheull'fille qu'ill'se met à sin lit, in<lb/>dijant qu'ill' a du ma à sin vinte, qu'ill' n'est<lb/>po ben.</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>Comme ill' est vin inne majon d'braffes gins.<lb/>y l'ont ben sogni et même, pindant l'nut )<lb/>l'ont véillé, et tout, si ben que l'indemain aut<lb/>matin in va tcheur l' médechin.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Stichi arriffe, y wette cheull' fille et y s' me<lb/>à rire. in li-même, y déchind et y dit à l'patronne<lb/>Vous n' savez po quoqu'ill' a vou métchenne<lb/>Non Monsieur le docteur, est-ce grave? qu'est</p>
+      </div>
+    </body>
+  </text>
+</TEI>

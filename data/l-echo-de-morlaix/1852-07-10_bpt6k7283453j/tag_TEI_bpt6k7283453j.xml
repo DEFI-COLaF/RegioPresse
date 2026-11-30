@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283453j</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1852-07-10">1852</date>
+          <idno type="ARK">bpt6k7283453j</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283453j</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lat_0.8"><catDesc>Langue « lat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_yor_0.7"><catDesc>Langue « yor » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>QUATORZIEME ANNÉE. — N 28</fw>
+        <note type="handwritten"><lb/>2. Sous Préfocture SAMEDI 10 UXXx852.</note>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE D'ANNONCES.</p>
+        <ab><milestone unit="column" n="1"/><lb/>) Ce J Ter. Mnencrs judleiaires, administratises, commereiales. Uetéraires, industrielles,</ab>
+        <ab ana="#zabanshenas_lat_0.8"><lb/>azrirolen, et tes Acis disera.</ab>
+        <ab><lb/>L'Eehe paral le<lb/>daivent ette adresces franco.<lb/>Satre-ftame des-Pietoire<lb/>les Lubraites et ehes</ab>
+        <ab ana="#zabanshenas_viva-1235_0.6"><milestone unit="column" n="3"/><lb/>s e agen<lb/>un les annences pour netre joutnal à Paris, rue<lb/>au: dans les departements, ehes</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <ab><lb/>Guffanti-Breton Albert, imprimeur, à Quimperlé.<lb/>L'Iris, capitaine Maillard, arrivé à Fécamp le 21</ab>
+        <ab type="head"><lb/>AVIS ET PAITS DIVERS.</ab>
+        <p rend="labelled"><lb/>Les régates de Mortaix auront lieu le dimanche<lb/>29 août prochain.</p>
+        <p><lb/>S'adreser. pour sonscrire, chez M. Mahé fils, rue<lb/>de Paris, et au concierge du théâtre.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/> Laste des Jurés désignes par le sort pour la troi¬<lb/>sième session des axxisex du Finistère, qui s'ouvrira le<lb/>19 Juittet 1832, sous la présidence de M. Beschu de<lb/>Champsavain, conseiller en la cour d'appel de Rennes.</p>
+        <ab type="head"><lb/>Jurés titelairen.</ab>
+        <lg>
+          <l><lb/>Gauguet (Laurent), propriètaire, á Brest.</l>
+          <l><lb/>Prouff (Jean-Marie), cultivateur, à Loemelard.</l>
+          <l><lb/>Kerouanton (Jean-Marie), cultivateur, à Saint-Pierre.</l>
+          <l><lb/>Le Quèan (Jean-Louis), entrepreneur, à Châteaulin.</l>
+          <l><lb/>Kersauson (Louis), propriètaire, à Plonèzoch.</l>
+          <l><lb/>Kergos (François, proprietaire, à Quimper.</l>
+          <l><lb/>Cardialaguet (Auguste). patissier, à Pont lAbbè.</l>
+        </lg>
+        <p><lb/>Deverre (Pierre Adolphe lacques), propriètaire, à</p>
+        <p><lb/>Le Vot (Prosper), bibliothécaire de la marine, à Brest.<lb/>Robert (Richard-Frédèrie), libraire, à Brest.<lb/>Normand (Gustave), secrétaire de la mairie, à Brest,<lb/>Florinier (Joseph-Marie, entreposeur, à Morlaix.<lb/>Pennele (de Camille, propriétaire, a Saint-Martin-</p>
+        <lg ana="#zabanshenas_yor_0.7">
+          <l><lb/>des-Champs.</l>
+          <l><lb/>Rodellee-Daporzie (Antoine). propriétaire, à S1. Pol.</l>
+          <l><lb/>Rodellee-Duporzie (Maurice), propr.. à Lanneufrel.</l>
+          <l><lb/>Petiton Raymond-François, commis de marine, à Brest.</l>
+          <l><lb/>Fichou Jean), expert, à Sizun.</l>
+          <l><lb/>Duplessix-Parseau, propriétaire, à Plounéventer.</l>
+          <l><lb/>Pouchin (Pierre), propriètaire, a Brest.</l>
+        </lg>
+        <lg>
+          <l><lb/>Joncourt (Jean-René). tonnelier, à Morlaix.</l>
+          <l><lb/>Saouper Hlervé, cultivateur, à Ploujean.</l>
+          <l><lb/>Jamain Jacques-Marie, charpentier, a Prest.</l>
+          <l><lb/>Labbe Dubourquet Charles, propriètaire, à Morlaix.</l>
+          <l><lb/>Loyer Thomas, négociant, à Brest.</l>
+          <l><lb/>Hamon Jean-Marie, maire, à Taule.</l>
+          <l><lb/>Derrien Yies-Marie), notalre. à Commana.</l>
+          <l><lb/>Prost Pierre Marie, bonlanger, à Landerneau.</l>
+          <l><lb/>Halléguen (Théodore), avoué, à Châteaulin.</l>
+          <l><lb/>Courvennee (Yves), chapelier, à Saint-Renan.</l>
+          <l><lb/>Le Bras (Allain), cullivateur, à Locmelard.</l>
+          <l><lb/>Malinge (Armel, commerçant, à Quimper.</l>
+          <l><lb/>Tanguy (Yves), cultirateur, à Plouvorn.</l>
+          <l><lb/>Kerloch Henri-Charles, négociant, à Quimper.</l>
+          <l><lb/>Briant Jacques, capitaine retraitè, a Irest.</l>
+          <l><lb/>Duplessix (Louis-Marie), proprietaire, à St. Fregant.</l>
+        </lg>
+        <ab type="head"><lb/>Jurés suppléants.</ab>
+        <lg>
+          <l><lb/>Teurtroy (Guillaume, contelier, à Quimper.</l>
+          <l><lb/>Bernard (Théodore), modiste, à Quimper.</l>
+          <l><lb/>Bollorè Louis). régent, à Quimper.</l>
+          <l><lb/>haridon (Antoine), marchand, à Quimper.</l>
+          <l><lb/>Pirion (Jean-Raptiste), receveur de l'octroi, à Quimper.</l>
+          <l><lb/>Monton (Camille), docteur-medecin, à Quimper.</l>
+        </lg>
+        <p rend="labelled"><lb/>- Les jeunes gens de la classe de 1831 sont prève-<lb/>nus que les devancements d'appel sont autorisés. Ceux<lb/>d'entre eux qui désirent proliter de celle autorisation<lb/>peuvent se rendre à Quimper, devant le capitaine de<lb/>recrutement, pour recevoir une destination.</p>
+        <p rend="labelled"><lb/>– Sons croyons devoir rappeler aux familles des<lb/>candidats qui doirent concourir pour lobtention des<lb/>bourses nationales dans les lyeèes, que le concours<lb/>s'ouvrira le 11 de ce mois, á huit heures du matin,<lb/>à l'Hôtel de la Préfecture, à Quimper.</p>
+        <p rend="labelled"><lb/>Par décision du 29 juin 1852, le ministre secré-<lb/>taire d'Etat de la marine et des colonies a accordè des<lb/>récompenses pour fails de sauvelage. Nous inscrivons<lb/>les noms qui appartiennent à la Bretagne:<lb/>Rival François, invalide pensionné. inserit à S1. Malo:<lb/>Crapin (Théodore Laurent), ouvrier charpentier à Brest;<lb/>Le Gall (François), matelot des donanes à Brest;<lb/>Le Bras Gabriel, sous-patron des douanes au Pouldue;<lb/>Carré (Jean-Marie), matelot, inserit à Dinan;<lb/>Quinette (Michel), patron, inscrit à Granville;<lb/>Crechdu (Hersé), matelot au cabotage, inscrit à Morlaix.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>— La foudre a frappè plusicurs points de la com¬<lb/>mune de Lambèzellee, mais elle n'a atteint personne.</p>
+        <p><lb/>Elle a laissè, rue Keravel no 12, des traces effrayantes<lb/>de son passage. Tombèe par la cheminée, le feu a suc-<lb/>cessivement parcouru les quaire étages de la maison,<lb/>pour sortir par la porte des ateliers de M. Graveran.<lb/>Dans lous les appartements il a fait de grands ravages.<lb/>Tous les objels places sur les cheminées ont étè litté¬<lb/>ralement broy es. Les fablettes des cheminées sont elles.<lb/>mémes fortement endommagèes. Le fluide électrique<lb/>parait s'étendre au troisième en deux courants, car<lb/>deux lignes parfaitement distinctes courent des deux<lb/>cotes du trumeau de la cheminèe. Une large pierre<lb/>du Conquet formant le foyer du second a été enlevée<lb/>et dèplacèe. Dans les étages supérieurs personne n'a<lb/>fété blese. Au premier, Mm Caron a reçu à la téte<lb/>un projectile lancè par la ſondre. La blessure est assez<lb/>grave. Au rez-de-chaussée, un ouvrier a couru de<lb/>grands dangers. Il a étè renversé. Un apprenti est resté<lb/>terrisié, sans cependant avoir reçu directement le</p>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>8<lb/>e<lb/><lb/><fw type="digitisation-artefact"><lb/>ource gallica..f/Bibliotèque nationale dee</fw><lb/>de cette loi. que les bases générales qu'elle établit<lb/>pour Porganisation des comices sont iusuffisantes<lb/>pour les faire marcher vers le progrès mieux qu'ils<lb/>ne l'ont fait jusqu'à présent, et qu'il est indispensable<lb/><lb/>qu'une action, nous ne dirons pas coercitive, mais,<lb/>administrative, supplée a cette insuffisance.</ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.6">
+        <p><lb/>Mais, nous dira-t-on, comment, sinon forcer, du<lb/>moins décider des agriculteurs, qui sont des hommes<lb/>Aibres et indépendants dans leur industrie, a se réunir<lb/>à jour fixe, à s'occuper en commun des intérêts de<lb/>cette industrie et à répondre catégoriquement aux de-<lb/>mandes faites par l'autorité ?</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>A cela nous répondrons que puisque c'est le vau de la<lb/>loi précitèe, il faut que l'administration locale s'occupe<lb/>de le réaliser, et elle en aura les moyens si elle est<lb/>armée d'un complèment à cette loi dont la teneur suit:</p>
+        <p><lb/>1o Dans chaque canton rural ou réunion de cantons<lb/>où l'administration dèpartementale aura jugè à propos<lb/>de constituer un comice agricole, les maires et adjoints<lb/>de toutes les communes de cette agglomération feront<lb/>de droit partie du comice, savoir : le maire de la<lb/>commune où le comice tiendra ses séances, comme<lb/>président honoraire, avec voix délibérative et droit de<lb/>présider; les autres maires et tous les adjoints, comme<lb/>membres titulaires, avec voix délibérative s'ils paient<lb/>la cotisation annuelle, et avec voix consultative seu-<lb/>lement s'ils ne la paient pas ou s'ils ne sont pas agri-<lb/>culteurs praticiens;</p>
+        <p><lb/>2 Il y aura tous les trois mois (un dimanche à<lb/>l'issue des vépres, une assemblèe genèrale du comice,<lb/>où tous les membres de l'administration prècitèe se-<lb/>ront tenus de se rendre;</p>
+        <p><lb/>3 Les maires et adjoints d'une circonscription de<lb/>comice seront tenus également de se rendre aux<lb/>séances extraordinaires de ce comice, ordonnèes par<lb/>l'administration supèrieure départementale;</p>
+        <p><lb/>1 Il sera fait, pour tous les comices d'un même<lb/>département, un mème règlement, par l'administration<lb/>centrale de ce departement, sur f'avis des chambres<lb/>consultatives agricoles d'arrondissement; néanmoins,<lb/>sur la réclamation d'un comice et pour un intèret lo-<lb/>cal, quelques articles additionnels au réglement gé¬<lb/>nèral pourront être admis, avec l'autorisation du préfet;</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>3o La cotisation, pour être membre d'un comice,<lb/>sera la même pour tous les comices de chaque dépar-<lb/>tement ; néanmoins, s'il plaisait à quelques membres<lb/>d'un comice de s'imposer extraordinairement, cette<lb/>dépense ne serait facultative que pour ceux qui vou-<lb/>draient la faire, et pour un objet que la majorité du<lb/>comice aurait jugé utile à l'agriculture:</p>
+        <p><lb/>6 Les percepteurs des contributions directes seront<lb/>tenus de faire partie du comice de leur résidence, en<lb/>payant la cotisation;</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>7o Un membre de l'administration départementale<lb/>ou un délèguè de cette administration, ou un agro¬<lb/>nome départemental, si on en crée, visitera, au<lb/><lb/>moins une fois par an, chacun des comices du dépar-<lb/>tement, pour y étudier les besoins de l'agriculture,<lb/>faire un rapport sur les travaux des comices et rece-<lb/>voir les réclamations à faire, soit au préfet, soit au<lb/>ministre de l'intérieur, de l'agriculture et du com¬</p>
+        <p><lb/>8 Le garde-champètre d'une des communes de la<lb/>circonscription d'un comice, au choix de ce comice,<lb/>remplira près de celui-ci les fonctions d'huissier, et y<lb/>aura voix consultative.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>En résumé, l'ordonnance ministérielle dont nous<lb/>réclamons l'émission comme complèment de la lo<lb/>nonvelle sur P'organisation de Pagriculture, n'a rien<lb/>dans sa teneur qui soit en opposition avec cette loi;<lb/>son application ne sera ni onèreuse ni trop fatigante<lb/>pour l'administration locale, et elle aura évidemment<lb/>pour résultat d'intèresser cette administration d'une<lb/><lb/>manière plus directe aux besoins et aux progrès de<lb/>l'agriculture locale, et d'assurer que les comices seront<lb/>tonjours dans un état d'activité sans laquelle ils ne<lb/>peuvent rien faire de bien.</p>
+        <p rend="heading"><lb/>3. - Des Societés d' Agriculture de département et<lb/>d'arrondissement.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Depuis que la nouvelle loi sur l'agriculture a donné<lb/>aux comices ruraux une espérance de valeur, et sur-<lb/>tout depuis l'organisation des chambres consultatives<lb/>agricoles d'arrondissement,e</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Bugadiera</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135593m</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Bugadiera : giournal critic e satiric en lingua nissarda ["puis" giournal nassional nissart]</title>
+          <publisher>[s.n.] (Nice)</publisher>
+          <date when="1877-05-06">1877</date>
+          <idno type="ARK">bpt6k8135593m</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135593m</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.1"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_ext_0.3"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.1"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_ita_0.8"><catDesc>Langue « ita » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>6ma Annada — No 79.</fw>
+        <dateline><lb/>Dimeneghe 6 Mai 1877.</dateline>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.1 #zabanshenas_frp_0.1">
+        <figure/>
+        <figure/>
+        <ab><lb/>Siournal</ab>
+        <p rend="dateline"><lb/>Pareisse cada Dimeneghe.</p>
+        <ab><lb/>NICENA AMAZON<lb/>IRRVENTIBUS TVRCIS OCCVRRIT<lb/>EREPTOQUE:<lb/>VEXILLO TRIUMPHUM MERUIT<lb/>MDXLIII</ab>
+        <ab><milestone unit="column" n="1"/><lb/>UN NUMERO 10 SENTIMA</ab>
+        <ab><milestone unit="column" n="2"/><lb/>PER L'ABOUNAMEN E LA REDASSION<lb/>s'adressar Dessenta de la Caserna, No 1.</ab>
+        <figure/>
+        <p><milestone unit="column" n="3"/><lb/>Nassional</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_ext_0.3">
+        <p><lb/>Pareisse cada Dimengua</p>
+        <ab><lb/>Sieu SEGURANA — antica Bugadiera,<lb/>Sieu la terrour — dai Turc e Musulman;<lb/>Viva tougiou — la Nissarda Bandiera;<lb/>E per lu trait — hai la massola en man.</ab>
+        <ab><lb/>UN NUMERO 10 SENTIMA<fw type="digitisation-artefact"><lb/>a/Bièe</fw></ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_ita_0.8">
+        <ab><lb/>«Il signor Risso, naturalista, per adempiers ad</ab>
+        <p rend="heading"><lb/>ANTOINE RISSO</p>
+        <p rend="labelled"><lb/>(suITE)</p>
+        <p><lb/>Autres passages de diverses missives adressées<lb/>notre concitoyen:</p>
+        <p rend="heading"><lb/>Regia Segreteria di Stato per gli Affari<lb/>delInterno.</p>
+        <p rend="dateline"><lb/>Torino, il 24 di Settembre 1831.</p>
+        <p rend="labelled"><lb/>Colla cortese lettera di V. S. Illma, in data<lb/>del 49 corrente, ho ricevuto le due boccette di olio<lb/>di Cajeput da lei estratto costà dal Melacuca li<lb/>narii folia, e che ha avuto la complacenza di tras-<lb/>mettermi. Ho avuto l'onore di offerire una di detto,<lb/>boccette a S. M., la quale si è degnata di gradirla;<lb/>ho fatto passar l'altra al Comitato Medico, perchè<lb/>possa formarne soggetto delle sue meditazioni ed<lb/>osservazioni..</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>Intendenza Generale della Divisione di Nirra.</p>
+        <p rend="styled"><lb/>«Ilustrissimi signori Sindaci de Comuni di<lb/>Tenda e Briga.</p>
+        <p rend="labelled"><lb/>incombenze di superiore incarico va Egli recarsi nei<lb/>territori dei comuni di Tenda e Briga. Ad oggetto<lb/>pertanto che la sua missione riesca di piena soddi-<lb/>sfazione all'autorità, ho l'onore di vivamente rac-<lb/>comandarlo à VV. SS. IlIme, affinché̀, mercè le<lb/>loro cure, e le loro compiacenze, possa Egli com-<lb/>piere facilmente, e mediante tutte quelle notizie<lb/>che egli deve raccogliere, l'oggetto del suo scopo.</p>
+        <p rend="styled"><lb/>Intendenza Generale di Nizza.</p>
+        <p rend="labelled"><lb/>« N'ayant pu avoir l'honneur hier de vous rencon¬<lb/>trer, j'ai celui de vous prévenir que Monseigneur<lb/>l'Evéque de Saint-Jean de Maurienne est infini-<lb/>ment sensible à l'intérêt que vous voulez bien por-<lb/>ter à son Parterre.</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>SOCIÉTÉ LINÉENNE DE PARIS.</p>
+        <p rend="dateline"><lb/>Paris, le 23 décembre 1825.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>.. La Société désirant associer à ses travaux<lb/>tous les hommes qui par leurs talents et leus écrits<lb/>ont ouvert de nouvelles routes aux sciences natu-<lb/>relles, me charge de vous annoncer qu'elle vient<lb/>d'inscrire votre nom parmi ceux de ses correspon-<lb/>dants. Je m'acquitte avec plaisir de cette agréable<lb/>mission.</p>
+        <p rend="labelled"><lb/>DE L'ESCARENE. »</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>«Nous nous flattons tous, que vous ne rejetterez<lb/>point le tribut d'estime et de vénération que cha¬<lb/>cun de nous se plait à vous payer dans cette cir-<lb/>constance, et que vous voudrez bien nous aider de<lb/>vos lumières pour atteindre promptement le but<lb/>que nous proposons. Ce but intéresse tous les amis<lb/>de l'humanité, puisque nous voulons débarasser<lb/>la science des épines dont quelques esprits faux,<lb/>ou trop minutieux, travaillent à l'envelopper.<lb/>« Disciples du Grand Linné, nous voulons hono-<lb/>rer la mémoire des hommes utiles, et comme eux,<lb/>consacrer notro tomps et nos connaissances a bien<lb/>étudier les productions de la nature. Mettre en<lb/>commun les découvertes, c'est créer un foyer de<lb/>lumières dont les rayons, en éclairant la science,<lb/>doivent en accélérer les progrès.</p>
+        <ab><lb/>Li 21 luglio 1832.</ab>
+        <p><lb/> os tatt, a cnceir ns archires de vos<lb/>ouvrages et à orner le plus souvent possible les<lb/>volumes que nous publions chaque année, de vos<lb/>pensées, de vos savantes observations.</p>
+        <quote><lb/>Le Secrétaire perpétuel,</quote>
+        <ab><lb/>«THIEBAUT DE BERNEAUD. »</ab>
+        <p><lb/>Comme il serait trop long d'énumérer ici tous<lb/>les documents authentiques concernant notre<lb/>concitoyen, nous nous résumons. Antoine Risso<lb/>fut nommé:</p>
+        <p><lb/>En 1803, membre de la Société d'Agriculture<lb/>des Alpes-Maritimes; En 4804, demonstrateur<lb/>de botanique aux écoles centrales à Nice ; en<lb/>1806, membre correspondant de l'Académie<lb/>royale de Turin; en 1810, associé correspondant<lb/>de l'Académie italienne ; La méme année, mem-<lb/>bre de l'Acadèmie de Marseille ; en 1844, mem-<lb/>bre correspondant de la société d'Agriculture de<lb/>Turin; en 1814, membre correspondant de l'Aca-<lb/>dèmie de Georgephilles de Florence; en 1815,<lb/>membre honoraire de l'Institut d'Italie; la même<lb/>année, membre de la Société physique et d'his-<lb/>toire naturelle de Genève; en 1816, membre<lb/>étranger de la Société des naturalistes de Ge-<lb/>nève; en 1817, membre de la Société d’Aran;<lb/>en 4818, membre correspondant des sciences<lb/>naturelles de Philadelphie: en 1822, membre de<lb/>la Société Linéenne de Paris; en 1823, membre<lb/>de la Socièté d'histoire naturelle de Paris ; en<lb/>1825, membre correspondant de la Socièté géo¬<lb/><lb/>logique de Londres ; la mè̂me année membre<lb/>correspondant de la Socièté horticulturale de<lb/>Londres ; la même anée, membre de l'académie</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>Le 2 avril 1835.</p>
+        <ab><lb/>«FARNESE. "</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171196w</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1860-06-07">1860</date>
+          <idno type="ARK">bd6t51171196w</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171196w</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_cor_0.7"><catDesc>Langue « cor » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="1"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</ab>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>et aux pensions militaires. Voici le texte de co projet grand concours général et national d'agriculture do<lb/>par les engagés militaires qui sont dans leur quatriòmo fusion de cot établissement avec la Banque de France.<lb/>taires ne soient pas maintenus sous les drapesux après vision, est au camp de Chálons. Les quatre régiments</ab>
+        <p ana="#zabanshenas_frp_0.6"><lb/>remonter à Pékin par le Peio, les forts de Taku<lb/>bouchure de la rivière, ni payer aucune indem-<lb/>coup il est probable que cesi aroguaents seront</p>
+        <p><lb/>loi portant modification des articles 11, 13, 17 et 18<lb/>de la loi du 26 avril 1855, relative à la création d'une<lb/>dotation de l'armée, au rengagement, au remplacement</p>
+        <p rend="labelled"><lb/>« Art. 11. Les rengagements sont d'une durée de deux chines et des produits</p>
+        <p rend="labelled"><lb/>caires qui accomplissent leur soptième année de ser-<lb/>vice, soit dans l'armée active, soit dans la réserve, ou</p>
+        <p rend="labelled"><lb/>de service pourra, en vertu d'un décret impérial, étre<lb/>étendue à tous les militaires indistinetement. La durée<lb/>des rengagements est réglée de manière que les mili¬</p>
+        <p rend="labelled"><lb/>contracté pour une durée de deux à sept ans, dans les<lb/>conditions prescrites par l'articlo 11, et moins de deux</p>
+        <p rend="labelled"><lb/>recrutent pas par la voie des appels. Néanmoins les<lb/>sommes dues à ces derniers ne leur sont payées, en<lb/>tout ou en partie, que sur l'avis du conseil d'adminis-sous les ordres du maréchal Baraguay-d'Hilliers.</p>
+        <p rend="labelled"><lb/>taires réformés ou retraités ; mais ceux de ces militaires<lb/>dont la réforme ou la retraite aurait été prononcée par<lb/>suite de blessures reçues ou d'infirmités contractées<lb/>dans un service commandé, reçoivent la totalité des<lb/>commes qui leur reviennent, en vortu des actes qui les</p>
+        <p rend="labelled"><lb/>et 13 aux engagés volontaires après libération et celles<lb/>attribuées aux remplacoments par voie administrative,<lb/>sissables. En cas de mort, une part de ces sommes,<lb/>proportionnelle à la durée du servico, est dévolue aux</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><lb/>Le corps législatif vient d'être saisi d'un projet de chambre à la cour de cassation, M. Pascalis, conseille<lb/>revue, l'Empereur s'est placó au pied du pavillon de raison pour refuser à la batellerio le droit de libre cir¬<lb/>Elle formait la 3' division du 1e corps d'armée, placé gliger pour faire triompher devant le Corps législatif,</ab>
+        <p rend="dateline"><lb/>contient de nombreuses nomination</p>
+        <p rend="labelled"><lb/>à la même cour, en remplacement de M. Béranger, ad¬</p>
+        <p rend="labelled"><lb/>1860. Les déclarations reçues au ministère font prévoi<lb/>x Article unique. Les articles 11, 15,17 et 18 de la son importance; le palais de l'Industrie est pourvu<lb/>d'annéxes destinées à une partie des animaux, des ma. il y a toujours un écart considérable qui, selon l'éten.</p>
+        <p rend="labelled"><lb/>« Ils ne peuvent être contractés que par les mili¬ remarquable : les actions de la Banque de Savoie, qui<lb/>valaient 1,200 fr., sont montées à 1,700 fr. depuis le vote<lb/>relatif à l'annexion, par suite de la probabilité de la Sensée et de l'écluse d'Iauy, arrivent au canal de Saint</p>
+        <p rend="labelled"><lb/>n La faculté de se rengoger dès la quatrième année Tuiteries, la division Bazaine, arrivée récemment d'Ita-<lb/>lie et composée de deux brigades comprenant quatre<lb/>régiments d'infanterie: les 33, 34., 37 et 78 de ligne.<lb/>Le 19' bataillon de chasseurs à pied, attaché à cette di-<lb/>étaient rangés dans la cour des Tuileries sur quatro<lb/>lignes appuyées à la grille ou aux bâtiments du<lb/>palais. Les drapeaux occupaient le centre. Les trou.<lb/>pes étsient en tenue de campagne. L'Empereur était principe ànos cours d'eau, quand les concessionnaires<lb/>ans après cette libération, donne droit, suivant sa du- accompagné d’un nombreux état-major. Après la<lb/>« Art. 17. Les dispositions de T'artiele 16 sont appli- l'Horloge. Le défilé a eu lieu au cri de vive l'Empereur</p>
+        <p><lb/>opérations et dans les victoires de la campagne d'Italie</p>
+        <p rend="labelled"><lb/>aux journaux du soir confirme la saisie de la brochure<lb/>de M. Prévost-Paradol, et fait connaitre que l'adminis¬<lb/>tration a révoqué un commissaire de police qui, pau<lb/>une violence inqualifiablo, avait fait briser dans la ty-<lb/>pographie de M. Beau, à Saint-Germain, les formes<lb/>dédommager de n'avoir pas trouvé les exemplaires qu'i<lb/> Art. 18. Les sommes attribuées par les articles 12 venait saisir. On assure que M. Prévost-Paradol aurait<lb/>offert sa démission de rédacteur de la Presse à M. Solar<lb/>craignant de faire partager à cette feuille la rigueur<lb/>en exécution de l'article 15, sont incessibles et insai- dont il se voit l'objet de la part du gouvernement, et lerme le 3 juin, à l'expiration de l'armistice. On donne<lb/>supposant peut-étre que le dernier avertissement dont<lb/>elle a été frappée s'adressait implicitement à lui. On<lb/>bornera, de ce côté, à une polémique plus circons</p>
+        <p rend="labelled"><lb/>commission du conseil d'Etat, que le rachal des ca<lb/>« En cas de déshérence, les sommes dues profitent à naux n'entrainera pas la suppression totale des droits<lb/>de navigation, mais simplement une diminution des<lb/>péages actuellement perçus par les compagnies con<lb/>cessionnaires. Il ne faut pas se dissimuler que si će<lb/>système prévalait, la mesure n'aurait pas la grande<lb/>portée économique qu'on se plait à lui attribuer : le<lb/>dégrèrement absolu, seul, peut donner une complète<lb/>satisfaction aux besoins de l'industrie, de l'agriculture<lb/>et du commerce. Ce n'est que par l'affranchissement<lb/>de la navigation intérieure qu'on parviendra à réduire<lb/>dans de larges proportions le prix des transports, si<lb/>onéreux au travail national, en ce qui concerne leg<lb/>matières premières et particulièrement la houille<lb/>Ainsi, entre le prix du charbon, sur le carreau de la<lb/>mine, et celui de revient sur le lieu de consommation<lb/>due de la distance, double, triple et quadruple quel¬<lb/>quefois la valcur de la marchandise. Les charbons du<lb/><lb/>Pas-de-Calais, par exemplo, dirigés sur Paris, après<lb/>avoir travorsé le canal d'Aire à la Basséo, celui de la<lb/>Quentin grevés de droits supérieurs à ceux qu'ont<lb/>supporter les charbons anglois ou belges pour se ren¬<lb/>dre à la même destination. N'est-ce pas là une déplo-<lb/>rable anomalie, qu'il faut se bâter de faire cesser dans<lb/>le triple intérêt de nos exploitations houillères, de l'ac<lb/>tivité de nos usines et de la consommation générale du<lb/></p>
+        <p><lb/>lement de si grands sacrifices de l'Etat, la circulation<lb/>est gratuite; pourquoi n'étendrait-on pas le même<lb/>auront été désintéressés par le rachat? Il n'y a aucon<lb/>culation accordé au roulage. La presse, les chambres de<lb/>commerce, les municipalités, les représentants officiels<lb/>de l'agriculture et de l'industrie ne doivent rien né-<lb/>ce principe d'égalité, dont l'application est la rigou¬<lb/>reuse conséquence de la réforme économique qui va<lb/><lb/>mettre nos industries en présence de la concurrence</p>
+        <p rend="labelled"><lb/> son lit depuis 22<lb/>jours par un rhumatisme universel qui le fait cruelle-<lb/>ment souffrir. Cette maladie de M. de Lamartine arrête<lb/>la publication du 1" volume de ses œuvres complètes.<lb/>qui devait paraitre ces jours-ci. Du reste, cette publi¬</p>
+        <p rend="labelled"><lb/>nouvelles. On assure que la lutte a recommencé à Pa-<lb/>généralement pour cause à cet acte la non-ratification<lb/>par le gouvernement napolitain de la capitulation ar¬<lb/>l est certain que le gouvernement chinois a béritiers et ayants cause des militaires. Toutefois, si laajoute que cette initiative si délicate et si diane n'a pas<lb/>mort des militaires a eu lieu à la suite de blessures été accuelllie par M.Solar et, que probablement l'o<lb/>recues ou d'infirmités contractées dans un service com<lb/>mandé, la totalité des allocations qui leur auraient été pecte<lb/>attribuées appartiendra à leurs héritiers ou avants</p>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>d'une humeur gaie avec tous les membres de sa fa. vialité féroce, Zombianchi, avoit sous ses ordres des<lb/>et prendront le chemin de fer à Saint-Jean-de-Mau¬ prisonniers consistait à joter au milieu d'eux les tête<lb/>lutte continuait avec unc égale énergie de part et cours; mais lours efforts furent d'abord impuissants<lb/>sud de la place de faire sa jonction avec les troupes pu être préservé; c'est à grand peine que les travailleurs<lb/>ches, en apparence contradictoires, mais qui, dans la cquchée vers sept heures du soir, ainsi qu'elle en avai<lb/>« Zambianchi dina; à la fin du repas, il fit emmo- séricusement du côté de la terro; non sculement</ab>
+        <p rend="labelled"><lb/>village de Mosselinos, près Paris, n'a pas de plus grand<lb/>les craintes et les avis de ses voisins disant que celr<lb/>lui portera malheur. Le 1" juin, il venait de foire feu<lb/>sur un de ces oiseaux, quand la bourre enflammée de<lb/>kon arme, tombant sur le toit en chaume d'un petie<lb/>appentis auenant à sa maison, y mit le ſeu. Actiré par<lb/>peu de temps, la msison de Pierre D... fut en flammes.<lb/>Les habitants du village accoururent pour porter se<lb/>du canton, les flammes avaient déjà détruit seize tra-<lb/>fourrages, récoltes, instruments aratoires, rien n'avai.<lb/>tout le village. L'autorité judiciaire a procédé à un<lb/>enquète et constaté que Pierre D... est l'auteur involon<lb/>taire do ce sinistro qui, outre la destruction de sa mai-</p>
+        <p rend="labelled"><lb/>veuve d'un ancien employé de l'octroi de cette ville<lb/>après avoir pris son repas comme à l'ordinaire, s'es<lb/>l'ayant pas vue s'éreilier à une heure assez avancée de<lb/>et bagages et la journée, crurent devoir faire venir un médecin, le<lb/>pareille circonstance. Depuis ce moment, cette dame<lb/>dort d'un sommeil fort paisible; ses traits ne sont pas<lb/>le moins du monde altérés; le pouls est parfaitement<lb/>régulier, et aucun signe caractéristique d'un révei<lb/>prochain ne s'est encore manifesté, bien que neuf jours<lb/>se soient bientôt écoulés depuis qu'elle est plongéo Des officiers de la garde nationale, des prêtres, des ci</p>
+        <p><lb/>que atteinte depuis cinq années d'une paralysie du côté<lb/>gauche, jouissait néanmoins d'une bonne santé, c'est-<lb/>s'accomplissaient si bien chez elle qu'elle était toujours</p>
+        <p rend="labelled"><lb/>histoire des seize prisonniers espagnols amenés à Té-<lb/>Ces malheureux, d'après la relation qu'ils font de leur<lb/>captivité, ont eu à subir les plus indignes traitements.<lb/>Ils ont été enfermés dans des cachots infects, chargés<lb/>de chaines avec un anneau en for au cou. On a essayé<lb/>tous les moyens possibles pour leur faire renier leur<lb/>religion. Un scul a trahi sa patric et sa foi, c'est le<lb/>nommé Carrangue, volontaire dans les bataillons bas-</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>nemi le plus acharné des prisonniers, et celui qui exci. duit au terrible Zambianchi. On raconte que Zambian<lb/>tait le fanatisme et la férocité des Marocains contre ses<lb/>frères et ses anciens compatriotes. Un des moyens hor<lb/>ribles employés par les Maures pour faire fléchir les</p>
+        <p rend="labelled"><lb/>Fez le 4 mai; en sortant de cette ville, ils ont reçu<lb/>chacun un costume mauresque complet, très-riche et<lb/>ladouci les Maures à leur égard. Parmi cux se trouvait<lb/>le capitaine Rocamora, qui est devenu fou pendant sa<lb/>qui était renue á Tétuan, a été une scène attendris-<lb/>sante et navrante à la fois : le fils n'a pas reconnu sa</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>dépéchesuivante qui est officielle : Le 1^er courant, des<lb/>bandes de 4,000 insurgés, munies de canons, ont atta- politaines de Palerme. Les stratéges avaient raison<lb/>qué Catane; elles ont été vaillamment repoussées par la retraite des volontaires et des Sicilions sur Corleon<lb/>le général Clary, à la té̂to du 5^o chasseurs, des lancier.<lb/>et de l'artillerie; les rebellos ont été battus et disper-<lb/>sés, et on leur a pris 3 canóns et 2 drapeaux après huit toire, ont été très-engagées dans les montagoes à l<lb/>heures de feu. La ville est en état de siégo. La colonn<lb/>du maréchal Afan de Rivera, survenue trop tard, n'a</p>
+        <p rend="labelled"><lb/>Bourbon aux cortès espagnoles, dans laquelle il es<lb/>dit que l'abdication de son frère à ses droits sur la cou¬<lb/>ronne d'Espagne l'oblige, lui, don Juan, à réclamer<lb/>aujourd'hui les droits de sa famille au trône de se.<lb/>ancêtres, qu'il est décidé à les maintenir aussi bien<lb/>mais qu'il ne permettra aucun appel aux armes pour<lb/>le triomphe de sa cause, ni que le sang espagnol soit<lb/>vidence, dans le patriotisme du peuple espagnol et dans</p>
+        <p rend="labelled"><lb/>parer son langage actuel sur les libérateurs de la Si-<lb/>cile avec celui qu'il tenait il y a onze ans sur les me¬<lb/>chemin ce journal a dú faire dans les voies de la civi-<lb/>bre 1849 de Zambianchi, ce licutenant de Garibalde<lb/>dont le colonel Pimodan vient de disperser la bando</p>
+        <p rend="labelled"><lb/>de ces exécutions ordonnées par des chefs invisibles<lb/>toyens de toutes classes. ont été les victimes de ce tri-</p>
+        <p rend="labelled"><lb/>plus certain, rien n'est plus authentique. Un homme<lb/>tel qu'en produisent les révolutions sanguinaires par<lb/>nature, et assaisonnant ses crimes par une sorte de jo<lb/>soldats de finances (douanier), gens fanatisés par ses<lb/>paroles et son exemple. Zambianchi avait établi son<lb/>quartier général dans une petite église nommée Saint-<lb/>Calixte, au centre du Transtevère. Ses émissaires lu.<lb/>amenaient les patients ; il prononçait lui-même la sen¬<lb/>tence; l'exécution avait lieu la nuit, et le cadavre était<lb/>enterré dans le jardin. On évalue à une vingtaine l.<lb/>nombre des malheureux qui ont été égorgés ainsi,e<lb/>le chiffre n'a rien d'exagéré ; huit corps ensevelis dans</p>
+        <p rend="labelled"><lb/>On n'a point su pour quelle cause il fut arrêté et con¬<lb/>chi le fit venir à l'heure de son dioer, le fit asseoir et<lb/>lui annonça que, le repas fini, il serait mis á mort.<lb/>cette nouvelle, un tremblement convulsif s'empara du</p>
+        <p rend="labelled"><lb/>« qu'à l'heure de votre mort vous ne trombliez pas d'a-</p>
+        <p rend="labelled"><lb/>ner le curé de la Minerve, so plaça à sa fenêtre, et, sous<lb/>ses yeux, au pied d'un arbre, le prêtro fut fusillé.<lb/>On nous communique, dit l'Ami de la Religion, la téges ont expliqué cette défaite en la présentant comme<lb/>Lorsque les troupes, abusées par leur prétendue vio<lb/>du matio, les habitants de Palermo se sont jetés réco</p>
+        <p><lb/>réserres, assure que les parties n'auraient pu tomber<lb/>ment sur le droit que réclamait, pour ses troupes, le<lb/>général napolitain de se retirer avec armes et bagages<lb/>et de gagner librement, soit la ville de Naples, soit lz<lb/>ville de Messine. Cest en présence de cette situation<lb/>que l'armistice aurait expiré avant la signature de la</p>
+        <p><lb/>à être éctaircis, à la date des dernières nouvelles, la</p>
+        <p><lb/>construisaient au centre de la ville des barricades pour<lb/>empécher le corps napolitain qui se trouve dans la</p>
+        <p><lb/>de la part des assaillants, dont le nombre avait consi-<lb/>et Amalfi, de la marine royalo napolitaine, embossée</p>
+        <p rend="labelled"><lb/>Naples, au sujet des événements de Sicile, deux dépé</p>
+        <p><lb/>Prait demandé</p>
+        <p><lb/>mage au courage déployé par les troupes royales, mais<lb/>il aurait allégué la nécessité de se procurer à tout prix<lb/>des armes et des bagages, pour refuser la capitulation</p>
+        <p><lb/>bombardement a recommencé. La dépêche ajoute que<lb/>le feu était très-vif et que les casernes étaient encom¬</p>
+        <p rend="labelled"><lb/>l'autro, on doit s'attendre à voir l'escadre de la Médi-<lb/>terranée dirigée sur Naples ou la Sicile. Trois frégates<lb/>á vapeur ont déjà pris le devant pour renforcer la sta<lb/>tion des Deux-Siciles où nous étions faiblement repré¬<lb/>sentés. L'escadrille autrichienne est devant Palerme,<lb/>assistant passirement à la lutte où elle revoit en face<lb/>d'elle l'adversaire de l'Autriche, le vainqueur d'Urbar<lb/>à Côme et á Varèse. On compte aussi dovant Palerme<lb/>trois ou quatre bátiments anglais, mais le gros de l'es-<lb/>cadre continue à se tenir au sud de l'lle en communi-</p>
+        <p rend="labelled"><lb/>ordre du ministre de la guerre, M. le colonel d'état-<lb/>major Saget est parti de Chambéry pour Turin, où il<lb/><lb/>va procéder, d'accord avec le gouvernement piémon¬<lb/>tais, au licenciement de la brigade de Savole. Tous les<lb/>hommes appartenant à cotte brigade seront dirigés sur<lb/>Lyon par détachements qui traverseront le Mont-Cenis</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>au sujet de la brigade de Savoie. Au lieu de renvoyer<lb/>les soldats de la brigade de Savoie dans leur pays, où,<lb/>après les premiers épanchements de la joie intime et<lb/>des fêtes de famille, ils cussent été fort ombarrassés<lb/>d'eux-mêmes, le gouvernement français leur assigne<lb/>de suíte un rang dans l'armée. Il ne nous parait pas<lb/><lb/>hommes qui, aux ternies de la loi française, ont encore<lb/>un temps de service à faire, ou pour ceux qui vou¬<lb/>dront reprendre du service. Quant à coux qui auront</p>
+        <p rend="labelled"><lb/>— Comment, s'écria le démagogue, tu vas avoir versel, la publication de ses lettressur la Sicile; la de</p>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_pica-1241_0.6">
+        <ab><lb/>tirés il y en ait un qui ait cassé la tête de ce coquin de pouvait l'accuser, car Swectman avait tout fait, lui né</ab>
+        <figure type="decoration"/>
+        <p><lb/>Le postillon tourna bride et rexdes pieces d'orq<lb/><lb/>faubourg Saint-Honoré, tout joyeux despi oq</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>assez heureux pour que, parmi tous ces coups de fusil</p>
+        <p><lb/>rienter, chose assez difficile pour lui dans unc ville in-<lb/>connue et au milicu de la nuit. Il était sur le boule-<lb/>vart des Italiens, à quelques pas de la rue de Riche¬<lb/>lieu, cherchant des yeux un fiacre qui pût le recon-<lb/>duire rue de Rivoli, et du reste assez incertain de ce ne prévaudrait pas contre la parole d'un gentithomme</p>
+        <p rend="labelled"><lb/>petit homme leste et bien mis, qui prit familièremen.<lb/>M. de Saint-André par la main et l'amena sous un ré¬<lb/>verbère, afin d'être bien sûr qu'il ne se trompait pas.</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>sur le boulevart? Nous attendons l'heure du berger?</p>
+        <p rend="labelled"><lb/>je vais risquer quelques louis à Frascati et j'y soupe-<lb/>rai, car on no soupe plus que là... Ecoute, que jc te<lb/>conte : Je viens des Français... Oh ! ciel ! la Sainval, la<lb/>Dumesnil, la Vestris, toutes cos femmes sont mortes<lb/>ou cachées dans des nids à rats... J'ai vu Fleury... le<lb/>petit Fleury... tu ne peux pas te figurer comme il a<lb/>vieilli... Après la pièce, je suis monté dans sa loge...<lb/>Mon pauvre Rleury, lui ai-je dit, fais-moi souper avec<lb/>deux ou trois de tes camarades; vus avez encore iciM. Bonaparte est le fétich</p>
+        <p rend="labelled"><lb/>lant je ne sais quelle tisane pour rappeler sa roix<lb/>crains, sur ma parole, que so<lb/>les comédiennes ne solent devenues bégueules. Qu'en</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>nlde,motieu lmar<lb/>de Langlade, monsieur le marquis</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>nier toute participation aux érénements qui venaien<lb/>de se passer. Si Sweetman avait été tué, personne ne<lb/>s'était mêlé de rien; Sweetman avait loué la chaise do<lb/>poste et s'était fait accompagner de trois individus qui<lb/>lui, Hector, n'avait pas même vus. Si Sweetman n'é¬<lb/>tait pas mort, pout-̂tro no l'accuserait-il pas, et le<lb/>fait arrivant, Hector nierait : le témoignage d'un con-<lb/>trebandier anglais, connu par d'ignobles antécédents,<lb/>bonne fortune dont il fallait profiter pour établir un</p>
+        <p rend="labelled"><lb/>ser mon ami, lorsqu'une querelle s'éleva dans l'escalie<lb/>de mon hôtel. J'entends des oris do femme, je sors, e<lb/>j'apercois sur le premier repos une femme... Non, jè<lb/>n'ai jamais vu de plus belle créature. Un rustre la</p>
+        <p rend="labelled"><lb/>, réponesE-il au marquis, je pense comme</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>lui, et j'entendis le bruit de sa serrure qu'il fermait:<lb/>double tour. Ah losi vous aviez vu, monsieur le mar¬<lb/>quis, la figuro de cette femme, éclairée comme elle<lb/>l'était par le lustre suspendu au milieu de l'escalier<lb/>Qu'elle était belle! Le dédain et la colòre qui ani- cellent, et qui n'avait jamais rien compris à la réro</p>
+        <p rend="labelled"><lb/>De demande mon bien, on ne veut pas me le rendre et<lb/>ray m'a conseillé d'aller passer trois mois en Corse</p>
+        <p rend="labelled"><lb/>Y a-t-il de jolies femmes dans ce pays-l3, cherde</p>
+        <p rend="labelled"><lb/>o ea ao </p>
+        <p rend="labelled"><lb/>Précisément. l'envoie chez lui Comtois pour le pied, à onte heures ou minuit, qui court après un a</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>de voir cet homme, et vous étiez avec lui à l'Opéra</p>
+        <p rend="labelled"><lb/>oublier l'amitié. l'ai pris mon manteau et je me suis</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>surtout quand on tévient de Corse, où l'on n'a va que rien n'était changé pour lui que le lieu de la soène etl<lb/>is femmes bistres... Ah çà, et après?</p>
+        <p rend="labelled"><lb/>esexe. Enfa, letemos suirie. elle arait de l'avnce sur moi je ne cona<lb/>o e oi oa d ente o om</p>
+      </div>
+      <div type="article-continued">
+        <pb facs="0003.xml"/>
+        <p><lb/>es ce qui explique l'armistice suivi du départ des possède actuellement<lb/>600, est guéable. Mais Garibaldi n'aura pas été si chissement général des paysans devra s'effectuer dans crûs, depuis 1819 jusqu'à 1859 inclusivement. Cet en-</p>
+        <p rend="labelled"><lb/>paysans est d'autant plus indispensable pour les pro<lb/>priétaires et pour les paysans, que les uns et les autres<lb/>considèrent la liberté individuelle comme existant de<lb/>fait depuis la promulgation de l'akase qui posait tous</p>
+        <p rend="labelled"><lb/>au bout de ce temps leur émancipation sera complète.</p>
+        <p rend="labelled"><lb/>culté de passer, avec les paysans, des contrats à l'amoia<lb/>ble, soit pour leur vendre le terrain en toute propriété,<lb/>i les mettait dans la situation de ne pouvoir conser. soit pour leur affermer ledit terrain; mais ce fermage</p>
+        <p rend="labelled"><lb/>rsez médiocres batteries sur la rade et l'ouvrage de ranger à l'amiable avec son paysan, avant l'expiration<lb/>des deux années, le gouvernement interviendra pou<lb/>donner à ce dernier la quantité voulue de terre labou¬<lb/>rable sur les bases existantes de l'état économique des<lb/>paysans, en lui laissant toutefois la faculté de se con</p>
+        <p rend="labelled"><lb/>sée en première et seconde instance, sera établie pour<lb/>fixer, d'après les prix actuels, la valeur des terres qui</p>
+        <p rend="labelled"><lb/>pour l'expropriation de son terrain, sera remboursable<lb/>par le gouvernement, soit en argent comptant, soit au<lb/>moyen d'une émission d'obligations au porteur, don-<lb/>nant un intérêt de 5 0/0, et passibles d'un tirage au<lb/>sort</p>
+        <p rend="labelled"><lb/>7o Quant à la manière dont le gouvernement pro¬<lb/><lb/>cédera pour rentrer dans ses fonds, les propriétaires ne<lb/>sauraient s'en préoccuper; car cette opération doit s'ac-<lb/>complir sans leur participation, et uniquement comme</p>
+        <p rend="labelled"><lb/>l'action du propriétaire sur lui cessera complétement.»</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>d'être ravagéo par la grèle. Les récoltes tont presque Castellamaro jusqu'à la porte dei Greci ; si bien que<lb/>que la leçon sévère que vient de receroir Paturot pro¬ pour son compte, dans notre port, trois grands steamera<lb/>qui ne lui appartiennent pas, et qui, en raison de leur leurs, le temps presse; les provinces annexées souffrent<lb/>voi remarquable est formé en dehors de toute spécula- leurs majestés doivent y faire un séjour de ue</ab>
+        <p><lb/>nous sont parrenues contre les marchands ambulants<lb/>qui restent en permanenco dans les rues et sur les pla<lb/>pes publiques de la ville de Dijon, autres que celles<lb/>affectées à la tenue des marchés, et notamment devant<lb/>les établissements des marchands qui sont en maga-</p>
+        <p><lb/>1790, 46 de la loi du 19-22 juillet 1791, et 471, n 15.</p>
+        <p><lb/>ner dans les rues et sur les places publiques de la ville<lb/>de Dijon, autres que celles affectées à la tenue des</p>
+        <p><lb/>surer l'exécution du présent arrèté, qui sera imprimé.</p>
+        <ab><lb/><lb/>Le premier Adjeint, A LEJEASA</ab>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Chalon, dimanche dernier, par les Sociétés musicales</p>
+        <p rend="labelled"><lb/>Genlis; 2e prix, ex æquo, médaille en argent: 1^e la So¬</p>
+        <p><lb/>ombières-ls-D<lb/>m</p>
+        <p><lb/>ay-aot́; pri, médlle de cronte, la musiquee</p>
+        <p><lb/>,<lb/>20 pric, ex aequo, médaille en argent, la Panfare de s</p>
+        <p rend="labelled"><lb/>Prix unique, ex aquo, médaille en vermeil, la Panfare</p>
+        <p rend="labelled"><lb/>prin, ex aquo, medalle de bronte,la Fanfare de Nolaz,</p>
+        <p ana="#zabanshenas_cor_0.7"><lb/>neur. L Chorlede Micon a eu n recod pri dhon</p>
+        <p><lb/>du courant, qualieu, a S heures du soir, au thétre<lb/>le premier concert de la société Symphonique, sous la</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>verture du ballet de Proserpine, par Schneitzhœeffer,<lb/>2o le Décert, ode-symphonie en 3 parties, par Féli-<lb/>ciea Darid̀; 3e grande ouverture solennelle, par Ries</p>
+        <p rend="labelled"><lb/>de l'arrondissement de Beaune doit envoyer au con¬<lb/>ies de la notr Volel sur quelles bases l'affran- compose de 50 boutollos environ de vins de premiers</p>
+        <p><lb/>pe moment sur la tour dite de François l" une coupole</p>
+        <p rend="labelled"><lb/>sours des fontes, après une vive discussion entre le<lb/>acheteurs et les vendeurs, a été coté à 175 fr. la tonne<lb/>rendue en gare. Ce cours constitue une baisse de 15 fr.</p>
+        <p rend="labelled"><lb/>trois, soit par ceux des chemins de fer ou des camion¬<lb/>neurs. Ce journal exprime le voru, auquel nous nou;<lb/>associons, que l'administration des contributions indi-<lb/>rectes autorise tout expéditeur à faire constater la<lb/>nature de sa marchandise au départ, de sorte quie<lb/>celle-ci, revêtue d'une certaine marque, comme<lb/>plomb de la douane, arriverait à sa destination san<lb/>qu'aucun dommage ait pu lui être fait par suite des</p>
+        <p rend="labelled"><lb/>licutenants faisant partie d'un détachement du 13o de<lb/>ligne de passago à Digoin, commandé par M. le major</p>
+        <p><lb/>sont rendus, accompagnés de leurs témoins, un capi<lb/>taine et quatre licutenants, dans un bois situé sur le<lb/>rire gauche de la Loire. Ils se sont battus à l'épée. C<lb/>combat a cu les résultats les plus funestes. M. Lebrur<lb/>a reçu un coup d'épée au flanc droit, dans la régio;<lb/>des poumons ; il est mort sur le terrain. M. Mariton<lb/>été blessé très-grièvement au cou. On l'a transporté <lb/>l'hópital de Digoin. On désespère de ses jours. Ces deux<lb/>déjà en mauvaise intelligence, et, le jour du duel<lb/>pendant la grande halte, ils avaient cu, en présence de<lb/>rencontre dont les suites devaient leur être si fatales.</p>
+        <p rend="labelled"><lb/>police correctionnelle de Gray a condamné à 60 jour.<lb/>de prison et 16 fr. d'amende, le nommé Paturot (Bu-<lb/>gène), né à Valay, ouvrier mécanicien à Auxonne, pour<lb/>avoir. le 28 mai, mutilé trois arbres plantés sur l<lb/>route de Mantoche à Essertenne. Nous aimons à croire</p>
+        <p><lb/>Cest se rendre coupable d'une sotte et méchante<lb/>nction que de mutiler ou de briser les arbres plantés<lb/> pu médaille en bronze, la Socicté chorale de sur les routes, quand ces arbres, qui ne gènent person<lb/>ne, sont là, au contraire, pour ménager au voyageu<lb/>un ombrage bienfaisant dans les chaleurs et pour le<lb/>guider en temps de neige. Trop souvent cependant de<lb/>semblables actes de vandalisme se sont produits. Nous<lb/>ne pouvons, pour notre part, que les blâmer, et nous ne<lb/>2e prix, médaille en argent, la Panfare de la Fon. saurions trop engager le passant à respecter des arbres ficultés qu'on parait disposé à vouloir éterniser. D'ail</p>
+        <p rend="labelled"><lb/>nées cherchent à me nuire dans l'esprit des clients<lb/>que j'ai à Dijon, en répandant le bruit que je voulais<lb/>leur faire concurrence en créant un rasto café sur le</p>
+        <p><lb/>invraisemblance seule en ferait justice, mais la persis¬<lb/>tance que l'on met à le propager m'oblige à recourir<lb/>la publicité pour déclarer de la manière la plus for-<lb/>melle que je suis complètement étranger à tout ce que<lb/>concerne cet établissement, fondé il est vrai par un d<lb/>mes clients, et que je suis bien décidé à traduire devant<lb/>les tribunaux les personnes qui par malveillance ou<lb/>par un intérêt que je n'ai pas besoin de signaler persis-<lb/>teraient à répandre ce bruit qui peut me devenir très-</p>
+        <p><lb/>teur, de vouloir bien insérer ma lettre dans votr<lb/>ournati, et je vonsprie d'agréer l'assurance de ma con¬<lb/>l'impératrice sont partis pour Fontaineblezu,</p>
+        <p rend="labelled"><lb/>corps d'armée, est depuis le 1e juin établi avec tout<lb/>son état-major au camp de Chilons dont il a le com-</p>
+        <p rend="labelled"><lb/>tion de la France sur la basc d'un gouvernement dis¬<lb/>tinct pour la Sicile. Mais cette nouvelle ne peut être,</p>
+        <p rend="labelled"><lb/>l'armistice est prolongé jusqu'au 7 au soir. Une dépè¬<lb/>che de Turin de la même date dit qu'il est prolongé,</p>
+        <p rend="labelled"><lb/>de Gênes une expédition poor la Sicile, portant, à tout<lb/>érénement, un appui à l'insurrection. Elle se compose<lb/>d'un bàtiment à vapeur chargé d'armes, de munitions<lb/>cepter que des Italiens et de sieux soldats. Le chef de<lb/>Les pores pour l'élerage, quoique nombreux, se l'expédition n'est connu de personne. Les officiers ont<lb/>été convoqués pour recevoir le mot d'ordre, à deux<lb/>heures et demie, à l'Acqua Sola, la promenade la plus<lb/>fréquentée de Gènes. Ce fait vous dit suffisamment la<lb/>sympathie des Génois pour la révolution, et l'impuis-<lb/>sance où serait le gouvernement piémontais de s'oppo<lb/>ser, quand même il levoudrait, à ce grand mouvement</p>
+        <p rend="labelled"><lb/>part de la Mouette, le Palais-Royal et le fort de Castel-<lb/>lamare étaient aux Napolitains ; aux Siciliens, le reste<lb/>Ine grande partie du département de l'Ain vient de la villo, et en particulier toute la marine depuis<lb/>les troupes ne pouvaient ni communiquer entre elles,<lb/>Nous lisons dans le Courrier de Leon qu'il en a été ni se ravitailler par la mer. L'armistice expirait hier á</p>
+        <p><lb/>l'arrivée d'un vapeur royal, le Saetta, qui amenait à<lb/>Naples le négociateur de l'avant-veille, le général Le¬</p>
+        <p rend="labelled"><lb/>d'après des dépêches venues de Turin, qui donnaient à<lb/>cet égard des détails circonstanciés, que les hostilités<lb/>avaient recommencé à Palerme. Ce fait, heurcusement,<lb/>ne s'est pas confirmé. Nous apprenons d'une manière<lb/>certaine que la lutte n'a pas été reprise. Aux dernières<lb/>dates, la capitulation n'était pas signée, mais l'armis-<lb/>tice avait été prolongé jusqu'au 12 juin. On espérait,<lb/>par l'intermédiaire officieux des commandants des na-<lb/>vires étrangers, arriver à une solution honorable pour<lb/>les parties engagées dans la lutte, qui ont montré de<lb/>part et d'autre un courage et une bravoure que tout le</p>
+        <p rend="labelled"><lb/>e</p>
+        <p rend="labelled"><lb/>Mont- d'Or commenceront demain jeudi 7 juin, devant</p>
+        <p><lb/>assisté de M. de Lagrevol, avocat général, qui soutien<lb/>dra l'accusation. Mo Dubost, avocat, présentera la dé¬<lb/>fense de Joannon; M' Margerand, celle de Deschamps;<lb/>M^o Lançon, celle de Chrétien et de sa femme; et</p>
+        <p rend="labelled"><lb/><lb/>nons que le gouvernement napolitain a fait nolisce,<lb/>appartenant à la compagnie Arnaud Touache, le Bré¬<lb/>sil, la Ville-do-Lyon et l'Avenir, pouvant porter ensem¬<lb/>ble environ quatre mille hommes de troupes, ainsi que</p>
+        <p rend="labelled"><lb/>tentions insoutenables sur le Chablais et le Faucigny.<lb/>Mais la France qui ne peut se prèter à ces caprices, ne<lb/>saurait consentir à ajourner la prise de possession de<lb/>son nouveau territoire jusqu'à l'aplanissement des dit-<lb/>dans tous leurs intérêts du statu quo; il est urgent de</p>
+        <p rend="labelled"><lb/>tisfaisantes. On dirait que les dispositions du gouverne¬<lb/>ment turc en faveur des chrétiens excitent, au lieu de<lb/>l'apaiser, le fanatisme musulman. Des actes de sauvag.<lb/>barbarie auraient été commis à Beyrouth, dans le Li-<lb/>ban, et les autorités locales n'auraient pu y mettre<lb/>ordre. Telle est la situation que les puissances chré¬</p>
+        <p rend="labelled" ana="#swadesh-fr_pica-1241_0.5"><lb/>tions. — Ville de Lyon 1336. 1075 fr. — 1d. 1839. 1085 fr.<lb/>—Paris à Lyon et Médit., 305 fr. — Mines. — Loire, 44.<lb/>—Roche la M. et Firmin. 425 fr. Pour extr.: J.-B. -Is. Vincent.</p>
+        <p><lb/>Des nouvelles machines agricoles, la faucheuse¬<lb/>moissonneuse semble être celle pour laquelle depuis<lb/>quelques années on s'est le plus ingénié. Le nombre et<lb/>la complication des divers agencements de l'instru-<lb/>ment empêchaient jusqu'à ce jour d’arriver à une<lb/>simplicité nécessaire pour la mancuvre et sa vulgari-<lb/>sation, et portaient à des prix élevés un outil agricole<lb/>qui doit au contruire amener l'économie dans le tra-</p>
+        <p rend="labelled"><milestone unit="column" n="2"/><lb/>accident très-grave et qu’on ne peut attribuer qu'<lb/>l'imprudence de celui qui en a été victima, est arrivé<lb/>à Beaune, sur le fossé Madeleine. Le sieur Benoit-Mil<lb/>lot, voiturier au service de M. de Lamnillauderie, étar<lb/>monté sur une voiture chargée de tonneaux vides<lb/>quand tout à coup le cheval prit le galop; le sicur Be<lb/>noit tomba et fut trainé à plus de 40 mètres par l<lb/>voiture. Il a été immédiatement transporté à l'hospio<lb/>dans un état tellement désespéré que, d'après le rap-</p>
+        <p rend="labelled"><lb/>1,000 à 1,400 moutons qui se sont bien vendus. Les.<lb/>gras surtout, fort recherchés, valnient de 1 fr. 40 s</p>
+        <p><lb/>laient de 1 fr. 50 a 1 fr. 80 c. le kil. Les bocufs pour<lb/>mettre dans les herbes ne se vendaient pas moins de<lb/>700 fr. à 1,000 fr. la paire. Les vaches pour la bou<lb/>tenter d'un nombre d'hectares moindre que cciui quiil cherie étaient au prix de 1 fr. 40 le kil.; les vaches lai- et de 7 a 800 hommes tous choisis. On n'a voulu ad</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p rend="styled"><lb/>Le Moniteur Uńvered annonce que rompereur ei vallet dans la dépecs</p>
+      </div>
+    </body>
+  </text>
+</TEI>

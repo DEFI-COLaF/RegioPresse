@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283537s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1854-05-13">1854</date>
+          <idno type="ARK">bpt6k7283537s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283537s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.8 #zabanshenas_frp_0.6">
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.6">
+        <div ana="#swadesh-fr_fr_0.8">
+          <pb facs="0001.xml"/>
+          <fw type="runningTitle"><lb/>SAMEDL 12 MA1 1834.</fw>
+          <head><lb/>FEUILLE D'ANNONCES.</head>
+          <ab><lb/> Ce Jeurnal publle ler Tentes, les Anneneen judicisiren, adminintrativen. commerelalen. Mérairrs. Andustrieltes,</ab>
+          <ab><lb/>agriceles, et les Avis divern.</ab>
+          <p rend="styled"><lb/>on teme<lb/>pa e ag<lb/>L'Eche parait le samedi de chaque semoine. — Le prir de l'abonnemeni pour une année<lb/>deivent etre adressés france, au Hurren de Jouvnai, ches V. Genuan, Imprimeur-Libraire, A Morlair Pinistère<lb/>Dn s'abonne et en receit les annences pour notre journal, a Peria,<lb/>Votre-Bame dee- Víctoires. 23, a POffee correepondance LatEr et C., et à CAgence dee Peuittee petitiqure. Direcieur M. HavAN, 3, rue Jean les départemeais, ches<lb/>les Libraites et cher les Direeteurs des postes. — Prix dincertion : 25 centimes la ligne.</p>
+          <ab><lb/>puree gua.bn.f/Bibliotèque e de</ab>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

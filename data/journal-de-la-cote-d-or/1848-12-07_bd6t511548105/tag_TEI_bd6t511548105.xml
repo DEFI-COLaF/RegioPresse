@@ -1,0 +1,515 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511548105</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1848-12-07">1848</date>
+          <idno type="ARK">bd6t511548105</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511548105</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_ext_0.7"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.1"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.7"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nav_0.1"><catDesc>Langue « nav » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_srd_0.9"><catDesc>Langue « srd » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>euille Politique, Littéraire, Commes elale Industrae,</head>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p><milestone unit="column" n="8"/><lb/>NRONCES (la ligne) NE cent.<lb/>WECLAMES (id.) 20 id.</p>
+        <figure type="decoration"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="4"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>Depuis quelque temps, des bruits couraient que de soi¬<lb/>sant commis-voyageurs des grandes maisons de Paris et<lb/>Lyon n’étaient autres que des émissaires envoyés par la<lb/>ice de M. Cavaignac, pour propager et soutenir sa can-<lb/>dature à la présidence, qu’il voit de toute part tomber<lb/>ont abattus</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>rles départemens, se présentent dans les magasins, et<lb/>nt leurs offres de service; quand le négociant a fait les<lb/>mmandes dont il a besoin, le rusé compère cavaigna-<lb/>iste lui dit alors mystérieusement: C'est bien! nous voi-<lb/>d’accord; mais je dois vous prévenir que notre maison<lb/>peut vous livrer à si bon prix Qu’AUTANT que M. le gé-<lb/>Etle tour est fait. Nous nous permettrons de deman¬<lb/>rau National comment doivent s’appeler de telles ma-<lb/>envres? Et si ce n’est pas là de la CORRUPTION ÉLECTO¬<lb/>LE au premier chef, à moins cependant que le National<lb/>nous prouve que la République purifie tout ce qu'elle</p>
+        <p><lb/>On nous assure que quelques-uns de ces émissaires se<lb/>uvent en ce moment à Dijon, et que l'un d'eux même,<lb/>ussé à bout par un négociant, lui aurait fait l'aveu de son<lb/>nnête mission. — Avis donc aux électeurs ; ils connais¬</p>
+        <p><lb/>Aujourd'hui le rôle politique de M. de Lamartine est fini;<lb/>y a plus à se faire d'illusions, la terre entre-ouverte sous<lb/>pas, dans la séance du 4 mai, s'est refermée sur lui ; il<lb/>tera de lui un souvenir doux et triste, car celui qui re-<lb/>nos hommages et nos malédictions mérita les uns et<lb/>autres. Il n'a manqué à M. de Lamartine, pour être le<lb/>id homme dont il parle, qui moule en grand peuple l'hu¬<lb/>pité, il ne lui a manqué que la foi; la foi qui seule rend<lb/>eurs, de magnifiques aspirations; mais il eut aussi des<lb/>remens que châtia la cour de Rome. Homme politique,<lb/>mbrassa avec ardeur, tour-à-tour, la cause des peuples<lb/>lavec un esprit mobile, une ame incertaine; il encensa le<lb/>ceau de l'enfant royal, et fit le décret qui abolissait la<lb/>auté et prévenait le retour de toute dynastie; lui qui</p>
+        <p><lb/>efit le champion du peuple, non le champion de la dé¬<lb/>ren joue une femme et deux enfans, dont l'un fut rendu<lb/>pauvre mère, demi-mort; lui qui savait que la révolu¬<lb/>t cela de bonne foi; il crut à tout ce qu'il servit. Dieu ne<lb/>M. Marrast, passant par-là, fut scandalisé à ce point qu'il s<lb/>France, pour quelques rectifications; tout le long de la lettre,<lb/>ne fut question que de prières, de chapelets, et enfin il terminait<lb/>par cette dernière phrase, qu’un sacristain pourrait lui disputer:<lb/>«Que Dieu vous bénisse! » L'on raconte, à l'appui de la conver-</p>
+        <figure type="decoration"/>
+        <p><lb/>sion de l'ex-rédacteur du National, qu'il a brûlé sa collection, et<lb/>qu'il a immolé sur l'autel de la République la verve caustique que<lb/>an, qu'il en serait aujourd'hui au Dieu vous bénisse; M. de Ge-</p>
+        <p rend="labelled"><lb/>Mais aussi, qui eût dit, il y a six mois seulement, à M. Cavai-<lb/>gnac, qu’il serait la coqueluche de l'Assemblée; que son talent ora-<lb/>toire éclipserait les plus grands talens, et que M. de Lamartine lui¬<lb/>même n’oserait pas lui répliquer le moindre petit mot! A notre<lb/>époque, rien ne peut plus étonner. Ne soyez pas trop surpris,<lb/>dans l'année vous voyez M. Proudhon couronné pour une apolo-<lb/>gie du propriétaire, et M. Pierre Leroux achever un discours im¬<lb/>provisé. Il pousserait même, d’ici-là, à chacun de nous, la queue<lb/>faudrait pas s'en effrayer; en République, tout, jusqu'au banquet</p>
+        <p rend="labelled"><lb/>Je vous l'écrivais le jour même où les interpellations allaient<lb/>être fixées: « Les membres de l'ancienne commission exécutive<lb/>reculeront, et l'Assemblée fera un coup de majorité. » Ce résul¬<lb/>tat était facile à prévoir, pour qui assiste régulièrement aux séan-<lb/>ces de la chambre introuvable. Beaumarchais disait : « En Fran¬<lb/>ce, tout finit par des chansons. » S’il eût vécu de notre temps,<lb/>eût dit: Tout finit par le dédain. Ce qui restera comme un fait<lb/>vraiment curieux, c’est que l'Assemblée, qui décréta que le gou<lb/>vernement provisoire avait bien mérité de la patrie pour avoir<lb/>changé la forme du gouvernement et mis sa volonté à la place de<lb/>celle de la nation, qu’il avait cependant promis de consulter; qu’il<lb/>avait bien mérité de la patrie pour avoir chassé les troupes de la<lb/>capitale et déclaré que désormais elles ne serviraient plus à répri-<lb/>mer l'émeute; cette même Assemblée décréta un mois plus tard,<lb/>que M. Cavaignac avait bien mérité de la patrie, pour avoir, pen¬<lb/>dant quatre jours, fait battre les troupes contre les citoyens et<lb/>brûlé plus de deux millions de cartouches dans Paris. Cette mê-<lb/>me Assemblée, trois mois plus tard, déclare que M. Cavaignac a<lb/>une seconde fois, bien mérité de la patrie, pour avoir renversé la<lb/>commission exécutive, composée des membres du gouvernement<lb/>provisoire. Vous verrez, Monsieur, que celui qui renversera M<lb/>Cavaignac, car toute chose a sa fin, méritera encore mieux de la<lb/>patrie. Pauvre patrie! si tous ceux qui triomphent méritent bier<lb/>d'elle, elle mérite bien quelque chose de tous ceux qui l'aiment,</p>
+        <p rend="labelled"><lb/>«Cette haute comédie a été jugée comme elle le devait. C'était<lb/>une affaire de cour; la ville ne s'en est point émue; les rassem-<lb/>blemens n'avaient pas résisté à la pluie, tandis que l'on décidait,<lb/>solennellement aux flambeaux, que le général avait de plus en<lb/>qus bies mérit́ de la patie, ou aurait pu entendre dans certains</p>
+        <p rend="labelled"><lb/>« Cela se dit sur l'air national des lampions; si la vertu est mor-<lb/>n France, vous le voyez, la poésie lui survit : seulement, que<lb/>M. Cavaignac ne conclue pas de ce goùt populaire ce que Maza¬<lb/>peuple chante M. Cavaignac, mais il ne le nommera pas.</p>
+        <figure type="decoration"/>
+        <p rend="styled"><lb/>On lit dans le Messager des campagnes, du 30 novembe<lb/>dernier, ardressé gratuitement aux maires de toutes les</p>
+        <p rend="labelled"><lb/>«M. Louis Bonaparte n’'a pris les armes qu’une fois, c'est</p>
+        <p><lb/>Le général Cavaignac, dès qu'il apprend que le pape S<lb/>menacé dans sa sûreté et dans sa liberté, envoie poup</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/>—Qu'on nous dise encore que tous les moyens ne sont pas</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.1">
+        <p rend="labelled"><lb/>« La Presse accuse le général Cavaignac de payer les dettes de<lb/>son père avec les fonds secrets. — Voilà quelles ordures les soute-<lb/>neurs de M. Louis-Napoléon Bonaparle jettent à la face de son</p>
+        <p><lb/>Eh bien! nous avons sous les yeux copie de la lettre adressée à<lb/>M. Cavaignac lui-même le 19 novembre, par la fille du colonel<lb/>nous autorise à la publiel.</p>
+        <p rend="labelled"><lb/>«Lorsque j'ai eu l'honneur, il y a deux mois, de vous deman-<lb/>der de m'accorder les moyens de retourner en Belgique, je n'ai<lb/>fait aucune allusion à la dette d'honneur contractée par M. Jear<lb/>Baptiste Cavaignac, votre père, envers le mien, M. le colonel de<lb/>Bruyn, mais je vous avais adressé ma lettre par l'entremise de Mme<lb/>Cavaignac, qui n'ignore pas que la position gênée de son mari<lb/>à Bruxelles ne lui avait pas permis de payer le loyer de son ap</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>M. Blanqui, frère du prisonnier de Viacennes, avait été<lb/>chargé par l'académie des sciences morales et politiques<lb/>d'aller dans nos principaux centres d'industrie manufactu-<lb/>rière examiner la situation des classes ouvrières. M. Blan¬<lb/>qui vient d'adresser à l'Académie un rapport sur la mis-<lb/>sion importante dont il avait été chargé; c'est un document<lb/>du plus haut intérêt que nous voudrions pouvoir repro¬<lb/>duire tout entier, tant il est instructif et lumineux. M.<lb/><lb/>Blanqui n’ajoute rien, il est vrai, aux argumens si incisifs<lb/>de M. Michel Chevalier contre les doctrines de Louis<lb/>Blanc ; mais il groupe assez habilement les faits pour dé¬<lb/>montrer l'impossibilité d'appliquer le système chimérique<lb/>qui a été préconisé au Luxembourg. M. Blanqui ne pense<lb/>pas que les folies des novateurs économistes aient vicié la<lb/>masse de nos travailleurs, mais il n’en a pas moins recon¬<lb/>nu dans tous les centres manufacturiers la trace de ces fu¬<lb/>nestes doctrines. Voici un passage du rapport de M. Blanqui<lb/>après la lecture duquel il nous paraît difficile de rester<lb/>partisan de l'égalité du salaire et d'un système qui mettrait<lb/><lb/>à la charge de l'Etat Porganisation et la direction des in-</p>
+        <p rend="labelled"><lb/>La misère pèse d'un poids très-inégal sur les membres divers<lb/>de le famille industrielle. Il existe une différence énorme entre le<lb/>paysan qui travaille libre au grand air et maître de la cabane qui<lb/>l’a vu naître et l’ouvrier de manufacture attelé au rouage de<lb/>mécanique, locataire souvent insolvable d’un réduit chétif et mal-<lb/>sain. Il ne faut pas confondre non plus ces habiles travailleurs du<lb/>Jura et de la Picardie, cultivateurs pendant l'été, horlogers o<lb/>serruriers pendant l’hiver, avec les habitans étiolés des caves de<lb/>Lille, entassés pêle-mêle dans les habitations immondes dont la vue<lb/>seule fait horreur. Au sein même de la capitale, les ouvriers intel¬<lb/>ligens et sédentaires n'ont rien de commun avec les chiffonniers</p>
+        <p rend="labelled"><lb/>L'observateur, exercé à l'étude de ces graves questions, n'i-<lb/>gnore pas que, dans une filature de coton, on compte pour le me<lb/>ne nombre d’heures de travail des salaires très-différens. On voit<lb/>des éplucheuses et des cardeuses condamnées à vivre au milieu<lb/>d'épais nuages de poussière, pendant que les fileurs et les ratta-<lb/>cheurs respirent librement dans de vastes ateliers bien éclairés,<lb/>bien aérés. Dans les usines consacrées aux toiles peintes, certains<lb/>ouvriers travaillent sans cesse les pieds dans l'eau courante, tandis<lb/>que d’autres, enfermés dans des étuves suffocantes, ne cessent ja¬</p>
+        <p rend="labelled"><lb/>« Que dire des différences bien plus tranchées qui existent dans<lb/>la condition des ouvriers du Nord et de ceux du Midi, de l'in-<lb/>fluence exercée par le climat sur le bien-être, de celle qui résulte<lb/>de la supériorité de l'instruction et de mille causes agissant en sens<lb/>divers et qui permettent rarement d’assimiler la position d’un ou-<lb/>vrier à celle d'un autre? L'infinie variété des aptitudes, des mé-<lb/>tiers, des tempéramens, produit une égale variété de situations,<lb/>de profits, de salaires. Il suffit d’entrer dans une usine pour y trou<lb/>ver une foule de catégories d’ouvriers dont la nomenclature défie<lb/>la mémoire la plus exercée. La fabrication d'une aiguille exige<lb/>plus de dix opérations délicates, et celle du fil à coudre en exige le<lb/>double. Il n’y a pas une locomotive, un banc à broches, un métier<lb/>de tissage, qui n'ait mis à contribution l'habileté de cent person-</p>
+        <p><lb/>Après avoir montré en quelque sorte l'engrenage de<lb/>mille industries particulières dans une industrie, M. Blan¬<lb/>qui démontre mathématiquement que la guerre est forcé¬</p>
+        <p><lb/>Nous sommes, dit-il, tributaires des Etats-Unis, du Bré-<lb/>sil, de l'Egypte pour nos manufactures de coton, qui s'arrê¬<lb/>teraient frappées de mort, si ces contrèes lointaines cessaient<lb/>de nous fournir les matières premières. Nous tirons une<lb/>nasse considérable de chanvres de la Russie, et nos plus</p>
+        <p><lb/>L'existence de nos fabriques est sans cesse à la merci d’un<lb/>droit d'entrée ou de sortie. Nous ne pouvons pas faire de<lb/>bons aciers sans avoir du fer de Suède. Notre navigation à</p>
+        <p rend="labelled"><lb/>Au lieu de venir en aide à la fille d'un ami de votre père et<lb/>d’accueillir favorablement une demande pour laquelle je recon¬<lb/>nais n’avoir aucun droit légal, mais le plus haut titre moral, on<lb/>m'a, en votre nom, adressée à des FONDS SPECIAUX, dont je</p>
+        <p><lb/>Le National va-t-il encore s'écrier: Pouah! cela soulève le<lb/><lb/>œur.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <p><lb/>« Le paquebot-poste le Mentor, entré hier au soir dans</p>
+        <p rend="labelled"><lb/>notre port, venant de Civita-Vecchia, nous a apporté une<lb/>nouvelle qui. quoique prévue, a causé dans notre ville une</p>
+        <p><lb/>û s'embarquer le 26 à<lb/>Civita-Vecchia, sur le bateau à vapeur français le Ténare,<lb/>qui est attendu à tout instant à Toulon ou à Marseille.<lb/>M. d'Harcourt, ambassadeur de France à Rome, accompa¬<lb/>gne le pape; avec lui se trouvent également plusieurs mem¬<lb/>bres du sacré collége, dont quelques-uns ont couru les plus<lb/>grands dangers pour échapper aux fureurs des misérables<lb/>qui tiennent la capitale du monde chrétien sous le joug de</p>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>par voie télégraphique, annonce que le pape est arrivé à poursuivant à toutes jambes, il se mit à fuir et jeta lc cha-</ab>
+        <p><lb/>tains fonctionnaires républicains, defenseurs enthou cas-<lb/>tes de la candidature de M. Cavaignac, comprennent le suf¬<lb/>frage universel et la souveraineté du peuple. Le canton<lb/>d’Arnay-le-Duc, entre autres, sera sans doute flatté de con¬<lb/>naître les opinions politiques de son conseiller général,<lb/>M. Camille Bourceret, procureur de la République à Châ¬<lb/>tillon-sur-Seine, et signataire d’un manifeste en faveur du<lb/>général Cavaignac. On sait que le décret de l’Assemblée na¬<lb/>cionale, qui fixe au 10 décembre l’élection du président,<lb/>permet aux conseils généraux de diviser en sections élec-<lb/>torales les cantons, et de porter jusqu'à quatre le nombre<lb/>de ces divisions. C’est là une excellente mesure pour em¬<lb/>pêcher que le vote des habitans de la campagne ne soit il¬<lb/>lusoire, et pour consulter enfin sérieusement la majorité<lb/>du pays. Le vote dans la commune serait mieux encore, et<lb/>on y arrivera. Mais il paraît que les républicains satisfaits<lb/>sont déjà dégoutés du suffrage universel qui n’a plus rien<lb/>a leur donner, et qui pourrait, bien au contraire, leur ôter<lb/>quelque chose. Dans une des dernières séances du conseil<lb/>general, M. Camille Bourceret s’est prononcé seul contre la<lb/>division des cantons en sections; il a même fait un long<lb/>discours à l’appui de son étrange opinion. Selon ce magis¬<lb/>trat républicain, il faut préférer la qualité des èlecteurs à<lb/><lb/>leur quantité, et l'important n’est pas que tous les électeurs<lb/>votent, mais que les bons seulement soient appelés à don¬<lb/>ner leur suffrage. Or, les bons électeurs sont ceux qui nom¬<lb/>meront M. Cavaignac, lequel, sans doute, par reconnaissan-<lb/>ce, fera quelque chose pour M. Bourceret. Il faut donc ôter<lb/>aux habitans des campagnes la possibilité matérielle d’ar-<lb/><lb/>river le jour de l'élection auprès de l’urne électorale, parce<lb/>qu’on se défie singulièrement de leur patriotisme et de leur<lb/>bon sens qui leur font préférer M. Louis Bonaparte à M.<lb/>Cavaignac. Il est un peu difficile de montrer plus de mé¬<lb/>pris pour le peuple et sa souveraineté que n’en affichent<lb/>ces parvenus du nouveau régime. On se rappelle, du reste,<lb/>que M. Camille Bourceret, qui n’était pas le moins du mon¬<lb/>de républicain la veille du 24 février, s’empressa, le 25 fé-<lb/>vrier, de quitter le barreau de Dijon pour aller solliciter<lb/>une place auprès du governement provisoire, qui nous le<lb/>renvoya procureur de la République. Est-ce que M. Bour¬<lb/>ceret ne se trouve pas content? est-ce qu’il aspire à devenir<lb/>le collaborateur plus immédiat de M. le procureur généra<lb/>que ridicule, si elle n'était odieuse, ont adressé une pro-<lb/>clamation. En quittant Rome, le Saint-Père a fait connai¬<lb/>tre sa résolution à M. Galletti, ministre de l’intérieur, par<lb/>l’intermédiaire du marquis Pachetti, auquel il a écrit. Sa<lb/>Sainteté n’annonçait pas sa destination, et à l’heure qu’il<lb/>est, nous ignorons encore s’il doit se rendre dans nos murs,<lb/>ou s'il doit poursuivre sa route pour une ville de l'inté-</p>
+        <p><lb/>mouvement des révolutionnaires romains prenait un carac¬<lb/>tère de plus en plus alarmant. Les princes Canino et Bor¬<lb/>ghèse ne se dissimulaient plus pour dominer et conduire<lb/>le flot populaire qu’ils ont tant contribué à déchaîner. Tel<lb/>était le délire de cette populace ignoble, que des coups de<lb/>feu ont été tirés sur notre corps diplomatique, qui a pro¬<lb/>tégé la fuite de Pie IX ; une voiture de M. d’Harcourt l'a<lb/>conduit à Ostie, où il a été recueilli par le Ténare, venu à</p>
+        <p><lb/>sont arrivés à Marseille à bord du Mentor qui portait aussi</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>en date du 26 novembre, parvenue de Marseille à Paris</p>
+        <p rend="labelled"><lb/>liens par un mot qui restera. Nous avions la démocratie<lb/>pacifique, la démocratie socialiste, la démocratie améri¬<lb/>caine; grace aux meurtriers de M. Rossi, nous avons la</p>
+        <p><lb/>La mercuriale publiée par le Moniteur signale une<lb/>nouvelle baisse dans le prix des blés pour la dernière quin¬</p>
+        <p><lb/>20; la 2^e section, de 15 fr. 99 à 15 fr. 89; la 3^e section, de</p>
+        <p><lb/>On voit que la baisse est générale, et qu’elle a porté sur¬<lb/>tout sur la 1re classe, par le fait de la mercuriale de Mar¬<lb/>seille, qui a baissé de 22 fr. 35 c. à 21 fr. 79 c. C'est encore<lb/>à Marseille cependant que sont les prix les plus élevés,<lb/>puis à Paris, à 20 fr. 25 c.; puis à Saint-Ló, à 17 fr. 37 c.;</p>
+        <p><lb/>12 fr. 42 c.; à Saumur, 12 fr. 70 c., etc.— Paris a baissé de<lb/><lb/>miciliée à Balon, commune de Gerland, apercut vers midi<lb/>environ, assis devant sa maison, un malheureux étranger<lb/>qui vint implorer sa charité et en reçut des secours. Cet<lb/>homme partit, et Marie Ragondot rentra chez elle. Au bout<lb/>d'une heure elle sortit et traversa le village pour aller aux<lb/>champs. En passant devant la maison de la veuve Mau¬<lb/>chausset, elle vit la fenêtre s’agiter et entendit du bruit à<lb/>l'intérieur; mais, attribuant ce bruit à un chat, elle continua<lb/>son chemin jusqu’à un champ de maïs, lui appartenant.<lb/>Elle était occupée à tresser un berceau de paille à son jeu-<lb/>ne enfant, qu’elle avait apporté avec elle, quand elle aper¬<lb/>çut dans le chemin, près d’elle, le mandiant auquel elle</p>
+        <figure type="decoration"/>
+        <p><lb/>sac assez volumineux; comme elle l’avait vu dans le dénue-<lb/>ment le plus complet, elle songea de suite que ce pouvait<lb/><lb/>bien être lui qui avait pénétré dans la maison de la veuve<lb/>Maachausset, et y avait fait le bruit qui avait frappé ses<lb/>oreilles. Elle courut donc aussitôt à cette maison, vit un<lb/>carreau de la fenêtre brisé, et cette fenétre s’ouvrit sans ef¬<lb/>fort ; alors, convaincue que le mendiant avait commis un<lb/>vol, elle revint sur ses pas, et se mit à sa poursuite avec<lb/>une énergique rapidité. Celui-ci apercut Marie Ragondot le<lb/>peau et le sac; mais Marie Ragondot l’atteignit, et le sai¬<lb/>sissant au collet avec vigueur, elle l’entraîna seule de Bal¬<lb/>lon à Gerland devant le maire, entre les mains duquel elle<lb/>le laissa. Ce mendiant, c'était Lhuillier, et le sac qu'il por¬<lb/>tait contenait les objets volés par lui chez la veuve Man¬<lb/>chausset; il avoua son crime, et déclara qu’il sortait de la<lb/>maison centrale de Clairvaux, où l’avaient conduit deux<lb/>vols qualifiés. Lhuillier est condamné à vingt ans de tra¬<lb/>vaux forcés. M. Mandet soutenait l'accusation; la défense</p>
+        <p rend="labelled"><lb/>prévenu de fabrication de fausse monnaie. Les témoins ne<lb/>s'étant pas trouvés à l'audience, la cour a remis l'affaire à</p>
+        <p rend="labelled"><lb/>et-Loiff), es. —évand e couy, det bilssuà ivolontaires</p>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>l'après-midi, les nommés Claude Gauthey et Jean-Louis Ra-<lb/>but travaillaient ensemble dans un champ de terre, appar¬<lb/>tenant à Jean Lafoy, leur maître ; une légère querelle s’en¬<lb/>gagea alors entre eux ; Rabut fit quelques observations à<lb/>Gauthey, en se plaignant qu’il eût pris la tâche la moins<lb/>lourde dans le travail commun. Gauthey s’irrita de ce re-<lb/>proche, et lança à Rabut un violent coup de pierre dans<lb/>l’aine; Rabut tomba sur le coup. Gauthey reprit son travail<lb/>sans porter aucun secours à sa victime. Cependant Rabut<lb/>se traîna péniblement jusqu’à un chemin voisin, où il fut<lb/>rencontré sur le soir par son maître Lafoy, qui l'aida à re-<lb/>gagner la maison; il expira le lendemain matin à 10 heu-<lb/>res, après d’horribles souffrances. A raison de ces faits,<lb/>Gauthey fut traduit d'abord devant la cour d'assises de Sao-<lb/>ne-et-Loire; condamné par cette cour, il se pourvut en cas¬<lb/>sation. L'arrêt ayant été cassé et l'affaire renvoyée devant<lb/><lb/>la cour de Dijon, M. Dumont, pour son client, plaide le sys-<lb/>tème de la provocation qui obtient plein crédit devant le<lb/>jury. Gauthey est acquitté. M. Houdaille soutenait l'accu-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <p rend="labelled"><lb/>cile fixe, est prévenu de vol dans une maison habitée avec<lb/>escalade et effraction. L'accusation relève contre lui les</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="2"/><lb/>une invasion deja matresse de nos frontières de l'Est, but</ab>
+        <p><lb/>propoVer un projet de délibération sur les demandes for-<lb/>mées au gouvernement par un grand nombre d’habitans<lb/>de Dijon, relativement à la snppression de la division mi-<lb/>litaire dont le siège était à Dijon, donne lecture du projet<lb/>adopté par la commission. — La rédaction en est adoptée.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>clamation d’un grand nombre de citoyens contre la sup-<lb/>pression de la division militaire dont cette ville était le<lb/>chef-lieu, suppression ordonnée par le décret du gouver-</p>
+        <p><lb/>seulement dans un but d’économie, les avantages que Dijon<lb/>doit à sa position géographique et topographique, à son<lb/><lb/>importance militaire et stratégique, à ses nombreuses voies<lb/>de communication, aux ressources de toute nature que<lb/>présente ce département dont elle est le chef-lieu, n’ont pas</p>
+        <p><lb/>de départ de huit routes nationales ou départementales<lb/>qui rayonnont dans toutes les directions, et dont plusieurs</p>
+        <p><lb/>communication par eau, se dirigeant l'une à l'Océan par le<lb/>canal de Bourgogne, l’Yonne et la Seine, l’autre à la Médi¬<lb/>térranée par le canal, la Saône et le Rhône, la 3^e à lamer du</p>
+        <p><lb/>de lelle de chemin de frallant :oa tionud etros, le Ha<lb/><lb/>vre et Calais; la 2^e sur Lyon et Marseille ; la 3^e sur Mul¬<lb/>house et Strasbourg; que le conseil supérieur de la guerre<lb/>sur l'opinion émise par le maréchal Soult, alors ministre<lb/>de la guerre, s’est prononcé pour le passage par Dijon (com¬<lb/>me point d’une grande importance militaire et stratégi-</p>
+        <p><lb/>de réunion de l'armée de réserve qui remporta l'immor-</p>
+        <p><lb/>feQu',le s dea touj, ue du dl systebe de gtude le rur l'ofe<lb/>réserve destinée à agir soit en Italie, soit sur le Rhin, et<lb/>dans certains cas à couvrir le centre de la France contre<lb/>retrancté sous les murs de Dijon, et conservant aicsi<lb/>nœud de nos grandes communications, appuyée comme elle</p>
+        <p><lb/>créés au milieu d’un département riche en ressources de<lb/>toute nature, au centre d'une population connue par son<lb/>énergie et son patriotisme, la désígne comme devant être<lb/>le quartier-général d'un commandement militaire impor-¬</p>
+        <p><lb/>taires, Dijon a toujours ete le siege de la 18e, et que ce<lb/>se sont succédés en France; qu'enfin, les souvenirs histo-<lb/>riques qui se rattachent à la ville de Dijon, comme ancien¬<lb/>ne capitale d’un état puissant et belliqueux, le grand no-<lb/>gne et sa capitale, le goût des lettres, des sciences et des<lb/>les nombreux étalissemens scientifiques et d'instruction<lb/>que possède cette ville, sont des titres à ajouter à ceux qui<lb/>viennent d'être énumérés pour qu’elle ne soit pas privée<lb/>plus longtemps de l'avantage d'être le chef-lieu d'une divi-</p>
+        <p><lb/>are<lb/>l’unanimité, qu’il sollicite du gouvernement le rétablisse-<lb/>ment du siège d’une division militaire à Dijon, et charge M.<lb/>le maire de transmettre au chef du gouvernement et au</p>
+        <figure type="table"/>
+        <p><lb/>truction de vos lecteurs, livrer à la publicité la lettre con¬<lb/>fidentielle qu'il a adressée à MM. les percepteurs de son dé-</p>
+        <p><lb/>des rouges (et re nom bren ent st pa grnd), às dexptiles<lb/>voteront pour Louis-Napoléon Bonaparte. Le 17e léger, qui<lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>novembre, pour nous servir de ses expressions, « Voild une<lb/><lb/>Puisque le Courrier ètait en train de parler des on dit du ci¬<lb/>par ce qui se passe dans la Côte-d'Or, M. Proudhon ne s'est</p>
+        <p><lb/>la salle de Flore. Le soir, il y a eu un bal, où étaient con¬<lb/>traints de donner chacun à la porte la somme de vingt¬<lb/><lb/>cette étrange perception à été faite dans un but d’humani-<lb/>le nombre, grace à l'état prospère où nous sommes, s'aug-</p>
+        <p ana="#zabanshenas_ext_0.7"><lb/>du géneral Canigval. Lmrádautre éecto raresen falaint</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>des circulaires en faveur des candidats rouges. Et, certes,<lb/>ce n'est pas nous qui les y avions mises ; mais il paraît que;<lb/><lb/>espérons bien, cependant, que pareil fait ne se renouvelle-</p>
+        <figure type="decoration"/>
+        <p><lb/>Le produit de cette souscription sera envoyé au comité de<lb/><lb/></p>
+        <pb facs="0003.xml"/>
+        <figure/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p><lb/>esieur Trivier, prêtre du diocèse de Dijon, a, depuis plusieurs</p>
+        <p><lb/>atholicisme et exerce à Mansle les fonctions de ministre du<lb/>au maire de La Tremblade, devant lequel le mariage devait<lb/>lans les ordres sacrés, même après avoir renoncé au sacerdò-<lb/>intable à voir. On attribue sa mort à un détournement de</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>L'un de ces jours derniers, un autre artilleur, se trou-<lb/>int en compagnie d'un de ses camarades, aurait été, nous<lb/>1-on, saisi tout-à-coup d’une monomanie sanguinaire,<lb/>sans motif aucun, l'a porté à vouloir trancher le poi¬<lb/>let à son ami. Déjà il lui avait coupé assez profondement<lb/>chairs avec son couteau, lorsque celui-ci l'a repoussé<lb/>un violent coup de poing. Le pauvre fou a aussitôt pris la<lb/>le, et a gagné les champs et les bois même, où il n'a pu</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Un autre militaire de notre garnison vient de donner à<lb/>patrouille qui le poursuivait une leçon de gymnastique,<lb/>laquelle elle n'a pas jugé à propos de profiter. Pressé<lb/>n peu trop près, notre champion a franchi le parapet<lb/>rempart, sauté dans le fossé sans se blesser, et a pris sa</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/> e doube decaitre, et oede<lb/>Au marene de ene 70 le double décalitre; et l'orge de</p>
+        <p rend="labelled"><lb/>-Le sieur Gamet, avocat à Semur, et bien connu dans<lb/>e ville, vient detre cond am néa s mois de prison pour</p>
+        <p><lb/>Le mouvement de notre port, sans cesser d'être actif, n'a pas<lb/>aussi prononcé que la semaine dernière. Depuis le 23 novem<lb/>jusqu'à hier 1er décembre compris, il est sorti de notre port<lb/>5 bateaux portant 4,135 tonneaux de céréales, c’est-à-dire de blé<lb/>pine, farine et légumes, et 4 bateaux pour 608 tonneaux de fers<lb/>ontes.—12 bateaux de denrées reslent en chargement. En sup-<lb/>nt que la moitié du chargement ait été avoine, la valeur de la<lb/>te en céréales seulement irait à peù près au chiffre de 700,000<lb/>ics. A pareille époque de 1847, un semblable convoi aurait dé-<lb/>que de 18 à 19 fr. 25, et l'avoine de 12 50 à 13 50. — C’est<lb/>eur en vaut mieux, mais serail-it plus froissé. si la denrée<lb/>nissait au laboureur de quoi payer ses charges, et procurer à<lb/>La dépréciation d'un produit de quelque nature qu'il soit est</p>
+        <p><lb/>urs la cause ou l’effet de la dépréciation des autres. — L’a¬<lb/>s(le gain, pour lui comme pour le manufacturier, consiste dans<lb/>cédant des recettes sur les dépenses), il fait faire des répara-<lb/>ns à ses bâtimens, il fait construire, il achète des habits neufs<lb/>lui et pour les siens; il se donnera même des choses qui tien-<lb/>pentier, le charron, etc., sont plus oecupés; que le marchand<lb/>Ainsi, tout se tient, tout s’enchaîne; toutes les industries sont<lb/>s; ce sont les membres d’un même tout! Quand il arrive que<lb/>à plaindre, dans tout cela, est le petit propriétaire-rentier.<lb/>e 600 francs. Le même raisonnement peut être appliqué au pro¬<lb/>aire de vignes. — Telles sont cependant les conséquences de<lb/>uine du crédit et de la destruction de la confiance. — Chacun<lb/>sait que trop à quels événemens est du ce fâcheux état de cho-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nav_0.1">
+        <p><lb/>  e agée de 66 cau, dun heutlerie et dun mo hin à endt</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.1">
+        <p><lb/>Rejet de l'amendement de M. Sauteyra par 337 voix contre 170;</p>
+        <p><lb/>M. Lagrange donne lecture de diverses propositions et récla-<lb/>mations, les unes relatives aux moyens praticables à donner aux<lb/>malades des hôpitaux de pouvoir voter dans les hôpitaux; les au¬<lb/>tres à une demande de condamnés politiques lyonnais, à une pé¬<lb/>tition revêtue de plusieurs milliers de signatures de citoyens lyon-<lb/>nais, demandant une amnistie générale, etc., etc. — Renvoyés au</p>
+        <p><lb/>Quant aux malades dans les hôpitaux, M. Dufaure fait observer<lb/>que leur situation est la même que pour les citoyens malades dans<lb/>leurs domiciles, et qu’on ne peut faire voter individuellement.</p>
+        <p rend="labelled"><lb/>Lagrange réclame la discussion immédiate de la proposition<lb/>relative aux transportés. L'assemblée décide que toutes les propo<lb/>sitions ayant trait à cette question seront discutées immédiatement</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Adoption des chapitres relatifs au service extraordinaires. Les<lb/>chapitres 47, 48 et 49 sont réservés. — Adoption des chapitres<lb/>concernant les contributions directes, p'ensreis à feuent, domaines<lb/>brer le mariage dans le cas d'opposition, avant qu'on leur en<lb/>remis main-levée, le législateur n’a pas voulu confier à ces magis<lb/>trats le soin d'apprécier le mérite de l'opposition. M. Lavallée ne<lb/>pouvait donc pas exciper de la non-signification aux parties con<lb/>tractantes pour réduire à néant l'opposition et passer outre à la cé-</p>
+        <p rend="labelled"><lb/>— M. le préfet de police vient de prescrire des ordres<lb/>très sévères à l'occasion de certains bruits qui ont couru<lb/>sur des dépôts clandestins d'armes et de munitions de<lb/>guerre. Une surveill ince rigoureuse est exercée dans plu-<lb/>sieurs quartiers de Paris signalés particulièrement à l'au¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.6">
+        <ab><milestone unit="column" n="3"/><lb/>Ine dépêche télégraphique de M. le gouverneur général de<lb/>l'Algérie m’informe que le résultat du scrutîn pour l'élection du<lb/>président de la République ne pourra ètre connu à Alger que le<lb/>16; que ce résultat, expédié le 20, ne pourra arriver à Paris que le</ab>
+        <ab type="head"><lb/>CORRESPONDANCE PARTICULIERE.</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>M. le président. Je viens de recevoir de M. le ministre de la</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Discussion sur le projet de loi tendant a comprendre 'embran-</p>
+        <p><lb/>L'Assemblée passe à la discussion des articles qui sont adoptés.</p>
+        <p><lb/>Le comité présente sur ce chapitre plusieurs réductions dont le</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>I. Maissiat combat cette réduction comme tendant à désorga-<lb/>niser le service forestier spécial. Le personnel actuel est à peine<lb/>suffisant, et l'on veut le réduire. L'orateur entre dans une série de<lb/>considérations scientifiques pour montrer tous les services que<lb/>peut rendre un personnel puissant et intelligent; car ce n’est p<lb/>assez qu’il soit nombreux, si la science lui fait défaut; il empêchera<lb/>peut-être la ruine des forêts, mais il ne pourra les améliorer et en<lb/>tirer tout ce qu’elles peuvent rendre. Par la méthode forestière ra¬<lb/>tionnelle, on obtient d’une forêt le maximum de ce qu’elle peut<lb/>produire, tout en ménageant l’avenir. Mais cette methode exige<lb/>le maximum du personnel. Le bon aménagement importe cepen<lb/>dant considérablement au pays, à notre marine, à notre industrie,<lb/>à notre agriculture, si nous ne voulons pas voir se réaliser la pro-</p>
+        <p><lb/>L'orateur, parlant des progrès qu'on peut réaliser dans la sylvicul-<lb/>ture, cite l’exemple d’une petite commune du Gard, où l'on est par¬<lb/>venu à faire croître certains arbres en forme de fourches. Ces four-<lb/>ches naturelles sont excellentes, et il en résulte pour la commune<lb/>un commerce qui ne produit pas moins de 70,000 fr. par an. L’o-<lb/>rateur insiste sur la nécessité de multiplier les voies de communi-<lb/>cation dont l'absence, dans certains départemens, entraîne des<lb/>pertes de bois considérables. Pour l'Aude seule, cette perte n’est</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>L'orateur insiste pour le maintien du personnel complet, d'au-<lb/>tant plus nécessaire que, depuis la révolution de février, le forêts<lb/>sont en proie à des dévastations qui s'élèvent à présent à plus de</p>
+        <p rend="labelled"><lb/>I. Julien Lacroix soutient la réduction. Il se plaint qu’on ap-<lb/>pelle désorganisation la suppression des abus. La réduction por¬<lb/>te surtout sur l'état-major de l'administration qui a toujours été e<lb/>augmentant, et depuis 1832 grève le budget d’un accroissement de<lb/>dépenses de plus de 850,000 fr. L’administration prétend quo<lb/>l'accroissement des revenus résulte de l'augmentation des en<lb/>ployés supérieurs, c’est une erreur. Il est facile de démontrer<lb/>que l'élévation des revenus tient à des causes toutes différentes<lb/>par exemple, à des coupes de bois extraordinaires et au renché-</p>
+        <p><lb/>M. Trouvé-Chauvel, ministre des finances, combat la réduc-<lb/>tion qui a été proposée par le comité sur le personnel de l'adminis-<lb/>umens qui ont été développés<lb/>M. Maissiat.̂ a séace cntinue</p>
+        <quote><lb/>— La commission chargée d'examiner le projet de loi modifi-</quote>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p><lb/>Ce matin, une foule considérable stationnait sur la place Ven-<lb/>dôme, aux environs de l'hôtel habité par Louis Bonaparte; elle<lb/>s’étendait jusqu’à la rue Neuve-des-Petits-Champs, d’un côté, et<lb/>de l’autre, jusqu’à la rue Castiglione. Les curieux montaient jus<lb/>qu'à l’appui des fenêtres pour voir à sa sortie le neveu du grand<lb/>homme. Du reste, cette foule parfaitement inoffensive ne causait<lb/>sur l'impô du sel, a pronone a la majorité de huit vo x<lb/>des 2 sur la taxe, à partir du 1^e</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <figure type="table"/>
+        <head><lb/>Marché au bétail de Dijon. — DU 1^e EÉC. 1848.</head>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>l'Assemblée nationale, dans les couloirs et dans la salle<lb/>Pas-Perdus, on s’entretenait des deux événemens à l'ordre du<lb/>p<lb/>jour: l’arrivée du pape et l’élection du président. On ne savait<lb/>rien de nouveau ni de positif quant au premier; pour le deuxième,<lb/>on assure que le département de la Seine Inférieure se pronon-</p>
+        <p rend="labelled"><lb/>On annoncait hier soir qu'un des deux régimens de notre garni-<lb/>son, faisant partie de la brigade du général Mollère, le 33e, avait<lb/>reçu l'ordre de faire ses préparatifs de départ. Ce régiment quit-<lb/>tera probablement notre ville dans la journée d’aujourd’hui. On<lb/>pense que ce régiment, qui doit s’embarquer à Toulon ou à Mar-<lb/>seille, se rend à Civita-Vecchia. Dans ce cas, il ne tarderait pas à<lb/>être suivi par le reste de la brigade qui est toujours prête à par<lb/>ir. Le Courrier de Marseille, du 30, annonce que le même jour,<lb/>à minuit, les troupes se disposaient à s’embarquer au point du jou<lb/></p>
+        <p rend="labelled"><lb/>rente 5 , ce qui a soutenu la rente et déterminé une reprise sur<lb/>les cours de samedi dernier. Du reste, ces escomptes ont beau¬<lb/>coup raréfié les opérations du parquet pour fin décembre, paro<lb/>qu'on y voit la preuve que l'on veut lutter jusqu'à l'issue de l'élec-<lb/>on contre la tendance à la baisse. En attendant, les rachats ont<lb/>déterminé un violent mouvement de hausse sur toutes les valeurs</p>
+        <p><lb/>On la répandu le bruit que le pape, avant de s'embarquer à bord<lb/>du Tenare, avait convoqué à Gaëte une espèce de comité de car¬<lb/>dinaux, afin de décider la conduite qu'il devait adopter dans les</p>
+        <p><lb/>La rente 30/0, fermée avant-hier à 43 a ouvert à 43 05; elle à</p>
+        <p><lb/>La rente 50/0, qui était samedi à 65 90, a ouvert à 66 10; elle</p>
+        <p><lb/>L’emprunt de 1848 a varié de 65 70 à 66 90, en hausse de 1.25</p>
+        <p><lb/>Les actions de la banque de France ont monté de 1390 à 1410<lb/>es 4 canaux étaient à 830; le canal de Bourgogne à 660; la caisse</p>
+        <p><lb/>emprunt du Piémont a féchi de 5 fr. à 825; l'emprunt belge</p>
+        <p><lb/>Les actions du nord ont varié de 342 50 à 345; Strasbourg, de 32<lb/>Nantes, de 310 à 311 25; Orléans, de 600 à 630; Rouen, de 557<lb/>50 à 360; Marseille, de 165 50 à 167 50; Bordeaux, à 365; Vier-</p>
+        <p rend="labelled"><lb/>la rubrique de Rome, 25 novembre, à 5 heures du soir. Cette nuit,<lb/>le pape a quitté Rome furtivement. On n'a connu son départ que<lb/>sur les 10 heures du matin, au moyen de la lettre qu’il avait écrite<lb/>au cardinal Sacchetti. On ignore au juste où il est allé; tout ce que<lb/>l’on sait, c’est qu’il était accompagné de l’ambassadeur espagn<lb/>et que tous deux se sont probablement dirigés sur Civita-Vecchis<lb/>oùlils ont pu s’embarquer sur un vapeur de guerre qui, depuis qu<lb/>que temps, était dans le port. On dit que tous les autres ambas-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="table"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.4">
+        <p rend="labelled"><lb/>Naissances. – Du 27 novembre au 1^er décembre, 8 gar¬</p>
+        <p rend="labelled"><lb/>Mariages. — Du 27, Louis-Ernest Laurent, fabricant de<lb/>chapeaux, et Françoise-Adélaïde Pelteret, sans profession.<lb/>Jean-Louis Korchols, chargeur, et Denise-Marie-Louise<lb/>Valleur, ouvrière.—Joseph-Louis-Noël Sala, ouvrier pein¬<lb/>tre, et Marie Bailly, ouvrière. — Du 28, Jean-Baptiste<lb/>Gasq, ouvrier cordonnier, et Catherine Paris, sans pro¬<lb/>fession. — Du 29, Antoine Renard, manouvrier, et Ma-<lb/>rie-Augustine Scié, ouvrière. — Antoine Sauterot, vigne¬<lb/>ron, et Marie Gaudot, manouvrière. — Charles Bourgoin,<lb/>charron, et Anne Bossuet, cuisinière. — Du 30, Claude<lb/>Périchon, domestique, et Marie Drouhin, femme de cham-</p>
+        <p rend="labelled"><lb/>Dééès. – Du 28, Anne Bouvret, ancienne domestique,<lb/>célibataire, rue du Vieux-Collége, 4, 83 ans. — Du 29,<lb/>Pierre Gaillard, fusilier au 14e de ligne, célibataire, 22<lb/>ans. — Marie Faivre, femme de Jacques Prunot, jardinier,<lb/><lb/>rue de l’Ile, 58 ans. — Du 30, Anne Charles, femme de<lb/>Louis Dambrun, manouvrier, rue Sainte-Catherine, 12,</p>
+        <pb facs="0004.xml"/>
+        <ab><milestone unit="column" n="3"/><lb/>Journal de la Côte-d'Or.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <head><lb/>Legouz-Gerland,</head>
+        <p ana="#zabanshenas_fr_0.7"><lb/>vendre aux enchères publiques, définitive¬<lb/>ment et sans aucune remise, le dimanche 17<lb/>décembre 1848, à midi, à Dijon, en l'étude de<lb/>M. Vaissier, et par le ministére de ce der-</p>
+        <p><lb/>Cette maison, propre à toutes espèces de<lb/>commerce, et parfaitement située, est d'un</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Elle est composée d’un magasin au rez-de-<lb/>chaussée, un premier et deuxième étage, ca¬</p>
+        <p><lb/>Lévêque, propriétaire, faubourg Raines<lb/>no 7, et, pour tous autres renseignemens e<lb/>prendre connaissance du cahier des char-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>visée en 8 pièces tant au rez-de-chaussée à Nicolas Méchet, de midi à Etienne Fournier.<lb/>venet, ou à M. Arlin-Guichot, qui habite la section B, de la contenance de 1 are 40 cen-</ab>
+        <ab type="head"><lb/>Etude de M. PETITJEAN, notaire à Dijon,</ab>
+        <p><lb/>sieur Picot, aubergiste, par le ministère de<lb/>M. PETITJEAN, notaire à Dijon, le dimanche</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>comportant un corps de logis sur la rue, di-</p>
+        <p><lb/>8 ares 57 ares de jardin derrière la maison,</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><lb/>ministère de M. DEVILLEBICHOT, commissai- 2 ares 10 centiares, au même lieu, n. 267</ab>
+        <ab type="head"><lb/>Office de M. DEVILLEBICHOT, commissaire- saisies, de couchant à plusieurs.</ab>
+        <p><lb/>posé hors la porte Saint-Bernard, à l'empla-<lb/>cement destiné au débarcadère, près les écu¬<lb/>ries de M. Langlois, à vendre aux enchères,<lb/>lundi prochain 4 décembre, à midi, par le</p>
+        <p><lb/>paiera 5 centimes par fr.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/>VENTE PAR AUTORITÉ DE JUSTICE.</head>
+        <p><lb/>Samedi 9 décembre 1848, à onze heures<lb/>du matin, sur la place du marché au blé, à<lb/>Dijon, il sera procédé à la vente aux enchères<lb/>et au comptant, de meubles et effets mobi-<lb/>liers saisis, consistant principalement en<lb/>meubles meublans en noyer et autres, linge<lb/>et habillemens, batterie de cuisine, horloge<lb/>tables, chaises, outils et marchandises de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <ab><lb/>Pércetmère, de nord sur un chemin, de le-n. 165, section H, de la contenance d’envi-<lb/>vant sur Joseph Gonget, de couchant sur Jean ron 32 ares, tenant de nord à un chemin, de<lb/>ron 25 ares, aboutissant dé levant sur un Fays, n. 612, section A, contenant environ<lb/>contour, de couchant sur le chemin du bois 15 ares 80 centiares, tenant de nord à Char¬<lb/>n. 1047, section A, contenant environ 14 ares ares 10 centiares environ, tenant de nord a<lb/>biet, de midi à Pierre Febvro, de levant et de contour, de midi sur le chemin de Chazeuil,<lb/>23. Une pièce, lieu dit Voie-de-Faâ, n. 258, dûment appelé, le jeudi 28 décembre 1848<lb/>les Aubertin, de couchant sur Joseph Gonget, de midi sur des contours, de levant sur Ni-<lb/>bois d'Occey, de midi à Remy Méot, de levant 13 ares 77 centiares, traversée par un che-<lb/>20 centiares, tenant de levant à la voie ro¬François Constant, de midi à plusieurs, de<lb/>maine, de couchant à Pierre Potey, de nord levant à Pierre Charles, de couchant à la<lb/>ron, n. 184s section B: tenant de nord à Thi-n. 1201, section E, contenant environ 31 a¬</ab>
+        <ab type="head"><lb/>VENTE PAR EXPROPRIATION FORCÉE vant et de couchant à des contours</ab>
+        <ab type="head"><lb/>TERRES ET VIGNES,</ab>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Selongey, en date du 16 août 1848, enre<lb/>gistré, et transcrit au bureau des hypothè</p>
+        <p><lb/>mune en biens du sieur Etienne Doderet<lb/>qui était huissier à Selongey, où elle demeu¬<lb/>re,; 2e demoiselle Gertrude Doderet, sœur de<lb/>la communauté du Saint-Enfant-Jésus, do-<lb/>miciliée à Ham (Somme) ; 3° dame Françoise<lb/>Doderet, épouse de M. Armand Lucan, doc-<lb/>enr médecin, avec lequel elle demeure à</p>
+        <p><lb/>M. Bresson, exerçant en cette qualité près le<lb/>tribunal de première instance séant en cetto<lb/><lb/>ville, où il demeure rue Chaudronnerie, n. 3;</p>
+        <p ana="#zabanshenas_lin_0.7"><lb/>seph Pérectmère, propriétaire, et dame Anné</p>
+        <p rend="labelled"><lb/>de la contenance d’environ 18 ares 70 cen¬chant sur des chemins.<lb/>tiares, aboutissant de midi sur les mariés</p>
+        <p><lb/>4. Une autre pièce, lieu dit Milieu du Fays, min<lb/>contenant environ 18 ares 10 centiares,<lb/>aboutissant de nord sur Symphorien Potey,</p>
+        <p><lb/>5. Uue autre qièce, au même lieu, n^o 594, faisant contour.<lb/>section A, de la contenance d’environ 12 ares<lb/>20 centiares, tenant de nord au chemin du</p>
+        <p><lb/>6. Une autre pièce, lieu dit les Baraques, Angelot, de couchant sur Joseph Méot.<lb/>n. 659, section A, de la contenance d’envi¬<lb/>d'Occey, de nord sur Denis Méchet, de midi les Méot, de couchant à Rabier-Buzenet.</p>
+        <p><lb/>de la contenance de 2 ares 95 centiares envi¬<lb/>3 caves, 3 greniers, issue sur la rue, issue baut-Potey, de midi à plusieurs, de levant à res 10 centiares, joignant de nord Jean Pac-</p>
+        <p ana="#zabanshenas_srd_0.9"><lb/>tiares; tenant de nord à Antoine Charles, de</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>tion B, de la cantenance de 2 ares 30 cen-<lb/>tiares; tenant de nord à Antoine Charles, de<lb/>midi à Rabiet-Buzenet, de levant à la veuve<lb/>Chardelet, et de couchant aux parties saisies.</p>
+        <p rend="labelled"><lb/>section B; joignant de nord François Ecurel,</p>
+        <p><lb/>12. Une vigne, au même lieu, n. 294, sec-<lb/>tion B, de la contenance d’environ 1 are 50<lb/>centiares; tenant de nord à Nicolas Normand,<lb/>de midi à Nicolas Urbain, de levant à plu¬</p>
+        <p><lb/>tion B, de la contenance de 1 are 90 centia-<lb/>res, tenant de nord à Nicolas Mariotte, de<lb/><lb/>midi à Pierre Serac, de levant à plusieurs,</p>
+        <p><lb/>section B, de la contenance d’environ 4 ares<lb/>30 centiares, tenant de nord à Jacques Sam¬<lb/>prez, de midi à Etienne Fournier, de le¬</p>
+        <p><lb/>1123, section B, de la contenance d'environ<lb/>4 ares 15 centiares, joignant de nord J. Tru¬<lb/>chot, de midi un ruisseau, de levant les he¬<lb/>ritiers Fernet, de couchant Nicolas Blime.</p>
+        <p><lb/>201, section D, de la contenance d’environ<lb/>1 are 80 centiares, aboutissant de nord à<lb/>une ruelle, de midi sur Thibault Pèret</p>
+        <p><lb/>be-au Rouet, n. 1292, section F, de la con¬Izier, où ladite dame demeure ; 4° Anne Cor¬<lb/>et de midi à des contours, de levant à Denis</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>n. 1634, section F, contenant environ 18 a-<lb/>res 70 centiares, tenant de nord et de midi à<lb/>Febvre, son épouse, demeurant ensemble à des contours, de levant à François Pauffard, sieur Etienne Cornemillot, qui était proprié-</p>
+        <p rend="labelled"><lb/>dite commune de Sacquenay, dont la dési- Combes-de -l'Eprouy, n. 776, section G, con-Ameurant aussi à Fauverney, en sa qualité de<lb/>1. Une pièce de terre, lieu dit En Bellevue, sur Antoine Fournier, de levant et de cou¬ riage avec la dame Catherine Cornemillot</p>
+        <p rend="labelled"><lb/>Couchenet, n. 387, section A de la matrice midi à un contour, de levant à Nicolas Jean- sur la requête de toutes les parties, le 23</p>
+        <p rend="labelled"><lb/>Une pièce de terre, au même lieu, n. 22. Une autre pièce, lieu dit la Chapelle, dont il s’agit aura lieu même au-dessous d<lb/>393, section A, de la contenance de 18 ares n. 304, section H, contenant environ 18 a- la mise à prix, fixée par le jugement du 24<lb/>60 centiares; tenant de nord à Diénon-Ra¬res 30 centiares, aboutisant de nord sur un février dernier;<lb/>de levant sur Pierre Charles, de couchant Pierre Cornemillot, propriétaire à Fauver-</p>
+        <p rend="labelled"><lb/>geotte, n. 546, section A, de la contenance section F, de la contenance d’environ 16 a-heure de une après midi, en l'audience des<lb/>environ de 16 ares 50 centiares, joignant de res 70 centiares, du côté du nord finissant criées du tribunal de première instance de<lb/>nord Pierre Potey, de midi le Chemin du Bois, en pointe sur un chemin de desserte, de mi¬ Dijon, pardevant M. Versillé, juge audit tri¬<lb/>de levant Nicolas Gravelet, et de couchant di aboutissant sur un contour, tenant de le- bunal, commis à cet effet, à la vente par lici-<lb/>vant à J.-B. Clerc, et de couchant à un che- iation et aux enchères, à laquelle tous étran-</p>
+        <p rend="labelled"><lb/>blées, n. 325, section H, contenant environ située à Fauverney, dépendant de la succes-<lb/>de midi sur un contour, de levant sur Char¬21 ares 10 centiares, aboutissant de nord et sion du sieur Etienne Cornemillot.<lb/>colas Méchet, de couchant sur plusieurs et</p>
+        <p rend="labelled"><lb/>25. Une autre pièce, lieu dit Combe-Jac-<lb/>ques, n. 345, section A, contenant environ<lb/>Pierre Maire, et de couchant à François min, aboutissant de nord sur plusieurs, de<lb/>midi sur un contour, de levant sur François</p>
+        <p rend="labelled"><lb/>Ine autre pièce, lieu dit les Bruyères, n. 1166, section E, de la contenance de 24<lb/><lb/>veuve de François Samprez: cette pièce est</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>cot, de midi Simon Mèot, de levant et de cou¬</p>
+        <p><lb/>lieu à l'audience des criées du tribunal civi<lb/>de Dijon, séant au Palais-de-Justice en ladi-<lb/>midi à Rabiet-Buzenet, de levant aux parties te ville, le 28 décembre 1848, à une heure exerçant en cette qualite près le tribunal de</p>
+        <p><lb/>énoncées sous les nos 1, 2, 3, 4, 5,6, 7, 9<lb/>18, 19, 20, 21, 22, 23, 24, 25, 26, 27 et 28<lb/>de la désignation qui précède, sur la mise a</p>
+        <p><lb/>re énoncées sous les numéros 8, 10, 11, 12<lb/>sur la mise à prix de deux cents fr.; 200 fr.</p>
+        <p><lb/>S’adresser, pour prendre communication<lb/>du cahier des charges, au greffe du tribu¬<lb/></p>
+        <note>
+          <p rend="labelled"><milestone unit="column" n="2"/><lb/>DIJON. — IMPKIMERIE DE SIMONNOT-CARION RUE DES CODRANS 22</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <ab><milestone unit="column" n="4"/><lb/>mére, de levant sur Denis Péret mère, et de Dijon, en date des 24 février et 29 juin<lb/>tion D, contenant environ 1 are 60 centia-taire, demeurant à Fauverney ; 2° Françoise<lb/>res, tenant de nord à Thibaut Pèret mère, Cornemillot, femme de Nicolas Moiton, pro¬<lb/>de midi à J. Berger, de couchant et de lepriétaire, demeurant à Dijon, et ledit sicur<lb/>tenance d’environ 29 ares, tenant de nord nemillot, femme de Pierre Quillardet, culti¬<lb/>Pèret mère, de couchant aux héritiers de sieur Quillardet, demandeurs, ayant consti-<lb/>tenant environ 17 ares 80 centiares, abou-père et tuteur lègal à Virginie et Anne Tar¬<lb/>tissant de nord sur Nicolas Degond, de midi nier, ses enfans mineurs, issues de son ma-</ab>
+        <p rend="styled"><lb/>Adjudieation le jeudi 28 décembre 1848<lb/>Dijon, devant M. VERSILLÉ, juge audit</p>
+        <p><lb/>jugemens du Tribunal de premiére instance<lb/>1848, enregistrés, rendus contradictoirement<lb/>17. Une vigne, au même lieu, n. 203, sec-entre : 1o Jean-Marie Cornemillot, proprié<lb/>Moiton ; 3° Jeanne Cornemillot, veuve du<lb/>8. Une pièce de terre, lieu dit sur la Com-sieur Jean Drouelle, qui était propriétaire à<lb/>vateur, demeurant à Fauverney, et ledit<lb/>tué pour leur avoué M. Rouget, demeurant<lb/>à Dijon, rue de la Préfecture, no 22, d’une hérité de la veuve Sirot, sa mère</p>
+        <p><lb/>taire à Fauverney, où ladite dame demeure<lb/>20. Une autre pièce, lieu dit Entre-les- 2^o le sieur Etienne Tarnier; propriétaire, de-<lb/>sa femme, décédée, défendeurs, ayant cons¬<lb/>21. Une autre pièce, lieu dit le Reposoir, titué pour leur avoué M. Morel, demeurant<lb/>aussi à Dijon, rue Berbisey, no 6, d'autre part</p>
+        <p rend="labelled"><lb/>novembre 1848, lequel ordonne que la vente Le Rédacteur- Gérant, J. -B. Is. VINENT</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <head><lb/>Etude d M.M<lb/>rue Berhlog,</head>
+        <p><lb/>sier à Dijon, en date du 28 novembre 1848,</p>
+        <p><lb/>leur avoué M. Jean-Baptiste-Etienne MORET</p>
+        <p><lb/>République près le tribunal de première ins-<lb/>tance de Dijon, copie d'un acte dressé au<lb/>bre 1848, enregistré, constatant le dépôt fa¬<lb/>collationnée d'un procès-verbal d’adjudica.<lb/>tion tranchée en l'audience des criées du mê¬<lb/>me tribunal, à la date du 24 août dernier,<lb/>rendus adjudicataires sur le sieur Jean Sirot,<lb/>ancien cabaretier et tuilier, demeurant ci¬<lb/>ar renseignemens, à M. BRESSON, a-devant à Corcelles-les-Citeaux, puis à Bon-<lb/>nencontre, et actueliement à Saint-Usage,<lb/><lb/>savoir: le sieur Javelier, d'un clos situé au<lb/>village de Corcelles-les Citeaux, moyen¬<lb/>nant le prix principal de 300 fr., et le sieur<lb/>Guy, d'une maison d’habitation, aisances et<lb/>dépendances, et d'un clos situés au même</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>17 avril 1845, entre, 1° le sieur Jean Siro<lb/>dit Corcelles, en sa qualité de subrogé-tuteur</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>sur les immeubles par eux acquis, ils feraient</p>
+        <p><lb/>24. Une pièce, lieu dit Combe-des-Trem¬ mise à prix ci-après énoncée, d’une maison</p>
+        <p><lb/>avec cour et verger, de la contenance de 36<lb/>ares 80 centiares, joignant de levant le sieur<lb/>Tarnier-Provencel, de midi la cour commune<lb/>avec ledit sieur Tarnier et la rue, de cou-<lb/>chant la rue et ledit sieur Tarnier-Provencel</p>
+        <p rend="styled"><lb/>jon, rue de la Prèfecture, 22, et à M. Morel<lb/></p>
+        <pb facs="0005.xml"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>SUPPLEMENE an47 (jeudi 7 décembre 1848) du Journal de la Côte-d’Or.</p>
+        <ab><milestone unit="column" n="4"/><lb/><lb/>angage a dû reproduire létat de mon esprit. Aujourd'hui je me</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.8">
+        <p><lb/>RA<lb/>ous croyons qu’il est important de rappeler aux électeurs<lb/>qu’aux termes de la loi qui règle le mode d’élection, tous<lb/>es bulletins doivent. A PEINE DENULLITÉ, être écrits ou<lb/>mprimés SUR PAPIER BLANC, et ne renfermer aucune</p>
+        <p><lb/>Ainsi, les bulletins en faveur de Louis-Napoléon devront</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Louis-Napoléon Bonaparte.</p>
+        <p rend="labelled"><lb/>Les présidens des scrutins électoraux doivent aussi refu<lb/>er tout bulletin en papier de couleur qui leur serait pré-<lb/>enté ; c'est leur devoir, puisque tous ces bulletins sont</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.9">
+        <head><lb/>Louis-Napoléon Bonaparte.</head>
+        <lg ana="#zabanshenas_fr_0.6">
+          <l><lb/>assez grand pour combler la grandeur de l'abime,</l>
+          <l><lb/>Que, de mille en mille ans, Dieu fait luire à la terre;</l>
+          <l><lb/>fonde.</l>
+        </lg>
+        <lg>
+          <l><lb/>Avec la voix des vents nous l'entendons qui vibre;</l>
+          <l><lb/>Le travailleur le mêle au bruit de ses marteaux;</l>
+          <l><lb/>Des splendides hôtels, des toîts les plus obscurs ,</l>
+          <l><lb/>Dans la moderne histoire et dans tout l'àge antique.</l>
+          <l><lb/>ce peuple ait eu jusqu'ici plus d'un maît.</l>
+          <l><lb/>D</l>
+          <l><lb/>Rentrèrent de l'exil, armés de lèurs vieux droits;</l>
+          <l><lb/>On eut beau nous parler de Berry, d'Angoulême,</l>
+        </lg>
+        <lg ana="#zabanshenas_fr_0.6">
+          <l><lb/>Et pourquoi? d'où lui vient ee culte impérise</l>
+          <l><lb/>Ce n'est pas pour avoir broye comme du sable</l>
+          <l><lb/>Criait sur tous les monts, traversait tous le</l>
+          <l><lb/>Parcourait les cités, pâles comme des veuves;</l>
+          <l><lb/>tqu’il parquait les rois dans son salon d'attente</l>
+          <l><lb/>Qu'on vit entre ses mains toute œeuvre fécondée;</l>
+          <l><lb/>C'est qu'il sut, au milieu de tant d'erreurs écloses</l>
+          <l><lb/>eux,</l>
+          <l><lb/>tprotégea les droits de tous, même de Dieu.</l>
+          <l><lb/>Et protégea les droits de tous, même de Dieu</l>
+        </lg>
+        <lg>
+          <l><lb/>Hélas! nous haletons dans les mêmes tourmentes</l>
+          <l><lb/>Nos jours sont soucieux, nos nuits sont alarmantes;</l>
+          <l><lb/>Où devons-nous passer ainsi de main en main ?</l>
+          <l><lb/>Les partis, plus haineux que sous le Directoire.,</l>
+          <l><lb/>rets</l>
+          <l><lb/>Et se tordent dans l'ombre en aiguisant leurs dards.</l>
+          <l><lb/>Qu'on ne transforme plus chaque ville en caserné;</l>
+          <l><lb/>La France veut un terme aux douleurs de neuf mois.</l>
+        </lg>
+        <lg>
+          <l><lb/>Courage! il n'est pas loin ce terme qu’elle implore;</l>
+          <l><lb/>L'instinct du peuple est sûr, il s'en est souvenu,</l>
+          <l><lb/>Tout le dit, tout l'affirme et ne laisse aucun doute:</l>
+          <l><lb/>Sur quelque point du sol que votre oreille écoute,</l>
+          <l><lb/>our s'assoir au pouvoir comme lu nenes </l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>discrétion en nommant le général Cavaignac;<lb/>Sans peine et sans dédain nous les voyons tous trois.<lb/>Qu'ils soient hommes d'Etat, de parole ou d'épée,<lb/>Qu'ils portent aux perils une ame bien trempée,<lb/>ar combler pleinement un gouffre de malhe413<lb/>Il faut un nom plus fort, plus ample que les les<lb/>C'est qu'ils sont tous grevés de vieilles alliances,<lb/>espoir,<lb/>Que, par reconnaissance ou faiblesse, ou systême,<lb/>Vous craignez, dites-vous, qu'en ce suprême office,</ab>
+        <p><lb/>L'Assemblée nationale, un des journaux les plus influens, qu<lb/>s’était abstenu jusqu’à ce moment, vient de se prononcer, avec<lb/>autant d’énergie que de franchise, pour la candidature de M.<lb/>Louis-Napoléon Bonaparte contre celle de M. Cavaignac. Nous<lb/>croyons devoir reproduire la plus grande partie de l'article de<lb/><lb/>l'Assemblée nationale. Que les électeurs apprécient:</p>
+        <p rend="labelled"><lb/>« La France n’a point confiance dans les hommes du Na¬<lb/>tional, elle ne saurait se livrer pour quatre ans à leur<lb/></p>
+        <lg>
+          <l><lb/>que la République avant tout est sa mèle</l>
+          <l><lb/>Il s’écarte, en un mot, de juin et de brumaire,</l>
+        </lg>
+        <lg>
+          <l><lb/>Que des plans belliqueux ne viennent l'emporter;</l>
+          <l><lb/>Bien que son sein renferme un cœur des moins timides,</l>
+          <l><lb/>ne veut pas graver son nom aux Pyramides,</l>
+          <l><lb/>Qu'on peut se faire grand, comme par des victoires,</l>
+          <l><lb/>En conquerant des biens plus vrais, moins transit,</l>
+          <l><lb/>Leur espoir, leur repos, si long-temps tourmentés;</l>
+        </lg>
+        <lg>
+          <l><lb/>Dans son ardent amour pour l'homme et le pays</l>
+          <l><lb/>ouve si souvent parmi les fils des rois;</l>
+          <l><lb/>Outre que les leçons d'hommes par l'âge instruits,</l>
+          <l><lb/>Comme entre quatre murs la plante prisonnière,</l>
+          <l><lb/>C'est là que, criminel d'avoir trop tôt compris,</l>
+          <l><lb/>Il s'est dit, mille fois, pendant ses longues heures</l>
+          <l><lb/>Oui, ce monde est promis à des phases meilleur de</l>
+          <l><lb/>Les rois s’en vont, poussés par un pouvoir nouveau,</l>
+          <l><lb/>En nous proclamant tous égaux, libres et frères</l>
+          <l><lb/>Heureux, à quelque poids que ce rang l'associe,</l>
+          <l><lb/>Cest-là que, dédaigneux de tout passe-temps vain,</l>
+          <l><lb/>Qu’il chercha jusqu'’au fond de la science antique</l>
+        </lg>
+        <lg>
+          <l><lb/>Mais, quelque militans que ces droits soient Pd'hui:</l>
+          <l><lb/>Ce n'est pas leur valeur qu'il invoque aujourd'hui:</l>
+          <l><lb/>Dans le ciel de la gloire ont mis au premier rang;</l>
+          <l><lb/>Et c'est ce que lui-même a dit mieux que personne</l>
+          <l><lb/>Réveille en ces grands jours la jeune République,</l>
+          <l><lb/>Qui, nous ajouterons cette œuvre à notre cu</l>
+          <l><lb/>Oui, nous épargnerons cette poignante insul</l>
+          <l><lb/>A l'Empereur défunt, toujours vivant pour nous,</l>
+          <l><lb/>D'un ceil plus flamboyant aujourd'hui nous regarde,</l>
+          <l><lb/>FRANCE QUE J’AIMAIS TAMT, SOUVIENS-TOI DE MON NOM.</l>
+        </lg>
+        <p><lb/>La France n’a point oublié les atteintes portées par le gé-<lb/>néral Cavaignac et ses amis à la légalité, cette première<lb/>base de toute conservation sociale, à la magistrature, à la<lb/>liberté de la presse, à la liberté individuelle, — cette ga¬<lb/>rantie suprême de la fortuue et de l'honneur des citoyens;<lb/> l'armée, cette force protectrice de l'indépendance na'<lb/>tionale; à l'armée, que l'on veut désorganiser en suppri¬<lb/>mant le remplacement, et que l'on a affaiblie en la frappant<lb/>à la tête au profit d’ambitions sulbalternes, au profit d'in-<lb/></p>
+        <p><lb/>La France se rappelle aussi les attentats contre la liberté<lb/>individuelle, contre la liberté de la presse:</p>
+        <p><lb/>La garde nationale est profondément blessée de la con¬<lb/>duite tenue à son égard par le (hef du pouvoir. Elle n'a<lb/>point confiance dans l’application d’un système de concen¬<lb/>tration qui déjà l’a fait sacrifier si cruellement;</p>
+        <p><lb/>Il est douteux qu’avec le même chef, elle consente à don¬<lb/>ner à l'avenir son concours avec la même ardeur</p>
+        <p><lb/>La menace de ce que savent faire les minorités, menace<lb/>confirmée par les indiscrétions de l’entourage, révolte tous</p>
+        <p><lb/>De deux choses l'une: ou le général Cavaignac est in¬<lb/>capable de donner snite à cette menace, et alors le danger<lb/>n’existe pas; ou bien il est résolu de la mettre à exécution,<lb/>et alors il ne serait plus qu’un factieux qu’il faut repousser<lb/>dès à présent, qu’il faudrait combattre à outrance, s’il osait<lb/>jamais lever l’étendard de la révolte contre la souveraineté</p>
+        <p><lb/>par la crainte de cette<lb/>menace, serait une lâcheté indigne la France;</p>
+        <p><lb/>Accepter une pareille pression serait agir en esclaves et</p>
+        <p><lb/>Les abus scandaleux, les intrigues de tout genre, les<lb/>moyens honteux employés. aux frais des contribuables,<lb/>pour le succès de cette candidature la déshonorent, et por¬<lb/>teraient par son triomphe une atteinte grave à la dignité,</p>
+        <p><lb/>La constitution avait sagement prévu les abus de pou-<lb/>voir auxquels pouvait donner lieu la candidature du pre¬<lb/>mier fonctionnaire de l'Etat; elle lui interdit de se présen-<lb/></p>
+        <p><lb/>Pour se conformer à l'esprit de la constitution et au sen¬<lb/>timent public, le général Cavaignac aurait dû, avant de<lb/>se présenter comme candidat, abdiquer le pouvoir exécu¬<lb/><lb/>in</p>
+        <p><lb/>Enfin, si d'un côté des concessions faites au parti modéré<lb/>ont donné des espérances, ont attiré quelques sympathies,<lb/>les engagemens de naissance, de tradition, d’amitié, de re¬<lb/>lations, les imprudentes paroles échappées aux sentimens<lb/>intimes, les tendances vers la Montagne, tendances trop<lb/>souvent prouvées dans les actes, au moment même où elles<lb/>étaient dissimulées dans les paroles, ne donnent plus au-<lb/>cun doute sur la direction future de la politique intérieure,<lb/>si le pouvoir ètait maintenu dans les mêmes mains.<lb/>1</p>
+        <p><lb/>Quant à la candidature de M. Louis Bonaparte, la<lb/>situation a bien changé, l’inconnu se fait connaître de plus<lb/>en plus; il réunit autour de lui les hommes politiques les<lb/>plus condidérables. Il est maintenant soutenu par la ma-<lb/>jorité de l'opinion modérée, il possède le vote des popula-<lb/>tions des campagnes. Cet entourage, ce concours offrent<lb/>plus de garanties d'ordre et de force que les hommes du</p>
+        <p><lb/>La retraite du maréchal Bugeaud, les motifs qu'il a don-<lb/>nés de son désistement en faveur de M. Louis Bonaparte,<lb/>ont assuré à ce dernier l'appui des électeurs qui voulaient</p>
+        <p rend="styled"><lb/>Depuis un mois, il a fait un pas immense dans l'opinion</p>
+        <p><lb/>Si l'on ne peut encore s'appuyer sur les preuves de sa ca-<lb/>cantes dans</p>
+        <p><lb/>Si tous les électeurs qui vôtent en sa fave tenant com<lb/>pas en lui un port assuré, ils l'acceptent mainienant com</p>
+        <p><lb/>Par ces motifs, que nous avons analysés briève, es<lb/>qui ont prévalu après avoir été discutés dans plasicars re<lb/>unions, nos amis ont décidé à l’unanimité</p>
+        <p><lb/>Qu'ils repousseraient énergiquement la candidature de</p>
+        <p rend="labelled"><lb/>Qu'ils voteraient pour M. Louis-Napolées plus consie<lb/>rables de l’assemblée nationale et du pays.</p>
+        <p><lb/>Avec la presqu’unanimité des représentans qui appar¬</p>
+        <p><lb/>Avec les maréchaux de France, avec plus de deux cents<lb/>officiers généraux de terre et de mer, avec les officiers su-<lb/>périeurs, avec la plus grande partie de l'armée, avec le gé-<lb/>néral commandant supérieur des gardes nationales de</p>
+        <p><lb/>Avec la plus grande partie de la magistrature;</p>
+        <p><lb/>Avec les populations des campagnes, avec les principaux</p>
+        <p><lb/>Ils ont en outre décidé qu’ils veilleraient à la liberté du<lb/>vote, à la sécurité du dépouillement et qu’ils emploieraient<lb/>tous leurs efforts pour faire maintenir la dé-ision de la ma¬</p>
+        <p><milestone unit="column" n="5"/><lb/>M. le maréchal Bugeaud avait fait connaitre à ses amis<lb/>que non-seulement il croyait devoir renoncer à la candi¬<lb/>dature qu'on lui avait faite, mais encore qu'il voterait pour</p>
+        <p><lb/>ment rtte inteion déja bien connue. Voici le text<lb/></p>
+        <p rend="labelled"><lb/>« Lorsque j'écrivis mon désistement à ma candidature pour la<lb/>présidence de la république, je n’avais aucun parti pris; mon</p>
+        <pb facs="0006.xml"/>
+        <ab><milestone unit="column" n="4"/><lb/>traces, et que d'aussi érieux intérets me seront toujours chers.</ab>
+        <ab ana="#zabanshenas_frp_0.7"><milestone unit="column" n="1"/><lb/>Un grand nombre d'officiers généraux et d'officiers de<lb/>tous grades en activité, en disponibilité, en non-activité et<lb/>en retraite, se sont réunis, et, après une longue discussion<lb/>animée du plus pur patriotisme, ont arrêté, à l'unanimité,<lb/>rallie à l'opinion de la masse des hommes d'ordre, et je déclare<lb/>que je voterai pour Louis-Napoléon Bonaparte. Les fausses inter¬<lb/>prétations de mes paroles par les journaux qui soutiennent la can¬<lb/>didature du chef du pouvoir exécutif m'obligent à cette déclara-</ab>
+        <p><lb/>Il y a maintenant dans l'Assemblée nationale cinq géné-<lb/>raux qui se sont prononcés pour M. Louis-Napoléon. Ce<lb/>sont : les généraux Rullières, Lebreton, (hangarnier, com¬<lb/>mandant en chef des gardes nationales de France ; Bara-<lb/>guay-d'Hilliers, président de la réunion de la rue de Poi¬<lb/>tiers; Oudinot, général en chef de l'armée des Alpes, et le</p>
+        <p><lb/>Nous avions bien raison de dire que, depuis un mois, la<lb/>candidature de M. Louis-Napoléon marchait à pas de<lb/>géant, et qu’elle réunissait maintenant la grande majorité</p>
+        <p rend="labelled"><lb/>L’ex-membre du Gouvernement provisoire, ex-ministre<lb/>de la justice, le citoyen Crémieux, vient d’écrire au Siècle</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_viva-1235_0.8"><lb/>Vu le régime exceptionnel en dehors du droit en général et de<lb/>toute règle administrative, comme aussi de l’art militaire; régim<lb/>dans lequel les citoyens Cavaignac, Lamoricière et Charras notam¬<lb/>ment, ont été élevés en Afrique et y ont obtenu un avancement</p>
+        <p><lb/>voir, de toutes les lois et réglemens militaires sur lesquels repo<lb/>sent la constitution, la confiance, la discipline et l'avenir de l'ar-</p>
+        <p><lb/>Vu leur ingratitude envers tant d'illustres chefs dont la France</p>
+        <p><lb/>pdre ou d'avoir quelques rapport</p>
+        <p><lb/>vouloir, attesté par tant de san</p>
+        <p><lb/>Vu l'abus qu'ils ont fait de leur pouvoir et de tous les moyens<lb/>administratifs dont ils disposent, pour propager et soutenir la can¬<lb/>didature de l'un d’eux, dans l'espoir de conserver toutes les hau¬</p>
+        <p><lb/>Ensemble l'alliance de leur triumvirat avec une coterie igno-<lb/>rante, envieuse, exclusive, égoïste, calomniatrice et dépourvue</p>
+        <p><lb/>Duues gporieux souvenirs de l'empire, la mémoire du génie qui</p>
+        <p><lb/>sa famille, de sa fortune et de sa personne à la France, qu’il a tant</p>
+        <p><lb/>Vu les malheurs, la probité, l'exil, le courage, les vastes con-<lb/>naissances dans les codes, les lois, les sciences et l'art militaire,<lb/>l'administration, les mœurs de la France, les intentions pures et<lb/>honnêtes, le manifeste, si éminemment français, les nobles enga<lb/>gemens de Louis-Napoléon Bonaparte, neveu de l’empereur, en¬</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>Sont d’avis, devant Dieu et devant les hommes, que l’armée,<lb/>officiers, sous officiers et soldats, appelés à faire acte de bon ci-<lb/>toyen et non d’obéissance à un ordre militaire, doivent repousser<lb/>la candidature d'Eugène Cavaignac à la présidence de la Républi-</p>
+        <figure type="decoration"/>
+        <p><lb/>M. Louis-Napoléon Bonaparte a adressé au Constitu-</p>
+        <p><lb/>tif à lexpédition de Civita-vecchia, je crois devoir déclarer que<lb/>tout en étant décidé à appuyer toutes les mesures propres à garan-<lb/>tir efficacement la liberté et l’autorité du souverain pontife, je n’ar<lb/>pas pu approuver par mon vote une démonstration militaire qui<lb/>voulait protéger, et de nature à compromettre la paix de l'Eu-</p>
+        <p><lb/>que j'aus</p>
+        <p><lb/>Nous soussignés déclarons, afin qu'il n'y ait aucune confusion<lb/>dans le scrutin relatif à la présidence de la République, qu'aucun<lb/>de nous n’étant candidat, c’est à notre parent Louis-Nepoléon Bo-<lb/>naparie seul que doivent être comptés les bulletins qui porte-</p>
+        <figure type="decoration"/>
+        <p><lb/>On nous assure que des ordres sont donnés et les mesu-<lb/>res prises pour répandre dans toute la France, surtout dans<lb/>les campagnes, la nouvelle du désistement ou de la mort</p>
+        <p><lb/>Cette édifiante manœuvre serait employée au dernier<lb/>moment, alors que les journaux de Paris n'auraient plus</p>
+        <p><lb/>On espère ainsi porter un coup terrible à la candidature<lb/>de Louis-Napoléon Bonaparte, et lui enlever un grand</p>
+        <p><lb/>Nous nous hâtons d'éventer à l'avance ce petit complot,<lb/>afin d’en neutraliser les effets, si l'on avait l'infamie d’y<lb/>avoir recours: et nous prions tous les journaux indépen-<lb/>dans de Paris et des départemens de faire comme nous.</p>
+        <p><lb/>Avec des adversaires tels que les nôtres, on peut tout</p>
+        <figure type="decoration"/>
+        <p><lb/>L'élection du 10 décembre sera une grande bataille élec-</p>
+        <p><lb/>ance, le retour de la securité, de la liberte et de la</p>
+        <p><lb/>Il importe donc que toutes les précautions soient prises;</p>
+        <p><lb/>set les o<lb/></p>
+        <p><lb/>C’est à eux qu’il appartient, en cette circonstance, de<lb/>montrer tout ce que peut, tout ce que vaut la force de l'or¬</p>
+        <p><lb/>Assurer l'indépendance et la sincérité de l'élection du 10</p>
+        <p><lb/>A cet effet, on ne saurait trop les engager à se mettre en</p>
+        <p rend="labelled"><lb/>Afin de stimuler dans les communes les électeurs qui<lb/>seraient enclins à l’insouciance et à se laisser arrêter par<lb/>les rigueurs de la saison qu’il faut prévoir, les difficultes</p>
+        <p rend="labelled"><lb/>2° Afin de veiller à ce que toutes les dispositions ayant<lb/>pour but de protéger le secret des votes soient bien prises</p>
+        <p><lb/>3^o Afin d'assister au dépouillement du scrutin et de sur¬<lb/>veiller très attentivement les tables où les scrutateurs sont<lb/>assis. Rien de plus facile, si on néglige ces précautions, que<lb/>de substituer un nom à un autre, ou que de ne pas inscri¬</p>
+        <p rend="labelled"><lb/>°Afin de ne pas laisser un moment ee laveilles;<lb/>fermant les votes. On place des sentinelleveiler</p>
+        <p><lb/>En matière d'élection, la fraude doit se présumer, et la<lb/>défiance est légitime. Le moyen de n’être pas vaincu par la</p>
+        <p><lb/>Généraux, colonels, officiers, soldats de l'Empire, dans<lb/>chaque département, comptez-vous! prenez vos disposi¬<lb/>tions; arrêtez votre plan; adressez à tous vos anciens com¬<lb/>pagnons d’armes un fraternel appel; distribuez-vous les<lb/>rôles dans chaque canton; n’épargnez aucun effort, et que<lb/>tous ceux d’entre vous qui ont la croix sur laquelle sont<lb/>inscrits ces mots: Honneur et Patrie, lui demandent, le 10<lb/>décembre, de les inspirer et de les soutenir non moins bien</p>
+        <p><lb/>A l’abus des influences, enfin, sachez opposer la puissan¬<lb/>d'aprês les faits dans leur simplicité, il a sauvé la société <lb/>peu près au même titre que nous aurait sauvé la vie celui-</p>
+        <figure type="decoration"/>
+        <p><lb/>n'est pas donné au général Cavaignac de l'améliorer,—pur<lb/>donc que son élection à la présidence de la République au¬<lb/>rait pour conséquence inévitable d'aggraver cette situation<lb/>au point de rendre nécessaire la creation des assignats,</p>
+        <p><lb/>rieux nom qu'il porte et des écrits précieux; mais au moins<lb/>à lui seul, ce nom est une puissance formidable; c’est un<lb/>principe d’ordre, de probité et d’honneur; c’est un reflet<lb/>l'auréole lumineuse du grand homme qui éleva si haut l<lb/>gloire de la France; c'est le drapeau du peuple tout en-</p>
+        <p><lb/>oOui, peuale sou fliess -tei qun'au mo, ent où nos pères<lb/>France leur envoya un Napoléon pour les sauver du nau<lb/>frage! Ce bon génie veille aussi sur nous. — Il nous vo<lb/>plongés dans le gouffre de la misère, et, pour nous en<lb/>rer, il nous envoie aussi un Napoléon! Imitons nos pères<lb/>ayons confiance en ce nom. Lui seul peut nous sauver ; lu<lb/>seul peut faire rentrer dans la poussière de l'oubli les reste<lb/>agités de ce serpent hideux qui croyait nous enlacer, m</p>
+        <p><lb/><lb/>distingués.</p>
+        <p><lb/>M. Lucien Jourdan, vice-président du comité départe-<lb/>mental de l'Aube, délégué des ouvriers charpentiers,<lb/>scieurs-de-long, couvreurs et terrassiers de la ville de<lb/>Troyes, a adressé à M. Louis-Napoléon Bonaparte une let<lb/>tre dans laquelle il lui offre les suffrages des 7 à 8,000 ou¬<lb/>vriers qu’il représente. Voici la réponse de M. Louis-Na-</p>
+        <p><lb/>Citoyens, de tous les témoignages de sympathie qui m'arrivent,<lb/>aucun ne m’a plus vivement touché que le vôtre. Il m’a prouve<lb/>que vous avez bien compris les motifs qui m’ont fait accourir sur<lb/>cette glorieuse terre de France. Vous ne m’étonnez pas en me si-<lb/>gnalant les menées qui vous entourent; elles s’exercent dans tous<lb/>les départemens. Je n’y oppose que la droiture de ma con<lb/>science, et je me sens assez fort avec les seuls appuis que je récla-</p>
+        <p><lb/>Répondez à ceux qui vous parlent de mon ambition que j'en ar<lb/>une grande en effet, celle d’arracher la France au chaos et à l'a¬<lb/>narchie, et de la rétablir dans sa grandeur morale en même temps</p>
+        <p><lb/>Les ouvriers de Troyes, dont vous êtes les interprètes, doivent<lb/>savoir que, dans l'exil et la prison, j'ai médité sur ces grandes<lb/>questions du travail qui préoccupenl les sociétés modernes.<lb/>doivent croire que de telles études ont laissé en moi d’ineffaçables</p>
+        <note>
+          <p rend="labelled"><milestone unit="column" n="3"/><lb/>DIJON. — MPRIMERIE DE SIMONNOT-CARION. RUE DES GODKANS, 88</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>Dans quelques jours nous serons appelés à nous donner<lb/>un chef de gouvernement. Il est de notre devoir à tous,<lb/>mes chers concitoyens, vieux et jeunes, de participer à</p>
+        <p><lb/>Deux candidats sérieux se présentent à nos suffrages: ce<lb/>sont MM. Cavaignac et Louis-Napoléon Bonaparte. Pour<lb/>choisir avec toute, l'impartialité que commande la gravité de<lb/>laicirconstance, ce n’est pas dans la plupart des écrits qu’on<lb/>a publiés sur le compte de ces deux candidats que nous<lb/>devons prendre des renseignemens. Nous les trouverons<lb/>meilleurs et beaucoup plus exacts dans la situation où nous<lb/>sommes depuis le 24 février, dans les faits enfin : car la<lb/>logique des faits est la plus puissante de toutes les logi-</p>
+        <p><lb/>Interrogeons donc cette situation. Et, si elle nous dit que<lb/>la confiance, le crédit, l'industrie et le commerce sont en<lb/>voie de prospérité, que les ouvriers sont plus heureux que<lb/>par le passé, que les impôts sont moins élevés et les cultiva<lb/>teurs plus à leur aise, alors votons pour M. Cavaignac: c’est<lb/>à lui et aux siens que nous devons cette situation. Croire<lb/>qu'il nous en sortira plutôt après qu’avant son élection à<lb/>la présidence de la République, serait une illusion. S'il ne<lb/>l'a pas fait, c'est qu'il ne l'a pas pu; et eependant c'eût été</p>
+        <p><lb/>Mais il a, nous dit-on, sauvé la société en péril. — Oui,<lb/>sans doute; et il vaudrait mieux pour lui n’avoir pas ce<lb/>fleuron dans sa couronne: car, pour les hommes qui jugent</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p rend="labelled"><lb/>naux de l’est, du midi et du centre de la France, s’accor-<lb/>dent unanimement à constater les progrès rapides qu<lb/>fait la candidature de Louis-Napoléon Bonaparte, et lim-<lb/>mense majorité qui se dessine en faveur de ce candidat.</p>
+        <p rend="labelled"><lb/>les masses vers le grand nom que porte le prince Louis<lb/>s'est développé, s'est enraciné, par les efforts mêmes qu'on<lb/>a faits pour perdre cette candidature dans l'esprit du pe</p>
+        <figure type="decoration"/>
+        <p><lb/>attitude, fait reculer ceux qui avaient eu un moment la prétent<lb/>mesquine et envahissante. La victoire électorale est certaine<lb/>nom de Louis-Napoléon Bonaparte va sortir de l'urne, ses adve<lb/>douloureux pour leurs calculs, ils essaient de ressaisir une influe<lb/>ce qui leur échappe; ils ne s’irritent plus contre la foule aveug<lb/>sur Jérusalem, ils invoquent le passé, ils ont l'air de tremble<lb/>pour l'avenir, ils entassent calomnie sur calomnie, défiance su<lb/>défiance. Ils se frappent la poitrine eu interpellant leurs frère.</p>
+        <p><lb/>si républicains de la veille qu'ils soient, ils reconnaissent le prestis<lb/>des souvenirs, et cependantils veulent traîner dans la boue celu</p>
+        <p><lb/>là n'est pas son véritable ami qui le pousse à la licence, qui lui fa</p>
+        <p><lb/>tion; vous êtes jugés, on ne croit plus en vous. Cette sombre far<lb/>qui vous ruine et vous perd dans l’opinion; joignez-y les parol<lb/>imprudentes de celui que vous prenez pour drapeau; le sacri]<lb/>de son honneur qu’il fait à la République, la mémoire d'un pè</p>
+        <p><lb/>dence fait luire au-dessus du vaisseau de l'Etat, si tristement bat</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p rend="labelled"><lb/>alade superbes cun</p>
+        <p rend="labelled"><lb/>rache et foule aux pieds tous les signes fanatiques qu'il renc<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>Cava nac à l semblée nationale, séance de</p>
+      </div>
+    </body>
+  </text>
+</TEI>

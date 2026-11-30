@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Sartan</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k81343941</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Sartan : journaou populari su lou fué cade dissato</title>
+          <publisher>[s.n.] (Marsiho)</publisher>
+          <date when="1891-08-01">1891</date>
+          <idno type="ARK">bpt6k81343941</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k81343941</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_mwl_0.6"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#zabanshenas_frp_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Dous Soou lou Numerò</fw>
+        <fw type="runningTitle"><lb/>PROUMIÈRO ANADO. — No 12.</fw>
+        <dateline><lb/>Dissato le d'Avoust 1891.</dateline>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/>ingo de mamaire es la ungode<lb/>ern<lb/>V. GELU.</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Journaou Populàri su lou fué cade Dissato</p>
+        <figure type="table">
+          <head><lb/>ABOUNAMEN</head>
+        </figure>
+        <ab><lb/>TROUBAIRE-DIREITOUR<lb/>RIMO-SAOUÇO</ab>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="3"/><lb/>6 fr.<lb/>350</ab>
+      </div>
+      <div type="article" ana="#zabanshenas_mwl_0.6">
+        <ab><lb/>A la segoundo pajo<lb/>LEIS AMOURS DE VANUS<lb/>LOU PAYSAN AOU TIATRE<lb/>FORTUNÉ CHAILAN</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.8">
+        <head><lb/>Basarutagi</head>
+        <figure type="decoration"/>
+        <p><lb/>Nouestei counfraire de la presso en fran-<lb/>cès, tamben, l'arribo puei de caouca fouero<lb/>l'eiroou. Aquesto semano, v'un d’elei,<lb/>afourtissié qu'en literaturo es necite, aro,<lb/>d'ana prène un bein de neblo à Paris pèr<lb/>si faire uno plaço aou souleou... Uno plaço<lb/>aou souleou din la neblo! Acò nous a fa<lb/>carculat.. Lou souleou de Paris! pecaire,<lb/>a casi toujour leis uei bourda d'anchoio vo<lb/>semblo sourti de la farinièro... Mai crèsi<lb/>qu'es lou counfraire qu'èro din la luno<lb/>senso si n'avisa.</p>
+        <p><lb/>Din la luno l'a de gent que li soun sou-<lb/>vent, d’aoutrei n'en toumbon e n'a que li<lb/>fan un traouc... Es aquito que voudrié bes-<lb/>sai mies, coumo dis lou prouverbi, pesso<lb/>maou messo que traouc ben fa. Mai de<lb/>coustumo, digas, van pas tant cerca lei<lb/>trooucaire de luno : fan coumo pouedon e ço<lb/>que lei chirouno lou mai deou estre la poou<lb/>de si faire aganta raport que lei meton à la<lb/>sousto e vien plus lou souleou que pèr un<lb/>traouc.</p>
+        <p><lb/>Bouaro coumo un traouc, aou mes que<lb/>sian, es pa'no cavo que noun si vigue. Su<lb/>lei miejour lei taoulo de la Canebiero vesson<lb/>de goubelet d'arsinto. L'arsinto, parei, es<lb/>un pecat vert, mai sian uno bello bando cade<lb/>jour, à faire lou mume pecatoun: aou mai<lb/>sian aou mai rian. Soulidament. anas à<lb/>l'avis, n'a que finisson leou de rire à forço<lb/>de s'escarcina lou fugi emé aquello drogo<lb/>coulour d'esperanço. Es uno bello cavo<lb/>l'esperanço eli manco pas gent qu'esperon.<lb/>Souvent perden ren pèr espera, mai que de<lb/>coou esperan pèr ren..</p>
+        <p><lb/>Tenès, anen pas pu luen. Deman leis elei-<lb/>tour doou 4“ cantoun si voutaran un coun-<lb/>sihé Generaou. Eh, ben, lei candidat, que<lb/>fan acò, an touti aou su que seran nouma...<lb/>Sabon proun, boutas, qu’un soulet poou<lb/>passa, mai, es lou coumte, cadun d’elei es<lb/>assegura d’èstre aqueou. L’espouar fa<lb/>vioure e serié peca de treboula lou pantai<lb/>.<lb/>d'aquelei qu'à la prefin, an lou dret d'assaja<lb/>de mounta la pouncho politico. Mai dilun,<lb/>pecaire, d'unei faran la bèbo e aqueou<lb/>qu'aoura lou let fara bouqueto de rire...<lb/>Aco's lou trantran de la vido. E la vido po-<lb/>litico es un engambi.</p>
+        <p><lb/>Pamens touti lei pople si soun adouna à<lb/>la politico : lei gregou, lei rouman, enjusco<lb/>Jesu-Crist que voulié founda'n reiaoume<lb/>din l'aoutre mounde.</p>
+        <p><lb/>E leis ome, emé sa politico, l'an mes mi-<lb/>lanto e milanto anado pèr trouva tres mot<lb/>que dien uno cavo qu'es panca verai : Li-<lb/>berta, Egalita, Fraternita.</p>
+        <ab><lb/>RINO-SAOUÇO.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_frp_0.9">
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>à n'un emplega de la garo l'ouro daou trin<lb/>pèr lou Martegue.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>A quatre heures, madame.</p>
+        <p rend="labelled"><lb/>N'a jes avant ?</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Non, pas à vent, tous à vapeur...</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.3">
+        <head><lb/>ENTRE DOUS GAVEOU</head>
+        <head><lb/>PAJO D'ISTORI</head>
+        <ab><lb/>Reunie<lb/>n'arri de messiès Larousso, Larivo e Fleury.<lb/>A prepaou daou Casteou de La Barben.<lb/>Lou mortiè sente toujou l'aihet. — Lei rei<lb/>de Franço, comte de Prouvenço. — Lei<lb/>prefum de Santo-Madaleno.— Lei juè prou¬<lb/>vençaou. — Misè de Sevignè, l'evesque Go-<lb/>deau e Louis XIV. — La Coustituanto. — La<lb/>Suisso. — Conclusien.</ab>
+        <p><lb/>Lou centenàri de la reunien doou Coum¬<lb/>tat à la Franço, qu’an celebra aquestei jou<lb/>en Avignoun, bouto su lou tapis, pèr naou-<lb/>tri prouvençaou, la questien d’aquèlo de<lb/>la Prouvenço à la grando famiho franceso.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.6">
+        <p><lb/>De bado que siègui pa un ome pounchu<lb/>e qu'eimi cerca garrouio en degun, farai<lb/>arremarca à n-aqueou prepaou un n'àrri<lb/>que s'atrovo dins lou Diciounàri Francès<lb/>Ilustra dei Mot e dei Cavo de messiès La-<lb/>rivo e Fleury.</p>
+        <p><lb/>Adoun, emé tout lou respet que duvi à<lb/>n-aquèlei gros saberu, mi permetrai de li<lb/>demanda mountè an piha la dato de 1487<lb/>que dounon coumo dato de la reunien de<lb/>noueste peis à la Franço.</p>
+        <p><lb/>Moussu Larousso fa la mumo cougourdo<lb/>dins soun diciounàri.</p>
+        <p><lb/>Dins sa zougrafio, moussu Foncin dis<lb/>qu’es en 1481.</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>D'aprè l'Armana Prouvençaou d'Avi-<lb/>gnoun es en 1482.<lb/>Dins uno estùdi escricho en 1877 e qu'a</p>
+        <p><lb/>pèr titre: Souveni daou Casteou de La<lb/><lb/>Barben pròchi Saloun (Bouco doou-Rose),<lb/>veicito, à n-aqueou sujié, ço que dis noueste<lb/>cambarado Batisto Artou que duou avè<lb/>rampli sa jarro à la boueno fouont :</p>
+        <p rend="labelled"><lb/>« Senso countresto, lou pu celebre, — dei<lb/>segnour doou Casteou de La Barben, — es For-<lb/>bin Palamedo.</p>
+        <p rend="labelled"><lb/>La memourablo annado 1481 toucavo à sa<lb/>fin. Em'elo la Prouvenço, d'en proumié Barbaro,<lb/>puei Grego, puei Roumano, Goutico, e pu tard<lb/>independento emé sei comte e sei republico,<lb/>anavo veire si chabi sa naciounalita pèr deveni<lb/>uno prouvinço franceso. Lou finas mai pacient<lb/>Louis XI, tengu, per soun grand-senecaou For-<lb/>bin Palamedo, à la coulo de ce que si passavo<lb/>dins lou Miejou, tenié damen, espinchant lou<lb/>moumen mountè poudrié manda leis arpo su<lb/>d'aquèlo bello terro de Prouvenço que li fasie<lb/>tant manjoun!</p>
+        <p rend="labelled"><lb/>x Parlaren pa eicito deis embroi que, pèr<lb/>l'arriba, sucité à soun parent, noueste bouen rei<lb/>Renè ; es souidamen necite de saoupre que<lb/>fouguè counvengu qu'aprè la mouart doou suc¬<lb/>essour d'aquestou, lou Coumtat de Prouvenço<lb/>devendrié P'apanàgi dei rei de Franço. Renè<lb/>mouart, Charle, soun malaoutous nebou, eirito<lb/>de sei ben, fa à Marsiho, lou 10 de desembre 1481,<lb/>un testamen publi dins aqueou biai, e si leisso<lb/>mouri lou lendeman.</p>
+        <p><lb/>Es de creire que l'ajuderon un brigoun.<lb/>Que sant-que-siegue, Palamedo aguè lou<lb/>prefa de la reunien e, pèr pres de sei ser-<lb/>vici, fouguè nouma gouvernour e luè-tenent<lb/>„<lb/>pèr lou rei de Franço daou coumta de<lb/>Prouvenço.</p>
+        <p><lb/>Mai, bouta, lei Prouvençaou devengue-<lb/>ron pa franciot daou jou aou lendeman.<lb/>Pesqui pa! Vias qu’aou bout de mai de<lb/>e an de cerauraduro ei raoubo de la</p>
+      </div>
+    </body>
+  </text>
+</TEI>

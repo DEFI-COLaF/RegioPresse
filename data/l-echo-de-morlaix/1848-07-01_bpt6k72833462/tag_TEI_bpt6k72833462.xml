@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72833462</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1848-07-01">1848</date>
+          <idno type="ARK">bpt6k72833462</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72833462</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nso_0.6"><catDesc>Langue « nso » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>DIXIEME ANNÉE.</fw>
+        <fw type="runningTitle" ana="#zabanshenas_nso_0.6"><lb/>SAMEDI 1e JUILLET 1848.</fw>
+        <head><lb/>FEUILLe D'ANNONCES.</head>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/> Ce Journal publie les Ventes, Annonces judielaires, administratise, coereae, era, ener,<lb/>agricoles, et les Avis divers.</p>
+        <p rend="labelled"><lb/>pour Merlaix, et de 11 fr. 50 e. par la poste. — Les lettres, les paquets et l'argent<lb/>l'che parat le sa<lb/>à l'Office correspendance de Messieurs<lb/>Genmea, Imprimeur-libraire, à Morlaix<lb/>doivent etre adresses france, au Nureau du Journal,<lb/>Ch Lasotwvar et C., rue Notre-Dame-des Vieteires, 46 (Place de la Hourse), entrée par la tue Brongniart, où 'on reçoit les annonces pour l'Rehe; dans les departements, chez les Libraires et<lb/>ches les Directeurs des postes. — Prix a'insertion: 25 cent. la ligne.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <p rend="labelled"><lb/>Lundi 26 Juin. A la première nouvelle des évé¬<lb/>nements, de la sinistre position faite à la capitale,<lb/>quel est l'adorateur pur de la patrie qui n'ait songé a<lb/>lutter contre l'anarchie, à s'opposer a la dissolution<lb/>de la société, à maintenir par l'amour de la famille,<lb/>la propriété, le travail, les croyances religieuses,<lb/>droits que garantit la sage République. Tous nous<lb/>n'avons eu qu'une seule pensée : courir au secours de<lb/>la capitale, menacée, saignée à blanc par quelques<lb/><lb/>hommes avides ou par des utopistes aveugles et frap-<lb/>pant d'aveuglement leurs frères malheureux.</p>
+        <p><lb/>Notre sous-préfet s'est, le premier, porté sur la liste<lb/>de partance ; puis, llja comprimé un courageux élan,<lb/>il a cedé à nos verux: si courir au centre menacé<lb/>est un premier besoin, rester pour donner protection,<lb/>espoir et paix, est digne labeur, noble mission : nous<lb/>savons gré au citoyen Herman d'être demeuré près</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Nos fiis, nos frères s'avancent aujourd'hui vers la<lb/>capitale, ardents pour le maintien de l'ordre, pleins<lb/>de l'espoir de soulager le deuil qui pèse depuis trop<lb/>long-temps sur Paris, sur la France.</p>
+        <p><lb/>Hommes, femmes, enfants, nul n'oubliera ce qui<lb/>s'est passé fundi dernier.<lb/>Le Morlaisien était arrivé et avait été mis à la dis¬</p>
+        <p><lb/>position de nos volontaires et de ceux des villes voi¬<lb/>sines. Le départ était fixé à onze heures de nuit ; la<lb/>marée fournissait a peine à la libre flottaison.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>La population entière, dès huit heures, s'est réunie<lb/>sur la grande place. Nos gardes nationaux ont attendu<lb/>sous les armes l'arrivée de leurs frères des villes de<lb/>Landivisiau, de Saint-Pol-de-Leon, de Lannion.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Les troupes de la garnison se sont rendues au même<lb/>lieu, ainsi que la garde nationale sédentaire et nos</p>
+        <p><lb/>Les eitoyens, les femmes, les enfants circulaient<lb/>pèle-mèle, émus, tristes..... Tous portaient leurs es-<lb/>pérances vers l'avenir. — A neuf heures les maisons<lb/>de Léon se sont garnies de lumières ; des torches ont<lb/>brillé ; le commandant a donné, dans le calme de la<lb/>nuit, au milieu de la foule compacte mais silencieuse,<lb/>l'ordre de départ, qu'ont répété les chefs des com¬<lb/>pagnies. Alors la foule a couvert les deux rives. Au<lb/>même moment des voitures arrivaient portant des<lb/>volontaires de Tréguier.</p>
+        <p><lb/>Tous ont marché vers le Morlaisien, au bruit des<lb/>tambours, au son des instruments entremélé de<lb/>chants patriotiques. Bien des larmes coulaient en si-</p>
+        <p><lb/>A onze heures l'embarquement étant terminé et<lb/>la maigre marée ayant atteint son maximum, le ba¬<lb/><lb/>teau a descendu pénibiement la rivière dans l'obscurité</p>
+        <p><lb/>Dieu protège nos frères! Vive la Patrie!</p>
+        <p rend="labelled"><lb/>– Le Maire de Morlaix reçoit, ce jour 30 juin, la<lb/>lettre dont la teneur suit:</p>
+        <p rend="labelled"><lb/>" L.e lavre, mercredi. 28 juin, à 7 heures 1p2 du mstin.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>" Le détachement parti de Morlaix est arrivé au<lb/><lb/>Havre après une heureuse traversée. Il part ce matin<lb/>» à onze heures pour Paris où, d'après les nouvelles<lb/>» arrivées ce matin, tout se calme.</p>
+        <p rend="labelled"><lb/>" Prévenez nos amis, nos parents.»</p>
+        <ab><lb/>(Suivent les signatures.)</ab>
+        <ab ana="#zabanshenas_fr_0.6"><lb/>Pour le Maire absent: BEAU, adjoint.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.3">
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/> Extrait des condamnations prononcées par le<lb/>tribunal de simple police de Mortaix, le 23 juin.</p>
+        <p><lb/>Jets d'eau par les fenêtres,02 ; Voitures eirculant<lb/>en ville sans étre éclairées, 2 ; Pour avoir fait usage<lb/>au marché de fausses balanees et de romaine, 2;<lb/>Cheval mangeant sur la voie publique, 1; Réparations<lb/>sans autorisation , 2; Charrettes stationnant sur la<lb/>voie publique, la nuit, sans éclairage, 2; Pore errant<lb/>sur la voie publique, 1.</p>
+        <ab><lb/>Le Commissaire de Police, CREN.</ab>
+        <p rend="labelled"><lb/>— Les volontaires de Morlaix ont couché au Havre, à<lb/>la Bourse. Au moment ou nos détachements arrivaient,<lb/>les Gardes nationaux du Havre qui avaient pris part<lb/>aux affaires de Paris, opéraient leur rentree. Cette<lb/>milice citoyenne, au nombre de einq a six mille<lb/>hommes, a reeu par de vises acclamations les ci-<lb/>toyens du Finistère et du Morbihan, et a voulu défller</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.6">
+        <ab><milestone unit="column" n="2"/><lb/>Gardes nationales, Armée de France ,<lb/>Vous avez bien mérité de la Patrie,<lb/>Vous avez bien mérité du Monde.<lb/>VIVE LA RÉPUBLIQUE!<lb/>Le Sous-Préfet, A.-L. HERMAN.<lb/>Mortair, le 29 juín 1848.</ab>
+        <ab type="head"><lb/>LISERTE, EOALITE, PRATERNITÉ.</ab>
+        <ab><lb/>RÉPUBLIQUE FRANCAISE.</ab>
+        <ab type="head"><lb/>Le Sous-Préfet aux Gardes nationates de l'arron-<lb/>dissement de Mortaix.</ab>
+        <p><lb/>Citoyens de la Garde nationale,</p>
+        <p><lb/>Le chef du pouvoir exécutif, le noble et brave gé¬<lb/>néral Cavaignae me charge de vous remercier au nom<lb/>de la Patrie, du généreux empressement que vous<lb/>avez mis à marcher au secours de la République me-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Heureux d'être près de vous l'interprète de ses sen-<lb/>timents qui sont aussi ceux de nous tous, veuillez<lb/>recevoir tes remereiments que je vous adresse avec<lb/>effusion, au nom de L.A PATRIE et de LA REPU-<lb/>BL1QUE reconnaissantes.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Que ces deux mois désormais inséparables soient<lb/>l'évangile politique de tout citoyen!</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Que ces trois mots, Liberté, Egalité, Fraternité,<lb/>soient véritablement sa devise, puis vienne l'ennemi!<lb/>— Sous quelque drapeau qu'il se montre ou qu'il se<lb/>La Patrie était en danger! Citoyens des Gardes</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>nationales et de l'Armée vous avez été admirables:<lb/>le monde entier battra des mains en apprenant votre<lb/>dévouement unanime, et , comme nous, dira:<lb/>pour lesquels les habitants obtiendraient, s'ils l'exi-<lb/>genient, une indemnité.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Une augmentation de la garnison devant nécessai¬<lb/>rement être avantageuse à tous, propriétaires et com-<lb/>merçants, le maire ne doute pas que beaucoup de ei-<lb/>toyens ne s'empressent d'accueillir le moyen qui leur<lb/>est offert d'obtenir cette augmentation si souvent de-<lb/>mandée et toujours refusee jusqu'lci, en raison de l'ef-<lb/>fectif reduit de l'armee.</p>
+        <p><lb/>En conséquence, le maire invite les habitants qui<lb/>vondraient entrer dans les intentions du eitoyen mi-<lb/>nistre de la guerre, à vouloir bien se faire inserire à<lb/>la mairie dans un délai de huitaine, a compter de ce</p>
+        <p rend="styled"><lb/>En Mairie, d̀ Mortaix, le 28 Juin 1868.</p>
+        <ab><lb/>oBEAU, Ad</ab>
+        <p rend="labelled"><lb/>La commune de Morlaix est en instance pour<lb/>obtenir l'autorisation:</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>1° D'imposer extraordinairement la ville de 15 cen¬<lb/>times additionnels sur l'année 1848 et 15 centimes<lb/>additionnels sur l'année 1819. Cette contribution a<lb/>pour but de faire une somme de 20,000 fr. en deux<lb/>ans pour pouvoir donner de l'ouvrage aux malheureu<lb/>ouvriers qui n'en auraient pas.</p>
+        <p rend="labelled"><lb/>2o La construction d'un abattoir dont les fonds pour<lb/>les travaux seront formés par un emprunt par actions<lb/>de 500 fr. et portant intérêt à a o avec prime de<lb/>100 fr. pour la première action sortant au tirage do</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>3° Depuis longtemps la commune était en rapport<lb/>avec l'administration de la guerre pour parvenir à<lb/>l'agrandissement de la caserne ; de nouvelles démar-<lb/>ches ont été faites par l'administration de la guerre,<lb/>et le conseil municipal a concédé gratuitement à la<lb/>guerre le terrain nécessaire dans l'enclos des Jacobins<lb/>pour les constructions à faire.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>4o La route No 169, de Lorient à Roscoff, va très<lb/>prochainement étre rectifiée et recevoir l'exécution des<lb/>plans arrêtés depuis longtemps.</p>
+        <p><lb/>Le citoyen préfet à son passage à Moriaix a dit qu'll<lb/>allait presser la mise en adjudication des travaux à<lb/>faire sur la route N° 169. Depuis, ce magistrat a écrit<lb/>officiellement pour annoncer qu'il s'occupait de la pro-<lb/>messe qu'il avait faite.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>C'est avec bonheur que nous voyons l'administra-<lb/>tion communale s'occuper de travaux qui viendront en<lb/>aide sux malheureux. Nous ne doutons pas un instant<lb/>de la réussite de tous les projets, sachant tout le bon<lb/>vouloir et la chaleur que met le citoyen Herman à<lb/>appuyer de toutes ses forces près de l'autorité supé-<lb/>rieure l'exécution de ces projets.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>— On nous remet la note suivante avec prière de</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Tandis que dans Paris, de braves militaires et les<lb/>« citoyens amis de l'ordre combattaient et versaient<lb/> leur sang pour repousser et réduire des frères égarés,<lb/>» les habitants de Morlaix se pressaient autour du Dieu<lb/> des armées, adressant, d'un concert unanime, d'ar-<lb/>« dentes prières au ciel pour le triomphe de la bonne<lb/>» cause, et plusieurs d'entre eux se préparaient déjà<lb/>» à partir pour la capitale , aussitôt la cérémonle relt,</p>
+        <p rend="labelled"><lb/>"La procession du Saint-Sacrement, dans cette<lb/>» ville, a présenté cette année, mieux encore que les<lb/>" années précédentes, un spectacle bien consolant.</p>
+        <p rend="labelled"><lb/>" Au-devant du dais on voyait le clergé en ornements</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.8">
+        <head><lb/>RÉPUBLIQUE FRANÇAISE.<lb/>LIBERTE, EGALITÉ, PRATERNITÉ.</head>
+        <ab><lb/>MAIRIE DE MORLAIX.</ab>
+        <ab type="head"><lb/>AUGMENTATION DE LA GARNISON.</ab>
+        <p><lb/>Le Maire de Morlaix fait savoir aux habitants que<lb/>l'accroissement rapide de l'armée par suite des récents<lb/>appels, devant rendre bientôt insuffisants la contenance<lb/>des casernes et les moyens de couchage, le citoyen<lb/>ministre de la guerre demande qu'on lui fasse con-<lb/>naitre quelles sont les villes qui, désirant une aug-<lb/>mentation de garnison, consentiraient à fournir des<lb/>casernements garnis des literies nécessaires.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>La ville de Morlaix possédant des casernes, n'aurait<lb/>à s'occuper que d'y envoyer les effets de couchage</p>
+        <ab><milestone unit="column" n="3"/><lb/>souce a/Bièue none e France</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

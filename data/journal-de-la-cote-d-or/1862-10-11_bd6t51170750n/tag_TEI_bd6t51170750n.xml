@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170750n</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-10-11">1862</date>
+          <idno type="ARK">bd6t51170750n</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170750n</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_ile_0.9"><catDesc>Langue « ile » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_viva-1235_0.5"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Samedi 11 Octobre 1862.</fw>
+        <fw type="runningTitle"><lb/>18 FRANCS PAR AN.</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62o année. — No 122</fw>
+        <head><lb/>Journal de<lb/>Feuille Politique, Littéraire, Commerciale et Industrielle<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+        <figure type="table"/>
+        <p rend="styled"><milestone unit="column" n="2"/><lb/>ADMINISTRATION ET RÉDACTION, PLACE DU PALAIS,<lb/>les Bureaux sont oncerts tous les jours de 8 à 5 heure</p>
+        <p rend="styled"><lb/>Tout ce qui concern 'Administration et la Rédacion doit eire adrest franc ̀M. Charlos NOELLAY.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <ab><milestone unit="column" n="1"/><lb/> s ders e s Cuo</ab>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>ge. M. lo général Durando devient ambas¬<lb/>sedeur à Berlin, et cède le portefcuille des<lb/>affaires étrangères à M. Ratazzi, qui aban-<lb/>donne l'intéricur à M. Capriolo, sous-secré¬<lb/>taire d'Etat de son département. M. Oraf-<lb/>fléto remplace, ainsi qu'on l'avait annoncé,<lb/>le ministre de la justice démissionnaire,</p>
+        <p><lb/>l'arrivéc à Paris de M. Ratazzi: qu'y vien¬<lb/>cais est decide a maintenir le statu quo?</p>
+        <p><lb/>France que le colonel Santa-Rosa s'étant<lb/>rendu le o au soir au Varignano pour lui<lb/>annoncer la signature du décret d'amnis-<lb/>tie, l'ex dictateur aurait répondu qu'on ne<lb/>peut amnistier que les coupables, qu'il<lb/>n'accepto pas cette faveur, et qu'il fera<lb/>bicntôt connaitre à l'Europe toute la vé-</p>
+        <p><lb/>elle est loin d'étre rassurante. Le docteur<lb/>Palasciano, dans une lettre publiée par le<lb/>Temps, prétend que la balle n'est pas en-<lb/>core sortie du pied. Nous avons cependant<lb/>l'espérance que Garibaldi guérira et qu'i<lb/>pourra encore consuerer de longs jours a la</p>
+        <p><lb/>ln salle de Guildhall pour le mecting gari-<lb/>baldien, il a été décidé que l'on se réu-<lb/>nirait mardi ou mercredi à London-Ta-</p>
+        <p><lb/>L'agitation continue, du resté, dans le<lb/>royaume hellénique. Une vive discussion a<lb/>eu lieu dans le sénat à propes d'une pétition<lb/>signée par 300 Hellénes, et demandant un<lb/>changement de système dans l'administra-<lb/>tion actuelle, ainsi que la liberté de la pres-<lb/>se. Le sénateur Bulgaris a appuyé cette de-<lb/>mande, qui représentérait, suivant lui, l'o-</p>
+        <p><lb/>aveur des Monténégrins morts pour l'in¬<lb/>dépendance de leur patrie, a suscité de<lb/>quie, qui voil dans ce fait un appel iodi-<lb/>rect à l'affranchissement de tous ceux qui</p>
+        <p><lb/>général Prim est décidé à provoquer lui¬<lb/>mème au Sénat la discussion sur les affai-<lb/>res du Mexique. Malgré les assertions con¬<lb/>traires, il parait probable que le maréchal<lb/>ODonnell aura de la peine à résister à la<lb/>ture des cortès espagnoles. En tous cas, mi-<lb/>nistéricts et opposints commencent déja a</p>
+        <p><lb/>e eu ie does dues </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>facheuse. Qu'il y prenne garde! Il veut<lb/>faire du Cavour au petit pied. M. Ratazzi<lb/>et nous lui saurions gré de cetto infirmité.<lb/>ceptait résolûment. Que signifie le rôle<lb/>pencher du côté des généraux qui lui par¬<lb/>tent, áttendre qu'ils aient donné leur avis<lb/>pour agir, chanceler, se rasseoir, paraitre<lb/>Garibaldi pour le saisir brutalement et lais-<lb/>ser planer nous ne savons quoi d'indécis<lb/>sur sa violenee; voilà l'attitude du premier</p>
+        <p><lb/>ric de M. de Cavour; il n'a pas la fermété<lb/>cassante de M. Ricasoli; que lui reste-t-il?<lb/>Ce n'est pas ainsi que l'on sert la révolu-<lb/>tion; car, quoi qu'en puissent penser MM.<lb/>Cialdini et autres, leur royaume n'est pas<lb/>viable, sans Rome et Venise. Rome se don-<lb/>nerait à l'unité Italienne, si elle était libre<lb/>de ses mouvements : l'opinion publique en<lb/>Europe a depuis longtemps rendu Rome à<lb/>sa destinće et à son nouvel avenir. Devant<lb/>quelques résistances diplomatiques, M. Ra-<lb/>tazzi manque d'attitude. Il se laisse tróp<lb/>intimider par M. de La Guéronnière. On ne<lb/>demande pas à ses voisins comment or<lb/>cueille un fruit mur. S'il est hors de portée<lb/>de la main, on secoue l'arbre et le fruit</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>italienne, le jour où au non possumus de la<lb/>papauté politique des Habsbourg on aura<lb/>Finis Austria. En regardant du côté de<lb/>Berlin, on peut espérer. LAURENT-PiCHAT.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>listes disparaissent aujourd'hui dans l'at-<lb/>tente de ce qui sortira du conscil des mi¬<lb/>nistres tenu aujourd'hui à Saint-Cloud. La<lb/>question italienne et celle des élections re¬<lb/>coivent de toutes parts des solutions si oppo-<lb/>sées, qu'il semble à tout le monde qu'on<lb/>doit enfin en fioir; et cependant en finira-</p>
+        <p><lb/>la question romaine, il s'agit<lb/>dans le monde politique, d'une solution qui<lb/>consisterait a retirer la moitié des troupes<lb/>dans trois mois et l'autre moitié dans six<lb/>mois. On essaierait ainsi de ce fameux tete<lb/>à-tête entre le pape ou plutôt le cardinas</p>
+        <p><lb/>jours le partisan, devait présenter aujour-<lb/>jourd'hui ses arguments sous la forme la<lb/>plus pressanto. Il se proposait de faire va-<lb/>loin la bonne récolto de cette année, le cal-<lb/>mo rentré dans tes esprits et la hause re<lb/>venue à la Bourso. On ne peut pas espérer,<lb/>suivant les partisans des élections immé-<lb/>diates, dans des conditions meilleures que<lb/>celles qui s'offrent aujourd'hui au gouver-<lb/>nement; ce qui, en fait, semblerait confi-<lb/>mer les espérances des partisans des élec.<lb/>tions générales, C'est un possage du rapport<lb/>de M. Fould, dans lequel il est dit que le<lb/>conseil d'Etat est saisi du bodget. S'il er<lb/>est ainsi, le budget a été remis cette année<lb/>au conseil d'Etat, quatre mois plus tot que<lb/>d'ordinaire. On en conclut que s'il y a une<lb/>session, elle sera très courte et ne formers</p>
+        <p><lb/>mais cependant le marché était bon. Pout<lb/>peu que les noovelles qui trampireront ces<lb/>jours-ci soient rassurantes, je crois qu'on<lb/>peut considérer uno reprise comme cer¬<lb/>taine. Vous avez vu dans le Moniteur que<lb/>le cautionnement exigé des agents de chan-<lb/>au jeu, et j'ai consacré les quatre mille li¬<lb/>que la désaprobation platonique du conseil</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.5">
+        <p><lb/>de Loir-ct-cher avait eru devoir adressér la<lb/>circulaire suivante aux agents placés sous</p>
+        <p rend="labelled" ana="#zabanshenas_ile_0.9"><lb/>Les electcurs de re de consel dalt<lb/>re un membre de conse</p>
+        <p><lb/>devoir contester devant le conseil d'Etat la<lb/>validité de l'élection du membre du conseil<lb/>d'arcondisiement de Mer, nommé à la suite<lb/>de cette circulaire, le haut tribunal admini¬<lb/>tratif a rejeté sa requête sur ce motif que<lb/>quelques blâmables que soient les menaces<lb/>adressées par un fonctionnaire public à ses<lb/>subordonnés pour les forcer à voter en fa-<lb/>reur du candidat de l'administration, les<lb/>votes des employés des postes de Blois n'ont<lb/>pas exercé une influence appréciablesur le</p>
+        <p><lb/>mérite d'être signalée: mais, pour arrêter<lb/>le zèle de MM. les fonctionnaires en ma¬<lb/>tière d'élection, it faudrait bien autre chose</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>vres de rente qui me restaient à assurèr du<lb/>pain à ma socur. Voulez-vous me prendre<lb/>pour intermédiaire auprès de votre fils?<lb/>Vous me compterez cinquante mille livres<lb/>tous les ans et jo pourvoirai à son éduca-<lb/> Votre fils sora dans nos bras ce soir mais.. t l ous pteurait comme morte.</ab>
+        <p><lb/>poussa un cri terrible, le cri de la mère<lb/>dont le cour endormi par la douleur se</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.9"><lb/>contre la oie come vors l'arez ét́ contre<lb/>la douleur... votre fils ne s'est point</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/> solle, étendant les mains lle<lb/>es fentendant les mains devant le</p>
+        <p rend="labelled"><lb/>sant tout à coup, qui me dit que vous ne</p>
+        <p rend="labelled"><lb/>voire fils; il faut encore que je vous dis<lb/>comment vous avez pu croire à sa mort, il</p>
+        <p rend="labelled"><lb/>semblait avoir l'àme chevillée au corps. Il.<lb/>sur lui par votre frère, qu'il n'était mort</p>
+        <p><lb/>sespérant de vous retrouver jamais; son</p>
+        <p><lb/>tous. La mort de son père ct de son frère<lb/>ainé l'avaient fait duc et pair ; il avait une<lb/>grande fortune ; et cependant un ver ron-<lb/></p>
+        <p><lb/>puis des années, un homme qu'l croyais,</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/>enfia.. vonez donc, et, cette fois, c'est moi</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>quis. Cei n'est plus votre vie qu'il faut à<lb/>ma vengeance. C'est une douleur terrible,<lb/>épouvantable que je vous réservais...<lb/>Jeanne est devenue mère... vous avez un<lb/>fils:.. un fils que j'ai séparé d'elle... pour<lb/>que vous ne puisiez le retrouver... un fils</p>
+        <p rend="labelled"><lb/>e vous n'entendre es pa<lb/>refusez, vous n'entendrez jamais parter<lb/></p>
+        <p><lb/>roire fils, msdame, votre Raymond, est de<lb/>venu un grand et beau jeune homme, bien</p>
+        <p><lb/>le bonheur et la vie entière de sa socur; il<lb/>se jeta à ses génoux, il l'implora et le sup¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>endant ses tevres sentr our et <lb/>pendant ses levres s'entruvont et s</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/>vous prouver que jo ne suis point injusté<lb/>et avcugle dans mes haines. Vous avez<lb/>brisé mon bonheur de jeune homme, et je<lb/>me suis vengé! Ma socur a déshonoré mon<lb/>nom, et elle a été punie... Mais cet enfant<lb/>n'est point coupable, et je ne veux pas</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>d'une attaque d'apoplexie, satis avoir eu te</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>et cespur ces <lb/>meere.. et c'est pour cela que jesurs re</p>
+        <p rend="labelled"><lb/>serais point à vous. Mais je me suis ruiné</p>
+      </div>
+    </body>
+  </text>
+</TEI>

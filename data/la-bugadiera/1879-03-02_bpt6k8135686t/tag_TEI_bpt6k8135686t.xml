@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Bugadiera</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135686t</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Bugadiera : giournal critic e satiric en lingua nissarda ["puis" giournal nassional nissart]</title>
+          <publisher>[s.n.] (Nice)</publisher>
+          <date when="1879-03-02">1879</date>
+          <idno type="ARK">bpt6k8135686t</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135686t</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_ext_0.3"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_lmo_0.8"><catDesc>Langue « lmo » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-25">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>8ma Annada — No 176.</dateline>
+        <dateline><lb/>Dimeneghe 2 Mars 1879.</dateline>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>Giournal</ab>
+        <p rend="dateline"><lb/>Pareisse cada Dimeneghe.</p>
+        <ab><lb/>NICENA AMAZON<lb/>IRRVENTIBUS TVRCIS OCCVRRIT<lb/>EREPTOQUE<lb/>VEXILLO TRIUMPHUM MERUIT<lb/>мDXL</ab>
+        <p rend="styled"><lb/>UN NUMERO 10 SENTIMA<lb/>UN NUMERO 10 SENTIMA<lb/>PER L'ABOUNAMEN E LA REDASSION<lb/>s'adressar Dessenta de la Caserna, No 1.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_ext_0.3">
+        <head><lb/>assional</head>
+        <figure/>
+        <p><lb/>Pareisse cada Dime</p>
+        <ab><lb/>Sieu SEGURANA — antica Bugadiera,<lb/>Sieu la terrour — dai Ture e Musulman;<lb/>Viva tougiou — la Nissarda Bandiera;<lb/>E per lu trait — hai la massola en man</ab>
+        <ab><milestone unit="column" n="3"/><lb/><lb/><lb/>CRIIICA<lb/><lb/><lb/><fw type="digitisation-artefact"><lb/>ource gallica.bnf.f/Bibliothèque</fw></ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_viva-1235_0.9">
+        <head ana="#zabanshenas_lmo_0.8"><lb/>Relassion esatta e sincera<lb/>deli<lb/>FESTA DE CARNEVAL 1810<lb/>Venta de Carità</head>
+        <p><lb/>Maugrà lou tem che menassava d’em-<lb/>pedir la Venta de Beneficensa, una afflu-<lb/>ensa enorma de monde s'èra renduda,lou<lb/>dissata 22 febrié, en l'après-dinà, su lou<lb/>Square Masséna, feericamen ornat e de-<lb/>corat. Urousamen che la menassa de<lb/>plueia — suspenduda su li nouostri testa<lb/>non s'es realisada. Lou Square offria un<lb/>coù d'uès splendide, magnifico, superbe,<lb/>eblouissent. Lu Kiosque èroun toui ravis-<lb/>sant de richessa, d'elegansa e de goust ;<lb/>ounour ai Fraire Garnier che si son dis-<lb/>ngat e ch'es lou mieu dever de felicitar.<lb/>En achellu Pavajoun — veritable paradis<lb/>terrestre — si remarcavoun li plus sedui-<lb/>santi, li plus remarcabli Marciandi de<lb/>parfun, de bombon, de tabac e de flou !<lb/>Es au servissi de la Carità ch’han mes la<lb/>sieu grassia amourouva e lou sieu ciar-<lb/>me divin ! Lou rôle de la frema es d'estre<lb/>avan tout, aimabla, bouona, secourabla,<lb/>umanitouva. Couma han ben capit la sieu<lb/>sublima mission, achelli ciarmanti ven-<lb/>dusi !! Lu bal, lu festin, li reunion aristo-<lb/>cratichi, toui lu plesl doù monde, touti li<lb/>satisfassion de l'esprit e doù couor,<lb/>pouodon, en un momen dounat, entrénar<lb/>fouolamen touti achelli Dama Patronessi Bareme, ec, ecc.<lb/>en un tourbillon de festa continuelli, ma<lb/>che si prononse acheu soulet mot de<lb/>Carità, per veire s'evaounir la frivolità<lb/>mondana, per faire plassa en achella im-<lb/>periouva necessità, che si souna Dever,<lb/>faire lou Ben.</p>
+        <p><lb/>La mieu relassion, letour, ha, lou pen-<lb/>serès, un debut passablamen grave, —<lb/>ma non si poù ch'estre serious en pensan<lb/>tamben a la souma de miseria ch'ache-<lb/>l'argen « les miettes de la table du riche<lb/>et l'obole de ceux qui vivent de leur tra¬<lb/>vail» va lestamen e prudentamen sou-<lb/>lagiar !!...</p>
+        <p><lb/>Nom de li bravi Patronnessi : La Vi-<lb/>comtessa Vigier, la Comtessa Duchastel,<lb/>la Comtessa Starzynska, Comtessa<lb/>Gurowski de Vezele, Miss Winslow,<lb/>li Dama Borriglione, Saëtone, Prodgers,<lb/>Doniol, Pollonnais, Vial, Bin, d’Aplest-<lb/>cheieff, Conneau, Lagrange, Huschins ;<lb/>li doumaiselli Spang, Théo Robinson,<lb/>Backer, Howard, Nathalie Roissard de<lb/>Bellet, Benedicks, De Herder, Carmélita<lb/>Durandy, Bellotti, Cécile Pollonais, De<lb/>Baltimore, Tourintio, ecc, ccc.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Nom dai Commissari : Messius Saë-<lb/>tone, Edouard Vial, Edwin, Prodgers,<lb/>Randon, Blunt, Agatocle Bounin, lou<lb/>Comte Pertusati, lou marchis Rangoni,<lb/>lou comte Orselli, lou comte de Cesso-<lb/>les, Freemann, Edouard Chiris, Gam-<lb/>bard, Giause Mayrargues, lou Comte de<lb/>La Musica Munissipala èrà installada<lb/>su lou coustà Est doù Square ; ha giugat<lb/>lu plus gai mousseù doù sieu vaste reper-<lb/>tori. Un modest teatre de Pupazzi, diri-<lb/>giat da l'impresario Banfi, non ha man-<lb/>cat d'attirar de nombrous curious<lb/>E leccelenta musica militaria dou 111e<lb/>Regimen de ligna prestava lou sieu gras-<lb/>sious concours. Lou Square Massena<lb/>erà troù picioun per contenir achella<lb/>foula entousiasta, che crompava a de<lb/>près elevat lu divers article che li presen-<lb/>tavoun achelli ben adorabli Marciandi...<lb/>Malourousamen lou sera, lou tem s'èra<lb/>mes a l'aiga ; lu kiosk elou giardin èroun<lb/>illuminat, ma la festa de nuec ha mancat.<lb/>La Musica sounava, la plueia èra assès<lb/>fouorta e lu visitour en cantità; l'intrada<lb/>doù Square èra libra. Lou gran kiosk de<lb/>la Tombola ha tengut bouon, maugrà la<lb/>bourrasca e lou vent. Lu bigliet de la Lo-<lb/>taria èron enlevat, ma lou marit tem ha<lb/>foursat, à regret, li dama Patronessi a<lb/>restar tranchillamen a majoun. La res-<lb/>setta totala deu aver arribat a la somma<lb/>faboulouva de casi vint mille fran. Li<lb/>Dama e lu Commissari de toui lu kiosk<lb/>man dreç a toui lu nouostre eloge, a la re¬<lb/>connouissensa dai paure per lou con-<lb/>cours effiasse e desinterressat ch'han<lb/>prestat, lou giou couma la nueç, en<lb/>achella Venta de Carità.</p>
+        <p rend="styled"><lb/>Lou 9 Mars che ven renderen compte<lb/>de li festa Carnavaleschi doù Dimeneghe</p>
+      </div>
+    </body>
+  </text>
+</TEI>

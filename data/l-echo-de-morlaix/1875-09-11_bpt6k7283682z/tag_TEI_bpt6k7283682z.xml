@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283682z</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-09-11">1875</date>
+          <idno type="ARK">bpt6k7283682z</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283682z</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>37e Année. — No 72.</fw>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <fw type="runningTitle"><lb/>11 Septembre 1875</fw>
+        <ab><milestone unit="column" n="1"/><lb/>Annonces judiciaires... 20c<lb/>diverses.... 20<lb/>Réclames............ 30</ab>
+        <p rend="heading" ana="#swadesh-fr_pica-1241_0.5"><lb/>UN NUMÉRO 10 CENTIMES<lb/>ch<lb/>oPidIx</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>JOURNAL POLITIQUE</p>
+        <p rend="styled"><lb/>Les Abonnements partent des 1“ et 15 de chaque mois. — On reçoit les Anoonces chez MM. DonONrt et BOLLAEN, Place de la Bourse, 35, Rue Vivienne.</p>
+        <p rend="styled"><lb/>Tont ce qui concerne la Rédaction du Journal<lb/>doit être adressé à BY. X.XZEL., Rédacteur en chef,<lb/>rue Saint-Yves, No 14.</p>
+        <figure type="table"/>
+        <p rend="styled"><milestone unit="column" n="3"/><lb/>Tout ce qui concerne l'Administration du Journal<lb/>doit être adressé à MM. WASE.E, directeur-Gérant<lb/>rue de Brest, 36.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.8"><lb/>L'abonnement fni, le défaut de renvoi de deux numéros<lb/>suivants, équIvaudra à un REOUVELIXET.</p>
+        <p rend="styled"><lb/>Les articles diposés et non publiés, ne sont pas rendus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>« Dans le parti conservateur, — dit M.<lb/>« La Roncière Le Noury. — je ne fais pas<lb/>de distinction d'opinion. Celui-la est con-<lb/>servateur, à mes yeux, à quelque nuanee<lb/>qu'il appartienne, qui répudie les doc-<lb/>trines des récolutionnaires du 4 septemire<lb/>et de leurs sectaires.<lb/>Tout en restant appreciateur impartial</ab>
+        <ab type="head"><lb/>Moriaix, 11 Septembre 1878</ab>
+        <ab type="head"><lb/>DiSGRACE D'UN AMIRAL BONAPARtISTE</ab>
+        <p><lb/>Le vice-amiral La Roncière Le Noury,<lb/>invité à prendre part à un banquet bona¬<lb/>partiste qui a eu lieu dernierement a Evreux,<lb/>et ne pouvant s'y rendre, a écrit au prési-<lb/>dent de la réunion une lettre insultante<lb/>pour le gouvernement légal de la France,<lb/>et qui lui a valu d'être remplacé prompte-<lb/>ment dans le commandement de l'escadre<lb/>d'évolutions de la Méditerranée qu'il com¬</p>
+        <p><lb/>Voici les passages les plus saillants de<lb/>cette odieuse lettre</p>
+        <p><lb/>des faits qui ont été accomplis avant le 24<lb/>mai, je ne cesserai d'être le serviteur dé-<lb/>voue du gouvernement du maréchal de<lb/>Mac-Mahon, tant qu'il ne sera pas empor-<lb/>té en dehora des voies conservatrices dans<lb/>lesquelles anjourd'hui il s'attache à con¬<lb/>centrer ses plus ardents efforts. Mais j'ai<lb/>la prétention que, lorsque le moment en<lb/>sera venu, la France redevienne libre de<lb/>son choix et reprenne ainsi dans le concert<lb/>europeen LA PLACE QUE LDI INTENDIT LA<lb/>FORNULEACTOELLE DESON GOUVERNENENT.</p>
+        <p><lb/>Il faut avouer qu'un officier supérieur en<lb/>pleine activité, un Commandant en chef<lb/>d'escadre, qui écrit et publie de pareilles<lb/>injures au Gouvernement qui lui confie un<lb/>poste si important, est indigne de cette<lb/>confience, et qu'il a bien mérite la mesure<lb/>rigoureuse qui l'atteint.</p>
+        <p><lb/>Cest fort bien. Mais, et M. Ducros?<lb/>est probable que s'll relevait directement</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <head><lb/>CHATEAUBRIAND RÉPUBLICAIN</head>
+        <figure type="decoration"/>
+        <p><lb/>Tout le mosd,<lb/>poête et l'écrivain dans Châteaubriand;<lb/>mais le libre-penseur et le républicain (car<lb/>il est mort républicain) sont benucoup</p>
+        <p><lb/>Les monarchistes, et surtout les légiti¬<lb/>mistes, qui le réclament comme leur ap-<lb/>partenant, sont pourtant embarrassés de<lb/>savoir comment expliquer les déclara-<lb/>tions et les professions de foi démocra-<lb/>tiques et républicaines éparses danss<lb/>livres, un peu partont, mais principale¬<lb/>ment dans ses Memoires d'outre tombe,<lb/>dont nous avons déjà donné un extruit im-<lb/>portant, dans notre numéro de mercredi<lb/>dernier. Aussi glissent-ils prudemment sur<lb/>ce point, ou n'y font-ils pas la moindre al-<lb/>lusion. Mais heureusement que la presse<lb/>libérale a relevé et publié, ces jours der-<lb/>niers, les pages et passages empreints de<lb/>libéralisme que les cunemis de la Républi-<lb/>que aursient bien voulu voir rester à<lb/>mais dans l'ombre. Le journal la France.<lb/>entre autres, a fait à ce sujet un travail re¬<lb/>marquable anquel nous empruntons les<lb/>citations qui suivent:</p>
+        <p><lb/>Pourquoi suis-je venu à une époque où<lb/>jétais si mal placé? Pourquoi ai-je été<lb/>royaliste contre mon instinet, dans un temps<lb/>où une misérable race de cour ne pouvait<lb/>ni m'enteadre ni me comprendre? Pour-<lb/>quoi ai-je été jeté dans cette troupe de mé¬<lb/>diocrites qui me prenaient pour un écer¬<lb/>velé, quand je parlais courage; pour un ré-<lb/>volutionnaire, quand je parlais liberté.<lb/>du Ministre de la Marine, il ne serait pas<lb/>aujourd'hui encore préfet de Lyon. Mais<lb/>M. Dacros, relève du Ministre de l'inté-<lb/>rieur, et M. Buffet est plein d'indulgence<lb/>pour ses préfets, pourvu qu'ils détestent<lb/>beaucoup la République, dont il est pour¬<lb/>tant le ministre dirigeant. F.M. I.</p>
+        <p><lb/>Je suis né gentilhomme. Selon moi, j'ai<lb/>profité du hasard de mon berceau, j'ai<lb/>gardé cet amour plus ferme de la liberté<lb/>qui appartient principalement à l'aristo¬<lb/>cratie dont la dernière heure est sonnée.<lb/>L'aristocratie a trois ages successifs : l'àge<lb/>des supériorites, l'àge des privilèges, l'âge<lb/>des vanités ; sortie du premier, elle dégé-<lb/>nère dans le second et s'éteint dans le der.</p>
+        <p><lb/>En défendant les émigrés, je ne défen-<lb/>dais ma cause que sous le rupport de la fi¬<lb/>délité et des souffrances, car mes opinions<lb/>politiques n'étaient point représentées par<lb/>celles de l'émigration.</p>
+        <ab><lb/>(Noten Fam 1820.)</ab>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Je ne me sépare pas de mon temps. On<lb/>pourra différer d'opinion avec moi, mais il<lb/>faudra bien reconnaitre que, loin d'emboi¬<lb/>ter dans les ornières du passé, je trace des<lb/>sentiers libres..... Je marche de front avec<lb/>Herder, avec l'école philosophique trans-<lb/>cendante de l'Allemagne. Enfin avec M.<lb/>Benjamin Constant et lord Byron.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Ce grand royaume de Pranes, eait de<lb/>dans ses parties ou ses pruvces, etait de<lb/>ocrate dans son ensemble.</p>
+        <p><lb/>L.'Acemblée constituante, malgré ce qui<lb/>peut lui être reproché, n'en reste pas<lb/>moins la plus illustre congrégation popu-<lb/>leire qui jumais ait paru chez les nations,<lb/>tant par la grandeur de ses transactions<lb/>Que par l'immensité de leurs résultats.</p>
+        <figure type="decoration"/>
+        <p><lb/>jours quelque chose de bon<lb/>dans une révolution, et ee quelque chose<lb/>survit à la révolution même. Ceux qui sont<lb/>placés près d'un événement tragique sont<lb/>beaucoup plus frappés des maux que des<lb/>avantages qui en résultent; mais pour ceut<lb/>qui se trouvent à une grandedistance, l'effet<lb/>est précisément inverse; pour les premiert.<lb/>le dénouement est en action, pour les se¬<lb/>conds, en récit. Voilà pour quoi la révolution<lb/>de Cromwell n'eut presque point d'influ-<lb/>ence sur son siècle, et pourquoi elle a ete<lb/>copiée avec tant d'ardeur de nos jours.I<lb/>en sera de mème de la Révolntion fran¬<lb/>çaise qui, quoi qu'on en dise, n'aura pas<lb/>un effet très considérable sur les révolutions<lb/>contemporaines, et peut-étre bouleverera</p>
+        <ab><lb/>(Earni hatorique. 1797.)</ab>
+        <p ana="#zabanshenas_fr_0.7"><lb/>a liberté a une origine certaine; elle<lb/>libre. Ce n'est point par sa réunion avec les<lb/>autres hommes qu'il acquiert sa liberté; il<lb/>la perd plus souvent qu'il ne la trouve dans<lb/>les aggrégations politiques; mais, l'homme<lb/>apporte dans la société son droit impres¬<lb/>criptible a la liberte.</p>
+        <p><lb/>il résulte de là que la liberté ne peut et<lb/>ne doit supporter que le joug de la règle<lb/>ou de la loi; qu'aucun souverain n'a d'au-<lb/>torité politique sur elle: que plus cette l-<lb/>berté est éclairée, moins elle est exposée à<lb/>se perdre par les passions; qu'elle à pour<lb/>eunemi principal le vice et pour sauve¬<lb/>garde naturelle la vertu.</p>
+        <ab><lb/>(Note à l'Eami, 1886)</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>En 1815, il n'y avait plus de leg<lb/>dans la nation. Mme de Montcan<lb/>envoyé un sac de 1,200 fr. pour les distri-<lb/>buer à la pure race légitimiste. Je le lui<lb/>renvoyai, n'ayant pastrouvéà placer un écu.</p>
+        <ab><lb/>(Memoires, 1836.)</ab>
+        <ab><lb/>urce galica../Bstèque nationae e F</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

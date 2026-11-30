@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9605606c</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1921-04-01">1921</date>
+          <idno type="ARK">bpt6k9605606c</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9605606c</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.2"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pap_0.8"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+      <div type="article" ana="#swadesh-fr_bour-1247_0.2 #zabanshenas_frp_0.9">
+        <div ana="#swadesh-fr_fr_0.9">
+          <pb facs="0001.xml"/>
+          <fw type="runningTitle"><lb/>NOUVELLE SÉRIE No 37</fw>
+          <ab><lb/>Avril 19210</ab>
+          <p rend="heading"><lb/>ORGANE DE LA SOCIÉTÉ<lb/>LES TOULOUSAINS DE TOULOUSE</p>
+          <p rend="heading" ana="#zabanshenas_pap_0.8"><lb/>Que bufo un cop cado mes</p>
+          <p><lb/>Ce Bulletin et les similaires sont à conserver et à relier dans la série de<lb/>L'Auta dont ils font partie intégrante.</p>
+          <figure type="decoration"/>
+          <p><lb/>Réunion générale mensuelle le 23 Avril 1921, à 8 h.30 du<lb/>soir, à la Chambre de Commerce Franco-Espagnole. — Entrée :<lb/>Allées Jean-Jaurès, 3.</p>
+          <p rend="heading"><lb/>Ordre du jour:</p>
+          <p rend="labelled"><lb/>Causerie de M. Jules Chalande, membre de l'Académie des<lb/>Sciences:</p>
+          <p ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_fr_0.7"><lb/>Les statues et monuments de nos jardins publics.</p>
+          <figure type="decoration"/>
+          <p><lb/>Le musée des Toulousains de Toulouse, nouvellement<lb/>installé 6, rue Saint-Jean (en face l’Ecole de Commerce) sera<lb/>ouvert le Dimanche 24 Avril, de 10 heures à midi. L’entrée<lb/>en sera strictement réservée aux membres de la Société.</p>
+          <p><lb/>Il est rappellé que tous les objets et documents ayant un caractère<lb/>toulousain ou régional intéressent le musée et seront acceptés avec<lb/>reconnaissance.</p>
+          <p><lb/>Le trésorier se tiendra encore à la disposition des adhérents qui<lb/>voudront acquitter leur cotisation pour 1921 et éviter ainsi les frais<lb/>de recouvrement par la poste.<fw type="digitisation-artefact"><lb/>oulo<lb/>sociation de</fw></p>
+          <figure type="decoration"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

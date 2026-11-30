@@ -1,0 +1,683 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Campana de Magalouna</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k73503098</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Campana de Magalouna : journal populàri que parei lou 1è e lou 15 de toutes lous meses</title>
+          <publisher>[s.n.] (Mount-Peliè)</publisher>
+          <date when="1926-08-15">1926</date>
+          <idno type="ARK">bpt6k73503098</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k73503098</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.2"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_prov-1235_0.2"><catDesc>Langue « prov-1235 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hat_0.7"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_hat_0.8"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_hat_0.9"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_hif_0.6"><catDesc>Langue « hif » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lug_0.6"><catDesc>Langue « lug » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_viva-1235_0.2"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.8"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0004.xml"/>
+        <head><lb/>La Viel<lb/></head>
+        <fw type="numbering">Alleoro</fw>
+        <figure/>
+        <ab><lb/>Tant amourousa,</ab>
+        <p rend="heading" ana="#zabanshenas_viva-1235_0.8"><lb/>1. Dins Paris i'a una vielha qu'a passat quatre- vints ans</p>
+        <lg>
+          <l><lb/>Qu'a passat quatre-vints ans,</l>
+          <l><lb/>Tant amourousament.</l>
+        </lg>
+        <list>
+          <item ana="#zabanshenas_viva-1235_0.6">2. S'abilha de raubas courtas, fai couparn pèu blanc.</item>
+          <item>3. Un jour s'en vai au dancinga per troubà 'n jouine galant.</item>
+          <item ana="#zabanshenas_frp_0.8">4°. Lou pus jouine de la dansa la vai prene per la man.</item>
+          <item>5. Ie dis : Galant, se m'espouses, te farai riche esportman.</item>
+          <item>6. Ai d’autos dins moun garage, de doulards en argent blanc</item>
+          <item ana="#zabanshenas_viva-1235_0.9">7. Ai un coffre-fort en banca, de bijouts, de diamants.</item>
+          <item>8. Vèni, vèni, bona vièlha, nous maridaren deman.</item>
+          <item ana="#zabanshenas_frp_0.8">9. Se la vielha aguèt lou jouine, ai! l'aguèt pas per cent ans :</item>
+          <item>10. Lou dilus l'a espousada, lou dimècres l'entarran.</item>
+          <item ana="#zabanshenas_frp_0.9">11. Paure! couma pourrai faire per pourtà lou dou un an?-</item>
+          <item ana="#swadesh-fr_fr_0.8">12. Faràs pourtà dou à l'ase, as chis, as cats per tres ans!</item>
+        </list>
+        <pb facs="0005.xml"/>
+        <figure type="table"/>
+        <ab><lb/>LOU LENDEMAN:</ab>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/>2. Be! metès vous darriè la porta, brave ome, brave ome;<lb/>Be ! metès vous darriè la porta, per l'amour de Dieu.</p>
+        <list>
+          <item>3. Mès voste gros chi me mourdrà, Madama, Madama...</item>
+          <item ana="#zabanshenas_wln_0.9">4. Bon! metès vous sus l'escalià, brave ome, brave ome...</item>
+          <item ana="#zabanshenas_hif_0.6">5. Quand escoubaran, me salliran, Madama, Madama....</item>
+          <item ana="#zabanshenas_wln_0.9">6. Intràs en mitan de l'oustau, paure ome, paure ome....</item>
+          <item ana="#zabanshenas_viva-1235_0.9">7 Quand las serventas me veiran, Madama, Madama, Quand las serventas me veiran, m'atissaran.</item>
+          <item ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_wln_0.9">8. Be! metès vous au pèd dau fioc, brave ome, brave ome.....</item>
+          <item>9. Quand lou fioc flambarà, me brullarà, Madama. Madama..</item>
+          <item ana="#zabanshenas_wln_0.8">10. Ebé, anas-vous en au lièch, paure ome, paure ome......</item>
+          <item ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_wln_0.9">11. Avès-ti ben dourmit à -nioch, brave ome, brave ome ?.....</item>
+          <item>12. Mila penaisas m'an fissat, Madama, Madama.....</item>
+        </list>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.9"><lb/>13. Ebé! anàs vous faire foutre, paure ome, brave ome!<lb/>Ebé! anàs vous faire foutre, per l'amour de Dieu!</p>
+        <ab><lb/>ou e MedeoleMédatèque centrale Emile oa</ab>
+        <pb facs="0006.xml"/>
+        <fw type="runningTitle" ana="#zabanshenas_lug_0.6"><lb/>LA CAMPANA DE MAGALOUNA</fw>
+      </div>
+      <div type="article-continued">
+        <lg ana="#zabanshenas_viva-1235_0.7">
+          <l><lb/>Fai regardà fossa badaus</l>
+          <l><lb/>Car soun nas sembla una mièugrana.</l>
+          <l><lb/>Sous couides pounchuts e talhants,</l>
+          <l><lb/>E se jamai porta de gants</l>
+          <l><lb/>Cau que lous fague faire esprès...</l>
+          <l><lb/>E toujour countenta, countenta, countenta</l>
+          <l><lb/>Couma un qu'a perdut soun proucès.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>Sous sourcils sount de pèu de biou</l>
+          <l><lb/>Emb de piocous poudès ben dire.</l>
+          <l><lb/>Sas dents sembloun las dents d'un miou</l>
+          <l><lb/>E las mostra toujour sans rire.</l>
+        </lg>
+        <lg>
+          <l><lb/>Soun alen sent couma un privat.</l>
+          <l><lb/>A de moustachas couma un cat,</l>
+          <l><lb/>Sa couifura semble un endès,</l>
+          <l><lb/>E toujour countenta, countenta, countenta</l>
+          <l><lb/>Couma un qu'a perdut soun proucès.</l>
+        </lg>
+        <lg>
+          <l><lb/>Sas quioissas sount de kior boulit</l>
+          <l><lb/>Que sembla aquel que ſan lous flàscous,</l>
+          <l><lb/>E sas cambas de boi pourrit</l>
+          <l><lb/>Que fai arracà lous fantàscous</l>
+        </lg>
+        <lg>
+          <l><lb/>Gardas-vous ben de soun reves</l>
+          <l><lb/>E toujour countenta, countenta, countenta</l>
+          <l><lb/>Couma un qu'a perdut soun proucès.</l>
+        </lg>
+        <lg>
+          <l><lb/>Se vous la vesiàs caminà,</l>
+          <l><lb/>Vai sautant couma las agassas.</l>
+          <l><lb/>Noun ſai jamai que roundinà,</l>
+          <l><lb/>Sous tetis sembloun de biassas.</l>
+          <l><lb/>Sauta laugiè couma un gros biou</l>
+          <l><lb/>Sous crachats sount de clara d'iou,</l>
+          <l><lb/>A soun marchà la counouissès</l>
+          <l><lb/>E toujour countenta, countenta, countenta</l>
+          <l><lb/>Couma un qu'a perdut soun proucés.</l>
+        </lg>
+        <lg>
+          <l><lb/>Es un ouracle en soun discours.</l>
+          <l><lb/>Canta couma una sauma morta.</l>
+          <l><lb/>Chanja d'abis toutes lous jours</l>
+          <l><lb/>Amai n'a pas qu’aquel que porta.</l>
+          <l><lb/>De liont sembla de tafatàs,</l>
+          <l><lb/>A façoun de tèla de bas,</l>
+          <l><lb/>Doublat de bazan à l'envès</l>
+          <l><lb/>E toujour countenta, countenta, countenta</l>
+          <l><lb/>Couma un qu'a perdut soun proucès.</l>
+        </lg>
+        <lg>
+          <l><lb/>Après avè counsiderat</l>
+          <l><lb/>Soun esprit, soun corps e sa trougna.</l>
+          <l><lb/>Tout passant avèn remarcat</l>
+          <l><lb/>Soun gros... nas tout remplit de rougna</l>
+          <l><lb/>E la beutat de sous artels</l>
+          <l><lb/>Toutes rounds couma de bertels</l>
+          <l><lb/>Qu'es causa que vai sans souliès</l>
+          <l><lb/>E toujour conntenta, countenta, countenta</l>
+          <l><lb/>Couma un qu'a perdut soun proucès</l>
+        </lg>
+        <lg>
+          <l><lb/>Se per asard la mort la prend</l>
+          <l><lb/>Sus sa toumba farai escrièure</l>
+          <l><lb/>Passant ! ci-git un sac de bren</l>
+          <l><lb/>Qu'èra tant essuch couma un sièure.</l>
+          <l><lb/>Tout lou mounde n'èra amourous-</l>
+          <l><lb/>Couma dau fioc lou mès d’Agoust</l>
+          <l><lb/>Soun corps es aici, à l'envès</l>
+          <l><lb/>E toujour countenta, countenta, countenta</l>
+          <l><lb/>Couma un qu'a perdut soun proucès.</l>
+        </lg>
+        <ab ana="#zabanshenas_viva-1235_0.7"><milestone unit="column" n="1"/><lb/>E toujour countenta, countenta, countenta<lb/>Couma un qu’a perdut soun proucès.<lb/>Sas dos mans sembloun de grapaus<lb/>E sous dets de crocs de roumana,<lb/><lb/>..............<lb/>La rusca qu'a sus sous ginouls<lb/>La mostra souvent sans vergougna.<lb/>Incessament tuga pesouls<lb/>E toujour descrouta sa rougna.<lb/>Soun ventre sembla un grand tambour<lb/>E quand se lou grata, toujour,<lb/>D'un quart de lèga l'ausissès<lb/>E toujour countenta, countenta, countenta<lb/>Couma un qu'a perdut soun proucès.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_viva-1235_0.9">
+        <ab><lb/>Doutou Pita-Sec,<lb/>Castèl de Coural-Madu</ab>
+        <ab type="head"><lb/>ENTRE DOUS VIS</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>A picat l'oura de las vacanças. Prouspèr<lb/>e Glaudou, lous dous escoulans de l'Agri<lb/>embé quau fasièn mai d'una bona charrada.<lb/>chaca dimenche, en agajant lous jougaires<lb/>de bochas de-long de las Arcadas, soun<lb/>partits pèr Bouzigas. Me van mancà.</p>
+        <p><lb/>Lous dous galapians se tènoun toujour,<lb/>couma sabès, entre dous vis.</p>
+        <p><lb/>Es pèr dounà d’ande à las idèias de<lb/>Prouspèr e multiplicà 'nsinda sas genialas<lb/>envenciouns que laissoun adejà, lion darriès<lb/>elas, toutas las de Crookes, d’Hertz, de<lb/>Popoff, Branly, de Marconi e mèma de<lb/>Dona Curie.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Lou darriè dimenche de Juliet, Prouspèr<lb/>me glissèt en sicrèt dins l’ausidou qu'aviè<lb/>fabricat un estrument meravilhous, lou<lb/>Radiototo : « Anèsses pas pensà, me faguèt.<lb/>qu'aco vòu dire rabeta as lendes espelits,<lb/>nàni, moun radiototo es lou bijout das<lb/>engencs de T. S. F.</p>
+        <p><lb/>Pot lançà sus la terra, au cièl e dins<lb/>toutes lous infèrs, escoutàs ben, prouprie-<lb/>tàris das moulis à oli, de radiaciouns longas<lb/>couma un jour sans pan ou courtas couma<lb/>la vista dau Ministre de las Finanças de la<lb/>Republica de Trima-e-Paga.</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Lou 14 de Juliet, pèr bailà quauca ajuda<lb/>à l'Espausicioun d’afichas de Beziès, man¬<lb/>dère dins toutes lous espàcis, sans dessou-<lb/>blidà lous das tipos, aqueste radio:</p>
+        <p ana="#zabanshenas_hat_0.8"><lb/>Amatous de T. S. F., que segués Toujour<lb/>Sans Fennas, ou Toujour Sans Familha,<lb/>ou Toujour Sans Ficèla, quatrinisàs sus<lb/>l'Aiga e lou Vi, e mandàs sans soucit de<lb/>quau pagarà; moun radiototo reçap tout.</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>M’arribèt sèt responsas... Ce que lous<lb/>Felibres van n'èstre fièrs d'aquel sèt!...</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Las vejaici, segound lou reng d'arribada:</p>
+        <lg>
+          <l><lb/>N'as que de jus de bourtoulaiga</l>
+          <l><lb/>Pèr sang, paure bogueire d'aiga!</l>
+          <l><lb/>Vos to faire bon sang nouvèl?</l>
+          <l><lb/>Béu do tisana de gavèl!</l>
+        </lg>
+        <lg>
+          <l><lb/>La tina ounte tont so caudoja</l>
+          <l><lb/>A michant goust...</l>
+          <l><lb/>Viva la tina ounto grumeja</l>
+          <l><lb/>Un rouge moust!</l>
+        </lg>
+        <ab><lb/>Mameta Flasquet</ab>
+        <lg>
+          <l><lb/>B'aiga au mouli,</l>
+          <l><lb/>Au mouliniè, bon-vi,</l>
+          <l><lb/>E jouina moulinièira</l>
+          <l><lb/>So tèn fresca o risoulièira.</l>
+        </lg>
+        <ab><lb/>Jan de Sauret</ab>
+        <ab ana="#zabanshenas_frp_0.6"><lb/>BERNADAS FILS<lb/>3, carrièira St-Guilhem, MOUNT-PELIE<lb/>LANAS E BOUNETARIE<lb/>Oc lous soucits s'en van quand sos dins las Cbarmillas<lb/><lb/>BORIE es lou milhou trataire<lb/>Que l'on trobe dins lou terraire.<lb/>Milhou qu'aco, dins Mount-Peliè<lb/>N'atroubarés pas soun pariè.<lb/>Lou groumand monta au ciel, in cœlis!<lb/>Quand se més jout lou nas sas cauquilhas d'arcèlis.<lb/>BEStAURANt BORIe<lb/>4, rue VANEAU, 4, Montpellier</ab>
+        <lg>
+          <l><lb/>Quand per la rispa sèn jalats,</l>
+          <l><lb/>Per nous parà de la sidoula,</l>
+          <l><lb/>Tout lou Clapàs courris en foula</l>
+          <l><lb/>Croumpà de lana à BERNADAS.</l>
+        </lg>
+        <lg>
+          <l><lb/>As bans de mar, à Palavas,</l>
+          <l><lb/>Crenirès pas la sourelhada,</l>
+          <l><lb/>Se rintràs dins l'aiga salada</l>
+          <l><lb/>End de maillots de BERNADAS.</l>
+        </lg>
+        <ab><lb/>R. C, Montpellier No 3749</ab>
+        <figure type="decoration"/>
+        <ab><lb/>ARTICLES DE VOYAGE<lb/>Ancienne Maison LAPORTE<lb/>23, Grand’Rue — MONTPELLIER<lb/>MAROQUINERIE — RÉPARATIONS<lb/>R. G. Montpellier 5651<lb/>Téléphone : 10-64<lb/></ab>
+        <p rend="heading"><lb/>BARON SuccEsSEuR</p>
+        <p rend="heading"><lb/>las charmillas</p>
+        <lg>
+          <l><lb/>Dins la froscou de las "Charmilles"</l>
+          <l><lb/>Ount la rosa espelis joust lou trelhage verd,</l>
+          <l><lb/>Onnt l'amour se cavis l'èstiéu couma l'iber,</l>
+          <l><lb/>Ount canta la gaitat das garçous, de las filhas,</l>
+          <l><lb/>E lou verbo garrut das que fan de manilhas</l>
+        </lg>
+        <p rend="heading"><lb/>CAFÉ DES CHARMILLES</p>
+        <p rend="heading"><lb/>12, Carrièra dela Vielha, 12<fw type="digitisation-artefact"><lb/>Source allican.fr/Montpellier Médterranée Métropole-Mediateque cenle me26</fw></p>
+        <lg ana="#zabanshenas_frp_0.7">
+          <l><lb/>Davans lou buste de Jaurès</l>
+          <l><lb/>Une espetatou galejaire</l>
+          <l><lb/>Dis en guèitant davans, derriès,</l>
+          <l><lb/>Es tout levite, aquel Jaurès!</l>
+          <l><lb/>Quaucun l'entend e ie dis: fraire</l>
+          <l><lb/>Se couma ieù tus ie vesiès</l>
+          <l><lb/>Ie troubariès BRAYE al derriès.</l>
+        </lg>
+        <lg>
+          <l><lb/>m</l>
+        </lg>
+        <pb facs="0007.xml"/>
+        <ab ana="#zabanshenas_lug_0.6"><milestone unit="column" n="2"/><lb/>LA CAMPANA DE MAGALOUNA</ab>
+        <figure type="decoration"/>
+        <ab><lb/>Au GRAND ST-ROCH<lb/>17, rue Saint-Guillem, MONTPELLIER<lb/>21, Boulevard Louis Blanc. — Montpellier<lb/>TRISSAFORT<lb/>Adessiàs, Moste Gargamola!<lb/>TRISSAFORT</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_viva-1235_0.2">
+        <ab><milestone unit="column" n="1"/><lb/>D'aiga linda lava-te.<lb/>De vi fresc abéura-mo.<lb/>Counservaràs, tu, pèl blanca,<lb/>leoandieira fora-classa.<lb/>A Grabel n'a qu'à anà.<lb/>La Cousinièira de Sant-Peire.<lb/>m<lb/>TRISSAFORT<lb/>GARGAMELA<lb/>E. dessus l'estoumae, res noun vous embarrassa?</ab>
+        <ab type="head"><lb/>GARGAMELA</ab>
+        <ab type="head"><lb/>lén, imou galoia e franca!</ab>
+        <ab><lb/>Jordi Risoulet,<lb/>à sa fenna Rouseta.</ab>
+        <lg>
+          <l><lb/>Pèr blanc e rouge amistounà,</l>
+          <l><lb/>Fai-lous en cava vosinà,</l>
+          <l><lb/>Un jour, toutes dous, de-coutria.</l>
+          <l><lb/>Cantaran as boutels de ta pichota filha.</l>
+        </lg>
+        <ab type="head"><lb/>Mos de Finaman,</ab>
+        <ab type="head"><lb/>11</ab>
+        <lg>
+          <l><lb/>«Quante vi pintes lou milhou,</l>
+          <l><lb/>Blanc, palhet, rousat ou rouge?</l>
+          <l><lb/>— Siès Bourdalés. Gounoulhou,</l>
+          <l><lb/>N'Ta quo quatre, o nou'n eau douge!»</l>
+        </lg>
+        <ab type="head"><lb/>Veranet,</ab>
+        <ab type="head"><lb/>à-n-un banquet de Soun Sendicat.</ab>
+        <lg>
+          <l><lb/>Per Vondemias, chaca an, Sant-Jordi se tromuda</l>
+          <l><lb/>En un autro Canà;</l>
+          <l><lb/>Quau n'en vondrà la prouba en touta certituds</l>
+        </lg>
+        <lg>
+          <l><lb/>Se n'arriba d'autres, l'enregistraire de</l>
+          <l><lb/>moun radiototo lous escrieurà.</l>
+        </lg>
+        <lg>
+          <l><lb/>Vous lous coumunicarai après vendemias».</l>
+          <l><lb/>E nous quitèren couma aco.</l>
+        </lg>
+        <ab><lb/>P.C.</ab>
+        <lg>
+          <l><lb/>Crose fort que voste vesina</l>
+          <l><lb/>A pas grand lagni de dourmi;</l>
+          <l><lb/>E que serà la medecina</l>
+          <l><lb/>Que vous cau, se voulès gari!</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>Lou mati, quand me derovelhe,</l>
+          <l><lb/>Trampole e suse, santafieu !</l>
+          <l><lb/>Crese, ieu, lou diabla m'estrelhe</l>
+          <l><lb/>De couà quauque sonipien.</l>
+        </lg>
+        <ab type="head"><lb/>GARGAMELA</ab>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Quanta petoucha avès, paure omo!</l>
+          <l><lb/>Toussi, trampalojà, susà,</l>
+          <l><lb/>Es pas dau sonipieu semtomo:</l>
+          <l><lb/>Couàs pus-lèu l'influenza.</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.8">
+          <l><lb/>Seriè bon d'estudià voste careassa;</l>
+          <l><lb/>Per vous aproparà lou bon medicament.</l>
+          <l><lb/>Cau counonisso lou mau dempioi leu fondament.</l>
+          <l><lb/>Anem, badàs un pau e moustràs vosta longa.</l>
+          <l><lb/>Es superba, mardieu (à despart). Dequo, tron, nous arrengn</l>
+          <l><lb/>le couniprone pas ros... Per veire voste pous,</l>
+          <l><lb/>Avès pas ges de fobro... Enfin, reviràs-vous.</l>
+          <l><lb/>Que vous tuste un moument tout lou long de l'esquina...</l>
+          <l><lb/>-</l>
+          <l><lb/>Volo vous l'atroubà, la malautiè couquina</l>
+          <l><lb/>Que vous a dins lou cap plantat tant de martels;</l>
+          <l><lb/>N'envalarici pus lèu sieis fagots de gabels...</l>
+        </lg>
+        <lg>
+          <l><lb/>(lescouta dins l'esquina)</l>
+        </lg>
+        <lg>
+          <l><lb/>En purgas... Toussiss̀s..</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.9">
+          <l><lb/>(Trissafort toussis)</l>
+          <l><lb/>Couma un bufot de forga!</l>
+          <l><lb/>Tout es en bon estat. Aco scriè messorga,</l>
+          <l><lb/>Se vous disici en vous voso lou mendre mau!</l>
+          <l><lb/>Ah ! menjam se lou cor seriè pas lou malaut.</l>
+          <l><lb/>(La mostra a la man. comta lous bataments de soun cor)</l>
+          <l><lb/>Ob ! chaval do boussut, setanta à la minuta !</l>
+          <l><lb/>Ses trop lion dau valat por faire la culbuta</l>
+          <l><lb/>Vieuris au mons cent ans... Es aqui moun avis ..</l>
+          <l><lb/>Digàs-me per feni s'avès bon apetis ?...</l>
+        </lg>
+        <ab type="head"><lb/>TRISSAFORT</ab>
+        <lg>
+          <l><lb/>Manjouquogo pas trop... quauquas sonserimbalhas,</l>
+          <l><lb/>Boutàs, n'i'a pas jamai per dessarà las bralhas,</l>
+          <l><lb/>Lou mati quicomet... por me donnà de van.</l>
+          <l><lb/>Snvale un pau de soupa e cope un floc de pan ;</l>
+          <l><lb/>Mange un quart de gigot, quinze on sege aurelhetas ;</l>
+          <l><lb/>Por quo davale bon, beve mas dos foulhetas :</l>
+          <l><lb/>Quauques ious issalats, un froumajou lavat,</l>
+          <l><lb/>Es tout moun tua-verme un cop-que soui levat.</l>
+        </lg>
+        <ab type="head"><lb/>GARGAMELA</ab>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Fort bona malautiè, moun brava camarada.</l>
+          <l><lb/>Devès milhou manjà dins la miccha journada</l>
+        </lg>
+        <ab type="head"><lb/>TRISSAFORT</ab>
+        <lg ana="#zabanshenas_hat_0.8">
+          <l><lb/>Acos tout à pus pros. Un cop qu'ai engloutit,</l>
+          <l><lb/>Emb'un canou de vi ma soupe e moun boulit,</l>
+          <l><lb/>Un quartiè de poulet, dos alas de sarcola,</l>
+          <l><lb/>Un pau de merlussat dessus una coustela,</l>
+          <l><lb/>Quatre plats de dosserta, avès moun dojunà</l>
+          <l><lb/>Vesès be que n'i'a pas per so desboutounà.</l>
+        </lg>
+        <p rend="labelled"><lb/>(Gargamela ris)</p>
+        <ab type="head"><lb/>GARGAMELA</ab>
+        <lg>
+          <l><lb/>Oh ? nani, soulament se la coulica grata,</l>
+          <l><lb/>Podoun be s'entancha d'aparà la gamata!</l>
+          <l><lb/>E lou vespro?</l>
+        </lg>
+        <ab type="head"><lb/>TRISSAFORT</ab>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>Lou vespro, aco's toujour pariè !</l>
+          <l><lb/>Pati-pata-parès... mange un pau de gibiè ;</l>
+          <l><lb/>Embé quauques manouls envalo doch lausetas.</l>
+          <l><lb/>Un plat de favarous e set ou ioch bouletas,</l>
+          <l><lb/>Moun flâscou de vi viol, moun pan e moun dessert;</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>BOUYSSOU</p>
+        <p rend="heading"><lb/>ARTISTE, PEINTRE, DECORATEUR</p>
+        <lg>
+          <l><lb/>DÉCORATION DE CHATEAUX, D'ÉGLISES</l>
+          <l><lb/>D'APPARTEMENTS</l>
+          <l><lb/>DÉCORS DE THÉATRE, PUBLICITÉ ARTISTIQUA</l>
+        </lg>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>gargamela e trisSafort</p>
+        <figure type="decoration"/>
+        <p rend="heading"><lb/>GARGANELA</p>
+        <lg>
+          <l><lb/>Dicu vous lou done, Trissafort ;</l>
+          <l><lb/>Avès una mina trop bola,</l>
+          <l><lb/>Segu, per pensà à la mort !</l>
+          <l><lb/>TRISSAFORT</l>
+          <l><lb/>Vous fisès pas tant à ma mina,</l>
+          <l><lb/>Que la mina troumpa souvent.</l>
+          <l><lb/>Soui roumput e mort dins l'esquina;</l>
+          <l><lb/>M'aclatarioi au mendre vent!</l>
+        </lg>
+        <ab><lb/>—<fw type="digitisation-artefact"><lb/>Sousameoemedaopor edeque centrale mile Zola</fw></ab>
+        <lg>
+          <l><lb/>Vesès qu'ai la voues enrauquida,</l>
+          <l><lb/>Jour e nioch couma un gros vedel</l>
+          <l><lb/>Toussisso e ma vosina crida:</l>
+          <l><lb/>— «Anàs enco de Geraudel. »</l>
+        </lg>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.1 #zabanshenas_viva-1235_0.9">
+        <ab><milestone unit="column" n="3"/><lb/>(A Trissafort)<lb/>TRISSAFORT</ab>
+        <ab type="head"><lb/>GARGAMELA</ab>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>Vesès qu'es tout escàs lou ropàs d'un lasert.</l>
+          <l><lb/>Au sourti dau soupà, vau fairo ma partida.</l>
+          <l><lb/>Au bilhard passo be la mitat de ma vida;</l>
+          <l><lb/>De pou d'avedre fam, la nioch, quand rintre tard,</l>
+          <l><lb/>Lous restoris netege e mange un floc de lard;</l>
+          <l><lb/>Una pouma e de pan, Soui coufle couma un ouire.</l>
+          <l><lb/>E vau pas mo couchà, quand ai lou ventre vouida.</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.8">
+          <l><lb/>Manjonquege, s'ou dis, couma un passerounet..</l>
+          <l><lb/>Se toumba, fai la bouta e s'espeta tout net!</l>
+        </lg>
+        <lg>
+          <l><lb/>Digàs-me, por asard, Nosta-Dama Natura</l>
+          <l><lb/>Vous a-ti-fach darriès una doubla ouvertura?</l>
+          <l><lb/>Sar, quand on es munit d'un tal engoulidon.</l>
+          <l><lb/>Dèu l'avedre dous traus à noste esclafidou!</l>
+        </lg>
+        <lg ana="#zabanshenas_frp_0.6">
+          <l><lb/>(Ris toujour)</l>
+          <l><lb/>Sabioi be quo l'aurici, la malantiè crudola,</l>
+          <l><lb/>Aurici pus lèu perdut lon noum do Gargamela</l>
+          <l><lb/>Couma avièi coumençat de perdre moun latin.</l>
+          <l><lb/>Ou caliè pus-lèu dirc... era pas tant malin ;</l>
+          <l><lb/>Ara vous garirai ! sogu, sans faire un creche,</l>
+          <l><lb/>E vous ai estudiat jusquas au founs dau fege!</l>
+          <l><lb/>Mais à la coundicioun que, sans mai robecà,</l>
+        </lg>
+        <p rend="labelled"><lb/>(escrièu soun ourdounança)</p>
+        <lg>
+          <l><lb/>M'anàs prene une purga emb'un pau d'ipecà,</l>
+          <l><lb/>De pilullas d'opium emb'un pau de quinina.</l>
+          <l><lb/>E laissarès dourmi la nioch voste vesina.</l>
+          <l><lb/>Un pau de glicerina, un pessuguet de bren,</l>
+          <l><lb/>Nous metrès atabé dins voste lavament</l>
+          <l><lb/>E pioi lou londeman tournarès per me dire</l>
+          <l><lb/>Qu'aviàs tort de fougnà, qu'auriàs degut n'en rire!</l>
+        </lg>
+        <ab type="head"><lb/>TRISSAFORT</ab>
+        <lg ana="#zabanshenas_hat_0.9">
+          <l><lb/>De qu'ausisse, moun Dicu? Mais alor ere bau</l>
+          <l><lb/>De me creire miè-mort o d'este tant malaut ;</l>
+          <l><lb/>Que me rendès countent, moun brave Gargamela</l>
+          <l><lb/>Sans vous aurici pordut la vida ou la corvela;</l>
+          <l><lb/>E vous vesici dejà, dins tout aquel tourment.</l>
+          <l><lb/>Pourtà lou drap d'ounou à moun entarramené.</l>
+        </lg>
+        <ab type="head"><lb/>GARGAMELA</ab>
+        <lg ana="#zabanshenas_hat_0.7">
+          <l><lb/>Avès aqui moun ourdounança,</l>
+          <l><lb/>La seguirès esatamont.</l>
+          <l><lb/>Vous done, ieu, l'assegurança</l>
+          <l><lb/>Que toujour vous pourtarès bon!</l>
+        </lg>
+        <lg>
+          <l><lb/>Gramocis, Meste Gargamela,</l>
+          <l><lb/>Gramecis dau founs do moun cor.</l>
+          <l><lb/>Graças à vous, l'escape bela:</l>
+          <l><lb/>Sauvàs la vida à Trissafort.</l>
+        </lg>
+        <ab><lb/>GARGANELA</ab>
+        <lg>
+          <l><lb/>Graça à ma scionça,</l>
+        </lg>
+        <lg>
+          <l><lb/>GRAND SANT ROCH! patroun dau Clapàs,</l>
+          <l><lb/>O sant de bountat e de tèsta,</l>
+          <l><lb/>Noun countent de gueri la pèsta,</l>
+          <l><lb/>Vos que tous enfants ben-aimats,</l>
+          <l><lb/>Siègoun toujour ben abilhats!</l>
+          <l><lb/>GRAND SANT ROCH! charmantas dametas,</l>
+          <l><lb/>Bourgeses, souldats, estudiants,</l>
+          <l><lb/>Lous fas pus fins, pus elegants!</l>
+          <l><lb/>Rajouoenisses las mametas,</l>
+          <l><lb/>Fas lou bonur de las filhetas!</l>
+          <l><lb/>GRAND SANT ROCH! per te faire ounou</l>
+          <l><lb/>De toun grand pous buoe l'aigueta,</l>
+          <l><lb/>T'oufrisse quauca candeleta,</l>
+          <l><lb/>E per èstre poulit garçou</l>
+          <l><lb/>M'abille rés que chez SERROU!</l>
+        </lg>
+        <pb facs="0008.xml"/>
+        <fw type="runningTitle"><lb/>La CamPANa DE MaGALouna</fw>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>Toumbarés pas en descasença<lb/>Aurai rasoun de vosto mau,<lb/>Es vous que garirès moun mau,</ab>
+        <list>
+          <item>Tant-lèu que sorés à l'outau!</item>
+        </list>
+        <list>
+          <item>Toumbarai pas en descasença.</item>
+        </list>
+        <list>
+          <item>A l'asard de roumpli l'oustau!</item>
+        </list>
+        <figure type="decoration"/>
+        <ab ana="#zabanshenas_lin_0.6"><lb/>TRACTEUR VIGNERON GeoRGEs VIDAL<lb/>Système breveté S.G.D.G. Georges VIDAL., Ingénieur des Arts et Manufactures<lb/><lb/>Renseignements et Commandes:<lb/>19. rue Maguelone — MONTPELLIER<lb/></ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.7">
+        <head><lb/>PONTYIEL</head>
+        <head><lb/>GRANDS VINS MOUSSEUx</head>
+        <head><lb/>Raymond GUERRE. — CETTE (France</head>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Sus lou Pont d'Avignoun tout lou mounde ie dansa,</l>
+          <l><lb/>Mès emé lou Pontriol tout lou mounde es urous,</l>
+          <l><lb/>Es fach omé lou jus das milhous vis do França;</l>
+          <l><lb/>Emé sa gruma on bèu lou rire e las cansous.</l>
+        </lg>
+        <lg ana="#zabanshenas_viva-1235_0.8">
+          <l><lb/>El soul dèu presidà la fin d'un bon regal.</l>
+          <l><lb/>Linde couma un sourel, fai canta la cigala.</l>
+          <l><lb/>Paire, maire, pichots, tout l'oustau se regala:</l>
+          <l><lb/>Quand lou Pontviel roumplis las coupas de cristal.</l>
+        </lg>
+      </div>
+      <div type="article" ana="#zabanshenas_pica-1241_0.2">
+        <head><lb/>TEINTURERIE NATIONALE</head>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab><lb/>L. VAGNY, SUCCESSEUR<lb/>20, RUE NATIONALE, 20<lb/>Succursale : 41, Cours Gambetta, 41<lb/>Usine: rue Magnol et rue Gerhardt (faubourg St-Jaume)<lb/></ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.2 #zabanshenas_viva-1235_0.9">
+        <ab><lb/>lous de Marselhan la troubarien pas jamai.</ab>
+        <ab type="head"><lb/>La bona marca</ab>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_frp_0.7"><lb/>Lous Bouzigaus abièn pas lou sou d’aquela<lb/>epoca mès abièn una poulida campana.</p>
+        <p><lb/>Un jour, un Marselhanene qu'èra maridat à Bou¬<lb/>zigas arribèt emé la nouvella que lous de Marse¬<lb/>lhan venièn de coupà sa campana e que per me<lb/>sura d'ecounoumia, soun counsel abiè voutat qu'à<lb/>loga de n’en croumpà una nova au Clapàs,<lb/>anarièn raubà la de Bouzigas</p>
+        <p><lb/>Jujàs quanta emoncioun ! Chacun presentèt una<lb/>idèia, l'un vouliè la rescondre dins un celiè, un<lb/>autre l'entarrà dins una vigna.</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>A la fin lous pus enteligent prepausèt de l'es-<lb/>campá dins l'estang, au rodou lou pus founsut.</p>
+        <p><lb/>Ço que seguèt dich seguèt fach.</p>
+        <p><lb/>La cargoun sus una barca e nègoun la paura</p>
+        <p rend="labelled"><lb/>— Ara, podoun veni lous Marselhaneses! Au-<lb/>ran de chança se la troboun!</p>
+        <p><lb/>Anaboun parti, quand n'il'a un que dis: mès,<lb/>nautres, couma faren per retroubà l'endrech?</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>— Veja aquel bourriscou ! l'a pas res de pus</p>
+        <p ana="#zabanshenas_frp_0.9"><lb/>E lou pus enteligent de Bousigas sourtiguèt<lb/>soun coutèl, faguèt una crous sus lou bord de la<lb/>barca, juste aqui ounte abièn fach cabussa la cam-</p>
+        <p rend="labelled"><lb/>Aqui l'endrech ! poudèn reveni tranquilles.<lb/>E de fet revenguèroun en riguent de pensà que</p>
+        <p><lb/>Lou milhou regiounalisme es lou de l’oustau.<lb/>Bons Clapassiès de vielha mena, qu'abitàs dins<lb/>aquelas bellas demoras qu'enclausissoun lous<lb/>estrangès emé sous plafouns de 6 mèstres e sous<lb/>escaliès ounte un architèta de Paris fariè tène tres<lb/>oustaus de rapport...</p>
+        <p><lb/>Es voste debé de lous garni de bèus mobles,<lb/>noun pas de camelota dau faus-bourg St-Antoine,<lb/>mès d’aquel noble traval de fin artisan, ounte ço<lb/>que se vei pas es autant souegnat que ço que se</p>
+        <p><lb/>Es ooste debé, s'avès de mobles antics de lous<lb/>faire renjà per de mans saventas que saupran<lb/>respetà la forma venerabla e la patina preciousa</p>
+        <p><lb/>E mai que tout, es coste debé, d'encità l'artista<lb/>a vous coumpausà e esecutà de mobles faches<lb/>esprès per vous. Ah! se fasièi 20.0co hectos de vi,<lb/><lb/>que seriè bella ma sala á manjà! Defora lous buf¬<lb/>fets Enri 4 ou Louvis 13!</p>
+        <p><lb/>Una credança, un armàsi, un veiriè engarlandats<lb/>de pertout emé de brancas de vigna e de rasins<lb/>e de boutels, de paneus emé de vendemiairas, de<lb/>banastous, de prénsaires escultats en plen boi...</p>
+        <p><lb/>tout aco pot se faire!</p>
+        <note>
+          <p rend="labelled"><lb/>Mount-Pelie - Estamparie F. DEZEUZE, Carriéira de l'Agulharié, 27</p>
+        </note>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>PAUL ARNAVIELHE</p>
+        <ab><lb/>8, Grand'Carrièira, Mount-Pelié<lb/>e soun atilié d'Ebenistarié d'Art, dins<lb/>l'Empassa Barnabé</ab>
+        <figure type="decoration"/>
+        <ab ana="#swadesh-fr_poit-1241_0.5"><lb/>PARAPLUIES — OMBRELLES<lb/>EVENTAILS — CANNES — MAROQUINERIE<lb/>M. BARON<lb/>22, Grand'Rue, 22 — MONTPELLIER<lb/>MÉDAILLE D'OR, PARIS 1908<lb/><fw type="digitisation-artefact"><lb/>3oue aica./ontpeer édenée éroleédtèue erle Emle l</fw></ab>
+        <figure/>
+        <lg>
+          <l><lb/>Es un chibal d'aciè que laura e descaucella</l>
+          <l><lb/>Pus vite e pas tant cher que lou milhou chibal.</l>
+          <l><lb/>Dins la vigna courris couma una doumaisèlla ;</l>
+          <l><lb/>Sembla que valsa e fai un mervelhous trabal.</l>
+          <l><lb/>Chapla pas un gabèl, copa pas una fiolha,</l>
+          <l><lb/>Caressa lou vignoble e lou rajouvenis.</l>
+          <l><lb/>Aussi quand vendemian. caudriè veire la joia</l>
+          <l><lb/>Dau vigneiroun qu'emplèga aquel superbe outis.</l>
+        </lg>
+        <list>
+          <item>Tracteur Vigneron Georges Vidal,</item>
+        </list>
+      </div>
+      <div type="article" ana="#swadesh-fr_prov-1235_0.2 #zabanshenas_frp_0.8">
+        <head><lb/>L'ASE DE MESTRE PICHIEO</head>
+        <lg>
+          <l><lb/>Que vous plase ou que vous deplase,</l>
+          <l><lb/>Vous lou vau dire. Un jour d'estien,</l>
+          <l><lb/>Devers Lunel, mestre Pichieu</l>
+          <l><lb/>S'acaminava embé soun ase ;</l>
+          <l><lb/>E, couma era caud lou sourel,</l>
+          <l><lb/>En intrant dins la grand carrieira,</l>
+          <l><lb/>Marchant sans caussigà lou grel,</l>
+          <l><lb/>Cerqueroun vite la fresquieira.</l>
+          <l><lb/>D'aquel tems Chivaliè, Pernot,</l>
+          <l><lb/>Dins Lunel eroun pas de moda...</l>
+          <l><lb/>Quand aguet mes lou bourriscot</l>
+          <l><lb/>A l'oumbra, per tuvà la broda,</l>
+          <l><lb/>Sichieu vai au debit dau plan,</l>
+          <l><lb/>Beure foulheta de vin blanc;</l>
+          <l><lb/>Mais, dau tems que se refrescava</l>
+          <l><lb/>De set lou paure ase bramava,</l>
+          <l><lb/>Picant de ped, tirant lou col,</l>
+          <l><lb/>Faguet lèu petà soun licol,</l>
+          <l><lb/>E tout en susou de la jouncha,</l>
+          <l><lb/>S'acoussava au pous de la Pouncha</l>
+          <l><lb/>Per bèure d'aiga à soun plesi.</l>
+          <l><lb/>Aquel ase èra pas mousit:</l>
+          <l><lb/>Vesent pas d'aiga dins la pila,</l>
+          <l><lb/>Se revira alor dins la vila,</l>
+          <l><lb/>E trova lèu un semalou</l>
+          <l><lb/>Tout ramplit d'aiga de saboun,</l>
+          <l><lb/>Ounte la couturieira Adela</l>
+          <l><lb/>Fasiè sourelhà de dantela,</l>
+          <l><lb/>La set fai perdre la raisoun :</l>
+          <l><lb/>Sans saupre se l'aiga era douça</l>
+          <l><lb/>Proumtament l'ase se i'acoussa,</l>
+          <l><lb/>E talament qu'aviè set,</l>
+          <l><lb/>Metet lou semaloun à sec ;</l>
+          <l><lb/>Aiga, saboun amai dantela,</l>
+          <l><lb/>Passeroun par sa gargamela,</l>
+          <l><lb/>Sans lou faire engargavachà,</l>
+          <l><lb/>Pichieu s’era pas despachat,</l>
+          <l><lb/>Per de que ce qu'anava faire,</l>
+          <l><lb/>A Lunel pressava pas gaire :</l>
+          <l><lb/>Mais pamens, quand aguet sourtit;</l>
+          <l><lb/>L'auriás près per un abestit,</l>
+          <l><lb/>De pas veire l'ase à l'anela,</l>
+          <l><lb/>Lou pauvre viel se descapela,</l>
+          <l><lb/>E menaça lou margoulin</l>
+          <l><lb/>Que l’a destacat. Un vesin,</l>
+          <l><lb/>De lou veire tant en coulera,</l>
+          <l><lb/>le fai : — « Anàs enco dau mèra,</l>
+          <l><lb/>E veirés voste ase en prisoun.</l>
+          <l><lb/>— En prisoun, per quanta resoun?</l>
+          <l><lb/>Auriè fach quanqua bauchacada?</l>
+          <l><lb/>— A trop begut de sabounada</l>
+          <l><lb/>Lou galavard, e simplament.</l>
+          <l><lb/>L'an enmenat per pagament.»</l>
+          <l><lb/>L'ase avié fach un grand daumage,</l>
+          <l><lb/>Dins Lunel, lou dissate après,</l>
+          <l><lb/>Sichieu era au juge de pés ;</l>
+          <l><lb/>E, fòu lou dire, lou viadase</l>
+          <l><lb/>I'anet pas mountat dessus l'ase</l>
+          <l><lb/>— « Répondez à ma question,</l>
+          <l><lb/>le fai lou juge. Votre nom?</l>
+          <l><lb/>— Se parlàs ansin, me fou rire :</l>
+          <l><lb/>Sabe pas de que voulès dire.</l>
+          <l><lb/>— Voyons, mon brave, écoutez donc.</l>
+          <l><lb/>Quelle est votre profession?</l>
+          <l><lb/>Neuillez répondre à ma demande,</l>
+          <l><lb/>Répondez. — De que me disès?</l>
+          <l><lb/>Fai Pichieu au juge de pes.</l>
+          <l><lb/>Lou juge se despacientava,</l>
+          <l><lb/>E l'uchè que lous escoutava</l>
+          <l><lb/>Dins sa barba risiè tout soul.</l>
+          <l><lb/>Per tirà lou juge d’emboul,</l>
+          <l><lb/>Ie dis: — « Veuillez me le permettre.</l>
+          <l><lb/>Je le ferai parler peut-être.</l>
+          <l><lb/>— Faites. » L'uchè, prenent lou fieu</l>
+          <l><lb/>De las questiouns, fai à Pichieu:</l>
+          <l><lb/>— « Moussu lou juge que coumanda,</l>
+          <l><lb/>La lei à la man, vous demanda</l>
+          <l><lb/>Voste noum e de que fasès ?</l>
+          <l><lb/>— Siei Pichieu ; e... de que voulès?...</l>
+          <l><lb/>Fau, pecaire, couma moun ase,</l>
+          <l><lb/>Qu’an mes en prisoun dins Lunel !</l>
+          <l><lb/>S'es pas vrai, que lou tron m'eserase!</l>
+          <l><lb/>Nous fasem viel ! Nous fasem viel !»</l>
+        </lg>
+        <p rend="dateline"><lb/>LOu Gerent JAN-L'AN-PRES</p>
+      </div>
+    </body>
+  </text>
+</TEI>

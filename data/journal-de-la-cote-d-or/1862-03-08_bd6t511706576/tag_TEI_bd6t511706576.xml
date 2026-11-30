@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511706576</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-03-08">1862</date>
+          <idno type="ARK">bd6t511706576</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511706576</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.2"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_glv_0.1"><catDesc>Langue « glv » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pap_0.6"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.6"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.4"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</head>
+        <ab><milestone unit="column" n="2"/><lb/><lb/>que ausi géné de sa contenance que la ju. jours facile á se payer de mauvaises raisons,</ab>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <figure type="table"/>
+        <p rend="heading"><lb/>ADXINISTRATION ET RÉDACTION, PLACE DES CORDELIERS, 17, A DIION.<lb/>Jas Bureaux tont ouverts tous les jours de 8 à 5 heur</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Tont ce qui concerne l'Administration et la Rédsction doit être sdressé franco à M. Charles NOELLAT.<lb/>annooçait bier qu'une rente asnuelle, dont le<lb/>grand-livro de la dette poblique. Si ce chiffre n'a</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p><lb/>    <lb/>Ernest Pieard, Eine oliier.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>La France ne doit pas isterveoir dans la guerre<lb/><lb/></p>
+        <p><lb/> qui no sépa</p>
+        <p><lb/>réter les dépenses extraordinaires et supplémes.</p>
+        <p><lb/>posté priocipalement par les populations la<lb/></p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>tet, ont déposé l'amendement suivant sur le para-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>ces, et le Corps Législatif́ reconnait dans ces ef-</p>
+        <p rend="labelled"><lb/>présent, soit dacs l'arenir, à une transaction quel¬<lb/>où la France derra enfin prendre une résolution<lb/>tions de Votre Majesté, il vous assure d'avance,</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>d'Osmooville, Klob Bernard, le marquis de Blos¬</p>
+        <p rend="labelled"><lb/>oodrances qui desolent nos pe<lb/>no Eille elle moétac, Locn tenta de nou</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>cheuse situation, pour la plus grande part, à la<lb/>français et franco-belge, la Chambre appelle res.<lb/>pectueusement l'attention et la sollitude de l'Em.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>quete sur les résultats réels de ces traités, afin de<lb/>de ses popalations laboricuses, si elles ne soot</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>tion, chargée de lui présenter l'Adresse</p>
+        <p rend="labelled"><lb/>laquelle le Sénat vient de voter l'Adresse<lb/>que vous me présentez. C'est une preuve<lb/>nouvelle que, dans les Chambres comme,<lb/>dans le pays, la mojorité se range toujours<lb/><lb/>du parti de la sagesse qui exclut les opinions<lb/>extrémes. Après la vivacité des débats j'ai<lb/><lb/>vu avec plaisir le langage mesuré de l'A-<lb/>dresse réunir presque tous les suffrages,<lb/>La modération appuyée sur le vrai est le</p>
+        <p rend="labelled"><lb/>cères ; car rien n'est plus favorable à la<lb/>marche colme et régulière du gouverne-</p>
+        <p><lb/>correspondance; ils y trouveront des<lb/>détails très curieux sur l'insurrection<lb/>grecque et sur les desseins prêtés à Ga-<lb/>ribaldi de seconder le mouvement ré-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p rend="labelled"><lb/>tions, les actions d'éclat des généraux, officiers<lb/>et soldais des armées de terre et de mor, et les<lb/>services exceptionuels qu'ils suront readus en</p>
+        <p rend="labelled"><lb/>itar et au atin es Lo</p>
+        <p rend="labelled"><lb/>at, le Nonite<lb/></p>
+        <p rend="labelled"><lb/>exacte de la poule qui a couvé un ceuf de<lb/>canard : les ailes ont poussć, les forces<lb/>viennent, et l'on veut se jeter à corps per-<lb/>du, j'en ai peur, dans un élément qui n'est<lb/>pas le mien! Que faire? user de mon au-<lb/>torité dans toute sa rigucur? dire à cette<lb/>enfant que sa place est toujours à mes cô-<lb/>tés? Mais à quoi bon, du moment qu'en<lb/>agissant ainsi j'ai la triste conviction de ne<lb/>plus voir devant moi que des yeux gonflés.<lb/>un front soucieux, un air maussade? Qu'elle<lb/>parte donc pour un mois sous la protection<lb/>de sa tante, et qu'elle nous revienne en-<lb/>suite un peu désabusée si c'est possible <lb/>En la retenant ici contre son gré, mes rai-<lb/>sonnements les meilleurs n'auraient aucun<lb/>empire sur son esprit. Arrivée à ce point<lb/>de fascination, il n'y a plus rien à espérer</p>
+        <p><lb/>reux, tellement malheureux que jo ne puis<lb/>direz-vous, et il aime sa socur. Ah! quand<lb/>il aurait ici avec sa socur, son pèro, sa mère,<lb/>toute une famille tendrement chérie, il ne<lb/>serait pas moins à plaindre; il ne désirerait<lb/>pas moins s'arracher de leurs bras pour<lb/>aller chercher au loin ce qu'on ne peut</p>
+        <p><lb/>grande attention. L'animationde Marceline,<lb/>l'accent passionné de sa voix l'affligeaient</p>
+        <p rend="labelled" ana="#zabanshenas_pap_0.6"><lb/>de silenee, tu viens de raconter ta propre</p>
+        <p><lb/>Marceline détourna la tête et dirge<lb/>vers un autre point de la chambre pour</p>
+        <p><lb/>faiblesses à un étranger, mais très satisfai-<lb/>te, en même temps, d'une décision qui lui<lb/>permettait de marquer sa place dans la cons-<lb/>tellation Forsac, Pimprenelle et Follenville,<lb/>l'héritière de Vénérande de Roquincaille<lb/>ne savait trop si elle devait se plaindre de<lb/>l'indiscrétion notoire de son père ou remer-<lb/>cier tout simplement celui-ci de la satisfac-<lb/>tion qu'il donnait à ses désirs. Son embar-<lb/>ras était trop visible et trop naturel pour ne<lb/>pas étre remarqué par M. de Mony. Pres-</p>
+        <p rend="labelled"><lb/>bien, répondit enfin Marceline en se déci-<lb/>dant à parler plus ouvertement ; seulement,<lb/>notre bonne cousinc Madame de Forsac<lb/>voudrait m'emmener à Paris, pour quel-<lb/>ques semaines, et si je ne craignais de vous</p>
+        <p><lb/>bère l'arréta, lui prit la main, et avec au-<lb/>etets pbrétendre:arline 'aa pas</p>
+        <p><milestone unit="column" n="3"/><lb/>mais le capitaine ne l'entendait pas de cet-<lb/>te façon; il voulait un avis sincère sur le<lb/>meilleur parti à prendre pour ce pauvre<lb/>cerveau halluciné, comme il le nomma tout<lb/>haut et sans façon, et cet avis, il le pour-<lb/>suivit clopin clopant dans l'escalier où son<lb/>hôte essayait vainement de lui échapper</p>
+        <p><lb/>qu'à mettre les moments à profit pour s'as<lb/>surer, jusqu'à l'heure prochaine de leur<lb/>départ de Bretagne, l'admiration exclusive<lb/>des trois familles qu'elle se disposait à sui-<lb/>vre. Ce résultat, la jeune casuiste pouvait<lb/>d’autant mieux le rechercher qu'en exami-<lb/>nant bien la question, les intéréts de sa va-<lb/>nité ne s'arrangeaient ici que d'une bonne<lb/>action à faire. Quoi de plus sage et de plus<lb/>charitable à la fois que de préserver le frère<lb/>et la soeur des sentiments d'ambition et de<lb/>jalousie éveillés maintenant dans son âme<lb/>pour n'y plus dormir ? Ambitieuse et ja-<lb/>louse! Marceline ne se disait point qu'elle<lb/>l'était; seulement le trouble de ces deux<lb/>passions l'oppressait, et c'était de ce trou-<lb/>ble, de cette inquiétude pesante qu'il lui<lb/>paraissait bon et généreux de garder pour</p>
+        <p><lb/>trop commode pour quelques-uns, et tou-<fw type="digitisation-artefact"><lb/>lic./̀ue </fw></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>de toutes parts, je crois pouvoir vous an-<lb/>noncer une bonne nouvelle. Il paralt que<lb/>les arrestations faites depuis quelques jours<lb/>ne sont pas maintenues, et qu'aujourd'hui<lb/>ou demain les prévenus seront rendus à la<lb/>prise fort heureusement sur la portée de<lb/>certaines relations; et je ne me trompais<lb/>pas en vous disant que le rapprochement<lb/>méme des noms compromis et leur bizarre<lb/>accouplement éloignaient toute idée de<lb/>conspiration. Depuis quelque temps, dit-<lb/>on, arrivait de Suisse, par la poste, une<lb/>grande quantité de petits écrits faciles à<lb/>colporter; les auteurs mystérieux de ces en-<lb/>vois avaient dù faire une liste nombreuse<lb/>de destinataires, à l'insu même de ces der-<lb/>niers. On a cru peut-être qu'il y avait dans<lb/>tout cela combinaison, entente, complot;<lb/>d'où les arrestations. Quoique pleinement<lb/>rassurés, ceux qui ont été menacés d'ar-<lb/>restation n'osent pas rire encore de leurs<lb/>mésaventures et de leur effroi. Je vous<lb/>raconterai, un de ces jours, si toutes ces<lb/>bonnes nouvelles se vérifient, l'odyssée<lb/>scria-buffa de M. Assolant, l'auteur re¬<lb/>muant et spirituel de Marcomir, le taquin<lb/>opiniâtre de la commission du colportage.</p>
+        <p><lb/>à cclui des arrestations. L'éminent profes-<lb/>seur n'est pas arrêté, lui, mais il est cruel-<lb/>lement et de toutes parts mystifié. Le<lb/>moyen, du reste, est nouveau et défie la<lb/>surveillance. Les mauvais plaisants qui<lb/>l'emploient, écrivent aux journaux, qui par-<milestone unit="column" n="4"/><lb/>Mule Ploubère se mit en devoir d'exécuter<lb/>ce qu'il y a peut-être au monde de plus<lb/>odieux, une offense préméditée, une offense<lb/>cachée sous des paroles affectueuses à l'a-<lb/>dresse d'un noble cœeur déjà aux prises<lb/>avec les plus rudes dif́ficultés de la vie.<lb/>Cette offense, une sorte de pudeur ne per-<lb/>mit pas à Marceline de l'accomplir autre-<lb/>ment que par écrit. Il eût été cruel d'étu-<lb/>dier dans le discours les impressions péni-<lb/>bles de cette excellente Amélie. Le défaut<lb/>de la cuirasse était blen connu, la pauvre<lb/>institutrice l'avait montré encore depuis<lb/>peu aux ruines de Trélavané à propos de la<lb/>paysanne devenue marquise; il fallait donc<lb/>s'attendre à une émotion très vive de sa<lb/>part, peut-être à des larmes, et mieux va-<lb/>lait en co cas pour tout le monde une émo-</p>
+        <p><lb/>nements de délicatesse que les hommes<lb/>n'atteindront jamais, il nous parait aussi<lb/>certain que ces derniers demcureront éga-<lb/>lement loin derrière elles, toutes les fois<lb/>qu'il s'agira d'enjoliver un mot perfide, de<lb/>cacher un dard empoisonné au milieu des<lb/>fleurs. La lettre de Marceline fut un mo-<lb/>dèle en ce genre. Impossible de blesser<lb/>avec plus d'adresse. Il y a des finesses de<lb/>l'esprit si habilement déguisées, en toilette<lb/>e d qcai<lb/>lent de M. Renan, des lettres qu'ils signent<lb/>bravement de son nom. Le journaliste, en-<lb/>chanté de la bonne infortune, insere vive-<lb/>ment... et le tour est fait. C'est ainsi que<lb/>la Gazette de France imprime une leutre<lb/>dont le signataire déclare qu'il n'est point<lb/>athée du tout el croit à Dicu de toutes ses</p>
+        <pb facs="0002.xml"/>
+        <fw type="runningTitle"><lb/>Journal de la Cote a or.</fw>
+        <p><lb/>vince inventent à qui micux mieux, et<lb/>trouvent ainsi, à peu de frais, le moyen de<lb/>donner des nouvelles qu'ils se vantent d'e<lb/>tre les sculs à avoir. Une de ces rumeurs<lb/>venteur, aurait une mission en Asic-Mi¬<lb/>neure pendant la durée de laquelle le cours<lb/>serait fait par un suppléant. Il n'y a pas<lb/>un mot de vrai dans tout cela ; et je vous<lb/>confirme les renseignements que j'ai pu</p>
+        <p><lb/>situation est très défavorable à l'autorité;<lb/>les tentatives faites par les troupes royales<lb/>contre Nauplie n'ont eu aucun succès. Mais<lb/>si j'insiste sur l'importance de l'insurrec-<lb/>tion, c'est qu'elle se rattache à des plans<lb/>conçus en Europe. Si j'en crois d'excellents<lb/>renseignements, le mouvement hongrois et<lb/>italien se rattacheraient étroitement aux<lb/>avoir mis au courant de cette grande sira¬<lb/>tégie dès le début de nos communications.<lb/>Garibaldi songerait à porter à la révolution<lb/>grecque l'appui de son bras et de son pres<lb/>tige. Les aspirations communes à la Grèce<lb/>et aux parties de l'Autriche impatientes de<lb/>leur joug, le courant électrique qui unit à<lb/>ces parties de l'empire Autrichien les Prin<lb/>cipautés Danubiennes placées dans le voisi-<lb/>nage, les vues du porti d'action fatigué<lb/>d'une longue paix et qui, faute de Rome, vou¬<lb/>drait prendre Venise ; tout cela s'amoncèle<lb/>à l'horison en nuages chaque jour plos<lb/>épais, et qui font prévoir une tempète.<lb/>Hier, tous le amis de Garibaldi qui se trou-<lb/>vent à Paris, ont reçu des lettres qui leur<lb/>enjoignent de partir immédiatement pour</p>
+        <p><lb/>Corps Législatif, et ils sont jusqu'ici d'un<lb/>bien médiocre intéret. Ce sont des rédites<lb/>affaiblies des discours prononcés au Sénat,<lb/>et, comme le monotone écho de paroles<lb/>quelquefois puissantes, une seconde édition<lb/>corrigée et considérablement diminuée.<lb/>Des amendements très énergiques, très en-<lb/>tiers, trop raides peut-étre dans la forme,<lb/>ont été présentés par « les cinq » de l'oppo-<lb/>sition. Le plus important est relatif au pa-<lb/>ragraphe premier, et contient en quelques<lb/>mes. Il sera soutenu demain par M. Picard,<lb/>si, comme je l'espère, la discussion géné-</p>
+        <p><lb/>projet de loi qui doit remplacer le projet de<lb/>dotation retiré. Il n'est point permis d'en<lb/>juger l'opportunité et d'en prévoir le sort</p>
+        <p><lb/>dans les salons, pour proclamer à cet en-<lb/>droit leurs inquiétudes; et la majorité mé-<lb/>me, suivant cux, ne verrait pas avec plai-<lb/>sir le projet d'une loi qui permettrait, au<lb/>lendemain du vote, qu'un décret fit exacte-<lb/>ment ce que le projet de dotation propo<lb/>sait de faire. Ces opposants obstinés se<lb/>trompent sans doute, et voilà pourquoi le pro¬<lb/>Jet de loi est attendu avec une cortaine cu-</p>
+        <p><lb/>niverxaire de sa naissance, le prince impé-<lb/>rial doit passer des mains des femmes dans<lb/>celles des hommes. La maison du jeune<lb/>prince scra, dit-on depuis longtemps, mon-<lb/>tée alors sur un très grand pied. Le ma-<lb/>réchal Vaillant scrait toujours désigné pour<lb/>le poste de gouverneur. Deux candidatures<lb/>d'un caractère différend sont en présence<lb/>pour cclui de précepteur. On avait jusqu'à<lb/>écrivain-professeur; mais une candidature<lb/>ecclésiastique a surgi, patronée dit-on très<lb/>vivement par l'impératrice : c'est celle de</p>
+        <p><lb/>médieen trois actes, de M. Léon Laya, l'heu-</p>
+        <p><lb/>M. de Courcy, Mue de Verneuil, qui ser.<lb/>jouée demain à l'Odéon; et de la pièce de<lb/>e, ss cre: la Perte apere<lb/>noire, le merle blanc et l'auteur drama¬<lb/>tique qui réussit toujours, ne sont-ils pas</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>hison la ville de Blen Ma, et d'apprendre</ab>
+        <p><lb/>ne, coinme le bruit en courait, s'efforeent<lb/>coté de la mer lonienne, un débanquement<lb/>pêché ce mouvement, et les deux bandes</p>
+        <p><lb/>gands s'acheminent vers les confins de Sora<lb/>et d'Aquils. Le comité bourbonien engage-<lb/>rait François Il à se mettre à la téte de</p>
+        <p><lb/>les n'ont pas ronouvelé leur attaque contre<lb/>les retranchements des insurgés; elles at-<lb/></p>
+        <p><lb/>le roi d'aller avec le ministre français, M.</p>
+        <p rend="labelled"><lb/>thènes prétend que les insurgés ne sont<lb/>nullement bloqués à Nauplie ; ils occupe-<lb/>resse avec 6,000 volontaires et 2,500 sol-<lb/>dats réguliers, et recevraient des vivres et<lb/>de la poudre par Syra. Le gouvernement<lb/>ses troupes à Athènes et marcher ensuite<lb/>en force contre les rebelles. On craint de<lb/>l'agitation en Epire et en Thessalie par suite</p>
+        <p><lb/>sulte au gouvernement fédéral et qu'une<lb/>telle monarchie ne peut étre soutenue que par<lb/>les baionnettes curopéennes. Quand l'insur-<lb/>journal, ne cimenterait mieux la réconci-<lb/>leurs armes pour repousser l'influence eu-</p>
+        <p><lb/>timent général est loin de se montrer vin-<lb/>dicatif. Il se prononce pour l'exil des chefs<lb/>de l'insurrection et une amnistie géné-</p>
+        <p ana="#zabanshenas_frp_0.8"><lb/>départ pour ocuper Orizaba, Carioba et<lb/>Jalapa. Les Mexicains sont disposés à em-<lb/>caba est revenu de la Hlavane. La candi-<lb/>dature du prince Maximilien est mal ac-</p>
+        <p><lb/>nous pour marcher de concert sur leur ca-<lb/>pitale ; mais ils refusaient d'agir avoc les<lb/>Espagnols. Les guérillas attaquaient, du<lb/>reste, les Espagnols isolés. A la Vera-Cruz,<lb/>on croyait à une acccptation de l'ultimatum</p>
+        <p><lb/>du 8 février. Les troupes françoises s'ap-<lb/>prétaient à partir pour Jalapa, où elles de-<lb/>vaient trouver un campement salubre et<lb/>heureusement situé. On assure que le gé¬<lb/>géral Prim, commandant en chef les trou-<lb/>doit é̂tre rappelé prochainement par son<lb/>gouvernement. Il scrait remplacé, dit-on,<lb/>par le général Gasset, officier français<lb/>au service de l'Espagne depuis trente-cinq<lb/>ans environ, homme trés recommandable,<lb/>et, de plus, militaire habile et expéri¬</p>
+        <p rend="labelled"><lb/>derniers succes, a reçu un rapport du man-<lb/>darin qui commandait ses troupes dans la<lb/>basse Cochinchine. Le général annamite<lb/>lui annonçait qu'il venait de perdre par tra-<lb/>que les Français devaient prochainementse<lb/>rendre par mer à Hué, mais que leur suc-<lb/>cès ne serait pas de longue durée, parce</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.8"><lb/>d'un pays dont les habitants sont très fidè-</p>
+        <p rend="labelled"><lb/>le 3 janvier; son départ fut fixé au 7 du<lb/>pitale et qui l'ont engagé à suspendre son<lb/>ble que lorsque nous altaquerons Hué, il</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.4">
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><lb/>tant. La Oustre et domi pour 100 a mosts de</p>
+        <p><lb/>o sentbie l oté de &amp; f.<lb/>Nous ne savons ce que l'on pourrait obte¬</p>
+        <p><lb/>cet impòt. Cette grande question a déjà été<lb/>supprimé les octrois et les a remplacés par<lb/>d'autres impôts. Depuis dix-huit mois cette</p>
+        <p><lb/>gne de notre sujet; hatons nous d'y reve-<lb/><lb/></p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>: voei nes recetes e<lb/>cos; voici ses recettes en 4860.</p>
+        <figure type="table"/>
+        <p ana="#zabanshenas_frp_0.7"><lb/>prévisions, qu'à 10 ou 15 mille francs? En<lb/>toyens, saura éviter à la population de nou-<lb/>treindre aux objets de luxe.— Ch. Noëllat,</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>on y admirait quelques produits, véritables<lb/>où M. le docteur Lavalle a ressuscité une</p>
+        <p><lb/>fièrement attiréc par le plat de droite,<lb/>style Louis XV, d'un plus petit diamêtre,<lb/>mais dont la richesse et l'originalité de des-</p>
+        <p><lb/>celle de placer bien haut, en face de l'An-<lb/>qui, nous l'espérons, feront plaisir à nos</p>
+        <p><lb/>On comprend qu'à ce dernier état, la tem-<lb/><lb/>étre portée plus ou moins haut. De là, le</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>doit être repoussé par le double notif, qu'il<lb/>rapporterait peu et qu'il frapperait la classe<lb/>la moins aisée. En effet, on est obligé, en<lb/>abordant la discussion de ce droit, d'excep-<lb/>ter tout d'abord la houille destinée à l'in-<lb/>quantité. On ne peut frapper l'agent indis<lb/>pensable du travail industriel, le grand<lb/>dustrie dans notre ville, et personne n'a<lb/>pu y penser, au moment surtout où son<lb/>développement se fait avec une rapidité et un<lb/>destinée aux usages usucis et domestiques;<lb/>lativement peu importants, et nous tou-<lb/>aisée, ce qui ne peut être contesté. Les<lb/>bustible minéral, qui, à côté de l'économic<lb/>qu'il présente, offre de nombreux incon-<lb/>vénients de malpropreté et d'ordures.<lb/>Laissez done aux petites bourses ce chauf-</p>
+        <p><lb/>la limite du possible, il soit fait tout ce qui<lb/>pourra diminuer le prix des combustibles,<lb/>voir exonérer des droits d'octroi les fagots,</p>
+        <p><lb/>d'agrandissement et d'embellissement,<lb/>doit, tout le monde en sera parf́aitement<lb/>d'accord, se préoccuper d'augmenter ses<lb/>ressources, mais elle ne doit pos s'écarter<lb/>de ce principe humanitaire et d'économie<lb/>politique que les impôts doivent frapper<lb/>surtont les gens aisés et épargner les peti.<lb/>tes bourses. En s'appuyant de ce principe,<lb/>de luxe, tels que gibier de toute espèce, vo-<lb/>lailles, poissons de mer et d'eau douce;<lb/>des villes voisines nous donnent l'exemple.<fw type="digitisation-artefact"><lb/>urce allica.n.f/Bibliotèque naionale</fw></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <figure type="table"/>
+        <note>
+          <p rend="labelled"><milestone unit="column" n="2"/><lb/>sétere à 331,251 f. 4 c<lb/>citre, séere d 81,2 E. 4 </p>
+        </note>
+        <pb facs="0003.xml"/>
+        <fw type="runningTitle"><lb/>Journal de la Côte-d'Or.</fw>
+        <ab><milestone unit="column" n="2"/><lb/>Le moulin, situé au centre du située a Dijon, faubourg d'Ouche<lb/>(Voir les affiches pour une désigna. se compose d'un batiment d'habita<lb/>Entrée en jouissance de suite. Fa- dins d'agrément, ou à étre plante<lb/>Ce établsemnent, site sur la et, pour tous réaimets,</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <ab><milestone unit="column" n="1"/><lb/> prendre à la so <lb/>la française, survit à cette réforme, qui va<lb/>changer la physionomie d'un corps qui<lb/>avait à peu de chose près conservé son an-</ab>
+        <figure type="decoration"/>
+        <p><lb/>dernier numéro le compte-rendu de la der-<lb/>nière sćance de l'association pour la réfor-<lb/>me commerciale, séance dans laquelle l'as<lb/>sembléc a émis le vœeu que le privilége de<lb/>la Banque soit étendu à d'autres établisse-<lb/>ments de crédit, et que le projet de loi sur</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>de-Bretagne s'est accrue durant ces der-<lb/>nières années, ainsi que le constatent les<lb/>chiffres suivants : Importation de 1857,<lb/>1622,445 gallons; de 1888, 574,949; de<lb/><lb/>demi i02,0 lloin. nées a ́t́</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>et si le temps continue à se comporter jus,<lb/>qu'à la maturité du grain comme il l'a fait<lb/>jusqu'ici, nous aurons une moisson dont<lb/>l'abondance pourra oflrir un légitime dé-<lb/>dommagement aux cultivateurs qui ont été<lb/>victimes de l'excès de pluie du printemps</p>
+        <figure type="decoration"/>
+        <p><lb/>nier à la gare de Laroche. Le sieur Brod-<lb/>de sûreté, a eu la main gauche prise en-<lb/>tre le rail et la roue qui lui a coupé trois</p>
+        <p ana="#zabanshenas_viva-1235_0.6"><lb/>vicaire de Notre-Dame de Bourg, qui ac¬<lb/>compagnera jusqu'au dernier moment, co<lb/>grand criminel. La voiture qui emmènera<lb/>l'ascassin des servantes, partira de Bourg<lb/>entre onze heures et minuit, et passera par<lb/></p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>mandes de gràces qu'on lui fait entrevoir.</p>
+        <p><lb/>meur publique met dans la bouche de ce</p>
+        <p><lb/>table assassin, véritable brute privée de<lb/>sens moral, n'a pour ainsi dire pas donné<lb/>preuve de sensibilité. Le mardi-gras, il a<lb/>voulu faire son petit carnacal. D'ordinaire,<lb/>adé du boudin, ce qua</p>
+        <p><lb/>l'Ain, les moindres faits et gestes de ce cri-<lb/>peut compter que, dès la veille de l'exécu-<lb/>tion, la moitié de la population émigrera</p>
+        <p><lb/>périale de Douai. L'audience sera présidée<lb/>rapport sera fait par M. le président de<lb/>chambre Dariel; M. le procurcur général<lb/>points inermnees L'uastreation réduit les</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>On lit dans le Mémorial des Deux-Se-<lb/><lb/></p>
+        <p rend="labelled"><lb/>après deux répliques remarquables de M.</p>
+        <p rend="labelled"><lb/>ns la huite</p>
+        <p><lb/>du bal, s'est trop approchée de la rampe du<lb/>avait disposé des becs de gaz au milieu<lb/>d'arbustes en fleurs. Ses vétements se<lb/>rons le nom, l'a enveloppée de son bur-<lb/>personnes se sont également précipitées<lb/>pècher le feu de lui faire de graves brûlu-</p>
+        <figure type="decoration"/>
+        <p><lb/>Warrier, dont il a été tant parlé récem</p>
+        <figure type="decoration"/>
+        <p><lb/>demander ad</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>creusant un puits, rencontrèrent un escalier<lb/>de sept à huit marches au bout duquel il<lb/>y avait une porte qu'ils enfoncèrent, croyant<lb/>mais ils furent obligés de reculer rapide-<lb/>chappa par l'ouverture qu'ils avaient prati¬<lb/>avant avec les précautions nécessaires, on<lb/>reconnut que c'était une espèce de salle<lb/>chacun des piliers se voyait un anneau de<lb/>tenaient chacun un cadavre momifié ; trois<lb/>des momies étaient étendues sur une espè-<lb/>ce de paillasse dont il ne restait plus qu'une<lb/>paille très noire et quelques moreeaux de<lb/>d'une des momies était parfaitement con-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>aussi bien conservées; l'autre qui est un<lb/>moine, est pieds nus ; il tient entre les<lb/>mains un chapelet qu'il baisait au moment<lb/>d'expirer. Au centre de la voûte pend uno<lb/>lanterne dont les verres sont noircis et le</p>
+        <p><lb/>chées là, et qu'elles y sont mortes de faim.</p>
+        <p><lb/>trois heures du matin, deux individus pé-<lb/>nétraient, à l'aide de fausses clefs, dans un<lb/>café de la rue Saint-Denis. Là ils s'instal-<lb/>lerent comme chez cux. Ils curent l’au-<lb/>dace d'allumer le gaz, se mirent à table, se<lb/>servirent de l'eau de-vie, du rhum, du ma-<lb/>dère, etc. Après avoir bu de tout, ils réu-<lb/>nirent des boutcilles de rhum, de kirsch,<lb/>d’anisette, des vins fins, des bocaux, c<lb/>d'autres objets, de manière à pouvoir les</p>
+        <p><lb/>rent fort étonnés de voir la boutique éclai-<lb/>rée à cette heure. Comme la porte était à<lb/>demi-ouverte, ils entrèrent et dirent à</p>
+        <p rend="labelled"><lb/>voleurs, nous allons fermer; en attendant,<lb/>messieurs, veuillez acoepter un petit verre</p>
+        <p ana="#zabanshenas_fr_0.9"><lb/>allaient s'éloigner, quand le maltre de l'é¬<lb/>tablissement, que le bruit avait éveillé,<lb/>parut subitement sur l'escalier, et resta un<lb/>moment confondu de surprise, en voyant ce<lb/>qui se passait. Cependant il se remit bien<lb/>vite, et il cria aux agents : Arrétez ces</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>et on trouva sur eux un bec de cone quie<lb/>leur avait servi à ouvrir la porte du café,<lb/>des tournevis et différents instruments de<lb/>ce genrc. Comme on les conduisait au<lb/>poste, l'un d'eux lança en l'air une montre<lb/>en or, provenant sans doute de vol, et qui</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>du commissaire du quartier Bonne-Nou¬<lb/>velle, ont prétendu qu'ils étaient parfaite-<lb/>ment innocents des faits mis à leur charge<lb/>ayant trouvé ouverte la porte du café, ils y<lb/>dant qu'il vint quelqu'un pour payer leur<lb/>dépense. Ils ont, du reste, refusé de se faire<lb/>connaltre, ce qui donne à penser qu'ils au-<lb/><lb/>raient à cacher des antécédents judiciaires.<lb/>A la suite des constatations, ils ont été mis</p>
+        <p><lb/>ſon (Jean-Marie), Agé de 38 ans, cultiva¬<lb/>teur, qui demeurait au moulin de Sappey,<lb/>dans cette commune du canton de Brénod,<lb/>est mort le 25, à quatre heures du soir, à<lb/>la suite de six blessures qui lui avaient été<lb/>portées la veille par son frère François<lb/>Goyſſon, agé de 55 ans, en présence d’un<lb/>autre frère, Joseph. Les frères et socurs<lb/>Goyffon vivaient en mauvaise intelligence:<lb/><lb/>leurs biens. Dans la soirée du 24, au mo-<lb/>ment où Jean Goyffon allait se mettre au<lb/>lit, il entendit son frère François vociférer<lb/>contre lui dans la chambre voisine; il alla<lb/>à son frère pour lui demander des expli-<lb/>cations; c'est alors qu'il recut à la tête et<lb/>au cœcur plusicurs coups de couteau sans<lb/>que son frère Joseph, qui assistait à cette<lb/>scène, s'interpoiat pour les séparer. Goyf¬<lb/>fon (François), mis dès le leudemain en<lb/>état d'arrestation, a fait des avœcux ; Joseph<lb/>Goilfod, tá mostn du crime, est aussi sous la</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>l'ancienne commune de Charonne. Deux<lb/>frères, les nommés M..., avaient hérité<lb/>d’une maison dont ils avaient chacun la<lb/>séder tout entière, et il chercha à entrer<lb/>en arrangement avec son frère ; mais celui-<lb/>ci ne voulut pas consentir à faire la cession<lb/>de sa part. L'ainé supposait qu'il était in-<lb/>fluencé à cet égard par une veuve D..., de-<lb/>meurant rue de Paris, avec laquelle il vivait<lb/>en concubinage. Exaspéré de ne pouvoir<lb/>réaliser son projet, cet homme résolut de<lb/>se venger d’une manière terrible. Hier<lb/>matin il se rendit au domicile de la veuve<lb/>D..., où il savait qu’il rencontrerait son<lb/>frère et les assomma l'un et l'autre à coups</p>
+        <p><lb/>sins et le meurtrier fut arrèté. Ses deux<lb/>victimes ont été transportées à l'hópital</p>
+        <ab><lb/>Elode de M' BOISSEAU, se<lb/>Dijo, ree Chabot-Char<lb/>Sadresuer, pour tous reoseigen<lb/>ptots, à N. Boisseau, notaf</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.2">
+        <ab><lb/>Etude de Mo DURANDEAU, notaire à saires au fonctionnement de l'usine.<lb/>Aajudiention volontaire en FILATURE DE LAINF<lb/>situés à Saffres, canton de Vitteaux ciliés pour les paiements.</ab>
+        <p><lb/> terre sar Villebichot, conte-Lilometres de Viteaux, 20 Mllome- deau, notaire A Djon.<lb/>nanti2 hectares 40 ares 86 contiares, tres de la station des Laumes, se Btude de Mo ROUGET, notairo à Di-<lb/>Voir l'affiche pour la désignation. étages, contenantlesateliers, bureaux vente à l'amiable et aux en-guant la maison.<lb/>S'adresser pour les renseignements comprenant logements, magasins<lb/>M. Henriot, cultivateur à Villebi- remise, écurie et atelier, d'une ma¬</p>
+        <p><lb/>l'étude et par le ministère de M' prend deux paices de meule mues par cée entre le canal et la rivière d'Ou</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>salles de l'ancien hôtel de ville ont réalisé<lb/><lb/>les promesses qu'elles avaient faites. Après<lb/>avoir trois fois brillé d'un vif éclat, elles<lb/>vont s'éteindre dimanche prochain, jour<lb/>des Brandons. Nous engagcons les retarda-<lb/>taires à profiter de cetté occasion, de pas-<lb/>ser une nuit de vrai et de joycux plaisir.<lb/>On nous assure que cette dernière fête doit<lb/><lb/>étre encore plus spiendide que les précé¬<lb/>dentes et qu'une foule brillante s'y est don-<lb/>né rendez-vous afin de clòturer joycusc-</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>que 2 fr. On trouve à l'avance des billets</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>ture; elle est trés bien dressée et trés douce.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_glv_0.1">
+        <figure type="decoration"/>
+        <p><lb/>eree, d de 1 ans, as rétri-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p rend="labelled"><lb/>LA VENTE d'un matériel d'imprime<lb/>demain dimanche, 9 mars; vente que nous<lb/>avons annoncée dans notre numéro du 6,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <ab><milestone unit="column" n="3"/><lb/>2º Lot. 17 ares 25 centiares de terre Etudo de Mo MAIRET, notoire à</ab>
+        <p><lb/>Désigeation des principaux objet,</p>
+        <p rend="labelled"><lb/>chevaux entiers, 2 chevanz<lb/></p>
+        <ab><lb/>de l'après-midi, en la Chambre des à prendre à la suite du 2a lot</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Cette propriété, qui se trouve pla- à la suite du 4' lot.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="table"/>
+        <ab><lb/>/ue</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

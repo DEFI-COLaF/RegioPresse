@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51172128c</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1853-03-31">1853</date>
+          <idno type="ARK">bd6t51172128c</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51172128c</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_hat_0.5"><catDesc>Langue « hat » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>PEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLB.</head>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_hat_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>Sir James Duke, baronnet, membre du parlement pou<lb/>M. Glyn, associé de la maison Glyn, Mills et compagnie;</ab>
+        <p><lb/>projet de lol dont le compte- rendu de la dernière séance du<lb/>corps législatif a fait connaître les principales dispositions.<lb/>Le budget des recettes s'élève à 1,520,639,572 fr. Les<lb/>branches les plus importantes de ces revenus sont : Contri-<lb/>butions directes, 418,809,792 fr.; produits des domaines,<lb/>17,387,874 f.; produits des forêts et de la pêche, 28,359,424 f.;<lb/>impòts et revenus indirects, 851,256,050 fr.; produits divers<lb/>du budget, 22,818,220 fr.; produits de la réserve de l'amor-<lb/>tissement, 81,102,387 fr.; ressources extraordinaires (verse-<lb/>ments à faire au trésor par les compagnies des chemins de</p>
+        <p><lb/>1957.817 fr. sur celul de 1853, malgré une augmentation<lb/>-<lb/>de 2,250,000 fr. pour le rétablissement de 290 officiers gé-<lb/>néraux dans le cadre de réserve, et pour la création d'un<lb/>cadre de réserve pour les intendants généraux. L'effectif de<lb/>l'armée est diminué de 50,264 hommes et de 3,099 che-</p>
+        <p><lb/>Le budget des affaires étrangères est accru de 331,000 fr.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Le budget des travaux publics présente, au service ex¬</p>
+        <p><lb/>A. Bertin</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.8"><lb/>On nous écrivait ces jours derniers, dit le Journal de<lb/>Rennes, que le parti socialiste remuait à Paris et dans cer-<lb/>taines contrées, et qu'il avait saisi l'occasion que lui avaient<lb/>offerte les funérailles de madame Raspail pour faire une dé¬<lb/>monstration et compier ses adhérents. Voici une pièce que.<lb/>prouve que le gouveruement veille et se tient sur ses gar-<lb/>des. C'est une circulaire adressée à tous les préfets par le</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>, Monsicur le préfet, le parti socialiste semble vouloir s'agites;<lb/>encore et rechercher les moyens de se produire. Exploitant les<lb/>sentiments qui se recommandent le plus au respect de l'antorité<lb/>età la vénération publique, c'est surtout à loccasion des obsè¬<lb/>ques de quelques personnes qu'il organise ces manifestations qui</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.9"><lb/>des réunions qui se forment dans l'inspiration d'une affection de<lb/>famille ou des relations d'amitié, autant il doit se montrer atten-<lb/>tif à empecher cetie sorte de profanation qui saisit comme un<lb/>prétexte une dépouille mortelle inconnue à cette foule qui la<lb/>suit, pour simuler un respect qui n'est qu'un mensonge, et faire</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>et sans répression, jeter la crainte ou l'agitation sur la place pu-<lb/>blique, et l'administration doit prévenir et réprimer tout ce qui<lb/>tendrait à compromettre la tronquillité et à nuire au bon ordre.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>positions nécessaires pour prévenir de pareilles manifestations.<lb/>Le meilleur moyen d'y parvenir sera d'empécher unc trop grande<lb/>réunion à la maison mortuaire, de dissiper toute réunion qui au¬<lb/>roit le coraetère d'un attroupement, d'empécher l'entrée au ci-<lb/>metière d'un trop grand nombre de personnes étrangères à la</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>aux morts avec les mesures qu'exige la sureté publique, et vous<lb/>aorez à recommander à vos agents la prudence et la iéserve les</p>
+        <p><lb/>à MM. les préfets; cette circulaire explique les modifications<lb/>introduites dans l'organisation de la police générale par le<lb/>fait de la suppression des inspecteurs généraux et spéciaux,<lb/>et par celui de la création de commissaires départementaux</p>
+        <p rend="labelled"><lb/>» Monsieur le préfet, le décret du 5 mars 1853, en supprimant<lb/>l'institution des inspecteurs généraux et des inspécteurs spéciaux,<lb/><lb/>et en créant des commissaires départementaox placés soos vos<lb/>ordres, a modifié l'orgonisation départementale du ministère de</p>
+        <p><lb/>mains le soin exelusif de la súreté générole, et vous donne un<lb/>auxiliaire dans les graves obligations qui en résultent pour vous.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>» Co nouvel dut de choses, en vous rendant, dans les provinces,<lb/>an point de vue de la súrété généralé, le premier organe de mo¬<lb/>ministère, rend néetssaire entre vous et moi des relstions fré-<lb/>quentes qui, sans vous imposer des obligations nouvellés, ont be-<lb/>soin cependant d'être déterminées d'unc manière plus précise</p>
+        <p><lb/>»Tant que MM. les inspecteurs généraux ont été en exercice,<lb/>ous avez pa sapposr que, le ministère de la policé géérale sc<lb/>trouvant renseigné par cox. vous aviez à l'entretenir moins fré¬<lb/>quemment de la situation générale de l'opinion publique, du<lb/>monvement des partis, des faits généraux on de détoil pouvant<lb/>se rattacher à la politique; en un mot, de tout ce qui touche à la</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>soin de renscigner sur tous ces points importants le ministère de<lb/>la police générale, et c'est là, vous l'avez déjà reconnu, unc des</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>Parmi les foits nombreux sur lesquels votre surveillanee de<lb/>vra s'étendre, il en est qui se rattachent à la hadte ponce, ee d'ou¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>de l'Etat. E'le doit déterminer quel degré d'harmonie existe entre<lb/>les besoins réels, les vœoux légitimes du pays, et les actes du gou¬<lb/>vernement. Blle doit, en outre, constater l'état des partis, les<lb/>mouvements de l'opinion publique, la situation morale de l'em-</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>d'bui a 'ombre du drepesu de t'ordre et de la paix, si lorieose-<lb/>ment relevé par l'empereur au 2 décembre, néonmoins on voit<lb/>rester à l'écart certains esprits jaloux et exclusifs qui prétendent<lb/>que l'ordre, la paix, la prospérité et la gloire do la France ne peu¬<lb/>vent exister sans cux. Pour ètre impuissants, ils ne sont pas inac-<lb/>tifs, et quiconque prète attentivement l'oreille sorprend encore le<lb/>bruit de leurs murmures et de leurs espérances. A leurs efforts<lb/>secrets, mois persistants, il importe d'opposer une surveillance<lb/></p>
+        <p rend="labelled"><lb/>nion poblique, sans contredit, est la plos delieste e la plus dii¬<lb/>cile à déſinir. Vous en connsissez la mobilité; vous sarez avec<lb/>quelle rapidité elle s'irrite ou s'apaise, combien vives, mais peu<lb/>durables en sont les itpressions, orec quelle facilité elle passe<lb/>de l'engouement à l'indifférence. Observez avec soin toutes ses<lb/>fluctustions, et, pour vous rendre mieux compte de son caractère,<lb/>autendez qu'elle soit vraie, c'est-à-dire modéree, persétérante,<lb/>et qu'efle se manifeste surtont parmi les esprits éclairés, froids,</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>»Aucun des faits, aucun des symptòmes relevant ainsi de la<lb/>haute police, quelque minime en apparence qu'il puisse être, ne<lb/>doit me rester inconnu. Souvent un incident isolé peut voussem¬<lb/>bler n'avoir qu'une impor ance secondaire, qui, rapproché de<lb/>faits de même nature signalés de divers points, permet de tirer</p>
+        <p rend="labelled"><lb/>e queje an</p>
+        <p rend="labelled"><lb/>de l'état de sitcation générale du pays, que je mels chaque jour<lb/>sous les yeux de l'empereur. L'exactitude de vos appréciations<lb/>me permettra de le faire avec confiance, en mème temps que de<lb/>concevoir, appliquer ou consciller avec sùreté les mesures que<lb/>dire le prix que j'attache aux communicstions qui me viendront</p>
+        <p rend="labelled"><lb/>« Si, malgré toutes vos précautions, vous avez été égoré dans<lb/>la premicre appréciation d'un fait, revenez sons hésitation et rec-<lb/>tifiez sons retard; votre sincórité et votre dévouement n'en se-<lb/>ront que plus monifestes. N'oubliéz pas que si, en administration<lb/>l'erreur est réparable, en haute police les conséquences en sont</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>titude et d'atention que jo vous demande d'aporter dans l'exer-<lb/>cice de l'une des plus importantes de vos attributions, le décret<lb/>du 5 mars vous donne le moyen de satisfaire à toutes ces obliga-</p>
+        <p rend="labelled"><lb/>niero plus précie et sc plos de detsis le coraciere el les al<lb/>tributions par des instructions ultéricures, scront dorénavant, en</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>saires de police de votre département, ils centraliseront dans vos<lb/>mains les renseignements que chaque jour fait noitre. Investis de<lb/>votre confiance, dirigés par vos indications, ils auront pour mis-<lb/>sion de ne vous laisser rien ignorer de ce qui, dans votre dépar-</p>
+        <p rend="labelled"><lb/>nérale, a tracé, dans une lettre qu'il m'o fait l'honncur de m'adres-<lb/>ser, un programme dont les sages conseils et les hautes inspira-<lb/>tions doiveut toujours étre présents a votre pensée. Vous voyez<lb/>ce qu'il veot: il vent gouverner avee la lomière de la vérité, il<lb/>veut que cette lumière providentielle diminue les distances qui<lb/>séparent du tròne les points les plus éloignés de l'empire et les<lb/>intérèts les plus humbles, il veut qu'oinsi les progrès s'accomplis¬<lb/>sent, les obus disparaissent, les esprits s'éclairent; il veut auss<lb/><lb/>que, si des menées coupables se trament souterrainement, les au¬</p>
+        <p rend="labelled"><lb/>ces grandes pensées. Votre expérienco, votre zèle, votre dérouc-<lb/>menl, me sont garants de l'utilité et de l'efficacité de votre con<lb/></p>
+        <p rend="labelled"><lb/>leries, l'empereur a donné audience à une députation du<lb/>haut commerce de la Cité de Londres. Les ministres, d'Bitat,<lb/>des affaires étrangères et de l'intérieur, assistaient à cette</p>
+        <p rend="labelled"><lb/>Sir Edward N. Buxton, baronnet, ancien membre du par-<lb/>lement, chef d'un des établissements industriels les plus</p>
+        <p><lb/>M. Gladstone, l'un des associés de la maison Thompson</p>
+        <p><lb/>M. J. D. Powles, président de la compagnie du Mexique</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>associé de la maison Palmer et compagnie, des Indes-Orien-</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>M. Barclay, de la maison de banque Barclay et compa-</p>
+        <p rend="labelled"><lb/>devant Votre Majesté pour lui présenter, ainsi qu'à la na¬<lb/>tion française, une déclaration du commerce de la capitale<lb/>de P'empire britannique, renfermant l'expression des senti-<lb/>ments d'amitié et de respect dont ses membres sont animés</p>
+        <p rend="labelled"><lb/>se trouvant pleinement constatées dans la déclaration elle-<lb/>même, qui est revêtae des signatures de plus de quatre<lb/>mille négociants, banquiers et commerçants de Londres,<lb/>nous ajouterons que ce document représente fidèlement les</p>
+        <p rend="labelled"><lb/>» Permettez-nous, sire, en terminant, d'exprimer à Votre<lb/>Majesté Impériale notre ardent espoir que, sous votre règne,<lb/>la France et l'Angleterre seront constamment udies par des<lb/>relations intimes et réciproquement avaniageuses, et que de<lb/>l'amitié de ces deux grandes nations résuftéront des consé-<lb/>quences favorables à la paix du monde et au bonheur de</p>
+        <p><lb/>voici le texte de la décloratlon dont sir James Duke a</p>
+        <p rend="labelled"><lb/>«Les soussignés, négociants, banquiers, commerçants et<lb/>autres habitants de Londres, se croient appelés en ce mo-<lb/>ment à exprimer publiquement le regret qu'ils éprouvent<lb/>d'apprendre, de divers côtés, qu'il existe dans l'esprit du<lb/>peuple français l'impression que le peuple anglais nourrit à</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>ment que nous ne croyons pas à l'existence de pareils senti-<lb/>ments chez le peuple anglais. Nous pensons que la prospé¬<lb/>rité de chacune des deux nations est intimement liée à celle<lb/>de l'autre, tant par leurs relations commerciales récipro¬<lb/>quement avantageuses, que par une commune participation</p>
+        <p rend="labelled"><lb/>» Heureux de penser que près de quarante années se sont<lb/>écoulées depuis la cessation complète des hostilités entre la<lb/>France et l'Angleterre, nous consignons ici l'expression de<lb/>notre conviction qu'on ne doit évoquer le souvenir des<lb/>guerres européennes que pour déplorer les sacrifiees d'hom<lb/>mes et d'argent qu'elles ont coûtés, les obstacles qu'elles<lb/>ont opposés à toute entreprise utile et à toute amélioration<lb/>sociale, les sentiments haineux et anti-chrétiens qu'elles ont<lb/>provoqués pendant leur durée, et les lourdes charges finan-<lb/>cières qu'elles ont laissées derrière elles en finissànt. Ces<lb/>considérations offrent à chaque membre de la société les<lb/>plus puissants motifs d'éviter et de combattre, par tous les<lb/>moyens dont il disposé, tout ce qui tendrait à faire revivre</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>publiques dont la presse de noire pays est accoutumée à se<lb/>rendre l'organe, elle parle quelquefois avec une apparence<lb/>de rudesse du gouvernement et des institutions des autres<lb/>Btats, on ne doit voir dans son langage ni esprit d'hostilité<lb/>ni l'intention de blesser. Nous sentons que des sujels britan-<lb/>niques n'ont rien à démêler avec la politique intérieure ou<lb/><lb/>le mode de gouvérnement que la nation française juge à<lb/>propos d'adopter, si ce n'est pour souhaiter de tout leur<lb/>cœcur qu'il en résulte la paix et le bonheur de tous ceux qui</p>
+        <p rend="labelled"><lb/>prociamant nos<lb/>vœux sincères pour la durée de l'amitié et de la bienveil-<lb/>lance entre les Français et les Anglais, notre résolution dé<lb/>faire tout ce qui dépendra de nous pour consolider ces sen-<lb/>timents, et notre ardent espoir qu'à farom le enoyens des</p>
+      </div>
+    </body>
+  </text>
+</TEI>

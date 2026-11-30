@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170687b</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-05-17">1862</date>
+          <idno type="ARK">bd6t51170687b</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170687b</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_mwl_0.9"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Samedi 17 Mai 1862.</dateline>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ournal</p>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <figure type="table"/>
+        <p rend="styled" ana="#zabanshenas_fr_0.6"><lb/>PALAIS, 2, A DIJON<lb/>Les Bureaux sont oeterts tous les jours de 8 à 5 heure</p>
+        <p rend="styled"><lb/>Tout ce qui concerne l'Administration et la Rédsction doit étre adresse franco à M. Charles NOELLAT.<lb/>récompenses auxquelles ils n'eussent ja-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p><lb/>sainte émolion, en se rappelant ces temps<lb/>héroiqués où, du fond de ses campagnes<lb/>émues, de ses villes soulevées, la France,<lb/>ordonnant la victoire par un décret, pous-<lb/>sait un million de républicaios à la fron-<lb/>tière? A ce seul mot : La patrie est en<lb/>danger, chacun s'arme comme il peut. les<lb/>uns de fusils, les autres de faulx et de pi-<lb/>mortelles phalanges, en blouses et en sa-<lb/>bots, qui rejetèrent l'ennemi par delà nos<lb/>rope, la couvrirent de confusion et mar¬<lb/>mes nouvelles. Tous ces soldats n'avaient<lb/>de la révolution, le seul uniforme de la li-<lb/>berté et de l'égalité, comme le déclara la<lb/>Convention, empéchée d'habiller ces héros</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>que les soixante années qui viennent de<lb/>s'écouler n'ont pas suffi à raconter, ils<lb/>Et lorsque, enfin. les demandes des chefs<lb/>quatorze armées de la révolution, la Répu-<lb/>«vous fiers de cet abandon et que cetté</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>le nécessaire. Dugommier, représentant<lb/>du peuple à la Convention nationalc, ayant<lb/>reçu l'ordre d'arracher Toulon aux An¬<lb/>mille écus pour ses équipages. Qui ne sait<lb/>se décourager, il vendit ce qui lui restait<lb/>d'objets ayant quelque valcur, et se rendit</p>
+        <p><lb/>devaient non seulement sauver la France<lb/>et les principes modernes, mais faire des<lb/>armées de la Révolution les premières ar-<lb/>mées du monde, supérieurés même aux an¬<lb/>ciennes légions rommines; on le vit bien</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.8"><lb/>accordées à ceux qui, pour la défense du<lb/>sol et le triomphedes idées nouvelles, endu-<lb/>raient tant de maux? La satisfaction, pour<lb/>le régiment , d'apprendre, par la bouche<lb/>de la Convention, qu'il a bien mérité de la<lb/>patrie; et, pour le soldat, la joic sublime et<lb/>naive de recevoir un fusil ou un sabre<lb/>d'honneur, quand il a pu parvenir à so<lb/>montrer brave entre les braves. Voilà ce<lb/><lb/>qui fait battre le cœur de ces intrépides. Un<lb/>jour, unc seciété populaire, le club des Ja-<lb/>cobins, voulut décerner des primes aux ac-<lb/>tions d'éclat. «Nous repousâmes avec im<lb/>« patience ce vil métal des esclaves fait<lb/>« pour gater notre métier. La liberté, l'é-<lb/>« faire braver les faligues, les périls et la<lb/>«mort: nous n'étions affamés que de gloire</p>
+        <p><lb/>cexse en haleine. Ces prodiges de bravoure<lb/>et d'abnégation, de gloire et de désintéres-<lb/>sement, seront l'éternei honneur de la<lb/>France. C'est là notre tralition, à nous;<lb/>nous devons y resier fidèles, car ne nous y<lb/>trompons pas. nous sommes comptables en<lb/>vers nos descendants des idées et surtout<lb/>des principes des mocurs pobliques que la<lb/>Révolution nous a légués. C'est un dépôt</p>
+        <p><lb/>jet de loi, qui récompense les services ex-<lb/>ceptionnels à prix d'argent, est il conforme<lb/>à l'esprit de désintéressement et d'obnéga-<lb/>tion qui animait nos pères? Et de plas n'<lb/>aurait-il pos lieu de craindre pour notre<lb/>juste influence sur les destinées du monde.<lb/>si à cet amour du pays et de la liberté. à<lb/>ce sentiment du vieil honneur militaire.<lb/>source de tant d'héroiques exploits, on<lb/>substituait un autre sentiment que l'on n'a<lb/>pas jusqu'ici qualifié, et qui consisterait à<lb/>stimuler le zèle des chefs par la perspective<lb/>de dotation quand déjà les services des col</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <p><lb/>dépéches suivantes </p>
+        <p rend="labelled"><lb/><lb/> sapports de la por des <lb/> supposés de la part des volestsires </p>
+        <p rend="labelled"><lb/> poe localet io<lb/> por le dernier troin pour retouroer à Ber¬</p>
+        <p rend="labelled" ana="#zabanshenas_mwl_0.9"><lb/>de regense ofeille a ls rérlsmotion de</p>
+        <p rend="labelled"><lb/>neres metures éectoraies.</p>
+        <p rend="labelled"><lb/>Buirsient cotfarer des démar<lb/>ches qui doivent certa.<lb/>le général Beauregard ne menaçait pus à<lb/>Corinth, mais était sérieusement mnenacé,<lb/>et qu'il veut chercher sur un champ plus</p>
+        <p rend="labelled"><lb/>de Madrid, arrivées ec matin à Paris, nous<lb/>apportent quelques détails intéressants sur<lb/>.</p>
+        <p><lb/>la division britannique. insite auprès de<lb/>l'amirauté pour l'absiention alsolue du gou¬<lb/>vernement britannique dans la question<lb/>mexicaine. De son côté. le ministre anglais<lb/>Wysc écrit pour obienir un ordre d'inter-</p>
+        <p><lb/>doit se réunir pour prendre une résolution<lb/>définitive : mais il est probable que l'ordre<lb/>de ne pas persister dans l'expédition sera<lb/>envoyé au commandant des forces britan-</p>
+        <p><lb/>néral Prim insistant pour le retrait du corp</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>joard hai pour delterer sur cette grare</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>dernieres nouvelles, il n 'araient pas encore<lb/>suppesant qu'aucun incidenine vinty mettro</p>
+        <p><lb/>chine anonc qu'apres etre entŕ a Wienh¬<lb/>Long à la tête de ses troupes, l'amiral<lb/>Bonard a organisé deux colonnes mobiles,<lb/>Miau, où les Annamites ont concentré</p>
+        <p><lb/>Soigon à Stang hnl des déischements do<lb/>Français destinés à compléter la garnison</p>
+        <p><lb/>aux faits d́jà conus la nouvelle que l'es<lb/>cadre des jonques impériales est vence<lb/>cas, le pays<lb/>ser de cette tendanee nouvelle ; et, à cet</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.5">
+        <p rend="labelled"><lb/>rin annoncent que le général de Goyon doit<lb/>sation solennelle des martyrs japonais son<lb/>commencées. Les évéques italiens n'y assis-<lb/>teront pas ; du moins, s'ils se conforment</p>
+        <p><lb/>ral Beauregard s'est retiré de Corinth et<lb/>cherche à concentrer à Memphis le gros des<lb/>forces séparatisies. Ainsi tombe la théorie<lb/>du Sud l'honneur de la journée de Pitts-<lb/>burg. N'est il pas évident, en effet, que le<fw type="digitisation-artefact"><lb/>oure gallica.n./Bibliothèque</fw></p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>que personne de nous ne conall, si ce<lb/>conquérants ne furent mieux recus dans teur<lb/>sciablait se réjouir de retrouver à la fois<lb/>une partie regrettée et une liberté in-</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>tos les Mayençits. Premierement,il etait<lb/>sous clef ; secondement, il craignait qu'un<lb/>conseil de guerre ne lui appliquat durement<lb/>Rhin et le poin d'orge soutenaient mal son<lb/>courage. Tel, qui est héroique après un<lb/>bon diner, fait triste figure sur un grabat<lb/>dans un cabanon qu'éclaire unc fenétre<lb/>grillée. Roland, habitué au luxe et à toutes<lb/>les commodités de la vic, se sentait envahir<lb/>du vieil Eléazar n'avaient révolté son or¬<lb/>Mais le baron, plus occupé de se venger</p>
+        <p><lb/>or oe ou <lb/>.onsicur; fusillé ou marié. Ch</p>
+        <p><lb/>e celte résolution, plus cours<lb/>e il s'endormit tranquillement.</p>
+        <p rend="labelled"><lb/>reur. Quelques heures après, un bruit de<lb/>pas et de fusils se fit entendre dans les cor-<lb/>ridors. On s'arrêta devant la porte de<lb/>Roland. Il sentit son cœur hattre violem-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>teur de la prison. Le caporal mit une senti-<lb/>nelle devant la porte, et Roland se trouva<lb/>tourné, battait avec ses doigis une marche</p>
+        <p><lb/>tu n'es pas hors d'affaire. Un maudit juit<lb/>tout. Ausi becn, 'a dxrelion oe mo ser.<lb/>virait guère, et tu trouveras peut-être ua<lb/>n'est le général, et qui est venu nous cher¬<lb/>cher pour nous méner à Mayence, veut<lb/>absolument te faire couper le cou. J'étais<lb/>la quand il t'a dénoncé: j'ai demandé l'or¬<lb/>dre de t'omener devant le général, et<lb/>ciait pos d'une commission si désagréabte,</p>
+        <p><lb/>amours avec Sarah. Reynier se mit a rire.</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>lèvera ta fortunc, déja bien compromise,<lb/>Je ne dois pas te cachier que tes biens sont<lb/>vendre à son proft avant six mois.</p>
+        <p rend="labelled"><lb/>dit Roland. Je ferais, en lépousant, une</p>
+        <p rend="labelled"><lb/>forcé de manger du lard ou quelque ches</p>
+        <p rend="labelled"><lb/>Tu erais auosi uno bonne <lb/>Reynier d'un ton plus grave. Que veux.<lb/></p>
+        <p rend="labelled"><lb/>prêté de l'argent ; j'ai oublié de le lui ren¬<lb/>dre, et pour cause ; il m'en veut mortelle-</p>
+        <p rend="labelled"><lb/>ne lal pas trormpée: je n arats rien promis.<lb/>D'ailleurs, ce mariage ne me tirera pos des</p>
+        <p rend="labelled"><lb/>Kransperg est trop économe pour détruire</p>
+        <p rend="labelled"><lb/>« Et toi, reprit Roland, par quel has<lb/>est ee que je te retrouve, à Mayeneo, alde<lb/></p>
+        <p rend="labelled"><lb/>a Avouc, dit-il, que tu ne t'attendais l'honneur me défend de pousser plus loin</p>
+        <p rend="labelled"><lb/>Valmy. Ls Prosicnsso sont misen retirolie.<lb/>On voulait avertir Custine et l'armée d'Al¬<lb/>saec de leur couper la retroite à Mayence<lb/>et à Coblentz; Kellermann, qui m'a pris en<lb/>affection, m'a présenté à Dumouriez, et l'on<lb/>— Ecoute, dit Roland, je vais t'avouer m'a envoyé avéc des dépéclies. Comme</p>
+        <p rend="labelled"><lb/>l'honneur des dames. Tu es donc toujours<lb/>Ne eauchemar des pères et des marisie<lb/>Voyons, estce sa femme, est-ce sa fille qui</p>
+      </div>
+    </body>
+  </text>
+</TEI>

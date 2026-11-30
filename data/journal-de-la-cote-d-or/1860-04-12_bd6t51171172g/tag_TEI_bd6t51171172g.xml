@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171172g</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1860-04-12">1860</date>
+          <idno type="ARK">bd6t51171172g</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171172g</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nds-nl_0.8"><catDesc>Langue « nds-nl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.9"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="1"/><lb/>Peune Pontque, Eitterane, Commerciale et Industrielle</ab>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES M, LDIS IDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.3">
+        <ab><lb/>chine est mue par un principe nouveau qui n'est pas la d'une mise assez recherchés, s'exprimant avec un ac<lb/>ats du barreau de Paris, vient de moutir à l'âge de lances qui servent à peser les diamants, ailéguant qu'i<lb/>mes, il aurait fallu au moins 126 kilogrammes de Néanmoins, à force d'informations, on parvint à savoir</ab>
+        <p><lb/>ar le ministre de l'instruction publique et des cultes,<lb/>oncernant les améliorations à apporter à l'organisa-</p>
+        <p rend="labelled"><lb/>rino, et qui supportait avec tant de courage et de rési-<lb/>goation les cruelles souffrances qui ne l'ont pas quitte<lb/>in instant depuis le jour de la bataille, est mort à<lb/>Paris. Avant de mourir, le général a demandé que les<lb/>bat auimoment où il fut frappé par une balle autri¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>su lieu en Espagne et en Sicile, deux journaux, le Pays<lb/>lies imputations regrettables. Ces journaux auraien<lb/>fF'autant moins dú les accueillir que, comme ils le re<lb/>connissent cux-mêmes, elles sont dénvées de toute</p>
+        <p rend="labelled"><lb/>toire de la prease depuix 1848, écrite avec une certaine<lb/>verdeur par M. Léon Vinglain, auteur de la Vie pe¬</p>
+        <p rend="labelled"><lb/>dans la Reoue des Deux. Hondes, par M. Albert de Bro<lb/>glic, ne sera pas continué, M. Buloz demandant à l'au¬<lb/>teur des sacrifices de rédaction que colui-ci n'est pas prendre du service a létranger.</p>
+        <p rend="labelled"><lb/>fai l'empereur, quill'a accueilli et qui va le faire exécu-<lb/>ter, le modèle d'une nouvelle canonnière, dont la ma-</p>
+        <p rend="labelled"><lb/>aechevèque de Paris vient d'adresser à son clergé une<lb/>circulaire par laquelle il proroge jusqu'à l'As omption</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>que les gouvernements de Paris et de Turin discutent<lb/>en ce moment les bases d'un nouveau système moné¬</p>
+        <p rend="labelled"><lb/>vait que, pour tuer un soldat, il fallait au moins soi<lb/>poids de plomb. Ce résultat, qui semble étrange, s'est à<lb/>peu de chose près reproduit à la bataille de Solferino.<lb/>D'après des calculs quion peut regarder comme repo-<lb/>sant sur des bases astez solides, il aurait été tiré du<lb/>côté des Autrichiens, dans cotte rude journée, 8,400,000<lb/>poups de fusil, et l'on évalue à 2,000 hommes tués et<lb/>10,000 blessé la perte que le feu de l'infanterie a fait<lb/>éprouver à l'armée alliée. Chaque soldat atteint aurait<lb/>donc coûté 700 couja de fusil, et chaque mort 4,200.<lb/>Or, comme le poids moyen des balles est de 30 gram-<lb/>plomb par homme tué, en sorte qu'on retombe au</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>seront consultées le 15 avril prochain par la voic du<lb/>suffrage universel sur la question de l'annexion, et que<lb/>celles de la Savoie seront consultées le 22 avril suivant</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>sans exception, puissent émettre leur opinion, on a de<lb/>retarder de quelques jours, à cause de l'état des neiges</p>
+        <p rend="labelled"><lb/>ticle thédtres de M. Jules Janin n'a pas paru dans les<lb/>Débats. Le prince des critiques rendait compte dans ce<lb/>feuilleton du début de mademoiselle Juliette Beau,<lb/>dans Daphnis et Chloc, aux Bouffes. Parisiens. Un érein-<lb/>tement à fond de train de la débutante, et surtont de<lb/>certains spectateurs bien placés qui l'ont le plus ap-<lb/>plaudie, a épouvanté M. Bertin qui a cro devoir faire<lb/>une légère coupure, - commençant à la première ligné</p>
+        <p rend="labelled"><lb/>Rome nous assure que le général Lamoricière a trouvé<lb/>dans l'Etat pontifical des éléments militaires sérieux,<lb/>des places fortes en bon état, des approvisionnements</p>
+        <p><lb/>Il nous assure également que le général a reçu de<lb/>Paris l'autorisation nécessaire à tout Français qui veut</p>
+        <p rend="labelled"><lb/>de Lyon a opéré une arrestation qui parait se rattacher<lb/>au rol de diamants, commis au prójudice d'un bijoutier<lb/>du Palais-Royal, à Paris, M. Fontana. Un individu<lb/>cent étranger, se présenta ce jour-là chez M. Marignat,<lb/>l. Liouville, ancien bâtonnier de l'ordre des avo¬ bijoutier, et lui demanda de lui prêter une de ces ba<lb/>en avait besoin pour un partage de famille. Le bijoutier<lb/>On. lit dans l'Ami de la Religion: Mge le cardinal- remit la balance contre la somme de 30 fr., qu'il exi-<lb/>gea comme nantissement, et que l'étranger, qui n'avait<lb/>sur lui que 25 fr., paya après étre sorti pendant un ins-</p>
+        <p><lb/>par les allures de l'inconnu, et qui avait déjà été mis<lb/>en éveil par les avertissements officiels reçus au sujet<lb/>du vol commis au Palais-Royal, fit part de ses conjec<lb/>Il y a cent ans environ, le maréchal de Saxe éori- tures à M. Emery, commissaire central de police. Co<lb/>magistrat fit surveiller les abords du magasin par de<lb/>agents qui ne tardèrent pas a voir revenir l'étranger<lb/>rapportant la balance : ils le suivirent à sa sortie. S'é-<lb/>tant sans doute apercu de l'attention dont il était Pobjet<lb/>il fit de nombreux détours pour dépister les agents,<lb/>mais il ne put y parvenir et fot mis en état d'arresta-<lb/>tion. Conduit devant D. le commissaire de police, il se<lb/>déclara anglais, exhiba un passeport anglais, et soutint<lb/>n'avoir aucun hôtel. A l'en croire, il était arrivé le ma-<lb/>tin à Lyon, sans bagages, et devait repartir le soir<lb/>même. Il nia toute participation au vol des diamants.<lb/>nouvelles qui intéressaient la France, ses yeux s'ur. fois, et qu'il était arrivé seulement depuis une heuré.<lb/>qu'il était descendu à l'hôtel de l'Univers. La police<lb/>s'y transporta, et apprit qu'un monsieur et une dame<lb/>étaient descendos en compagnie de l'individu arrèté.<lb/>Ils avaient empronté au maltre de l'hótel 240 f. et lui</p>
+        <p><lb/>voyage, ou la soupçonnant par le fait d'une absence<lb/>prolongée, ils avaient brusquement quitté l'hôtel de<lb/>l'Univers, et avaient disparu en laissant, dit-on, leurs<lb/>bagages, qui furent fouillés, mais dans lesquels on ne<lb/>trouva ni diamants, ni indices révélateurs. Des dépèches<lb/>ont été expédiées dans toutes les directions. Jusqu'à</p>
+        <p rend="labelled"><lb/>tout récemment à Tracy-le-Mont (Oise), et dans le-<lb/>quel M. Dumont fut amené, pour la défense de sa<lb/>sœcur, qui s'était réfugiée chez lui, poursuivie par son<lb/>mari armé, aussi bien que pour sa défense person-<lb/>nelle, à décharger son fusil à bout portant sur son<lb/>peau-frère qui tomba mort. A la suite de ces faits,<lb/>M. E. Dumont s'était constitué prisonnier. Il vient d'e-<lb/>tre mis en liberlé, sur Tordonnance du juge chargé de</p>
+        <p rend="labelled"><lb/>sises du Rhône, le 3 mars dernier. a subi. à Lyon, la<lb/>peine capitale au lieu ordinuire des exécutions. On se<lb/>souvient que Montel, employé comme journalier chez<lb/><lb/>le sicur Rustand, propriétaire-cultivatcur à Morancé,<lb/>avait assassiné son maitre. Assisté de deux ecclésiasti-<lb/>ques dans le moment suprême, il a gravi d'un pas ferme<lb/>les degrés de l'échafaud. « Que mon malheur vous<lb/>seive d'exemplel a cria-t-il à la foule comme un der</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Cet homme avait sans doute le secret d'un autre<lb/>crime ; car, dans la prison, il a répété aux personnes<lb/>qui l'entouraient: « La justice a deviné juste à mon<lb/> égard... Je suis un misérable... Si je parlais, je met.</p>
+        <p rend="labelled"><lb/>directement, des dépéches du 7 avril au soir. Elles ne<lb/>porient pas de mouvements à Messine et à Catane, et<lb/>elles nous annoncent qu'à cette date l'ile entière était<lb/></p>
+        <p rend="labelled"><lb/>Turin. le 6 avril, que le parti exslté, axant a sa ete le <lb/>ténéral Garibaldi, se remuait beaucoup pour arriver<lb/> faire rejeter par le Parlément le traité de cession ś</p>
+        <p><lb/>les obligations et á combattre les prétentions du parti<lb/>exolté. Le chef du cabinet de Turin a formelloment<lb/><lb/>déclaré qu'il donnerait sa démission, si la ratification</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>connait, porte que les séances du sénat ne sont pas<lb/>publiques, et la conséquenco littérale á tirer de cette<lb/>disposition. c'est que le compte-rendu des délibérations<lb/>qui ont lieu dans cette assemblée est interdit d'une</p>
+        <pb facs="0002.xml"/>
+        <ab ana="#zabanshenas_frp_0.6"><milestone unit="column" n="1"/><lb/>repousser avec fermeté tout ce qui pourrait troubler qui fait le service sur la ligne, à Mayet (Sarthe),<lb/>de la reproduction textuello par le Moniteur des débats à retourner à Paris. Son ami exprima son profond re¬<lb/>pour les séances du sénat, on accorderait à la liberté tait lui qui avait dénoncé M. Veuillot comme appor¬<lb/>litique modérée et prudente dont nous avons déjà eue<lb/>l'occasion de féliciter cet homme d'Etat, depuis que<lb/>os derniers événements se sont consommés. Au point se lier arec ses compagnons de voyage; et, comme<lb/>concerne la situation intérieure des Etats du roi Victor-de fortes plaisanteries.»</ab>
+        <p rend="labelled" ana="#zabanshenas_fr_0.9"><lb/>Paris, il y a environ deux mois, pour serendre à Rome,<lb/>une place d'inspecteur des chemins de fer romains. En<lb/>conversation. L'étranger parut enchanté de se trouver<lb/>en compagnie d'un personnage si cólèbre, et M. Veuil<lb/>lot apprit avec plaisir que son aimable compagnon de<lb/>voyage se rendait aussi à Rome, pour affaires de com-<lb/>merce. Ils convinrent de voyager dans le même wagon<lb/>de descendre aux mêmes hôtels, et même de loger dan<lb/>éternelle. Chemin faisant, leur liaison devint plus in<lb/>time, et parvenus au terme du voyage, ils étaient les<lb/>vait besoin que de deux ou trois jours de plus pour</p>
+        <p rend="labelled"><lb/>M. Veuillot rentra à son logement, on lui dit, à sor<lb/>ture de police, et l'une des premières personnes qu'i<lb/>n'était autre qu'un employé de la police secrète. Cé-</p>
+        <p rend="labelled"><lb/>mit quelques uns, mais la plus grande partie, adressée<lb/>au nonce, fut retenue. Il se rendit immédiatement chez<lb/>le nonce et l'informa de ce qui était arrivé. Son Bmi-<lb/>nence en ressentit une vive irritation, se fit conduire<lb/>au ministèro des affaires étrangères, demanda des ex¬<lb/>plications et déclara que, si ses papiers ne lui étaient<lb/>pas rendus, elle romprait toutes relations diplomati-<lb/>ports. On lui expliqua alors que la saisie des papiers<lb/>était parfaitement légale; que M. Veuillot s'était fait<lb/>l'intermédiaire du ciergó et de la cour de Rome, en<lb/>vue de certaines manifestations du parti ultramontiin,<lb/>dans l'affaire des bulles d'excommunication. Toute-<lb/>fois, on défóra à la réclamation de Son Eminence, et</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>avait oublié ou négligé de se faire donner, sur son<lb/>teur de dépèches pour l'ambassade. Il n'y avait aucun<lb/>sceau aux papiers dont il était porteur et qui, par suite<lb/>n'avaient aucun caractère officiel. En outre, c'était, de<lb/>la part d'un particulier, unc grande infraction aux ré¬<lb/>glements de la poste que d'apporter des lettres ou des<lb/>ehes. Le nonce ne put se ficher. Il eut ses papier,<lb/>et M. Veuillot les siens; mais ce dernier se promit, un<lb/><lb/>peu tard sans doute, d'être à l'avenir moins prompi</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>obligations du Crédit foncier. La fortunc, cette fois,</p>
+        <p rend="labelled"><lb/>français que l'oxprossion des voux du pays se feroi<lb/>dispositions qui suivent ont été arretées de concert</p>
+        <p><lb/>réponse directa à la question posée, ou qui contiendrait<lb/>quelque expression répréhensible, sera considéré com¬</p>
+        <p><lb/>1860, de huit heures du matin à</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>depuis six mois au moins et n'ayant pas subi de con-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>dans le conseil municipal, par ordre d'ancienneté, sui-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>sur les réclamations qui pourraient être faites. Il prési-</p>
+        <p><lb/>cessaire de former plusieurs sections, eu égard au<lb/>nombre des citoyens inscrits, il sera établi, moyen-<lb/>que section, un bureau spécial, composé de cinq mem¬<lb/>bres pris dans le conseil communal, de la manière in-<lb/>diquée dans l'art. 5 ci-dessus. Sont au surplus appli-<lb/>cables á ce rote les dispositions d'ordre public conte-<lb/>nues dans les articles 51,52, 55,54,55 et 56, ainsi que<lb/>celles de l'articlo 66 de la loi précitée du 23 octobro</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>des arrondissements, qui les feront parrenir au secré-<lb/>tarint de la cour d'appel par l'intermédiaire du gouver¬<lb/><lb/>sait pos aussi généralement, c'est que cet article de la<lb/>constitation a été modifié par l'article 16 du décret<lb/>est interdit de rendre compte des céances du sénat au-<lb/><lb/>trement que par la reproduction des articles insérés<lb/>toutes les fois qu'il le juge convenable, autoriser le<lb/><lb/>fois, depuis huit ans, il vient d'user de la faculté qu'i<lb/>s'est réservée, en ordonnant la reproduction intégrale</p>
+        <p><lb/>dérogation a l'usage ruivi jusqu'a présent? Le gouver-<lb/>opinion publique. Les questions qui touchent aux<lb/><lb/>droits, à la fortune, à la liberté des citoyens auraient-<lb/>elles moins d'importance à ses yeux ? Nous ne pouvons<lb/>de supposer un moment. A cette cocasion, nous avon;<lb/><lb/>cru pouvoir exprimer un vocu sur lequel il nous sera<lb/>permis d'insister. Cotte publicité qui, pour les séance<lb/>du Sénat, n'existe qu'à titre d'exception, nous voudrions<lb/>la voir convertic en règle, ou, mieux encore, érigée en<lb/>Constitution. Nous irons plus loin: nous voudrions<lb/>voir élargir le cercle et les conditions de la publicité.<lb/><lb/>même en ce qui concerne les séances du corps législatit.<lb/>Nous ne verrions rien de contraire à l'esprit de la Cons¬<lb/>titution à ce que le proces verbal des séances fût suivi</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>exprimons se justiice, selon nous, par des cotiders<lb/>rations fondées sur l'économie de la constitution qu<lb/>nous régit. On sait qu'aux termes de la loi fondamen<lb/>tale, les ministres n'assistent pas aux délibérations de<lb/>chambres. En vertu de cette disposition, dont noos no<lb/>roulons ni rechercher ni discuter les motifs, les mem<lb/>bres des deux chambres ont perdu le droit d'interpel-<lb/>lation que leur attribuaient les constitutions précé<lb/>dentes. Dès lors le droit de pétition est la seule voie<lb/>qui reste ouverte aux citoyens pour faire entendre<lb/>leurs voux sur les questions d'intérét général et les ré<lb/>clamations qu'ils peuvent avoir a former contre les<lb/>actes de l'administration. Or, «le droit de pétition<lb/>s'exerce auprès du sénat, et aucune pétition ne peu<lb/>être adressée au corps législatif, » sinsi le veut l'ar¬<lb/>ticle 45 de la constitotion. En établissant la publicite<lb/>des citoyens une compensation équitable pour la ga-<lb/>rantie qu'ils ne trouvent plus dans le droit d'interpel-<lb/>lations, tel qu'il existait dans nos anciennes chambres,</p>
+        <p><lb/>l'intéret du pays que nous demanderions cet amende-<lb/>ment à la Constitution, et plus encore peut-être dans<lb/>l'intérêt du Sénat et du gouvernement lui-même. L'ex-<lb/>périence n'a-t-elle pas démontré que le silence ou la<lb/>demi-publicité ne vaut pas mieux pour les chambres<lb/>et pour le gouvernement que pour le pays? car à la<lb/>responsabilité de ce qui se dit et de ce qui se fait dans<lb/>une assembléc dont la porte est fermée ou même en<lb/>tr'ouverte, la susceptibilitó, tranchons le mot, la dé-<lb/>flance de l'opinion publique peut toujours ajouter la<lb/>responsabilit́ de co qui no se dit pas et de ce qui ne se<lb/><lb/>fait pas. A ces inconvénients incontestables, à ce ma¬<lb/>laise inhérent, à l'absenco de publicité comme à la se¬<lb/>mi-publicité, nous pensons qu'il existerait un remède.<lb/>ce remède, c'est la vraie publicité, la publicité fianche</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>d'envoyer une note-circulaire confidentielle à tous les</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>seignement, que nous croyons exact, le langage de</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>gncuse et gentille enfant dont la plus douce occupation n'en habitait pas moins le même logis que la fée Su<lb/>En 183..., la famille Delvecourt habitait, au qua¬ śa fomme et à sa fille d'autres moyens d'existence que</ab>
+        <ab><lb/>riance, projettent leurs dômes de feuillage jusqu'à la tration qui, ayant eu le malheur de mourir six mois<lb/>Je me disais bien que tan: de vertus devalt amo- draiont coquettoment de capueines, de gobéas, de clé-éclosait sous ses doigts fuets et rosés, comme sous ut<lb/>chappait pour pla er sur l'amphithéatre verdoyant,<lb/>Toute cette gracicuse disposition semblait révéler la<lb/>présence de quelque bonne fée qui, d'un coup de ba¬</ab>
+        <p><lb/>jeunes filles, ce qui est peut-être bien la même chose<lb/>Suzanne Delvecourt, en effet, était la fée de ce loge¬<lb/>ment fleuri, une jolie fée de selze ans, svelte et suave,<lb/>reux ondés à reflets chatoyants, une figure si blanche<lb/>et si rose que les oiscaux, quand par hasard elle révai<lb/>i la fenêtre, la prenaient pour une fleur et venaient,<lb/>est vrai qu'alors Suzanne demeurait immobile, rete-<lb/>petits hôtes chanteurs de ses jardins suspendus. Elle<lb/>aimait beaucoup les oiscaux, aussi n'en avait-elle ja¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>amours de notre charmante fée ; elle aimait bien aussi<lb/>sa mère, qui n'était pas la vilaine Urgèle, mais une<lb/>brave et digne femme, veuve d'un employé d'adminis-<lb/>sa bonne réputation et leur travail, ce qui ne suffit pas<lb/>toujours pour virre. Mais, par bonheur, Madame Del-<lb/>recourt, quoique d'une santé très faible, était coura-<lb/>geuse, et Suzanne, la mignonne Suzanne, était un vrai<lb/>dragon. Tandis que la mère enluminait de mauvaises<lb/>gravures do mode et d'insipides devises de confiseur<lb/>la fille brodait aveo une intrépidité infatigable, avec</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>pation d'un jeune homme qui, lui non plus, n'était<lb/>zanne et sa mère. Ce jeune homme était Théodule, ne<lb/>ven de Madame Delvecourt, orphelin qui avait éte<lb/>élevé par elle, et qu'elle considérait comme son pro¬<lb/>pre fils. Théodule avait unc place dans une maison de<lb/>un budget assez rond, qui permettait les petites réser<lb/>res pour l'arenir. Il n'y a pas que les fourmis qui</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>mité délicleuse, dans une touchante communauté d'ef<lb/>forts pour vaincre une misère imminente, jeunes, char<lb/>mants et bons tous les deux, Théodule et Suzanne s'al<lb/>doux et profond, qui n'attendait qu'un mobile déter-<lb/>minant, un souffle pour s'élancer jusqu'au ciel, pou<lb/>s'exalter jusqu'au dévouement. Théodule se sernit fait<lb/>écharper pour Suzanne, et pourtant c'était á peine s<lb/>Théodule lui avait dit qu'll l'aimait. Suzanne cût tou<lb/>sacrifié à Théodule, et pourtant e'était á peine si Suzanne<lb/>lui avait souri avec plus d'expression qu'a tout le mon¬<lb/>de. L'un et l'autre. cépendant, saraient qu'ils pouvaient,<lb/>à l'occasion, compter sur une affection sans borne, sur</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>bitude, elle fait naltre les sentiments les plus robustes<lb/>cachés au fond du cocur, mais alors, comme la violera</p>
+        <p rend="labelled"><lb/>Ah! ma tante, si vous saviez com<lb/>—Je l s, Thédulo. Ma Su</p>
+      </div>
+      <div type="article-continued">
+        <pb facs="0003.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>leurs cotées ou les lettres contenant des valcurs dé¬ bablement, Pie IX aura choisi, comme Pie VII pou<lb/>27 fr.; seigles, de 16 à 17 fr. orges<lb/>46 á 47 fr.; les 2m", do 43 à 44 fr. le sac de 125 kil.<lb/>Les farines de (oves se vendent de 30 à 32 fr. les 100 puis rous annoncer, et je le fais avec uno vive sitisfac-</ab>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>rectes recevra à la mairie de Dijon, conformément á<lb/>F'art. 21 du réglement général en date du 18 décembre<lb/>1853, de 9 heures du matio à 4 heures du soir, les 19,<lb/>20 et 21 avril courant, les déclarations de mutations<lb/>foncières de l'exercice 1860 pour 1861. (Commumique</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>avait autorisé les facteurs ruraux à accepter des parti<lb/>l'aursient les pouples de se donner à un souverain culiers habitant les communes rurales procuration de<lb/>retirer les valeurs déclarées et les valeurs cotées, et<lb/>Par conséquent, l'offre des Etats de Parme que le de toucher les mandats d'articles d'argent adressés<lb/>ces particuliers; l'administration générale des postes</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>fonds avec la mission de les porter au bureau de poste<lb/>dont ils dépendent et de les échanger contre des man¬<lb/>dats d'articles d'argent; ils ont aussi le droit de tou-<lb/>cher, pour le compte des destinataires et sous la con¬<lb/>dition d'être munis d'une procuration spéciale, des va<lb/>clarées dont la distribution ne doit pas avoic licu<lb/>domicile, aux termes du deuxième alinéa de l'article</p>
+        <p rend="labelled"><lb/>consiance est un acte de confiance personnelle, éma-<lb/>nant du libre choix du particulicr qui la donne et de<lb/>la libre acceptation du facteur qui la reçoit. Cette com-<lb/>mission ne peut done en aucune façon engager la res-<lb/>cissances signataires des traités de 1815 et 1817, et ponsabilité de l'administration des postes, dont le róle<lb/>se borne ici à tolérer des actes utiles au poblic, pourvo<lb/>qu'il n'en résulte aucun dommage, ni même aucun in-</p>
+        <p rend="labelled"><lb/>barreau de Vitry-le-Français a été arrêté au bureau de<lb/>la poste aux lettres au moment où il réclamait un<lb/>lettre à son adresse. Il a été conduit à la maison d'ar¬</p>
+        <p rend="labelled"><lb/>Beaune, en creusant une cave, près de la rue de la Co¬<lb/>médie, un squelette enterré à une très-légère profon¬<lb/>deur. L'examen des os a fait connaitre que ce cadavre<lb/>était cclui d'un jeune homme d'environ 20 ans. Il y<lb/>avait à côté une plaque portant en rélief un cor de<lb/>chasse. Comme cet insigne appartenait aux tirailleurs<lb/>autrichiens dits les Chasseurs du Loup, on en conclut<lb/>qu'il s'agit d'un soldat de l'invasion que l'on aurait as</p>
+        <p rend="labelled"><lb/>Broin, près Seurre. La nommée Marie Rémoriquet,<lb/>ágée de 29 ans, ayant accouché clandestinement chez<lb/>ses parents où elle demeurait, a tué son enfant avec<lb/>un couteau, puis l'a enfoui dans le jardin. Cette mal-<lb/>heureuse fille, immédiatement arrétée, est en ce mo¬</p>
+        <p rend="labelled"><lb/>nils s'abstiendraient de siéger dans la nouvelle assem. à Arnay, à la fabrique de limes. Un ouvrier jetait des<lb/>ment le directeur de la fabrique, M. Thomeret, passa<lb/>et en reçut une sur la tête. La blessure fut tellemen<lb/>grave que M. Thomeret est mort quelques jours après.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>avertore d'une conférence dans laquelle on règierait tée par un boulanger pour donner un meitteur goù<lb/>hu pain, on ne dira pas que la boulangerie reste sta-<lb/>tionnaire, quand il s'agit d'amélioration. L'inventeur<lb/>fait bouillir dans l'eau le son tiré du gruau en remuan<lb/>continuellement avec une pelle en bois. Il fait ensuit<lb/>passer cette cau dans un gros linge et l'emploie pour<lb/>pétrir sa farine. Comme elle contient les principes mu¬<lb/>queux et aromatiques du son qu'elle a délayé, elle</p>
+        <p rend="labelled"><lb/>on, atteint d'une maladie incurable, S'est tué d'un</p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_poit-1241_0.7"><lb/>L'annexion de la Savoi</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <ab><lb/>eo argent formé de huit pièces renfermées dans un né¬ forts pour que l'excommunication atteignit nominale-<lb/>tires ont été presque nulles ; les prix sont à peu près sies et que des membres éminents du clergé français</ab>
+        <p><lb/>compagnie de sapeurs-mincurs et les compognies in-<lb/>ligènes du génie créées à la Martinique, à la Guade<lb/>loupe et à la Réunion par arrêts des gouverneurs; lo<lb/>même décret établit au Sénégal une compagnie de la</p>
+        <p rend="labelled"><lb/>B<lb/>ciens représentants du peuple à la constituunte,</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.9"><lb/>nord-nord-ouest. On l'a observée à Copenhague pen-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>vient de mourir ; il était ágé de quatre-vingts ans. Jus-<lb/>qu'au deroler moment de sa vic, il était resté fidèle<lb/>la théstre le concert de M. Barzini. En même temps ses convictions politiques et à son affection pour le<lb/>gouvernement qu'il avait servi. On sait que le général</p>
+        <p rend="labelled"><lb/>les notes relatives à plusieurs conversations de M. Veuil-<lb/>1' Une paire de bouts de table en argent; 2 Un bol lot avec le pape, note desquelles il résultait que l'an¬<lb/>cien rédacteur en chef de l'Univers avait fait tous ses ef-<lb/>ment l'empereur Napoléon III. On raconte aussi que des<lb/>Samedi dernier, à notre bourse agricole, les af- correspondances de famille très-curicuses ont été sal-<lb/>ny soni guer plus menagés que la gourernement im-</p>
+        <p rend="labelled"><lb/>déferer M. Vouillot a la justle, pour mancuvres a lé-<lb/>tranger contre le gouvernement de son pays. Mais<lb/>tion, que l'autorité a renoncé à cette poursuite malen-<lb/>- M. le contróteur principal des contributions di- contreuse. Il n'y aura donc pas de procès. M. Veoillot<lb/>est rentré en possession de ses précieux papiers. Cette<lb/>manière d'agir est la plus intelligente, et tous les gens</p>
+        <p rend="labelled"><lb/>e dans la-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>quer que les lettres apostoliques n'ont pos été expédiée<lb/>In forme de bulle, mais en forme de bref. Pius PP. IX,<lb/>ad perpetuam rei memoriam, l'anneau du Pecheur, les<lb/>jours du mois compiés à la manière grecque et no<lb/>hvec les calendes à la façon des Latins, l'omission de<lb/>la date de l'incarnation, etc., sont autant de particula-</p>
+        <p rend="labelled"><lb/>les hulles, Fantorite est epentant la ómne. On pen<lb/>roir là dessus une note du cardinal Bernis dans la Va<lb/>de Léon XII, par Acthaud, tome II, chapitre VII. Pro-<lb/>l'excommonication de Napoléon l", la forme des brefs.<lb/>parce que, dans la confection des brefs, moins de mor<lb/>le doit intervenir que dans la confection des bulles.</p>
+        <p rend="labelled"><lb/>foysume de Sar-</p>
+        <p rend="labelled"><lb/>du gourerneur. M. Lobonis. q0l lxe nu 15 et 16 avri<lb/>le vote pour l'annexion du comté de Nice. Il aura lieu,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Naples sous la date du 9. D'après ces nouvelles,l.<lb/>ranquillité serait rétablie à Palerme et dans toute la</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>mandement en chef des troupes ponticales a paru</p>
+        <p rend="labelled"><lb/>la présence, à Borne, de M. Charras qui chercherait <lb/>exciter l'animation populaire contre le gouvernemet<lb/>français, dans les circonstances actuelles. On dit même<lb/>que M. Charras aursit été reçu par M. Staempfli, pré¬</p>
+        <p rend="labelled"><lb/>le traité de cession avant que le résultat du vote dans<lb/>F'arrondissement de Nice ne soit connu, mois que l'on</p>
+        <p rend="labelled"><lb/>pn dit sculement que la mission du général Picury<lb/>complètement réussi et que l'envoyé anglais à Berne<lb/>M. Rives, trouvera le conseil fédéral dans des disposi-</p>
+        <p rend="labelled"><lb/>Médit., 301 fr. 25. c. — Fanderies. Creuzot. 675 fr.— Marin</p>
+        <figure type="decoration"/>
+        <p><lb/>Tout lè monde sait que, en Fronce. les chemis de fer<lb/>la gronde ligne donr<lb/>du Nord, chemin de Paris à Lyon, chemin de Lyon à la Médi-</p>
+        <p><lb/>froits d'importation perçus oux poris de Codix et de Séville re¬</p>
+        <p ana="#zabanshenas_wln_0.7"><lb/>l'Andslonsie, sirenommée par la ricbesse de son sol et lx va¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Il proflte de tout le trafle accumulé dans le parcours des seo</p>
+        <p><lb/>nde partio du trafce<lb/></p>
+        <p><lb/>rafe local sans exemagle en Eepogne. et acez rare daes les<lb/>pays les plus riches de l'Europe. On peut s'en faire une idée<lb/>ujourd'hui de Xéris à Puerto-Réal, se reliant d'une part à la<lb/>section de Séville Xérès, et. d'antre patt, à la direction de Xé¬<lb/>grande ligne de Séville-Xérès-Cadix, tent, au point de vue des</p>
+        <p><lb/>    d o de <lb/>quil a donné 10,910 fr., c'esta dire le souble de la moen</p>
+        <p><lb/>cal, les grands élémnents de trofie général qu'ossure au che<lb/>pin de Sérille à Cadix sa position de grand aboutissant de<lb/>toute l'Espagne sur l'océan, on ne s'étonnera pos que touter<lb/>les études faltes jusquilei sur le trafie de cette ligne s'accor-<lb/>pnées de l'exploitation, et de 20 à 23 0/0 pour les années sui-</p>
+        <figure type="table"/>
+        <figure type="table"/>
+        <p rend="labelled"><lb/>ptalité des beoéfices réslices par la Compagoie du chemin de</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le droit de porteur devra, sous peine de déchéance, s'exer-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>e trouvera dans ertte altornalise, on do rrntrer dans le ca¬<lb/>ital qu'il aura fourni, ou de rester déflaitivement pourvu d'un</p>
+        <p><lb/><lb/>ux</p>
+        <p><lb/>Dans le cos où une fusion arec d'antres Compagnies de che-<lb/>rès- Codix, les porteurs d'actions qui reconeere ent à jouir des<lb/>avantages de cette fusion auraient égolement la faculté de ré¬<lb/>damer des parties garantes lo temboursemeni au poir de beurs<lb/>ections: ce droit llevra s'execeet dans les trois mois, termo de</p>
+        <p rend="labelled" ana="#zabanshenas_nds-nl_0.8"><lb/>500 an n moynss, ara jn <lb/></p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>io La situation du chemin de Sérille-Xérès- Cadix est excep-<lb/>onaelle: il est appelé a dovenie le Lyon. Méditerranée de l'Es.</p>
+        <p rend="styled"><lb/>iine dela cosirurtimai son areni rte a des as<lb/>ritique do la constrectins: son avenir repose sar des talis</p>
+        <p><lb/>esqu'au 1e jullet prochain, époque où commence la jouis.</p>
+        <p><lb/>La répartition sura lieu, au prorata des demandes, dans les</p>
+        <p><lb/>Oa souicrit à Paris chez MM. les fils de Guilhou jeune, bun¬</p>
+        <p rend="labelled"><lb/>A Madrid, au siége de la Compagnie gécérale de Crédit en</p>
+        <p><lb/>    s </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <ab><lb/>des pauvres qu'elle secourt. L'empereur et l'impéra- son dénoûment. L'autorité avuit saisi des papiers im-<lb/>trice ont voulu y concourir en envoyant les lots sui¬ portants. Parmi ces papiers se trouvaient, parnit-il</ab>
+        <p rend="labelled"><lb/>mteurs de bonne musique voudront entendre, il y Trezel était gouverneur du comte de Paris.</p>
+        <p rend="labelled"><lb/>Une loterie est organisée en ce moment par la suivants relatifs à M. Louis Veuillot:<lb/>société de Saint-Vincent-de-Paul, de Dijon, au profit</p>
+        <p><lb/>en porcelaine du lapon avec pied; 3o Un service de table</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>curs do la ligne ferrée de Saragosse à Pompelone cuvre à l'as<lb/>ocistion des copitaux une roie nouvelle, où doivent entrer tou<lb/>eux qui, promoleurs d'une entreprise séricuse, ne l'offrent<lb/>a souscription publique qu'après en avoir scrupulcusemen</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>dans ces conditions, ont rósolu de foire unc nouvelle applics<lb/>don de co principe, anjourd'hui consacré par le succès. Ile<lb/>ront méme pas craint de le compléter et de l'élargir encore,<lb/>pur suite de celte considération : que l'entreprise qu'ils pr.</p>
+        <p><lb/>lée par la Compagnie générale de Crédit en Espogne. La cons<lb/>ruction de cette ligne à été monée à bonne fin sans l'aide d'ou¬</p>
+        <p ana="#zabanshenas_wln_0.9"><lb/>erte. on peut, dès à présent, déterminer, d'après des donsécs</p>
+        <p><lb/>un s <lb/>riction positive que les fondateurs du chemin de Séville-Xé¬<lb/>20.000 octions de cette ligne, en garantissent à la fois, pez<lb/>dant cinq ans et six mois. le capitol qu'elles représentent et un</p>
+        <p><lb/>Ces sctions sont la proprieté de la Compagnie générale de<lb/>Crédit en Espagne: elles sont émises pour son compte par la</p>
+        <p rend="labelled"><lb/>e es s </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p rend="labelled"><lb/>'assises du Bas-Rhin vient d'avoir à s'occuper d'un<lb/>forfait atroce, d'un véritable acte de cannibale, d'un<lb/>assassinat, en un mot, qu'une mère dénaturée aurai.<lb/>commis sur sa propre fille, tout en faisant suivre son<lb/>crime des mutllations les plus horrilles. — Volci les<lb/>parties principales de l'acte d'accuration: Marthe Cue¬<lb/>nat, ágée de 47 ans, époosa, il y a vingt-cinq ans envi-<lb/>l'une, Jcanpette, était le souffre douleur de la maison.<lb/>Le 2 décembre 1889, entre sept et huit heures du ma¬</p>
+      </div>
+    </body>
+  </text>
+</TEI>

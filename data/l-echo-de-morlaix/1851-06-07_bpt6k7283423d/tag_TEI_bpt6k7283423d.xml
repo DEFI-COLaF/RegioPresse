@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283423d</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1851-06-07">1851</date>
+          <idno type="ARK">bpt6k7283423d</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283423d</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>TREIZIEME ANNEF. — N. 22</fw>
+        <note type="handwritten"><lb/>SAMEDI 7 JUIN IS1.</note>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>FEUILLE D'ANNONCES.</p>
+        <ab><lb/>9 Ce Journnl publie les Ventes, les Annonces judieciaires, administrativen commereiales, lietéraires, induntriellen,<lb/>nzricoles, et les Avis diver».</ab>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><lb/>L'Rehe parai le samedi de chaque semaine.<lb/>egerer des Peuilles politiques, Directeur M. Hevas. 3, rue Jean-Jaeques-Ronreau, ee Pon<lb/><lb/>Burens du Jeurnat<lb/>adresses trance, a<lb/>a Paris. rue Setre-Bame-des-Tieteires, 43. &amp; 1Ofiee corrrer<lb/>p centimes la ligme<lb/>recoit les annonces pour l'Eche; dans les départements, cher les Libraires et eher les Directeurs des postes. — Prix dinsertien</p>
+        <ab><milestone unit="column" n="2"/><lb/>5o /Be </ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.6">
+        <head><lb/>AVIS ET PAITS DIVERS.</head>
+        <head><lb/>CAISSE D'EPARGNE DE MORLAIX.</head>
+        <p><lb/>Pendant le mois de mai 1851, la caisse d'épargue<lb/>de Morlaix a reçu de 72 déposants, dont 11 nouveaux,<lb/>12,152 fr. 72c.</p>
+        <p><lb/>Les remboursements, au nombre de 11, se sont<lb/>élevés à. . . . . . . . . . . 11,116 fr. 85 c.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>— Un chien qui, dit-on, était hydrophobe, a été<lb/>abattu cette semaine, en notre ville. Les proprié¬<lb/>taires d'animaux mordus par lui se sont empressés de<lb/>les détruire. Les mesures de police les plus sevères<lb/>sont prises pour éviter des accidents dont les suites<lb/>sont, on le sait, trop souvent affreuses. Il ne semble<lb/>pas douteux que messieurs les maires des communes<lb/>de notre arrondissement ne veillent au danger qu'offre<lb/>le libre parcours des chiens, et que chacun ne s'em-<lb/>presse de sacrifier au plus tôt tout animal atteint de<lb/>morsure. Nous avons, dans les faits qui viennent de<lb/>se passer dans les Côtes du-Nord, un terrible exemple<lb/>du mal que pourrait causer une criminelle insouciance.<lb/></p>
+        <p rend="labelled"><lb/>— Le 20 mai dernier, le nommé Corre (Hervè),<lb/>indigent, agé de 75 ans, originaire de la commune<lb/>de Saint-Pol-de-Léon, sans demeure fixe, a été trouvé<lb/>mort d'une attaque d'apoplexie, dans un champ dé-<lb/>pendant de la métairie de Mestiniou, dite commune<lb/>de St. Pol-de-Léon.</p>
+        <p rend="labelled"><lb/>— Le 29 du mème mois, la brigade de gendarmerie<lb/>de Lanmeur a accompagné la justice au village de<lb/>Kerbault, commune de Guimaee, où elle a opèrè P'ar-<lb/>restation de la nommée Anne Colleter, àgée de 30 ans,<lb/>cultivatrice, accusée d'infanticide, et, par suite,<lb/>écronée à la maison d'arrêt de Morlaix, en vertu d'un<lb/>mandat de dépôt.</p>
+        <p rend="labelled"><lb/> Extrait des condamnations prononcées par le tribu-<lb/>nal de simple police de Morlaix, le 30 mai 1831.</p>
+        <p><lb/>1o Instituteur (Morlaix).— Vidange d'une fosse d'ai-<lb/>sances, saus autorisation préalable et avant l'heure<lb/>indiquèe. 1 fr. d'amende.</p>
+        <p rend="labelled"><lb/>2o Domestique (Morlaix).– Pour avoir laissé errer<lb/>un chien portant une muselière non conforme au mo¬<lb/>dèle indiqué par le réglement de police. 1 fr.</p>
+        <p><lb/>3o Aubergiste (Morlaix). — Pour avoir laissè errer<lb/>un chien avec une muselière non conforme à celles<lb/>preserites par le règlement de police. 1 fr.</p>
+        <p><lb/>4^o Propriétaire (Morlaix). – Chien conduit en laisse<lb/>contrairement à l'arréte municipal. 1 fr.</p>
+        <p><lb/>5e Cultivateur (Saint Martin-des-Champs).— Char-<lb/>rette attelèe, sans conducteur. 1 fr.</p>
+        <p rend="labelled"><lb/>6e Marchand de charbon (Sizun). — Pour avoir<lb/>donné à manger à un cheval sur la voie publique et<lb/>l'y avoir abandonne. 1 fr.</p>
+        <p rend="labelled"><lb/>7o Limonadier (Morlaix). — Cafe non fermè après<lb/>onze heures du soir. 1 fr.</p>
+        <p rend="labelled"><lb/>8o Aubergiste (Morlaix). Cabaret ouvert après onze<lb/>heures du soir. 1 fr.<lb/>9^o Marchande d'épiceries (Morlaix). — Omission de</p>
+        <p><lb/>balayer la rue devant sa demeure à l'heure fixée par le<lb/>réglement. 1 fr.<lb/>10o Aubergiste (Morlaix). — Omission de balayer</p>
+        <p><lb/>g me d. fr.sa demeure á Theure voulue par le ré-</p>
+        <ab><lb/>(Le Publ. des Côtes du-Nord.)</ab>
+        <p><lb/>11o Ménagère (Morlaix). — Omission de balayer la<lb/>rue devant sa demeure à lheure voulue par le règle-</p>
+        <p><lb/>12 Couvreur (S1. Martin-des-Champs). — Répara¬<lb/>tions à une maison, sans autorisation préalable. ( fr.<lb/>13 Ouvrier en tabac (Morlaix). — Tapage et in-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>jures publiques. 2fr. d'amende et deux jours de prison.</p>
+        <p><lb/>11^o Ménagère (Morlaix). — Injures proferées publi-</p>
+        <p><lb/>13^o Journalier (Morlaix). — Tapage nocturne après<lb/>dix heures du soir. 11 fr.</p>
+        <p><lb/>16 Ménagère (Morlaix). — Eau jetée par une fe-</p>
+        <p><lb/>17e Perruquier (Mortaix). — Pour avoir donné à<lb/>boire dans une maison de prostitution. 1 fr.</p>
+        <p><lb/>18 Aubergiste (Morlaix). — Admission, dans son<lb/>cabaret, de filles publiques. 1 fr.</p>
+        <p><lb/>19 Fille publique (Morlaix). — Injures aux passants.</p>
+        <p><lb/>20 Marchand (Landivisiau).— Emploi, au marché,<lb/>de poids non poinçonnés. 1 fr.</p>
+        <p><lb/>21° Marchand (St.-Pol-de-Léon). — Emploi, au<lb/>marché, de poids non poinçonnés. 1 fr.</p>
+        <ab><lb/>Le Commissaire de Police, RAMEL..</ab>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>— Les nouvelles que nous recevons, des blesses par<lb/>le loup sorti du bois de la Hue-an-Gat et qui avaient<lb/>quitté l'hospice de Guingamp, sont aussi favorables que<lb/>possible. Ils sont tranquilles et, au moment de leur<lb/>départ de cet établissement, leurs plaies étaient en<lb/>suppuration. Puissent-ils se maintenir en cet état et<lb/>les empêcher de se fermer au moins avant une quin-<lb/>zaine de jours, et leur existence est à peu près assu¬<lb/>rèe. On sait que le danger ne cesse, pour les personnes<lb/>mordues par des animaux enragés, qu'après une sup-<lb/>puration entrelenue pendant au moins cinquante jours.</p>
+        <p rend="labelled"><lb/>— Dans la journée du 24 mai, le sieur Riou père<lb/>marchand-quincaillier, demeurant à Paimpol, posa la<lb/>main sur la tête d'un chien, appartenant à un de ses<lb/>voisins, le nommè Houssais, ferblantier. Ce chien,<lb/>ordinairement doux, mordit le sieur Riou au doigt<lb/>annulaire de la main droite. Celui-ci, après avoir lavè<lb/>la plaie, ne s'occupa plus de la morsure qui lui avait<lb/>été faite. Mais le chien, après avoir disparu toute la<lb/>journèe, revint le lendemain, et mordit 26 chiens<lb/>daus les rues de Paimpol.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>M. le maire, averti par la gendarmerie de ce qui<lb/>avait eu lieu, donna l'ordre d'abattre ce chien et d'en<lb/>faire l'autopsie. L'homme de l'art, après avoir terminé<lb/>cette opèration, a dèclarè qu'il y avait de fortes pré-<lb/>somptions pour croire que cet animal était atteint<lb/>d'hy drophobie.</p>
+        <p><lb/>La population de Paimpol est dans la consternation.<lb/>M. le Maire a pris un acrêtè pour faire abattre sur-le-<lb/>champ tous les chiens qui ont été mordus, et faire mu-<lb/>(La Bretagne.)<lb/>seler les autres.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>— Un premier voyage d'essai a eu lieu, le 25 mai,<lb/>sur la ligne du chemin de fer de Tours à Nantes, de<lb/>la station de Savonnières à la prairie de Mauves. Les<lb/>ingènieurs de l'état et de la compagnie, les administra¬<lb/>teurs du chemin et les maires des localités traversees<lb/>par la ligne, sont montés à huit heures et demie sur<lb/>trois plates-formes élégamment décorées et que remor-<lb/>quait une locomotive. Le voyage a étè fait à la très<lb/>petite vitesse. Après s'être arrèté une heure et demie<lb/>a Ancenis pour déjeuner, le cortège a du arriver <lb/>Nantes vers trois heures.<lb/>Nous n'avons pas besoin de dire que de nombreux</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>spectateurs se pressaient aux abords de la ligne et<lb/>saluaient de vives acclamations le messager depuis<lb/>longtemps attendu, qui venait annoncer linaugura-<lb/>tion prochaine de cette importante voie de commu-</p>
+        <p><lb/>Les travaux entre Angers et Savonnières sont pous¬<lb/>sès avec une grande activité. Avant un mois on croit<lb/><lb/>pouvoir être en mesure de procèder à un essai plus<lb/>sérieux. L'inauguration, dit-on, aurait lieu en août</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>— Les expériences sur l'emploi du chloroforme, sub¬<lb/>stitué en grande partie comme propulseur à la vapeur<lb/>produite par la combustion de la houille, se conti-<lb/>nuent avec succès au port de Lorient; elles promettent<lb/>de réaliser des économies considèrables dans lemploi<lb/>du combustible et dans l'emplacement qu'il eccupe à<lb/>bord des pyroscaphes.</p>
+        <p><lb/>Le moment viendra où la simple décomposition de<lb/>l'eau fournira la lumière, la chaleur et le propulseur<lb/>mécanique le plus énergique. Ce n'est déjà plus qu'une<lb/>question de frais, ou plutôt de temps et d'argent.<lb/></p>
+        <ab><lb/>(Abeille de Lorient.)</ab>
+        <p rend="labelled"><lb/>— Un cruel accident a en lieu dans la flature de<lb/>M. Gallafent, façade de l'Esplanade, et a causé̀ une<lb/>mort affreuse à un jeune ouvrier, agè de treize à qua¬<lb/>torze ans. Une courroie de transmission ayant sauté<lb/>hors de sa poulie, ce garçon voulut la replacer pen-<lb/>dans sa marche. Il y parvint; mais saisi par le bras,<lb/>dans la brusque reprise du mouvement, il fut enfrainé<lb/>vers l'arbre, où le bras fut coupé. Repris en mème<lb/>temps par la jambe, il eut le pied séparé du membre.<lb/>Enfin, toujours entrainé par la terrible rotation de<lb/>P'arbre, qui fait 230 tours par minute, les deux cuisses<lb/>de ce malheureux furent séparées du trone, duquel s'é-<lb/>chapèrent les intestins. Cette horrible destruction d'un<lb/>être humain, tout à l'heure plein de vie, ne dura qu'un<lb/>instant. Quand la machine fut arrétée, la victime,<lb/>morte, prèsentait un si affreux aspect, que le médecin<lb/>appelé en reculait lui-mème d'horreur.</p>
+        <p rend="labelled"><lb/>— Voici un malheur heurcusement très rare, contre<lb/>lequel on ne saurait trop prémunir le public. Un mar-<lb/>chand de tabac, établi au passage Jouffroy, vient de<lb/>mourir d'une affection de l'intestin. Il y a quatre<lb/>jours, se trouvant à la campagne, il courut pendant<lb/>P'espace d'environ un demi-kilomètre, après une dili-<lb/>gence ; le mouvement qu'il fit pendant sa course occa-<lb/>sionna le nœud de l'intestin. Cet accident, contre le-<lb/><lb/>quel aucun remède n'est possible, a entrainé sa mort<lb/>après d'atroces souffrances. On ne saurait trop recom-<lb/>mander aux personnes qui entreprennent de longues<lb/>courses et qui emploient principalement le pas gym-<lb/>nastique, de serrer la taille de manière à empècher<lb/>des mouvements exagérés du paquet intestinal.</p>
+        <p rend="labelled"><lb/>— Les colonnes des grands journaux sont remplies<lb/>des débats relatifs à l'affaire de M. le comte et la<lb/>comtesse de Bocarmé accusès d'avoir empoisonné leur<lb/>beau-frère et frère, en lui versant dans la bouche de-<lb/>la nicotine, poison foudroyant, extrait da tabac.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

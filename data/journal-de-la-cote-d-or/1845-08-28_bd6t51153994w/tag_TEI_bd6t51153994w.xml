@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153994w</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1845-08-28">1845</date>
+          <idno type="ARK">bd6t51153994w</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153994w</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab ana="#zabanshenas_wln_0.8"><milestone unit="column" n="2"/><lb/>Paraissant les Mardis, Naeis e. Damrois.</ab>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>FEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ET INDUSTRIELLE.</p>
+        <p rend="heading"><lb/>24 FRANCS PAR AN, 12 francs pour 6 mois, 6 francs pour3 mois.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="1"/><lb/>s'abonne à Dijon, au bureau, place d'Armes, 4. – Tout ce qui concerne la rédaction doit être adressé directement au Rédacteur en chef;<lb/>tout le reste doit être remis au Gérant. – Le Rédacteur en chef ainsi que le Gérant ne recoivent ques aranemes.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.7"><milestone unit="column" n="4"/><lb/>NOTA. Le bureau d'abonnement est ouvert de 9 heures du matin à 5 heures du soir.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>vée par<lb/>eaujourd'hui d'aliment. Les prinees de la presse font<lb/>fatigues de la guerre, en faisant manœuvrer au<lb/>p de Bordeaux les troupes qu'il dirigera peut-être<lb/>stard sur de véritables champs de bataille. Le duc<lb/>France et séjourné quelque temps dans cette der-<lb/><lb/>il le plus empressé, le plus cordial, penètrent en<lb/>moment en Espagne. Ils y rencontreront Isabelle<lb/>Marie Christine, parcourant le pays basque, sortant<lb/>ivent sans escorte, vêtues du costume national, et<lb/>fisant sur la route avec le peuple de ces provinces,</p>
+        <p><lb/>lu nord, nous voyons la reine d’Angleterre suivre<lb/>cours du Rhin, visiter les lieux où s’écoula la jeu¬</p>
+        <p><lb/>Combien les temps sont changés! Autrefois, uv<lb/><lb/>rd'hui, grace aux bases nouvelles sur lesquelles re¬<lb/>grinations royales ne peuvent plus avoir d'influence</p>
+        <p><lb/>Cest au milieu de cette tranquillité presque univer-<lb/>ur instruire les questions qui devront être débattues<lb/>mnaître les vœux des populations. Cette absence de</p>
+        <p><lb/>Le système devant être exécuté immédiatement<lb/>Madrid, les délégués du commerce et de l'industrie ont<lb/>d'ignobles injures; mais, comme ils ne sont que la tra-<lb/>duction littérale des articles publiés sur ce triste su¬<lb/>jet par la presse de Paris, nous ne voyons pas pour¬<lb/>quoi celle-ci s'étonne et s'indigne. Cela est inconsé-<lb/>quent ou pour le moins très-maladroit, car s'il y<lb/>crime à calomnier ainsi une brave armée (et nous<lb/>pensons qu’il y en a un très-grand), qui donc s'en est<lb/>tout d'abord rendu coupable, sans même attendre que<lb/>les faits fussent bien connus? ce ne sont certes pas les<lb/>journaux de Londres. Au reste, nous n'avons jusqu'ici<lb/>aucune connaissance de cette distribution extraordi¬</p>
+        <p><lb/>Les principaux chefs de la tribu des Beni-Djenads<lb/>au nombre de 14, ont été amenés par M. le capitaine<lb/>O'Malloy, directeur des affaires arabes de Dellys, pour<lb/><lb/>recevoir l'investiture des mains de M. le marechal dus<lb/>d'Isly, qui leur a donné le burnous rouge le 15 août.<lb/>Ces chefs appartienneut aux fractions suivantes: Ta-<lb/>garsift, Talatgana, Aïts (ce mot en Kabyle equivaut a<lb/>Oulel ou Beni des Arabes), Koddia, Aits Aâdas, Temi-</p>
+        <p><lb/>Nous ferons remarquer à nos lecteurs que jamais,<lb/>même du temps des Turcs, les montagnards de Beni¬<lb/>Djenad n'avaient fait une pareille démarche. C'est en<lb/>usant à propos de la force et de la clemence, c'est sur-<lb/>tout en ne laissant pas attaquer impunement ceux qui<lb/>s'étaient rangés sous notre drapeau, que M. le mare¬<lb/>chal a réussi à entamer cette Kabylie dont on a voulu<lb/>faire un épouvantail. Maintenant ennemis et amis<lb/>savent à quoi s'en tenir: les uns se sentent toujours<lb/>sous le coup d'énergiques altaques, tandis que les au-<lb/>tres sont certains d'être efficacement protégés. Cesys-<lb/>tème, dicté par le sens commun, nous paraît préfera-<lb/>ble à celui de la Démocratie pacifique, qui prétend que<lb/>tout ira pour le mieux du jour où on dotera l'Algérie</p>
+        <p><lb/>Le 14 de ce mois d'aout, anniversaire de la bataille<lb/>d'Isly, M. le maréchal gouverneur-général a reuni<lb/>dans un banquet les membres du conseil d'administra¬<lb/>tion, les principaux chefs de service, les généraux et<lb/>chefs de corps présens à Alger: on y remarquait aus-<lb/>si Messeigneurs Dupuch et d’Agray, M. le lieutenant-<lb/>général de Galbois, M. le général Randon, comman¬<lb/>dant-supérieur de la province de Bone, et MM. Litch-</p>
+        <p><lb/>M. le lieutenant-général de Bar a, dans une allocu¬<lb/>tion chaude et énergique, porté un toast au vain-<lb/>queur d'Isly, exprimant le regret de ceux que d'au¬</p>
+        <p><lb/>Les nouvelles de Madrid, en date du 19, annon-<lb/>rent que des troubles assez sérieux ont eu lieu dans<lb/>cette capitale. La cause, ou plutôt le prétexte de l'é-<lb/>meute, a été l'application du nouveau système de con¬<lb/>tributions, uniforme pour toutes les provinces de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p rend="labelled"><lb/>Les feuilles de la métropole se préoccupent vive¬</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <p><lb/>La quatrième session du congrès des vignerons<lb/>français, ouverte à Dijon le 20 août, a été close mar-<lb/>di 26 par une séance presque exclusivement consa¬<lb/>crée à des discours d'adieux. Dans cet intervalle, un<lb/>grand nombre de questions, et des plus importantes,<lb/>sur la culture de la vigne et sur la fabrication du vin<lb/><lb/>ont été l'objet de discussions pleines d'intérêt, qui,<lb/>si elles n’ont pas toujours eu pour résultat de faire<lb/>disparaître tous les doutes, ont du moins jeté une<lb/>vive lumière sur les points controversés, et rapproché<lb/>le moment où on pourra mettre un terme à l'indéci-<lb/><lb/>sion et poser des principes invariables. Les travaux<lb/>du congrès, recueillis et résumés par le secrétaire-<lb/><lb/>général de l'assemblée, M. Delarue, qui a déployé,<lb/>dans cette circonstance, un zèle et une activité au-<lb/>dessus de tout éloge, vont être livrés à l'impression.<lb/>La publication qui les renfermera, œuvre d'une réu¬<lb/>nion d'hommes éminens, ne peut manquer d'être avi-<lb/>dement recherchée et consultée. Dès qu'elle aura pa¬<lb/>ru, nous essaierons d’en donner une analyse aussi<lb/>étendue que le comporte la dimension de notre<lb/>feuille, sans négliger les divers objets qu’y cherchent<lb/>présenté une pétition au ministre des finances, pour<lb/>lui demander des modifications à l'impôt des patentes.<lb/>Le ministre ayant refusé de se rendre aux vœux des<lb/>délégués, des groupes se sont formés sur les places<lb/>publiques et des boutiques ont été fermées. L’autorité<lb/>a jugé nécessaire de faire intervenir la forre publique,<lb/>des charges de cavalerie et une décharge de mousque¬<lb/><lb/>terie ont dispersé la foule: deux personnes auraient<lb/>été tuées, et deux officiers et un sergent auraient été</p>
+        <p><lb/>Au départ du courrier qui apporte ces nouvelles, la<lb/>garnison de Madrid était sous les armes et les pos-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.9">
+        <p><lb/>aC<lb/>sident,<lb/>en,<lb/></p>
+        <p rend="labelled"><lb/>Le concert vocal donné hier par les élèves de l'é-<lb/>cole spéciale de chant, sous la direction de M. Bruet,<lb/>a dépassé nos espérances. Plusieurs morceaux, et<lb/>particulièrement un cœur du Domino Noir et le Désert,<lb/>de Félicien David, ont été chantés avec un ensemble<lb/>et une intelligence peu ordinaires. Sans doute, l'ex-<lb/>pression, surtout dans les solo, laisse parfois quelque<lb/>chose à désirer; mais que de difficultés n’a-t-il pas<lb/>fallu vaincre pour arriver jusque-là ? Le reste vien¬<lb/>dra un peu plus tard. Il ne faut pas que ce qui man-<lb/>que encore à ces élèves, pour la plupart fort jeunes<lb/>encore, nous empêche de leur rendre, ainsi qu’à leur<lb/>habile et zélé professeur, la justice qui leur est dûe<lb/>pour les résultats vraiment remarquables qu'ils ont</p>
+        <p rend="labelled"><lb/>école commanalea<lb/>res après midi, dans l'ancien collége des Godrans,</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_frp_0.7">
+        <ab><lb/>pires et des dynasties ? Par quelle singuliere anomalie lo<lb/>mes, dépositaires des desseins de Dieu, ne font que tra¬<lb/>vailler, à leur insu, au progrès de l’humanité; ils tracent<lb/>de leur épée victorieuse l’immense sillon où doivent ger<lb/>mer et grandir les semences de la civilisation. Toujours<lb/>ce sillon est arrosé du sang des peuples; mais qu’importe!<lb/>les lois du tout-puissant n’en suivent pas moins leur<lb/>cours; et ce n'est qu'à l'aide de ces cataclysmes, qui chan-<lb/>gent par fois la face du monde, que les races humaine<lb/>s’avancent vers l'avenir, comme autrefois les Hébreux<lb/>marchaient dans le désert, à la recherche de la terre pro¬</ab>
+        <p><lb/>L'histoire nous offre à chaque pas les preuves de ce<lb/>commerce secret de l’intelligence des héros vivans avec<lb/>la poussière des héros qui ne sont plus. Alexandre-le¬<lb/>Grand, pendant son séjour à Babylonne, se fit ouvrir le<lb/>tombeau de Ninus, et resta long-temps enfermé dans ce<lb/>sépulcre du plus puissant monarque de la terre. Alaric,<lb/>roi des Goths, lors du sac de Rome, visita la sépulture<lb/>des Scipion. A peine maître de Constantinople, Maho¬<lb/>met Il se fait conduire au mausolée de Bélisaire, et or<lb/>donne que ce funèbre édifice soit restauré aux dépens de<lb/>son trésor particulier. Enfin, l’antiquité, le moyen-âge<lb/>les temps modernes nous montrent de nombreux<lb/>exemples de cette instinctive vénération des conquérans<lb/>pour les cendres de leurs devanciers, soit qu’ils dorment<lb/>dans des linceuls de soie, soit qu'ils reposent dans des ar-</p>
+        <p><lb/>Comment un héros, un législateur, un conquérant,<lb/>Napoléon enfin, qui sut réunir en lui les talens militaires<lb/>d'Alexandre et de César, la sagesse de Solon et de Justi-<lb/>à cette sainte curiosité qui poussa les fondateurs d’em<lb/>guerrier qui avait dompté tant de peuples, précipité du<lb/>trône tant de races royales, n’aurait-il pas tenté de déro¬<lb/>ber à la nuit des tombeaux quelques-unes de ces pensées<lb/>gigantesques qui fermentent dans la tête des grands hom¬<lb/>mes? Aussi Napoléon ne manqua-t-il pas à cet invinci¬<lb/>ble entraînement d'une ame créée pour dominer; et<lb/>général et empereur, il consulta avec un religieux res<lb/>pect les tombes où étaient relégués les épées et les scep-<lb/>tres des maîtres de l’univers. Qui pourrait dire ce que<lb/>l'Europe apportèrent de changemens et de modifications<lb/>à ses idées premières? Qui sait si cette visite an tombeau<lb/>des Pharaons ne lui inspira pas la résolution de réinté¬<lb/>grer un jour Clovis, Philippe-Auguste, Louis XII, Fran¬<lb/>çois Ier, Henri IV et Louis XIV, dans leurs sépulcres de<lb/>marbre ? N’est-ce pas sur cette même terre d’Egypte, où<lb/>nos ancêtres avaient versé leur sang pour le triomphe de<lb/>la croix, que Bonaparte sentit qu’il était appelé à conti¬<lb/>nuer l'œuvre commencée par les croisades, c’est-à-dire<lb/>à émanciper les peuples par l’épée, comme Jésus-Christ</p>
+        <p><lb/>Et à Aix-la-Chapelle, lorsqu’il fit retentir du bruit de<lb/>ses éperons les voûtes du sépulcre de Charlemagne, ne<lb/>construisit-il pas dans sa pensée cet empire gigantesque<lb/>qui, comme celui de Charlemagne, devait s'appuyer d'ur<lb/>côté aux Alpes et aux Pyrénées, et de l'autre à l'Océan</p>
+        <p><lb/>Le roi de Prusse, après la campagne de 1806, se trou¬<lb/>vait sans armée et sans couronne. Napoléon, dans la pre-<lb/>mière effervescence de sa colère, voulait que la Prusse<lb/>fût effacée de la carte d’Europe; mais il arrive à Post-<lb/>dam, il visite le caveau où repose la dépouille mortelle<lb/>du grand Frédéric, de ce roi-capitaine qui sut agrandir<lb/>ses Etats autant par ses victoires que par sa savante po<lb/>quo ces mois de Prusse, Napoléon sené</p>
+      </div>
+      <div type="article-continued" ana="#zabanshenas_fr_0.6">
+        <pb facs="0002.xml"/>
+        <p rend="labelled"><lb/>ciété philharmonique, une distribution de prix sera<lb/>faite par M. le prefet, aux élèves de l'Ecole spéciale<lb/>de dessin, peinture, sculpture et architecture de Dijon.</p>
+        <p rend="labelled"><lb/>– A l’avenir, la musique du 67^e, qui ne doit nulle¬<lb/>ment nous quitter, comme l'ont annoncé les journaux<lb/>de Saône-et-Loire, se fera entendre, au rond-point de<lb/>l'avenue du Parc, le mercredi et le samedi, à 6 heures</p>
+        <p rend="labelled"><lb/>— La nommée Anne Plet, domestique, accouchée<lb/>depuis 24 heures, ayant voulu sortir de son domicile<lb/>dans la nuit du 25 au 26, est morte subitement, rue</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>— Le 26 août, à dix heures, le sieur Adolphe Lhu¬<lb/><lb/>rier, tailleur, âgé de 18 ans, s’est tiré un coup de<lb/>pistolet au cœur, dans les fossés du Château; la mort</p>
+        <p rend="labelled"><lb/>— Nous n'avons pas fini de rapporter tous les désas-<lb/>tres causés dans notre département par l'orage du 19,<lb/>dont nous avons déjà si souvent parlé. A Missery<lb/>canton de Pouilly, les vignes, qui promettaient une<lb/>assez bonne récolte, ont été saccagées par la grèle.<lb/>Les autres récoltes ont également été compromises.</p>
+        <p><lb/>A Commarin, le tonnerre est tombé sur un trou-<lb/>peau de moutons appartenant à M. Simon, maire, et<lb/>qui, au moment de l’orage, se trouvait sur la monta¬<lb/>gne. Le berger, Pierre Brigant, âgé de 15 ans, et une<lb/>vingtaine de moutons, ont été atteints par le fluide<lb/>électrique, et sont restés un certain temps comme ina¬<lb/>nimés. On n'a eu heureusement à déplorer que la perte</p>
+        <p rend="labelled"><lb/>—Dans le canton de Fontaine-Française, la récolte<lb/>des foins a été médiocre. Le prix des bonnes qualités<lb/>atteint 58 fr. les 1,000 kilogrammes. La récolte de<lb/>froment est assez abondante; mais la moisson a été<lb/>contrariée par le temps. Les blés vieux se vendent à<lb/>raison de 30 fr. les 200 kilogrammes, et les nouveaux<lb/>24 fr. L’avoine est très-abondante et se livre à 1 fr.<lb/>Ne double décalitre. Les vignes promettent beaucoup.</p>
+        <p rend="labelled"><lb/>-Les moissons, dans le canton de Mirebeau, ont<lb/>aussi été contrariées par les pluies. Cependant elles<lb/>donnent plus qu’on n’avait espéré; mais les blés nou¬<lb/>veaux sont inferieurs à ceux de l'année dernière.<lb/>Ceux-ci valent de 1f. 50 c. à 4 f. 60 le double décalitre;<lb/>les autres se vendent t fr. de moins. La paille vaut<lb/>de 24 à 28 fr. les 500 kilogrammes. On a récolté une<lb/>grande quantité d’avoine; mais une partie est de<lb/>mauvaise qualité. Le prix est de 1 fr. à 1 fr. 10 c. le<lb/>double decalitre. Les prairies artificielles ont peu<lb/>donné; ce qui fait que les foins se maintiendront,<lb/>dans ces contrées, à un prix assez élevé, de 60 à 70 f.<lb/>les 1,000 kilogrammes. Ils sont, du reste, abondans;<lb/>mais, sur quelques points, ils ont été endommagés par<lb/>la pluie. Les vignes, peu chargees de raisins, sont en<lb/>retard. On ne compte que sur une récolte de mauvai¬<lb/></p>
+        <p rend="labelled"><lb/>-On nous écrit de Nuits que le raisin commence<lb/>à peine à varier. Cependant l'espoir d'obtenir une<lb/>bonne récolte ne s’évanouirait pas si le temps se main¬</p>
+        <p><lb/>On prétend, dans les environs de Nuits, que les ré¬<lb/>coltes en grains ont donné un tiers de moins que l'an¬<lb/>née dernière; voici la mercuriale du marché de Nuits<lb/>du 25 courant : Froment vieux, 4 fr. 35 c.; froment<lb/>nouveau, 4 fr. 10 c : conceau, 3 fr. 50 c.; seigle, 2 fr.<lb/>55 c.; orge, 2 fr. 55 c.; maïs, 2 fr. 15 c.; avoine, 1 fr.</p>
+        <p><lb/>Le foin se ve de 30 à 33 fr. les 500 kilogrammes,</p>
+        <p rend="labelled"><lb/>— La 13^e session du congrès scientifique de Fran¬<lb/>ce, qui s’ouvrira à Reims le 1^er septembre prochain,<lb/>paralt devoir être très-brillante. Un grand nombre<lb/>de notabilités scientifiques, nationales et étrangères,<lb/>ont répondu à l'appel du comite d'organisation que</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>-Voici les résolutions adoptées par le conseil d’ar¬<lb/>rondissement de Lyon sur l’application de la nou¬</p>
+        <p rend="labelled"><lb/>« Le conseil émet le vœu que le classement des pa<lb/>tentes ne soit pas admis d'une manière uniforme pour<lb/>tous les départemens, mais soit accommodé aux divers<lb/><lb/>genres d'industries qui s’exercent dans chacun d'eux;<lb/>que les associés dans les maisons de commerce soient<lb/>déchargés de tout ou partie du demi-droit fixe dont<lb/>les grève la nouvelle loi ; que le droit proportionnel<lb/>sur la valeur réelle des locations soit réduit au tren¬<lb/>tième, quarantième, soixantième de cette valeur<lb/>suivant la classification des patentes; enfin, et avec<lb/>la plus vive instance, que le droit proportionnel ne<lb/>frappe plus sur le logement et l’habitation de la per¬<lb/>sonne et de la famille du marchand ou négociant,<lb/>mais soit restreint aux locaux où s’exerce son indus¬<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.7"><lb/>manche soir par un incedie sur lequel les journaux</p>
+        <p rend="labelled"><lb/>d’artifice tiré d’un pensionnat, à Loyasse, est venue<lb/>tomber sur des bateaux chargés de foin et qui étaient</p>
+        <p rend="labelled"><lb/>muniqua à un second bateau de foin, et les flammes<lb/>de ce double brasier s’élevèrent à une hauteur ef¬<lb/>frayante, menaçant d’enflammer d’autres barques<lb/>également chargées. Pendant que l’un des deux ba¬<lb/>teaux, solidement attachés, brûlait en place, soit que<lb/>les cordes de l'autre aient été promptement consu-<lb/>mées, soit qu'elles aient été coupées imprudemment,<lb/>le voilà s'en allant à la dérive, promenant sur la<lb/>Saône son immense brasier, saus qu’il fût possible d’en<lb/>approcher, soit pour l'attacher avec des chaînes, soit<lb/>pour y jeter de l’eau. Il était à craindre que les nom¬<lb/>breuses barques amarrées sur les rives ne fussent in¬<lb/>cendiées, et que les bateaux à vapeur qui stationnent<lb/>sur la longue ligne du port de la Chana ne fussent en¬<lb/>flammés; l'effroi était général, et des voix faisaient<lb/>entendre le long des rives ce cri terrible: « Voilà le<lb/><lb/>feu ! préservez vos bateaux ! » Partout, sur les quais<lb/>où stationnent les bateaux à laver, les bateaux de<lb/>charbon, les bachots de la pêcherie, l'angoisse était à</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>« Enfin le feu passa, et ici commença le spectacle le<lb/>plus étrange qui se puisse voir. Le bateau enflammé,<lb/>qui avait passé sous les ponts en fil de fer sans leur<lb/>causer de dommage, arriva, poussé par le courant,<lb/>sur l'arche marinière du pont de Nemours; il y fut<lb/>arrêté par les échafaudages et par plusieurs autres<lb/>bateaux chargés de pièces de bois provenant de la<lb/>charpente qui avait servi à construire la voûte, et<lb/>qu'on commençait à enlever. Le feu. activé par le<lb/>violent courant d'air qui existe sous l’arche, se com-<lb/>muniqua rapidement à tous ces matériaux inflamma<lb/>bles, et forma bientôt sous les cintres une horrible<lb/>fournaise contre laquelle tous les effors devaient res¬<lb/>ter impuissans et dont les flammèches étaient jetées<lb/>au-dessus des maisons placées sur la rive orientale du</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>Pierre fut évacué et interdit. Les grilles du pont de la<lb/>Préfecture furent fermées, afin que la foule ne s’y pré¬<lb/>cipitât pas: ce qui aurait pu amener une catastrophe</p>
+        <p rend="labelled"><lb/>Quant au foyer de l'incendie, on comprit qu’il n'y<lb/>avait rien à faire contre sa violence, et l'on s'occupa<lb/>de protèger avec les pompes les maisons établies sur<lb/>le vieux pont ainsi que les bateaux amarrés au port</p>
+        <p rend="labelled"><lb/>causait ce déplorable sinistre, on ne saurait rendre<lb/>l’effet, pendant une nuit sombre, au milieu d’un large<lb/>fleuve, de ce violent incendie, prolongeant ses reflets<lb/>ardens sur les flots et éclairant les deux rives de ses<lb/>lueurs; cette viellle arche du Pont-de-Pierre vomis¬<lb/>sant des flammes, ces pièces de bois enflammées, tom¬<lb/>bant dans l’eau avec fracas et ne s’éteignant qu'à une</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.2">
+        <ab><lb/>Ancien él<lb/>pitaine au corps du génie militair</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>indice de la dissolution. Nous croyons que ce ser<lb/>et, en les nommant, le cabinet n'a eu pour but que</p>
+      </div>
+    </body>
+  </text>
+</TEI>

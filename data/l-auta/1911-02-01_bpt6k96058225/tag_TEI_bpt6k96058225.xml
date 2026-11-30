@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k96058225</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1911-02-01">1911</date>
+          <idno type="ARK">bpt6k96058225</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k96058225</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pap_0.9"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>O Toulouso! Ciutat Maïralo</fw>
+        <fw type="runningTitle"><lb/>SIESIÈMO ANNADO. — No 21</fw>
+        <dateline><lb/>FÉVRIER-MARS 1911</dateline>
+        <p rend="heading" ana="#zabanshenas_pap_0.9"><milestone unit="column" n="2"/><lb/>Que bufo un cop eado mes<lb/></p>
+        <ab><milestone unit="column" n="3"/><lb/>SECRÉTAIRE DE LA RÉDACTION:<lb/>RAMOUN de la BOLHO<lb/>ADMINISTRATEUR<lb/>PauI ROUCOLLE</ab>
+        <ab ana="#zabanshenas_frp_0.6"><milestone unit="column" n="1"/><lb/>ADRESSER CE QUI CONCERNE<lb/>D'Auta, la Socièté et le Musée<lb/>au Président, 3, rue Lapeyrouse</ab>
+        <ab><lb/>ORGANE DE LA SOCIÉTÉ<lb/>Les Toulousains de Toulouse</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <ab><lb/>Samedi, 29 avril (exceptionnellement).</ab>
+        <ab type="head"><lb/>MEMENTO</ab>
+        <p rend="styled"><lb/>Les réunions générales de la Socièté ont lieu<lb/>le troisième samedi de chaque mois, à l'an-<lb/>cienne Faculté des Lettres, rue de Rémusat, à<lb/>huit heures et demie.</p>
+        <p><lb/>Prochaines réunions:</p>
+        <p rend="styled"><lb/>Samedi, 18 mars.</p>
+        <p rend="styled"><lb/>Samedi, 20 mai.</p>
+        <p rend="styled" ana="#zabanshenas_fr_0.8"><lb/>Le musée des Toutousains de Toulouse (ca-<lb/>serne de la Mission) est ouvert le deuxième<lb/>dimanche de chague mois, de 10 heures à midi.<lb/>La réunion du Conseil d'Administration auva<lb/>lieu, désormais, le premier dimanche de chaque<lb/>mois, à l'heure habituelle.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>PÊTE DES TOULOUSAINS DE TOULOUSE</head>
+        <p><lb/>Ls fête annuelle de la Société est fixée au<lb/>samedi 25 mars. Elle aura lieu à l'Hôtel de<lb/>l'Europe, à neuf heures du soir.</p>
+        <p><lb/>La Commission des fêtes a jugé utile, afin<lb/>d'épargner les ressources de la Société et de<lb/>donner un caractère plus local à la soirée, de<lb/>faire appel au concours de M. Marius Léger,<lb/>membre des Toulousains de Toulouse.</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>M. Léger, accompagné des artistes qu'il a su<lb/>grouper autour de lui, organisera gracieuse-<lb/>ment une séance de chanson populaire de Tou-<lb/>louse et du Midi.</p>
+        <p><lb/>Après le Concert, aura lieu la Sauterie habi-<lb/>tuelle.</p>
+        <p><lb/>Le lendémain, dimanche, à midi, à l'Hôtel<lb/>de l'Europe, le banquet annuel. Au dessert,<lb/>la Coupo santo, chant du Félibrige, sera chan-<lb/>tée par les convives.</p>
+        <p><lb/>Les cartes du banquet seront à la disposition<lb/>des sociétaires à la réunion du 18 mars, chez<lb/>M. Roucolle, 1, rue Clémence-Isaure, et chez<lb/>M. Rougé, 9, rue Jany.</p>
+        <p rend="labelled"><lb/>Erratum. — Un accident de mise en page a fait<lb/>disparaitre le nom de J. Ronjat dans la liste des<lb/>personnes qui ont adressé leurs condoléances à<lb/>Mme Bacquié-Fonade à l'occasion de la mort de son<lb/>mari. Nous tenons á nous excuser de ce fâcheux<lb/>lapsus auprès de notre excellent confrère, qui a écrit<lb/>sur Bacquié-Fonade l'émouvant et pittoresque article<lb/>dont nous parlons plus loin.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p rend="styled"><lb/>Par suite d'une erreur survenue dans l'expé-<lb/>dition, quelques membres de la Société n'ont<lb/>pas reçu le dornier numéro de l'Auta. L'Admi-<lb/>nistration du journal s'en excuse auprès d'eux<lb/>et les informe qu'elle tient à leur disposition ce<lb/>numéro, ainsi du reste, que les précédents pour<lb/>les adhérents qui désiveraient compléter leur<lb/>collection.</p>
+      </div>
+      <div type="article-multicol">
+        <p><lb/>Déclaration des Toulousains de Toulouse</p>
+        <p><lb/>La Société des Toulousains de Toulouse<lb/>peut-être définie une œuvre de patriotisme<lb/>local.</p>
+        <p><lb/>Alors que le patrimoine commun à tous<lb/>les Toulousains, patrimoine artistique, intel-<lb/>lectuel, moral, est chaque jeur appauvri par<lb/>diverses causes et chaque jour menacé de<lb/>nouveaux dangers, la Société des Toulou-<lb/>sains de Toulouse a été fondée pour conser-<lb/>ver et défendre ces biens collectifs, dont<lb/>nous ne sommes que les dépositaires, que<lb/>nous avons reçus de nos ancêtres et dont<lb/>nous devons transmettre á nos descendants<lb/>l’héritage non amoindri.</p>
+        <p><lb/>Dans toutes les grandes villes, il se crée<lb/>des sociétés de personnes originaires de<lb/>régions voisines ou éloignées ; à Toulouse,<lb/>par exemple, les Ariégeois, les originaires<lb/>du Quercy, du Lauraguais, des Hautes-<lb/>Pyrénées, et bien d'autres, sont groupés<lb/>pour défendre leurs intérêts communs.<lb/>Mais les intérêts des Toulousains d'origine,<lb/>ceux qui n'ont pas quitté leur ville natale,<lb/>qui y sont établis de père en fils et qui en<lb/>constituent la population autochtone, les<lb/>intérets des Toulousains de Toulouse, ne<lb/>sont-ils pas beaucoup plus importants et<lb/>n'ont-ils pas besoin d'être défendus?</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Parmi ces intérêts, il en est dont nous<lb/>avons assumé spécialement la charge, et<lb/>qui, d'ailleurs, intéressent avant tout les<lb/>vrais Toulousains : ce sont les richesses<lb/>architecturales et artistiques de Toulouse,<lb/><lb/>c'est son caractère propre, c'est sa langue,<lb/>ce sont ses traditions populaires.</p>
+        <p><lb/>Ces biens-là, un étranger, mème fixé à<lb/>Toulouse, ne peut les apprécier comme<lb/>nous. Ou s’il estime telle fenêtre gothique,<lb/>telle façade Renaissance, ce nomade peut<lb/>rêver de la démolir pour la reconstruire<lb/>chez lui. Ce qui ne fait nullement notre<lb/>affaire. Les Toulousains de Toulouse, comme<lb/>d'ailleurs les Parisiens de Paris et tous ceux<lb/><lb/>qu’anime un digne patriotisme municipal,<lb/>veulent conserver à leur place les œuvres<lb/>d'art et maintenir à leur ville la physionomie<lb/>qui lui est propre.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Cette ceuvre est, à l'heure actuelle, plus<lb/>nécessaire que jamais. Il était permis de<lb/>supposer le Vandalisme dompté par les<lb/>progrès de l'Histoire, de la Science et du<lb/>Goût et de croire bien close l'ère des des-<lb/>tructions. Mais nos administrations publi-<lb/>ques du XXe siècle n’ont rien appris et<lb/>paraissent vouloir rivaliser en barbarie avec<lb/>le siècle précédent. Cela est très grave pour<lb/>Toulouse, car, si l'on continue, que nous<lb/>restera-t-il de nos merveilles? Les Barbares<lb/>ne sont jamais las d'éventrer des quartiers,<lb/>de dénaturer les monuments: notre Capitole<lb/>a été détruit aux trois-quarts et défiguré<lb/>pour le reste ; Saint-Étienne va subir des<lb/>outrages analogues ; puis ce sera le Pont-<lb/>Neuf si nous n’y prenons garde. Une Ligue<lb/>des Toulousains de Toulouse peut seule<lb/>lutter efficacement; elle défendra son bien<lb/>comme jadis nos ancêtres le disputèrent<lb/>aux soldats de Simon de Montfort.</p>
+        <p><lb/>Lorsque notre regretté Bacquié-Fonade<lb/>réunit les premiers adhérents, il décida la<lb/><lb/>création d'un Musée Toulousain.</p>
+        <p><lb/>Ce Musée exprime, en effet, d'une façon<lb/>concrète le but que nous poursuivons ; il est<lb/>destiné à être l'image visible de notre œeuvre.<lb/>En effet, les caractères de la vie familière<lb/>disparaissent et l'uniformité s'établit dans<lb/>toutes les maisons; le mobilier, les façons<lb/>de se vêtir, les ustensiles de ménage, les<lb/>métiers : les mœurs domestiques, en un<lb/>mot, autrefois particulières à la Terro<lb/>moundino, issues du sol et nées des besoins<lb/>locaux, ne seront bientôt plus qu’un souve-<lb/>nir; elles sont déjà en partie abolies et<lb/>oubliées.</p>
+        <p><lb/>A l'exemple de Mistral, recueillant au<lb/>Museon Arlaten tout ce qui rappelle la vie<lb/>propre de la Provence, nous voulons, aux<lb/>Toulousains de Toulouse, sauver de la des-<lb/>truction les caractères originaux de Tou-</p>
+      </div>
+    </body>
+  </text>
+</TEI>

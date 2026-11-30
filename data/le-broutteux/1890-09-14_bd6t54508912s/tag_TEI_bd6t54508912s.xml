@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54508912s</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1890-09-14">1890</date>
+          <idno type="ARK">bd6t54508912s</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54508912s</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_bcl_0.9"><catDesc>Langue « bcl » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>DIMANCHE 14 SEPTEMBRE 1890.</fw>
+        <fw type="runningTitle"><lb/>Un Numéro: 10 Centimes.</fw>
+        <fw type="runningTitle"><lb/>Juméro 425. (9= Année)</fw>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/><lb/>BROU<lb/>ABONNEMENTS<lb/><lb/>ULES<lb/>psyables d'avance<lb/>Un a...... 6.00<lb/>6mois.... 3.00<lb/>Elranger, port en sus</ab>
+        <p rend="heading"><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="2"/><lb/>Jules WATTEEUW, vme Desurmont, 43.<lb/>livre au pri de trente huit patar la livre<lb/>envoiez par la voiture de Longevieille fils.</p>
+      </div>
+      <div type="article-continued">
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Reçue par Robert Fournié voiturié un<lb/>effet en conte pour la fin février 1774 de<lb/>163 au domicile chez Madame Fay ober-<lb/>giste à la Paternotte Amiens, païeur Noel<lb/>Thuillier.</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Et, juste in d'sous, au bas de l'pache.</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Est venu au monde Jean-Baptiste-Joseph<lb/>Desplanque le 30 de Janvier 1773 entre<lb/><lb/>douze et une heur amidy il a été batiszé<lb/>a quatre heur après midy le même jour.<lb/>Son paren Philippe-Joseph Dessauvage,<lb/>spn oncle et sa marren Marie-Elisabet<lb/>Desplanques, sa tante.</p>
+        <p><lb/>Tout cha, au mitan des bouchons, des<lb/>patars et de l’sayette.</p>
+        <p><lb/>Et v’la grand pèro, déhutant sus<lb/>l’grandmarché, qui vot arriver chés cars<lb/>qui s'crois tent et roul'tent sus des rails<lb/>de fer vin les rues, inter les votures,<lb/>conte les majons, comme si y étrottent<lb/>au mitan de l’campane, grand père<lb/>y s'rappelle que d’sin temps, pour aller<lb/>a Roubaix, in allot a pids pa l’quemin<lb/>du Tchœur Joïeux et qu’si y faulot<lb/>s’garer, ch’étot pou laichi passer les<lb/>orouettes, trinsportant a Roubaix,<lb/><lb/>l'sayette!</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Gare, gare, qu'in crie tout d'inne in<lb/>cœup.</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Grand pére y s’ertire pou li laichi<lb/>passer in homme qui tcheur sur inne<lb/>roue</p>
+        <p rend="labelled" ana="#swadesh-fr_pica-1241_0.6"><lb/>— Quo qu'ch'est? y dit.</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>— Cha, grand père, ch'est in véloci-<lb/>pete!</p>
+        <p><lb/>Ebé, ébé, tcheu monte, tcheu tchan-</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>Ah! si in d’chés vis Tourtchégnos d’y<lb/>achint ans ervenerot sus l’monte, y trot<lb/>perdu et n’sarot pus tcheu côté tourner<lb/>stète sus l'pavé.</ab>
+        <p rend="heading"><lb/>IN VOTURE!</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>Bon, v'la acore du nouveau, euch'teur,<lb/>accoutez:</p>
+        <p rend="styled"><lb/>Toujours le progrès.</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Un industriel de la Dordogne vient,<lb/>après de longues recherches, de trouver<lb/>une machine qui est appelée à causer une<lb/><lb/>meritable révolution dans les divers systè-<lb/>mes de locomotion connus jusqu'à ce jour.</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Cette machine consiste en une voiture à<lb/>trois roues qui sera mise en marche par<lb/>le poids seul du corps du conducteur assis<lb/>sur son siège et qui s’arrêtera dès que<lb/>celui ci se relèrera.</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Avec cette roiture, on n’aura plus les<lb/>annuis ni les dépenses d'un cheval, la fa¬<lb/>ligue du bicycle ou du tricicle; ons’asseoit<lb/>a la machine se met en route; on se lève,<lb/>erac, elle arrête.</p>
+        <p><lb/>Si jamais y n'd'arot in, vin l'temps<lb/>passé, qui arot prèdit qu’in allot faire<lb/><lb/>aller les votures inveuc sin.... derrière,<lb/>nous grands pères y arottent rit qu’les<lb/>pans d'leus longués capotes à boutons<lb/>dorésarottent volès par deseur leu tête.</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Je l'vos d'ichi, c'grand père, veyant<lb/>Passer comme l'èclair, l'train qui trans-</p>
+        <p><lb/>porte les voyageurs!</p>
+        <p><lb/>I wettrot autant inveuc s’bouque<lb/>qu'inveuc ses is, li, que d'sin temps, pou<lb/>sin d'aller à Paris, y faulot partir à<lb/>Lille d'pids et erjointe l'diligence rue<lb/>u Vieux Marché aux Moutons, à Mou</p>
+        <p rend="heading"><lb/>Pétry, cabarèti Au Messager d Paris.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.8"><lb/>Et la, s’infouir vin inne grande dili-<lb/>gence et rester deux jours pleins la d'vin,<lb/>pour arriver à Paris, tout molu, ploï in<lb/>deux.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Si qu’in dirot à grand père, qu'au<lb/>jour d’aujord’hu in y va in quatre heu-<lb/>res, y élevrot ses is et ses bras au Para-<lb/>dis.</p>
+        <p><lb/>D'sin temps, ch'etot inne affaire ex-<lb/>traordinaire d’aller à Paris, et gramint<lb/>peurdottent foque l’diligence tchan qui<lb/>leu faulot aller vin l'Santerre vinte des<lb/>bouchons d’laine, qui z’appelottent.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Y n’avot po des grossés babeines de<lb/>laine, savez, comme in fait euch’teur<lb/>vin les peignaches. Adan, in peignot à<lb/>l’main, et les traits d’sayette qui vudot-<lb/><lb/>tent du peine, ch’étot des bouchons.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Cha fait que l'Tourtchégno qui s'in<lb/>d’allot vinte de l'sayette vin l’Santerre,<lb/>peurdot l’voture a Lille, A l'Hôtel de<lb/>Normandie, rue de Paris, qu’in appelot<lb/>adan, rue des Malades.</p>
+        <p><lb/>Ah! si grand père verrot les gares de<lb/>marchandises et l’moyé d’transporter<lb/>tout cha, et l'facilité d'faire des affaires<lb/>inveuc l’télégraphe, ltélèphone et tous<lb/>les systèmes de lépoque.<lb/></p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Li qui faijot d'z'affaires pa Fvoturi<lb/>qui étot chargè d’payi, d’erchevoir,<lb/>d'livrer l'marchandise, d’faire l’commer-<lb/>Se beteu comme si ch’arot étè pour li,<lb/>vu que j'treufe ichi sur in vi liffe de<lb/>commerce de Tourco, in artique essin:</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Le 9 de may 1773, envoiez à Monsieur<lb/>François Lecat arbonnier une demy balle<lb/>de bouchon fin blanc pesant cinquante</p>
+      </div>
+      <div ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.9">
+        <pb facs="0002.xml"/>
+        <ab ana="#zabanshenas_frp_0.8"><milestone unit="column" n="1"/><lb/><lb/>Mon nom est Genevive!</ab>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>BROUETTE LOCALE</p>
+        <figure/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>L'SEIGNEUR.</p>
+        <p><lb/>Voilà mon manteau, créature.</p>
+        <p><lb/>In a perdu: In grand bouton d'manchet<lb/>in or.</p>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p><lb/>In a treuvé: d'pus l'semaine passée,<lb/>trousseau d'clefs au Pont d'Neuviller</p>
+        <p ana="#zabanshenas_wln_0.8"><lb/>Que l'bon Dieu vous béniche, bon<lb/>homme que vous êtes.</p>
+        <figure/>
+        <p rend="heading"><lb/>L'SEIGNEUR.</p>
+        <p><lb/>Femme, tu es sans habits, sans nour-<lb/>riture.</p>
+        <ab><lb/>Premier Grand Concert<lb/>L’ASSOCIATION SYMPHONIQU<lb/>Dans la Cour d'Honneur<lb/>de l'Hôtel-de-Ville</ab>
+        <p rend="heading"><lb/>VILLE DE TOURCOING</p>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p><lb/>Je mange des racheines et des z'her-<lb/>bes.</p>
+        <p rend="heading"><lb/>par</p>
+        <p rend="heading"><lb/>L'SEIGNEUR.</p>
+        <p rend="heading"><lb/>Samedi 27 Septembre, à 8 heures</p>
+        <p><lb/>Combien z'y a-t-il de temps que tu<lb/>habites cettre forêt?</p>
+        <p rend="heading"><lb/>offert à les Membres Honoraire</p>
+        <p rend="heading"><lb/>GENEVIEVE</p>
+        <p><lb/>On peut se faire inscrire, comme Men<lb/>bre Honoraire, chez M. Chantry, Trésorie.<lb/>rue Nationale, et chez M. Félix Soene<lb/>Grande-Place; 10 fr. pour unepersonnee<lb/>20 fr. pour une famille.</p>
+        <p><lb/>Il y a six ans trois mois et quatorze<lb/>jours.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <head ana="#zabanshenas_bcl_0.9"><lb/>Lyon, 12 Septembre 1890.</head>
+        <ab><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL<lb/>DE LA RROUETTE</ab>
+        <figure/>
+        <p rend="styled"><lb/>Agence à aques.</p>
+        <p rend="labelled"><lb/>DANS LE MONDE. — On annonce<lb/>une nouvelle manière de porter le deuil,<lb/>qui vient d'être inaugurée à Lyon. Au lieu<lb/>de ces longs voiles flottants, les femmes se<lb/>mettront la partie nasale en crêpe, le nez<lb/>sera noirci</p>
+        <p rend="styled"><lb/>Cette mode est-elle appelée à dépasser<lb/>les coteaux de Fourvières et de la Croix-<lb/>Rousse?</p>
+        <p rend="styled"><lb/>Question.</p>
+        <ab ana="#zabanshenas_wln_0.6"><lb/>COOKTEBOS.<lb/>gemint, y dit grand père, in wettant ses<lb/>sorlets a blouques.</ab>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Mais tout d’inne in cœup y erdrèche<lb/>s'tête, y vint d’attinte l'grose cloque au<lb/>clotchi St-Quertoffe.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Bing! bing! ill' fait l’cloque comme<lb/>si qu’in taperot sur inne marmite fin-<lb/>duel<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.8"><lb/>— Mais, ch'n'est pus nou belle grosse<lb/>cloque du temps passè, qui dit grand<lb/>père, fin désolé, quo qu'ch'est qu'ill'a<lb/>eu a passer?</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/>— Ebé, grand père, ill' est félée!</p>
+        <p rend="labelled"><lb/>— Félée! nou belle cloque, qu'in étot<lb/>si firs! nou belle cloque qui a tant sonné<lb/>les fêtes d'l'année : a l'messe St-Blaise,<lb/>a l'Saint-Quertoffe, a tous les grands<lb/>jours.</p>
+        <p><lb/>Nou belle cloque, qui d'pus 1686, a<lb/>assisté a tous nos malheurs et nos plai-<lb/>gis, qui a sonne l'alarme quand Tourco<lb/>a été invahi, désolé pa l’ennemi et l'in-<lb/>cendie. Quo, nou belle cloque ! y dit<lb/>grand père.</p>
+        <p><lb/>Et tout d'inne y disparaît pou li s'in<lb/>d’aller dire a l z'autes que l'grosse clo-<lb/>que ill'est cassée !</p>
+        <ab><lb/>JULES WATTEEUW.<lb/>res pour couvrir mon corps. Donnez¬<lb/>moi votre manteau afin que je ne soi-<lb/>che pas exposée toute nute à vos reg ards</ab>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <head><lb/>GENEVIEVEde BRABANT</head>
+        <head><lb/>au Théâte du Risquonstout</head>
+        <p rend="labelled"><lb/>(Suite).</p>
+        <ab type="head"><lb/>L'SEIGNEUR.</ab>
+        <p><lb/>Hola, les chiens, arrière... Es-tu z'une<lb/>créature chrétienne?</p>
+        <ab type="head"><lb/>GENEVIEVE.</ab>
+        <p><lb/>Je suis chrétienne; mais comme vous<lb/>le veyez, je n'ai que des feulles d'hayu-</p>
+        <p rend="heading"><lb/>L'SEIGNEUR</p>
+        <p><lb/>A qui est-ce c't'enfant?</p>
+        <p rend="heading"><lb/>GENEVIÈVE.</p>
+        <p><lb/>C'est mon fize !</p>
+        <lg>
+          <l><lb/>Quel est son père?</l>
+        </lg>
+        <p rend="heading"><lb/>L'SEIGNEUR</p>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p><lb/>Dieu le sait.</p>
+        <p rend="heading"><lb/>L'SEIGNEUR</p>
+        <lg>
+          <l><lb/>Comment est-tu venue z"ici?</l>
+        </lg>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p><lb/>Hélaze! hélaze ! (III braie).</p>
+        <p rend="heading"><lb/>L'SEIGNEUR</p>
+        <p><lb/>Comment que tu t'appelles?</p>
+        <p rend="heading"><lb/>GENEVIEVE.</p>
+        <p rend="heading"><lb/>TERTUS.</p>
+        <p><lb/>ne! grand Dieu ! serait-ce z'elle?</p>
+        <figure/>
+        <p rend="heading"><lb/>Avisse à l'z'amateurs de tirer inne bot</p>
+        <p><lb/>In grand assaut d’armes tra offert<lb/>l’professeur d’escrime ben connu, M. Lon<lb/>dan, l’5 d’octobe prochain, à 4 heures d<lb/>soir, au café Lecry, place Fosse-aux-Chén<lb/>à Roubaix.</p>
+        <p ana="#swadesh-fr_pica-1241_0.5 #zabanshenas_pica-1241_0.9"><lb/>Ch'est in assaut inter professeurs, civi<lb/>et militaires exerçants.</p>
+        <p><lb/>Tchi qui veut s'aligner, y peut faire<lb/>ponse jusqu’au 25 de septembe, à<lb/>Loridan, rue d’Lille, 164, à Roubaix.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <figure/>
+        <p><lb/>Toine y n’peut po comprinte q<lb/>qu'ch'est possibe d'accouter essin<lb/>d'acar.</p>
+        <p><lb/>Aussi, vin l'triache du qui est, y a<lb/>d’mandé inne paire de fos au chef tr<lb/>pouraller accouter au téléphone du bu<lb/>pour li savoir l'conte.</p>
+        <p><lb/>L'chet trieur tire in plan inveuc l'imple<lb/>et l'lind'main au matin, rrrig, dig, dig<lb/>ch’est ltéléphone qui marche.</p>
+        <p><lb/>Toine fait sinne au chef si y peut alle<lb/>acconter.<lb/>L'aute li dit qu'ouais, surtout fait ba</p>
+        <p><lb/><lb/>attintion à chin qu’in dit, pasqu’y n’<lb/>m'mette in erreur.</p>
+        <p><lb/>— Ouais, ouais, sot trintchille.<lb/>L'aute y tcheur ben rate, y crie: allo, al</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>et met les machins à ses orelles.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.7"><lb/>Yffait des drôles de mennes, savez</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>— Ebé, quo qu'in a dit, Toine?</p>
+        <ab><lb/>Ch'est drôle tout d’mème, les téléphe</ab>
+        <ab><lb/>(a ouivres).</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

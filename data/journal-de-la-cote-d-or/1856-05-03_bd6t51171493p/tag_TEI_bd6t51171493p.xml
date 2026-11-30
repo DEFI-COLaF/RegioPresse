@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171493p</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1856-05-03">1856</date>
+          <idno type="ARK">bd6t51171493p</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171493p</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div ana="#zabanshenas_fr_0.8">
+        <pb facs="0001.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>comte Orloff déclare que la Russie l'appuie aussi formel | occupés par leurs troupes. Il croit pouvoir assurer que le</ab>
+        <p rend="heading"><lb/> Teume Pontique, Littéraire, Commerciale et Industrielle,</p>
+        <p rend="heading"><lb/>PRIX DE L'ABONNEMENT?</p>
+        <ab ana="#zabanshenas_wln_0.8"><lb/>paraissant les mardis, jeudis Et sameDis.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <p rend="labelled"><lb/>'elee en </p>
+        <p><lb/>e un hommagé au souverain de l'hospitalité duquel<lb/>C'est dans cette première séance que les bases du proto-<lb/>cole signé à Vienne le ter février sont adoptées comme<lb/>préliminaires de paix, et que l'armistice est conclu jus¬<lb/>lo à la condition des chrétiens. Le cinquième point était</p>
+        <p><lb/>fadmission de la Turquie dans le concert curopéen, et<lb/>ur la condition des chrétiens. C'est dans cette séance<lb/>ue, les plénipotentiaires des puissances chrétiennes<lb/>arant exprimé le désir que le firman du sultan fût rap<lb/>tentiaire turc demande à en référer à son gouverne-</p>
+        <p><lb/>Russie n'aura aucun établissement naval ou militaire<lb/>dans les lles d'Aland. Une autre discussion s'engage sur<lb/>la question des forts russes de la côte orientale de la<lb/>mer Noire, discussion qui est surtout entre les repré¬<lb/>point est ajourné. La restitution de Kars par les russes<lb/>est convenue. Le comte Walewski rend hommage aux<lb/>dispositions conciliantes des plénipotentiaires russes,</p>
+        <p><lb/>commission générale sera nommée pour vérifier la<lb/>frontière de la Russie et de la Turquie en Asie, et faire<lb/>n rapport dans le délai de huit mois après la signature</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>La neutralisation de la mer Noire est arrètée sans<lb/>contestation. Des observations sont faites par lord Cla-<lb/>rendon au sujet de Nicolafeff. Le comte Orloff, tout en<lb/>maintenant que le principe de neutralisation ne peut<lb/>s'appliquer qu'au littoral, et non à l'intérieur, prend au<lb/>Dicolaïeff que la construction des navires de guerre sti-<lb/>pulés dans le traité. Les deux seuls bàtiments de guerre<lb/>qui restent à Nicolaïeffseront renvoyés dans la Baltique</p>
+        <p><lb/>engagements précédents à la mer d'Azoff, à tous les af-<lb/>fluents de la mer Noire et aux eaux qui en dépendent.<lb/>Dans la même séance on discute la libre navigation du</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>-<lb/>ière russe. C'est dans cette séance que le congrès de<lb/><lb/>inistre des affaires étrangères de France propose la<lb/>réunion de la Moldavie et de la Valachie en un seu<lb/>Etat, et le ministre des affaires étrangères d'Angleterre<lb/>'appuie en demandant qu'on ait égard aux vœux des<lb/>populations, « dont il est toujours bon, dit-il , de tenir<lb/>proposition, et il est appuyé par le plénipotentiaire au¬<lb/>de nouveau combattu par le plénipotentiaire d'Autri¬<lb/>réonion; M. de Cavour l'appuie également; enfin, l<lb/>qui, l'st ps antosise a snivr la discussion sur ce ter-</p>
+        <figure type="decoration"/>
+        <p><lb/>Walewski propose que la Prusse soit invitée à par¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>commission dans les principautés, et que, sur son ra<lb/>port, il sera conclu une convention à la suite de laquelle<lb/>le sultan promulguera la nouvelle organisation des</p>
+        <p><lb/>2et 2 mes sont rolatis a larédaction dutor</p>
+        <p><lb/>pose une nouvelle rédaction des articles relatifs à la<lb/>mention dans le traité du firman du sultan sur les chré¬<lb/>tiens. Sur les observations du comte Walewski et de<lb/>lord Clarendon, cette proposition est retirée. Dans cette<lb/>même séance on s'occupe des relations commerciales à<lb/>établir entre les puissances contractantes, la guerre<lb/>ayant annulé les conventions antérieures avec la Rus¬<lb/>sie. Lord Clarendon propose qu'en attendant le règle<lb/>ment des nouvelles relations on stipule le traitement<lb/>des nations les plus favorisées. Les plénipotentiaire<lb/>russes n'ayant pas d'instructions, la question est réser<lb/>vée. La mème question est soulevée pour les rapports<lb/>commerciaux avec la Turquie. Aali-Pacha attribue ton<lb/>les embarras des relations commerciales des puissance.<lb/>avec la Turquie aux priviléges mèmes que les Buropéen.<lb/>et la volonté du gouvernement turc. Le baron de Bour<lb/>queney reconnait que les capitulations s'appliquent<lb/>un état de choses qui sera modifié par le traité. En ré-<lb/>umé, le congrès reconnait la nécessité de reviser les<lb/>relations commerciales de la Porte avec les autres puis-<lb/>ances, ainsi que la position des étrangers résidant en<lb/>Turquie, et il exprime le vœu qu'une délibération s'ou<lb/>re sur ce sujet à Constantinople aussitôt après la pais<lb/>A propos de l'article relatif à la Servie, M. de Buol de<lb/>mande que les piénipotentiaires russes donnent des as¬<lb/>surances satisfaisantes sur les intentions de leur gouver¬<lb/>nement à l'égard du Montenegro. Les plénipotentiaires<lb/>russes répondent que, bien que ce sujet soiten dehors de<lb/>la discussion, ils n'hésitent pas à déclarer que leur gou<lb/>vernement n'a avec les Monténégrins que des rapports</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.9"><lb/>Le 26, le 27 et le 28 mars, rédaction des articles et de<lb/>la convention des détroits qui doit remplacer celle de</p>
+        <p rend="labelled"><lb/>que les plénipotentiaires se rendent aux Tuileries pour<lb/>informer l'empereur de la cloture de leurs travaux. Il<lb/>dit que cette démarche sera une respectueuse expres-<lb/>sion de reconnaissance pour la grande bonté et la gra¬<lb/>cieuse hospitalité que les plénipotentiaires ont toujours<lb/>trouvées auprès de S. M. I. Il ajoute qu'il est assuré d’a<lb/>de respect et de haute considération des plénipotentiai¬<lb/>res pour la personne de l'empereur Napoléon sera com<lb/>plétement approuvé par leurs souverains. Le congrès</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>la signature. On y a délibéré sur des points aussi im¬</p>
+        <p rend="labelled"><lb/>Le i avril, le comte Walewski déclare que l'intention<lb/>des alliés est d'évacuer le plustot possible les territoires<lb/>délibérations les plus importantes et où se mas n<lb/>étes, messieurs, de régénérer la ſelicité nationaler</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/><lb/><lb/>nom de départements, qui sont divisées elles-mèmes en districis,<lb/>cantons et municipalités ; c'est un arbre majestueux dont le<lb/>salutaire; préparons y le bonheur des génerations futures, et</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>est le premier moyen d'acquérir les lumières nécessires pour<lb/>bien concevoir toute la sublimité de notre constitution; mais<lb/>il importe beaucoup de connaitre en méme temps les princi¬<lb/>nière dont se pratiquent dans ces sortes de tribunaux, si mys-<lb/>térieux jadis sons l'ancien régime, l'application et l'exécution</p>
+        <p><lb/>toire et un procureur -général syndie chez lequel se réunissaient<lb/>les administrutcurs. Les Ephémerides rendent compte des déli-<lb/>bérations et des décisions. La collection de la bibliothèque</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>merides ont quelque anulogieavecle Mémoriat administratis dus¬<lb/>departement de la Côte-d'Or. qui paraissait en 1815, etqui prit<lb/>1821 le titre de Recueil des actes administratifs. La grande<lb/>différence de ces deux publications, c'est que la première<lb/>donnait qu'un abrégé des décrets et des circalaires, tandis<lb/><lb/>ne l'autre les donne en entier et qu'elle est officielle pour le</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>tion de la biblithieque finet u7 septembre 1797. Ce journl</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p rend="styled"><lb/>des décrets de l'acsemblée nationate (imprimerie de C</p>
+        <p><lb/>ant la révolution et des changements que la révolution a dus<lb/>1189, organisa l'Administration du département, et colui du 14<lb/>ent les élus généraux nommés par les Btats et chargés des af-<lb/>⟦faires pendant l'espace de temps qui s'écoulait entre deux con-</p>
+        <p><lb/>ire sur toutes les mazinationsette emancipution du peupte,<lb/>suite des événements, de se gouverner avec des lois toutes</p>
+        <p><lb/>Finstuive les munieipulies ou roprotuiant les deerets de</p>
+        <p rend="labelled"><lb/>ex dépurtements vosins une analyso de ee de <lb/>même aux départements voisins une unalyse de celles de vos<lb/>territoire russe sera évacué avant six mois, et que les al-<lb/>liés quitteront dans le mềme délai le territoiré ture. Les<lb/>dans le mème désir; que, les principautés étant beaueo<lb/>plus faciles à évacuer que la Crimée, elle aura fini ávant</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <p><lb/>les conversations qui ont si lésitimementet si xivement<lb/>remué l'opinion. C'est ce jour-là qu'il a été question<lb/>Pitalie et des Italiens. Le protocole 22 de la séance du<lb/>suite M. Walewski a demandé que les plénipotentiaires.<lb/>avant de se séparer, échangeassent leurs idées sur diffé-<lb/>rents sujets qui réclament des solutions. Dans cette<lb/>séance, M. Walewski soulève les questions de la Grèce,<lb/>du Saint-Siège, de Naples et de Belgique. À propos de<lb/>la presse en Belgique, le comte Walewski dit que si les<lb/>représentants des grandes puissances exprimaient, en<lb/>le gouvernement belge serait sans doute plus à mème de<lb/>mettre un terme à un état de choses qui ne peut ma<lb/>guer d'engendrer tôt on tard des dangers pour la Be-<lb/><lb/>resse est une institution fondamentale, il ne pourrait<lb/>d'un autre pays. Le comte de Buol, pour l'Autriche, dit<lb/>e russe prendra volontiers part aux mesures qui seraien<lb/><lb/>n'entre dans la discussion d'aucun des sujets sur les-</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>a donné lieu depuis quinze jours aux commentaires<lb/><lb/>de toute nature des journaux français et étrangers<lb/>projet est adopté dans la séance du la avril (protocole<lb/>tocole n^o 21). Le 16 avril, le comte Orloff propose à s<lb/>ments du congrès pour la manière dont il a dirigé ses</p>
+        <p><lb/>c'est maintenant l'Angleterre qui est le point de mire<lb/>des observateurs politiques. En France, nous somme<lb/>dans les délices de la paix ; nous relisons le traité du<lb/>50 mars, nous relisons les protocoles, et nons nous<lb/>écrions : Tout est pour le mieux dans le meilleur de<lb/>mondes possibles. La bourse prend son élan; nous al-<lb/>lons bientot savourer les conséquences de la situation<lb/>nouvelle qui nous est faite; les entreprises commercia<lb/>les et industrielles ne peuvent manquer de recevoir un<lb/>développement inoui. Mais en Angleterre, le gouverne<lb/>ment de lord Palmerston n'est pas dans une position<lb/>Lord Derby et ses amis font mine de vouloir escalader<lb/>le pouvoir; mais lord Palmerston n'est pas homme<lb/>uitter la position sans combat. Voici, en effet, ce que</p>
+        <p rend="labelled"><lb/>Palmerston, l'honorable vicomte a parte pendant plus<lb/>de trois quarts d'heure, invitant le parti libéral à unir<lb/>ses forces pour tenir téte à l'opposition. Sa Seigneurie<lb/>a été jusqu'à faire entrevoir la menace d'une dissolu¬<lb/>tion du parlement pour le cas où cette union ne pour-<lb/>Sait point s'opérer. Tous les moyens seront employé,,</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <ab><milestone unit="column" n="3"/><lb/>n'offre auenu intérêt; je ne le cite que pour mémoire<lb/>correspondance de littérature, de jurisprudence, de comon<lb/>politique pour le département de la Côte d'Or. à Dijon</ab>
+        <p><lb/>Le prospectus de cette ſcuille, dont il n'a paru que trois nu-</p>
+        <p><lb/>cons le nom de IHermite Paut, chercha à détourner l'impri¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>Je vais citer quelques lignes du prospectus et la lettre de</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>les lois et la jurispradence, la politique et la morale, le com¬<lb/>merce et les arts. C'est un canal par le quel se communique</p>
+        <p><lb/>cueilfir des roses au miliou des jurdins les plus utiles, et la</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>donne d'asse bons conseils aux jounalistes, et peut detour-</p>
+        <p rend="labelled"><lb/>sez vons bien la difficulté de colte entrepriso? Uue fenitie pé¬<lb/>riodique est un mets qu'il faut préparer au goût de chacun, et<lb/>le meilleur faiseur n'oserait pas se vauter de reussir comple¬</p>
+        <p><lb/>e</p>
+      </div>
+    </body>
+  </text>
+</TEI>

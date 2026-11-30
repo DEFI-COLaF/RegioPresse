@@ -1,0 +1,423 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Nouvielle Vaclette</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t545171817</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Nouvielle Vaclette : journal patoisant humoristique, non politique / avec la collaboration du Caveau lillois</title>
+          <publisher>[s. n.] (Lille)</publisher>
+          <date when="1927-02-26">1927</date>
+          <idno type="ARK">bd6t545171817</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t545171817</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>ANNÉE. — N° 104</fw>
+        <fw type="runningTitle"><lb/>0.28 LE NUMERO</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>L'abonnement se paie d'Avance</fw>
+        <dateline><lb/>Samedi 26 Février 1927.</dateline>
+        <ab><milestone unit="column" n="2"/><lb/>e Journal n'a qu'un but, distraire ses nombreux lecteurs sans faire de politique ni de personnalité. — Sa devise est “Bien faire et laicher dire”. — Il peut être<lb/>tont et par tous. — On s’y abonne, pour (13 Nos 3 fr.) ; (26, 6 fr.) ; (39, 9 fr.) ; (52, 12 fr.) à l'ami Gaston Herreng, Gérant, 49, rue Saint-Sauveur, à Lille, ou à tous<lb/>pres du Caveau Lillols. Paraît tous les samedis.</ab>
+        <figure/>
+        <ab><milestone unit="column" n="1"/><lb/>EC LA COLLABORATION DU</ab>
+        <ab><lb/>SiÈGE 49 RUE ST SAUVEUR</ab>
+        <p rend="styled"><milestone unit="column" n="3"/><lb/>GéRANT: HERREI</p>
+        <p rend="styled"><lb/>du9. - C.ch.p* 161.62.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.7">
+        <ab><lb/>ous m' connaichez?<lb/>Dins ch' cas cha s' peut, que i' répondos,<lb/>donne l' lanqu' au quien si j'm i r'connos.<lb/>Cha m'étonne d' vous, m'sieu Mimile.<lb/>Et alors, pou' coper court, quoich' qu'i n'i-a</ab>
+        <ab type="head"><lb/>ChRONIQUE d’ TARTAPRONNE</ab>
+        <p><lb/>a quéqu's jours, eun' affreuss' nouvielle s’<lb/>indot dins l' villache d' Tartapronne.<lb/>élia, eun' gin fort estimée dins sin voisi-<lb/>v'not, a l' suite de l' visite du facteur,<lb/>d'après les on-dit, d'et' trouvée rétindue<lb/>but sin long, su' l' pas de s' porte.</p>
+        <p><lb/>on d'i porter s’cours, eun' dijaine d' Tarta-<lb/>nneux et d' Tartapronneusses, l'intourottent<lb/>guant à qui mieux mieux su' l'dos (au figuré)<lb/>eull' malheureusse.</p>
+        <p><lb/>trouvant justemint dins les paraches je m'<lb/>n' l' lieu d' l'accidint et là, j' veyos cheull'<lb/>ide d' paysans, intourant l' paut' victime.<lb/>perde d' temps, j' m'impressos d' donner<lb/>toins à cheull' pauf' femme et j'avos l' plaisi,<lb/>quéqu's minutes, de l' vir rev'nir à elle.</p>
+        <p><lb/>Eh ben, bonn' femme, cha va mieux?</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Awi, mais... si je n' me tromp' point ch'est<lb/>Mimile de l' Vaclette, qu'elle ajoutot.</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>vous connos, l' pins' bien, vous n' me<lb/>ez point?</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>Mais si veyons, Délia? rapp'lez-vous bien.<lb/> mariée avé l' neveu à Zidore. l' cousin du<lb/>frère de l'sœur à Torine, l' biell' mère<lb/>dor qui li, est marié in s'cond's noces avé l<lb/>ine de l' biell' sœur à vou' mononque ? J<lb/>Parinte avec vous, savez.</p>
+        <p rend="labelled"><lb/>Ben, ch'est min filleu Lucien qu'l' vient<lb/>oyer eun' lette d' fair' part de l' mort de...<lb/>De qui?</p>
+        <p><lb/>Du Père Cent... Cha dot et un officier ou<lb/>anéral pasque, veyez m'sieu' Mimile i' n’i-a<lb/>d' noms su' ch' billet.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Et ch'est cha qui vous révolutionne à un<lb/>Dare!.</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>Tiens, pinsez, j'aros bien volu aller à l'in-<lb/>mint mais v'là, ch'est justemint l' semaine<lb/>dos payer min local et les voyach's coûtent</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Orss, yevant cheull' pauf Délia allot r'quer<lb/>m’impressos d' li expliquer chin qu’<lb/>ue l' Père Cent. Et qu' si sin capenoulle<lb/>avot invoyé cheull' faire-pari, ch'étot<lb/>fair' comprinte qu'un mandat d' dije ou<lb/>vingt françs, porrot l'aider à intierrer honne-<lb/>mint ses derniers 100 jours.<lb/></p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.9"><lb/>Après ch' l'explication Délia s'a ramisée et j<lb/>l'ai quittée in li promettant d' pourcacher su' m'<lb/>abre généalogique, l' lien d' parinté qui nous<lb/>unichot.</p>
+        <ab><lb/>Mimile.</ab>
+        <ab ana="#swadesh-fr_fr_0.8"><lb/>aison RAEITER<lb/>E. GEINAERT, Successeur<lb/>13, Rue de la Monnaie - LILLE</ab>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>étements pour Dames, Messieurs et Enfants<lb/><lb/>eutr ea 2l heures —:- Velours d'Amiens</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.8">
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>Machine à soulever de lourds fardeaux, et munie de</ab>
+        <ab type="head"><lb/>L' CHÈVRE</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Après avoir été puqu' tros mos sans ouvrache,<lb/>D'siré, l'garchon de l' grand' Félicité, qui, jus-<lb/>que là, n’avot été dins les boutiques qu’homme<lb/>de peines, étot parvenu, à forche de hautes pro-<lb/>tections, à ête imbauché, in qualité d' baudet<lb/>d' machons, au service d’un interpreneur de<lb/>Loos. Ch' métier n' demaindant point gramint<lb/>d'études, l'apprintissache avot été vit' fait, et<lb/>comme ch' garchon n' manque point d' corache,<lb/>sin piqueu' avot tell'mint confiance in li,<lb/>sachant qu'i' n'étot point un amusette, qu’i' li<lb/>saijot faire tout's les courses.</p>
+        <p><lb/>Ch'est ainsi qu' dernièr'mint, ayant à fair<lb/>monter, sur les murs d'eun' mason in construc<lb/>tion, des grosses pierr's blanqu’s, que tout 1,<lb/>personnel réuni n'arot mêm' point pu soul'ver,<lb/>ch'ti-chi app'lot D'siré et li dijot : — Garchon,<lb/>te vas aller trouver l' patron, et te li d'maind'ras<lb/>de m' part, si l' chévre (1) elle est disponible,<lb/>parc' qu'on nùn'a besoin ichi. Tas compris?</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.8"><lb/>— Awi, répond D’siré, et le v'là parti. Mais<lb/>in route, i' n’ cessot point d' répéter : — Queulle<lb/>idée qui li a pris à min piqueu' de fair' demain-<lb/>der eun' chêvre; quoich' qui va faire avec, cha<lb/>' me l' demainde?...</p>
+        <p><lb/>Arrivé à cheull' mason, l' première personne<lb/>qui s' présinte à li ch'étot l' femme du patron.</p>
+        <p rend="labelled"><lb/>Madaime, qui d’mainde D'siré, vodritt’s,<lb/>vous m' dire, s’i' vous plait, si Monsieur est là ?</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Non, qu’ell' répond, il vient justement de<lb/>sortir ; avez-vous quelque chose à lui demander,<lb/>qu'elle ajoute, je ferai la commission.</p>
+        <p rend="labelled"><lb/>- Awi, madaime, ch'est parc' que l' piqueu'<lb/>i' m'a invoyé pour savoir si qu'on arot pu prinde<lb/>eul... eul..</p>
+        <p><lb/>L' mot d'chèvre étant v'nu à li écapper, ch'<lb/>garchon s' dépéchot d'ajouter :</p>
+        <p rend="labelled"><lb/>- Ch'est l'piqueu', madaime, qui m'a invoyé<lb/>d'mainder vot maguette.</p>
+        <ab><lb/>Passe-Partout.</ab>
+        <p rend="labelled"><lb/>poulies au sommet.</p>
+        <ab><lb/>Frigo LEBOSSÉ<lb/>84, Rue Esquermoise - Tél. 31-34<lb/>LILLE -260, Rue Léon-Gambetta Tél. 18-12</ab>
+        <note ana="#swadesh-fr_fr_0.9">
+          <p rend="labelled"><lb/>30 à 40 0/0 d'eernomie sur tes cours de la viande fraiche.</p>
+        </note>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_nrm_0.6">
+        <head><lb/>LES DINTS DU MUTILÉ</head>
+        <p><lb/>Dimanch' passé, viers onze heures du matin.<lb/>les gins s' pourménant au marqué d' Wazemmes<lb/>(côté de l' rue Gambetta) étott'nt mis in hameur<lb/>par eun' bonn' farce faite par un mutilé à n'un<lb/>cam’lot. D'abord, acoutez bien, v'là l’histoire.</p>
+        <p><lb/>Un d' chés cam’lots d' Paname (comme on in<lb/>vot souvint l' Dimanche) étot installé su' l' terr'-<lb/>plein cité pus haut et faijot de l' réclame pour<lb/>eun' poudre dintifrice — soi-dijant extraordi-<lb/>naire — pour inl'ver l' tartre (n' point confondre<lb/>avé de l' tarte, savez) des dints et leu' donner<lb/>eun' blancheur et un éclat incomparables.<lb/>D'abord, vous n’êt's point sans avoir intindu,<lb/>enn' seul' fos dins vou' vie, des cam'lots du<lb/>Paname et vous avez certain’mint r'marqué<lb/><lb/>comm' mi qu' pour euss's vanter eun' séquoi et<lb/>Sair' du bonimint, i's sont là.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Or, tout in taijant s' réclame et in vantant les<lb/>qualités d' sin produit, min cam'lot avot r'mar-<lb/>qué — au premier rang des curieux — un brav'<lb/>mutilé d' la guerre ayant cune énorme cicatrice<lb/>au visache (eun' gueule cassée, quoi) et imputé<lb/>du bras gauche qui, in souriant fout in acoutant,<lb/>moutrot des dints un peu noires à s'n' idée.</p>
+        <p rend="labelled"><lb/>T'nez, qui dijot aux gins qui acoutott'nt<lb/>sin bonimint, v'là un brave qui a fait les tran¬<lb/><lb/>chées et qui a en les dints noirchies pa' les gaz.<lb/>Vous allez vir commint et pa' l' manière l' pus<lb/>simple j'opère pou' les faire r'dev'nir blanqu's<lb/>comme d' l'ivoire. Assis-te là, min comarate,<lb/>qui dijot alorsse au mutilé, in li avanchant <lb/><lb/>cayère qu'il avot près de l' table d'uch' que ses<lb/>boites à poudre étott'nt installées.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>L' mutilé, farceu dins lâme, s'avot assis fin<lb/>gracieus'mint à l'invit' du cam'lot et, pindant<lb/>que ch’ti-chi avot l' dos tourné pou' préparer<lb/>chin qui fallot pou' li nettyer ses dints, i' peur-<lb/>not sin moucho dins s' poche et faijot simblan.<lb/>de s' mouquer l' nez ; mais, in réalité, ch’étot<lb/>pou' laicher querre d’dins (sans qu' personne ni<lb/>se n’aperchot) sin râtelier complet. I' r’mettot<lb/>'tout dins l' poche d' sin veston et t'not s<lb/>bouqu' fermée comm' si rien n’étot.<lb/></p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>L' cam'’lot, pindant ch' temps-là, tout blaguant<lb/>toudis, il avot tout préparé : l' verr' d’iau, l' ser-<lb/>viette et cun' bofte d' poudre — queusie par un<lb/>gosse dins l' tas qui s' trouvot su' l' table<lb/>puis, s’approchant du mutilé, i' continuot in<lb/>s’adreschant aux curieux : « A ch’t' heure, mes<lb/>bons amis, vous allez vir in deux minut’s de</p>
+        <figure type="decoration"/>
+        <ab ana="#swadesh-fr_fr_0.8 #zabanshenas_fr_0.8"><lb/>Pour tout ce qui concerne la MIUSIQUE voyez<lb/>VERCRUYSSE &amp; DHONDT<lb/>139-141-143, Rue de Paris - LILLE<lb/>Téléphone 36-58</ab>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>P. BEUSCART<lb/>SES VOITURES D'ENEANTS<lb/>LILLE - 160, Rue Léon-Gambetta - LILLE</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>Réplique de Gosse</head>
+        <p><lb/>L'petit Tatafe in r'tard pou' l'école s' dépé-<lb/>chot l' puque qui pouvot et attrappant viv'mint<lb/>ses lifes et ses cahiers, courot... courot tout sin<lb/>pus vite et arrivé s' mettot à s' plache, non sans<lb/>avoir eu d' sin maite comm' punition six fos l'<lb/>verbe : J'arrife toudis in r'tard « comme l' can-<lb/>chon » à copier pou' l' lind'main. Après avoir<lb/>répété s' leçon, l' maite commandot d' préparer<lb/>les cahiers et porte-pleumes pour faire eun' dic-</p>
+        <p><lb/>L' petit Tatafe pernot sin pleumier et s'aper-<lb/>chevot qu' dins s' précipitation i' l'avot oblié à<lb/>s’ mason et s' trouvant bien en peine dijot<lb/>comme cha: « M'sieu, j' n'ai point min porte-</p>
+        <p rend="labelled"><lb/>— Eh ben ch'est du biau, s'écrie l' maite in<lb/>colère, un écolier sans porte-plume! Puis, li<lb/>ayant collé chinq mauvaisses notes, i' veut faire<lb/>eun' comparaison et li pose cheull' question :</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>— Que diriez-vous d'un soldat sans fusil ?</p>
+        <p><lb/>Ch' petit mariolle que rien n' déballe répond<lb/>comme cha d' but in blanc :</p>
+        <p rend="labelled"><lb/>— Eh ben, m'sieu, j' diros... j' diros... qu'</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.8"><lb/>Pour eun' si bonn' réponse, il a eu comme<lb/>récompinse un deuxième verbe à copier.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>V'là ch' que ch'est quand on est franc.<lb/>temps l'efficacité d' min produit sur des dints<lb/>noirchies pa' les gaz. Ch’est simple comm’ bon-</p>
+        <figure type="decoration"/>
+        <p><lb/>Là-d'sus, i' trimpot avé l' bout d' sin dogt un<lb/>coin de l' serviett' dins l' verr' d'iau, insuite i' l'<lb/>passot dins s' poudre et dijot au mutilé: «Allons-</p>
+        <p><lb/>L' mutilé ouvrot s' bouqu' tout' grande et min<lb/>cam’lot parisien, tout in cangeant d' couleur,<lb/>restot tell'mint hébété avé s'n attiral d'vant<lb/>cheull' bouqu’ sans dints qu' tout l' monde si<lb/>fichot à rire à vint' déboutonné, comme on dit.</p>
+        <p><lb/>Final'mint, i' s’écriot : « M...ince, alorsse,<lb/>cheull'-là n'est point trop mal juée » et laichant<lb/>tout in plan chinq minutes, i' s’in allot boire<lb/>eun' chope à l'estaminet d’in face, pindant qu'<lb/>tous les gins et l' mutilé riottent toudis comm'</p>
+        <p><lb/>In effet, cheull' farce-là n'étot point trop mal,<lb/>surtout à n’un parigot, énon, bonn’s gins ?</p>
+        <ab><milestone unit="column" n="1"/><lb/>Feuilleton de «L Nouvielle Vactette»</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.8">
+        <head><lb/>Les Tribulations d'un Hotelier</head>
+        <head><lb/>Comédie en 1 Acte, de ARSENE WARNIER</head>
+        <p><lb/>Allons, allons, acceptez, ou bien j' croirai qu'<lb/>vous êtes in colère sur mi... Donne du café,<lb/>Rosette, mi j' vas verser la goutte... (Ils boivent<lb/><lb/>café et genièvre) (à part) J' vas verser d' deux,<lb/><lb/>cha li f'ra oblier m'n' erreur (haut) buvez d'<lb/><lb/>deux, pindant ch' temps-là, j' vas faire vo'</p>
+        <p><lb/>Vous parlez d' faire min compte après m'avoir<lb/>fait perdre peut-ête pus d' deux chints francs d'<lb/>commissions ! Eh ben, ch’est cha, faites-le, et<lb/>allez d'mander à Négrier d' vous l' payer. Sur-<lb/>tout, faites attintion à sin sabre... T’nez, v’là<lb/>vo' clef (Anatole se sauve pendant que Casimir<lb/>ramasse la clef qu’il ira pendre au tableau).</p>
+        <p><lb/>Rappelle-le pour li offrir un p'tit cognac...</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.7">
+        <head ana="#swadesh-fr_fr_0.9"><lb/>Point la peine de s' déringer!</head>
+        <ab><lb/>Air: Min Jésus! (Desrousseaux)</ab>
+        <lg>
+          <l><lb/>Eun' fos d' puque on nous baloche !....</l>
+          <l><lb/>Electeurs, fait's-vous Raton...</l>
+          <l><lb/>On nous promet de l' bidoche,</l>
+          <l><lb/>Du «mazout » et du carbon,</l>
+          <l><lb/>Et cheull' pilul' qu'on nous dore,</l>
+          <l><lb/>Cheull' fos-chi pass'ra incore ;</l>
+          <l><lb/>L' blanc, ou l' rouche, ou l' tricolore,</l>
+          <l><lb/>Saitt'nt si bien nous arringer!</l>
+        </lg>
+        <lg>
+          <l><lb/>Pour nommer tous ches fumistes,</l>
+          <l><lb/>L'un comm' l'aut des arrivistes,</l>
+          <l><lb/>Point la pein' de s’ déringer! (bis)</l>
+        </lg>
+        <lg>
+          <l><lb/>Dins les cortèch's politiques.</l>
+          <l><lb/>Ch'est tous les gins pacifiques</l>
+          <l><lb/>Qui r'chott'nt l' puque d' z'horions !</l>
+          <l><lb/>On les cogne, on les bouscule,,</l>
+          <l><lb/>On les maltraite d' crapule;</l>
+          <l><lb/>N's agents les démantibulent</l>
+          <l><lb/>Pou' l's apprinte à circuler!</l>
+        </lg>
+        <lg>
+          <l><lb/>Pou' r'chevoir des copons d' briques,</l>
+          <l><lb/>Et bien souvint, mèm' des triques,</l>
+          <l><lb/>Point la pein' de s' déringer !'(bis)</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.7">
+          <l><lb/>Un fêtard, chez l' commissaire,</l>
+          <l><lb/>Ses doup's et s' montre in doublé.</l>
+          <l><lb/>A grands cris, i' d'mand' justice ;</l>
+          <l><lb/>Mais l' commissair' de police</l>
+          <l><lb/>« Salaud! fallot point y aller! »</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.9">
+          <l><lb/>S' plaindre, après eun' bambochade,</l>
+          <l><lb/>Pou' r'chevoir eun' ingueulade,</l>
+          <l><lb/>Point la pein' de s' déringer! (bis)</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.9">
+          <l><lb/>Viv' les plaisis du ménache !....</l>
+          <l><lb/>L' coin du fu, y a rien d' pus biau;</l>
+          <l><lb/>Mais quand on a eun' femm' mâche,</l>
+          <l><lb/>Alors, ch' n'est pus l' bon tuyau.</l>
+          <l><lb/>Eun' femm' qui veut ête l' maîte</l>
+          <l><lb/>A pus d'un tour dins s' musette ;</l>
+          <l><lb/>Ell' ne vivra, cheull' gripette,</l>
+          <l><lb/>Rien qu' pour vous faire inrager !</l>
+        </lg>
+        <lg>
+          <l><lb/>Plaquer-là s' femme in colère,</l>
+          <l><lb/>Pour s'in aller boire un verre,</l>
+          <l><lb/>Ch'est la pein' de s' déringer ! (bis)</l>
+        </lg>
+        <figure type="decoration"/>
+        <ab><lb/>BIJOUTERIE-HORLOGERIE<lb/>Daniel DEBRUVNE<lb/>ACHAT D'OR ET DARGENT</ab>
+        <p rend="heading"><lb/>T'avoueras qu’i y-a des canalles sur tierre.</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_wln_0.7"><lb/>Awi, i-a tout's sortes d' gins sur tierre : les<lb/>mariolles d’abord, les estampeux et les poires<lb/>insuite. Ti, te Pras toudis partie de l' trosièm<lb/></p>
+        <p><lb/>Parc' que te mets toudis les torts de tin côté.<lb/>M. Anatole n’a point raison de n' point t' payer,<lb/>ch'est intindu ; mais si te n' t'avos point trompé,<lb/>si te l' l'avos réveillé in temps et in heure, i<lb/>n'arot point pris ch' l'excuse pour f'invoyer</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Ch'est l' même ; te n' touch'ras point puque<lb/>d'un côté que d' l'aute ; cha fait qu' ch'est incore<lb/>cha d' perdu de t' faute. V’là un citoyen qui a bu<lb/>et maingé ichi, qui m'a sali eun' paire de draps,<lb/>un citoyen qu' t'as obligé d' boire gracieus’mint<lb/>du café et la goutte et qui t'invoie pus lon qu’au<lb/>diable au momint d' payer s' note. Et après cha<lb/>te diras que t' n’es point eun' poire. Surtout n'<lb/>raconte jamais cha à personne; on rirot d' ti.<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head ana="#zabanshenas_frp_0.6"><lb/>Les Dukoko ont trouvé un appartemint</head>
+        <head><lb/>UN PORTE-BONHEUR NOUVIAU GENRE</head>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>A ch reproche d' Batisse, Dédée li répliquot:</p>
+        <p rend="labelled"><lb/>- Hein ! quoi, te t' plainds pasque j'imbras<lb/>m’sieu Pitche? Mais à m' mote qu' ch'est d' mit<lb/>d'voir de l'ormercier d' m'avoir apporté ch' cat</p>
+        <p rend="labelled"><lb/>— Mais, Dédée, j' te répète qu' ch'est mi qu</p>
+        <p rend="labelled"><lb/>— Awi, mi, l't'a l'heure in allant querre u<lb/>lite d' vin, j'ai vu cheull' biête qu'ell' trannot<lb/>frod su' l'trottoir, alors je n' d'ai eu pitié et<lb/>sachant t' fair' plaisi, j' l'ai r'monté ichi.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>— Ah!'alors ch'est pus l' même, viens mig<lb/>p'tit Batisse, viens que j' te faiche eun' gros<lb/>babache. Gros jaloux va (i’s s’imbrass’tent) La<lb/>t'es contint à ch' t' heure? T'as eu t' part,<lb/>aussi, gros bébète va... A propos, les frites,</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>– Vu qu' té fais l' cuisine, fais cuire les bill<lb/>tecks de hiu pindant qu’ ti es.</p>
+        <p rend="labelled"><lb/>— Je n' les vos point. l's sont p'tête incore</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>– Ch'est cha, dis que j' sus sotte, ou biem.<lb/>que je l' s' ai maingés in route.</p>
+        <p rend="labelled"><lb/>- Harde moudre vot' çatte i' faire de ron-ro</p>
+        <p rend="labelled"><lb/>— Eh ben, l' cat i' mainge les bifftecks. Attind<lb/>l'ojeau j' vas printe min ramon et te vas m<lb/>payer : te vos Batisse tin fameu' porte-bonhes<lb/>ch'est un importe-viante. Tout dijant Déde<lb/>prinds s' brouche à balyer et fournaque in d'sou</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>— L' cat i' s' sauve. Arrêtez-le, crie Dédée <lb/>les deux hommes. Cheux-chi s' mette à<lb/>suite du cat et eun' vraie chasse qu’minche dins<lb/>les tros cambres. Rindu sauvache, l' cat, san<lb/>lacher l' bidoche, saute su' les meubles, rinvers<lb/>deux vases à fleurs, casse un globe, fait querr¬<lb/><lb/> lampe, infin un cri r'tinti.,</p>
+        <p rend="labelled"><lb/>— J' l'ai, je l' tiens. Ch'est Dédée qui crie,<lb/>couchée à plat vinte d' sous l' lit. S' sintant f'nu<lb/>l' cat se r'tourne et griffe l' main qui<lb/>libre. i saute à l' tiête d' Dédée, qui d' peut<lb/>s'évanouit. Batisse va à sin s’cours.</p>
+        <p rend="labelled"><lb/>Ze l'tenir l ch'est Pitche qui l'nant, jette<lb/>pa' l' piau du cou, ouvre l' cassis et l</p>
+        <p><lb/>Aidée d'Pitche, Batisse r'lève s' paur Dédéer</p>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="3"/><lb/>VÈTEMENTS POUR HOMMES, DAMES ET ENFANTS<lb/>MARCHAND Frères<lb/>37-39, Rue de Béthune - LILLE</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Rosette, vous abusez de m' bonté, si vous con-</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.8"><lb/>Te peux continuer à m'tutoyer va, cha n'fait<lb/>rien. Tâche seul'mint d'ête pus mariolle cun<lb/>aute fos, si te peux. J' m’in vas faire mes<lb/>missions: profite qu'i n'y a personne pour balye<lb/>tin richeau (Rosette sort par la cour).</p>
+        <p><lb/>On dirot un fait exprès! Quand i' dot arrive<lb/>eune algarate dins l' mason, i-a pour<lb/>qu’elle le sint: elle est là. Même mieux,<lb/>pire qu'un quien d' chasse qui fait l'ver l'gibie,<lb/>au point, que, quand je l' vos arriver,<lb/>demande toudis quoich qu'i' va m' querre su<lb/>dos. Et j'ai biau faire attintion,<lb/>point d' jour que j' n'aie des r'proches. Et<lb/>tant, quoiqu'elle me dij' tout cha,<lb/>bien tout d' même m' Rosette. Je l'l'aime peu<lb/>ête mieux comme cha qu’autermint. Si ell'na<lb/>dijot pus rien, eh ! ben j' croiros qu'ell' ne<lb/>pus attintion à mi, qu'elle pinse à un aute.<lb/>fait partie de m' n' existence d' l'intinte berton<lb/>ner car ch'est comme cha d’puis 20 ans qu'on <lb/>mariés. Infin, on n' se fait point. Ah<lb/>d' suite balyer min richeau ; l' l'à l'heure elle <lb/>r’venir et... (Rosette entre)<lb/>ransporte à l' cuisine. Là i' li bassine sin<lb/>che à l’iau fraiche. Pitche veyant un verre à<lb/>in d' vin d' su' l' table, fait boire Dédée qu'i'<lb/>ent à elle (sans s'aperchevoir que ch' verre<lb/>in ch'est ch'ti ùch' qu'il a fait saingné sin</p>
+        <pb facs="0003.xml"/>
+        <fw type="runningTitle"><lb/>COIN DES ANCIENS</fw>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Boivez moudre, c'est ça te faire de bien</l>
+          <l><lb/>Cha va mieux, Dédée, li dit s' n' homme.</l>
+          <l><lb/>Ah ! Ouais c'est mi ête mieux savez vous,</l>
+        </lg>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>uri in intindant s' femme parler comme<lb/>ne, Batisse l' fait répéter, n'in croyant point</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Te dis Dédée, m' petit' Dédée.<lb/>dire que ça allait de mieux savez-vous !</p>
+        <p><lb/>Ah! mon Dieu seingneur, m' femme ell'<lb/>ent maboule. Vite, vite m'sieu Pitche si' vous<lb/>vite, allez querre un méd'cin.</p>
+        <p><lb/>Z'y vas meynheer, z'y vas, et Pitche qui, li<lb/>Pus n' comprinds rien dins cheull' transfor-<lb/>jon d' parlache, sorte pour aller querre un<lb/>'ein, pindant qu' Batisse fait coucher Dédée.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>LUN' BONN' SURPRISE</head>
+        <lg>
+          <l><lb/> moins quat' mos, madaim' Faichouquette</l>
+          <l><lb/>pt souvint à s' fillett' Georgette ;</l>
+          <l><lb/>etit futé' d' inviron siept ans)</l>
+          <l><lb/>t'aim's si bien d' juer avé l's infants,</l>
+          <l><lb/>chés jours, on t'acat'ra un p'tit frère...»</l>
+          <l><lb/>qu' fos, Georgétte in imbrassant s' mère</l>
+          <l><lb/>ot : « Un frisé, manman, un biau... »</l>
+          <l><lb/>huit passé am’not du nouviau,</l>
+          <l><lb/>aim' Faichouquette ell' mettot au monde</l>
+          <l><lb/>garchon avecque eun' tièt' tout' ronde.</l>
+          <l><lb/>h' matin, pinsez queul évèn'mint</l>
+          <l><lb/>père allot réveiller tout duch'mint</l>
+          <l><lb/>eorgett' pou' li moutrer s'n héritance ;</l>
+          <l><lb/>cheull'-chi, in criant : «Queull' chance !..»</l>
+          <l><lb/>n bas d' sin lit et pus d' vingt fos,</l>
+          <l><lb/>ot su' sin nez, ses mains, ses dogts,</l>
+          <l><lb/>miau-né qui paraichot fin bénache.</l>
+          <l><lb/>, ch'est pasque t'as été bien sache,</l>
+          <l><lb/>jot sin pèr' tout rigolant.</l>
+          <l><lb/>acaté pour ti ch' biau p'tit infant</l>
+          <l><lb/>ppell' Jean. Mais v'là l' pus biau d' l'affaire,</l>
+          <l><lb/>qu' manman ne l' sait point. C'mmint qu'on va</l>
+          <l><lb/>mots, Georgett' busiot un moumint</l>
+          <l><lb/>quot tout bas, bien duchett'mint :</l>
+          <l><lb/>rien, papa, acout' bien à t'n orelle,</l>
+          <l><lb/>ller avant qu'ell' se révelle,</l>
+          <l><lb/>aeher à sin côté l' petit Jean</l>
+          <l><lb/>ra eun' bonn' surprisse à manman... »</l>
+        </lg>
+        <ab type="head"><lb/>PASQUILLETTE</ab>
+        <ab><lb/>Benoit Vanuxem.</ab>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>Sam'di prochain 5 Mars, réciamez</p>
+        <ab ana="#zabanshenas_nrm_0.9"><lb/>v̂te (ils boivent) et quoich' qu'i' y-a pour</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <ab ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="2"/><lb/>Bataille. — Partie d' cartes intre deux armées.<lb/>Borgne. — Ch'ti qui vot tout d'un bon œul.<lb/>Botte. — Cop d'épée in cuir qui inferme l'<lb/>pied et l' gampe.</ab>
+        <ab type="head"><lb/>p'tit dictionnaire de l' vacLette</ab>
+        <p rend="labelled"><lb/>Batarde. — Ecriture intre l'ronde et l’anglaise<lb/>dont on n' connot point l' père.</p>
+        <p rend="labelled"><lb/>Baton. — Long morciau d' bos rond qu’on s'<lb/>sert pou' l' jer dins les roues et qu’on donnot<lb/>dins l' temps à tout ch’ti qui étot maréchal ; on<lb/>l'app'lot alors : baton d' vieillesse.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8"><lb/>Batonnier. — Avocat qui fait des tours de</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>Baltu. – Lait qui a r'chu eun' trique.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>Bergère. — Large fauteuil qui soingne les</p>
+        <p rend="labelled"><lb/>Bière. — Boisson bien connue dins l' Nord<lb/>qu’on nous met d'dins quand on 'est mort.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>Bis. — Pain grisâtre qu’on jette à l' tiête d’un<lb/>canteux pour li dire eun' deuxièm' canchon.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Biscuit. — Pâtisserie in porcelaine qui après<lb/>avoir été cuite deux fos, imite l'grain du marbre<lb/>et sert à faire des postures.<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>Blague. — Mensonge dins l'quel on met du</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>Blaireau. – P'tit mammifère d' l'ordre des<lb/>carnassiers qui sert à savonner la barbe.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>Bleu. — Jeune soldat d' couleur azur.</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>Bleuel. — Garchon élevé à l'Hôpita Comtesse<lb/>et qu’on trouve dins les blés.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Boa.— Serpent qu’ les femmes mettent à</p>
+        <p rend="labelled"><lb/>Boucan. — Jeune de bouc.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Boudin. — Spirale de fil de fier rimpli d' sang<lb/>et d' graisse de pourcheau.</p>
+        <p rend="labelled"><lb/>Boudoir. — Indrot d'ùch' qu’on boude.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>Boulon. — Fleur point incore ouverte qui<lb/>sert à attacher les vestons, capotes, patalons,</p>
+        <p rend="labelled"><lb/>Boxe. — Ecurie ùch' que les qu'vas batillent<lb/>à cops d' poing.</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.8"><lb/>Brandon. — Flambeau d' palle avé l'quel on<lb/>sème l' discorte.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>Brave. — Homme corageux qui n' dot rien à</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.8"><lb/>Broche. – Parure montée sur eune épeinne<lb/>qu' les femmes mettent à leu' cou et qui sert à<lb/>faire rôtir l' viande.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>Broder. — Faire des dessins à eune histoire</p>
+        <p rend="labelled"><lb/>Buffel. — Armoire qu’on met dins les gares<lb/>et d'üch' qu’on vind à mainger.</p>
+        <figure type="decoration"/>
+        <ab ana="#swadesh-fr_fr_0.9"><lb/>AVIS AUX SOCIÉTES<lb/>L' NOUVIELLE VACLETTE<lb/>-- à vos Marchands - -<lb/>Casimir - Rosette<lb/>incore là avec tin ramon?<lb/>vas, n' bertonne point incore.<lb/>ne ichi va, j' vas l' faire mi-même (elle va<lb/>sortir et croise Louis Philippe à la porte)<lb/>ronsieur (elle sort).<lb/>LOUIS PHILIPPE<lb/>sieur Casimir donnez me eune chope!<lb/> faites comme mi P<lb/>vous ête agréable... faut jamais r'fuser</ab>
+        <p rend="heading"><lb/>A VENDRE</p>
+        <ab><lb/>BEAU THÉATRE COMPLET<lb/>S'adresser à l'Ami G. HERRENG, 49, r. St-Sauveur, Lille.</ab>
+        <p><lb/>J' viens vir si vous avez eune cambre garnie</p>
+        <p><lb/>Awi, je n' n'ai incore deux: j'ai l' liméro 8 au<lb/>premier dins ch' bâtimint et l' liméro 18 au 2e<lb/>dins l' quartier d' derrière. Ch' n'est point grand,<lb/>mais si vous êtes tout seu....</p>
+        <p rend="heading"><lb/>LOUIS PHILIPPE</p>
+        <p><lb/>J'sus tout seu, pou' l' momint, seul'mint m'<lb/>femme va v'nir me r'trouver t' l'à l'heure.</p>
+        <p><lb/>Vo' femmé, ch'est bien vo' femme ?</p>
+        <p rend="heading"><lb/>LOUIS PHILIPPE</p>
+        <p><lb/>Naturell'mint. Ah ! ch' n'est point ch' que<lb/>vous pinsez. Comme on est v'nu à Lille pour<lb/>affaires de famille, qu’on n' dot r'printe l' train<lb/>que d'main matin et qu’i' faut bien coucher<lb/>quéqu'part, j'ai pinsé tout d' suite à vo' mason<lb/><lb/>qui a l' réputation d'un hôtel sérieux et honnête,</p>
+        <p><lb/>J' vous r'mercie, Monsieur, commint?</p>
+        <ab><lb/>Arsène WARNIER.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.5">
+        <ab ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="3"/><lb/>Vous l'avez vu sur du papier.<lb/>(2) L' quai aux Bestiaux est située derrière l'abattoir.</ab>
+        <ab type="head"><lb/>LA BASSE-DEULE</ab>
+        <p rend="styled" ana="#zabanshenas_nrm_0.6"><lb/>A l velle du Mardi-Gras et alors que P Municipalite<lb/>a décidé pou ch' l'ainnée l' couverture d'eun' parlie<lb/>de P' Bass'-Deûle, nous donnons cheull canchon de<lb/>Julien Grimonprez cantée i'n'i-a près d'trine cinq</p>
+        <p><lb/>Duo en patois de Lille entre BATISSE, le rentier,<lb/>et MADELON, la verdurière du quai.</p>
+        <p rend="styled"><lb/>Musique de Bugène Grimonprez.</p>
+        <lg>
+          <l><lb/>Enen! Mad'lon dins l'voisinache,</l>
+          <l><lb/>Quoich qu'on dit d'neuf, quoich' qu'on dit </l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Vous savez qu'on couvre l' rivache</l>
+          <l><lb/>Et qu'on démolit ch' Maudit Ponl.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.8">
+          <l><lb/>On dijot cha du temps d'Esope</l>
+          <l><lb/>Et, aussi vrai qu' nous sommes brav' gins,</l>
+          <l><lb/>Si un biau jour l'iau r'devient prope</l>
+          <l><lb/>Avant qu'on n' couvre j' planqu'rai d'dins.</l>
+        </lg>
+        <ab type="head"><lb/>Refrain (ensemble)</ab>
+        <lg>
+          <l><lb/>Ah ! n' touchez point à nou Vieux-Lille,</l>
+          <l><lb/>Tout y est biau, tout y est bon,</l>
+          <l><lb/>Et laichez la Basse-Deûle tranquille</l>
+          <l><lb/>Laichez quer vous projet au fond (bis),</l>
+        </lg>
+        <lg>
+          <l><lb/>Ah ! v'nez imbélir nou' Vieux-Lille</l>
+          <l><lb/>Pus rien n’y tient, pus rien n'est bon</l>
+          <l><lb/>Couvrez l' Basse-Deûle habile, habile,</l>
+          <l><lb/>L' misèr du quartier est au fond (bis)</l>
+        </lg>
+        <lg ana="#zabanshenas_wln_0.7">
+          <l><lb/>On n' peut mêm pus chasser 'canare</l>
+          <l><lb/>  peur mèm pus chasser canara</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Alors on n'y frot pus la joute?</l>
+          <l><lb/>Mais nous arimes un biau boul'vard</l>
+          <l><lb/>Et puis l' bon air tout comme les riches,</l>
+          <l><lb/>On plant'ra d' s' abres tout du long.</l>
+        </lg>
+        <lg>
+          <l><lb/>9 repele meor chint mill'fos: no</l>
+        </lg>
+        <lg>
+          <l><lb/>J'ai laiché dir d'un jueu d'orgue,</l>
+          <l><lb/>Qui prétindot qu' par chés cang mints</l>
+          <l><lb/>Qu'on allot démolir la Morgue (1)</l>
+          <l><lb/>Tout in conservant l's ornemints.</l>
+        </lg>
+        <lg>
+          <l><lb/>De e monuminte,</l>
+          <l><lb/>oir un tel monumint..</l>
+        </lg>
+        <lg>
+          <l><lb/>Vir mett' eun' pioch' dins ch' l'édifice,</l>
+          <l><lb/>Pour tout l' quartier queu contint mint.</l>
+        </lg>
+        <lg ana="#zabanshenas_nrm_0.6">
+          <l><lb/>Absolumint comm' un Lazare</l>
+          <l><lb/>On f'ra ressuciter l' quartier</l>
+          <l><lb/>Puisqu’on dot nous bâtir eun' gare.</l>
+        </lg>
+        <lg>
+          <l><lb/>Uch' qu'aujord'hui on n'vot qu' des poules</l>
+          <l><lb/>Nous verrons là l' gar' à bestiaux (2)</l>
+          <l><lb/>Ch'est par là qu'arriv'ront les moules.</l>
+        </lg>
+        <lg ana="#swadesh-fr_fr_0.9">
+          <l><lb/>Viendra t'i aussi des maquereaux?</l>
+        </lg>
+        <lg>
+          <l><lb/>J' cros qu' vous volez m'in fair' accroire</l>
+          <l><lb/>Avec vos améliorations</l>
+          <l><lb/>Viendra là planter ses héons.</l>
+        </lg>
+        <lg>
+          <l><lb/>Acoutez donc. Vlà l' pus superbe.</l>
+          <l><lb/>On nous f'ra aussi un gardin (3)</l>
+          <l><lb/>Batijé du biau nom d' Faidherbe.</l>
+          <l><lb/>Nom qui Prot meûrir du rogin.</l>
+        </lg>
+        <p rend="labelled"><lb/>(1) La Morgue étot, de ch' temps la, su' l' plache de la<lb/>Grue, intre la Grue et l' Pont Maudit.</p>
+        <p rend="labelled"><lb/>(3) Sur P'ancienne plache de la Grue, ch' gardin,<lb/>aujord'hui imbielli ch' vieux quartier, porte l' nom de <lb/>bon canchonnier: Julien Grimonprez.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

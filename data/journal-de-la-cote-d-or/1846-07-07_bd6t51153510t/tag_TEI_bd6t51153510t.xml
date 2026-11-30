@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153510t</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1846-07-07">1846</date>
+          <idno type="ARK">bd6t51153510t</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153510t</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.3"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.5"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_lin_0.8"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.2"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.3"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure/>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</ab>
+        <ab><milestone unit="column" n="3"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>Ces biographies ayant paru, nous nous empressons de les</p>
+        <p rend="labelled"><lb/>dissemens électoraux : Dijon, 1er et 2e colléges, Semur,<lb/>MM. Saunac, Vatout, Nisard, et deux dynastiques: M.</p>
+        <p rend="labelled"><lb/>de la Légion-d'Honneur, est âgé de soixante-sept ans. Il</p>
+        <p><lb/>vesti du mandat législatif. Un candidat radical lui fut pré-</p>
+        <p><lb/>dant l'administration du 15 avril, jusqu’au vote des 221 de</p>
+        <p><lb/>premier patriotisme aux<lb/>premier tour de scrutin,</p>
+        <p><lb/>parlement, quoiqu'il ne monte que très rarement à la tri-<lb/>bune. A chaque session, il fait partie de la commission du<lb/>budget. Personne ne prend plus au sérieux son mandat et<lb/>n'en remplit les conditions avec plus d'intelligence et de</p>
+        <p><lb/>position; il eut jadis de la réputation, de l'influence, de la</p>
+        <p><lb/>mencement d’une histoire intéressante que raconta un jour</p>
+        <p rend="labelled"><lb/>la rivière, un château dont les cheminées ne fumaient<lb/>« plus, dont les fenêtres et les portes usées ne s’ouvraient</p>
+        <p><lb/>plus. Le lierre, grimpant, s’épanouissait le long de ses<lb/> murailles; sa toiture était trouée en beaucoup d’en¬<lb/>droits par le temps, la pluie et les chouettes. Cette de-<lb/>«meure était ordinairement silencieuse; on y entendait<lb/>seulement, à de rares intervalles, des bruits confus et<lb/>« étranges, indiquant qu’elle n’avait plus d’habitant de<lb/>« race humaine. Beaucoup de gens se sentaient la curiosité<lb/>« d'y pénétrer, pour savoir ce qu’elle renfermait, et dé-<lb/>« couvrir les motifs qui l'avaient rendue déserte et livrée<lb/>«à l’action destructive de l’atmosphère et des heures. Mais,<lb/>« à mesure que l’on en approchait, on sentait une vapeur<lb/>« qui s’en exhalait, vous arrêtait tout d’abord, et finissait</p>
+        <p ana="#zabanshenas_lin_0.8"><lb/>une intelligence distinguée, une rare facilité d’élocution,<lb/>tous les germes des plus précieuses qualités d’un orateur et</p>
+        <p><lb/>En même temps qu’il donnait des gages de talent, il<lb/>donnait des gages de libéralisme. Il défendait Labédoyère,</p>
+        <p><lb/>et, en 1827, il y fut envoyé par deux départemens à la</p>
+        <p><lb/>de la cause libérale, l'une des plus grandes influences par¬</p>
+        <p><lb/>juillet le compta parmi ses membres. Ce fut lui qui répon¬<lb/>dit aux envoyés de Charles X, après la victoire du peuple,</p>
+        <p><lb/>qui avait répandu tant de chaleur et d'éclat rayonna pen¬<lb/>dant quelque temps encore, pour s'éteindre peu à peu, au<lb/>milieu d’une triste fumée d’affaires obseures, de spécula-<lb/>tions, de démarches équivoques, d’actes, de faits et d’événe-</p>
+        <p><lb/>Cest, au milieu de tout cela, une situation parlementaire<lb/>compromise, une parole enchaînée, une intervention dans<lb/>les affaires impossible, un mandat électoral paralysé, annulé.</p>
+        <p><lb/>L’orateur, le patriote et l’avocat Mauguin moururent<lb/>ainsi, voilà déjà bien des années. Le barreau qui l’avait<lb/>renié, la popularité qui l'avait oublié, l'opposition qui ne<lb/>l’écoutait plus, ne pensèrent pas à transmettre aux élec-</p>
+        <p><lb/>part, à inscrire sur leurs bulletins le nom de leur défunt<lb/>mandataire, dont le cercueil est jusqu’ici resté abandonné</p>
+        <p><lb/>res à cette dépouille si mortelle, si morte et si bien morte.<lb/>Ces cendres ne peuvent plus ni rester aux abords de la tri¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.2">
+        <p><lb/>l'oLdonnance de clóture à la chambre des pairs, et M. Du-<lb/>châtel à la chambre des députés, le 3 juillet. — On s’attend<lb/></p>
+        <figure type="decoration"/>
+        <p><lb/>des Débats, qu’il y a un comité de la gauche institué pour<lb/>diriger les élections qui se préparent. Nous sommes heu¬<lb/>reux de pouvoir, les premiers, révéler au monde ce grand<lb/>événement constaté par la circulaire imprimée que le co¬<lb/>mité de M. Thiers et de M. Barrot adresse aux électeurs.<lb/>En parcourant ce grave document, nous y avons tout d’a¬<lb/>bord cherché une exposition de principes, un programmo<lb/><lb/>politique. Nous avouons que nous n’y avons rien trouvé<lb/>qui fût de nature à répondre à notre attente. Ce n’est pas<lb/>un programme; c’est tout simplement un prospectus de tac¬<lb/>tique et de manœuvres électorales. Nous devons consta¬<lb/>ter d’abord que la gauche constitutionnelle se rend pleine<lb/>justice. Elle n'a pas du tout l'air de compter sur la victoire;<lb/>elle se résigne d’avance au rôle d’opposition. Toute son<lb/>ambition, tout son espoir, est de recucillir une multitudo<lb/>de petits faits, de petits commérages, à l’aide desquels elle<lb/>puisse, à l’ouverture de la prochaine session, accabler le<lb/>ministère sous une masse de preuves irrésistibles. Du res¬<lb/>te, pas la moindre idée, pas l'ombre d’un principe. Toutes<lb/><lb/>les fractions de l'opposition se réunissent pour enfanter<lb/>quelque chose, et elles restent stériles. Elles n’aboutissent<lb/>qu’à une politique négative. Elles visent à renverser; mais<lb/>après que feraient-elles ? Le comité de la gauche n’en dit<lb/>rien, et probablement il n’en sait rien. Après nous, gou¬<lb/>vernera qui pourra ! Et si par hasard, par le plus grand et<lb/>le plus inattendu des hasards, l'opposition triomphait dans<lb/>les élections, que ferait-elle de sa victoire? A-t-elle une po¬<lb/><lb/>litique, une idée à elle? Les prineipes, les sentimens, elle<lb/>en fait fi. Ecoutez-la : « Les électeurs indépendans doivent<lb/>quelquefois, parmi les candidats de l’opposition, choisir,<lb/>bune, ni être recueillies dans l'urne d'un scrutin électoral.<lb/>La place qu’elle ont occupée au temps où le soufle de la<lb/>vie les animait appartient désormais à un autre. Que le<lb/>1er collége de Beaune expédie ses lettres d’invitation enca¬<lb/>drées de noir, qu’il prépare le convoi, qu’il en accomplisse<lb/>toutes les cérémonies et qu’il proclame ensuite le nom de</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_frp_0.7"><lb/>géomètre Monge, qu’il destine la succession vacante dont<lb/>la loi lui permet de disposer. Le général Marey-Monge mé¬<lb/>rite à tous égards la faveur dont on songe à l'honorer ici.<lb/>L'indépendance et la fermeté de ses principes sont égales à<lb/>la pureté et à l'élévation de son caractère. C’est un esprit</p>
+        <p><lb/>les dispositions du collége de Beaune au profit de M. Por¬<lb/>talis, conseiller à la cour royale de Paris, et que MM. les<lb/>légitimistes eux-mêmes comptent revendiquer auprès de ce<lb/>collége quelques voix au nom de M. le marquis de Vogué.</p>
+        <pb facs="0002.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.3 #zabanshenas_frp_0.5">
+        <p><lb/>re. Lord John Russell, chargé de former le nouveau mi¬</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_viva-1235_0.3">
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>Bourbon une chapelle entreenue dux frais de létat. S'is ne Pigns-<lb/>rent pas, ils doivent être curieux de savoir quel est l’usage de cette<lb/>chapelle. Il nous eût été assez difficile de le leur dire; mais nous<lb/>venons de l'apprendre, et nous devons ce renseignement à ceux</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>bre de la chambre des députés, avait mariésa file, et que ce ma<lb/>riage avait été béni dans la chapelle du Palais-Bourbon par l’ar¬</p>
+        <p rend="labelled"><lb/>députés ont des fils et des filles qui ont été trop bien élevés pour<lb/>s’agenouiller aux autels communs. Cette haute et puissante aris¬<lb/>tocratie dérogerait à sa dignité, si elle se mêlait à la foule. Son ame<lb/>a besoin d’un sanctuaire particulier pour parler à Dieu; il est tro<lb/>juste que la France paie les frais de ces communications solennelles</p>
+        <p rend="labelled"><lb/>quelques bourgeois ont résolu de ramener la France en arrière<lb/>Les voilà qui craignent de s’exposer à la poussière de la multitude.<lb/>Leurs prières même, qui ne sont que des mensonges du scepti¬<lb/>cisme, craignent de rencontrer le peuple en montant à Dieu. Vous<lb/>seriez, ma foi, bien insolens, messieurs, si vous n’étiez si profondé-</p>
+        <p rend="labelled"><lb/>feuille que M. Viger n'ét pa'icile plus gRafo cou,ab de. L'à ctt-<lb/>rable député s’est borné, en effet, à suivre l'exemple donné par<lb/>un de ses collègues; non pas pour sa fille, mais pour lui-même<lb/>Quel est donc celui de nos représentans qui a établi un tel précé-<lb/>dent? Qui, le premier, a craint de déroger à sa dignité, en se mé<lb/>lant à la foule et de rencontrer le peuple en montant à Dieu!<lb/>Hélas! le bourgeois qui, par cet acte, semble avoir résolu de ra-<lb/>mener la France en arrière, c’est le plus ferme appui de la Ré¬<lb/>forme, le seul orateur qu'elle admire sans réserve, le seul dont<lb/>elle ait jamais voulu annoncer un discours par ces terribles paro-</p>
+        <p rend="labelled"><lb/>députés qui se marien ou qui marient leuts flle a la chapelle de<lb/>la chambre des députés seraient des bourgeois, ma foi, bien in¬<lb/>solens, s’ils n'étaient des bourgeois si profondément ridicules?»</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>gramme d'opposition. Il passe en revue toutes les questions<lb/>de l'intérieur et de l'extérieur, c’est à-dire qu’il repasse<lb/><lb/>tous les lieux communs débités depuis quinze ans par les<lb/>feuilles soi-disant indépendantes. La conclusion de tout ce<lb/><lb/>parlage n’est pas difficile à prévoir. La lumière ne sera<lb/>pas faite au milieu des épaisses ténèbres produites par les</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_frp_0.7"><lb/>sent maintenant, dans une portion très-notable, ceux de<lb/>la dernière campagne. A la fin de mai, il avait été fabri¬<lb/>qué 40 millions de kilogrammes de sucre, près de 4 mil¬<lb/>lions de plus qu’en 1845. Sur cette quantité, plus de 32<lb/>millions et demi de kilogrammes avaient été mis en con-<lb/>sommation ; ce qui dépasse de plus de 3 millions de kilo¬<lb/>grammes la proportion de l'année dernière. On ne fait<lb/>point entrer en ligne de compte 9 millions de kilogrammes<lb/>expédiés à l’entrepôt de Paris. Au 31 mai, le sucre de bette-<lb/>rave avait produit au trésor public 8 millions de francs.<lb/>2 millions et demi de francs de plus que l'année passée a<lb/>l'époque correspondante. On comptait toujours 306 fabri¬<lb/><lb/>ques en activité, et seulement 3 fabriques en non activité<lb/>encore ces dernières avaient-elles des sucres en charge. Il<lb/>y aura eu, cette année, une augmentation de 12 fabriques<lb/>sur le nombre total, et une diminution de 18 sur les fa¬<lb/>briques en non activité; ce qui porte l'augmentation des<lb/>non pas abstractivement celui qui représente le plus com¬<lb/>plètement leurs principes, leurs idées et leurs sentimens,<lb/>mais celui qui, dans les conditions données du collége élec¬<lb/>toral où il se trouve, a, par son caractère personnel, par<lb/>sa position particulière, et par les emprunts qu’il pourrait<lb/>faire dans tous les partis, le plus de chances d’obtenir la</p>
+        <p><lb/>grave-Square saluer M. le duc de Bordeaux, ni à M. Benoît<lb/>s’il est resté solitaire sur son banc, quand la chambre allait<lb/>féliciter le roi d’avoir échappé aux balles d’un assassin;<lb/>ces vulgaires circonstances importent peu à M. Thiers et à<lb/><lb/>M. Barrot. Le comité de la gauche ne veut pas qu’on en<lb/>parle; il ne veut pas déranger l'harmonie des couleurs et<lb/>le mariage des nuances. Sa sollicitude sur ce point est<lb/>tout-à-fait paternelle; il soigne son habit d'arlequin avec</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>ment de la population du royaume, il est bon de faire ob¬<lb/>server que presque tous les états de l'Allemagne, de même<lb/>qu’en Suisse, en Hollande, etc., ont fait toujours, con¬<lb/>jointement avec le relevé de la population, celui des exis¬<lb/>tences animales. Il n’en coûte pas plus, en effet, d’établir<lb/>le compte exact des animaux domestiques nourris dans une<lb/>ferme ou toute autre habitation, que celui des personnes<lb/></p>
+        <p><lb/>cas et surtout pour régler la distribution des encourage-<lb/>mens officiels, de savoir d'une manière précise le nombre<lb/>d’animaux de telle ou telle espèce existant dans chaque<lb/>commune, canton, arrondissement, departement. Aucune<lb/>autre statistique ne saurait mieux faire connaître l’état<lb/>d’une contrée sous le rapport agricole, et par conséquent<lb/>le degré d'aisance, de bien-être matériel et moral auquel<lb/>elle est parvenue. On dit que, pour juger de l’agriculture<lb/>d’un pays, il n'y a pas de meilleur thermomètre que la<lb/>quantité de bétail que ce pays entretient. Or, les agrono¬<lb/>mes, les sociétés et comices, le conseil général d’agricul¬<lb/>ture, les conseils généraux du département, tout le monde<lb/>se plaint de l'insuffisance et de l'inexactitude des données<lb/>statistiques que nous possédons actuellement. Nous vou-<lb/>drions donc qu'à l'occasion du recensement qui va se faire<lb/>de la population, on s’occupât en même temps du relevé</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.7"><lb/>re et d’industrie agricole auront lieu, pour tout le départe¬</p>
+        <p><lb/>risée par le beau temps, il s’y est rendu très-peu de monde<lb/>à cause de la fauchaison qui n’est pas encore terminée. On<lb/>y comptait 25 paires de bœufs, vendus de 550 à 600 francs<lb/>la paire; 250 vaches, de 60 à 140 fr. la tête; 250 chevaux,<lb/>de 70 à 650 fr.; environ 350 pores maigres, de 12 à 45 fr.;<lb/>48 porcs gras, vendus à raison de 90 cent. le kilogr.; 60</p>
+        <p><lb/>3 fr.; l'orge, 2 fr. 70; le maïs, 3 fr. 25 à 3 fr. 35; l'avoine,</p>
+        <p><lb/>de Seurre; la vaste prairie de Labergement en fournit une<lb/>immense quantité et d'une très-bonne qualité. Les blés<lb/>les seigles et les avoines se présentent sous la plus belte</p>
+        <p rend="labelled"><lb/>belles; les foins sont en grande partie rentrés et de bonno</p>
+        <p><lb/>600 francs la paire; une paire a été vendue 758 fr., tou-<lb/>une paire 1024 fr., et à celle de mai, 1,010 fr. ; 180 va<lb/>tête; 150 pores maigres, vendus de 15 à 50 fr. la tête; 43<lb/></p>
+        <p><lb/>4 fr. 50 à 4 fr. 90 le double décalitre; 110 doubles décali-<lb/>tres de conceau, de 3 fr. 50 à 3 fr. 60 le double décalitre;<lb/>ble décalitre; 35 doubles décalitres d'avoine, de 1 fr. 80 à</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>ton ; ils sont abondans et de bonne qualité ; le prix n'es<lb/>pas encore connu. Les vignes se préparent bien, mais ou</p>
+        <p><lb/>naux de toute nuance, et relative aux jésuites, à ces bons<lb/>Spectateur est là; et le père Duchêne religieux d'entrer<lb/>dans sa colère que vous savez, et d’appeler, sans autre<lb/>préambule, le Journal de la Côte-d'Or vieil amphibie.<lb/>Quelle expression évangélique et chrétienne! le Spectateur<lb/>l'aurait-il trouvée par hasard dans la chaire de vérité?<lb/>Quelle urbanité et quelle grace de style ! l’aurait-il dérobée<lb/>par hasard à Fénelon ou à Massillon ? Nous laissons ce</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>et anti- eligieux. Quoi? Pour n'être pas l'ami des jésuites?<lb/>Ainsi, Pascal, le grand Pascal, l'auteur des Pensées, l’aigle<lb/>de Port-Royal, serait auti-religieux et révolutionnaire pour<lb/>pères (car ils sont toujours bons)? Port-Royal tout entier<lb/>serait anti-relig eux et révolutionnaire ? Et, de nos jours,<lb/>M. de Montlosier, etc. Mais assez; restons-en là; l'absurde</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>méchans pourront dire qu’il défend sa cause. — Pure ca¬<lb/>lomnie, sans doute. — Quoi qu’il en soit, ceci rappell<lb/>assez plaisamment ce mauvais poète dontparle Boileau</p>
+        <p rend="labelled"><lb/>Pierre, grand opéra en 4 actes, musique de Mozart.-<lb/>main, après le repas du matin, il prendrait congé de ses parens et<lb/>se rendrait de lui-même au chef-lieu, ce qu’il fit en effet. Je me<lb/>rappelle qu’on m’envoya chercher. J’accourus, et je trouvai Ton<lb/>qui sortait de sa maison pour entrer dans celle de Mariè; j’eus à</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.7">
+        <p><lb/>termes ils se parlèrent ; mais elle m'a raconté cent fois dans la suite<lb/>que Tony avait voulu lui rendre sa liberté et la parole qu’ils s’é¬<lb/>taient si souvent donnée d'être l'un à l'autre. Ce fut elle qui re-<lb/>fusa, promettant de nouveau qu’elle attendrait son retour. Dans<lb/>ce temps-là on croyait encore à un retour!... on s’imaginait que<lb/>les conscrits partaient seulement pour quatre ans, et que ce temps<lb/>écoulé ils seraient rendus à leur famille. On sait, hélas! commen<lb/>la loi fut exécutée; il ne nous est pas revenu un homme^ qui n'eût</p>
+        <p><lb/>maison, lorsque j’entendis un grand cri. Je vis sortir Tony le vi-<lb/>Je l'entendis demander à ses parens de ne pas l'accompagner<lb/>puis il sortit seul, et se mit en marche. Le pauvre garçon savait<lb/>loin pendant un peu plus d'un mille. Peu à peu je m'approchai et<lb/>je marchai à côté de lui. Il me témoigna qu’il en était touché, me<lb/>prit la main, et je vis une grosse larme glisser le long de sa joue;<lb/>mais à peine s'en fut-il aperçu qu'il endurcit sa physionomie, et</p>
+        <p><lb/>sons-préfet que je connaissais; mais il s'y opposa. Il demanda au-</p>
+        <p rend="labelled"><lb/>j'ai en un peu de peine à me résoudre à venir avec les autres.</p>
+        <p><lb/>gnage de sa conduite antérieure. Celui-ci lui dit quelques mots<lb/>d’encouragement ; puis il envoya chercher le maréchal-des-logis,<lb/>qu'il fit entrer dans son cabinet, où il lui parla pendant quelque<lb/>leous-officier dire en sortant</p>
+        <p><lb/>Tony en partant me dit un adieu que son cœur envoyait plus loin<lb/>il me pria ensuite, par tout ce que j’avais de plus cher au monde<lb/>d’empêcher Marie et ses parens de revenir le voir, surtout au mo¬</p>
+        <p><lb/>qu'il devait partir le endemain, et je revins tout affligé au village<lb/>pour faire la triste commission dont j’étais chargé. Elle ne m’au¬<lb/>rait pas été plus sacrée s'il me l'avait donnée sur son lit de mort<lb/>En arrivant, je trouvai Marie avec les parens de Tony, et comme<lb/>après m’avoir entendu, elle me témoignait l'intention d’aller lu<lb/>dire adieu le lendemain matin, je lui dis qu'elle ne pourrait le voir.</p>
+        <p><lb/>Fout le monde savait la manière dont on condu ne put le lut ce<lb/>taires; et, Marie se perdant en conjectures, on»e put le lui </p>
+        <p><lb/>ce qui fit supposer d’abord qu'elle allait au marché; mais bientôt.<lb/>voyant pas revenir, ses deux frères pensèrent qu’elle avait persisté<lb/>dans son projet de voir partir Tony. Ils coururent sur ses traces<lb/>ne trouvèrent plus les conscrits, et apprirent qu’on la viendrai<lb/>chercher au chef-lieu, elle avait évité d’y paraître; mais elle avait<lb/>suivi la route que devaient prendre les conscrits, et elle les avait<lb/>devancés à la première station. Elle y vit arriver Tony escorté de<lb/>deux gendarmes, comme un malfaiteur; il n’était pas lié cepen¬<lb/>dant, et les gendarmes, qui la reconnurent, la laissèrent appro¬<lb/>cher. Elle leur donna une partie des provisions qu’elle avait<lb/>apportées, et obtint de donner le reste à Tony, avec qui elle put<lb/>passer quelques heures. Quelque effort que fit le jeune homme,<lb/>ne put lui persuader de s’en retourner et de renoncer à l’accom<lb/>pagner jusqu’à la première couchée. Il fut enfermé avec les autres<lb/>pendant la nuit, et Marie alla chez une pauvre femme demander</p>
+        <p><lb/>va à la porte de<lb/>prison pour attendre la sortie de Tony Imaginez-vous sa douleu<lb/>en le voyant paraître les mains liées, attaché par une longue corde<lb/>avec une vingtaine d’autres jeunes gens, deux à deux, et traite.<lb/>comme des galériens ou des animaux. La plupart supportaient as<lb/>ils auraient rejoint la réserve. Mais Tony!..... figurez-vous le sur<lb/>croît de douleur qu’il éprouva en se voyant aperçu dans cet état</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>lui répondit qu'elle n'y avait pas songé, qu'elle avait voulu seule<lb/>ment le revoir encore une fois et l'accompagner un peu; puis ell<lb/>posait, lui parlait de ses parens; et des larmes étaient sa seule ré<lb/>nouveaux gendarmes, qui avaient remplacé ceux de la première<lb/>A l'heure du diner, ce fut pis encore; tous les réfractaires furen<lb/>Elle s’éloigna un peu, et se tint à quelques pas sans rien prendre<lb/>pour le rafraîchir, tout en marchant à côté de lui. Il avait beau!<lb/>qu'elle faisait ni ce qu'elle voulait. Enfin, le soir, avant d'arrive.<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

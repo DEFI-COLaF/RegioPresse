@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Le Broutteux</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t54508633x</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Broutteux : journal-pasquille hebdomadaire de Tourcoing</title>
+          <publisher>[s.n.] (Tourcoing)</publisher>
+          <date when="1885-04-12">1885</date>
+          <idno type="ARK">bd6t54508633x</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t54508633x</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frd">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.1"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.3"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.4"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Numèro 142. (4me ANNÉE).</fw>
+        <ab><milestone unit="column" n="2"/><lb/>Un Numéro : 10 centimes.</ab>
+        <ab><milestone unit="column" n="3"/><lb/>DIMANCHE 12 AYRIL 1885.</ab>
+        <figure type="decoration"/>
+        <figure/>
+        <ab ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><milestone unit="column" n="1"/><lb/><lb/>ABON<lb/>«Nya des betises<lb/>payables d'avance<lb/>qu'ua homme d'esprit<lb/>3mois fJ-50<lb/>6<lb/>acheterait.<lb/>Etranger. port en sus.<lb/>VOISENOR</ab>
+        <p rend="heading"><lb/>JOURNAL-PASQUILLE HEBDOMADAIRE DE TOURCOING</p>
+        <p rend="styled"><lb/>Administration : FRERE-GLORIEUX, Imprimeur, rue de Lille, 18. — Rédaction : JULES WATTEEUW, rue Desurmont, 31.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.3 #zabanshenas_fr_0.3">
+        <head><lb/>L'Z'OEUFS</head>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Notre laitière, ainsi troussie,<lb/>Comptait déja dans sa pensée</p>
+        <p rend="styled" ana="#swadesh-fr_fr_0.9"><lb/>Tout le prix de son lait, en employait l'argent<lb/>Achetait un cont d’œufs, faisait triple couvée.</p>
+        <ab type="head"><lb/>LA FONTAINE.</ab>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Le v'là passé l'carème qui fait tous<lb/><lb/>lz'ans avaler tant d’œufs. Le v'là in-<lb/>volé l'beau jour du qu’tous les p'tits<lb/>mioches ont tant d’plaiji, qui bous'tent<lb/>des cris joïeux, in ramassant l’z'œufs<lb/>que l'coq a pondu ! Y est oute l'mardi<lb/>d'Pâques, qui n'd'a qui mettent in mou¬<lb/>cho sus leus is; et l'in sus inne brouette,<lb/>'aute qui condut, tous les deux in aveu-<lb/>les, y vont cachi à z’œufs in brondlant<lb/>vin l'fond des rucheux ou ben in bu-<lb/>tchant leu tête sus l’mur... A l’plache<lb/>d'erpéri à leu majon inveuc d’œufs, y<lb/>rapportent des machuques sus leu<lb/>fidjure ou ben leu maronne arrachie.<lb/>Tchan qu’in busie à les œufs, tout<lb/>d'même, ch'est in saquo d’incroïabe et<lb/>que l’pus malin du monde il y perd sin<lb/>latin, in busiant à l'création qui s'fait<lb/>vin in œu cru au momint de l'couvée.<lb/>Et notez ben que c’chef-d'œuf s'erpro-<lb/>dut jusqu'à vin les pichons qui pond'-<lb/>tent d'z'œufs aussi (po l'pichon d’avril.<lb/>savez ?), mais, par eximbe l'esturgeon,<lb/>qui produt li tout seu 80 kilogs d’œufs.<lb/>qu’in expédie d'Russie, in quantité, sous<lb/>l'nom d'caviar ! Je n’parle po non pus<lb/>des œufs d'tortue si estimés, ni des<lb/><lb/>œeufs de l'morue qui n'd'a in qui s’a<lb/><lb/>amusé à les compter et qui n'd’a trouvé,<lb/>vin inne: tros millions six chint quater-<lb/><lb/>vingt-six mille sept chint soixante. Nin,<lb/>non, j'veux parler de l'z'œufs d'glaine,<lb/>du coco qu'les p'tits et les grands ming'-<lb/>tent si vera, de sti qui, d'apres<lb/>l'tchusine in peut accommoder d'600<lb/>manires différintes!</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_pica-1241_0.8"><lb/>Ouais, ouais, in les minche à l'alle-<lb/>mande, à la bonne femme, à l’bourgui-<lb/>gnonne, à l'duchesse, à l’commère, à<lb/>l'huguenote, à l'Jéspite, à l'grand-mère,<lb/>à l'Philisbourg, in l'z'apprête à l'sauce<lb/>Robert, à l’Périgord, à l'Monime, à<lb/>l'Régence, à l’Sicilienne, à l'Portugaise,<lb/>a l'Suisse, à l’huile, au vert, à l’estra-<lb/>gon, au blanc de poularde, à l’Italienne,<lb/>au fromage, au lard, aux écrevisses,<lb/>aux truffes, au verjus, au vert galant.<lb/>n les sert in crépine, brouillés, à la<lb/>chicorée, au jus, au coulis, sus l’plat,<lb/><lb/>in pointes d’asperges, in filets, in ro-<lb/>chers, in panades, in timbales, in toutes<lb/>saisons. Infin pour in définir, in les po-<lb/>che, in les frit, in les saute, in fait tout<lb/>l'diabe et sin train, quo, inveuc d’z'œufs<lb/>in fait même d'z'omelettes !!</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Et ch'’est qui paraît qu'l'œuf frais, tchu<lb/>mollet, comme in dit, qu’ch’est inne des<lb/>norritures les pus boinnes pou les ma-<lb/><lb/>sates, l'z'afants, les vieillards et tertus,<lb/>quo</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>D'abord, y n'faut po aller après l'z'In-<lb/>glais, ené? qui pass'tent pou des grands<lb/>berlaffeus et qui saittent chin qui a<lb/>d'bon. Ebé, vous savez comben qu’la<lb/>France n'd'expédie tous l'z'ans in In-<lb/>guelterre? Puque qu’chint dix millions!<lb/>allez in cœup vir tcheulle omelette que<lb/>cha fait, cha.</p>
+        <p ana="#zabanshenas_pica-1241_0.8"><lb/>Et toudis qu'l'œu d'glaine y surpasse<lb/>tout pou l'qualité, l'œu d'oie y est pus<lb/>greu mais po si bon, l'œu du dindon y<lb/>est inne mioche pus p'tit, mais y a in<lb/>pus fin gût, et l'œu d’anette y a pus<lb/>d'jaune, mais ch'n'est po acor l'œu<lb/>d'glaine, l'œu d'pintade y n'est po si<lb/>bon non pus.</p>
+        <p><lb/>Y a ben acor l'z'œeufs d'autruche, qui<lb/>sont aussi greus que m’tête, mais ces ti<lb/>là in n'les vind po sus l'marché à Tour-<lb/>co, d’autant pus qu’in n’vot po gramint<lb/><lb/>d’autruches courir vin les cours des<lb/>ceinses à nou pays.</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Vous n’sari po croire, t'nez, tout chin<lb/>qu’in fait inveuc l'œu :</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Vin l'pharmacie, in implo les blancs<lb/>pou faire des lidjeurs et du chireu, in<lb/>fait d'l’eu albumineuse. L’chireu s’fait<lb/>inveuc d’z’œufs tout intirs. In fait d’l’hule<lb/>inveuc les djaunes. Vin l’temps in brulot<lb/>l'z’écalles pou faire inne poude conte<lb/>l’diarrhée. Vus veyi, cha ?</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Vin l'commerce, inveuc l'blanc in fait<lb/>in vernis pou les tableux, in implo<lb/>l’blanc inveuc de l’chaux pou raccomo-<lb/>der les faïences, l’z'erlieurs l’imploittent<lb/>aussi pou l'application d'l'or. Mais du<lb/>qu’in d'in consomme l’puque, t’nez,<lb/>ch'est vin les fabriques de gants d’peau<lb/>du qu'in n'd'in consomme tous l'z’ans<lb/>pou des sommes incroïabes</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>In colle, aussi, l'vin inveuc des clairs<lb/>d'œu et y paraîtrot qu’ch’est même in<lb/>ermède pou les ceux qui sont impojon-<lb/>nés pa l'vert de gris. V'là l'conte.</p>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7"><lb/>Toudis qu’pou n'd'ervenir à nos œus,<lb/>faites toudis ben d’accouter c’vi con-<lb/>sel d'in méd'chin du temps passé :<lb/><lb/>« L'œuf est un aliment des plus nutri-<lb/>» tifs, il est très sain et d'une digestion<lb/>» facile, surtout lorsqu'il est à moitié<lb/>» cuit et frais. Rien n’est plus salutaire<lb/>» qu'un œuf frais, rien n'est plus indi-<lb/>» geste qu'un œuf dur.»</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Vous coperdez cha, hein ?</p>
+        <p ana="#zabanshenas_pica-1241_0.9"><lb/>Euch'teur, que j'vous ai donné l’consel,<lb/>d'in homme du temps passé, accoutez<lb/>ben, in parlant d’œus, sti que j'vas<lb/>vous donner (mais ch’est inter nous,<lb/>savez; je n'voro po qu’cha trot répéter).<lb/><lb/>Ebé, accoutez : Sti qui a l'moïé, et bé,</p>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.4">
+        <ab><lb/>Agence Havaque.</ab>
+        <ab type="head"><lb/>FIL TÉLÉGRAPHIQUE SPÉCIAL<lb/>DU BROUTTEUX</ab>
+        <figure/>
+        <p rend="styled"><lb/>Paris, 7 avril 1885.</p>
+        <p><lb/>Hier matin, un inconnu s’est jeté du<lb/>haut des Tours de Notre-Dame et n'est<lb/>pas encore tombé. On le croit emporté<lb/>par un courant aérien. Les membres de<lb/>la Société des Sciences sont sur les<lb/>lieux et poussent la chose avec activité.</p>
+        <ab ana="#zabanshenas_pica-1241_0.9"><lb/>Maddvinte.<lb/>au jour d’aujord’hu, n’mettez po tous<lb/>vous œufs vin l'même quertin, comme<lb/>in dit, pasque ch’est danjureux.. inter<lb/>nous, savez?</ab>
+        <ab><lb/>JULES WATTEEUW.</ab>
+      </div>
+      <div type="article">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6">
+        <ab><milestone unit="column" n="1"/><lb/>O vous charmants époux!<lb/>Qui voulez que je pus<lb/>N'est-ce?<lb/>Punaise! punaise! punaise!</ab>
+        <ab type="head"><lb/>L'MaRIAGE dE RIGAUBERt</ab>
+        <p rend="labelled"><lb/>(Suite)</p>
+        <p rend="styled"><lb/>In attind in brut du diable vin l'cein-<lb/>se; y tchantent tertus in tapant sus les<lb/>bidons, les castroles, les charlets, Gas-<lb/>ם<lb/>ton y a mis inne marmite à terre et y<lb/>saute d'sus à pids joints. Vin l'plache y<lb/><lb/>pue fin fort, ch'est Melo Lavabo, Lim-<lb/>pleumé et Filisse qui z'ont leus habits<lb/>rimplis d'pureu.</p>
+        <ab type="head"><lb/>PIDAGACHE</ab>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Permettez que j'obtienne de l'assem-<lb/>blée ci-jointe un moment de mutisme,<lb/>j'ai un couplet à vous chanter en chœur,<lb/>sur l'air de : « la brise est pure »</p>
+        <ab type="head"><lb/>TERTUS (in tapant sus les castroles).</ab>
+        <p><lb/>Poux! poux! poux!</p>
+        <ab type="head"><lb/>PIDAGACHE</ab>
+        <ab type="head"><lb/>Qui voulez que je pusse</ab>
+        <ab type="head"><lb/>TERTUS</ab>
+        <p><lb/>Puce ! puce ! puce!</p>
+        <ab type="head"><lb/>PIDAGACHE</ab>
+        <p><lb/>Je me suis erroné... ou plus tôt je<lb/>crois que vous m’avez, par vos chants,<lb/>distrait du chemin de la mémoire, je vais<lb/>recommencer le dernier vers:</p>
+        <ab type="head"><lb/>TERTUS</ab>
+        <ab type="head"><lb/>PIDAGACHE</ab>
+        <p rend="styled"><lb/>Mais, non! laissez moi finir.<lb/>Qui voulez que je pus<lb/>Nest-ce.</p>
+        <ab type="head"><lb/>TERTUS</ab>
+        <p><lb/> punaise! punaise!</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.4">
+        <head><lb/>MAMZELLE LAVABO</head>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Le premier qui élève la voix, c’est à<lb/>moi qu’il aura z'affaire.</p>
+        <ab type="head"><lb/>LIMPLEUMÉ</ab>
+        <p><lb/>Tais to, ti puante! te pues à tchinze<lb/>p</p>
+        <ab type="head"><lb/>pidagache</ab>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Et vous idem collatérale, pûus, le<lb/>puantibus.</p>
+        <p><lb/>Je vais continuer.</p>
+        <ab type="head"><lb/>MONSIEUR FADASSE</ab>
+        <p ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6"><lb/>Ce ne sont pas des vers que vous<lb/>nous récitez.</p>
+        <p rend="styled"><lb/>O poésie! que l'on t'outrage!</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/>Que l'on me passe le fromage!</p>
+        <ab type="head"><lb/>CHO BEDEU</ab>
+        <p rend="styled" ana="#zabanshenas_wln_0.6"><lb/>Silence! j'te dis berlaffard, d'abord y<lb/>a assez lommint qu’te nous imbêtes<lb/>(Y atlrape l'marmite de Gaston, y l'in-<lb/>tasse sus l'têle de Monci Fadasse, sti chi<lb/>tché à l'inverse mais in tchéant y at-<lb/>trappe sin vijin. qui rattrape l'aute et<lb/>y tchettent tertus à terre).</p>
+        <ab><lb/>(A suivre).</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Lréunion pour former in Comité de l'seciété<lb/>des s'cours aux blessés militaires de la djerre,<lb/>ill' a eu lieu mercredi au soir, à l'Hôtel du<lb/>Cygne. Y avot passabelmint du monde, Monci<lb/>Léon Monnier a donné des détails sus l'orga¬<lb/>nisation et sus l’but de l'societé, adan in a<lb/>lommé inne commission d'douze membres.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Y paraitrot qu'cha va aller comme sus des<lb/>roulettes.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>L'même société, formée à Lille; a d'jà invoĩ<lb/>inne masse d'affaires à les braffes soldats bles-<lb/><lb/>sés au Tonhin.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.1 #zabanshenas_pica-1241_0.8">
+        <ab><milestone unit="column" n="2"/><lb/>t</ab>
+        <ab type="head"><lb/>BROUETTE LOCALE</ab>
+        <p><lb/>In a perdu: In cap'let d'argint, inne cou-<lb/>verture de gu'veu, in copon d'étoffe d'deux<lb/>mètes in drap.</p>
+        <p><lb/>In a treuvé : In porte-monnaie, in tchin noir<lb/>lévri et inne castchette.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>In a volé : Des glaines et des lapins.</p>
+        <p><lb/>In peut dire qui a des gins distraits sus la<lb/>terre.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Ya in Monci d'Tourco, qui s'a in d'allé<lb/>mardi au soir, à 11 heures, d'in cabaret de<lb/>l'rue Nationale et qui s'a ertrouvé à Bousbec-<lb/>ques à deux heures au matin! Quo qu’chès<lb/>chan qu’in a inne masse de saquos vin l’tête,<lb/>hein? A huit heures au matin, y passot sus<lb/>l'Grand-Marché d'Tourco, après avoir marché<lb/>toute l'nut.</p>
+        <p><lb/>Y n'd'a qui dittent que ch'n'est po l'premire<lb/>fos; tous l'z'ans c'Monci va cachi à z'œeufs<lb/>essin.</p>
+        <figure type="decoration"/>
+        <figure/>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>L'société des orphéonisses Cricks-Sicks va<lb/>donner inne sorée bachique, lundi 20 du mos<lb/>courant.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>Y paraitrot qu'cha va ete inne belle petite<lb/>fête briante, du qu'tous les pus bons tchanteux<lb/>vont donner.</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Les mimbes honoraires étront invités à<lb/>temps. In donn'ra l'programme à l'semaine<lb/>qui vint.</p>
+        <ab type="head"><lb/>t</ab>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Y n'faut po oblii qu'ch'est samedi 11, l'con-<lb/>cert Lamoureux, à l'Hippodrome. Yest temps<lb/>de s’presser, sti qui vora aller passer inne<lb/>paire d’heures vin les délices de l’musique.</p>
+        <p ana="#swadesh-fr_fr_0.8"><lb/>Y a acor des cachets à 1 franc et 2 francs,<lb/><lb/>au bureu du Broutteux et à l'imprimeu, rue de<lb/>Lille, 18.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7">
+        <head><lb/>t</head>
+        <p><lb/>In parle alfos de l'z'annonces, wetti cheulle<lb/>chille qu'ill' vint d'in journal inglais:</p>
+        <p><lb/>« Les pains d'épice que je viens de recevoir<lb/>»sont d'une qualité tellement supérieure, sont<lb/>» d’un goût si délicat, procurent des sensa¬<lb/>» tions si agréables qu'il m'a été impossible<lb/>» de ne pas les mettre à la portée de tout le<lb/>» monde. J'ai donc pris une résolution iné-<lb/>» branlable, quoi qu'il puisse m'en coûter,<lb/>» d'en céder même des parties minimes. On<lb/>» en trouvera chez moi à tous les prix, à partir<lb/>» de 2 liards. »</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.5">
+        <head><lb/>VIEUX DICTONS TOURQUENNOIS</head>
+        <p ana="#zabanshenas_wln_0.6"><lb/>Les gins ch'est des malinés bêtes.</p>
+        <figure type="decoration"/>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>Tout chin qui est in péril n'est po<lb/>perdu.</p>
+        <figure type="decoration"/>
+        <p><lb/>In mot alfos in fait in gros liffe.</p>
+        <ab><lb/>(A suivre).</ab>
+      </div>
+      <div type="article">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_pica-1241_0.9">
+        <head><lb/>P'TIT CHOUCHOU</head>
+        <p><lb/>P'tit Chouchou y est resté pou sou-<lb/>per, pasqu'y a promis d'ête ben sache,<lb/>comme inne imache. P’tit Chouchou,<lb/>qu’in appelle essin, ch'est in quarti<lb/>d'diabe, mais bradé pa ses parints<lb/>comme in n'a jomais vu.</p>
+        <p><lb/>Mercredi, sin mon père y avot invité<lb/>inne paire d’amisses à souper, ch'étot<lb/>Monci Duronbos et s’femme, Monci et<lb/>Mademoiselle Croupion et Monci Danl¬<lb/>lac, in vil jeune homme, négociant qui<lb/>fait vin les draps.</p>
+        <p><lb/>Comme de jusse, avant d'souper, in<lb/>passe vin in p'tit salon pou rinconter<lb/>inne mioche de contes.</p>
+        <p><lb/>Monci Danllac y prind sus s'n'écours<lb/>l’petit Chouchou qui tire pa ses orelles,<lb/>pa sin nez et y finit pa fourrer sin doge<lb/>vin l'œil du vil jeune homme, qui met à<lb/>terre l'petit Jésus pou li frotter s'n'œil<lb/>inveuc sin moucho.</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Ah ! qui dittent les Madames, tu<lb/>as fait mal à Monsieur, petit Chouchou.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>— Non, non, y dit Monci Danllac,<lb/>qui étot comme honteux qu'tous les<lb/>gins parlottent d’li et qui erprind l'petit.<lb/>sus s'n’écours... mais sti chi, au momint<lb/>qu’tout l'monde faijot silince, y dit :</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.7"><lb/>— Elles sont bonnes, Monsieur Danl-<lb/>lac, dis?</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.8"><lb/>— De quoi donc, mon petit?</p>
+        <p rend="labelled" ana="#swadesh-fr_fr_0.9"><lb/>— Mais tu l'sais bien; papa disait<lb/>hier soir que tu étais en déconfitures !</p>
+      </div>
+    </body>
+  </text>
+</TEI>

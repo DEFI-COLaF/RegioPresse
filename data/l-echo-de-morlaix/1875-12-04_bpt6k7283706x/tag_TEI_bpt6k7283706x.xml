@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283706x</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1875-12-04">1875</date>
+          <idno type="ARK">bpt6k7283706x</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283706x</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_na"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score non disponible</catDesc></category><category xml:id="zabanshenas_lij_0.7"><catDesc>Langue « lij » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_mwl_0.8"><catDesc>Langue « mwl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_sco_0.8"><catDesc>Langue « sco » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.3"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <head><lb/>UN NUMÉRO 10 CENTIMES<lb/>orlaix<lb/>JOURNAL POLITIQUE</head>
+        <p rend="styled"><milestone unit="column" n="1"/><lb/>Les Abonnements partent des 1" et 15 de chaque mois. — On recoit les Annonces chez MM. DoNCREL et BULLIEa, Place de la Bourse, 35, Rue Vivienne.</p>
+        <figure type="table"/>
+        <p rend="styled"><lb/>Tout ce qui concerne la Rédaction du Journal<lb/>doit être adressé à M. M.MZEE., Rédacteur en chef,</p>
+        <figure type="table"/>
+        <p rend="styled"><milestone unit="column" n="3"/><lb/>Tout ce qui concerne l'Administration du Journal<lb/>doit être adressé à M. MASE. E, directeur-Gérant</p>
+        <p rend="styled"><lb/>L'abonnemont fnt, le détaut de reuvoi de deux numdros<lb/>suivants, équIvaudra à un RENOUVELLEMENT.</p>
+        <p rend="styled"><lb/>Les orticles déposés et non publiés, ne sont pas rendus.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab ana="#zabanshenas_sco_0.8"><lb/>ction, a Tetenduo de lears domines.</ab>
+        <ab type="head"><lb/>Moriaix, le 4 Décembre 1878</ab>
+        <p><lb/>Il y a une question qui a toujours été<lb/>d'une extréme gravité, et qui prend un ca-<lb/>ractère d'urgence de plus en plus grand<lb/>tous les jours : c'est l'élection du Sénat.</p>
+        <p><lb/>Sur trois cents membres dont se compo-<lb/>sera le Sénat, l'Assemblée actuelle va<lb/>nommer 75. Mais il en reste 225, les deux<lb/>tiers, qui seront elus par les conseils géné-<lb/>raux, les conseits d'arrondissement et les<lb/>delegués des conseils municipaux. Ces der-<lb/>niers représentent à eux seuls les neuf di-<lb/>xièmes de chaque collége sénatorial ; ils<lb/>seront donc, en réalité, les maitres de l'é¬</p>
+        <p><lb/>seront eils convoques pour choisir teurs dé-<lb/>légués? Cette date n’est pas encore fixée,<lb/>mais elle est nécessairement très-proche.<lb/>Le projet de loi de M. Bardoux porte que<lb/>l'élection des délégués municipaux aura lieu<lb/>de 5 janvier 1876, et le projet de M. De-<lb/>cherq, demande le 9 janvier. Il y a donc ur¬<lb/>gence, et nos amis politiques, surtout ceux<lb/>des campagnes, ne doivent pas perdre un<lb/>instant pour faire pénétrer dans chaque<lb/>commune les idées qu'il faut faire prévaloir</p>
+        <p><lb/>Le Temps publie sur ceontun allog,<lb/>rempli de vues justes et dont nous allon.</p>
+        <p><lb/>«Il importe d'abord de bien persuader aux<lb/>représentants des communes, et specialement<lb/>des communes rurales, que l'ouvre à la-<lb/>quelle ils sont couviés est une cravre d'une<lb/>haute portée politique, devant laquelle s'ef<lb/>facent les questions purement locales. Au-<lb/>tant il est légitime de mettre les questions<lb/>de terroir en première ligne, lorsqu'on choi¬<lb/>sit les hommes chargés d'administrer le do-<lb/>maine départemental ou communal, autant<lb/>il est sensé de reléguer, en pareit cas, les<lb/>questions de parti au second rang, et de<lb/>préferer un homme d'affaires à un champion<lb/>politique, autant il serait regrettable que<lb/>l'avenir constitutionnel et politique du pays<lb/>ne fût pas la préoccupation dominante des<lb/>conseillers municipaux déliberant sur<lb/>choix des délégnés. Ces délégués, uns fois<lb/>réunis au chef-lieu, n'auront aucune occa-<lb/>sion de traiter des questions d'intérêt local;<lb/>ils ne seront pas un instant consultés sur<lb/>les affaires de la commune ou du départe¬<lb/>ment, sur les chemins de fer. Toute leur<lb/>tîche se bornera à échanger leurs vues sur<lb/>les intérets géné aux de l'Etat et sur l'ave¬<lb/>nir de son gouveruement, puis à voter pour<lb/>le candidat sénateur dont les idées sur ce<lb/>sujet seront le plus conformes aux leurs. I<lb/>est très désirable que les délégués des com¬<lb/>munes soient choisis de manière à com¬<lb/>prendre cette mission et à s'y associer effi¬<lb/>cacement. Les communes rurales doivent<lb/>surtout avoir à eœcur de faire bonne figure<lb/>dans ces grands congrès politiques où elles<lb/>sont appelées pour la première fois, et de<lb/>justifier la confiance que la loia eue en elles<lb/>loraqu'elle a remis presque entièrement en<lb/>leurs mains le recrutement des deux tiers</p>
+        <p><lb/>Mais entendons-ne<lb/>conseillons aux assemblees rurales de choi¬<lb/>sir des délégués qui fassent bonne figure<lb/>dans le collège sénatorial, nous sommes loin<lb/>d'avoir en vue les personnalités plus e<lb/>moins pretentieuses, les notabilites locales<lb/>plus ou moius empressées qui réclameraient<lb/>le mandat de delégué comme une sorte<lb/>d'hommage du à leur naissance, à leur édu¬<lb/>Nous trouverions trés-bon au contraire que<lb/>les délégués ruraux fussent de vrais ruraux,<lb/>de véritables membres de la famille muni¬<lb/>cipale, et, pour tout dire, de vrais et bra-<lb/>ves paysans, et non des ruraux d'opera-co-<lb/>mique comme nous en voyons quelquefois.<lb/>Les habitants de nos campagnes ne doivent<lb/>assurémeut exclure aucune classe, mais ils<lb/>doivent exclure la leur moins que toute<lb/>autre. Les communes rurales ne prendront<lb/>vraiment pied dans les colleges senatoriaux<lb/>qu'à la condition de s'y produire avec leur<lb/>véritable caractere et d'y députer leur vrai<lb/>personnel, non un persounel d'emprunt,<lb/>plus porté à traduire ses idées propres que</p>
+        <p><lb/>peut-<lb/>être des dificultés, dans certaines com-<lb/>munes, difficultés d'autant plus sérieuses<lb/>que le territoire sera plus petit, plus retiré,<lb/>plus pauvre en hommes, plus étranger au<lb/>mouvement général des affaires. Cette sup-<lb/>position n'est que trop vraisemblable quand<lb/>on songe à ces humbles communes où la<lb/>majorité du conscil municipal ne sait pas<lb/>lire, et où l'adjoint, voire le maire, sait à<lb/>peine écrire son nom. Mais la aussi, il y<lb/>un effort à faire, un rang a conquerir dan¬<lb/>la grande famille nationale. Ces humbles<lb/>communes doivent se dire, on doit leur<lb/>répéter au besoin, que la loi ne distingue<lb/>pas entre elles et les villes les plus pros-<lb/>pères, que leurs droits sont identiques, et<lb/>qu'elles doivent faire de leur mieux pour<lb/>répondre aux intentions du législateur<lb/>constituant. Ce législateur, il faut bien le<lb/>reconnaltre, a manie le niveau égalitaire<lb/>d'une main tout aussi hardie que les fon-<lb/>dateurs du suffrage uuiversel. Ceux-ci de-<lb/>crétaient l'égalité de tous les citoyens, sans<lb/>distinction d'état, de fortune, de fonction<lb/>sociale; celui-là a decrété l'egalité politique<lb/>de toutes les communes, sans distinction de<lb/>population, de richesse, de lumière. Il a<lb/>fait de la démocratie à outrance, peut étre<lb/>sans bien s'en rendre compte, mais enfin il<lb/>en a foit, et les résultats de cette duvre<lb/>égalitaire sont aussi définitivement acquis<lb/>aux villages de cinquante feux qu'aux villes</p>
+        <p><lb/>Les dix conseillers qui forment l'assem¬<lb/>blée de nos plus petits villages devront<lb/>donc faire de leur mieux pour apprécier la<lb/>situation politique, se renseigner sur la<lb/>Constitution, décider en conscience s'ils<lb/>veulent la consolider par le choix d'un sé-<lb/>nateur constitutionnel, ou l'ébranier par le<lb/>choix d'un révisionniste; s'ils veulent main-<lb/>tenir et perfectionner ce qui est, ou réser-<lb/>ver an pays et à eux-mèmes l'imprévu, les<lb/>révolntions. Cet examen de conscience ne<lb/>saurait é̂tre longtemps retardé; les conseils<lb/>municipaux vont être appeles dans quelques<lb/>semaines à traduire leurs résolutions par<lb/>le choix des délégués: que chaque com<lb/>mune réfléchisse bien sur son vote, car<lb/>ponsables derant le pays tout entier.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_viva-1235_0.3">
+        <p><lb/>a covmission de la presse s'ent réunie</p>
+        <p><lb/>on de vouloir bien ia propt dc </p>
+        <p><lb/>ubles e meeie runs oun</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.6">
+        <p ana="#zabanshenas_lij_0.7"><lb/>l'interdiction de vente<lb/><lb/>o a</p>
+        <p><lb/>naux à Paris dont la perte, en paroil cas, s'é¬</p>
+        <p><lb/>donné lecture des résofutions adoptées lund.</p>
+        <p ana="#swadesh-fr_poit-1241_0.5"><lb/>M. le président Corne invite la delégation</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>Diauerait la vente jusqn'a tare disparaitre</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_mwl_0.8">
+        <p><lb/>Ti de Londres, 27 novembre, à<lb/>Ha</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/><lb/>des actions du khédive a été considérable,</p>
+        <p ana="#swadesh-fr_fr_0.8 #zabanshenas_fr_0.8"><lb/>lement, au diner de la Société d'agriculture</p>
+        <p><lb/>un antre mombro du Partement, H. Georges</p>
+        <p><lb/>habuuel li iveniog Mal ualile Facte do<lb/>sacone a center lidéo do la nécosaite<lb/>d'une róunion spéciale du Parlement pour</p>
+        <p ana="#swadesh-fr_fr_0.9"><lb/>tag, et hier commentée par les journaux du</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>proproio</ab>
+        <p rend="labelled"><lb/><lb/>un journal honapartiste, on lit cette puraas</p>
+        <p rend="labelled"><lb/>rant qui le fils de Napoléon Ill ne recule¬<lb/> pas. Le Pays a repondu ce qu</p>
+        <p rend="labelled"><lb/> Le Siècie demande devant quoi le prince</p>
+        <list>
+          <item>Cest derant vous tous quil no reculer</item>
+        </list>
+        <list>
+          <item>pur où la France étant, par m</item>
+        </list>
+        <list>
+          <item>» neur, devenue la proie de coquius com</item>
+        </list>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_fr_na">
+        <ab><lb/>e /̀quee e F</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

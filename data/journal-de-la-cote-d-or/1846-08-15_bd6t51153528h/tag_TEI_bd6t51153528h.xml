@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51153528h</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1846-08-15">1846</date>
+          <idno type="ARK">bd6t51153528h</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51153528h</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.1"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="3"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle,</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><lb/>France, tout le monde a peur de la république. Quand nous<lb/>disons tout le monde, il est bien entendu que nous excep¬<lb/>tons une poignée de bandits ou d’écervelés qui, n’ayant<lb/>ni feu ni lieu, rêvent le désordre et le renversement de ce<lb/>ques. Cela est si vrai, que quelques-uns en sont venus<lb/>ceux qui sont pour ainsi dire les drapeaux vivans de ces<lb/>condottieri) à avoir honte, sinon en secret, du moins en<lb/>public, du titre de républicain qu’ils semblent regarder<lb/>tion, puisqu’ils poursuivent en diffamation quiconque<lb/>leur donne ce titre, et demandent seulement 10,000 fr. de<lb/>dommages et intérêts pour refaire leur honneur et leur</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>peau sur un coin de notre sol, à l'instant même notre com¬<lb/>merce, notre industrie, notre agriculture en ressentiraient<lb/>une atteinte mortelle. Eh bien! cette opinion qui est la<lb/>nôtro, qui est celle de la majorité des Français, n’est pas,<lb/>ton et la vérité, répètent à l’envi des incroyables lignes</p>
+        <p rend="labelled"><lb/>I nous tarde de les voir et de les compter. En attendant, on nous<lb/>merce, l'agriculture; ils vont créer le crédit foncier, détruire les<lb/>omons à ceux-là qui seraient certainement réalisables et facilement<lb/>éalisables pour un gouvernement démocratique. Le sont-ils sous le</p>
+        <p><lb/>lans le passé le gouvernement démocratique ? Nous con¬<lb/>naissons de lui le maximum, la banqueroute, la planche<lb/>aux assignats, la guerre, l’invasion, la ruine. Si ces jour¬<lb/>naux democratiques savent que la république, à un jour<lb/>quelconque de notre histoire, nous ait donné la richesse,<lb/>l'abondance et tous les biens de la paix qui se réalisent<lb/>sous le gouvernement actuel, qu’ils nous indiquent donc<lb/>la page où ils ont fait cette merveilleuse découverte. Jus¬<lb/>que-là, nous dirons qu’ils trompent sciemment leurs lec¬<lb/>fauts qu’à toutes celles de la gauche, d’être surchargée de<lb/>lieux communs et vide de tout système de politique prati¬<lb/>que. On voit fort clairement ce que ne veut pas M. Barrot ;<lb/>on voit moins bien ce qu’il veut, et l'on reste dans l'igno<lb/>rance la plus absolue des moyens de gouvernement qu'il</p>
+        <figure type="decoration"/>
+        <p><lb/>merce, a adressé aux électeurs de Sédan, qui venaient de<lb/>renouveler son mandat, une allocution dont on a signalé<lb/>l'analogie avec la direction progressive anuoncée par M.</p>
+        <p rend="labelled"><lb/>vives attaques – S'il n'accueille entièrement les vœux émis<lb/>au nom de la liberté commerciale, il méconnaît les règles<lb/>de la saine économie politique. S'il réduit certains ta<lb/>rifs, il livre le marché national aux produits étrangers.—<lb/>Messieurs, je répète ce que j'ai eu occasion de dire plus<lb/>d'une fois, que je ne reconnais pas de principe absolu en<lb/>Cette maxime a été et sera toujours ma règle de conduite.<lb/>—Il y a un mouvement social qu'il faut suivre sous peine<lb/>d'être entraîné par lui ; – mais l'impulsion à donner ap-<lb/>partient au gouvernement.–C'est lui qui doit la régler et<lb/>l'approprier, si je puis m'exprimer ainsi. aux besoins de la<lb/>société. — C'est son devoir, quelque difficile qu'il soit ; on<lb/>n'est gouvernement qu’à la condition de le remplir —Pour<lb/>avoir des racines profondes, toute amélioration, tout<lb/>changement, doivent être appliqués avec une prudente ré¬<lb/>serve. On ne peut atteindre le but de plein saut.—Ce n'est</p>
+        <p rend="labelled"><lb/>règle point par un programme; — il s’accomplit par la<lb/>marche régulière de la civilisation, par le développement<lb/>que de bonnes lois impriment à la science, à l'agriculture,<lb/>au commerce et à l'industrie, et par la protection éclairée<lb/>que le gouvernement doit à tous les intérêts dans lesquels<lb/></p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>Quentin une allocution, qui a pour but de servir de con¬<lb/>tre-partie aux deux discours de M. Guizot aux électeurs<lb/>de Lizieux. On reproche à cette publication les mêmes dé</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.7">
+        <p><lb/>velle chambre des députés seront ouvertes pour la courte<lb/><lb/>session dans laquelle la chambre des députés procédera<lb/>la vérification des pouvoirs de ses membres et à la consti-</p>
+        <p><lb/>et que S. M. se bornera à exprimer en quelques mots sa<lb/>satisfaction de voir réunis autour de lui les représentans<lb/>de la nation. Les chambres répondront par une adresse<lb/>aux paroles du roi, et, après la vérification des pouvoirs<lb/>des députés, la nomination du président, des vice-prési-<lb/>dens, des secrétaires et des questeurs, la session sera pro¬<lb/>rogée à l'époque ordinaire, c’est-à-dire à la fin du mois de<lb/>décembre ou au commencement du mois de janvier. C'est<lb/>à cette époque que sera prononcé le discours d'ouverture<lb/>septembre.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <figure type="decoration"/>
+        <p><lb/>charges de fassister dams tinstruction, s'est rendu a la</p>
+        <p><lb/>M. le chancelier a, dit-on, chargé M. Laplagne-Barris<lb/>de faire le rapport sur l'attentat du 29 juillet. Ce rapport,<lb/>à ce qu'il paraît, ne serait pas lu avant l'ouverture des<lb/>chambres, le 17 du courant. Les pistolets dont s'est servi<lb/>Henry ne seraient pas, comme on l'a prétendu, de sim¬<lb/>ples pistolets de poche, appelés coups de poing, et dont la<lb/>portée est de six à quinze pas au plus. Si nous sommes<lb/>Dien informés, les pistoleis d'Henry auraient été soumis.<lb/>par ordonnance du juge d'instruction, à l'expertise de deux<lb/>hommes de l'art, M. Moutier-Lepage, arquebusier, et un<lb/>capitaine d’artillerie, directeur du tir de Vincennes. Il ré¬<lb/>sulterait de plusieurs expériences faites à des distances<lb/>diverses qu'à cent mètres, une balle va frapper le mur,<lb/>mais sans justesse. A soixante mètres, une halle a traversé<lb/>une planche de deux à trois centimetres d'épaisseur. A la<lb/>même distance, un lingot de plomb a également traversé<lb/>la planche et n'a pu être retrouvé. A trenle-cinq et à qua¬<lb/>rante métres, les balles ont traversé la planche et se sont<lb/>aplaties contre un mur distant de la planche de quelques<lb/>pas. Les expériences auraient été répétées dix à douza</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <p><lb/>les etudes de deux lignes de chemin de fer à travers les Vos-<lb/>ges. La première ligne relierait Nancy à Besançon, c’est¬<lb/>à-dire la voie ferrée de Paris à Strasbourg, et celle de Di¬<lb/>jon à Mulhouse; et la seconde mettrait en rapport Langres<lb/>avec Pagny sur-Meuse, avec embranchement sur Chau¬<lb/>mont. MM. les ingénieurs de la Meurtho et de la Haut<lb/>Saône seraient chargés du travail préparatoire de la pre¬<lb/>mière ligne, M. Lacordaire de celui de la seconde ligne.<lb/>Déja M. Lacordaire a démontré que le passage par les<lb/>Vosges présentait toute facilité et des ressources alimen-<lb/>taires peut-être uniques en France pour lètablissement<lb/>d'un canal de jonction de la Saône aux versans opposés.</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>combé á la peine du fouct, le docteur Bowring avait de<lb/>mandé à la chambre des communes la suppression des<lb/>châtimens corporels. Sa proposition, combattue par lopi¬<lb/>nion de lord Wellington et du commodore Napier, a étó<lb/><lb/>e la cote d'or. cole pour le departemen</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_fr_0.7">
+        <p><lb/>lernière journée; il était près de midi, et il lui restait encore huit<lb/>lieues à faire; il venait de prendre un repas frugal dans un petit<lb/>route; il songeait au plaisir qu’il allait éprouver en revoyant ses<lb/>parens et ses amis, et des larmes s'échappaient involontairement<lb/>vent froid soufflait de l'ouest, le ciel était nébuleux, et l'obscurité<lb/>rembrunissait encore le tableau de destruction et de mort que la<lb/>devenir transparens; les arbres fruitiers, dépouillés de leurs fruits,<lb/>laissaient tomber les unes après les autres leurs feuilles rouges et<lb/>chaient à chaque instant des feuilles d’un jaune pâle, qui, après<lb/>avoir été agitées par le vent, tombaient en tournoyant dans le<lb/>ruisseau; le monotone grillon chantait ses adieux, et le moineau</p>
+        <p><lb/><lb/>taient les pensées qu’il reportait en arrière sur ses années<lb/>Pour éprouver de la tristesse, en songeant au temps passé, il n’est<lb/>ples parens ; son cœur était encore innocent et pur: aucun des<lb/>nir pour penser aves regret au temps écoulé: ce temps qui<lb/>marqué notre carrière, qui a été le témoin de tous les change¬<lb/>mens qui se sont opérés dans nos sentimens et dans nos habitu-<lb/>des, nous ne nous en séparons pas sans douleur: notre cœur se<lb/>serre en portant nos regards sur le passé comme au souvenir<lb/>d'une personne qui nous a été chère et que nous ne reverrons</p>
+        <p><lb/>il se rappelait, comme la veille, le moment de son départ de la<lb/>maison paternelle; il voyait encore l'activité tendre et soucieuse<lb/>de sabonne mère, tous les petits préparatifs qu’elle avait faits, et<lb/>les larmes qui coulaient sur ses joues en faisant son porte-man¬<lb/>teau où elle mettait sans cesse quelque chose de plus, et l'air sé<lb/>rieux et touché de son père, et le sentiment de tristesse que lui<lb/>firent éprouver les caresses joyeuses du chien qui ne prévoyait<lb/>pas son départ; il se rappelait aussi les craintes de sa mère sur</p>
+        <p><lb/>parcourues, les villes où il avait séjourné ; il songeait à ses amis<lb/>à ses camarades, à son travail de menuiserie dans lequel il s’était<lb/>perfectionné; combien de lits de noces, de berceaux d’enfans et</p>
+        <p><lb/>Après une demi-heure de repos et de rèveries vagues, il sortit<lb/>avait environ six semaines, et qui renfermait l'ordre de revenir;<lb/>il l'avait déjà lue plus d’une fois; mais le cours de ses réflexions<lb/>lui donna le désir de la relire encore; voici ce que contenait cette</p>
+        <p rend="labelled"><lb/>Je commensce par remercier Dieu de ce qu'il l'a donne de<lb/>« force et de la santé; tu pourras entreprendre le voyage tant dé¬<lb/>siré, revenir dans la maison paternelle; ton père désire que tu<lb/>« sois chez nous au moins dans deux mois, nous ne pouvons plus<lb/>nous passer de toi; j’ai beaucoup vieilli, à peine pourras-tu me<lb/> reconnaître. Je commence à me courber; toutes mes robes sont<lb/>« devenues trop longues ; la vieille couturière Lisbeth, dont tu te<lb/>«souviens sûrement, et qui te salue, est occupée à rogner celles</p>
+        <p rend="labelled"><lb/>pour le donner à ta femme; c'est pour en prendre une qu'i<lb/>faut que tu reviennes, et le plus tôt sera le mieux; ton père de<lb/>« vient vieux et infirme, le rabot et la scie ne lui conviennent plus.</p>
+        <p><lb/>« Il a souvent des attaques de rhumatisme et l'ouïe fort dure; il<lb/>« faut que tu viennes; ton père te remettra son atelier; tu pren-</p>
+        <list>
+          <item>« vieux seigneur, qui a connu mou mari dans sa jeunesse, est ve¬ « nu s’établir ici ; hier il vint à l'atelier et causa long-temps avec « lui d’un air si bon, si affable ! Il est très-riche, et nous veut beau¬ « coup de bien; il a une petite-fille qu’il marie au printemps pro¬ « chain; il veut nous donner à faire tous les meubles du nouveau « ménage, c’est-à-dire, à toi, car à chaque chose qu’il comman¬ « dait, comme ton père n’entendait pas trop ce qu’il disait, moi, je m'avançais toujours, et je répondais en lui faisant larévérence «Oui-dà, Monsieur, notre Christian fera cela à merveille; il rit, « et me dit: —Je veux aussi meubler ma maison de ville; c’est vo « tre fils, bonne mère, que j’en chargerai. Tu vois que c’est un joli « commencement. Quant à ta femme, nous avons jeté les yeux « pour toi sur une honnête et très-jolie fille qui a quelque bîen, « et beaucoup d'économie ; tu l'épouseras si elle te plaît, mais elle " te plaira certainement; et quant à elle, elle trouvera difficile- « ment un mari aussi sage et aussi bien fait que mon Christian, soit « dit sans le flatter. Elle a perdu sa mère, et ne m’en aimera que « mieux; elle vit avec son père, un bon vieux honnête homme, « avec qui nous avons déjà parlé de l’affaire, et qui te veut bien pour gendre sur tout ce que nous lui avons dit de toi. Tu ne l'as pas « connu; il n’y a que quatre ans qu’il vint de l'étranger s'établir « dans un village à deux lieues d’ici. Dès que tu seras arrivé, nous « mème un peu parens ; la sœur de sa grand-mère avait épousé le «beau-frère de mon grand père. Je suis sûre que tu trouveras ta « petite-cousine à ton gré; elle ne ressemble pas à une paysanne « t'assure qu'elle est très jolie. Epouse-la, mon fils, et tu seras « heureux. Je n’étais pas la moitié aussi belle qu'elle, et ceper « dant ton père m'a choisie avec plaisir et ne s’en est pas repenti. « Il en sera, au reste, ce qu'il plaira à Dieu; mais j'ai mis mon « cœur à ce mariage. Ton père désire beaucoup ton retour; cher « enfant, reviens à nous, tu seras notre consolation, notre bâton « de vieillesse; puisse le bon Dicu, qui nous a protégés jusqu'a « présent, te ramener bientôt dans nos bras! nous le prions pour</item>
+        </list>
+        <p ana="#zabanshenas_frp_0.9"><lb/>Avec un air soucieux, Woldan repliala lettre, secoua la tête, et<lb/>recommençant sa marche, il fit quelques lieues en réfléchissantà</p>
+      </div>
+      <div type="article-continued" ana="#zabanshenas_frp_0.6">
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+        <p rend="styled"><lb/>Prix et encouragemens proposés par le comité central d'a¬<lb/>griculture de la Côte-d’Or, qui seront distribués le 25</p>
+        <p><lb/>Le comité, conformément au programme arrêté dans sa<lb/>séance du 25 juillet 1846, a pris la décision suivante:</p>
+        <p rend="labelled"><lb/>1e Le concours pour le bétail sera ouvert le mardi 25<lb/>août prochain, à 5 heures du matin, sous les arbres de<lb/><lb/>l’Allée de la Retraite; l'admission des animaux sera close</p>
+        <p rend="labelled"><lb/>2^o L'exposition d'horticulture, de sériciculture et d'in-<lb/>dustrie agricole sera ouverte le samedi 22 août, à 10 heu¬<lb/>res du matin, dans la salle de Flore, au Palais-des-Etats,<lb/><lb/>pour être close le mardi 25 août, jour de la distribution</p>
+        <p rend="labelled"><lb/>partement, o</p>
+        <p rend="labelled"><lb/>4° Il pourra être accordé autant de mentions honorables</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>er prix de 30 fr., 2^e prix de 20 fr., pour jumens de 4 à<lb/>5 ans faits, introduites dans le département depuis un an</p>
+        <p rend="labelled"><lb/>Chevaux. — 1^er prix de 30 fr., 2^e prix de 20 fr., pour<lb/>chevaux entiers nés dans le département, de l'âge de 4 à</p>
+        <p><lb/>1^er prix de 30 fr., 2^e prix de 20 fr., pour chevaux en¬<lb/>tiers de 4 à 5 ans faits, introduits dans le département de¬<lb/></p>
+        <p rend="labelled"><lb/>Poulains. - 1^er prix de 30 fr., 2^e prix de 20 fr., pour</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>pouliches de 2 à 3 ans nées dans le département.</p>
+        <p><lb/>Prix de 10 fr. pour dn ant étalon de lâge de 4 à 5 ans</p>
+        <p rend="labelled"><lb/>Taureaux. – 1^er prix de 50 fr., 2^e prix de 30 fr., pour<lb/>taureaux de 1 an et de 2 ans faits, nés dans le départe-</p>
+        <p><lb/>et prix de 50 fr., 2^e prix de 30 fr., pour taureaux de 1<lb/>an à 2 ans faits, de race Schwitz, introduits dans le dépar-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/> de 30 fr., pour va-<lb/>ches de race Schwitz introduites dans le département.</p>
+        <p rend="labelled"><lb/>Génisses. — 1^er prix de 50 fr., 2^e prix de 30 fr., pour</p>
+        <p rend="labelled"><lb/>Béliers. — 1^er prix de 30 fr., 2^e prix de 20 fr., pour bé-<lb/>liers de 1 an et de 2 ans faits, nés dans le département.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>de 1 an et de 2 ans faits, introduits dans le département.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_wln_0.1">
+        <p><lb/>1^er prix de 20 fr. et médaille d'argent, 2^e prix de 15 fr.<lb/>et médaille de bronze, pour les plus beaux légumes nou-</p>
+        <p><lb/>1^er prix de 20 fr. et médaille d'argent, 2^e prix de 15 fr.<lb/>et médaille de bronze pour les plus beaux légumes éloignés</p>
+        <p><lb/>er prix, médaille d'argent, 2e prix, médaille de bronze,</p>
+        <p><lb/>1^er et 2^e prix (médailles), pour la collection de plantes<lb/>d'ornement de serre et de pleine terre la plus nombreuse,</p>
+        <p><lb/>1^er et 2^e prix (médailles), pour les plantes d'ornement<lb/>bien cultivées, de serre ou de pleine terre, les plus nou-</p>
+        <p><lb/>1^er et 2^e prix (médailles), pour la fabrication des engrais<lb/>pulvérulens dont la composition sera connue, réunissant</p>
+        <p><lb/>1^er prix de 30 fr., 2^e prix de 20 fr., aux deux meilleures</p>
+        <p><lb/>Les soies destinées à l'exposition devront être déposées<lb/>avant le 15 août, et avec les renseignemans nécessaires, au</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>lièrement invités à se réunir. Les académies, les societ<lb/>savantes, celles d’agriculture ou d’industric, sont priée<lb/>de communiquer au congrès tout ce qui, dans leurs tr<lb/>vaux, peut être utile à l'agriculture, et sont invitées àd<lb/>léguer quelqu'un de leurs membres pour les représente</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>nir le plus utilement dans l'exploitation de son domaine</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>des campagnes de cette propension qui les porte à cherch<lb/>dans les villes les professions industrielles ou dépendante</p>
+        <p rend="labelled"><lb/>la production des fourrages parviendrait-il à payer les e</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>ductifs et plus durables suivant les circonstances diverse</p>
+        <p><lb/>nelle des instrumens perfectionnés dans notre agricultur<lb/>Quels seraient les moyens de vaincre la répugnance qu'</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>riculture en général, et en particuli</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>rait-elle pas être la plus efficace? Comment pourrait-ell</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>3. Quelles sout les plantes qui fourniss de matiere<lb/>au prix le plus bas, eu égard à la quantité de matière</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>de fourrages? et sur quelle nature de terre les obtient-</p>
+        <p rend="labelled"><lb/>la culture proprement dite? Et l'une pourrait-elle être i</p>
+        <p><lb/>Bêtes à laine réunies par lots. – 1^er prix de 30 francs,<lb/>2^e prix de 20 fr., pour lots de 10 jeunes agneaux mâles d’un</p>
+        <p><lb/>er prix de 30 fr., 2^e prix de 20 fr., pour lots de 10 jeu-</p>
+        <p rend="labelled"><lb/>Verrats. — 1^er prix de 30 fr., 2^e prix de 20 fr., pour</p>
+        <p rend="labelled"><lb/>Truies. — 1^er prix de 30 fr., 2^e prix de 20 fr., pour</p>
+        <p rend="labelled"><lb/>aux ou perfectionnés, applicables fagriculture ou à<lb/>veaux ou perfectionnés, applicables à lagricolture </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <head ana="#zabanshenas_wln_0.6"><lb/>Programme edeteurs de cote do<lb/>culteurs de la Côte-.</head>
+        <p><lb/>DISPOSITION 1te. Un congrès des agriculteurs du dépar-<lb/>tement de la Côte-d’Or sera ouvert à Dijon le samedi 22<lb/>aoút 1846, à 8 heures du matin; sa durée sera de trois</p>
+        <p><lb/>Ir tiendra ses séances dans la salle des Actes Publics de<lb/>2. Les membres de cette assemblée n'auront à payer au-</p>
+        <p rend="labelled"><lb/>cune souscription ni cotisation; ils sont seulement invités<lb/>à faire l'envoi de leurs communications ou de leur adhé¬</p>
+        <p><lb/>Le comité central de la société d'agriculture de la Côte¬<lb/>d'Or publiera dans son journal et communiquera aux au-</p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

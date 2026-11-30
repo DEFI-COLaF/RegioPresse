@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Lou Calèu</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t536607144</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Lou Calèu</title>
+          <publisher>Impr. spéciale du Calèu (Bagnols-sur-Cèze)</publisher>
+          <date when="1901-04-27">1901</date>
+          <idno type="ARK">bd6t536607144</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t536607144</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.9"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_wln_0.8"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <ab ana="#swadesh-fr_pica-1241_0.7"><lb/><lb/><lb/>2me année N=o 1<lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/>ParaiSsaNT IE SaMEDI</ab>
+        <note type="handwritten"><lb/>DIX CENTIMES SAMEDI 27 aDul 1901<lb/></note>
+        <ab ana="#zabanshenas_fr_0.7"><lb/><lb/><lb/>abonnements:<lb/>RÉDACTION ET ADMINISTRATION<lb/>abonniments:<lb/>1an.-6,00<lb/>8 mois ........ 2, 50<lb/>1, Rue GAAIBALDI, 1<lb/>6 mois.4,00<lb/>BAGNOLS<lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/>ML<lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/>— NOTRE CONCOURS<lb/><lb/>Unabonnement d'un an sera servi à celui de nos lecteurs qui nous enverra la meilleure<lb/><lb/><lb/>legends a metre sous ca dessin.<lb/><lb/><lb/><lb/><lb/><lb/><lb/></ab>
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>Une Réflexion<lb/></ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>Au moment de mettre sous presse notre dernière<lb/>page nous recevous une assignation «à comparoir ")<lb/>émanant de Monsieur..... VicTO Fabry. Ce monsieu<lb/>pretent que nous avous injurie la mémoire de son père<lb/>dans une serie d'artides intitules la (1famille Briffat »)<lb/>Dans un prochain numero nous parlerons plus amplemen<lb/>du proces stupide qu'on nous fait et qui né pent avoir qu'un<lb/>but: enserdir sous une avalanche de papier timbré, la<lb/>modeste feuille propulaire qui a un immense tort: difendre<lb/>les inté̀rets de tout un pays.</ab>
+        <fw type="runningTitle"><lb/>LIS POURSUITES CONTNE Le CALEV Bienque sontalent ne se rapproche</fw>
+        <p rend="styled" ana="#zabanshenas_frp_0.6"><lb/>Il parait qu'en bon français Briffat reut dire : Fabry.<lb/>Parions, ami lecteur, que tu ne t'en serais jamais douté?</p>
+        <ab><lb/>la RÉDACTION</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><lb/>l'est cet homme lecteurs, que notre maire- Lune<lb/>cher che à reintigrer dans la maison commune.<lb/>Un lavoir en serait le pretexte cherché.<lb/>- un lavoir?..- Mais c'est fol! Boissin a plaisanté?<lb/>Nous en avois des cents, nous en avons des milles,<lb/>Boissin nous prend c'est sur, pous des grands volaliles.<lb/>quel bonhem si l'in donne un beau jour à Bagnols<lb/>Un pendant à la BRÈCHE: au Théâlie Guignol<lb/>notre maire a parfois des airs mélancoliques ;<lb/>Vent-on savoir pourquoi? -«Maisil a des coliques»<lb/>Direz-vous souriants..- (1non. Désertant nos us<lb/>Ledion visita l'antre de Trophonius.....</ab>
+        <ab type="head"><lb/>OU L'ON VOIT PANURGE NE PAS PRENDRE DE GANTS!</ab>
+        <lg>
+          <l><lb/>Hest gros et massil, sa canne Fournoyante</l>
+          <l><lb/>Décrit dans les espaces une courbe savante.</l>
+          <l><lb/>Perpekuelle aussi. Une fois en chemin</l>
+          <l><lb/>Rien ne le fait hâter. pas même le tocsin.</l>
+        </lg>
+        <lg>
+          <l><lb/>Comme tous les roublards il a l'oreille dure:</l>
+          <l><lb/>"Comprends pas! N répond til, branlant sa chev clure</l>
+          <l><lb/>A qui s'adresse à lui. Puis il tourne le dos</l>
+          <l><lb/>S'il s agit d'un petit. Mais lorsque c'est un gros?...</l>
+          <l><lb/>Lorsqu'on le contredit il hausse les épaules.</l>
+          <l><lb/>Ca tient lieu d'arjument. Du reste dans les Gaules</l>
+          <l><lb/>On aime les Vombeurs!...Il le sait... le malin...</l>
+          <l><lb/>«ès fort !n dit le croquant. Il le croit le serin....</l>
+          <l><lb/>l'art ar chitectural assit sa renommée</l>
+          <l><lb/>-mansard?...C'est un nigand!..- Lenôtre.?.. Une pochetée.</l>
+          <l><lb/>J'ai fait mieux à-t-il l'air de dire tout de go,</l>
+          <l><lb/>-Garnier fit l'Opéra... J'ai fait le Casino.</l>
+          <l><lb/>Cet arliste est l'auteur d'ouvres impérissables :</l>
+          <l><lb/>Il fit les abattoirs! A tavers monts et sables</l>
+          <l><lb/>Jl amena de loin le bouillon du Sablet.</l>
+          <l><lb/>Bouillon est bien le mot. - on le but aigrelet.</l>
+        </lg>
+        <ab><lb/>PaNURGE</ab>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>Mademoiselle Léonie ni avaitinscrit sur son<lb/>carnet de bal pour la deuxième valse. tte bos-<lb/>tonnense ímérite me brûle carrément ~a politesse.</p>
+        <note>
+          <p rend="styled"><lb/>quelle privation de ne pourair serrer dans mes<lb/>bras son arachneenne acadimie.</p>
+        </note>
+        <p rend="labelled"><lb/>Enfin~e me console en pensant que la privation<lb/>ne sera pias à moi sente imposée. La galerie<lb/>cegrettera virement de né pouroir admirez une<lb/>hos de plus t'euvol des entrechals, la légerale<lb/>des jelé-battus, la pureté des pointes e'asperges<lb/>de l'imjoccoble chérégraphe politique qu'est<lb/>mademoalle eonie.<lb/></p>
+        <note>
+          <p rend="styled"><milestone unit="column" n="2"/><lb/>ancunement decilui de la Goulue ou<lb/>de Grille-d'Egoût, s ibats dansatoires<lb/>n'en sont pas moins regionalement<lb/>prisés.</p>
+        </note>
+        <p rend="styled"><lb/>Veut-on savoir pourquoi mademois elle<lb/>Lionie n'a pas vou~u valser?.</p>
+        <p rend="styled"><lb/>- Je préfère danser devant le buffet, m'a-<lb/>-+ elle objecté....</p>
+        <note>
+          <p rend="styled"><lb/>Toujours le petit coup de trop</p>
+        </note>
+        <ab><lb/>Gardénia</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <ab><lb/>PALISS<lb/>ainsi que nous n'avous pas flanché devant la Veuve...<lb/>1º a tont<lb/>seigneur<lb/>tout honneur : nous légnons notre Larousse à M^r</ab>
+        <note type="handwritten"><lb/>(LE TESTAMENT DE LA RÉDACTION)<lb/><lb/><lb/><lb/><lb/>MOURRET.- Je crois décidément qu'il est un peu tard pour<lb/>demander l'application de la loi Béranger....<p rend="styled"><lb/> თRt dო ცცჰש</p></note>
+        <ab><lb/>le maire pourqu'il ne dise peus UN horloge UNEplatane<lb/>(V-Page 3)<lb/>20<lb/>a l'auteur du Petit Bleu notre grammaire<lb/>française et ce qu'il reste de bière dans notre dernier<lb/>fut de Viallet.<lb/><lb/><lb/>3=o Le revolver du Calèn.<lb/>à un zili fabricien<lb/>pour augmenter sa<lb/><lb/>collection d'amateui<lb/>d'armes.... difensires.<lb/><lb/>attend Mounet<lb/>4o an<lb/>hallali<lb/><lb/>ridâme<lb/>un traité de la Vénérie - chasse à courre-<lb/>suivé d'un choix de faufares choisies prour<lb/>phonographe-<lb/>5º Nous<lb/>legnons<lb/>la caisse<lb/>du "Calèn à<lb/>la mairie<lb/>augmenter<lb/>le budget<lb/>dans le but Clonable<lb/>6º a notre<lb/>grand<lb/>et dévoné ami, m^o simonot la partition<lb/>du Barbier plus une pièce de Molière dont le<lb/>nom ne nons revient pas...-<lb/>70 Nous laissons enfin à nos lecteurs,<lb/>=l'espoir de nous lire encare lougtemps,<lb/>cryons à l'immortalité et à la<lb/>resiontion</ab>
+        <p rend="styled" ana="#zabanshenas_wln_0.8"><lb/>car nous avous des principres.... nous<fw type="digitisation-artefact"><lb/>ouree gamea.b.Medratreque de Baghois-sur-Cèze</fw></p>
+        <pb facs="0003.xml"/>
+        <ab><lb/>oe<lb/>RE<lb/><lb/><lb/><lb/><lb/><lb/>"A LA FENÊTRE<lb/><lb/><lb/>(ou un maire Cicérone)<lb/><lb/>Mercredi dernier, un<lb/><lb/>Taureau qui avail fait de-<lb/>A ganche.. c'est un restaurant où l'on<lb/><lb/><lb/>sert à manger ... La haut. C'est un horloge<lb/>la polémique. sur la pilace<lb/>qui sanne et marque les heures..Dans le coin.<lb/>du morche se laisse<lb/><lb/>ciest un bureau de tabac où l'onvend du Tabae<lb/></ab>
+        <p rend="heading"><lb/><lb/><lb/><lb/><lb/><lb/><lb/>-<lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/><lb/></p>
+        <p rend="heading" ana="#zabanshenas_frp_0.9"><lb/>CORIEUSE, COÏNCIDENCE: Il est à remarquer que c'et t'oujours à l'arrivée d'un Prefet ou<lb/>d'un sous-Prefet, que les éclipses se produisent à Bagnols.</p>
+        <figure/>
+        <ab><lb/>purce gamea.bMeulaeque de Bagnois sur-Cèze</ab>
+        <pb facs="0004.xml"/>
+        <fw type="runningTitle"><lb/>A POLITIQUE AUX HOSPICES</fw>
+        <ab ana="#zabanshenas_frp_0.9"><milestone unit="column" n="1"/><lb/>a parti de ce moment la malade fut en<lb/>quittât l'Hospice pour plaire au monarque<lb/>Ale fut expulsée avec tous lis honneurs dus à uene<lb/>fencore,<lb/>une question se pose. Je ne veux pas savoir si cette geune<lb/>médecins, Je ne veux pas savoir si ses parents peuvent<lb/>{ou non s'imposer des sacrifices. Toute la questionest<lb/>de savoir si elle a été admise aux hospices dans un<lb/>but politique et si elle a été expulsée dans un but<lb/>politique<lb/>Pour nous qui noussommes luvrés à une enquete<lb/>persannelle et connaissons parfaitement l'ambition<lb/>effrênée qui met en moudement (C l'arriviste 11 qu'est<lb/>l'administratioins de nos hospices ne fait aneum doute.<lb/>Nous ne saurions kop protester- contre de pareils<lb/>Nous reviendrons un jour sur cette question des<lb/>hospices, nous réserv ant de jeter dans cette mare<lb/>aux grenouilles, non pas une pierre, mais un<lb/>réritable escalièr....<lb/><lb/>A LEON<lb/>Et quoi Leon, dejà bouché?<lb/>Comme tu n'as pas répondu<lb/>D'aucuns prétendent que tu couves;<lb/>Pent-être ni as-tu pas pondu,<lb/>Par toy mutisme tu la prouves.<lb/>Et ca Calèu !.. Faut qu'on la perde!_<lb/>Dit-il aussi plein de fureur;<lb/>Brare dem, dans le malheur<lb/>«waterloo nous dirons:...... (1)<lb/>MOURRET<lb/>(1) Parimene me rient<lb/>sa maison n'a<lb/>pas: je cours au telephone<lb/>la demander à M Arène rotre<lb/>pas de spendo<lb/>constois adversaire. Je passerai ensnite<lb/>-<lb/>chy Mr Motle, pour acheter deux sous de<lb/>santonine...<lb/>CHRONIOUS THEATRALE. - Ja prafère neposparler de Mam-<lb/>jelle Nitouche que la troupe du grirand Théâtre a donnée<lb/>Simauche. le spectacle avait commericé par les deux Femides.<lb/>de labiche. les deux timides ét aient bien effrontes. Quille<lb/>manie ont done certains artistes de charger les chefs d'œeuvie?<lb/>m^lle de Collomb, un laureat que le Couservatoire de Toulouse<lb/>jaurait ben fait-de conserver nous a chanté le grand<lb/>air de Robert li Diable. Elle a Telliment demandi grâce<lb/>que j'ai préféré m'en aller. Du reste la congertion me<lb/>guettait.. Il faisoit une chaleur...<lb/><lb/><lb/></ab>
+        <p rend="styled"><lb/>Je suis assidûment la campagne effrérée que le<lb/><lb/>pur et éligant yliste qu'est Jean de Bonnefon m. ne<lb/>dam le "Journal" contre les "bonnes œeuvres" ou soio sant aux mesquineries du personnel. Il fallait qu'elle<lb/>«bonnes œenvres r qui, sous le saint manteau de la Char té<lb/>ne cachent que basse cupidité et outrancier mercanti-<lb/>-lisme. Dans son langage si splendidementimagé de malheureuse et revint chez ses parents où elle est<lb/>biillantes métaphores, le somptieux ccrivain nous<lb/>montre la plujart des établissements hospitaliers ran-<lb/>-connantz la 1itié, prélevantine dîme sur notre souffre-{ fille est danzercusement malade, c'at affaire aux<lb/>teuse humanité, percevant l'improt sur la Douleur!<lb/>Tout comme un vulgaire produit le Désespoir a son<lb/>octroi</p>
+        <p><lb/>Je convieris pour ma part que Jean de Borinefon a<lb/>raison et qu'il faut puissamment réagir contre cette<lb/>exemption de controle effica ce qui permetz à nos éta-<lb/>-blissements hospitaliers de placer à leursportes de<lb/>veritables tourniquets.</p>
+        <lg>
+          <l><lb/>Nous avous ici un hópital. Les libéralités de plusieurs notre dirigeant, l'ingérence de la politique dans</l>
+          <l><lb/>donateurs en ont fait un hospice cossu, riche, très</l>
+          <l><lb/>riche relativement aux services rendus. Des capitaux</l>
+          <l><lb/>sérieux sont à sa disposition; des terres, des fermes, des Lagissements, un hopital n'at pas un tremplin. Tous</l>
+          <l><lb/>bois lui constituent une fortune domainiale consideratt{les malades sout égaux devant la Pitié.</l>
+        </lg>
+        <p><lb/>En un mot, cet établissement pourrait, s'il était<lb/>administré d'une façon moins parcimonieuse et plus</p>
+        <p rend="styled"><lb/>rationnelle, soulager les plus grandes infertunes.<lb/>Loin de moi l'intention de prendre auourd'hui à partie<lb/>cet établissement. Tout en reconnaissait qu'il pourrait<lb/>faire davantage il fant lui savoir gré de ce qu'ilfait, Il<lb/>est néanmains utile de signaler les abus qui s'y commettent<lb/>étant de coux qui estiment que la bienfaisance ne sausait<lb/>étre un tremplin électaral et que la politique n'a rien à<lb/>voir dans le domaine de la Soiffrance.<milestone unit="column" n="2"/><lb/>tout et ne s'informait aucunement des oinoir<lb/>politiques de ses clients.</p>
+        <lg>
+          <l><lb/>Voici les faits dans toute leur biutale éloquence.</l>
+          <l><lb/>Il y a environ un ans une jeune fille atteinte d'une bronchite</l>
+          <l><lb/>chronique et de plus en proie à de frèquents acces d'asthine</l>
+          <l><lb/>se refugiait chez ses frère et belle-sceuv. Ces derniers firent</l>
+          <l><lb/>nakrellemeur tour leur possible pour attenuer les</l>
+          <l><lb/>soufframes de la jeune fille. Malhemensement le com-</l>
+          <l><lb/>-merce qu'exercent ces personnes exige leur exode à</l>
+          <l><lb/>la campagne pendant la belle saison. Ils firent done les</l>
+          <l><lb/>dimaiches ne tessaires pour faire admettre leur parente à</l>
+          <l><lb/>l'hospice. Cla ne fut pas três difficile. C'était au moment</l>
+          <l><lb/>ou notre maire actuel chauffait sa candidature, solli-</l>
+          <l><lb/>citait des suffrages....En un mot c'ćtait à l'épogue</l>
+          <l><lb/>où (chose incroyable) M^ le maire saluait les gens.</l>
+          <l><lb/>Cla fers toujours une voix de plus, dut penser notre</l>
+          <l><lb/>maire... qu'elle entre!</l>
+          <l><lb/>La malade entra et coula pendant quelques temps des</l>
+          <l><lb/>jours relatrement heureux.</l>
+          <l><lb/>Un incident survint peu après: Un monsieur que</l>
+          <l><lb/>nous appellerons. si vous le voulez bien le Nabab offrit,</l>
+          <l><lb/>à l'occasion d'une fête votive un fau d'artifice à uné</l>
+          <l><lb/>localité voisine qui le refusa net pour divergences d'opi-</l>
+          <l><lb/>-nions. Que faire de ce feu d'artifice? Divers projets furent</l>
+          <l><lb/>mis en avant. Certains voulaient le faire trer tout en</l>
+          <l><lb/>haut du clocher; un farceur proposa corrément de le</l>
+          <l><lb/>planter dans le postérieur de certain docteur et d'y</l>
+          <l><lb/>mettre le feu....Panurge aurait étícharzé de cette</l>
+          <l><lb/>délicate operation. d'on s'arêta finalement à ceci:</l>
+          <l><lb/>Le feu d'artifice serait tiré quand même sur le bords</l>
+          <l><lb/>de la Ceze au grand ébalissement des habitants de</l>
+          <l><lb/>notre poissonneuse rivière. Cequi fut dit fut fait.</l>
+          <l><lb/>Quantité de poissons moururent d'étannement ou</l>
+          <l><lb/>de peur mais le Nabab avait jaué à notre maire-lune</l>
+          <l><lb/>ixe qui' en langage Krivial on appelle : (Un pied de eschon</l>
+          <l><lb/>Notre maire ne put digèrer ce pied et réprocha, </l>
+          <l><lb/>amèrement au pyroischnicien d'avoir tiré son feu !!!..</l>
+          <l><lb/>let antisen riépondit qu'il était commerçant avant</l>
+        </lg>
+        <figure type="decoration"/>
+        <lg>
+          <l><lb/>Je te croyais plus fort en queule;</l>
+          <l><lb/>T'ourait-on par hagand mouché.</l>
+          <l><lb/>au point d'enrendre ta chair veule?</l>
+        </lg>
+        <lg>
+          <l><lb/>Tes bous amis entre deux bocks</l>
+          <l><lb/>J avaient bien dit: ((Garde ta prose. 1)</l>
+          <l><lb/>Purgnoi rester la bouche close</l>
+          <l><lb/>Devant la viqueur de nos choes?</l>
+        </lg>
+        <lg>
+          <l><lb/>Lacigale du Félibrige.</l>
+          <l><lb/>Dit:- Lou souleu mé faï canta-</l>
+          <l><lb/>Comme Léon que l'on corriga,</l>
+          <l><lb/>Dit: don Colen mé faï caga!</l>
+        </lg>
+        <ab><lb/>IMPRr SPECE DU CALEU-LE DIRECTE</ab>
+        <p rend="labelled"><lb/>GERANT: JPALISSE<lb/><fw type="digitisation-artefact"><lb/>oue a/éee s</fw></p>
+      </div>
+    </body>
+  </text>
+</TEI>

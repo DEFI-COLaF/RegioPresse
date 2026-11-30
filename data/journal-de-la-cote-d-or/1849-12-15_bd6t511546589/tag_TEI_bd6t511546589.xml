@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511546589</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1849-12-15">1849</date>
+          <idno type="ARK">bd6t511546589</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511546589</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_lin_0.4"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_nrm_0.3"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <head><lb/>FEUILLE POLITIQUE, LITTÉRAIRE, COMMERCIALE ETINDUSTRIELLE,<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_lin_0.4">
+        <p><lb/>vient de paraître sous les auspices de Passociation pour la<lb/>propagation anti-socialiste et pour l'amélioration des popu¬<lb/>lations laborieuses. Ce recueil est destiné à combattre les<lb/>doctrines et les manœeuvres de la république démocratique<lb/>et sociale, et à proposer les amétiorations sages et rationnel¬<lb/>les que réclament les véritables intérêts des travailleurs.<lb/>-<lb/>Le premier numéro, outre plusieurs articles remarquables<lb/>de représentants, en renferme un qui porte la signature du<lb/>président de l'assemblée nationale. Cet article, intitulé Du<lb/>socialisme dans les campagnes, doit servir de préface à un<lb/>livre de M. Dupin, adressé aux ouvriers de l'agriculture.<lb/>On y retrouve la verve et le bon sens qui distinguent tous<lb/><lb/>les ouvrages de M. Dupin. Nons en citerons, les passages</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>avait sous la main, que la cessation des travaux mettait aux prises<lb/>avec le besoin, et que leur agglomération dans les grands centres<lb/>de population tenait plus immédiatement en disponibilité. On leur<lb/>promettait qu'au bout de trois mois d'oisiveté, entre-coupés d'é-<lb/>meutes, toutes les fabriques seraient à bas, et qu'ils seraient les<lb/>héritiers nécessaires des patrons! Les bons ouvriers ont été obli-<lb/>gés de subir la loi des mauvais; il n'a pas été permis aux plus la-<lb/>borieux de se distinguer des fainéants; la grève s'est prolongée;<lb/>dans le sort des victimes de ce funeste système que par le réta-<lb/>blissement de la paix, la reprise du travail, et d'équitables tran-<lb/>sactions entre les ouvriers et les patrons, sur les conditions et le<lb/>taux des salaires, comme cela s'était fait de tout temps. Après ces<lb/>fatales épreuves, si tous les ouvriers des manufactures ne sont pas<lb/>entièrement désabusés, on peut affirmer du moins que le plus<lb/>grand nombre aujourd'hui sait à quoi s'en tenir sur le mérite des</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>ceux de l'agriculture, qui occupent des millions de bras et four-<lb/>nissent aussi des millions d'électeurs. Ces électeurs vierges, qui<lb/>France par la sagesse de leur choix dans l'élection de la majorité<lb/>des membres de l'assemblée constituante; – ce sont eux qui ont<lb/>formé l'affluence extraordinaire et vraiment nationale du 10 dé-<lb/>cembre, — et qui ont laissé la démagogie en minorité dans les<lb/>élections de mai 1849, malgré tous les efforts déjà tentés pour dé-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>tact avec les couches inférieures de la société, par des agents su-<lb/>balternes, que leurs affiliations sccrètes entretiennent sur tous les<lb/>points du territoire, on les voit partout, répandant leur fiel, leurs<lb/>doctrines et leurs écrils, avivant les haines, excitant les cupidités,<lb/>faire, auprès des ouvriers de l'agriculture dans les campagnes, des<lb/>tentatives analogues à celles qui ne leur avaient que trop réussi</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>braves villageois, comme le démon avec Jésus-Christ, lorsque, du<lb/>haut de la Montagne, ils montrent tous les biens de la terre, pro-<lb/>mettant de donner à celui-ci un pré, à tel autre un champ, un do¬<lb/>maine ou une maison, si l'on veut bien les croire et leur confier</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>toujours le plus grand nombre) comprennent bien qu'on ne peut<lb/>pas ainsi dépouiller ceux qui possèdent au profit de ceux qui ne<lb/>possèdent pas. – Obligés de réfléchir, ceux à qui l'on promet le<lb/>bien d'autrui, sans pouvoir le leur livrer, comprennent et savent<lb/>parfaitement qu'on ne devient propriétaire légitime d'une chosc<lb/>qu'en en payant le prix, de même qu'ils ne donnent leur journée<lb/>qu'à celui qui paie leur salaire. Or, on ne peut payer ce prix<lb/>qu'autant qu'on l'a gagné par son propre travail, ou hérité d'un<lb/>père qui a travaillé et économisé pour ses enfants. La spoliation<lb/>serait la guerre civile; en 1793, il a fallu tuer avant de dépouiller.<lb/>Or, la guerre civile serait la ruine du pays; et, en fin de cause,<lb/>il y aurait assurément moins de riches, mais certainement aussi<lb/>plus de pauvres et de malheureux, puisqu’il n'y aurait lus per-<lb/>sonne qui pût ou voulût faire travailler. Ainsi, ce serait la perte<lb/>de la France! Or, le peuple est patriote; il est fier de la gloire de<lb/>son pays; il ne consentira jamais à devenir, pour la satisfaction<lb/>de quelque ambitieux, un instrument de meurtre, d'incendic et</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>le soleil éclaire le sillon qu'il trace, quand il voit bondir ses trou-<lb/>peaux, il ne quitterait pas son labour, quelque dur qu'il soit, pour<lb/>aller en ville faire unc émeute, ou pour piller le propriétaire ou</p>
+        <p rend="labelled"><lb/>prend à merveille qu'après les plus gros, par lesquels on com-<lb/>mencerait, viendraient les moyens, puis les inférieurs, et que<lb/>tout y passerait de proche en proche pour devenir successivement<lb/>la proie des fainéants, des ivrognes, des malfaiteurs et de ceux</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.8"><lb/>l'honnêteté de ceux qu'il faut appeler avec honneur les paysans,</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_nrm_0.3">
+        <p><lb/>uées dans nos olonies d'Afique, par des freres aivés</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p><milestone unit="column" n="4"/><lb/>quable sur cette question: « Comment sortirons-nous de</p>
+        <p><lb/>que chacun s’adresse en s'abordant, et à cette question nul<lb/><lb/>ne peut répondre. Le dernier et le plus simple habitant de<lb/>la campagne n'est pas plus loin de la vérité, dans ses pré-<lb/>visions, que l'homme d'Etat le plus perspicace, ou que le<lb/>favori le plus avant dans P'int mité du pouvoir. L'avenir es,<lb/>pour tous un livre fermé, complètement fermé, et ce n'est<lb/>pas l'avenir éloigné, l'avenir de dix ans, l'avenir de dix<lb/>mois même, c'est l'avenir le plus prochain, demain, après-<lb/>demain, peut-être. Jamais nation n’a vécu d'une ma¬<lb/><lb/>au jour le jour. De là, un vague, une inquiétude, un mal¬<lb/>aise dont on sent les alteintes sans trop s'en rendre compte.<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p><lb/>Le journal le Droit fait, ions donton ne sa<lb/>su<lb/>l'impôt des boissons, des réflexions dont on ne sa</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>semblée constituante d'abolir, à partir de 1850, l'impôt sur les<lb/>boissons, sans trouver, sans même indiquer les ressources nou-<lb/>che si importante de revenu. Sars doute elle espérait que l'as-<lb/>semblée législative y pourvoierait, car nous ne voulons pas croire<lb/>qu'elte ait cherché àse rendre populaire aux dévens de ses sue-</p>
+        <p rend="labelled"><lb/>malheureux qu'abusent encore les sophistes! De toutes les<lb/><lb/>voix pour repousser et pour maudire tout ce qui, de près ou<lb/>mun, la récolte en commun, inspiraient des répugnances<lb/><lb/>le partage des produits. La perspective d'une solidarité<lb/>leur porte même et en plein air, de petits foyers en pierres<lb/>sèches, où ils préparaient leurs aliments. Ce spectacle éveil-<lb/><lb/>vus d'une quinzaine d'âtres distincts, qui aboutissaient à la<lb/>même chemmée. On devait croire que les colons quitte¬<lb/>péries, pour venir, à tour de rôle, occuper ces places com-<lb/>modes et couvertes qu'on avait disposées à leur intention. Il<lb/>n'en fut rien: la cuisine commune demeura vide; les ména-<lb/>gères continuèrent à braver la pluie et le soleil. C'est qu'el-<lb/><lb/>les aimaient mieux, au prix de quelques inconvénients, s'af¬<lb/>franchir des ennuis et des risques du voisinage. Chacun<lb/><lb/>chez soi, chacun pour soi! Ainsi pouvait se traduire et se</p>
+        <p rend="labelled"><lb/>à diverses reprises, les avantages de l'association et dé-<lb/>montré la nécessité d'y recourir, tant pour les récoltes que<lb/>pour les labours. Mais, sur ce point, les répugnances des co¬<lb/>preté. En cela, l'instinct n'agissait pas seul: il s'y mêlai une<lb/>expérience acquise. Ils avaient vu de près ce qu'est le tra-<lb/><lb/>vail en commun, et ils n'en pouvaient parter qu'avec amer-<lb/>tume et colère. Dans les chantiers, le fainéant et l'inca-<lb/><lb/>pable devenaient les types et faisaient la loi; ils régnaient<lb/>par leurs vices. Pour l'homme laborieux, c'était un sup-<lb/>plice renouvelé des empereurs romains: vivant, on le liait<lb/>à des cadavres. Rien ne se faisait qu'à contre-cœeur et à de¬</p>
+        <p ana="#zabanshenas_nrm_0.6"><lb/>que, au profit des colons, avaient ensemencé les tribus<lb/>arabes. Ailleurs, les foins furent délaissés; on négligea jus-<lb/>qu'aux coupes pour la nourriture du bétail. Tout dépéris-<lb/>sait, tout s'en allait à l'abandon. Il était impossible qu'un<lb/>spectacle pareil ne dessillât pas les yeux des plus prévenus,<lb/>et n'obligeât pas cette population à de profonds retours sur<lb/>elle-même. Rien ne frappe comme les faits. Ceux que le<lb/>vertige avait gagnés s'en trouvaient guéris, trop guéris,<lb/>peut-être; ils mettaient un cerlain orgueil à brûler de leurs<lb/>mains ce qu'ils avaient adoré, et à jeter au vent les cendres<lb/></p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.2">
+        <p><lb/>cette solennité. M. Berger, préfet de la Seine, a porté le toast sui-<lb/>vant: « à M. le président de la République, à l'élu du 10 décembre.<lb/>» L'année dernière, à pareil jour, la France avait à prendre une<lb/>» destinées d'un peuple, et sont en même temps l'épreuve redou-<lb/>» table de la liberté. La France, libre et maîtresse d'elle-même, se<lb/>» recueillit: de ses 40,000 communes s'élevèrent d'innombrables<lb/>» groupes de citoyens, et un nom écrit à la même heure par 6 mil¬<lb/>» lions d'électeurs, unanimes à leur insu, fut ensuite accueilli par<lb/>» donnait une nouvelle sanction à ce grand acte en nommant<lb/>» l'assemblée dont les dignitaires entourent ici le premier magis¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>» pect de la constitution qui, seul, peut maintenir le calme res-</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.6"><lb/>» cette double représentation de la souveraineté nationale qu'ani¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>» grate. Elle s’est souvenue, au 10 décembre, d’un nom qui étaie<lb/>» sa gloire et qui devenait alors son espérance; elle se souviendra</p>
+        <p><lb/>» ne viens pas récapituler ici ce que nous avons fait depuis un<lb/>» an; mais la seule chose dont je m'énorgueillisse, c'est d'avoir,<lb/>» maintenu la légalité intacte et la tranquillité sans collision. L'an-<lb/>» née qui commence sera, je l'espère, plus fertile encore en heureux<lb/>» résultats, surtout si, comme l'a dit M. le préfet de la Seine, tous<lb/>» les grands pouvoirs restent intimement unis. J'appelle grands<lb/>» pouvoirs, ceux élus par le peuple: l'assemblée et le président.<lb/>» Oui, j'ai foi dans leur union féconde; nous marcherons au lieu<lb/>» de rester immobiles: car, ce qui donne une force irrésistible,<lb/>" grand but à atteindre et derrière une grande cause à défendre<lb/>cesseurs, en leur créant à l'avance un inextricable embarras.<lb/>Mais cette espérance était-elle raisonnable? Pendant une année<lb/>qu'elle a siégé, la constituante a maintenu la perception de l'im-<lb/>révolution, n'avait pas cru devoir toucher; et ce n'est qu'à la<lb/>et presque sans discussion, eette mesure si radicale de l'aboli-</p>
+        <figure type="decoration"/>
+        <p ana="#zabanshenas_fr_0.6"><lb/>voir, elle qui, malgré ses efforts, n'avait pu inventer que quelques<lb/>générale du budget. Comment donc supposer que la législative<lb/>infructueusement cherché? Le vote de la constitnante fut, dans<lb/>cette circonstance, nous le répétons, d'une imprudence suprême:<lb/>l'assemblée actuelle en recueille les tristes fruits. Elle se trouve<lb/>pulations en l'annulant, ou d'augmenter de la manière la plus<lb/>fasse, elle encourt une grande responsabilité qui, en bonne jus-</p>
+        <p><lb/>Débats présente un tableau détaillé des octrois des villes de<lb/>France, d'où il résulte d'une façon péremptoire, dit-il, que<lb/><lb/>l'impôt des boissons, vu dans son ensemble, n'est pas lourd;<lb/>que là même où il atteint son maximum, il est léger et frap¬<lb/>pe une denrée qu'on peut, à bon droit, regarder comme une<lb/>denrée de luxe. Il n'ajoute qu'une fraction insensible au prix<lb/>de la denrée; il ne gêne ni la consommation, ni la production;<lb/>sa suppression ne ferait ni baisser le prix, ni accroître la<lb/>consommation et la vente; elle ne produirait d'autres résultats<lb/>que de jeter la perturbation la plus grave dans les finances<lb/>du pays, d'enrichir des spéculateurs, de multiplier les dé-<lb/>bits, et de faire passer dans la poche des débitants une par-<lb/>tie de l'impôt qu’il faudrait remplacer par d’autres charges<lb/><lb/>bien plus onéreuses aux contribuables. Qu’on dise que la<lb/>gradation est mal observée dans l'échelle des droits d'en-<lb/>trée, que le maximum de ces droits est trop élevé, ces ob-<lb/>servations sont peut-être fondées; mais ce sont là des criti-<lb/>ques de détail qui ne prouvent rien contre l'impôt des bois-<lb/>sons en lui-même. Qu’on dise encore que la réunion du<lb/>droit d'entrée et du droit de détail élève l'impôt à un<lb/>taux onéreux aux classes laborieuses des grandes villes,<lb/>nous tenons l'observation pour digne d'examen. Mais que<lb/>prouve cette imperfection de la loi contre l'impôt? Rien ab¬</p>
+      </div>
+    </body>
+  </text>
+</TEI>

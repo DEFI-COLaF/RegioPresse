@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">La Bugadiera</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k8135662d</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>La Bugadiera : giournal critic e satiric en lingua nissarda ["puis" giournal nassional nissart]</title>
+          <publisher>[s.n.] (Nice)</publisher>
+          <date when="1878-09-15">1878</date>
+          <idno type="ARK">bpt6k8135662d</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k8135662d</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="oci">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_lang-1309_0.1"><catDesc>Langue « lang-1309 » d'après la méthode swadesh+fr ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_ext_0.2"><catDesc>Langue « ext » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_roh_0.6"><catDesc>Langue « roh » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_roh_0.7"><catDesc>Langue « roh » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <dateline><lb/>Dimeneghe 15 Settembre 1878.</dateline>
+        <ab><milestone unit="column" n="1"/><lb/>Tiournal</ab>
+        <figure/>
+        <ab><lb/>7ma Annada - No 152.</ab>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure type="decoration"/>
+        <p><lb/>Pareisse cada Dimeneghe.</p>
+        <ab><lb/>NICENA AMAZON<lb/>IRRVENTIBUS TVRCIS OCCVRRIT<lb/>EREPTOQUE<lb/>VEXILLO TRIUMPHUM MERUIT<lb/>KL</ab>
+        <ab><lb/>UN NUMERO 10 SENTIMA</ab>
+        <p rend="styled"><lb/>PER L'ABOUNAMEN E LA REDASSION<lb/>s'adressar Dessenta de la Caserna, No 1.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_lang-1309_0.1 #zabanshenas_ext_0.2">
+        <head><lb/>Nassional</head>
+        <figure/>
+        <figure/>
+        <p><lb/>Pareisse cada Dimeneghe.</p>
+        <ab ana="#zabanshenas_roh_0.6"><lb/>Sieu SEGURANA — antica Bugadiera.<lb/>Sieu la terrour — dai Turc e Musulman;<lb/>Viva tougiou — la Nissarda Bandiera;<lb/>E per lu trait — hai la massola en man</ab>
+        <ab><milestone unit="column" n="3"/><lb/>UN NUMERO 10 SENTIMA<fw type="digitisation-artefact"><lb/>Source gallicemerDnenouneques de Mars</fw></ab>
+      </div>
+      <div type="article-multicol" ana="#zabanshenas_viva-1235_0.9">
+        <head><lb/>AFFAIRE ROSSETTI</head>
+        <head><lb/>PROSSES EN DIFFAMASSION</head>
+        <p rend="labelled"><lb/>(FIN)</p>
+        <p><lb/>La seansa doù 24 aoust es estada<lb/>couma la pressedenta, plena de regret e<lb/>d'émossion. L'auditori èra plus complet,<lb/>a curiosità plus viva e l'impassiensa plus<lb/>fouorta. Lou monde en general, es pour-<lb/>tat au escandal; li si plas e li vieu. Coura<lb/>s'agisse d'una bouona assion, coura si<lb/>tratta de la fondassion d'una obra de fra-<lb/>tellansa e de carità lou meme monde,<lb/>tougiou egoista e brutal, emplassa de<lb/>dounar lu sieu applaudissamen e la sieu<lb/>approbassion, non fa che mettre en ridicul<lb/>e non fa che meprisar, sench'es moral, fi-<lb/>antropico e desinteressat. Li plus belli<lb/>assion li son indifferenti, non aïma che la<lb/>calomnia e lu fac escandalous. Che lou le-<lb/>tour non s'espavente dou mieu dic, parli<lb/>'acheu monde, embessil e dròle, ignorant<lb/>casi malonest, che trouvas tougiou su<lb/> vouostre pas, coura s'agisse de ven-<lb/>iansao d'inichita.</p>
+        <p><lb/>Es troù tristamen ver ch'aven en lou<lb/>Rouostre pais d'achellu paure persounage,<lb/>accolur d'elession, gen sensa importansa<lb/>che possèdon l'audassa de pronar la sieu<lb/>unaensa, coara lou momen es propissi<lb/>er la sie meres.</p>
+        <p><lb/>Passi. D'ulu non si curen. Reveni au<lb/>procès e laissi la paraula au Phare du<lb/>Littoral, ch’ha rendut compte d’achela,<lb/>seansa giudissiaria, en achestu terme<lb/>moderat:</p>
+        <p><lb/>Les débats de l'affaire Raynaud et consorts se<lb/>sont terminés samedi matin.</p>
+        <p><lb/>M. Bernard, substitut, organe du ministére<lb/>public, a formulé ses conclusions d'une façon<lb/>res-ferme.</p>
+        <p><lb/>Il a flétri avec la plus grande énergie la con-<lb/>duite des adversaires de M. Borriglione, qui<lb/>n'ont pas hésité, pour satisfaire leurs rancunes<lb/>contre l'honorable maire de Nice, à faire peser<lb/>sur lui les accusations ies plus odieuses,</p>
+        <p><lb/>M. Beruard demande l'application d'une peine<lb/>sévère.</p>
+        <p><lb/>Le Tribunal, aprés une longue délibération.<lb/>rapporte un jugement fortement motivé dont les<lb/>considérants,basès sur les témoignages recueillis.<lb/>constatent la parfaite innocence de M. Borri-<lb/>glione et son honorabilité.</p>
+        <p><lb/>Le jugement déclare que c'est à la suite d'une<lb/>entente préalable entre les personnes poursui-<lb/>vies que les calomnies ont été lancées.</p>
+        <p><lb/>En conséquence le Tribunal, statuant par dé-<lb/>faut, déclare les prévenus coupables de dif-<lb/>famation publique par parole et par ècrit envers<lb/>M. Borriglione et les condamne, savoir:</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Faraut et Martin, gérents des journaux le Pro-<lb/>grès et le Pensiero, chacun à six mois de prison<lb/>et 50 francs d'amende.</p>
+        <p><lb/>RaynaudAuguste à quatre mois de prison et<lb/>2,000 fr. d'amende.</p>
+        <p><lb/>Vérola à trois mois de prison et 2,000 fr.<lb/>d'amende.</p>
+        <p><lb/>Victor Tiranty à trois mois de prison et 2,000<lb/>fr. d'amende.</p>
+        <p><lb/>Joseph Andrè à trois mois de prison et 2,000<lb/>fr. d'amende.</p>
+        <p><lb/>Edmond Girard, directeur du Progrès de Nice,<lb/>à deux mois de prison et 1,000 fr. d'amende.</p>
+        <p><lb/>Victor Garien, rédacteur du Progrès de Nice,<lb/>à un mois de prison et 1,000 fr. d'amende.</p>
+        <p><lb/>Le Tribunal les condamne en ontre, solidai-<lb/>rement, à payer à M. Borriglione la somme de<lb/>cinq mille francs à titre de dommages-intérêts.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les condamne encore à l'insertion du juge-<lb/>ment dans trois journaux de Nice, un journal de<lb/>Cannes, un de Grasse, un de Marseille et deux de<lb/>Paris, au choix du plaignant.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Les condamne enfin aux dépens.</p>
+        <p ana="#zabanshenas_roh_0.7"><lb/>Empari che toui achestu messius, che<lb/>plagni mai che non critichi, han significat<lb/>lou 10 settembre courent opposission en<lb/>acheu grave giugiamen, ch’ha vivament<lb/>emoussionnat Nissa, e la vouostra ser-<lb/>venta.</p>
+        <p><lb/>Parlerai tourna au sieu tem, de li nouvelli<lb/>fasa, che grossisseran tougiou, d’achella<lb/>malurouva affaire, tout en mi rappelan<lb/>che « La crainte du Parquet est le com-<lb/>mencement de la sagesse du journalisten.</p>
+        <p><lb/>Hai dic. CATTARINA LA BUGADIERA.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

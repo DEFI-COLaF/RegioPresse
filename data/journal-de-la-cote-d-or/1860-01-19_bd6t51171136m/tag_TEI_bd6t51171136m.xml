@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51171136m</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1860-01-19">1860</date>
+          <idno type="ARK">bd6t51171136m</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51171136m</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.8"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.7"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.4"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.5"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_nrm_0.8"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.9"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_szl_0.8"><catDesc>Langue « szl » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.7"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-21">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <figure type="table"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <ab><lb/>PARAISSANT LES MARDIS, JEUDIS ET TCALDIS.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <ab><milestone unit="column" n="1"/><lb/>etre douteux non plus qu'un article, frappé d'un devant nos tribunaux ; 3' enfin une procédure des plus<lb/>cet important ouvrage, grand in 4, écrit sous la avertissement, puisse être publié en brochure.<lb/>rieur aux préfets à propos de l'agitation religieuse sont les exagérations de deux principes opposés. L'u<lb/>tion entre l'Italie centrale et le Piémont? l'événe- des prix avec celles de nations rivales. I1 faut don</ab>
+        <p><lb/>stratégique coloriée du quadrilatère, avec les plans dé¬<lb/>tichés de ses quatre forteresses : Montoue, Peschiera,<lb/>vaillante armée, rien n'a été négligé de la part des</p>
+        <p><lb/>sera remis contre le versement de la somme de 1</p>
+        <p><lb/>Les questions adressées par M. d'Haussonville sur 1857.<lb/>susciter deux nouvelles consultations : l'une de<lb/>M. Odilon Barrot; la seconde de M. Hébert, an-<lb/>cien ministre de la justice. L'un et l'autre répon-<lb/>Dont le succès en livraisons a été si remarquable dent affirmativement aux questions de M. d'Haus-<lb/>sonville. Il ne saurait être douteux, suivant eux,<lb/>demander P'abrogation d'une loi; il ne saurait</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>de Paris et de Londres ont adoptée relativement<lb/>à l'Italie centrale. Le principe de l'anuexion triom-<lb/>phera-t-il? voudrait-on créer un royaume d'E-<lb/>trurie? le projet d'une confédération est-il aban-<lb/>donné? ou se bornerait-on à établir une fédéra-</p>
+        <p><lb/>éditeurs, pour que cet ouvrage fut, en tous points, di- faveur de la papauté continuent. Une correspon- lettre de l'empereur par cette double déclaration: abo-<lb/>dance annonce que le pape aurait pris la résolu-<lb/>tion de se retirer à Bénévent, si l'armée française</p>
+        <p><lb/>événements du Maroc ne nécessitent plus la pré-<lb/>tar et d'Algésiras, se seraient entendues pour les<lb/>rappeler; l'escadre anglaise retourne à Malte, et</p>
+        <p><lb/>deux faits qui d'ordinaire préoccupent l'opinion<lb/>publique, passent à peu près inaperçus : le mes-<lb/>sage du président des Etats-Unis et le discours<lb/>prononcé par le prince-régent à l'ouverture des</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <figure type="decoration"/>
+        <p><lb/>pereur. on a remarque principalement la partié<lb/>ment des forêts situées en plaine, le reboisement<lb/>des montagnes, seront autant d'améliorations<lb/>qui profiteront à tous. La production viticole<lb/>surtout trouvera de nouveaux éléments de pros-<lb/>périté dans la réduction des droits qui frappent</p>
+        <p><lb/>économiques qui y sont jetées. L'Obserrer croit</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>par le Moniteur, font ressortir une amétioration pro¬<lb/>registrement, de greffo et d'hypothèques, qui, élevés</p>
+        <p ana="#zabanshenas_viva-1235_0.7"><lb/>francs; en 1858 à 1,091,728,000 francs; en 1859</p>
+        <p><lb/>l'Algérie et des colonies concernant Porganisation des<lb/>tribunaux musulmans, puis un décret conforme aux<lb/>conclusions de ce rapport. Cette organisation nouvelle<lb/>consacre les trois grandes mesures que voici : 1o Lx<lb/>faculté pour les musulmans de contracter sous l'em</p>
+        <p rend="labelled"><lb/>laisse notre industrie stationnaire, maintient les prix<lb/>élerés contre lesquels róclame en vain le consomma<lb/>teur, et par le défaut de concurrence peut retenir entre<lb/>les mains de quelques privilégiés tonte la richesse in<lb/>dustrielle du pays; l'application immédiate du libre-<lb/>échange ruinerait infailliblement nos industries que<lb/>ne pourraient présentement lutter pour la modicite<lb/>toire. Le nouveau système se trouve formulé dans la<lb/>tion des droits sur les matières premières, substitution<lb/>de droits protecteurs au système prohibitif. Les autres<lb/>parties du programme de l'empereur sont consacrée<lb/>aux moyens d'oxécution et indiquent la nécessité de merce, sauf à percevoir le droit proportionnel dans des</p>
+        <p><lb/>impérial rencontrera une sétieuse opposition de la part<lb/>de ceux qui bénéficisient de l'absence de la concur¬<lb/>pence; mais il est très-certain que le projet de réforme<lb/>sera populaire, car il accroitra le bien être des petite<lb/>consommateurs qui forment l'immense majorité. Nous<lb/>verrons se dessiner dans quelques jours l'attitude des</p>
+        <p rend="labelled"><lb/>troupes d'infanterie de ligne, il serait aussi question,<lb/>dit le Constitationnel, de changements importants a in-<lb/>troduire dans la tenue des corps d'infanterie de la<lb/>garde impériale. Ainsi, par exemple, on a propose<lb/>pour les régiments de voltigeurs l'uniforme suivant<lb/>dont quelques modeles ont été confectionnés pour<lb/>tailte, et supportant, comme le ceinturon actuel de<lb/>l'infanterie de ligne, la giberne, le sabre et la bafon<lb/>celles qui se portent actuellement. Petit schako parei<lb/>Les rerenus se sont élevés en 1857 à 1,052,713,000 pour la forme et la tournure à celui des chasseurs<lb/>pied de la garde. Pantalon garance avec passe-poil bleu<lb/>moletière et veste ou jaquette pareillo pour la forme<lb/>foniteur publie un rapport du ministre de á celle des chasseurs à pied de la garde, aurait aussi<lb/>été proposé, mais aucune décision n'aurait encore été<lb/>prise, ni pour la première ni pour la deuxième de ces</p>
+        <p rend="labelled"><lb/>toires en Algérie, sous la réserve mentionnée ci-après,<lb/>les dispositions des articles 10, 20, 21, 22, 23 et 24 de<lb/>la loi du 11 juin 1859 sur la perception des droits de</p>
+        <p rend="labelled"><lb/>octobre 1841, il ne sera perçu en Algérie que la moitie<lb/>des droits, soit fixes, soit proportionnels (décime non<lb/>compris), établis par l'article 22 de la loi du 11 juin</p>
+        <p><lb/>quitter le droit de timbre sur les effots de commerce<lb/>venant de l'étranger ou des lles et des colonies dans<lb/>lesquelles le timbren'a pas encore été établi, au moyen<lb/>de l'apposition d'un timbre mobile dont la forme et<lb/>l'emploi doivent étre ultérieurement déterminés par</p>
+        <p><lb/>provisoirement au droit fixe de 2 fr. les marchés et<lb/>traités sous signatures privées, réputés actes de com-</p>
+        <p rend="labelled"><lb/>hange. Sur cette nouvelle, la rente n'a pas manqué</p>
+        <p><lb/>chores sur la question romaine; et il serait difficile de</p>
+        <p rend="labelled"><lb/>- Indépendamment des modlifications proposées et vrier prochain la fermeture de la chasse dans son dé-</p>
+        <p rend="labelled"><lb/>présitée par lt. Nicias-Gaillard, était seisie hier de<lb/>divorcée dans son pays et dont le mari est vivant, peut<lb/>se remarier en France avec un Français. Par arrét de<lb/>la cour de Paris en date da 4 juillet 1859, cette ques.</p>
+        <p rend="labelled"><lb/>par M. Dumas sur la sériciculture, on trouve les dé-</p>
+      </div>
+      <div type="article-multicol">
+        <ab><lb/>nions trop quel moyen employer pour atteindre notre besoin d'étre plos nombreux tant en hommes qu'en<lb/>deux arbres, de la couvrir de branches, d'herbes et mal que nous reconnûmes pour celui d'un daim! il</ab>
+        <p ana="#zabanshenas_nrm_0.8"><lb/>destine n recroir nos dains : i contenait plosieurs<lb/>acres et offrait à ses futurs habitants de l'herbé et de<lb/>l'ombrage. Une palissade assez haute pour qu'aucun<lb/>animal ne put la franchir régnait tout autour : ce pare<lb/>acrivait jusqu'au bord du lac, et nous avions creusé<lb/>de la palissade et devait servir d'abreuvoir. Nous y la-</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>daine qui leur tiendrait compagnie. Il n'y avait cepen¬-<lb/>dant aucune chance que nous pussions en prendre deux<lb/>par un hasard semblable à celui qui venait de nous<lb/>procurer nos deux captifs, car les femelles de cotte es-<lb/>pèce n'ont pas les grands bois des males. Nous ne sa-</p>
+        <p><lb/>tions du soir, quand nous etions réunis autour du foyer<lb/>domestique. Nous espérions en tuer une qui scrait ac-<lb/>compagnée de ses faons ; nous les aurions pris facile-<lb/>ment, car ils restent d'ordinaire auprès de leur mère,<lb/>méme quand celle-ci est tombée sous la balle du chas-<lb/>seur. Nous aurions préféró tout autre moyen. Frank<lb/>et sa mère s'opposaient de toute leur force à l'adoption<lb/>de ce plan, qui leur semblait trop cruel. Car Frank<lb/>était d'une nature très-compatissante ; il n'aurait pas<lb/>toé une mocche á moins que la nécessité ne l'y eùt</p>
+        <p><lb/>et ne e faisaient pas favte de sacriier s leurs recher-<lb/>ches scientifiques mouches, papillons et insectes de<lb/>toute espèce; ils avaient de la sorte formé de riches<lb/>collections, ou ces pauvres bêtes étaient empalées avec<lb/>des épines d'acacia. Ils n'auraient donc pu défendre<lb/></p>
+        <ab ana="#zabanshenas_nrm_0.7"><lb/>dous avions de mellures ralsons pour choisir un au. la grandeur do la foste, qul devait avoir huit pieds de<lb/>a faire qu'à attendre que quelque daim mal avisé vou¬et le vidions dans la voiture. C'était un travail fati-<lb/>u les traces d'un grand nombre de daims marquées étions en route pour visiter notre fosse; nous cûmes<lb/>c plaisir de voir, avant même d'arriver, que le haut maintenant douze pieds. Nous taillámes les parois<lb/>che, et accompagnés de Cudjo et de Pompo, qui trai-terrible qui devait avoir cu lieu pendant la nuit : le<lb/>du moins aussi près des trones que leurs grosses raci-<lb/>hes nous le permettraient. Cudjo prit la pelle et se mit<lb/>bravement à l'ocuvre pendant que je tranchais à coups<lb/>de hache les racines qu'il rencontrait. Harry, de son<lb/>côté, s'était armé de la hachette et coupait de longues<lb/>branches qui deraient couvrir le trou que nous fai¬</ab>
+        <p ana="#zabanshenas_fr_0.8"><lb/>portions dans le bois, en ayant grand soin de n'en ré¬<lb/><lb/>pandre à l'entour que le moins possible. Le terrain<lb/>était heurcusement très-meuble et s'enlevait facile-<lb/>ment, de sorte qu'après cinq beures de travail nous<lb/>avions creusé une fosse d'environ sept pieds de pro-<lb/>fondeur. Nous crûmes que cela sufirait ; les daims ne</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>verts d'une couche de légers roscaux et enfin de lon-<lb/>gues herbes et de feuilles sèches, pour que l'on n'a<lb/>perçût aucune différence avec le sol d'alentour. Après<lb/>avoir fait disparaitre toutes les truces des notre travai<lb/>et avoir remis nos outils dans la voiture, nous repri-<lb/>mes le chémin de la maison. Nous n'avions plus rien</p>
+        <p><lb/>Bien! il s'agirait de creuser une fosse entre les dant au fond nous ne vimes que le squelette d'un ani-<lb/>trainés çi et là. On remarquait tout autour des parois<lb/>Le lendemain nous primes la polle ainsi que la ha- intérieures de la fosse des preuves évidentes de la lutte<lb/>mal étaient couvertes de sang et semblaient avoir éte</p>
+        <p rend="labelled"><lb/>de carnage. Ahl ajouta-t-il, je parie que ce sont des</p>
+        <p rend="labelled"><lb/>tombé dans la fosce pendant la nul, et ils sont des-</p>
+        <p rend="labelled"><lb/>fait uno fosse aussi complète pour fournir un repas a</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>comment nous pourrons les punir. Retourne à la<lb/>maison, et amène Cudjo aveo la voiture et ses outils...<lb/>N'oublic pas de lui dire d'apporter aussi le grand pa-</p>
+        <p><lb/>nous nous mimes à travailler de nouveau dans la fosse.<lb/>Les branchages furent placés au-dessus, puis recou. Elle était devenue si profonde, que nous étions obligés<lb/>pour sortir la terre, de nous servir d'un grand pa¬<lb/>nier d'osier que Cudjo avait fait quelque temps aupa-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>peau de daim; et, après l'avoir descendu au fond de la<lb/>fosse, où nous l'emplissions de terre, nous le hissions<lb/>guant, et Cudjo et moi nous échangions tour à tous<lb/>la pêle et le panier. Deux heures après nous avions<lb/>notre fosse d'environ quatre pieds de plus : elle avait<lb/>aussi perpendiculairement que possible, nous tachá-<lb/>Nous avons pris quelque chose, papa! s'écria mes même d'élargir la fosse par la base, et puis nous<lb/>recouvrimes le tout comme nous l'avions fait la veille</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>son, nous verrons si le loup pourra sortir de là une<lb/>fois qu'il y sera tombé. II pourra bien tuer le daim<lb/>qu'l y trouvera, mais nous lui rendrons la pareille</p>
+        <p><lb/>étions impatients de connaitre le résultat. Nous y al-<lb/>lâmes tous, Frank, Marie et les potites filles; chacun<lb/>voulait voir si nous avions pris quelque chose. Cudjo<lb/>temps à croitre, et nous voulions une ou deux femelles</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>dit Harry, pourquoi ne pas essayer de ce qui a si sou-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>laisse qu'une seule ouverture : il y a deux palissades<lb/>pointes d'un compas. On chasse les daims du côté des<lb/>pilissades, on les fait entrer dedans, les chasseurs sui-<lb/>rent et ferment l'ouverture après cux. Il me semble</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>plusieurs sémaines à fendre le bois nécessaire pour<lb/>faire les palissades assez étendues; puis nous aurions<lb/>chevaux et en chiens, pour forcer les daims à prendre<lb/>la direction voulue. Il est vrai qu'avec le temps nous<lb/>pourrions peut-ètre en renir á bout; mais je pense à un</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>suivaient pour aller lécher le sel sur les pierres d'alen. Harry en courant a la hâte jusqu'au bord.</p>
+        <p rend="labelled"><lb/>nait la voitare, nous partimes pour l'endroit que j'a-<lb/>vais désigné. Nous commençámes nos opérations aussi-</p>
+      </div>
+      <div type="article-continued">
+        <pb facs="0002.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/>lutionnsire. Elle remonte à 4 millions 200,000 sous le envelopper daos une même sévérité, comme le fait ici<lb/>ropéen. Chacun son métier; je dois défendre la cause ainsi que les quatre projets de l'année dernière sur l.<lb/>charité dont le saint érèque était animé. Nous le te¬ le doge Marino Paliero. Ces fouilles n'ont amené au¬<lb/>il fut admis à parler à bonseigneur. Il lui exposa avec omployés pour le service des ports, et 17 bátiment<lb/>déclara qu'il était juif. Le charitable évèque, ouvrant d'Afrique. 15 dans le Pacifique, 3 au Brésil, 8 sur la<lb/>Dieu, je vous ai donné 15 fr. au nom du Fils, voici 15 dentales, 41 dans la Méditerranée, 19 attachés à l'es¬<lb/>vers 1810, elle s'élère à 16 millions; de 1846 à 1855,<lb/>Puis vient la période décroissante: en 1834, 21 mil¬<lb/>ment du siècle et n'était pas au dessous de 5 fr. dans</ab>
+        <p rend="labelled"><lb/>en 1811, à 22,000 en 1820, et progressirement à 47,000</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>que cette source abondante de fortune n'est pas entiè-<lb/>rement perdue pour nos contrées ; gráce aux soins que<lb/>ditions, les maladies iront en diminuant d'intensité,<lb/>sans disparaitre toutefois, car elles ont tonjours ac<lb/>compagné les grands rassemblements de vers, les</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>ancien chirugien-major dans la gande, ancien profes-<lb/>seur d'anatomie à l'Ecole de médecine de Tours, vient<lb/>de passer de longues semaines sous l'empire de la plus<lb/>du à la cuisse par le chien d'une bergère. Rien ne fai¬<lb/>sait supposer que l'animal fut malade, mais M. B....</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>conseillèrent un traitement approprié, entre autres<lb/>choses des bains de mer. M. B... rentra chez lui, prit<lb/>un fer rouge, se cautérisa et le lendemain se dirigea<lb/>sur St-Nazaire. Mais, comme il craignait, disait-il, que<lb/>la rago ne le prit en routo, il se fit accompagner d'un</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>surer sur la signification qui lui fut faite de certificats<lb/>de trois nétérinaires recommandables, constatant que<lb/>le chien n'étoit pasatteint d'hydrophobie. Mais le vieux<lb/>chirurgien n'en formula pos moins une demande en<lb/>dommages-intérêts; car s'il ne craint plus la rage, sa<lb/>santé n'en est pas moins dérangée; il a perda l'appétit.<lb/>le sommeil manque ou est presque toujours trouble<lb/>par des rèves pénibles, sa vue et sa mémoire sont affai-<lb/>mages-intéréts contre M. Souillé, le propriétaire du<lb/>chien qui l'a mordu. Celui-ci a fait offrir une somme</p>
+        <p ana="#zabanshenas_viva-1235_0.7"><lb/>Après avoir entendu les avocats des deux parties le autres francs au nom du Père.<lb/>tribunal a condamné M. Souillé à 500 fr. de domma-</p>
+        <p rend="labelled"><lb/>l'Eglise romaine en face de la révolution, par M. Créti¬<lb/>Au milicu des documents noureaux et précieux qui<lb/>abondent dans cette douxième édition, nous remar<lb/>Elle renferme de curieuses réflexions sur les fta¬</p>
+        <p rend="labelled"><lb/>l'une fausse hypothèse : voos rous imaginez que la li-</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>masses dans les rues des diff́rentes villes d'talic, qui</p>
+        <p rend="labelled"><lb/>le vóritable auxiliairo de l'armée d'Italio. Voilá l'his¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>mille. se trouva un jour réduit à la misère la plos<lb/>complète, par suite de pertes et d'une maladie pour<lb/>laquelle il avait employé ses dernières ressouroes. Ne<lb/>vigoureux gardien qu'il avait eu le soin de munir d'une suchant plus á qui s'adresser pour donner du pain à ses Bretagne pour le mois et le trimestre actuels, la ma-<lb/>enfants privés de nourriture, il confia sa position à uno<lb/>personne de la ville, qui lui conseilla d'aller trouver<lb/>le saint évèque. Il se présenta au palais épiscopal, où</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>en les recerant, le pauvre père de famille crut qu'il<lb/>pensit de commettre un sacrilège. P'ar un remords de<lb/>conscience qui l'honore et pensant que Monseigneur ne</p>
+        <p rend="labelled"><lb/>signalait hier, à propos de l'Ácare, de Molière, qui a<lb/>tant de succes sur notre scène. la mort, a Fumel, d'un</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>plus une place lui rapportant 1,800 fr. Malgré cette<lb/>« honnête» aisance, quand il sortait, il plongeait su</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>construction dans les dirers chantiers royaux 38 grands</p>
+        <p rend="labelled" ana="#zabanshenas_pica-1241_0.9"><lb/>Après la révolution de février, on distinguait les été introduites par les commissions, aveo cette diffé-<lb/>rence qu'au licu d'une augmentation de 20 pour icc<lb/>pour 100 pour d'autres, on propose aujourd'hui de<lb/>On écrit de Venise, le 6 janvier : Des fouilles ont narchie à 10 pour 100 du revenu net. La loi de l'an-<lb/>projet de loi présenté par le ministre du commerce<lb/>produit une grande sensation ; ce projet porte abroga-</p>
+        <p><lb/>pale les eir</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>Londres, au 31 janvier, d'une valeur de 49 millions de</p>
+        <p><lb/>e dert par langletere poure</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>pocupait toutes les positions qui dominent la vallée de<lb/>le bout du doigt, et de la main gauche il relevait actions franco-suédoise ayant pour objet la plus grans<lb/>son pantalon ; et comme il avait une place de bureau-<lb/>crate, chaque fois qu'il entrait dans ses fonctions, il</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/>cru devoir s'abstenir, et c'est M' Marie qui prétera de- Cabo-Negro, qui dominent toutes les positions de<lb/>vant la Cour à M. Vacherot l'appui de son noble ca¬ vallée de Tétuan. Le second corps d'armée et quelques</p>
+        <p rend="labelled"><lb/> pr Caribadi aux</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>a sur tous les autres journaux français, qui n'ont pas sont conduits avec le plus grand courage<lb/>vernement français, dans sa vigilance et dans son res-<lb/>pect pour les intérêts religieux, en a interdit la circu-</p>
+        <p rend="labelled"><lb/>n'y aura plus de tétes couronnées sur le continent cu¬</p>
+        <p rend="labelled"><lb/>républicsins de la veille de ceux du lendemain : quel<lb/>Gli amici vecchi c gli amici nuovi: les anciens amis et</p>
+        <p rend="labelled"><lb/>chercher le prétendu trésor qui y aurait été enfoui par<lb/>tun résultat; on n'a trouvé que quelques anciens osse-</p>
+        <p rend="labelled"><lb/>rine anglaise se compose de 518 vaisseaux, y compris<lb/>des steamers à hélice de tout genre, et non compris<lb/>garde-côtes. Sur le nombre des vaisscaux composant<lb/>la marine de l'Etat, 314 sont en commission et font un</p>
+        <p rend="labelled"><lb/>comme suit : 65 vaissecux de vigne de bataille, frégates,<lb/>« Mon cher, tous les hommes sont les enfants de 21 à la station d'Amérique du Nord et des Indes occi-<lb/>Nous lisons dans le Mémorial bordelais : On nous des services particuliers ou attachés comme stationnai<lb/>res aux principaux ports de la Grande-Bretagoe et de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na #zabanshenas_szl_0.8">
+        <p rend="labelled"><lb/>ale a co mj</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <pb facs="0003.xml"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_nrm_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>la haute perfection où est arrivé, dans ce pays, l'art mode. Les compagnies qui, pendant les deux der¬<lb/>manière qu'à l'expiration de ce délai la ligue entière de 7 fr. 25 les quatre litres et demi à 3 fr. 60 ou même<lb/>raches laitières, peu nombreuses, étsient à un prix les bergeries de M. Lasnet, propriétaire des fermes des</ab>
+        <p rend="labelled"><lb/>moutons se vendaient de i franc 30 à i franc 40 le</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>le jugement de la cour impériale de Dijon. Les frais de</p>
+        <p ana="#zabanshenas_pica-1241_0.7"><lb/>par dérouement pour les pauvres et les vieillards in-</p>
+        <p><lb/>dans notre diocèse, MM. les abbés Emile Lecomte et<lb/>Ménétrier, de Vitteaux, auteurs du Cours complet d'Bn-<lb/>seignement grammatical pour les trois langues classi-<lb/>ques, qui viennent de lui adresser la somme de cent</p>
+        <p rend="labelled"><lb/>Voici un récent arrêt de la cour de cassation que sement ainsi conçu</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>èu billet, l'huissier qui se présente le lendemain au<lb/>domicile du souscripteur pour constater le refus de<lb/>cripteur, en offrant le paiement du billet, ne lui rem-</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>constater un refus de paiement, lorsqu'on lui offre le</p>
+        <p rend="labelled"><lb/>ciotes qui a quitté Dijon depuis quelques années. O<lb/><lb/>lira sans doute avec intérêt l'extrait suivant de son</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>teur non des porcelaines, mais des faiences qu'il a ex-<lb/>posées. Il a visé à reproduire, non pour l'art seul<lb/>genre Bernard de Palissy. On sait par quelles patiente,<lb/>recherches M. Avissseau de Tours a retrouré les procé<lb/>reproduit sa manière : mais chacune de ses pièces est<lb/>eavé pour le commerce, si modéré qu'il soit en raisoq<lb/>du travail merveilleux de l'auteur. M. Barbizet, sans<lb/>avoir atteint la même perfection, a cependant obtenu<lb/>même ou son fils qui dessine toutes leurs pièces ou<lb/>M. Barbizet, 'est la variété de ces modéles.<lb/> troite eu montant de laquelle sera ajouté le cout de core, avec les formos tourmentées particullères au par les betoins intérieurs et les convenances politi-<lb/>dont les plateaux superposés sont formés de coquilles<lb/>réunies autour d'une tige, des suspensions, des raviers,<lb/>dles milicux de tables, des coupes, des cadres pour<lb/>glaces, et mille autres objet dont les formes sérieuses<lb/>Ainsi une de ses coupes, appelée à un grand succès,<lb/>est supportée par trois femmes, dans le genre égyp-<lb/>sien, aux pieds desquelles s'allonge le lion patient;<lb/>Elégante : chacune des anses est formée par les doubles<lb/>cornes d'une tête bizarro; deux petits yeux sont creusés<lb/>hu-dessous d'épais sourcils qui, obliquement tracés,<lb/>rejoignent à la fois les cornes et les deux oreilles per-<lb/>cées en limaçon; au-dessous et tout le long d'un nez les dissidences, en sauvegardant les intérèts de l'art.<lb/>aplati, se voient d'épaisses moustaches qui viennent Du reste, on saura bientôt à quoi s'en tenir; on an<lb/>couvrir les joues, moins une petite pommette aiguě et<lb/>saillante, et s'allongent en ailes de chauve-souris ; la<lb/>bouche, ouverte par un vaste rictus, masque un men-<lb/>ton fuyant. Ainsi composée, cette tête est tout un cau-<lb/>chemar : c'est hideux, mais c'est superbe de vraie in-<lb/>rention et de puissance. Sur les flancs, comme<lb/>contraste, courent de charmantes guirlandes de roses cependant un déficit assez important. Ainsi, il es<lb/>et de blanches marguerites. Il y avait cent modèles<lb/>non moins heureux dans l'exposition de M. Barbizet,<lb/>modèles qui forment un genre particulier à côté des<lb/>imitations de Palissy. Quant aux émaux, malgré la<lb/>four. Sa fabrique occupe jusqu'à vingt-cinq ouvriers,<lb/>et ses produits, recherchés en France, sont fort répan-<lb/>dus aussi à l'étranger, et surtout en Angleterre, malgré</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>Gray seront repris, au printemps prochain, entre Epinal<lb/>et Aillevillers. On assure même qu'un ingénieur de la<lb/>Compagnie de l'Est doit se rendre sous peu de jours a<lb/>sait pas encore à quel entrepreneur sera confiée l'exé-<lb/>cution de ces travaux, qui, dit-on, seront entièrement<lb/>exécutés dans l'espace de deux ans. On sait que la sec-<lb/>tion de Vesoul à Gray doit être également entreprise<lb/>en 1860, pour être de même acherée dans deux ans, de</p>
+        <p rend="labelled"><lb/>dité des plus remarquables vient de se produire dans<lb/>Champs-Bois et du Rhône, canton de Champlitte. Une<lb/>As sont tous vivants, beaux et bien portanio.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.8 #zabanshenas_fr_0.3">
+        <p><lb/>i l'histoire populaire illustrée de l'armée d'lalie, quils</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><lb/>tre rester membres de cette Société et garder leurs France parait chose certaine ; la question est, dit-on,<lb/>tissement pour un article publié le 3; cet avertisse- économique de l'union. Les voyageurs qui arrivent de<lb/>que son but évident est d'exciter l'agitation dans les un quart de siècle, le nouveau monde sera formé d<lb/>signataire de l'article sus-visé, et de M. Acquier, gérant despotisme, on voit se manifester chaque jour quelque<lb/>Croates qui formeraient l'avant-garde d'un corps de rameuse, les étamines diadelphes, — neuf enrouléas</ab>
+        <p rend="labelled"><lb/>et que le ministre de l'intérieur a déjà informé tous<lb/>les fonctionnaires publics qu'ils avaient à opter en</p>
+        <p rend="labelled"><lb/>son numéro du 12 janvier courant, sous le titre : Af¬</p>
+        <p rend="labelled"><lb/>inexactitudes graves et dépasse les limites d'une dis-<lb/>cussion loyale en cherchant à tromper l'opinion pu-<lb/>blique sur les vrais motifs de la retraite de la muni-</p>
+        <p rend="labelled"><lb/>la Gironde, dans la personne de M. Gounouilhon, pro-<lb/>priétaire-gérant, et dans celle de M. André Lavertu- 100,000 hommes, sont arrivés dans cette ville.</p>
+        <p rend="labelled"><lb/>ron, dans son numéro du 3 janvier 1860, commençant<lb/>par ces mois : «En lisant cette brochure, il n'est</p>
+        <p rend="labelled"><lb/>l'Echo de lAveyron, dans la personne de M. Vigroux,</p>
+        <p rend="labelled"><lb/>est toujours l'objet de préoccupations publiques. On<lb/>ne doute pas qu’il ne sorte du programme impéria<lb/>des modifications douanières d'une grande importance<lb/>Néanmoins, on croit que les feuilles anglaises exagè¬<lb/>rent leur joie ou supposent prématurément que le ca-<lb/>binet de Paris est décidé à appliquer les théories du<lb/>libre échange. On assure, en effet, que les réformes<lb/>douanières contenues en germe dans le programme ou<lb/>spécifiées dans le projet de traité négocié avec l'An-<lb/>gleterre, seront très-strictement définies et limitées,</p>
+        <p rend="labelled"><lb/>seront casernés, va être ouverte prochainement<lb/>Strasbourg. Le batiment affecté à cet établissement<lb/>contiendra deux cents élèves, un directeur et tout un<lb/>état-major. La médecine militaire devient une vérita-<lb/>ble carrière pour ceux qui se destinent à suivre cette</p>
+        <p rend="labelled"><lb/>projet de règloment concernant les théatres de provin-<lb/>ce. Cette question, si longtemps controrersée et qui<lb/>présente tant de difficultés d'exécution, parait avoir été<lb/>résolue dans le règlement qu'on prépare de la manière<lb/>la plus équitable. Le nouveau projet concilicrait toutes<lb/>nonce la mise à exécution comme très-prochaine. Pour<lb/>vous donner une idée des prétentions excessives des<lb/>ténors et des chanteuses, prétentions auxquelles no<lb/>savent pas assez résister les directeurs, je vous dira<lb/>que l'Opéra-Comique, qui a encaissé pendant l'anné.<lb/>1859 un million vingt-cinq mille francs de recette, a<lb/>prouvé aujourd'hui qu'un million vingt-cinq mille<lb/>francs sont insuffisants pour faire marcher un théâtre<lb/>comme l'Opéra-Comique. Notez qu'en outre de cette<lb/>recette, l'Opéra-Comique reçoit de l'Etat une subven¬</p>
+        <p rend="labelled"><lb/>der, pour l'émission des obligations à créer en 1860,</p>
+        <p><lb/>sition du syndicat, l'époque d'ouverture de la sous¬</p>
+        <p rend="labelled"><lb/>duire les droits sur les vins français, de moitié selon</p>
+        <p rend="labelled"><lb/>nombre de villes où les théories libre-échangistes<lb/>n'ont jamais été en honneur, vont voter des adresses a<lb/>Bordeaux, Nantes, etc., la lettre impériale a été ac¬</p>
+        <p rend="labelled"><lb/>que son effectif de 50 mille hommes serait porto<lb/>prétends pas vous en garantir l'exactitude; je crois, au<lb/>contraire, qu'ils ne doivent être accueillis qu'avec une</p>
+        <p rend="labelled"><lb/>ment par un traité entre les deux pays, le Piémont s</p>
+        <p rend="labelled"><lb/>Vu le premier avertissement adressé au journal la de la Vénétie. Ce n'est pas seulement à Venise que l'a<lb/>veaux progrès, mais dans les provinces, à Padoue, Vi<lb/>cence et Vérone. Il est probable que l'organisation</p>
+        <p rend="labelled"><lb/>lettres de Venise, que plusieurs détschements de</p>
+        <p rend="labelled"><lb/>d'une mélancolie conforme à la situation politique et<lb/>mais súrement, à une transformation gouvernemen<lb/>ration. Il ne manque pas, sur les bords des grande<lb/>plusieurs monarchies. Contraste étrange ! tandis qu'et<lb/>Amérique, pays de libéralismo, les adversaires de l'es<lb/>clavage sont traqués ou pendus, en Russie, pays de<lb/>progrès favorable à l'indépendance de l'homme et à ss</p>
+        <p rend="labelled"><lb/>Hét., 290 tr. — Ponderies. —TerNe B, 5. </p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <ab><milestone unit="column" n="2"/><lb/>I</ab>
+        <p><lb/>Turin, le 17 janvier. La Gasette officielle de Pori<lb/>du 17 annonce que les membres du ministi</p>
+        <p><lb/>sition du nouveau cabinet. On croit que dès demain<lb/>M. le comte de Cavour présentera sa liste à la sanction</p>
+        <p rend="labelled"><lb/>date du 14 janvier, quola noto du Nonteur du 10 etsit<lb/>seulement parvenue au gouvernement pontifical par<lb/>la voie de Toscane, et qu'elle avait produit sur lui la<lb/>plus grande impression. Le 12, il y avait réunion des</p>
+        <p><lb/>rolus, ministre de Belgique, avait remis ses lettres de</p>
+        <p><lb/>qu'àcette date, M. de Lesseps était de retour dans</p>
+        <p rend="labelled" ana="#swadesh-fr_poit-1241_0.7"><lb/>oier. La Gazette publie le bulletin</p>
+        <p rend="labelled"><lb/>débarquement sur les bords de la rivière de Tétuan.</p>
+        <p rend="labelled"><lb/>possession des forts de la rivière de Tétuan, dont les</p>
+        <p><lb/>blecsés et des malades de l'armée d'Afrique, a déjà</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>de la rivière de Tétuan sept canons et beaucoup de</p>
+        <p><lb/>is quelques coups de canon ce</p>
+        <p><lb/>compterait 103 députés ministériels et 19 députés de;</p>
+        <p rend="labelled"><lb/>naissance et donné acte du rapport du conseil fédéral<lb/>touchant la vallée de Dappe. Considérant l'état des né-<lb/>gociations, les conjectures politiques, et convaincu que<lb/>térêt suisses, l'assemblée n'a pas voulu donner d'ins-</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.5">
+        <p><lb/>I. Engène Poujade, consul général. Enchantements et tortures<lb/>Tun mangeur d'opium. par M. Charles Baudelaire. Scenes de<lb/>na vie provinciale : La dernière, par M. Hippolyte Audeval.<lb/>L'industrie houillére en Franco : Sa situation en 1859, pa<lb/>laire en Angleterre: II. Les étoiles de nuit (missionnaires de<lb/>Londres), par M. North Peat. Questions financières et indus-<lb/>Le soir d'une bataille, — Un acte de charité, par M. Leconte<lb/>de Lisle. Chronique politique, par M. B. Hervé. Bulletín bi¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>et à la fin do chaque mois, par livraison de 14 à 15 fcuilles<lb/>et forme tous les deux mois un volume de 1,000 pages environ</p>
+        <p><lb/>rue Mazarine, O. à Paris. Prix pour les départements: 3 mois,</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.4">
+        <p rend="labelled"><lb/>genre de plantes d'une des tribus de la famille des<lb/>papilionacées. Cette tribu comprend les plantes ayant<lb/>des feuilles pennées, l'axe ou nervure centrale des fo-<lb/>lioles se terminant par une espèce de vrille simple ou<lb/>en une seule et la dixième libre, — la gousse se divi-</p>
+        <p><lb/>plantes de la même tribu, principalement par le style,<lb/>qui est filiforme et velu tout autour dans sa partie su-<lb/>péricure, ou ayant une houppe de poils en dessous du<lb/>stigmate ; les folioles sont aussi plus nombreuses dans<lb/>chaque feuille du genre de vesce que dans la plupart<lb/>des genres voisins. Il comprend nombre d'espèces,<lb/>dont une partie produit un bon fourrage pour le bé¬<lb/>tail ; mais une seule ést générálement cultivée, et trois</p>
+        <p><lb/>la plus universellement cultivée en Europe et dans<lb/>une grande partie de l'Asie. Elle a de six à dix paires<lb/>de folioles : les plus basses larges et encordées, celles<lb/>du haut souvent étroites, oblongues ou linéaires ; les<lb/>stipules sont profondément dentées, portant usuelle-<lb/>ment une tache foncée à leur centre ; les fleurs sont<lb/>ou solidaires ou parfois deux et trois ensemble, sessi-<lb/>les, rapprochées ou sur de très-courtes tiges dans l'axe<lb/>des feuilles, les pétales sont pourpres et bleus ou rou-<lb/>geâtres, sans aucun poil ; les gousses légèrement ve-</p>
+        <p><lb/>dont les plus importantes sont la vesce d'hiver et celle<lb/>d'été, différant plus dans leurs constitutions physiques,<lb/>les adaptant à ces différentes saisons, que par quelques<lb/>sensibles caractères externes; et eneno,</p>
+      </div>
+    </body>
+  </text>
+</TEI>

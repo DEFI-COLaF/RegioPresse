@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k72835868</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1874-09-26">1874</date>
+          <idno type="ARK">bpt6k72835868</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k72835868</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.1"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.1 à moins de 0.2</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>Le Journal parait le Mercredi et le Samedi.</fw>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>36e Année. — No 61.</fw>
+        <dateline><lb/>26 Septembre 1874</dateline>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>LUN NUMÉRO: 10 CENTIMES</p>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>che<lb/>IAIX</p>
+        <p rend="heading"><lb/>JOURNAL POLITIQUE</p>
+        <ab><lb/>Les Abonnements partent des 1" et 15 de chaque mois. — On reçoit les Annonces chez MM. Havas, LAretrr, BottEa et Cm. Place de la Bourse, 8, à Paris.</ab>
+        <figure type="table">
+          <head><lb/>ABONNENENTS:</head>
+        </figure>
+        <figure type="table"/>
+        <p rend="styled" ana="#zabanshenas_frp_0.8"><lb/>Tout ce qui concerne la Réoetion du dournal<lb/>doit etre adressé à BE. L.X ZNEA., Rédacteur en chef,<lb/>rue Saint-Yvés. No 11.</p>
+        <p rend="styled" ana="#zabanshenas_pica-1241_0.6"><milestone unit="column" n="3"/><lb/>Tout ce qui concerne l'Administration du Journal<lb/>loit Mire adressé ì M. MASENE, directeur-Gérent,<lb/>rue d'Aiauillon, 8</p>
+        <p rend="styled"><lb/>L'abonnemont lini, le défant do ronvoi de deux numéros<lb/>anis, équIνnUdra à un REXOUVELAEMENT.</p>
+        <p rend="styled" ana="#zabanshenas_frp_0.8"><lb/>Les articles déposés et non pubillés, ne sont pas rendrs</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.1">
+        <head><lb/>Morlaix, le 26 Septembre 1874.</head>
+        <head><lb/>ELECTIONS<lb/>VAU CONSEIL GENÉRAL</head>
+        <p><lb/>A loccasion des Eections du 4 octobre.<lb/>les Députés republicsins du Pinistere<lb/>adressent aux Electeurs l'appel suivant</p>
+        <p><lb/>CUERS CONCITOVENS,</p>
+        <p><lb/>Vous étes appelés à procèder,<lb/>dans quelques jours, au renouvelle-<lb/>ment partiel du Conseil général.<lb/>C'est pour vous une occasion de ma-<lb/>nifester une fois de plus les senti<lb/>ments qui ont anime le département<lb/>du Finstère depuis 1871, et nous<lb/>avons le ferme espoir que vous ne la<lb/>laisserez pas échapper.</p>
+        <p><lb/>L'élection départementale em-<lb/>prunte, en effet, aux circonstances<lb/>que nous traversons, une importance</p>
+        <p ana="#zabanshenas_viva-1235_0.9"><lb/>Vainement on vous dira que les<lb/>considérations politiques ne doivent<lb/>point s'y meler. Où voit-on que cette<lb/>pretendue règle soit observée? Quel<lb/>est le parti qui s'y conforme? Ne<lb/>travaillent-ils pas tous avec ardeur,<lb/>au contraire, à conquérir la prépon-<lb/>dérance dans le sein des Conseils ge-</p>
+        <p><lb/>A quoi bon, dès-lors. protester<lb/>hypocritement contre une tendance<lb/>qui est dans la loree des choses?</p>
+        <p><lb/>La politique doit rester étrangère<lb/>aux déliberations des assemblées de-<lb/>partementales. C'est une disposition<lb/>légale que nous respectons. Mais nous<lb/>serions aveugles si nous ne voyions<lb/>pas combien l'influence de ces assem-<lb/>blées s'exerce néanmoins, dans l'or-<lb/>dre politique, tant sur la marche de<lb/>l'administration départementale que<lb/>sur la conduite mème du gouverne¬</p>
+        <p><lb/>Croyez-vous que, si l'opinion répu¬<lb/>blicnine avoit dominé dans le conseil<lb/>génèral du Finistère, nous eussions<lb/>vu destituer, pour des motifs exelu-<lb/>sivement politiques, tant de maires<lb/>sympathiques aux populations et<lb/>eloisis par elles?</p>
+        <p><lb/>L'interet local lui-mème vous com-<lb/>mande done de ne pas rester indiffé-<lb/>renis aux opinions des candidais qui<lb/>apirent à l'honneur de vous repre-<lb/>senter. Mais un intérèt plus élevé<lb/>vous le commande encore plus in-<lb/>périeusemenf.</p>
+        <p><lb/>Noubliez pas que les destinees du<lb/>pays sont en suspens, que l'Assem-<lb/>blée nationale, longtemps indécise et<lb/>rendue impuissante par ses divisions,<lb/>pretend les régler dans quelques se-<lb/>maines sans vous consulter. Cest à<lb/>vous de lui faire connaitre, par toutes<lb/><lb/>les manifestations que la loi autorise,<lb/>votre ferme volonté de voir organi-<lb/>ser définitivement et mettre hors de<lb/>discussion ce gouvernement républi-<lb/>cain que vous avez aeclamè dans deux<lb/>élections solennelles.</p>
+        <p><lb/>Le scrutin du 4 octobre peut don-<lb/>ner à cet égard les renseignemeuts les<lb/>plus utiles et exereer une influence<lb/>dérisive sur les évènements</p>
+        <p><lb/>N'hésitez done pas à lui donner<lb/>toute la signification qu'il comporte.</p>
+        <p><lb/>Aux candidats qui dissimuleraient<lb/>leurs tendances derrière ce vain pre-<lb/>texte qu'on ne fait point de politique<lb/>au Conseil général, n'hésitez pas à<lb/>répondre : Nous avons assez des<lb/>équivoques; nous avons besoin de<lb/>lumière et de sincérite partout. Jous<lb/>voulons connaire le drapeau de ceux<lb/>qui briguemt nos suffrages.</p>
+        <p><lb/>Cest ainsi qu'en manifestant avec<lb/>persévéranee la volonté que vous<lb/>avez si elairement exprimee dans les<lb/>Elections des 2 juillet et 14 décembre<lb/>1875, vous arriverez à fonder cette<lb/>Republique d'ordre et de paix, ou-<lb/>verte a tous. dont tous les hommes<lb/>libéraus et modérés devraient recon-<lb/>naitre aujourd hui la nécessité abso-<lb/>lue, et que vous établirez entre tous<lb/>les pouvoirs publies l'entente qui est<lb/>indispensable à la bonne administra-</p>
+        <p><lb/>ez et</p>
+        <lg>
+          <l><lb/>e Por.</l>
+        </lg>
+        <p rend="dateline"><lb/>Députes du Finistère.</p>
+        <p><lb/>nombre des arguments que les ad-<lb/>erssires de la République, s'efforcent bien<lb/> vain du reste, de mettre en avant pour<lb/>triompher des serupules des electeurs<lb/>pour ssurer le succes de leurs candidais<lb/>aux prochaines élections, il en est un sur¬<lb/>tout contre lequel il importe de se mettra</p>
+        <p><lb/><lb/>dC<lb/> genéraux sont<lb/>absolument étrungeres à la politique gené<lb/>ont qu'un caractere d'inte-<lb/>serail par consequent impru¬<lb/>dent et mime dangereux de leur enlever.</p>
+        <p><lb/>un sophisme inacceptable et au-<lb/>quel il est bien focile de répondre.</p>
+        <p><lb/>pposons, en effet, que les electeurs,<lb/>trompes un instant par cet argument spé-<lb/>cieux et desertant le terrain politique pour<lb/>prèter leur appui à des candidats monar-<lb/>chistes, sous le prétexte que cette déter-<lb/>mination ne saurais infirmer en rien leurs<lb/>votes précédents, eussent la faiblesse de<lb/>nommer partout des Conseitlers généraux<lb/>d'opinion legitimiste; avec qu'elle ardeur<lb/>et qu'elle touchante unanimité, ne verrions<lb/>nous pas des le lendemain tous les jour¬<lb/>naux de meme nuance entonner un con¬<lb/>cert d'allegresse, et proclamer bien haut le<lb/>triomple de la royauté.</p>
+        <p><lb/>1l n'y auruit qu'une seule voix parmi<lb/>tous les thuriféraires du droit divin pour<lb/>declarer que le pays librement consulté<lb/>vient de rendre un verdiet solennel, et<lb/>qu'enfin degagée des influences révolution-<lb/>naires qui la tenaient depuis deux ans en<lb/>charte privee, la nation se prononce éner-<lb/>giquement pour le retablissement de la</p>
+        <p><lb/>Voila assurément ce que diraient le<lb/>journaux légitimistes, et si quelque clec-<lb/>teur nall s'avisait alors d'élever la voix<lb/>pour formuler quelques reserves sur la<lb/>portée et la signification qu'on vient apre<lb/><lb/>coup apporter à son vote, on lui repondres<lb/>racca. El le tour serait joue</p>
+        <p><lb/>Nous déſions nos adversaires de nous dé¬<lb/>mentir sur ce point et voila ce qui prouve<lb/><lb/>péremptoirement que les Elections du<lb/>octobre ont, endepit de tous les subterfuges,<lb/>un caractere politique qu'il est impossible<lb/>de leur enlever.</p>
+        <p><lb/>An surplus, avec le suffrage universel,<lb/>pratique surtout a l'époque que nous tra-<lb/>versons aujourd'hui, c'est-a-dire en face<lb/>des incertitudes du présent et des appré-<lb/>hensions d'un avenir sans lendemain,<lb/>toute élection quelqu'en soit l'objet prend<lb/>immédiatement une couleur politique, et<lb/>ce sernit mécounnitre à la fois la logique<lb/>des faits et des idees que de demander aux<lb/>electeurs de choisir, a un degré quelconque,<lb/>des dépositaires d'un pouvoir plus ou<lb/>moins étendu, et de pretendre en méme<lb/>temps que le choix de ces dépositaires ne<fw type="digitisation-artefact"><lb/>urce ai./Bieue na e Frnce</fw></p>
+        <figure type="decoration"/>
+      </div>
+    </body>
+  </text>
+</TEI>

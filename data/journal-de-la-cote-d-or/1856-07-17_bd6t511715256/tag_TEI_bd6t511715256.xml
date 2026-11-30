@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511715256</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1856-07-17">1856</date>
+          <idno type="ARK">bd6t511715256</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511715256</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.5"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.5"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_fr_0.9"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_lin_0.6"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.6"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_nrm_0.7"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+      <div ana="#zabanshenas_lin_0.6">
+        <pb facs="0001.xml"/>
+        <head><lb/>: Feuille Politique, Littéraire, Commerciale et Industrielle,</head>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="2"/><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.5">
+        <ab><milestone unit="column" n="1"/><lb/>sement n'est pas indispensable pour le service des usi-</ab>
+        <ab type="head"><lb/>Il n'y a rien en politique dans ce moment. La politi¬</ab>
+        <p><lb/>que a sa saison morte comme les affaires. Il est vrai ce-<lb/>pendant qu'après avoir été longtemps tu, le nom de la<lb/>Pologne vient d'être prononcé à la chambre des lords;<lb/>rien de dangereux, et le trône d'Alexandre Il n’en res-<lb/>sentira aucune secousse. En effet, les paroles de lord<lb/>qu'une espérance ou un vœu pour la nationalité polo¬<lb/>naise. Lord Clarendon se garde bien d'être dur et se¬<lb/>rère comme lorsqu'il s’agit de la Grèce ou du roi de</p>
+        <p><lb/>Is. Vincen<lb/>plétement 1</p>
+        <p><lb/>La société d'acclimatation, dans sa séance du 28 mars.<lb/> entendu un rapport de M. Millet sur les mesures<lb/>prendre pour assurer le repeuplement des cours d'eau<lb/>de la France. Ce rapport a été inséré dans le bulletin de<lb/>la société du mois de mai, et a dù être envoyé à MM. les<lb/>ministres des finances, de la marine et de l'agriculture,<lb/>à MM. les préfets des départements, et aux autres fonc-<lb/>tionnaires dans les attributions desquels sont placés les</p>
+        <p><lb/>Dans l'état actuel des cours d'eau de la Prance, ce</p>
+        <p rend="labelled"><lb/>barrages de manière à permettre la remonte des pois-<lb/>sons migrateurs et la libre circulation des poissons de</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>déreloppement des reservoirs ou viviers à poissons ma¬</p>
+        <p rend="labelled"><lb/>surveillance, de manière à protéger efficacement la re<lb/><lb/>e faire poursuivre d'offee par le ministere publie le</p>
+        <p><lb/>aux cours d'eau, diei a peu d'années, une grande partie<lb/>de ce qu'ils produisaient autrefois, et de ce qu'ils pou<lb/>raient encore produire en bons poissons comestibles,<lb/><lb/>et pour développer sur une très-grande échelle la pro¬<lb/>duction du saumon. Elles sont, d’ailleurs, les plus sim¬</p>
+        <p><lb/>n argaes artifi, elles les aluents et les ruisseaux,<lb/>On procéderait, dans des cours d'eau secondaires et</p>
+        <p><lb/>dans quelques sources convenablement disposées, à<lb/>production de l'alevin des meilleures espèces de pois-</p>
+        <p><lb/>Telles sont les considérations générales qui peuvent<lb/>donner la solution pratique d'une question très-intéres-<lb/>sante : car le rempoissonnement des cours d'eau de la<lb/>France produirait en abondance des aliments sains,<lb/>substantiels et peu coûteux, et pourrait donner, dans un<lb/>avenir peu éloigné, une première solution du beau et</p>
+        <p><lb/>Ce rempoissonnement viendrait d'ailleurs largement<lb/>compenser le déficit de produits provenant du dessé-<lb/>chement d'étangs ou de lagunes insalubres que l'indus-<lb/>trie agricole, entrant dans une voie de progrès que l'o<lb/>ne saurait trop favoriser, tend chaque jour à convertir<lb/>mandant la création d'un monument en l'honneur de l'empe-</p>
+        <p rend="labelled"><lb/>Briare sera fermé à partir du ler aodt, et rouvert le ter sep</p>
+        <p rend="labelled"><lb/>commere de la fabrique et celui du détait sont fort calmes<lb/>et l'on ne pense pas que cette morte saison, qui d'ailleurs es<lb/>normale à cette époque de l'année, doive cesser avant la ſin de<lb/>mois prochain. L'Angleterre et la Russie font encore quelques<lb/>troubles politiques qui ont cu lieu en Espagne ont fait su<lb/>pendre les achâts qui étaient commencés pour ce pays. Mais<lb/>soicries de Lyon continuent à étre vivement recherchées. La<lb/>se trouvent disponibles dans les fabriques de Lyon ont surex-</p>
+        <p rend="labelled"><lb/>Naples aux notes diplomatiques de la France et de l'Angleterre<lb/>scruit conçue en termes assez fiers et qui laissent peu d'esp<lb/>royaume des Deux-Siciles. Le roi de Nuples, comme souverair<lb/>d'une nation indépendante, refuse à tout gouvernement étran¬<lb/>trle droit de s'immiscer dans les affaires intéricures de se<lb/>Etats. Ce droit est assurément incontestableet il est incontesté:<lb/>aussi les cabincts de Paris et de Londres n'ont-ils jamais son-<lb/>Napolitaine a une politique plus conciliante euvers ses sujets<lb/>nais, comme une révolution dans le royaume de Naples pour-<lb/>ait avoir des suites très-graves pour le reste de l'Italie, et qu<lb/>P'Europe entière est intéressée à ce que la tranquillité publi¬<lb/>avuient le droit de faire des représentations amicales au cabi¬<lb/>es de Mazuinet servir de prétoxte aux partisans des doctri-</p>
+        <p rend="labelled"><lb/>bourse, vient d'avoir ses sinistres; et ce qu'il y a de facheu<lb/>pour une des parties, c'est que le tribunal de commerce de la<lb/>het pas, dans sa jurisprudence, les marchés à livrer. Il s'agis-<lb/>peux-ci pour s'exonérer de toute obligation vis-à-vis de la<lb/>qu'on devait le prévoir, a vivement ému le commeree de Pa-<lb/>fis; mais il n'est que la juste conséquence de la législation ac¬<lb/>uelle sur les jeux et les paris. L'article 1965 du Code Napo</p>
+        <p><lb/>puissent se faire un bouclier de la législation pour abriter<lb/>leur déloyauté; mais n'est-il pas plus déplorable encore de<lb/>voir le commerce honnéte so luisser trop souvent entrainer<lb/>se laisser immiscer à des opérations aléatoires, dans un genre<lb/>l'affaires qui se rattache à la grande et séricuse question de</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>Malgré les terribles exécutions des rebelles à Canton et dans<lb/>plusieurs autres endroits de la Chine, le Céleste-Empire n'er<lb/>est pas moins encore à les craindre. Beaucoup ont succombe<lb/>mais les survivants sont nombreux et ils menacent de nou<lb/>veun Canton. La révolte n'est donc pas tout à fait étouflée, et,<lb/>nu dire méme de certaines personnes, elle a des chances pour<lb/>réussir, à moins d'intervention curopéenne. Notre correspon<lb/>dantene partage pas cette opinion : l'escadre française a fait<lb/>voiles pour le Japon pour tenter de conclure avec cet emp<lb/>un fraité un peu plus avantageux que celui des Américains. Si,<lb/>après avoir visitó ces côtes inhospitalières, l'escadre faisait un<lb/>apparition en Cochinchine, elle aurait la chance de réussir<lb/>non-sculement à mettre fin à la persécution, dont les manda-<lb/>diance<lb/>avec cet empire anamique, tant les idées et les opinions ont<lb/>changé parmi les grands et les petits mandarins depuis la le¬<lb/>ment d'opinions est vraiment prodigieux. M. de Montigny est</p>
+        <p rend="labelled"><lb/>toul, qui est filleul du poëte Béranger, dont il a toujours été<lb/>graphie de Béranger qui cut quelque succès. M. Bortoul avait<lb/>alors 22 on 23 ans. Il avait fait au collége de Lyon des études<lb/>brillantes terminées sous un maître habile, M. l'abbé Noirot,<lb/>des études de droit, puis porta son ardeur sur les langues ar<lb/>ciennes et les langues étrangères. Sa vocation pour l'étude de<lb/>P'art fut décidée par l'impression profonde que produisit sur<lb/>blić en 1841, prouva par des études comparatives, contre l'o-<lb/>mais bien en France, qu'est née l'architecturo ogivale au moyen</p>
+        <p><lb/>Derenu professeur de littérature dans les ficultés des let-<lb/>tres de Lyon, Toulouse et Aix, la révolution de 1848 le trouva<lb/>loyen de la faculté des lettres à Aix. Une lettre de Béranger<lb/>le recommanda aux suffrages des électeurs des Basses-Alpes,<lb/>ve, M. Fortoul vota toujours avec le parti de Pordre, et il eut<lb/>plusieurs occasions de faire preure d'une certaine habileté des<lb/>role. Nommé après le 2 décembre ministre de la marine, il<lb/>fut peu de jours après nommé à l'instruction publique et aux<lb/>seiller à la cour de cassation, et il laisse deux jeunes en-</p>
+        <p rend="labelled"><lb/>tre à la pisciculture. Une découverte plus humble dans som<lb/>origine, mais qui doit avoir peut-être des résultats pratiques<lb/>plus immédiats, vient d'être faite par un pêcheur des Vosges,</p>
+        <p><lb/>grandes di<lb/> une semaine<lb/>entière. Elle est également praticable pour le poisson d'e<lb/>douce et le poisson de mer, et elle repose sur des procédés si</p>
+        <p><lb/>L'appareil destiné au transport est une caisse carrée en fer¬<lb/>blanc de 80 centimètres de longueur sur 40 de largeur et 60<lb/>de hauteur. Cette boite est divisée en deux compartiments sé¬<lb/>parés par une claire-voie. Dans l'un des compartiments, l'on<lb/>place le poisson; dans l'autre, le mécanisme destiné à intro-<lb/>duire dans l'eau l'air respirable nécessaire à la vie du pois-</p>
+        <p><lb/>Une expérience vient d'étre faite. Le départ a eu lieu le 11<lb/>tis de Remiremont, emportant dans des apparcils trente trui-<lb/>tes. A leur arrivée à Paris, le 13, les appareils ont été trans-<lb/>portés dans l'une des cours du ministère de l'agriculture et du<lb/>commerce, où M. le ministre a bien voulu recevoir les inven¬<lb/>teurs et constater par lui-mé̂me les résultats de leur décon¬</p>
+        <p rend="labelled"><lb/>litaires ont péri en Orient. si on ajoute a ce chiffre 13 antres<lb/>92 victimes dans le service de santé de notre armée de Gri-<lb/></p>
+        <p rend="labelled"><lb/>les pavillons, il en entre 300,000 tonnes par un. En Francc,<lb/>où l'exomption de droits n'existe qu'en fareur des navires<lb/>français, on en reçoit à peine 12,000 tonnes. L'agriculture<lb/>française reclame une faveur égale pour cet engrais, sous</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <pb facs="0002.xml"/>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>un qui leur est adresse par lerecteur de l'aendémio decette<lb/></p>
+        <p rend="labelled"><lb/>cie e do eque dans es ecnens a dina e<lb/>composition de géométrie descriptire ne seraient pas prises<lb/>seuve de la sensibilité et du dévouement don</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>le chéval est susceptible, le Journal des Villes et des Campa</p>
+        <p rend="labelled"><lb/>naison, lorsqu'un lourd camioa lancé au troi posea près de la<lb/>calèche; un des cheraux, jeune et vif, s'effraya, et l'un de ses<lb/>laissant une blessure si grave, que la pauvre béte ne pouvait<lb/>Léchappait avec abondance. La douleur du pauvre anima<lb/>chant intérét à cette scène, cétait l'attitude du second cheval<lb/>auquel étuit accouplé le blessé, la peine visible qu'il éprou¬<lb/>vait, baissant la téce et s'essayant á lécher la blessure de so<lb/>camorade; c'était, enfin, la difficulté extréme qu'éprouvale<lb/>cocher pour dételer le cheval estropié et le séparer de l'autre,</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>M. de Boussanelle, capitaine de cnvalerie, dans ses Observa<lb/>de Beauvilliers, dont M. de Bousanelle faisait partie, un che¬<lb/>feu, ayant touta coup les dents usées au point de ne pouvol<lb/>plus mácher le foin et broyer son avoine, fut nourri pendant<lb/>deux mois, et l'eût été davantage si on l'eût gardé, par les<lb/>deux cheraux qui mangeaient avec lui. Ces deux chevaux ti-<lb/>raient du râtelier du foin qu'ils mâchaient et jetaient ensuite<lb/>devant le vicillard; ils en usaient de même pour l'avoine,</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>des, racontait à ses compagnes qu'elle était sur le point de se<lb/>marier avec un jeunc homme qu'elle aimait passionnément et<lb/>jui la payait de retour. Elle les invita toutes à sa noce, dont<lb/>le jour était fixé, et elle ajouta que cette union couronnait<lb/>tous ses voux et qu'elle n'avait plus rien à désirer. En par<lb/>lant de son bonheur futur, les yeux de la jeune fille deve¬<lb/>naient plus brillants, son visage s'empourprait. Elle parais-<lb/>sait en proie à une surexcitation extraordinaire. Elle s'était<lb/>lerée; bientêt on la vit s'affaisser lourdement sur sa chaise,<lb/>pâlir d'une manière afficuse et laisser tomber su tête sur su<lb/>poitrine. Ses compagnes alarmées accout urent pour la soute-<lb/>nir, mais déjà Bugénie uvait cexsé d'exister. L'idée de la féli-<lb/>cité qui l'attendait venait de porter dans toutes ses facultés<lb/>vitales avaient immédiatement cessé. Elle était littéralement</p>
+        <p rend="labelled"><lb/>osi ia ble qae e de de<lb/>gance et d'une extrime solidité. L'inventeurde ce nouveau sys-<lb/>velle matière, qui a la propriété de recevoir toutes les nuan-<lb/>ces, teintes ou couleurs que l'on veut lui donner, et qui se tra-<lb/>paille presque aussi facilement que le plâtre ; de sorte qu'on<lb/>la pierre et le granit: elle se prète à tous les dessins et à toutes</p>
+        <p><lb/>de quelques heures on peut la lirer sans dunger aux epreu-<lb/>ves de la circulation, et le progrès de sa force de colésio:<lb/>tre a mêmede detier la pioche, le ciseu et le martean.</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.7"><lb/>ment âune des fétes de la cour à Saint-Cloud, Pour passer<lb/>d'un salon à un autre, il fallait traverser un défilé fort étroit<lb/>mais charmant; deux immenses robes de gaze fermaient le</p>
+        <p rend="labelled"><lb/>ecfore de comprimer les plis boffants de sa robe, et dit en<lb/>souriant : — Tâchez de paster, monseigacur. Nos couturières<lb/>mettent aujourd'hui tant d'étoffe aux jupes... — Qu’il n’er<lb/>reste plus pour le corsage, répond en souriant le spirituel pré-</p>
+        <p rend="labelled"><lb/>du conseil nationut que des allocations plus considerables fus<lb/>sent consacrées à l'amélioration de divers points fortifiés de la<lb/><lb/>segique<lb/>uportanco</p>
+        <figure type="decoration"/>
+        <p rend="labelled"><lb/><lb/>tion sur l'italie; en développant sa motion, il a dit que son in-<lb/>tention n’était pas d'encourager les libéraux italiens, si les<lb/>des armées étrangères. Il désire savoir ce que l'on est dispo<lb/>à faire pour la Surdaigne, et quels sont les plans du gouver¬</p>
+        <p rend="labelled"><lb/>a discretion lui délend de don</p>
+        <p rend="labelled"><lb/>aile, parce que, dans ce cus, les sociétés secrètes seraient vic<lb/>toricuses en Italie, ce que CAutriche et la Prance ne permet-</p>
+        <p><lb/>Palmerston, et retirr s4 motion, qui demundait la prodluctior<lb/>de la correspondance étrangère échangée au sujet des affaires</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Dans la chumbre haate, lord Lyndhurst a fait également</p>
+        <p><lb/>lintention de l'Angieterre n'était pus d'abandonner l'Italie<lb/>msque les négocdtiils uncee petdantes ne permettaient</p>
+        <p rend="labelled"><lb/>Marscitte. 15 juillet. De nomt dux arrivage¬</p>
+        <p><lb/>one du 7 juille</p>
+        <p><lb/>Les Turcs espèrent que l'évacaation sera complète arant le</p>
+        <p><lb/>ention de la frontire.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.9"><lb/>tive d'une souscription en Grèce pour venir au secours des</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <ab ana="#zabanshenas_fr_0.7"><milestone unit="column" n="1"/><lb/>M. le curé de Longehamps, prodait d'une quête fuite dans cette</ab>
+        <p rend="labelled" ana="#swadesh-fr_pica-1241_0.5"><lb/>0 . p le consel mune pulte fate àl'éise et u o</p>
+        <p><lb/>nier, a été installe dans une séance du conseil munici-<lb/>al par M. le préfet, qui a prononcé à cette occasion le</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>lait, d'une manière trop spéciule, le douloureux et ineflaça-</p>
+        <p><lb/>quents rapports, les rures qualités, les intentions toujours droi-</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>pourrais-je dire de plus en ce moment? Nous étions hier les<lb/>témoins des regrets unanimes de la population qui se pressait<lb/>aux funérailles de M. André! C'est là le plus bel éloge, le plus</p>
+        <p><lb/>n'attestent-elles pas quil y a dans le cocur humnin un senti-<lb/>ment profond d'équité qui se fait jour tot où tard, et l'empor<lb/>te sur les petites passions que les circonstances ont fait naitra?</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>entrainer à d'injustes préventions que les hommes sages n'ne<lb/>cueillent pas; mais souvent aussi, il faut le reconnaître, elle est<lb/>plus clairvoyante et se prononce suivant les lois de l'impar-</p>
+        <figure type="decoration"/>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>blique n'avait pas attendu sa mort pour lui rer <lb/>ublique n'avait pas attendu sa mort pour lui rendre ;<lb/></p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>l'empereur vient dappeler M. Vernier aux fonctions importun¬<lb/>tes de muire de Dijon, en remplacement de son respectable</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>nistration municipule, a sanctionné, Messieurs, le choix qu'a.<lb/>vaient fait les électcurs de cette ville et de l'arrondissement, il</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>sans doute, mais très-lourde aussi, qui lui est imposée, donne<lb/>a mesure de son dévouement au gouvernement de l'empereur</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>blique, quil roncontrera dans l'accomplissement de la ti¬</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>fait sous P'administration de M. André, en lui prêtant la foree<lb/>fifs et délibérants ; il reste beaucoup à faire; vous n'aban<lb/>donnerez pas l'ocuvre si bien commencée, j'en ai la convie¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>m'ont appele les bienveillantes instances du gouvernement,<lb/>per au milicu de vous ; et cette impression pénible ne résulte<lb/>pas sealement pour moi d'une vive et respectueuse affection<lb/>profondément froissée par un cruel événement; elle tient en<lb/>/<lb/>re et surtout au sentiment de mon insuffisance pour sue</p>
+        <p><lb/>ue donloureuse; elle la frappe dans une ocasion solen¬<lb/>ielle où, fier et heureux de représenter notre ville, il espé-<lb/>importante satisfaction pour les intérèts dijonnais. Pendant<lb/>sa maladie, si courte par la durée, mais si longue par la sou<lb/>ége, il me fut donné du moins de lui fermer les yeux, sa pen-<lb/>séc, toujours dégagée de lui-même, n'a cessé d'être appliquée<lb/>aux choses de ce pays; ses derniers mots ont été pour Di-</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>cette belle et respectable vielleue; dest qu'entoure de vos<lb/>mais défant, il avait concontré toute son existence dans les de¬</p>
+        <p><lb/>de la modestie qu'il savait mêler à tous ses actes suns affuiblir<lb/><lb/>emps la mémoire de son administration ferme et mesurée<lb/>tout à la fois, à une époque difficile, où d'ailleurs, comme il se</p>
+        <p><lb/>d'autant plus que l'observation des convenances administra¬<lb/>kives doit me priver encore d'une collaboration dont tous, ico<lb/>du moins, nous savons apprécier le rare mérite; et je vou<lb/>nétais fortifié à l'idéc de la bienveillance que déjà vous m'a¬<lb/>orer le magistrat qui préside si lieurcusement depuis cinq</p>
+        <p><lb/>sympathies, je dirais presque de votre umitié. Vous accorde-<lb/>rez ce sentiment à mes premiers efforts, et j'espère être assez</p>
+        <p><lb/>des complications et des périls de toute nature, a su dévelop-<lb/>uer tous les éléments de la prospérité publique, je viens san<lb/>aucun empressement ambitieux, mais avec le courage modeste<lb/>mencée dans cette ville ćiégante et polie, qui ne veut pos re;<lb/>ter en arrière du mouvement général des améliorations utiles.<lb/>grandes choses de ce monde. La religion, les lettres et les scien<lb/>ces, l'industric, les arts et le commerce, sont à des degrés di¬<lb/>vers des intérêts de premier ordre, qui souvent aboutissent à<lb/>voir les encourager dans co ben pays, u rscette ttr fécond</p>
+        <pb facs="0003.xml"/>
+        <ab><milestone unit="column" n="1"/><lb/><lb/>ebuse. En voici le programme:<lb/>ls rôtres ; et i, contre toute attente, l'abondance devait en¬<lb/>fille; que le travail et la bonne conduite sont les premières<lb/>tion quotidienne. Elle sait que la rigueur des temps impose<lb/>moi, qu'on r'encontre trop souvent des misères imméritées,<lb/>sées s'ouvriront cette a<lb/>dentes, au mois d'octobre, au chef-lieu de chaque dé-</ab>
+        <p><lb/>des ponts et chaussées qui se seront serieusement pré<lb/>leurs demandes par l'intermédiaire de leurs chefs. Cha¬<lb/>que demande sera accompagnée d'un acte de naissanc-<lb/>dûment légalisé, ou de toute autre pièce authentique</p>
+        <p><lb/>Les candidats étrangers à l'administration pourront<lb/>par l'intermédiaire du préfet ou de l'ingénieur en chef</p>
+        <p><lb/>vant être arrêté au plus tard au commencement de sep<lb/>tembre, toute demande qui parviendrait au ministère</p>
+        <p rend="labelled"><lb/>monte de</p>
+        <p rend="labelled"><lb/>chez M. Marion, à Corcelles-lez-Citeaux; Castor (trait)<lb/>che M. Eie, a Fontaine-rancaise , Kalifa. ita et Re</p>
+        <p><lb/>trait, chez M. Tissot, a Brazey-en Plaine ; Pédagoue<lb/>trait), chez M. Masson, à Eguilly, et Trugny (trait), chez</p>
+        <p rend="labelled"><lb/>rai), chez M. Bertrand, à Brouilard (Vics.- Thil)<lb/>Sansonnet (trait), chez M. Langonnier, à Munois (Dal<lb/>cey); Jaspé (trait), chez M. Guérard, à Fresne; Briquer<lb/>M. Cortot, à Darcy, et Robert (trait), chez M. Lanier, à</p>
+        <p rend="labelled"><lb/> l'hôtel de la préfecture, sous la présidence de M. e<lb/>Préfet, à l'adjudication publique, au rabais, par voie de</p>
+        <p><lb/>bytère et autres travaux, évalués, d'après le devis dres<lb/>sé par M. Phal-Blando, architecte à Auxonne, 12,499 f.</p>
+        <p rend="labelled"><lb/>pour les filles, évaluée, suivant le devis de M. Féccon</p>
+        <p rend="labelled"><lb/>Echevannes, construction d'une maison <lb/>le evis e</p>
+        <p><lb/>On prendra connaissance des plans, devis et <lb/>des charges à la préfecture, tous les jours, de 8 he</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>victime d'un vol assez important. On lui a enlevé un<lb/>billet de 1,000 fr., une somme de 55 fr. et divers effets de</p>
+        <p rend="labelled"><lb/>au milieu deses</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>aux généraux commandant les divisions militaires qu<lb/>son intention est que, cette année comme l'année der-<lb/>nière, des militaires soient mis à la disposition des cul-<lb/>tivateurs qui en auraient besoin pour les travaux de<lb/>moisson, à défaut d'un nombre suffisant d'ouvriers ci-</p>
+        <p><lb/>En conséquence, les généraux divisionnaires sont au¬<lb/>torisés à satisfaire aux demandes qui leur seront adres-<lb/>sées à cet effet, sous les conditions indiquées dans la</p>
+        <p rend="labelled"><lb/><lb/>Chanoine,<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.6"><lb/>du 61^e volume de la collection de M. Rugène de Mire-<lb/>court. Ce volume est consacré à M. Villemain, l'ex-mi¬<lb/>nistre de l'instruction publique sous Louis-Philippe. La<lb/>prochaine notice contiendra l'histoire de Cavarni, le cé¬<lb/>lèbre dessinateur. A côté du succès des Contemporains<lb/>e poursuit le succès du magniſique ouvrage illustré des<lb/>Confessions de Marion Delorme. A la fin de ce mois, les</p>
+        <p rend="labelled"><lb/>Le Parti national italien: ses vicissitudes et ses espé-<lb/>rances (suite), par Joseph Montanelli. — Le Martyr des<lb/>osophie des sciences cherchée dans leur histoire (suite<lb/>et fin), par Frédéric Morin.—La Mort du Diable (poëme).<lb/>Différend anglo-américain (droit des gens), par B. Jay,</p>
+        <p rend="labelled"><lb/>Correspondance particulière de la Revue de Paris:</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.6"><lb/>Paris, rue Louis-le-Grand, 25, et à la Librairie Nou¬<lb/></p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.6"><lb/>jours derniers, au faubourg Perpreuil, près du moulin<lb/>des Chartreux, un débris d'une charmante statuette<lb/>allo romaine, en pierre, représentant, selon toute pro-<lb/>babilité, Hercule. Cette découverte archéologique est<lb/>d'autant plus digne d'intérèt, qu'elle a eu lieu dans le<lb/>voisinage du terrain où l'on mit au jour, en 1845, le cu¬<lb/>tieux sacellum qui comprend l'Hlermès tricéphale. Pan,</p>
+        <p rend="labelled"><lb/>acre de monseigneur Landriot, évéque de la Rochelle.<lb/>Le prélat consécrateur sera Mgr de Bonald, cardinal-ar¬<lb/>chevèque de Lyon, primat des Gaules. Parmi les ponti¬<lb/>fes qui assisteront à la cérémonie, on cite NN. SS. Fran-<lb/>zoni, archevèque de Turin; Dufêtre, évèque de Nevers;<lb/>Dupanloup, évèque d'Orléans. Il parait que l'on espé-<lb/>rait aussi posséder Mgr le cardinal Mathieu, archevèque<lb/>de Besançon, et Mgr Rivet, évèque de Dijon; mais on<lb/>craint qu’ils ne puissent s’y rendre. Mgr Franzoni, ar¬<lb/>chevèque de Turin, et Mgr de Marguerye, évèque d'Au¬</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.7"><lb/>le temps est sombre et incertain. Cette température re¬<lb/>froidie peut retarder un peu l'époque de la maturité.<lb/>mais elle est plutôt favorable que nuisible à la bonne<lb/>maturation des épis ; de grandes chaleurs et des coup<lb/>de soleil feraient certainement plus de mal aux blés en<lb/>terre qu'un ciel couvert et nuageux comme nous l'avor<lb/>por de conddciem aumane des ponts et chaus- eu toute cette semaine. Il paraît que des orages ont fait</p>
+        <p><lb/>ratténue les plaintes : c'est là le voru le plus ardent de mon</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Nu la loi du 22 juin 1835, le décret du 3 juillet 1848,</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>du courant, portant convocation des électeurs du can-<lb/>de ce mois, à l'effet d'élire un membre du conseil<lb/>énéral en remplacement de M. André, décédé, arré-</p>
+        <p ana="#zabanshenas_nrm_0.7"><lb/>un, dans la aie Rniarmonque a Roei delre<lb/>en rem-</p>
+        <p rend="labelled"><lb/> 5l mars dernier. On en retranchera seulement les<lb/>oms des électeurs décédés ou privés des droits civils</p>
+        <p><lb/>devant le président, et lui remettra son bulletin pour</p>
+        <p rend="labelled"><lb/>s heures du matin à 6 heures du soir, et le dimanche<lb/>27 du même mois, de 8 heures du matin à 4 heures du</p>
+        <p rend="labelled"><lb/>Art. 4. Les urnes contenant les bulletins de vote se-<lb/>placées à l'hôtel de ville, sous la surveillance d'un poste</p>
+        <p><lb/>signé</p>
+        <p><lb/>té et signe par les membres du</p>
+        <p><lb/>des commu<lb/>es tant de ce canton que de celui de Pontailler sera<lb/>nembres du conseil général les candidats qui auront<lb/>tuni la majorité absolue des suffrages et un nombre</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Ne condition n'est pas remplie, il sera prócédé à ur<lb/>ivront la proclamation du résultat du premier tour</p>
+        <p><lb/>jorité relative, quel que soit le nombre des so</p>
+        <p rend="labelled"><lb/>rt. 7. Les cartes des électeurs leur seront envoyée<lb/>àdomicile avant le jour fixé pour l'ouverture du serte</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>niotel de ville, le 15 juillet 1850.<lb/></p>
+        <p><lb/>kieme quinzainede<lb/>sain bis-blanc est fixé; pour la deuxième quinzaine</p>
+        <p><lb/>Il est enjoint expressément aux boulangers de garnir<lb/>leurs étaux de la quantité de pain bis nécessaire à la<lb/>qualité et parfaite cuisson, et d'en vendre au détail à</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>Caulin, M. Vernier étant maire, et M. Gaulin ayant, dit-</p>
+        <p rend="labelled"><lb/>inée musicale aura lieu dimanche prochain 20 juillet.<lb/>Paui les morceaux du programme nous remarquons<lb/>a fameuse sonate de Beethoven dédiée à Kreutzer, et<lb/>Al Poisot et Jules Mercier, et que tout le monde vou¬</p>
+        <p rend="labelled"><lb/>Ar<lb/></p>
+        <p rend="labelled"><lb/>nce de quelques exécu</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/><lb/>noine, président: M. Loquin, vice-président; et M. Japiot.</p>
+        <p rend="labelled" ana="#zabanshenas_fr_0.8"><lb/>misistre de l'agriculture, du commerce et des travaux</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>Le Moniteur de ce jour contient unc liste de décorations de<lb/>la Légion d'honneur accordées à l'armée et à la marine an¬<lb/>glaise. Les généraux Simpson et Brown sont nommés grands-<lb/>eroix de TOrdre. Il est nommé quatre grands officiers, do</p>
+        <p rend="labelled"><lb/>sont partis, les uns pour leurs châteaux, les autres pour les</p>
+        <p rend="labelled"><lb/>France par la poste, est publiée ce matin par le Mo-</p>
+        <p rend="labelled"><lb/>latine, dans un des colĺgen do Pais, lo sniet daivane : De tar</p>
+        <p rend="labelled"><lb/>cclui de tous les officiers genéraux et supérieurs du génie et<lb/>tablelte de marbre qui derra être placée dans la grande salle<lb/>ériale de l'école d'application d'artillerie et du génie de</p>
+        <p rend="labelled"><lb/>On continue à prononcer beaucoup de noms parmi les-<lb/>se que le choix de Sa Majesté irait chercher e<lb/>voir là que des conjectures, elles sont tellement dans toutes<lb/>les bouches, que je crois deroir les mentionner : on désis<lb/>Crouscillies, s'il était dispose à revenir au poste qu'il a quitté</p>
+        <p rend="labelled"><lb/>déjà commence, et</p>
+        <p rend="labelled"><lb/>Le 10 il tombait de la neige sur les hautes sommités du Bu-</p>
+        <p><lb/>Dans la Moselle il a gelé dans la nuit du 2 au 3 de ce mois,</p>
+        <p><lb/>dépurtomonts inonelexpiqe<lb/>icheuse a-<lb/><lb/></p>
+        <p rend="labelled"><lb/>direets pour les six premiers mois de cette année. Lea résultats<lb/>56 millions 770,000 fr. sur 1835, et de 94 millions 918,000 f<lb/>et de 25 millions 685,000 fr. pour le deuxième trimestre. Cette<lb/>ns, les droits de fabrication des sucres indigènes et les ta-</p>
+        <p><lb/>diminution est de 5 millions. Bn revanche, on constate<lb/>egmentation de près de 2 millions pour les sucres provenant</p>
+        <p><lb/>tiel de remarquer que les nouveaux impôts établis l'année<lb/>le chiffre total de 56 miltions 770,000 fr. représentant cett</p>
+        <p rend="labelled"><lb/>drid. D'apris les dépèches et les correspondances particuliè-<lb/>mandées par le maréchul O'Donnell et les insurgés, à la tête<lb/>siste. Suivant unc dépéche, la république aurait été procla-<lb/>tations qui lui ont été faites, a voulu se montrer sur le théâtre<lb/>de l'insurrection, et sa présence a produit le meilleur effet sur<lb/>les troupes. On ajoutait que les insurgés avaient demandé<lb/>armistice; mais le général O'Donnell aurait repoussé leur de-<lb/>mande, en exigeant une soumission pure et simple. Cependunt<lb/>une dépé̀che annonce qu'ane suspension des hostilités aurait</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.7"><lb/>voii, daprès un d́hescont le<lb/>noms des membres qui comperent le nouves,<lb/></p>
+        <p><lb/>Le maréchal O'Donnell, ministre de la guerre, président du</p>
+        <p><lb/>M. stor-i,</p>
+        <p><lb/>Luzuriaga, gràce et justie</p>
+        <p rend="labelled"><lb/>villet portent que le maréchal Pelissier est arrivé dans cette<lb/>ville. La légion allemande s'embarque pour l'Angleterre. Les</p>
+        <p rend="labelled"><lb/>bre des communes a rejeté la motion de M. Oliscira tendant<lb/>à réduire les droits d'entrée sur les vins. Le bill du gouver-<lb/>pendre qur oraite a éequesde ondres et de Durham a<lb/>verser des blés dans quelques localités, mais aujour<lb/><lb/>ines<lb/><lb/>river, dans les blés couchés, c'est une maturité plus</p>
+        <p><lb/>paris et dans le nord que la récolte se présenteme</p>
+      </div>
+    </body>
+  </text>
+</TEI>

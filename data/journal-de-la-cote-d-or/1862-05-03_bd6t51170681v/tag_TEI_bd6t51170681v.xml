@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t51170681v</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-05-03">1862</date>
+          <idno type="ARK">bd6t51170681v</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t51170681v</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_gasc-1240_0.2"><catDesc>Langue « gasc-1240 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_frp_0.2"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.2 à moins de 0.3</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>18 FRANCS PAR AN.</fw>
+        <ab><milestone unit="column" n="2"/><lb/>coin de limnense chemree, et remua</ab>
+        <p rend="heading"><milestone unit="column" n="1"/><lb/>ourna</p>
+        <p rend="heading"><lb/>Feuille Politique, Littéraire, Commerciale et Industrielle</p>
+        <p rend="heading"><lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</p>
+        <figure type="table"/>
+        <p rend="heading"><lb/>ADMINISTNATION ET RÉDACTION, VLACE DU PALAIS, 2, A DILON.<lb/>des Bureaux vont oucerts tous les jours de 8 à § heure</p>
+        <p rend="heading"><lb/>Prix des abonnements</p>
+        <p rend="styled"><lb/>To q e e d Chates No</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_gasc-1240_0.2 #zabanshenas_frp_0.2">
+        <ab><lb/>lo siége et le docnicile de la<lb/>e ee et 10 oe de la <lb/>a d rae re<lb/>oires prie</ab>
+        <list>
+          <item>Kargiutré ̀ Bijca. le Marril 12 7: regu deux frones</item>
+        </list>
+        <list>
+          <item>5. La roison socialo sera Noellat et </item>
+        </list>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <figure type="decoration"/>
+        <p><lb/>daient l'abrogation des dispositions légis-<lb/>lalives contenues dans les orticles 618 et<lb/>dode e o des membes des ibuna <lb/>taient le remplacement de ces deux arti-<lb/>«les par des dispositions nouvelles plus<lb/>favorables aux intéréts du commerce et de<lb/>l'industrie, et en harmonie avec le systè</p>
+        <p><lb/>o ee e poer e de </p>
+        <p><lb/>gueur, mérite tous nos respects, mais nous<lb/>devoir de tout citoyen de signaler les<lb/>peuvent constituer une réforme et un pro-<lb/>grès utiles au bien de son pays. C'est sous<lb/>lons étudier le système d'élection des tri-</p>
+        <p><lb/>maintint cette institution. Il ne pouvait pas<lb/>en étre autrement, car le grand nombre<lb/>des affaires commerciales se renouvelant<lb/>incexsomment, leur nature, la nécessité de<lb/>les terminer promptement rendaient et<lb/>rendent encore indispensable uno juridic-<lb/>tion qui diminne les frais et les lenteurs<lb/>nécessaires des procedures en matière ei-</p>
+        <p><lb/>le choix des juges de commerce à l'assem-<lb/>bléc des négociants, banquiers, marchands,<lb/>manufacturiers, armateurs et capitaines de<lb/>navire de la ville où le tribunal était établi.<lb/>Les électeurs tenaient ainsi leur droit de<lb/>la loi et non pas du choix plus ou moins ar-</p>
+        <p><lb/>que le législateur édictait les lois qui ré¬<lb/>gissent le commerce, la juridiction spéciale<lb/>des tribunaux de commerce resta debout et<lb/>il fut décidé que cette juridietion serait en¬<lb/>core, comme elle l'avait toujours été, éle</p>
+        <p><lb/>à qui serait remis le choix des juges consu-<lb/>laires? A tous les commerçants indistincte-<lb/>ment? à tous ceux qui seralent justiciables</p>
+        <p><lb/>naturelle aujourd'hui. ne pouvait pas être<lb/>admise. On aurait établi le suffrage univer-<lb/>sel direct en matière d'élection des tribu¬<lb/>naux de commerée, c'est'à dire un système<lb/>électorol anormal et en désaecord complét<lb/>avec le syslème électoral en matière poli¬</p>
+        <p><lb/>649 du Code de Commerce, ainsi conçus:</p>
+        <p rend="labelled"><lb/>de ringi-cinq dans les villes où la populstion<lb/>villes, il doit étre augmenté à roison dun élec¬</p>
+        <p><lb/>de la loi, mais du choix du préfet. Cela<lb/>était logique à cette époque, car le Corps<lb/>Législatif, les différentes assemblées politi-<lb/>ques étaient nommées par des électeurs<lb/>dont une partie était désignée par le pou¬</p>
+        <p><lb/>pils 1807 jusqu'en 1848, mais les coné<lb/>quencos ausquelles elles donnèrent nais<lb/>sance furent l'objet de nombreuses plaintes<lb/>et de critiques émanant des hommes les</p>
+        <p><lb/>venir aux juges consulaires? L'impartialité,<lb/>la probité, une expérience approfondie des<lb/>hommes et des choses. Qu'importe qu'un<lb/>plutôt que telle autre, qu'il pense que telle<lb/>forme de goavernement est préférable<lb/>telle autre ! la politique doit rester étran¬<lb/>gère aux motifs qui déterminent son juge¬<lb/>litique doit donc rester étrangère aux<lb/>causes qui amc̀uent son choix. Auxsi lo<lb/>législateur, pénétré de ce sentiment, di-<lb/>sait-il : l'électeur sera un notable, prin-<lb/>cipalement un chef de maison des plus<lb/>anciennes et des plus recommandables par</p>
+        <p><lb/>notables n'étaient pas inspirés par les vuc¬<lb/>du législateur: la politique était un des<lb/>éléments essentiels de la notabilité. Cela<lb/>devait être; toutes les fois que la loi ne<lb/>pose pas des règles précises, infranchissa<lb/>bles, mais qu'elle abandonne son exécution<lb/>à la discrétion des hommes, nos malheu-<lb/>reuses passions humaines nous aveuglent<lb/>trop facilement et nous empêchent de voir<lb/>le but proposé par le législateur, à la place<lb/>dusu nous substituons le but que créent</p>
+        <p rend="labelled"><lb/>droit a la Paculté de Paris, s'exprime ainsi</p>
+        <p rend="labelled"><lb/>fcappé de labas foit par les préfets du pouroir<lb/>liste, en aurait eu recours àides choix et à des<lb/>exclusions inspirés par des considérations totole.</p>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="3"/><lb/>ource gallica.bnf.fr/Bibliothèqu</ab>
+        <p rend="labelled"><milestone unit="column" n="4"/><lb/>lofsé à la flxotton arbotraire da prefei, auguet<lb/>proure par lu: mals ce han oncionite ne</p>
+        <p><lb/>rières ne tiennent pas à la forme du gou-<lb/>vernement ; sous la Restauration comme<lb/>comme sous la Répotique, ils doivent se<lb/>reproduire et ils se reproduisent en effet.</p>
+        <p><lb/>lundi 28 aout 1848 (Moniteur, page 2498),<lb/>M. Dabeaux prononçait les paroles suivan-</p>
+        <p rend="labelled"><lb/>eds elsient deiguts <lb/>ilecteut élalent désignés sur de<lb/>probes, les plus capables, les plus dignes. Ce¬<lb/>de rondes e d i e ee </p>
+        <p><lb/>la même catse doit produire les mêmes ef-<lb/>fets. D'ailleurs, qu'est ce qui, aux yeux de<lb/>la plupart des citoyens, constitue l'homme<lb/>recommandable, l'homme probe ? Ce n'est<lb/>pas seulement la façon d'ogir de l'homme<lb/>dans ses rclations avec ses semblables,<lb/>c'est aussi, et trop souvent encore la ma-<lb/>nière de voir en politique. Ceux-la sont en<lb/>bien petit nombre qui, professant un res-<lb/>pect absolu pour ies opinions politiques sin-<lb/>cères, ne se laissent pas influencer dans<lb/>l'appréciation de la probité de leurs conci.<lb/>toyens, par le système politique qu'ils sui¬</p>
+        <p><lb/>IIl niy a donc pas à s'étonner que<lb/>le passé, la politique ait eu une indue</p>
+      </div>
+    </body>
+  </text>
+</TEI>

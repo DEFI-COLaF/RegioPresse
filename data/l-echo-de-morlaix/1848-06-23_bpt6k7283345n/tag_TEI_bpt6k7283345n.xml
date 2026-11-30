@@ -1,0 +1,302 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Écho de Morlaix</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k7283345n</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Écho de Morlaix : feuille d'annonces : journal politique</title>
+          <publisher>V. Guilmer (Morlaix)</publisher>
+          <date when="1848-06-23">1848</date>
+          <idno type="ARK">bpt6k7283345n</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k7283345n</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="bre">breton</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_pica-1241_0.2"><catDesc>Langue « pica-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.5"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.5 à moins de 0.6</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.9"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_fr_0.3"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.7"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.8"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_lin_0.8"><catDesc>Langue « lin » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_nrm_0.9"><catDesc>Langue « nrm » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category><category xml:id="zabanshenas_pica-1241_0.6"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pica-1241_0.7"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_pica-1241_0.8"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_viva-1235_0.3"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_wln_0.6"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_wln_0.7"><catDesc>Langue « wln » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-23">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>VENDREDI 23 JUIN 1818.</fw>
+        <dateline><lb/>DIXIEME ANNEE</dateline>
+        <figure type="decoration"/>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>FEUILLE D'ANNONC</p>
+        <ab><lb/>Les instructions concernant la surveillance des con¬</ab>
+        <p rend="styled" ana="#zabanshenas_wln_0.7"><milestone unit="column" n="1"/><lb/>Ce , Jealres, adminintratisstrieller,<lb/>agricoles, et les Avis divers.</p>
+        <p rend="labelled"><lb/>L'Eche paralt le samedi de chaque semaine.<lb/>pris de l'abonnemeni pour une année; est de 10 fr. pour Merlais, et de 11 fe.<lb/>deixent etre adresses france, au Murean du Journal<lb/>par la potte. — Les lettres, les paqueta et Parpens<lb/>. Genmea, Imptimeur-Libraire, à Merlaix,<lb/>Dn s'abenne, à Paris, à l'offre corresponda<lb/>Ch. Lasotivar et C., rue Notre-Dame des Victoires, 66 (Place de la Hourse). entrée par la rue Brongniant, eù l'on tecoit les annenees pour l'Rehe; dans les départements, chez les Libraires et<lb/>cher les Directeurs des post Prix s'insertion:</p>
+        <p rend="heading"><lb/>Aux eitoyens sous- Préfete et Maires du département</p>
+        <p><lb/>En vertu d'un arrété du pouvoir exécutif, J'arrive<lb/>parmi vous pour diriger l'administration du départe-<lb/>ment du Finistère.</p>
+        <p><lb/>La haute confiance dont le Gouvernement de la Ré-<lb/>publique a bien voulu m'honorer, m'impose des devoirs<lb/>qui ne sont pas sans diffieulté dans les circonstances<lb/>graves ou nous nous trouvons. Pour les remplir digne-<lb/>ment, je compte sur votre concours frane et loyal,<lb/>sur votre concours de Bretons.</p>
+        <p><lb/>Votre dévouement à la République et aux institu-<lb/>tions démocratiques, votre amour de l'ordre par la<lb/>liberté, et de la liberté par l'ordre, me garantit que<lb/>vous me seconderez avec fermeté et persévérance.</p>
+        <p><lb/>Notre mission est une mission de conciliation, et<lb/>les efforts de l'administration doivent tendre à réunir<lb/>fraternellement sous le drapean de la démocratie tous<lb/>les membres de la grande famille. Concitier les droits<lb/>sacres de la proprièté avec les droits non moins sacrés<lb/>du travail, faire respecter nos libertés politiques, eiviles<lb/>et religieuses, seconder de tout notre pouvoir l'essor<lb/>donné dans ce beau département à l'agriculture, à<lb/>industrie et au commeree; donner satisfaction a tous<lb/>les intérêts légitimes, tel est le but que nous devons<lb/>nous efforeer d'atteindre.</p>
+        <p><lb/>Si nos efforts sont couronnés de succès, nous aurons<lb/>fait acte de bon citoyen, car nous aurons contribué à<lb/>faire respecter et cherir la République ; nous l'aurons<lb/>assise sur des bases capables de résister à toute tenta-<lb/>tive anarchique ou réactionnaire.</p>
+        <p rend="dateline"><lb/>Salut et fraternité.</p>
+        <ab><lb/>Le Préfet du Finistère,</ab>
+        <figure type="table"/>
+        <figure type="decoration"/>
+        <p><lb/>Le Bulletin administratif de la Préfecture du dé-<lb/>ex de J. partement du Finistère, N. 947, contient les dispo-<lb/>» Y.-M. sitions suivantes :</p>
+        <p rend="heading" ana="#zabanshenas_lin_0.8"><lb/>RÉPUBLIQUE FRANCAISE.<lb/>LABERTÉ, ÉGALITÉ, PRATEANITÉ.</p>
+        <p rend="heading"><lb/>Le Commissaire du Gouvernement de la Répu-<lb/>blique française,</p>
+        <list>
+          <item>Aux citoyens Maires du département.</item>
+        </list>
+        <p><lb/>damnés libérés, qui se trouvent résumées dans la cir¬<lb/>culaire du 13 avril 1831, insérée au No 739 de ce<lb/>Bulletin, ne sont pas exactement exécutées. Les auto-<lb/>rités locales ne déplolent pas, en ce qui touche cette<lb/>Saint partie importante de leur service, toute l'activité que<lb/>l'administration est en droit d'exiger. Des libérés,<lb/>soumis à la surveillance, quittent leur residence et<lb/>voyagent dans toutes les directions sans qu'aucune<lb/>autorité y mette obstacle. Ils s'aglomèrent de la sorte<lb/>dans les grandes villes et principalement dans la capi-<lb/>tale qui devient pour eux un centre d'action où ils es-<lb/>pèrent se mouvoir impunément. Cet état de choses est<lb/>très facheux, surtout dans les eirconstances actuelles<lb/>pu le commerce et l'industrie sont en souffrance.</p>
+        <p><lb/>Je vous prie, citoyens, de vous bien pénétrer des<lb/>obligations qui résultent pour vous des articles 30 et 31<lb/>de la lol du 28 avril 1832 (article 44 et 45 du code<lb/>penal) et des iustructions spéciales qui vous ont été<lb/>successivement adressées, en ce qui intèresse l'en-<lb/>semble du service de la surveillance de la haute police.<lb/>Vous comprendrez que l'inexécution de ces disposi-<lb/>tions peut donner lieu à de graves abus et menacer la<lb/>sécurité publique. C'est donc pour vous un devoir im-<lb/>périeux de tenir la main à leur rigoureuse observation.</p>
+      </div>
+      <div type="article-continued">
+        <ab><lb/>Salut et fraternité.</ab>
+        <p><lb/>Pour le Commissaire du Gouvernement:</p>
+        <ab><lb/>le Conseiller de présecture secrétaire generat.</ab>
+        <ab><lb/>Quimper. 16 juin 1818.</ab>
+        <p rend="heading"><lb/>Le Commissaire de la République, délégué pour<lb/>le Finistère,</p>
+        <ab><lb/>Aux citoyens Maires du département.</ab>
+        <p><lb/>Depuis 22 ans que des services spéciaux existent<lb/>dans le Finistère, pour le traitement des maladies men¬<lb/>tales, il est demontré par l'observation que la médica-<lb/>tion est toujours trop attardée, et que si la folle, dès<lb/>qu'elle éelate, pouvait être traitée à l'égal de toute<lb/>autre affection, on obtiendrait assez rapidement des<lb/>guérisons plus nombreuses et moins exposées à réci-</p>
+        <p><lb/>Si pour une fièvre intermittente et la moindre bles-<lb/>sure , on s'empresse avee raison, de recourir aux res-<lb/>sources de l'art ; si mème, en fait d'hygiène, on con-<lb/>sulte la médecine qui prévient le mal, afin d'éviter<lb/>celle qui peut guérir, est-il prudent de livrer à elle-<lb/>même une maladie mentale dont les premiers sym-<lb/>ptômes céderaient à l'influence de soins immediats ?</p>
+        <p><lb/>Et à l'égard de ces divers genres d'observations qui<lb/>affligent la raison humaine et compromettent le bon-<lb/>heur des familles, faut-il négliger les premiers signes,<lb/>si d'abord l'affection parait inoffensive; faut-il attendre<lb/>qu'elle vienne à s'aggraver par la chronieité, pour ne<lb/>s'en préoccuper qu'au moment ou elle troublera l'ordre<lb/>publie et sera nuisible a la sureté des personnes.</p>
+        <p><lb/>Tel n'est point l'esprit qui distingue les vues provi-<lb/>dentielles de la loi du 30 juin 1838. N'a-t-elle pas,<lb/>dans ses prévisions, facilité l'admission immédiate<lb/>des aliénés non dangereux, catégorie des malades qui<lb/>bien souvent doit offrir plus de curabilité, puisque<lb/>l'état mental n'a pas encore atteint cette aggravation<lb/>qui inquiète et force l'insouclance à s'en préoccuper.</p>
+        <p><lb/>A ne considérer la question que sous un motif d'é-<lb/>conomie, il est démontré par l'expérience acquise de-<lb/>puis 1826, que plus un état mental sera frappé de<lb/>chronicité, plus aussi seront annihilés les secours<lb/>d'une médication trop tardive, c'est-à-dire que tout<lb/>placement opéré d'office et dès l'apparition d'un état<lb/>aigu, peut ne susciter qu'une dépense de deux à trois<lb/>mois, tandis que tout malade auquel on ne songera<lb/>qu'après plusieurs années d'invasion, imposera a sa<lb/>commune une dépense qui se prolongera indéfiniment.<lb/>Ne voyons-nous pas dans les asiles du département<lb/>des aliénés qui y végètent depuis plus de quinze ans.</p>
+        <p><lb/>Veuillez done, citoyens Maires, faire valoir ces<lb/>considérations pres des familles, afin que l'on puisse<lb/>éviter de fûcheux retards dans les soins immédiats que<lb/>réclame le moindre dérangement de la raison. Usez de,<lb/>votre influence pour combattre le préjugé qui règne<lb/>encore en ce sens, qu'il n'y à rien a faire pour les ma-<lb/>ladies de l'esprit. Soyez près des conseils municipaux<lb/>l'interprète d'une économie bien càlculée, en signalant<lb/>le bénéfice de la médication, alors que depuis plusieurs</p>
+        <p rend="dateline"><lb/>Quimper, le 7 Juin 1848.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.3">
+        <head><lb/>Salut et fraternité.</head>
+        <p rend="labelled"><lb/>Programme de la fête qui auva lieu à Carhaix.<lb/>les 27 et 28 juin 1848, à l'occasion de l'anniversaire<lb/>de l'inangration de la statue de La Tour d'Auvergne-<lb/>Corret, premier grenadier de la République.</p>
+        <p><lb/>Nous Maire de la ville de Carhaix,</p>
+        <p><lb/>Vu la délibération prise pendant la session de juin,<lb/>par laquelle le conseil municipal a décidé que l'anni-<lb/>versaire de l'inauguration du monument érigé à Car-<lb/>haix, a La Tour-d'Auvergue-Corret, serait célébré<lb/>les 27 et 28 juin;</p>
+        <p><lb/>Su les allocations de fonds votées, pour cet effet,</p>
+        <ab type="head"><lb/>Avons arrêté et arrétons sous l'approbation de</ab>
+        <ab type="head"><lb/>M. te Prefet:</ab>
+        <p><lb/>Article fer. Le 26 juin, au coucher du soleil, la fête<lb/>sera annoneée par une salve d'artitterie et par les clo-<lb/>ches de la ville sonnant à tonte volée.<lb/></p>
+        <p><lb/>Art. 2. L.e 27 juin , au lever du soleil, il sera tiré<lb/>une nouvelle salve d'artillerie, et les eloches de la ville<lb/>sonneront encore à toute volée. A ce signal, les habi-<lb/>tants sont invités à pavoiser leurs maisons des couleurs</p>
+        <p><lb/>Art. 3. A huit heures et demie du matin, le maire,<lb/>MM. les membres du conseil municipal, et les auto-<lb/>rités civiles et judiciaires de Carhaix se réuniront,<lb/>dans la salle de l'hôtel de-ville, pour de là, escortés<lb/>par la garde nationale de cette localité, précédée de sa<lb/>musique, se rendre en cortège à l'église paroissiale, et<lb/>assister au service solennel qui y sera célébré en com-<lb/>mémoration du premier grenadier de la république.<lb/>Les drapeaux donnés en mémoire de La Tour-d'Au-<lb/>vergnie, par les gardes nationales des villes de Saint<lb/>Brieue, Guingamp et Pontivy, figureront à cette céré-</p>
+        <p><lb/>Art. 4. A l'issu du service, le cortège, marchant<lb/>entre deux haies formées par la garde nationale, se<lb/>rendra sur le champ-de-bataille, pour rendre à l'image<lb/>du héros les honneurs militaires.</p>
+        <p><lb/>Art. 5. Aussitôt après cette cérémonie, une distri¬<lb/>bution de secours sera faite aux indigents de la ville</p>
+        <p rend="labelled"><lb/>Art. G. A onze heures, il y aura courses de chevaux,<lb/>pour lesquelles le conseil municipal a accordé les prix<lb/>ei-après indiques :</p>
+        <p><lb/>1° Pour les poulains et pouliches de trois ans seu-<lb/>lement, deux prix: le premier, une somme de 15 fr.,<lb/>et le second, un ruban.</p>
+        <p><lb/>2° Pour les juments au-dessus de trois ans, deux<lb/>prix : le premier, une somme de 15 fr., et le second,</p>
+        <p rend="labelled"><lb/>3° Pour les chevaux entiers au-dessus de trois ans,<lb/>deux prix : le premier, une somme de 15 fr., et le<lb/>second, un ruban.</p>
+        <p rend="labelled"><lb/>Art. 7. A quatre heures du soir, grande course à<lb/>laquelle est affectée pour prix unique, une somme de<lb/> pe pera étre disputé que par les pou¬<lb/>années, l'administration départementale du Finistère,<lb/>s'est efforcée de donner aux asiles de Quimper et de<lb/>Morlaix, tous les développements qui élèvent ces deux<lb/>services au rang des établissements dont la valeur et<lb/>la bonne tenue ont été recommandées par toutes les<lb/>inspections générales qui ont en lieu depuis 1838,:<lb/>la sollicitude du ministre de l'intèrieur.</p>
+        <p><lb/>Pour le Commissaire du Gouvernement:</p>
+        <ab><lb/>Le délègué, L.A RIOELLERIE.<fw type="digitisation-artefact"><lb/>ource gallica.bnf.fr/ Bibliothèque nauonare de ance</fw></ab>
+        <figure type="decoration"/>
+        <pb facs="0002.xml"/>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <p rend="labelled"><lb/>en ce moment preneur assez couramment est le lin. La<lb/>société linière du Finistère a continué ses achats, no-<lb/>nobstant les circonstanees, et les prix mêmes n'ont</p>
+        <p><lb/>D'ou vient done que beaucoup de cultivateurs,<lb/>ayant même besoin d'argent, s'obstinent à garder<lb/>leurs lins pour attendre la nouvelle récolte ? Ils s'at-</p>
+        <p><lb/>Cette prétention ne parait basée sur aucune proba-<lb/>bilité. La récolte de lin de 1817 a été extraordinaire</p>
+        <p><lb/>La consommation a notablement diminué, puisque<lb/>deux établissements seuls en France travaillent avec</p>
+        <p><lb/>La guerre maritime est improbable, et d'allleurs une<lb/>guerre restreindrait la consommation autant qu'elle<lb/>diminuerait les importations. Il n'y a donc pas lieu</p>
+        <p><lb/>Le lin est à très-bas-prix et tres-abondant dans toute<lb/>r'Europe, a tel point que la belle fllasse de Flandre ne<lb/>vaut pas plus de 1 fr. le kilogramme et que la premiere<lb/>qualité de Russie ne dépasse pas 72 cent. le kilo-</p>
+        <p><lb/>sente aujourd'hui sous un aspect satisfaisant, et la re-<lb/>cherche est nulle de toute part. Ce sont autant de causes<lb/>qui, suivant nous, doivent décider les cultivateurs à<lb/>vendre en ce moment. (Union, de Guingamp.)</p>
+        <p rend="labelled"><lb/>Rosay, maitre menuisier-mécanicien à Roquefort, can-<lb/>ton de Fauville, déposa au Ministère des Travaux pu-<lb/>blies divers plans et pièces, à lappui d'une découverte<lb/>qu'il a faite et qui aurait pour resultat, suivant lui,<lb/>d'empêcher les locomotives et les wagons de dérailler<lb/>sur les chemins de fer. — M. Rosay soutient que son<lb/>mécanisme peut même arrêter un convoi lancé a toute</p>
+        <p><lb/>Nous apprenons qu'après examen de ce mécanisme,<lb/>fait par bon nombre de savants, un brevet vient d'être</p>
+        <p><lb/>La petite lle d'Aurigny, désignée par les Anglais<lb/>sous le nom d'Alderney, se trouve située à l'ouest du<lb/>cap La Hogue, et à deux lieues et demie seulement de<lb/>la côte de France. Le détroit qu'elle forme entre elle<lb/>et ce cap se nomme le raz Blanchard, et comme on le<lb/>sait, ce dernier chenal, dont la profondeur est assez<lb/>grande pour donner passage à des vaisseaux de ligne ,<lb/>se jette entre les lles de Guernesey et de Jersey, et<lb/>prend dans cette direction le nom de la Deroute. C'est<lb/>par cette passe, qui n'est dangereuse que par la vio-<lb/>lence de ses courants, que firent retraite, en 1692 ,<lb/>les restes de l'escadre, après la fameuse bataille de L.a</p>
+        <p><lb/>L'llot d'Aurigny, avec une longueur d'une lieue et<lb/>demie au plus, et une largeur qui n'excède pas la moi¬<lb/>tlé de ce diamètre, avait été jusqu'iei conservé par les<lb/>Anglais, beaucoup moins comme un point important<lb/>à fortifier que comme une vigie qui, en leur permet-<lb/>tant de tout observer sur la côte de France prouvait<lb/>jusqu'à quel degrè les traités ont élevé leur puissance<lb/>en abaissant la nôtre. Cherbourg étant devenu, sur-<lb/>out depuis un demi-siècle, le port le plus redoutable<lb/>de la Manche française, devait donner à la station<lb/>d'Aurigny, qui n'en est éloignée que de quelques lieues,</p>
+        <p><lb/>Défendu par les rochers et les écueils qui l'envi-<lb/>ronnent, ne possédant que quelques eriques, dans les-<lb/>quelles les petits caboteurs ou les bateaux de pêche<lb/>tains ou pouliches, chevaux entiers ou juments qui</p>
+        <p><lb/>an trot; à dix beures, course au train. Deux prix de<lb/>10 fr. chneun sont affectés à ces courses. Les chevaux<lb/>entiers et juments de tout age seront admis à courir</p>
+        <p><lb/>Art. 9. A quatre heures du soir aura lleu la dernière<lb/>course, a laquelle est affectèe, pour prix unlque, la<lb/>somme de 60 fr. Ce prix pourra être couru indistine-<lb/>tement par les chevaux entiers et juments de tout âge</p>
+        <p><lb/>Art. 10. Dans l'intervalle des courses et jusqu'à la<lb/>nuit, il y aura chaque jour des jeux et des danses pu¬<lb/>bliques sur le champ de bataille: le soir, la ville sera<lb/>illuminée. Le 28, au soir, un feu de jole sera allumé;</p>
+        <p ana="#zabanshenas_frp_0.7"><lb/>On tirera un beau feu d'artifiee composé de fusées<lb/>volantes, de soleils fixes et tournants, de chandelles<lb/>trouvaient à peine un abri momentané, Aurigny pou-<lb/>vait croire ses abords assez diffieiles pour sa sécurité,<lb/>et sa valeur comme point militaire, assez insigniſiante<lb/>pour éloigner la convoitise de ses voisius. Mais les An¬<lb/><lb/>gtais, a ce qu'il parait, n'ont pas pensé que cette an-<lb/><lb/>cienne conquete, quelque petite qu'elle fût, dut etre<lb/>négligée, et après avoir doté Cuernesey et Jersey sur-<lb/>tout d'un supplément de fortification propre à conso-<lb/>lider dans leurs mains la tranquifle possession de ces<lb/>lles, ils ont fait exécuter à Aurigny des travaux assez<lb/>considérables pour assurer un port à cet llot, et pour<lb/>le mettre a l'abri de l'attaque qu'nuralent pu tenter<lb/>aujourd'hui contre lui des bateaux à vapeur que le<lb/>danger des rochers et des hauts-fonds n'eùt pas suffi</p>
+        <p><lb/>Depuis près d'un an, en effet, des locomotives<lb/>fonctionnant sur un chemin de fer provisoire, trans¬<lb/>portent dans le nord de l'ile les plerres, les materiaux<lb/>nécessaires aux constructions ordonnées ; et ce n'est<lb/>pas, il faut l'avouer, un spectacle sans intéret, que<lb/>celui qu'offre un gros rocher a peine habitable, sillonné<lb/>par des wagons et presentant au loin l'activité des<lb/><lb/>travaux les plus ingenieux de l'industrie moderne!<lb/></p>
+        <p rend="labelled"><lb/>apres les troubles, se trouvait peu de jours après l'as¬<lb/>sassinat de Fouque à diner chez le maire avec le citoyen<lb/>Riancourt. Au dessert, le maire se mit à dire d'un ton<lb/>très sérieux qu'il connaissait enfin l'auteur du crime.<lb/>— Eh bien ? dit avec le plus grand sang-froid Rian-<lb/>court, il faut nous le faire connaitre, et sans tarder.</p>
+        <p><lb/>L'assassin, continua le maire, doit être ici même.<lb/>Le sang-froid de Rioneourt ne se démentit pas d'a¬<lb/>vantage, et il insista pour qu'on fit connaitre le cou-<lb/>pable.—Eh bien ! dit en riant le maire ; c'est M. l'of-</p>
+        <p><lb/>vait motiée un mot dit dans la matinée par l'oficier,<lb/>et il resserra ses pistolets, en faisant observer à ses con-<lb/>vives qu'ils étaient de la meilleure espece et chargés</p>
+        <p><lb/>Peu de temps apres on acquit la certitude que ce<lb/>misérable était l'assassin, et il resta dès-lors pour cer-<lb/>tain, dans l'esprit de ces messieurs, que s'ils eussent<lb/>par hasard insisté en l'accusant du crime, la charge</p>
+        <p rend="labelled"><lb/>qui, semblable à celle de Monville, s'est abattue, sa-</p>
+        <p><lb/>espace d'environ deux lieues. Plus de quatre mille ar-<lb/>bres ont été renversès, des bâtiments, des maisons<lb/>ont été rases. L'ancienne propriété du marquis d'E-<lb/>tampes a eu, pour sa part, plus de deux mille arbres</p>
+        <p><lb/>terre dans une autre, à une distance de vingt-cinq à</p>
+        <p><lb/>a éte ronlée sur toute la longueur d'une vaste pièce de<lb/>blé, et a été blessée et contusionnée par d'enormes</p>
+        <p><lb/>trois-quaris des ouvriers et abaissé les salaires. Aussi</p>
+        <p><lb/>On vient de faire l'inventaire de tous les meubles:<lb/>les tableaux sont marqués à la craie. La ville d'Eu<lb/>craint qu'on ne démeuble le château, dont les visiteurs,<lb/>toujours de plus en plus rares, font aujourd'hui toute</p>
+        <p rend="labelled"><lb/>bral et d'autres villes du nord de la Franee, tennent<lb/>prêtes des colonnes de leurs gardes nationales pour<lb/><lb/>Senir, si besoin était, au secours de celle de Paris.</p>
+        <p rend="labelled"><lb/>à tous les gardes nationaux de France, et particuliè¬<lb/>rement à ceux qui, par la proximité de leurs résidenees<lb/>ou la facilité des communications peuveut promptement</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.6"><lb/>fendre l'assemblée nationale et nos libertés menacées<lb/>par la secte rétrograde qui veut nous faire reculer jus-<lb/></p>
+        <p rend="labelled"><lb/>tant que les feulles dans lesquelles vous savez pouvoir<lb/>puiser la vérité vous parviendront, délibérez et prenez</p>
+        <p rend="labelled"><lb/>avertis, si le silenee se faisait, si les publicntions qui<lb/>prêchent le désordre et le renversement de tout ee que<lb/>vous voulez conserver vous arrisaient seules; quelques<lb/>nouvelles qu'elles vous apportassent, vous n'besiterez<lb/>pas un moment: prenez vos armes, partez, et tout<lb/>ce qu'll y aura d'hommes dévoues a la patrie saura</p>
+        <p rend="labelled"><lb/>moment dans le palais des Tuileries à restaurer les</p>
+        <p rend="labelled"><lb/>culent à Dinan; de nombreux incendies ont eu lieu<lb/>dans les communes voisines. Ils sont attribués à des<lb/>forcats liberes qui se seraient répandus dans eet arron-</p>
+        <p rend="labelled" ana="#zabanshenas_frp_0.8"><lb/>cioq ans, a ete étouflér par un haricot reste dans la<lb/>trachée artère. Ne sachant à quoi attribuer son indis-<lb/>position, on a fait appeler aussitôt un médecin. Les<lb/>remèdes les plus prompts ont été sans résultat, et l'en¬<lb/>fant est mort sans qu'on sut la cause de son trépas.</p>
+        <p><lb/>Le lendemain on a procédé à l'autopsie. C'est alors<lb/>qu'on a pu connaitre la cause de la fin prématurée de</p>
+        <p rend="labelled"><lb/>inaperçu dans les circonstances actuelles, c'est la<lb/>grande quantité d'espèces que les paquebots de New-<lb/>York nous apportent en ee moment. Les deux derniers<lb/>arrivés, le Spiendid et le St. Denis, avaient à bord une<lb/>somme d'environ 850,000 piastres, soit près de cinq<lb/>millions de franes. On annonce de nouveaux envois</p>
+        <p rend="labelled"><lb/>un projet de loi portant ouverture de eredis extraor¬<lb/>dinaires pour la mobilisation de trois cents bataillons<lb/>de gardes nationales. Les éléments des bataillons mo-<lb/>bilisés seront recrutés parmi les gardes nationaux cé-<lb/>libataires de vingt à trente-einq ans. Il n'est pas ques-<lb/>tion de les distraire actuellement de leurs foyers; mais<lb/><lb/>ils sernient mis à la disposition du gouvernement et<lb/>provisoirement soumis aux réunions et aux exercices</p>
+        <p rend="labelled"><lb/>raissent tous les jours, empruntant des noms flétris<lb/>par l'histoire, comme pour porter plus sûrement dans<lb/>les esprits la menace et l'effroi. Nous en avons parenuru<lb/>plusieurs afin de nous rendre compte des conseils et<lb/>des consolations qu'ils offrent a l'envi à ce peuple<lb/>aigri et souffrant. Presque partout nous avons trouvé<lb/>des expressions de haine et des insinuations calom-<lb/>nieuses contre une partie de la poputation, qu'on pré-<lb/>sente comme hostile aux ouvriers ou insensible à leurs<lb/>miseres ; presque partout nous avons vu se reproduire,<lb/>sous une forme brutale , les absurdes soupcons qui ont<lb/>pris naissance ailleurs , et que propage uu misérable</p>
+        <p><lb/>Ah! quelle est donc la pensée de ceux qui se plaisent<lb/>ainsi a séparer en deux camps, par la déflance et la<lb/><lb/>haine, une nation que devraient unir des intérêts<lb/>communs et des sentiments de fraternité! Où prennent-<lb/>ils le triste courage de dénoncer comme ennemis, a<lb/>une partie du peuple qui souffre cruellement, il est<lb/>vrai, de l'interruption du travail, ces milliers de ci-<lb/>toyens, de bourgeois, comme ils disent, dont la for¬<lb/><lb/>tune disparait tous les jours par les mèmes causes;<lb/>qui frappés de tous les côtes à la fois dans leur crédit<lb/>anéanti, dans leurs ressources qui s'épuisent, acca-<lb/>blés par le poids de l'impôt, qui s'accrolt en propartion<lb/>de leur détresse, et n'entrevoyant point de terme à<lb/>cette situation déplorable, ont encore la douleur de<lb/>voir leurs intentions méconnues et leurs sentiments<lb/>pour la clsse laboricuJourn. de furr edu fame.</p>
+        <p><lb/>5^e République démocratique. Lamartine. — A. Mar¬</p>
+        <pb facs="0003.xml"/>
+        <p rend="labelled"><lb/>atteint d'une afection de la moclle épiniere. Son état</p>
+        <p rend="labelled"><lb/>sée de l'examen des papiers trouves chez Robespierre<lb/>et ses complices. Le rapporteur était le eitoyen repré-<lb/>sentant Courtois (de l'Aube): Son rapport fut imprimé.<lb/>Nous avons entre les mains un exemplaire de ce tra-<lb/>vail et nous trouvons la preuve que les traditions d'une<lb/>certaine république se conservent précieusement. Nous</p>
+        <p rend="labelled" ana="#zabanshenas_nrm_0.9"><lb/>peuple, en sans culottisant tout aux dépens du bien<lb/>publie, en excluant les hommes instruits et ceux qui<lb/>possédaient quelques biens de toutes les places, pour<lb/>les donner à des hommes sans talent et sans ressourees,<lb/>mais choisis de manière à ce que le peuple crût que<lb/>c'était lui-même que l'on choisissait, qu'on n'était oc-</p>
+        <p rend="labelled"><lb/>jeune fille qui s'est précipitée dans ses bras, en s'é-<lb/>criant : «Oh! ne le tuez pas, c'est mon père ! « vient<lb/>d'épouser sa libératrice. Il y a tout un roman dans<lb/>cette histoire. Après avoir caché chez une vieille tante<lb/>de ses amies le soldat fidèle à sa consigne, la jeune<lb/>fille nommée Marie Bequet, lingère de son état, tra-<lb/>vaillait nuit et jour pour subvenir à son existence ;<lb/>mais le travail devenant plus rare, et l'argent, effrayé<lb/>par l'émeute, moins abondant, Marie Bequet se trouva</p>
+        <p><lb/>Un matin elle se rendit chez un perruquier-coiffeur,<lb/>et lui vendit pour une somme fort modique les cheveux<lb/>blonds qui paraient sa jolie tête. Quelques jours après,<lb/>elle recourut au Mont-de-Piété; plus tard enfin, épui-<lb/>sée par la lutte, elle prit le chemin de l'hôpital en re¬<lb/>commandant à Dieu le pauvre garde municipal qu'elle</p>
+        <p><lb/>Dieu entendit sa prière et l'exauca ; le proserit put<lb/>sortir de sa retraite. Protégé alors par un de ses an¬<lb/>ciens officiers, il ne tarda pas à obtenir un emploi lu-<lb/>cratif qu'ill accepta avec d'autant plus de bonheur,<lb/>qu'll lui permettait de changer son rôle de protégé<lb/>contre celui de protecteur. En effet, il courut à l'hô-<lb/>pital où était sa libératrice, et lui offrit son eccur et</p>
+        <p rend="labelled"><lb/>au rédacteur du Drapeau blanc s'adressa en ces termes</p>
+        <p><lb/>Montsir, enseignir à moi la Martinfil, crapand</p>
+        <p><lb/>Montez, répondit le concierge en se pâmant de rire:<lb/>Cette aneedote était un exemple de l'inconvénient</p>
+        <p><lb/>qu'il y a d'employer des Suisses pour les commissions<lb/>délicates. — Bientôt, tous les enfants du quartier,<lb/>ayant appris cette particularité, ne purent plus voir<lb/>M. Martainville sortir de chez lui, ou y entrer, sans</p>
+        <p><lb/>Eh! voila la Martinfil, crapaud blanc, détrac-</p>
+        <p><lb/>Quelque chose de fort analogue se passe dans la rue<lb/>Montmartre et sur les boulevarts depuis quelques jours.<lb/>Au nombre des crieurs qui colportent la Presse et fa-<lb/>tiguent à toute seconde l'oreille des passants, on re-<lb/>marque quatre à cinq enfants de l'Helvétie qui crient</p>
+        <p rend="labelled"><lb/>seulement le privilège de faire fanatisme au club des<lb/>femmes, mais encore depuis que le citoyen Crémieux<lb/>s'est institué le champion de cette réforme, elle s'agite,<lb/>pour ainsi dire, partout. Il est vrai qu'il y a peu de<lb/>questions qui s'adressent à autant d'intéressés. A ce<lb/>propos on nous signale un fait que nous recommandons<lb/>aux préconisateurs du divorce, et qui pourrait être un</p>
+        <p><lb/>Il y a trente-deux ans bientôt que les époux Tour¬<lb/>nade, de la commune de F....le, sont unis par les<lb/>liens indissolubles du conjungo. Après une lune de<lb/>miel qui a duré deux fois vingt-quatre heures, l'ho¬<lb/>rizon matrimonial s'est subitement obscurei, et depuis,<lb/>chose pénible à dire, l'orage a constamment grondé<lb/><lb/>dans le ménage Tournade. Pendant les vingt premières<lb/>années de cette union peu heureuse, le chef de la<lb/>communauté a été condamné seize fois pour sévices<lb/>envers sa moitié, qui alors était la plus faible. Mais<lb/>une paralysie malencontreuse, en privant le malheu-<lb/>reux Tournade d'une partie de ses facultés, est voune<lb/>intervertir les rôles, et donner l'avantage à la femme,<lb/>qui s'est amplement dedommagée des mauvais jours<lb/>qu'elle avait ens à subir. Depuis douze ans elle a com-<lb/>paru à son tour, à diverses reprises, devant la justice,<lb/>pour mauvais traitements sur la personne de son mari<lb/>impuissant à se venger. Le temps n'avait pu lui-même<lb/>diminuer l'aversion mutuelle de ces deux époux, et il<lb/>y a trois semaines à peine, dans une des rixes quoti¬<lb/>diennes, Tournade sortait des mains de sa mégère,<lb/>tout sanglant et avec une oreille considérablement di-</p>
+        <p><lb/>Eh bien, qui le croirait? Il a suffi d'un article de<lb/>journal pour obtenir un résultat devant lequel le temps</p>
+        <p><lb/>maison du projet de loi sur le divoree, a ramené<lb/>comme par enchantement, la paix entre les époux<lb/>Tournade qui pour la première fois se sont trouves<lb/>d'accord. La perspective d'un divorce possible les a<lb/>tellement seduits, que depuis ce moment, les que-<lb/>relles ont cessé, et que Tournade a vu s'écouler la der<lb/>nière quinzaine, sans expier trop durement ses torts<lb/>passes. N'est-ce pas la une des plus belles réclames en</p>
+        <p rend="labelled"><lb/>Qu'on ne meurt pas de douleur, mais qu'on meurt<lb/>de joie ! Un assez grand nombre d'exempies ont donné<lb/>raison a cette croyance; mais en voici un des plus<lb/>saisissants, car il prouve que le bonheur, si puerile<lb/>que soit sa source, peut devenir funeste à celui qui</p>
+        <p><lb/>barets de nos environs : il s'agissait d'un grand com-<lb/>bat de coqs qui devait avoir lieu dans la cour de cette<lb/>auberge, et sur les chances duquel combat, avaient<lb/>été engagés de nombreux paris. Comme les lutteurs<lb/>antiques, les coqs vensient de recevoir tous les ap-<lb/>prêts nécessaires. Ils avaient déja chaussé les éperons<lb/>acérés et se mesuraient des yeux avant de se déchirer.<lb/>Bientôt l'heure sonne, et tous les assistants se préci-<lb/>pitent dans l'arène pour voir triompher ou mourir leurs<lb/>champions. Après quelques passes sans attraits, deux<lb/>coqs également vigoureux, également adroits, entrent<lb/>en liee ; c'était sur ces deux animaux que tout l'intérêt<lb/>de la journée semblait devoir se concentrer. Pendant<lb/>pres d'une demi-heure, une lutte digne des arènes de<lb/>l'Angleterre s'établit, avec des alternatives de défaite<lb/>et de triomphe ; le sang coule, de larges blessures sont<lb/>réciproquement faites et reçues, et cependant la vic-</p>
+        <p><lb/>Le propriétaire d'un de ces animaux, gros gaillard<lb/>à l'encolure apoplectique, à la face rubiconde, suis ait<lb/>avec une anxiété visible les diverses phases du com-<lb/>bat ; son visage fortement coloré, passait par tous les<lb/>tons, suivant que son champion avait l'avantage ou<lb/>le dessous; des mouvements nerveux, de violentes<lb/>contractions musculaires, indiquaient toutes les émo¬</p>
+        <p ana="#zabanshenas_pica-1241_0.6"><lb/>Après une attaque vigoureuse de son adversaire,<lb/>son coq, épuisé, venait de rouler sur le sable et cha-<lb/>cun regardait la lutte comme terminée, lorsque par<lb/>un suprème effort, l'animal se relève, et d'un coup<lb/>d'éperon désespéré déchire la cervelle de son rival qui</p>
+        <p><lb/>palit, rougit : Il veut parier, mais sa voix seteint ; il<lb/>tend les bras, chancelle et tombe. Le malheureux était<lb/>mort ! mort de jole, d'avoir vu son coq vainqueur.<lb/>Avis à ceux qui se passionnent pour ces spectacies in</p>
+        <p rend="labelled"><lb/>vaisseaux l'Erebus et le Terror, offre 2,000 livres<lb/>sterling (50,000 fr.), et l'amirauté anglaise promet<lb/>100 livres aux baleiniers qui parviendraient à ramener<lb/>en Angleterre sir John Franklin. On sait que ce marim<lb/>anglais est parti en 1845 pour faire une exploration<lb/>du pôle nord. Il devait passer par le détroit de Davis</p>
+        <p rend="labelled"><lb/>relatif aux étrangers (alien's bill). Cet acte, entra<lb/>autres dispositions, autorise l'expulsion des étrangers<lb/>du territoire anglais, dans le cas où ils commettraient<lb/>certains délits. Le but de cette nouvelle loi est prin-<lb/>cipalement d'empêcher les instigateurs de désordre de<lb/>venir faire de la propagande anarchique dans les rues<lb/>de Londres. I1 est devenu executoire depuis vendredi<lb/></p>
+        <p><lb/>nièrement, à Stafiord, d'un lion et d'une lionne. Ces<lb/>animaux n'avaient jusque-là montré aucune férocitè :<lb/>A la représentation du soir, M. Wombuell, neveu du<lb/>propriétaire de la ménagerie, entra dans leur cage,<lb/>afin de montrer aux spectateurs la docilité de ces ani-<lb/>maux. A peine y était-il entre que la lionne, d'un<lb/>bond, lui saute à la tête, le saisit au cou et le lui dé-<lb/>chire avec ses ongles. Le lion, au même moment, s'e-<lb/>tait précipité sur le malheureux, qu'il tenait terrassé<lb/>sous lui. Les eris des spectateurs étaient effroyables;<lb/>chacun se précipitait vers la porte de sortie. Un des<lb/>gardiens saisit une barre de ſer, en frappa les deux<lb/>animaux sur la tête et leur fit lächer prise. On enleva<lb/>le blessé, qui ne survivra pas, á ce qu'on assure, á ses</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <head ana="#zabanshenas_wln_0.6"><lb/>L'ivromnerie, souree de tous les maux</head>
+        <figure type="decoration"/>
+        <figure type="decoration"/>
+        <p><lb/>Dieu a donné à l'homme la parole, la raison et<lb/>l'intelligence, ce qui le distingue essentiellement des</p>
+        <p><lb/>l'abrutissement, le dégrade, et le place bien au-des-</p>
+        <p><lb/>Par l'ivrognerie, l'homme paralyse toutes ses forces<lb/>morales et physiques, détruit sa santé et se prive de</p>
+        <p><lb/>Il n'est pas heureux et ne rend pas heureux ceux</p>
+        <p><lb/>gereux, l'ivrogne pèse a tout le monde et á lui-même;<lb/>il est redouté, il fatigue, il inspire du dégoût et le</p>
+        <p><lb/>Heureux encore quand il n'est que ridicule et qu'il</p>
+        <p><lb/>L.ivrognerie est sale, débraillée, immorale, sean-<lb/>daleuse, eur elle se donne volontiers en spectacle avec</p>
+        <p><lb/>L'oisivete, dit-on, est la mère de tous les vices. Eh<lb/>bien! l'ivrognerie entraine à l'oisiveté, d'ou suit tou-</p>
+        <p><lb/>d'honneur, de délicatesse; ôte toute idée de travail,<lb/>d'ordre et d'économie; elle pousse au désordre et au</p>
+        <p><lb/>pas, ou bien, si après avoir travaillé, il dépense en<lb/>quelques heures tout le produit, et au-dela, de son</p>
+        <p><lb/>Les années comme les jours se suivent et ne se res-<lb/>semblent pas ; aujourd'hui du travail et bons gains,</p>
+        <p><lb/>Alors le découragement et la démoralisation qui font<lb/>que l'homme perd tout sentiment de dignité et prend</p>
+        <p><lb/>Législateurs, qui parlez d’organiser le travail, en-<lb/>trez d'abord dans les demeures ou trône la misère,<lb/>cherchez-en la cause et vous la trouverez la plupart</p>
+        <p><lb/>Ne perdez pas de vue surtout que le travail, sans la<lb/>conduite, l'ordre et l'économie, n'aboutit à rien et ne</p>
+        <p><lb/>les crimes, punissez-la par une loi sévère, car il vaut<lb/>mieux prévenir le mal que d'avoir à le réprimer, et<lb/>surtout ne pas attendre que l'homme soit corrompu</p>
+        <p><lb/>des contraventions, mais punissez-la en conséquence;<lb/>non pas par une amende , paree que l'ivrogne n'a pas<lb/>d'argent, et qu'alors la peine retomberait sur sa famille,<lb/>mais plutôt par la prison avec un régime diététique.<lb/>rirez ainsi la souree de bien des maux. X</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.7">
+        <p><lb/>diner. On m'a apporté un diner français, avec une<lb/>carte en français. Quelques originalités, sans doute<lb/>involontaires, se mélaient, non sans grace, à l'or-<lb/><lb/>thographe de cette carte. Comme mes yeux erraient<lb/>parmi ces riches fantaisies du rédacteur local, cher-<fw type="digitisation-artefact"><lb/>/Be e F</fw></p>
+        <pb facs="0004.xml"/>
+        <ab><milestone unit="column" n="2"/><lb/>L'ECHO DE MORLAIX.</ab>
+        <figure type="decoration"/>
+        <ab><milestone unit="column" n="1"/><lb/>chant à compléter mon diner, au dessous de ces lignes:<lb/>Haumelette au chantpinnions.<lb/>Biffeteque au craison.<lb/>Hepole d'agnot an taidgume.<lb/>Pichons au bedits-bois.<lb/>Je suis tombé sur ceci :<lb/>omsent, que calaische à la choute.<lb/>a e disioe s'engage en français. Je vous ai dit<lb/>ue gureon Dartait francais.<lb/>Voct pien, myonsir; temain matin.<lb/>Don; dis-je tout de suite.<lb/>Mais, tugnsir, il est pien tard.<lb/>Qu'est ee que crla fait?<lb/>Mais il sera nuit tans eine hère.<lb/>Eh bien!<lb/>Voir, voir quoi ? je ne demande pas à voir.<lb/>Che ne gombrends has, monsir.<lb/>Mancher guoi?<lb/>Notre calaische?</ab>
+        <ab type="head"><lb/>Calaische à la choute, 10 franes.</ab>
+        <p><lb/>Pardieu, me suis-je dit, voila un mets du pays:<lb/>calaïsche à la choute. Il faut que j'en goûte. Dix franes!</p>
+        <p rend="labelled"><lb/>u être quelque raffinement propre à la cuisine<lb/>infdre. J'appelle le garçon.</p>
+        <list>
+          <item>Mais monsir ne bourra bas foir.</item>
+        </list>
+        <p><lb/>Ah ca! c'est donc bien beau à regarder votre ca-<lb/>laische à la choute?</p>
+        <list>
+          <item>Vort peau, monsir, atmiraple, maniſigue!</item>
+        </list>
+        <list>
+          <item>Eh bien! vous m'allumerez quatre chandelles tout autour.</item>
+        </list>
+        <p><lb/>Quadre jantelles! monsir choue (lisez: monsieur<lb/>joue), ché ne gombrends bas.</p>
+        <p><lb/>Pardieu, al-je repris avec quelque impatience, je<lb/>me comprends bien, moi, j'ai faim, je veux manger.</p>
+        <p><lb/>Manger votre calalsche.</p>
+        <p><lb/>Votre choute.</p>
+        <p><lb/>Notre choute! mancher notre choute! Monsir choue,<lb/>mancher la choute ti Rhin!</p>
+        <p><lb/>lei, je suis parti d'un grand éclat de rire. Le pauvre<lb/>diable de garçon ne comprenait plus et moi je venais<lb/>de comprendre. J'avais été le jouet d'une hallucination<lb/>produite sur mon cerveau par l'orthographe éblouis-<lb/>sante de l'auberuiste. Calaische à la choute signifiait<lb/>calèche à la chute. En d'autres termes, après vous<lb/>avoir offert à diner, la carte vous offrait complaisam-<lb/>ment une calèche pour aller voir la chute du Rhin à<lb/>Laufen, moyennant dix franes. Me voyant rire, le<lb/>garȩon m'a pris pour un fou et s'en est allé en grom-<lb/>melant: « Mancher la choute! églairer la choute ti<lb/>Rhin afee quadre jantelles ! ce monsir choue.</p>
+        <p><lb/>J'ai retenu, pour demain matin, une calaische à la</p>
+        <ab><lb/>Vietor Higo.</ab>
+        <ab><lb/>ENTIEREMENT REDIGE PAR<lb/>L'orage a emporté avec lui rois, princes, ministres, institutions mème.<lb/>plus d'aristocrates, plus de bourgeois : tout le monde est peuple.<lb/>Seulement, comme de tout ce qui était rien ne reste, de nouveaux desirs naissent, de nouveaux besoins se font sentir.<lb/>La politique est le besoin universel. Que se passe-t-il à Paris? Que se passe-t-il en Europe? Que se passe-t-il dans le monde ?<lb/>Au reste, notre tache est facile : la Providence nous la trace. Dieu dicte et nous éerivons.<lb/>En Mairie à Morlaix, le</ab>
+        <figure type="table"/>
+        <ab><lb/>POUE COUEE ZA TRAETOE<lb/>UN JOURNAL PAR ALEXANDRE DUMAS,<lb/>Pour l an :<lb/>REVUE UNIVERSELIE. CIRO-<lb/>VEILLEES POLITIQUES ACTES<lb/>Pour l an:<lb/>4<lb/>NIQUEELECTORALE. SITUA-<lb/>DU GOUVEANEWENT. VCHIO<lb/>1<lb/>TION EUROPÉENNE. AS-<lb/>DES RRUITS PUELIS.<lb/>SEWELEE NATIONALE.<lb/>VASTES JUDICIAIRES.<lb/>RISTOIRE DU PAYS.<lb/>iDtCATIOS POFt-<lb/>EVENEMENS ME-<lb/>LAIRE. ORGANI-<lb/>SATION DU<lb/>MORARLES.<lb/>TRASAIL.</ab>
+        <p rend="heading"><lb/>Historique et Politique de tous les Événements, jour par jour, heure par heure,</p>
+        <list>
+          <item>La matière de</item>
+        </list>
+        <lg>
+          <l><lb/>DOUZE VOLUNES</l>
+        </lg>
+        <p rend="heading"><lb/>pour A franes par an,</p>
+        <p rend="heading"><lb/>AVEC TARLES ET COUVERTUEE.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Le propre des grands mouvements politiques, pareils à celui que nous venons de voir s'accomplir, est de changer en vingt-quatre heures la face des choses.<lb/>Alors, toute une population se trouve avoir des désirs ignorés, des besoins dont elle ne se doutait pas.<lb/>La politique, tiede, pauvre, presque honteuse du peu de place qu'elle tenait dans la vie sociale, était reléguée parmi les choses sans valeur et sans intéret.<lb/>La France dormait ; et quand la France dort, l'Europe est en léthargie.</p>
+        <p><lb/>De temps en temps seulement un souffle transalpin venait jusqu'à nous. A la voix de son souverain pontife, l'italie frémissante seconait ses chaines: la belle esclave<lb/>avait retrouvé la foree de tendre les bras vers celui-la seul dont elle attendait son salut.</p>
+        <p ana="#zabanshenas_nrm_0.9"><lb/>L'esprit de tous était aux fêtes, aux plaisirs, aux choses frivoles: on avait les fcuilletons le matin, les spectacles le soir, les Champs-Elysées et le bois dans la journée.<lb/>Cétait tout ce qu'il fallait à l'aristocratie, à la bourgeoisie, et même au peuple.</p>
+        <p><lb/>Tout-a-coup, un de ces souffles qui portent avec eux la mort du passé et la vie de l'avenir roule sur nos têtes; les pavés s'amoncètent, la fusillade pétilte. Un trône,<lb/>que l'on croyait inébranlable, s'écroule comme un de ces édifices de cartes bâtis par la main d'un enfant.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Trois mots deviennent la devise de trente-six millions d'hommes : LIBERTE, EGALITE, FRATERNTTE</p>
+        <p><lb/>Eh bien ! e'est ce que notre Revue se charge d'apprendre à ces dix millions de lecteurs qui attendent chaque matin la pâture socinte, comme les Hébreux du désert at-<lb/>tendaient chaque soir la pature matérielle.</p>
+        <p><lb/>Tableau de Paris, tableau de l'Europe, tableau du monde : vollà ce que nous nous chargeons de présenter chaque mois à la curiosité de nos abonnés.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Tout ce qui se sera passé jour par jour à Paris, jour par jour en Europe, jour par jour dans le monde, nous le raconterons. Comment le mouvement de l'univers tout<lb/>entier s'engrène a cette roue de flamme qu'on appelle Paris ; c'est ce que nous essaierons de faire comprendre en le faisant voir.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Notre journal sera, pour la révolution de 1848, ce que le journal de Prud'homme a été pour la révolution de 1793, c'est-à-dire les éphémérides les plus curieuses que<lb/>l'on puisse se procurer, puisque non-seulement Paris, non-seulement l'Europe, mais le monde tout entier posera devant nous.</p>
+        <p ana="#zabanshenas_fr_0.8"><lb/>Afin que tout le monde puisse se procurer ce Recueil, qui restera comme un monument historique du plus haut intérét, grace surtout à l'immense talent d'ALEXANDRE<lb/>DUIMAS ; afin que chaque électeur puisse recevoir un journal qui le renseigne sur ses droits et ses devoirs ; afin que tous les eitoyens possèdent un livre contenant la rela-<lb/>tion brillante, circonstanciée et la plus complète des faits et des événements du moment, ce journal, comportant la matière de douze volumes, ne coûte que a fr. par an.<lb/>Les lettres (rigoureusement affranchies) doivent contenir un mandat, sur la poste, de quatre francs, à l'ordre de M. REIGNIER, et l'on recevra franco le journal<lb/>pendant un an. — S'adresser à M. REIGNIER, rue Neure- V'irienne, 20, d Paris.</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.8">
+        <head><lb/>A LOUER</head>
+        <ab><lb/>POUR LA S' MICHEL PROCHAINE,<lb/>ENSEMBLE OU SÉPARÉMENT.<lb/>UNE MAISON fraichement réparée, rue Saint<lb/>Melaine, No 66.</ab>
+        <ab><lb/>Sadresser à Mme ADAMI, y demeurant. (6-20)</ab>
+        <ab><lb/>Certifé par l'Imprimeur soussigne.</ab>
+        <p rend="heading"><lb/>ANNONCES DIVERSES.</p>
+        <p rend="heading"><lb/>RÉSUME MENSUEL</p>
+        <p rend="heading"><lb/>ALEXANDRE DUMAS.</p>
+        <figure type="decoration"/>
+        <ab ana="#swadesh-fr_poit-1241_0.5"><lb/>Ve GUILMER, rue d'Aigulllon.<lb/>COMMISSION EN LIBRARIE.<lb/>aBONNEMENTS AUX JOuRNAUX.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_pica-1241_0.2 #zabanshenas_viva-1235_0.3">
+        <head><lb/>MOUVEMENT DU PORT, du Ieau 21 Juin.</head>
+        <head><lb/>MOUVEMENT DE LA POPULATION,</head>
+        <head><lb/>du 15 au 92 Juia.</head>
+        <p rend="structured"><lb/>NAISSANCES. — Marie-Pramier. Elle de M. M. Ne <lb/>.e leon<lb/>Charies-Yort- Marie, Sis de R. C. Le e<lb/>de M. J.P. t.e Sal<lb/>Mathille, fille naturelle<lb/>.Daursf. — Main-Fran-<lb/>Marie. ſiis de J.-1.. Le Rou<lb/>M.- M. Uameury. — Guills<lb/>ils de J. Nedellee es de<lb/>Olier, fils de R. Carre et de A. Carven<lb/>AnnadeergisF<lb/>aillo de P. P. Lactois et de M..A. . C. Reoner. — Je<lb/>Prangeis-Marie. fils osiure</p>
+        <p rend="labelled" ana="#zabanshenas_wln_0.7"><lb/> Louis-lerdinanl Rouelet coiffeur, et Flece¬<lb/>AARIAGES.<lb/>gathe Renne<lb/>"Le oellee, a ans</p>
+        <p rend="structured"><lb/>Marie-<lb/>ie tas apres sa naissance. à J. Ma¬<lb/>eniant de sese fem<lb/>Jean-Marie Nelellee.<lb/>Helene Guille<lb/><lb/>Paun de Kergarion<lb/>Rege-Marie Keriaé 17 ans, venf de l.. Souvostre,<lb/>Yvoone-Guilemette le Caff. 16a</p>
+        <p><lb/>Sariars ssrais. — Le steamer Nartaisten, de 137 a<lb/>L<lb/>capitsine Barré, venani du llasre, avee coe¬<lb/>chattn. — Le ch.-m. Jeunr-legsgeur 17. c. Le Ronr.<lb/>de fres, svee eruillete.</p>
+        <p><lb/>Errimis as Docasz. — Le meamer Nortaisies, de 137 tan¬<lb/>La u sausiri<lb/>capliaine Darte, retoutnani au lasre avec emeillette,<lb/>over feste de car¬<lb/><lb/>A.c. Hu<lb/>avec lest.<lb/>— Le flamb Henrietie<lb/>Painthisur. a. à Rordeaus avec<lb/>coeillene<lb/>Welanie J <lb/>Lasselly, aver lest<lb/><lb/><lb/>a. à Toulenbery, avec av<lb/>La bisq. Marie-dronne<lb/>Penligurn<lb/>nee lest.<lb/>a. à Frimel, sose chathan. — Le l. Jalee-Aifred, 1,<lb/>c. Laé. a. à Fécamp, svee heurre.</p>
+        <ab ana="#swadesh-fr_fr_0.9"><milestone unit="column" n="3"/><lb/>Un Volume de Librairie<lb/>contient cent soixante-dix mille lettres.<lb/>Chaque numéro du MOlS<lb/>contient cent soixante-dix mille lettres.</ab>
+        <figure type="table"/>
+        <note ana="#swadesh-fr_poit-1241_0.9">
+          <p rend="styled"><lb/>v.CUIMER, p.-b, re d'Aigills.</p>
+          <p rend="styled"><lb/>Vu pour légalisation de la signature ci-contre.<fw type="digitisation-artefact"><lb/>ource gallica.n.fr/Bibliothèque nationale de France</fw></p>
+        </note>
+        <ab><milestone unit="column" n="4"/><lb/>ALENANDRE DUMAS.</ab>
+      </div>
+    </body>
+  </text>
+</TEI>

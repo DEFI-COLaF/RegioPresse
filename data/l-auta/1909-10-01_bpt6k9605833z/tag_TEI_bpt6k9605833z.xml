@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">L'Auta</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bpt6k9605833z</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>L'Auta : que bufo un cop cado més : organe de la société les Toulousains de Toulouse et amis du vieux Toulouse / gérant P. Mesplé</title>
+          <publisher>[s.n.] (Toulouse)</publisher>
+          <date when="1909-10-01">1909</date>
+          <idno type="ARK">bpt6k9605833z</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bpt6k9605833z</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">occitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_poit-1241_0.2"><catDesc>Langue « poit-1241 » d'après la méthode swadesh+fr ; score de 0.2 à moins de 0.3</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_pap_0.8"><catDesc>Langue « pap » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_pica-1241_0.4"><catDesc>Langue « pica-1241 » d'après la méthode zabanshenas ; score de 0.4 à moins de 0.5</catDesc></category><category xml:id="zabanshenas_viva-1235_0.9"><catDesc>Langue « viva-1235 » d'après la méthode zabanshenas ; score de 0.9 à 1</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-24">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle"><lb/>O Toulouso ! Ciutat Maïralo<lb/>QUATRIEMO ANNADO. — No 15</fw>
+        <dateline><lb/>OCTOBRE 1909</dateline>
+        <ab><milestone unit="column" n="2"/><lb/>SECRÉTAIRE de la RÉDACTION:</ab>
+        <figure type="decoration"/>
+        <p rend="heading" ana="#zabanshenas_pap_0.8"><lb/>Que bufo un cop cado mes</p>
+        <ab><milestone unit="column" n="3"/><lb/>RAMOUN de la BOLhO<lb/>ADMINISTRATEUR:<lb/>Paul ROUCOLLE</ab>
+        <p rend="heading"><lb/>ORGANE<lb/>DE LA SOCIETÉ</p>
+        <ab><milestone unit="column" n="1"/><lb/>Boulevard de Strasbourg, 22</ab>
+        <lg>
+          <l><lb/>RÉDACTION et ADMINISTRATION</l>
+        </lg>
+        <p rend="styled"><lb/>Les Toulousains de Toulouse</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.6">
+        <ab><lb/>Décembre: samedi. 18 décembre.<lb/>Les réunions générales auront toujours<lb/>lieu, comme d'habitude, à 8h. 1/2 du soir</ab>
+        <ab type="head"><lb/>AVIS</ab>
+        <p rend="styled"><lb/>Les Toulousains de Toulouse sont<lb/>informés que les réunions générales de<lb/>la Socièté auront lieu tous les mois, e<lb/>troisième s'amedi; ils sont en outre pré-<lb/>venus que, desormais, il ne sera plus<lb/>envoyé de convocation particulière, les<lb/>membres de la Socièté ser ont simplement<lb/>avisés par les journaux quotidiens, qui<lb/>insèreront l'avis de la réunion.</p>
+        <p rend="styled"><lb/>Par conséquent les prochaines reu-<lb/>nions mensuelles auront lieu:</p>
+        <p><lb/>Octobre: samedi, 16 octobre.</p>
+        <p rend="styled"><lb/>Novembre: samedi, 20 novembre.</p>
+        <p rend="styled" ana="#zabanshenas_viva-1235_0.9"><lb/>a l'ancienne Faculté des Lettres, rue de<lb/>Rémusat.</p>
+        <p rend="styled"><lb/>Le Bureau et le Conseil d'administra-<lb/>tion continueront à tenir leurs réunions<lb/>mensuelles au Siège Social, caserne de<lb/>la Mission, place de la Daurade, le<lb/>deuxième dimanche de chaque mois,<lb/>à r0 h. du matin; ce même jour, les<lb/>Toulousains, membres de la Societé ou<lb/>non, pourront visiter le Musée des Tou¬<lb/>lousains, qui sera ouvert jusqu'à midi.<lb/>me traditionnel, donnent a cette assertion<lb/>un double démenti.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>D'une part, il n'est pas vrai que, dans<lb/>toute la France, les habits locaux soient<lb/>abandonnés pour la confection parisienne.<lb/>Dans la foule grouillante qui se pressait à<lb/>Arles, il y avait plusieurs milliers de Pro-<lb/>vençales revêtues de leur pittoresque cos-<lb/>tume. Cinq cents jeunes filles de 15 à 20<lb/>ans. qui prenaient pour la première fois le<lb/>corsage et la coiffe arlésiennes, sont<lb/><lb/>venues défiler devant Mistral et recevoir,<lb/>en souvenir de cette prise d’habits, une<lb/>broche artistique et un diplôme commé-<lb/>moratif.</p>
+        <p><lb/>Il y a donc dans les villes et les campa-<lb/>gues provençales bien des femmes et des<lb/>jeunes filles qui ne veulent pas laisser<lb/>perdre ce précieux héritage.</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Mais si, dans quelque pays, le souci<lb/>d'une fausse élégance, aidé de causes éco-<lb/>nomiques, poussait nos compatriotes à<lb/>sacrifier les parures et habillements tradi-<lb/>tionnels, des solennités comme les Fêtes<lb/>Virginales contribueraient certainement à<lb/>arrêter cette triste décadence. Le peuple<lb/>provençal a parfaitement compris qu'il<lb/>avait un caractère particulier, une beauté<lb/>propre; il a senti que les filles d'Arles — et<lb/>leur patrie avec elles seraient— diminuées,<lb/>si elles abandonnaient quoi que ce soit de<lb/>ce patrimoine. Et il a suffi que Mistral fit<lb/>défiler au Théâtre Antique ces centaines de<lb/>fillettes en costume local, pour que la foule<lb/>enthousiaste applaudit en elles la fidélité<lb/>triomphante à des traditions de grâce et<lb/>d'élégance. Les Provençaux qui ont accla¬<lb/>mné cette prise d'habits ne souffriront pas<lb/>que leur fiancée ni leur femme se traves-<lb/>tisse désormais en parisienne; et les<lb/>coquettes provençales qui ont obtenu ce<lb/>jour-là un éclatant succès n'abandonneront<lb/>plus le costume qui souligne si bien leur<lb/>beauté.</p>
+        <p><lb/>Grâce à Mistral, la démonstration est<lb/>faite; les costumes provinciaux ne sont<lb/>pas irrémédiablement perdus en Provence,<lb/>ils sont même en train de gagner du ter-<lb/>rain. Il ne nous reste qu'à engager les<lb/>régionalistes français à promouvoir par¬<lb/>tout de semblables tentatives. Il nous sem¬<lb/>ble bien que tous les arts soient en mar-<lb/>che vers une différenciation régionale, le<lb/>costume ne doit pas et ne peut pas rester<lb/>en arrière ; nous allons assister dans toute<lb/>la France à une admirable renaissance des<lb/>costumes provinciaux.</p>
+        <ab><lb/>Fréderic CHARPIN.</ab>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_pica-1241_0.4">
+        <head><lb/>Les Costumes provinciaux</head>
+        <figure type="decoration"/>
+        <p><lb/>Les tentatives des régionalistes qui<lb/>veulent encourager les costumes provin¬<lb/>ciaux se heurtent bien souvent à un scep-<lb/>ticisme d’autant plus dangereux qu’il<lb/>croit être bien informé. On nous dit : « Les<lb/>costumes provinciaux se meurent; vous<lb/>ne pouvez rien contre ce fait.</p>
+        <p><lb/>Les fêtes d'Arles Festo Vierginenco.<lb/>organisées par Frédéric Mistral pour for-<lb/>tifier en Provence l'attachement au costu-</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.6">
+        <head><lb/>Distinctions honorifiques</head>
+        <p><lb/>Nous avons le très grand plaisir d'an¬<lb/>noncer aux «Toulousains de Toulouse »,<lb/>que le Gouvernement vient d'accorder<lb/>plusieurs distinctions à quelques camara-<lb/>des dévoués qui font partie du bureau de<lb/>la Société; tous nos Sociétaires seront<lb/>heureux d’apprendre que nos excellents<lb/>camarades : Bezombes, vice-président des<lb/>Toulousains de Toulouse, a été nommé<lb/>Officier d'Académie, Roucolle, trésorier, et<lb/>Rougé, archiviste, Chevaliers du Mérite<lb/>Agricole.</p>
+        <p><lb/>A tous, nos sincères félicitations. Ces<lb/>distinctions s’adressent autant à notre<lb/>Societé qu’aux heureux titulaires, le Gou¬<lb/>vernement honore en leur personne l'œu-<lb/>vre à laquelle nous nous sommes consa-<lb/>crés et reconnaît ainsi hautement, en<lb/>honorant nos camarades du bureau, toute<lb/>l'utilité de notre propagande pour grouper<lb/>en un faisceau uni tous « les Toulousains<lb/>de Toulouse».</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_poit-1241_0.2 #zabanshenas_viva-1235_0.9">
+        <head><lb/>VENDEMIOS</head>
+        <lg>
+          <l><lb/>En al tems embejat, pla plasent e gaujous.</l>
+          <l><lb/>Que ven engarlandat de mamèlos daurados.</l>
+          <l><lb/>De pisso-vis petan jouts le pes del frut rous,</l>
+          <l><lb/>Del rasin aclinan las trilhos trop cargados.</l>
+        </lg>
+        <lg>
+          <l><lb/>Es tu Setembre bel de toutis esperat</l>
+          <l><lb/>Qu'as amassat la colo africo des vrenhaires,</l>
+          <l><lb/>Al darrè del cariol de semalous cargat,</l>
+          <l><lb/>Toutis ame l' panhè seguissen rifanhaires.</l>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

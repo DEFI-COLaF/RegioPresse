@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Journal de la Côte-d'Or</title>
+        <respStmt>
+          <resp>Encoding</resp>
+          <persName>
+            <surname>Anonyme</surname>
+            <forename>Anonyme</forename>
+            </persName>
+        </respStmt>
+        <funder>Inria</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Anonyme</publisher>
+        <date when="2025-12-15"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno>bd6t511707564</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Journal de la Côte-d'Or : feuille politique, littéraire, commerciale et industrielle...</title>
+          <publisher>Imprimerie de Simonnot-Carion (Dijon)</publisher>
+          <date when="1862-10-25">1862</date>
+          <idno type="ARK">bd6t511707564</idno>
+          <idno type="URI">https://gallica.bnf.fr/ark:/12148/bd6t511707564</idno>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fre">langue d'oil ou arpitan</language>
+      </langUsage>
+    </profileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ladas-ahn" version="1.0.0">
+          <label>modèle ladas fine tuné sur de la presse</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2"/>
+        </application>
+        <application ident="ppocr-medium" version="6.0.0">
+          <label>modèle d'OCR</label>
+          <ptr target="https://zenodo.org/records/21788410"/>
+        </application>
+        <application ident="kraken" version="7.10">
+          <label>moteur d'OCR avec dfine-kraken 0.4.0</label>
+          <ptr target="https://kraken.re/main/index.html"/>
+        </application>
+        <application ident="ladas2tei" version="1.0.0">
+          <label>Script de conversion ladas vers tei.</label>
+          <ptr target="https://github.com/DEFI-COLaF/LADAS2TEI"/>
+        </application>
+      </appInfo>
+    <classDecl><taxonomy xml:id="lid-taxonomy"><category xml:id="swadesh-fr_bour-1247_0.6"><catDesc>Langue « bour-1247 » d'après la méthode swadesh+fr ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="swadesh-fr_fr_0.9"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score de 0.9 à 1</catDesc></category><category xml:id="swadesh-fr_fr_na"><catDesc>Langue « fr » d'après la méthode swadesh+fr ; score non disponible</catDesc></category><category xml:id="zabanshenas_fr_0.6"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category><category xml:id="zabanshenas_fr_0.7"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.7 à moins de 0.8</catDesc></category><category xml:id="zabanshenas_fr_0.8"><catDesc>Langue « fr » d'après la méthode zabanshenas ; score de 0.8 à moins de 0.9</catDesc></category><category xml:id="zabanshenas_frp_0.3"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.3 à moins de 0.4</catDesc></category><category xml:id="zabanshenas_frp_0.6"><catDesc>Langue « frp » d'après la méthode zabanshenas ; score de 0.6 à moins de 0.7</catDesc></category></taxonomy></classDecl></encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-18" who="#JJANES">Generation du XML TEI depuis ALTO annote LADaS</change>
+    <change when="2026-11-22">Étiquetage automatique des langues par la méthode « swadesh+fr + zabanshenas » (tag_lid.py ; seuils : min_tokens=4, min_hits=3, min_share=0.5, min_prob=0.6, fr_threshold=0.8; div forcées : article).</change></revisionDesc>
+  </teiHeader>
+  <text>
+    <body ana="#swadesh-fr_fr_0.9">
+      <div>
+        <pb facs="0001.xml"/>
+        <fw type="runningTitle" ana="#swadesh-fr_bour-1247_0.6"><lb/>62e année. — No 128.</fw>
+        <fw type="runningTitle"><lb/>Samedi 25 Octobre 1862.</fw>
+        <head><lb/>Journal<lb/>Feuille Politique, Littéraire, Commerciale et Industrielle<lb/>PARAISSANT LES MARDIS, JEUDIS ET SAMEDIS.</head>
+        <figure type="table"/>
+        <ab><milestone unit="column" n="1"/><lb/> par trinesire.</ab>
+        <p rend="heading"><milestone unit="column" n="2"/><lb/>ADMINISTRATION ET RÉOACTION, PLACE DU PALAIS, 2, A DIION.<lb/>des Bureaux sont ouceris tous les jours de 8 à 5 heures</p>
+        <ab><lb/>Tout ce qui concerne l'Administration et la Rédaction doit être adressé franco à M. Charles NOELLAT.</ab>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.8">
+        <p><lb/>larges im-<lb/><lb/>c'est-à dire de s'en tenir, aux dépenses<lb/>indispensables pour l'année 1862. Le gou-<lb/>vernement fera, en outre, tout ce que ses<lb/><lb/>devoirs et la conscience commandent pour<lb/>amener, à l'ouverture de la session pro¬<lb/>chaine, une solution constitutionnelle et<lb/>définitivé des difficultés pendantes et pour<lb/></p>
+        <p><lb/>les délégués qui doiven elire, en second de<lb/>gré, les 57 membres de l'assemblée législa-<lb/>tive, sont terminées. 3.288 votants ont pris<lb/>part à l'élection. Pour les deux premières<lb/>classes, la liste démocratique a prévalu,<lb/>des corporations a eu la mojonité.</p>
+        <p><lb/>d'etre ouverte a Stockhoim. Le dhcours de<lb/>la couronne promet les réformes constitution.<lb/>nelles annoncées depuis longtemps, touchant<lb/>la représentation nationale ; il fait pressen-<lb/>tir en même temps unc augmentation de</p>
+        <p><lb/>Drouyn de Lhuys et le temps d'arré mar<lb/>la prétention d'expliquer la conduite que<lb/>suivra le nouveau ministre des affaires<lb/>étrangères. C'est ainsi que l'Espero prétend<lb/>savoir de source certaine, « que la nomina-<lb/>tion de M. Drouyn de Lhuys a pour prin-<lb/>Sipal bot d'entamer de nouvelles négocia-<lb/>tions avec l'Autriche pour la cession amis-<lb/>ble de la Vénétie. »Nous croyons ce bruit<lb/></p>
+        <p><lb/>M. Drouyn de Lhuys auroit proposé la révo¬<lb/>cation du vote du Parlement italien qui dé-<lb/>clare Rome capitale de l'Italie, la Discus-<lb/>sione ajoute : « qu'aucun ministère ne se-<lb/>rait possible en Italie s'il laissait mutiler le<lb/>programme national. " Le successeur de<lb/>M. Thouvenel est trop habilement diplo-<lb/>mate pour faire au gouvernement de Vic-<lb/>tor-Emmanuel unc proposition au bout de</p>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_na">
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_fr_0.7">
+        <p><lb/>Ces deux feuilles dévouées et agréables.<lb/>d'un meilleur sort, se sont élevées contre<lb/>les théories soutenues à Paris par le Siècle,<lb/>le Temps, la Presse et l'Opinion Nationale,<lb/>et dans les départements par le Progrès, le<lb/>Phare de la Loire, la Gironde, le Mémorial<lb/>des Deux Seores, la Constitution d'Auxerre,<lb/>l'Impartial dauphinois, et quelques autres</p>
+        <p><lb/>pas comprendre le question. Il dit « que<lb/>le nombre des députés se détermine, non<lb/>et fait approuver par l'empercur et par le<lb/>conseil des ministres une réponse à la cir-<lb/>culaire énergique envoyée par le général<lb/>talic, aprés la catastrophe d'Aspromonte.</p>
+        <p><lb/>chargée de remettre un cadeau de noces<lb/>Emmanuel n'a répondu que par des remer<lb/>ciments sans s'expliquer sur la question</p>
+        <p><lb/>de maintenir nos derniers renseignements<lb/>sur l'état de Garibaldi. Trop faible en ce<lb/>moment pour supporter une amputation,<lb/>reconnue indispensable par tous les médc-<lb/>cins qui l'entourent, peut-être dans quel-<lb/>ques jours aura- t-il recouvré assez de force<lb/>pour subir la grave opération à laquelle on<lb/>le prépare et qu'on a si fatalement diffé-<lb/>rée. Puisse ce retard inintelligent ne pas</p>
+        <p><lb/>tent qu'un de nos habiles chirurgiens ne<lb/>se soit pas transporté auprès du grand pa-<lb/>triote, qui inspirca toute l'Europe une sym-<lb/>population électoralc. » Il y a là uno grave</p>
+        <p ana="#zabanshenas_frp_0.6"><lb/>député au Corps législatif à raison de 35,000<lb/>de cens tous les Français âgés de 21 ans</p>
+        <p><lb/>naiscons qu'il convient de déduire tous<lb/>ceux que la loi frappe d'incapacité; mair<lb/>faut il en déduire tous les citoyens qui<lb/>négligent de se faire inscrire sur les listes</p>
+        <p><lb/>France, lorsqu'elle parle de population élec<lb/>torale. Or, là n'est pas la question. Le<lb/>nombre des électeurs inserits importe peu.<lb/>C'est d'après le nombre des citoyens non<lb/>exclus par la loi, c'est àdire de tous les<lb/>citoyens inscrits ou non inscrits, qu'on doit<lb/>déterminer le nombre des membres du</p>
+        <p><lb/>tous les citoyens qui veulent participer au<lb/>vote prendre la peine de se faire inscrire<lb/>sur la liste électorale: mais si quelques<lb/>citoyens ne savent pas se montrer dignes<lb/>de la liberté, les citoyens actifs, ceux qui<lb/>asent du droit de réclamer ce que leus</p>
+        <p><lb/>Limayrac: Les listes électorales ne peuvent<lb/>pas étre dressées d'après les tableaux de re.<lb/>censement, car ceux ci perdent, en arri-<lb/>vant au chef-lieu, l'énoncé de l'àge et des<lb/>conditions particulières dans lesquelles peut</p>
+        <p><lb/>n'est véritablement pas sérieuse. Quoi! lors<lb/>du recensement, chaque citoyen voit son<lb/>nom, son âge. sa religion, sa femme, ses<lb/>enfants et jusqu'à ses domestiques, dù-<lb/>ment constatés sur une feuille spéciale, et<lb/>on vient nous dire que le chef-lieu n'a pas<lb/>connaissance de cette feuille, qui reste à la<lb/>mairie de chaque commune ! Que vient faire<lb/>ici, du reste, le chef-licu? qu'avons-nous<lb/>à débattre avec lui? Qui délivre les cartes</p>
+        <figure type="decoration"/>
+      </div>
+      <div type="article" ana="#swadesh-fr_fr_0.9 #zabanshenas_frp_0.3">
+        <p><lb/>eu déja a des conflis les electeurs<lb/>lou déja à des conf́es éecteurs</p>
+        <p ana="#zabanshenas_fr_0.6"><lb/>Paris, et connu dans les rangs de la démo¬<lb/>cratie libérale par son excellent Traité des<lb/>decoirs politiques dans l'élection. frappé de<lb/>cette remarque que dans la plupart de nos<lb/>grandes villes il existait des différences<lb/>notables entre le nombre réel des électeurs<lb/>et le nombre des électeurs inscrits, a voulu<lb/>prendre deinièrement à la préfecture de<lb/>Loir-et-Cher, où il est électeur inccrit, un¬<lb/>copie de la liste électorale. M. le préfet<lb/>s'y refusa, alléguant que la loi, en autori¬<lb/>sant la libre communication des listes, n'a¬</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>2 du décret réglementaire du 2 février<lb/>1832, était controire au texte aussi bien<lb/>qu'à l'esprit de la loi qui dit que « le<lb/>tableau contenant les additions et retran¬<lb/>chements faits par le maire à la liste élec-<lb/>torale sera communiqué à tout requérant,<lb/>qui pourra le recopier et le reproduire par<lb/>la voie de l'impression, » s'est pourvu<lb/>contre la décision de la préfecture de Loir-<lb/>et-Cher devant le conseil d'Etat. C'est<lb/>M. Jeannette Bozérian, avocat à la cour de<lb/>cassation et membre du conseil général de<lb/>Loir-et-Cher, qui s'est chargé de soutenir le</p>
+        <p ana="#zabanshenas_fr_0.7"><lb/>Quand done les préfets comprendront-ils<lb/>que pour placer au dessus de toute atteinte<lb/><lb/>le principe du suffrage universel, ils<lb/>doivent favoriser, autant qu'il est en leur<lb/>pouvoir, le droit de contrôler les listes<lb/>rales reste donc entière. Pour notre compte,<lb/>nous ne cesscrons de réclamer la publica-<lb/>tion, non sculement dans chaque déporte-<lb/>ment, mais dans chaque commune, de la<lb/>liste nominative des citoyens. La réclama-<lb/>tion en vaut, du reste, la peine. Il ne sau¬<lb/>rait étre indiflérent au pays d'être repré-<lb/>senté au Corps légilatif par 341 députés,<lb/></p>
+      </div>
+    </body>
+  </text>
+</TEI>
